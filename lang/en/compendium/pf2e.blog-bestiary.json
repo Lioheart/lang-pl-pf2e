@@ -1,0 +1,1333 @@
+{
+    "label": "Paizo Blog",
+    "mapping": {
+        "name": "name",
+        "publicNotes": "system.details.publicNotes",
+        "privateNotes": "system.details.privateNotes",
+        "blurb": "system.details.blurb",
+        "acDetails": "system.attributes.ac.details",
+        "hpDetails": "system.attributes.hp.details",
+        "allSavesBonus": "system.attributes.allSaves.value",
+        "speedsDetails": "system.attributes.speed.details",
+        "sensesDetails": "system.perception.details",
+        "languagesDetails": "system.details.languages.details",
+        "skills": {
+            "path": "system.skills",
+            "converter": "pf2eText"
+        },
+        "items": {
+            "path": "items",
+            "converter": "document",
+            "documentType": "Item",
+            "cardinality": "many",
+            "mapping": {
+                "name": "name",
+                "description": "system.description.value",
+                "duration": "system.duration.value",
+                "target": "system.target.value",
+                "rules": {
+                    "path": "system.rules",
+                    "converter": "pf2eText"
+                }
+            }
+        }
+    },
+    "folders": {
+        "Foolish Housekeeping and Other Articles": "Foolish Housekeeping and Other Articles"
+    },
+    "entries": {
+        "Ailuran": {
+            "name": "Ailuran",
+            "publicNotes": "<p>Ailurans are reclusive fey with an obsession for silver. This fixation makes them a pesky foil to silver miners and werecreatures alike. Though the creatures don't necessarily harbor any ill will to others and would prefer to just be left alone, miners consider them pests. Ailurans, sometimes called silver seekers, are infamous for sneaking into or breaking into silver mines to obtain the object of their affection—silver. Miners, not wanting to be stolen from, keep alert for ailuran activity. It's unsure why ailurans have an animosity to werecreatures, but their obsession with silver serves them well in this regard. Some ailurans use the silver they collect to make silver weapons they use to hunt down these shapeshifters. Werecreatures aware of this enmity tend to avoid regions where ailurans live. Ailurans live in small groups in secluded forested hills and mountains—typically locations in which silver can be found in abundance. When not raiding mines, ailurans can be found in trees where they often make their homes. They have a supernatural ability to sense the presence of silver and have been known to accost travelers and charge them a silver toll to allow passage through their lands. While not outwardly friendly, many ailurans are open to trade and will barter with creatures passing through their forests. However, if a visitor makes a bad impression, the creatures sometimes use their illusory magic to create false silver items they use to trade, leaving the traveler empty handed once the magic's duration runs out.</p>",
+            "allSavesBonus": "+1 status to all vs. poison",
+            "sensesDetails": "silversense (imprecise) 30 feet",
+            "items": {
+                "Primal Innate Spells": {
+                    "name": "Primal Innate Spells"
+                },
+                "Passwall": {
+                    "name": "Passwall",
+                    "description": "<p>You create a visible tunnel through the wall in the chosen area, replacing the area with empty space. If the wall is thicker than 10 feet, the tunnel ends 10 feet in. Even a small layer of metal in the wall prevents this spell from functioning. This spell doesn't reduce the integrity of the structure. When the spell ends, anyone inside the tunnel is shunted to the nearest exit.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The tunnel can be up to 20 feet deep. The areas of the wall that contain your tunnel's entrance appear completely normal (unless viewed with true seeing or a similar effect), despite the tunnel's existence. The tunnel's entrance functions as a solid wall, but you can specify a password or a trigger, allowing creatures to enter the tunnel freely.</p>"
+                },
+                "Glitterdust": {
+                    "name": "Glitterdust",
+                    "description": "<p>Creatures in the area are outlined by glittering dust. Each creature must attempt a Reflex save. If a creature has its invisibility negated by this spell, it is @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Concealed} instead of @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Invisible}. This applies both if the creature was already Invisible and if it benefits from new invisibility effects before the end of the invisibility negation effect from this spell.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target's invisibility is negated for 2 rounds.</p>\n<p><strong>Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Dazzled} for 1 minute and its invisibility is negated for 1 minute.</p>\n<p><strong>Critical Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Blinded} for 1 round and Dazzled for 10 minutes. Its invisibility is negated for 10 minutes.</p>"
+                },
+                "Illusory Object (At Will) (Silver Objects only)": {
+                    "name": "Illusory Object (At Will) (Silver Objects only)",
+                    "description": "<p>You create an illusory visual image of a stationary object. The entire image must fit within the spell's area. The object appears to animate naturally, but it doesn't make sounds or generate smells. For example, water would appear to pour down an illusory waterfall, but it would be silent.</p>\n<p>Any creature that touches the image or uses the Seek action to examine it can attempt to disbelieve your illusion.</p>\n<hr />\n<p><strong>Heightened (2nd)</strong> Your image makes appropriate sounds, generates normal smells, and feels right to the touch. The spell gains the auditory trait. The duration increases to 1 hour.</p>\n<p><strong>Heightened (5th)</strong> As the 2nd-rank version, but the duration is unlimited.</p>"
+                },
+                "Speak with Animals (Constant)": {
+                    "name": "Speak with Animals (Constant)",
+                    "duration": "10 minutes"
+                },
+                "Dancing Lights": {
+                    "name": "Dancing Lights",
+                    "description": "<p>You create up to four floating lights, no two of which are more than 10 feet apart. Each sheds light like a torch. When you Sustain the Spell, you can move any number of lights up to 60 feet. Each light must remain within 120 feet of you and within 10 feet of all others, or it winks out.</p>"
+                },
+                "UStJ3WVC6m7ukGim": {
+                    "name": "Club"
+                },
+                "Claw": {
+                    "name": "Claw"
+                },
+                "16cTQWbA7Yun3F0B": {
+                    "name": "Boomerang"
+                },
+                "Silversense": {
+                    "name": "Silversense",
+                    "description": "<p>Silversense allows the ailurian to sense the presence of silver objects.</p>"
+                },
+                "+1 Status to All Saves vs. Poison": {
+                    "name": "+1 Status to All Saves vs. Poison"
+                },
+                "Silver Sustenance": {
+                    "name": "Silver Sustenance",
+                    "description": "<p>The ailuran eats an amount of silver equal to 10 sp and regains @Damage[1d6[healing]] Hit Points. An ailuran can subsist by consuming silver instead of normal food.</p>"
+                },
+                "Returning Throw": {
+                    "name": "Returning Throw",
+                    "description": "<p>The ailuran makes a boomerang Strike, after which the boomerang returns to the ailuran's hand.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Sneak Attack",
+                    "description": "<p>The ailuran deals 1d6 extra precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} creatures.</p>"
+                },
+                "Silver Lore": {
+                    "name": "Silver Lore"
+                }
+            }
+        },
+        "Blarghest": {
+            "name": "Blarghest",
+            "items": {
+                "Divine Innate Spells": {
+                    "name": "Divine Innate Spells"
+                },
+                "Command": {
+                    "name": "Command",
+                    "description": "<p>You shout a command that's hard to ignore. You can command the target to approach you, run away (as if it had the @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Fleeing} condition), release what it's holding, drop @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}, or stand in place. It can't Delay or take any reactions until it has obeyed your command. The effects depend on the target's Will save.</p>\n<hr /><p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> For the first action on its next turn, the creature must use a single action to do as you command.</p>\n<p><strong>Critical Failure</strong> The target must use all its actions on its next turn to obey your command.</p>\n<hr /><p><strong>Heightened (5th)</strong> You can target up to 10 creatures.</p>"
+                },
+                "Message": {
+                    "name": "Message",
+                    "description": "<p>You mouth words quietly, but instead of coming out of your mouth, they're transferred directly to the ears of the target. While others can't hear your words any better than if you normally mouthed them, the target can hear your words as if they were standing next to you.</p>\n<p>The target can give a brief response as a reaction, or as a free action on their next turn if they wish, but they must be able to see you and be within range to do so. If they respond, their response is delivered directly to your ear, just like the original message.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The spell's range increases to 500 feet.</p>"
+                },
+                "Prestidigitation": {
+                    "name": "Prestidigitation",
+                    "description": "<p>The simplest magic does your bidding. You can perform simple magical effects for as long as you Sustain the Spell. Each time you Sustain the Spell, you can choose one of four options.</p>\n<ul>\n<li><strong>Cook</strong> Cool, warm, or flavor 1 pound of nonliving material.</li>\n<li><strong>Lift</strong> Slowly lift an unattended object of light Bulk or less 1 foot off the ground.</li>\n<li><strong>Make</strong> Create a temporary object of negligible Bulk, made of congealed magical substance. The object looks crude and artificial and is extremely fragile-it can't be used as a tool, weapon, or spell component.</li>\n<li><strong>Tidy</strong> Color, clean, or soil an object of light Bulk or less. You can affect an object of 1 Bulk with 10 rounds of concentration, and a larger object a 1 minute per Bulk.</li>\n</ul>\n<p>Prestidigitation can't deal damage or cause adverse conditions. Any actual change to an object (beyond what is noted above) persists only as long as you Sustain the Spell.</p>"
+                },
+                "Jaws": {
+                    "name": "Jaws"
+                },
+                "Claw": {
+                    "name": "Claw"
+                },
+                "Slack of Opportunity": {
+                    "name": "Slack of Opportunity",
+                    "description": "<p><strong>Trigger</strong> A creature targets the blarghest with a hostile action</p>\n<hr />\n<p><strong>Effect</strong> The blarghest rolls its eyes and sighs, imposing a deep sense of... blargh... upon the attacker. The attacker must attempt a @Check[will|dc:18] save; on a failure, it decides its action is too much work and the triggering action is lost. On a critical failure, the creature is also overcome with lethargy, becoming @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned} until the start of its next turn</p>"
+                },
+                "Consider Shape": {
+                    "name": "Consider Shape",
+                    "description": "<p>The blarghest thinks about taking on the shape of a goblinoid (a goblin, hobgoblin, or bugbear) or a wolf, but it ultimately decides that actually doing so is too much work.</p>"
+                },
+                "Placeholder": {
+                    "name": "Placeholder",
+                    "description": "<p>The blarghest shouts \"Blargh!\" to produce the effects of any cantrip that has a verbal component. This action gains the traits of that spell</p>"
+                }
+            }
+        },
+        "Cacaodaemon": {
+            "name": "Cacaodaemon",
+            "languagesDetails": "telepathy 100 feet",
+            "skills": {
+                "deception": {
+                    "special": {
+                        "0": {
+                            "label": "to appear as an inanimate object"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Nib Teeth": {
+                    "name": "Nib Teeth"
+                },
+                "Telepathy 100 feet": {
+                    "name": "Telepathy 100 feet"
+                },
+                "Aromatic": {
+                    "name": "Aromatic",
+                    "description": "<p>When a cacaodaemon is reduced to half its HP, the ruptures to its rind exude a fragrant tropical scent. Creatures within 10 feet of the cacaodaemon take a -1 circumstance penalty to Will saving throws until the cacaodaemon dies or is healed above half its HP.</p>"
+                },
+                "Bitter Heart": {
+                    "name": "Bitter Heart",
+                    "description": "<p>The dissonance between the cacaodaemon's sweet scent and bitter inside drains the victim's spirit</p>\n<p><strong>Saving Throw</strong> @Check[fortitude|dc:17]</p>\n<p><strong>Maximum Duration</strong> 6 rounds</p>\n<p><strong>Stage 1</strong> @Damage[1d8[mental]] damage and @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} (1 round).</p>\n<p><strong>Stage 2</strong> @Damage[1d8[mental]] damage and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} (1 round)</p>\n<p><strong>Stage 3</strong> @Damage[1d12[mental]] damage and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2} (1 round)</p>"
+                }
+            }
+        },
+        "Chea": {
+            "name": "Chea",
+            "items": {
+                "Monk Focus Spells": {
+                    "name": "Monk Focus Spells"
+                },
+                "Ki Rush (Focus)": {
+                    "name": "Ki Rush (Focus)",
+                    "description": "<p>Accelerated by your ki, you move with such speed you become a blur. Move two times: two Strides, two Steps, or one Stride and one @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Step} (in either order). You gain the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Concealed} condition during this movement and until the start of your next turn.</p>"
+                },
+                "Ki Strike (Focus)": {
+                    "name": "Ki Strike (Focus)",
+                    "description": "<p>You focus your ki into magical attacks. Make an unarmed Strike or Flurry of Blows (this doesn't change the limit on using only one flourish per turn). You gain a +1 status bonus to your attack rolls with the Strikes, and the Strikes deal 1d6 extra damage. This damage can be any of the following types of your choice, chosen each time you Strike: force, lawful (only if you're lawful), negative, or positive.</p>\n<hr />\n<p><strong>Heightened (+4)</strong> The extra damage increases by 1d6.</p>"
+                },
+                "+1 Striking Handwraps of Mighty Blows": {
+                    "name": "+1 Striking Handwraps of Mighty Blows"
+                },
+                "Fist": {
+                    "name": "Fist"
+                },
+                "Jaws": {
+                    "name": "Jaws"
+                },
+                "Wind Crash": {
+                    "name": "Wind Crash"
+                },
+                "Change Shape": {
+                    "name": "Change Shape",
+                    "description": "<p>Chea changes between her humanoid shape or hybrid shape. She gains a jaws unarmed Strike while in her hybrid shape.</p>"
+                },
+                "Quick Change": {
+                    "name": "Quick Change",
+                    "description": "<p><strong>Trigger</strong> Chea rolls initiative</p>\n<hr />\n<p><strong>Effect</strong> Chea's instincts kick in and she takes on an aggressive stance. Chea uses Change Shape to enter her hybrid form.</p>"
+                },
+                "Animalistic Resistance": {
+                    "name": "Animalistic Resistance",
+                    "description": "<p>Chea gains a +2 circumstance bonus to saves to resist diseases and poisons.</p>"
+                },
+                "Flurry of Blows": {
+                    "name": "Flurry of Blows",
+                    "description": "<p>Chea makes two unarmed Strikes. If both hit the same creature, combine their damage for the purpose of resistances and weaknesses.</p>"
+                },
+                "Flying Kick": {
+                    "name": "Flying Kick",
+                    "description": "<p>Chea launches herself at a foe. She makes a Leap or attempts a High Jump or Long Jump. At the end of the jump, if she's adjacent to a foe, she can immediately Strike that foe with an unarmed attack, even if the foe is in midair. She falls to the ground after the Strike. If the distance she falls is no more than the height of her jump, Chea lands upright and takes no damage.</p>"
+                },
+                "Pack Tactics": {
+                    "name": "Pack Tactics",
+                    "description": "<p>If an enemy is within reach of Chea and at least two of her allies, that enemy is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} against Chea.</p>"
+                },
+                "Powerful Fists": {
+                    "name": "Powerful Fists",
+                    "description": "<p>Chea's fist Strikes are treated as cold iron and silver and don't take penalties when making lethal attacks.</p>"
+                },
+                "Lore": {
+                    "name": "Lore"
+                }
+            }
+        },
+        "Demom": {
+            "name": "Demom",
+            "languagesDetails": "telepathy 100 feet (knows what you're thinking)",
+            "items": {
+                "Hug": {
+                    "name": "Hug"
+                },
+                "Stern Look": {
+                    "name": "Stern Look"
+                },
+                "Telepathy 100 feet": {
+                    "name": "Telepathy 100 feet"
+                },
+                "Maternal Aura": {
+                    "name": "Maternal Aura",
+                    "description": "<p>50 feet. All creatures who have a tragic backstory in which they've lost their parents take a -4 penalty to all Will saves as they are suddenly overcome with feelings of maternal love.</p>"
+                },
+                "Shut It": {
+                    "name": "Shut It",
+                    "description": "<p><strong>Trigger</strong> A creature targets the demom with a hostile spell that has a verbal component.</p>\n<hr />\n<p><strong>Effect</strong> The demom says, \"Don't talk back to me!\" The caster must attempt a @Check[will|dc:18] save; on a failure, it promptly shuts its mouth and stares at the ground contemplating how it doesn't deserve this.</p>"
+                },
+                "Ground Target": {
+                    "name": "Ground Target",
+                    "description": "<p>The demom narrows its eyes at a target and declares \"You're grounded!\" The target creature must attempt a @Check[will|dc:18] save; on a failure, it must lay down its weapons, set up camp, and sit in its tent.</p>"
+                },
+                "There, There": {
+                    "name": "There, There",
+                    "description": "<p><strong>Requirements</strong> The demom has a creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed}.</p>\n<hr />\n<p><strong>Effect</strong> The demom embraces the creature and pats its back soothingly as it whispers reassurances, restoring @Damage[10[healing]] Hit Points to the creature.</p>"
+                }
+            }
+        },
+        "Divine Warden of Brigh": {
+            "name": "Divine Warden of Brigh",
+            "publicNotes": "<p>Imbued with the divine energy of the goddess of clockwork and invention, divine wardens of Brigh are prominent in Alkenstar as guardians of the Temple of Brigh there. The Bronze Lady might have her largest following in this metropolis. But the city's boomtown atmosphere means that security is a concern even on holy ground. Citizens and visitors to Alkenstar know about its wind-up sentries or quickly learn about them. The High Clockmother, head priestess of Brigh's holy place, keeps divine wardens in the goddess's image visible in the sanctuary and on the grounds. These automatons are as much a warning to would-be thieves or troublemakers as they are an inspiration to Brigh's worshippers. The mixing of divine and arcane in these constructs is intended to show off innovation and evoke Brigh's power over earth, fire, metal, and smoke.</p>\n<p>While divine wardens of Brigh can take any form, most are clockworks crafted in the goddess's image.</p><hr /><p>Created through complex rituals performed by a faith's adherents, divine wardens have been imbued with a fraction of the power that courses through a champion or cleric of a particular deity. This divine spark allows the divine warden to serve as the protector for a temple, shrine, or other holy site. Such guardians aren't intrinsically bound to a fixed location, but they rarely leave the temple or site over which they watch.</p>\n<p>Most divine wardens have been crafted from clay, stone, wood, or similar materials and typically have features that resemble a deity or a deity's herald. Divine wardens often have other abilities typically exhibited by constructs, such as armor plating, the ability to disguise themselves as statues, or other similar benefits.</p>\n<p>The faithful worshippers who craft divine wardens typically animate the constructs using a special ritual in which the followers beseech their deity to empower the guardian. The divine mandate that imbues a divine warden with power also allows the sentinel to recognize enemies of its deity and prevents the construct from attacking other members of the faith, unless these patrons choose to attack it first.</p>\n<p>In rare cases or particularly dire times, a deity might create a divine warden by directly animating an existing statue or idol to aid faithful followers. These divine guardians are most likely to be found outside of their original locations, assisting displaced congregations or pursuing those who might harm the faithful.</p>",
+            "items": {
+                "Arcane Innate Spells": {
+                    "name": "Arcane Innate Spells"
+                },
+                "Divine Innate Spells": {
+                    "name": "Divine Innate Spells"
+                },
+                "Divine Domain Spells": {
+                    "name": "Divine Domain Spells"
+                },
+                "Detect Magic": {
+                    "name": "Detect Magic",
+                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Invisibility Potion}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                },
+                "Grease": {
+                    "name": "Grease",
+                    "description": "<p>You conjure grease, choosing an area or target.</p>\n<ul>\n<li><strong>Area</strong> <strong>[4 contiguous 5-foot squares]</strong> All solid ground in the area is covered with grease. Each creature standing on the greasy surface must succeed at a Reflex save or an Acrobatics check against your spell DC or fall @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}. Creatures using an action to move onto the greasy surface during the spell's duration must attempt either a Reflex save or an Acrobatics check to @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Balance}. A creature that Steps or Crawls doesn't have to attempt a check or save.</li>\n<li><strong>Target</strong> <strong>[1 object of Bulk 1 or less]</strong> If you Cast the Spell on an unattended object, anyone trying to pick up the object must succeed at an Acrobatics check or Reflex save against your spell DC to do so. If you target an attended object, the creature that has the object must attempt an Acrobatics check or Reflex save. On a failure, the holder or wielder takes a –2 circumstance penalty to all checks that involve using the object; on a critical failure, the holder or wielder releases the item. The object lands in an adjacent square of the GM's choice. If you Cast this Spell on a worn object, the wearer gains a +2 circumstance bonus to Fortitude saves against attempts to grapple them.</li>\n</ul>"
+                },
+                "YC1wzBQQY1vlq5p5": {
+                    "name": "Clockwork Wand"
+                },
+                "Fist": {
+                    "name": "Fist"
+                },
+                "AKebXIwizoImus0D": {
+                    "name": "Light Hammer"
+                },
+                "Wp5ivE69EuwjkJO2": {
+                    "name": "Light Hammer"
+                },
+                "Wind-Up": {
+                    "name": "Wind-Up",
+                    "description": "<p>24 hours, [[/act disable-device dc=27]], standby</p><hr /><p>For a clockwork to act, it must be wound with a unique key by another creature. This takes 1 minute. Once wound, it remains operational for the listed amount of time, usually 24 hours, after which time it becomes unaware of its surroundings and can't act until it's wound again. Some clockworks' abilities require them to spend some of their remaining operational time. They can't spend more than they have and shut down immediately once they have 0 time remaining. If it's unclear when a clockwork was last wound, most clockwork keepers wind all their clockworks at a set time, typically 8 a.m.</p>\n<p>A clockwork that lists standby in its wind-up entry can enter standby mode as a 3-action activity. Its operational time doesn't decrease in standby, but it can sense its surroundings (with a -2 penalty to Perception). It can't act, with one exception: when it perceives a creature, it can exit standby as a reaction (rolling initiative if appropriate).</p>\n<p>A creature can attempt to Disable a Device to wind a clockwork down (with a DC listed in the wind-up entry). For each success, the clockwork loses 1 hour of operational time. This can be done even if the clockwork is in standby mode.</p>"
+                },
+                "Axxvj6LfOpIaRubB": {
+                    "name": "Clockwork Wand",
+                    "description": "<p>The divine warden uses a mechanical wand as a focus to channel magical energy. This wand is built into the divine warden's chest, with only the crystal at the end exposed. The warden can Interact to remove the wand, or someone else can remove it with a Thievery check to [[/act disable-device skill=thievery dc=32]]. The divine warden becomes unable to cast any spells except cantrips while the wand is removed.</p>\n<p>When removed, the <em>clockwork wand</em> is a magic wand containing the last 2nd-rank innate spell the divine warden cast (the GM determines the spell randomly if the divine warden has not cast any eligible spells). The spells are placed within the wand while the divine warden is created, and the creator can substitute other arcane spells of the appropriate rank.</p>"
+                },
+                "Divine Destruction": {
+                    "name": "Divine Destruction",
+                    "description": "<p>When the divine warden is reduced to 0 HP, it erupts with divine energy in a @Template[emanation|distance:30], dealing @Damage[10d6[vitality]|options:area-damage] damage. Each creature in the area must attempt a @Check[will|dc:29|options:area-effect,damaging-effect,inflicts:enfeebled,inflicts:stupefied] save with the following outcomes.</p><hr /><p><strong>Critical Success</strong> The creature takes half damage.</p>\n<p><strong>Success</strong> The creature takes full damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and becomes temporarily cursed by Brigh. The creature becomes @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} for 1 day; this is a curse effect with a counteract DC of 29.</p>\n<p><strong>Critical Failure</strong> As failure, except the creature becomes @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2}.</p>"
+                },
+                "Faith Bound": {
+                    "name": "Faith Bound",
+                    "description": "<p>The divine warden can't attack a creature that openly wears or displays Brigh's religious symbol unless that creature uses a hostile action against the divine warden first.</p>"
+                },
+                "Energize Clockwork Wand": {
+                    "name": "Energize Clockwork Wand",
+                    "description": "<p><strong>Frequency</strong> once per 10 minutes</p><hr /><p><strong>Effect</strong> The divine warden regains a spell it has already cast that day. It must spend 1 hour of its operational time, or 2 hours if the spell is 3rd level or higher.</p>"
+                },
+                "Faithful Weapon": {
+                    "name": "Faithful Weapon",
+                    "description": "<p>light hammer, <em>striking</em> rune</p><hr /><p>A divine warden always wields its patron deity's favored weapon. If the weapon is a ranged weapon, the divine warden automatically generates new ammunition with each attack. For a divine warden of 4th level or higher, the deity's favored weapon gains the effects of a <em>@UUID[Compendium.pf2e.equipment-srd.Item.DxCuJKynlnMQZHgp]{Striking}</em> rune while the divine warden wields it; at 12th level, these effects are of a <em>@UUID[Compendium.pf2e.equipment-srd.Item.KCQRFvUgbyclvOGi]{Greater Striking}</em> rune, and at 19th level, they're instead of a <em>@UUID[Compendium.pf2e.equipment-srd.Item.woxl2FrrgAcJDu0t]{Major Striking}</em> rune.</p>"
+                },
+                "Instrument of Faith": {
+                    "name": "Instrument of Faith",
+                    "description": "<p>The divine warden is a beacon for Brigh's faith. A cleric of Brigh can channel a @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Heal} spell through a divine warden of Brigh they can see within 60 feet. The cleric determines any targets or area for the spell as if they were standing in the divine warden's space.</p>"
+                }
+            }
+        },
+        "Duhgik": {
+            "name": "Duhgik",
+            "items": {
+                "+1 Sling": {
+                    "name": "+1 Sling"
+                },
+                "Snare Kit (Specialist)": {
+                    "name": "Snare Kit (Specialist)",
+                    "description": "<p>This kit contains tools and materials for creating snares. A snare kit allows you to Craft snares using the Crafting skill. A specialist snare kit gives you a +1 item bonus to the check.</p>",
+                    "rules": {
+                        "0": {
+                            "label": "Snare Kit (Craft snares)"
+                        }
+                    }
+                },
+                "4el41cxVehrBegnC": {
+                    "name": "Biting Snare",
+                    "description": "<p>The snare's jaws shut on the leg of a creature that steps on it. The snare deals 5d6 piercing damage to the first creature that enters its square; that creature must attempt a @Check[reflex|dc:18].</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and takes a –10-foot status penalty to its Speed until it recovers at least 1 Hit Point.</p>"
+                },
+                "DQK1Qtg8FGKgE9VA": {
+                    "name": "Biting Snare",
+                    "description": "<p>The snare's jaws shut on the leg of a creature that steps on it. The snare deals 5d6 piercing damage to the first creature that enters its square; that creature must attempt a @Check[reflex|dc:18].</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and takes a –10-foot status penalty to its Speed until it recovers at least 1 Hit Point.</p>"
+                },
+                "Healing Potion (Lesser)": {
+                    "name": "Healing Potion (Lesser)",
+                    "description": "<p>A healing potion is a vial of a ruby-red liquid that imparts a tingling sensation as the drinker's wounds heal rapidly. When you drink a healing potion, you regain @Damage[(2d8+5)[healing]] Hit Points.</p>"
+                },
+                "Nauseating Snare": {
+                    "name": "Nauseating Snare",
+                    "description": "<p>You position particularly foul substances to splash over a creature. The first creature to enter the square must attempt a DC 20 Fortitude saving throw.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature becomes @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}.</p>\n<p><strong>Failure</strong> The creature becomes @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2}.</p>\n<p><strong>Critical Failure</strong> The creature becomes @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 3}.</p>"
+                },
+                "EuRaJ2wLZZZFWhlA": {
+                    "name": "Dagger"
+                },
+                "Sling": {
+                    "name": "Sling",
+                    "description": "<p>(range 50 feet, reload 1)</p>"
+                },
+                "Cringe": {
+                    "name": "Cringe",
+                    "description": "<p><strong>Trigger</strong> A creature Duhgik is aware of critically succeeds on a Strike against her and would deal damage to her</p>\n<hr />\n<p><strong>Effect</strong> With pitiful posturing, she causes her foe to pull back a deadly attack. The attacking creature takes a -8 circumstance penalty to the damage of the triggering Strike. This penalty applies after doubling the damage for a critical hit. The attacker is then immune to Duhgik's for 24 hours.</p>"
+                },
+                "Remote Trigger": {
+                    "name": "Remote Trigger",
+                    "description": "<p>Duhgik has learned how to trigger snares from afar, creating ranged hazards to assail her opponents and allowing her to disarm enemies' snares harmlessly. She can Strike a snare to trigger it prematurely. If she crafted the snare, she automatically hits. If someone else crafted it, she must attempt a ranged Strike against the Crafting DC, triggering the snare only if she hits.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Sneak Attack",
+                    "description": "<p>Duhgik deals an extra 1d6 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} creatures.</p>"
+                },
+                "Surprise Snare": {
+                    "name": "Surprise Snare",
+                    "description": "<p>Duhgik installs one of her snares prepared for quick deployment in a space that's occupied by an opponent. It must be a snare that normally takes 1 minute or less to Craft. The snare automatically triggers, but it takes a -2 circumstance penalty to any applicable save DC, as well as any attack rolls or other checks the snare attempts.</p>"
+                },
+                "Lore": {
+                    "name": "Lore"
+                }
+            }
+        },
+        "Dust Bunny Swarm": {
+            "name": "Dust Bunny Swarm",
+            "publicNotes": "<p>Dust bunnies in particular are prone to swarming. This can occur when a large number are left alone for a long period of time and are then disturbed by adventurers or a returning wizard. Other times, a singular dust bunny familiar grows in such numbers (and they will rapidly reproduce!) that a wizard cannot hope to keep them all placated with food and attention. In this situation, they will unionize in rebellion against their master.</p>\n<p>It is paramount that you do not allow a dust bunny to multiply, for once a swarm has formed, they are nigh impossible to get rid of. While relatively easy to disperse and unlikely to kill anyone, they will re-form within the week unless the area is immaculately cleaned.</p>",
+            "items": {
+                "Cloud of Allergens": {
+                    "name": "Cloud of Allergens",
+                    "description": "<p><strong>Trigger</strong> The swarm rolls initiative</p><hr /><p><strong>Effect</strong> The dust bunnies stir, kicking up a cloud in a @Template[type:burst|distance:15] centered on the swarm that lasts for 1 minute. Creatures who enter or start their turn in this cloud must attempt a @Check[fortitude|dc:16] save or take a –1 circumstance penalty to skill checks that have the concentration trait and all Perception checks as their sensory organs become impaired.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.pVd4mbG2u8Y1mqgL]{Effect: Cloud of Allergens}</p>"
+                },
+                "Dust to Dust": {
+                    "name": "Dust to Dust",
+                    "description": "<p>When a dust bunny swarm is destroyed, it re-forms after [[/gmr 2d4 #days]]{2d4 days} in the area in which it was destroyed unless the location has been significantly cleaned of all dust and debris.</p>"
+                },
+                "Pummeling Dust": {
+                    "name": "Pummeling Dust",
+                    "description": "<p>Each enemy in the swarm's space takes @Damage[1d6[bludgeoning]] damage with a @Check[reflex|dc:16|basic] save. A creature that fails its save cannot use reactions for 1 round as they sneeze uncontrollably.</p>"
+                }
+            }
+        },
+        "Edolpho Phinelli": {
+            "name": "Edolpho Phinelli",
+            "blurb": "Male half-elf charlatan",
+            "items": {
+                "Occult Spontaneous Spells": {
+                    "name": "Occult Spontaneous Spells"
+                },
+                "Bard Composition Spells": {
+                    "name": "Bard Composition Spells"
+                },
+                "76ZBuHRexEpWvE8n": {
+                    "name": "Illusory Disguise",
+                    "description": "<p>You create an illusion that causes you to appear as another creature of the same body shape, and with roughly similar height (within 6 inches) and weight (within 50 pounds), as yourself. The disguise is typically good enough to hide your identity, but not to impersonate a specific individual. The spell doesn't change your voice, scent, or mannerisms. You can change the appearance of your clothing and worn items, such as making your armor look like a dress. Held items are unaffected, and any worn item you remove returns to its true appearance.</p>\n<p>Casting illusory disguise counts as setting up a disguise for the @UUID[Compendium.pf2e.action-macros.Macro.k5nW4jGyXD0Oq9LR]{Impersonate} use of Deception; it ignores any circumstance penalties you might take for disguising yourself as a dissimilar creature, it gives you a +4 status bonus to Deception checks to prevent others from seeing through your disguise, and you add your level even if you're untrained. You can Dismiss this spell.</p>\n<hr />\n<p><strong>Heightened (2nd)</strong> The spell also disguises your voice and scent, and it gains the auditory trait.</p>\n<p><strong>Heightened (3rd)</strong> You can appear as any creature of the same size, even a specific individual. You must have seen an individual to take on their appearance. The spell also disguises your voice and scent, and it gains the auditory trait.</p>"
+                },
+                "Invisibility": {
+                    "name": "Invisibility",
+                    "description": "<p>Cloaked in illusion, the target becomes @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Invisible}. This makes it @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Undetected} to all creatures, though the creatures can attempt to find the target, making it @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Hidden} to them instead. If the target uses a hostile action, the spell ends after that hostile action is completed.</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The spell lasts 1 minute, but it doesn't end if the target uses a hostile action.</p>"
+                },
+                "Counter Performance": {
+                    "name": "Counter Performance",
+                    "description": "<p><strong>Trigger</strong> You or an ally within 60 feet rolls a saving throw against an auditory or visual effect.</p>\n<hr />\n<p>Your performance protects you and your allies. Roll a Performance check for a type you know: an auditory performance if the trigger was auditory, or a visual one for a visual trigger. You and allies in the area can use the better result between your Performance check and the saving throw.</p>"
+                },
+                "Daze": {
+                    "name": "Daze",
+                    "description": "<p>You cloud the target's mind and daze it with a mental jolt. The jolt deals mental damage equal to your spellcasting ability modifier; the target must attempt a basic Will save. If the target critically fails the save, it is also @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The damage increases by 1d6.</p>",
+                    "duration": "1 round"
+                },
+                "kL7q9unoKK4ztHC1": {
+                    "name": "Illusory Disguise",
+                    "description": "<p>You create an illusion that causes you to appear as another creature of the same body shape, and with roughly similar height (within 6 inches) and weight (within 50 pounds), as yourself. The disguise is typically good enough to hide your identity, but not to impersonate a specific individual. The spell doesn't change your voice, scent, or mannerisms. You can change the appearance of your clothing and worn items, such as making your armor look like a dress. Held items are unaffected, and any worn item you remove returns to its true appearance.</p>\n<p>Casting illusory disguise counts as setting up a disguise for the @UUID[Compendium.pf2e.action-macros.Macro.k5nW4jGyXD0Oq9LR]{Impersonate} use of Deception; it ignores any circumstance penalties you might take for disguising yourself as a dissimilar creature, it gives you a +4 status bonus to Deception checks to prevent others from seeing through your disguise, and you add your level even if you're untrained. You can Dismiss this spell.</p>\n<hr />\n<p><strong>Heightened (2nd)</strong> The spell also disguises your voice and scent, and it gains the auditory trait.</p>\n<p><strong>Heightened (3rd)</strong> You can appear as any creature of the same size, even a specific individual. You must have seen an individual to take on their appearance. The spell also disguises your voice and scent, and it gains the auditory trait.</p>"
+                },
+                "Inspire Courage": {
+                    "name": "Inspire Courage",
+                    "description": "<p>You inspire your allies with words or tunes of encouragement. You and all allies in the area gain a +1 status bonus to attack rolls, damage rolls, and saves against fear effects.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.beReeFroAx24hj83]{Spell Effect: Courageous Anthem}</p>"
+                },
+                "Mage Hand": {
+                    "name": "Mage Hand",
+                    "description": "<p>You create a single magical hand, either invisible or ghostlike, that grasps the target object and moves it slowly up to 20 feet. Because you're levitating the object, you can move it in any direction. When you Sustain the Spell, you can move the object an additional 20 feet. If the object is in the air when the spell ends, the object falls.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You can target an unattended object with a Bulk of 1 or less.</p>\n<p><strong>Heightened (5th)</strong> The range increases to 60 feet, and you can target an unattended object with a Bulk of 1 or less.</p>\n<p><strong>Heightened (7th)</strong> The range increases to 60 feet, and you can target an unattended object with a Bulk of 2 or less.</p>"
+                },
+                "Magic Aura": {
+                    "name": "Magic Aura",
+                    "description": "<p>You alter the appearance of an item's magic aura. You can choose to have the target's aura appear as that of common magic item of twice magic aura's level or lower, or to have it register as being under the effects of a spell of your choice of magic aura's level or lower. If the target is magical, you can instead choose to have it appear as entirely non-magical. A caster using detect magic or read aura of an equal or higher spell rank can attempt to disbelieve the illusion from magic aura. Magic aura doesn't mask the aura of spells that are 9th level or higher or of items that are 19th level or higher.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You can target a creature instead of an object. When you do, you can either conceal the auras of all magic items it has or have that creature's aura appear as if it were under the effect of a spell you know.</p>",
+                    "duration": "until the next time you make your daily preparations",
+                    "target": "1 object of 3 bulk or less"
+                },
+                "Message": {
+                    "name": "Message",
+                    "description": "<p>You mouth words quietly, but instead of coming out of your mouth, they're transferred directly to the ears of the target. While others can't hear your words any better than if you normally mouthed them, the target can hear your words as if they were standing next to you.</p>\n<p>The target can give a brief response as a reaction, or as a free action on their next turn if they wish, but they must be able to see you and be within range to do so. If they respond, their response is delivered directly to your ear, just like the original message.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The spell's range increases to 500 feet.</p>"
+                },
+                "Prestidigitation": {
+                    "name": "Prestidigitation",
+                    "description": "<p>The simplest magic does your bidding. You can perform simple magical effects for as long as you Sustain the Spell. Each time you Sustain the Spell, you can choose one of four options.</p>\n<ul>\n<li><strong>Cook</strong> Cool, warm, or flavor 1 pound of nonliving material.</li>\n<li><strong>Lift</strong> Slowly lift an unattended object of light Bulk or less 1 foot off the ground.</li>\n<li><strong>Make</strong> Create a temporary object of negligible Bulk, made of congealed magical substance. The object looks crude and artificial and is extremely fragile-it can't be used as a tool, weapon, or spell component.</li>\n<li><strong>Tidy</strong> Color, clean, or soil an object of light Bulk or less. You can affect an object of 1 Bulk with 10 rounds of concentration, and a larger object a 1 minute per Bulk.</li>\n</ul>\n<p>Prestidigitation can't deal damage or cause adverse conditions. Any actual change to an object (beyond what is noted above) persists only as long as you Sustain the Spell.</p>"
+                },
+                "Unseen Servant": {
+                    "name": "Unseen Servant",
+                    "description": "<p>You summon an unseen servant, which you can command as part of Sustaining the Spell. It serves you until its Hit Points are reduced to 0, at which point the spell ends, or until you stop Sustaining the Spell. The unseen servant gains the summoned trait.</p>\n<p><strong>Unseen Servant</strong> [Creature] [-1] [No Alignment] [Medium]</p>\n<hr />\n<p><strong>AC</strong> 13, <strong>Fort</strong> +0, <strong>Ref</strong> +4, <strong>Will</strong> +0 <strong>HP</strong> 4</p>\n<p><strong>Immunities</strong> disease, mental, non-magical attacks, paralysis, poison, precision, @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Unconscious}</p>\n<p><strong>Resistances</strong> all damage 5 (except force or ghost touch)</p>\n<p><strong>Speed</strong> fly 30 feet</p>\n<p><strong>Force Body</strong> An unseen servant's physical body is made of force. It can't use attack actions. It can move and use Interact actions to do things such as fetch objects, open unstuck or unlocked doors, hold chairs, and clean. It can't pass through solid objects.</p>"
+                },
+                "Disguise Kit": {
+                    "name": "Disguise Kit",
+                    "description": "<p>This small wooden box contains cosmetics, false facial hair, spirit gum, and a few simple wigs. You usually need a disguise kit to set up a disguise in order to Impersonate someone using the Deception skill. If you've crafted a large number of disguises, you can replenish your cosmetics supply with replacement cosmetics suitable for the type of your disguise kit.</p>"
+                },
+                "Lute": {
+                    "name": "Lute"
+                },
+                "Thieves' Tools": {
+                    "name": "Thieves' Tools",
+                    "description": "<p>You need thieves' tools to Pick Locks or Disable Devices (of some types) using the Thievery skill.</p>\n<p>If your thieves' tools are broken, you can repair them by replacing the lock picks with @UUID[Compendium.pf2e.equipment-srd.Item.Sw7MBLASN3xK4Y44]{Replacement Picks} appropriate to your tools; this doesn't require using the Repair action.</p>"
+                },
+                "p5U1PHx54bTfgTYT": {
+                    "name": "Shortsword"
+                },
+                "d7yetnVgXrSME2AX": {
+                    "name": "Sap"
+                },
+                "Versatile Performance": {
+                    "name": "Versatile Performance",
+                    "description": "<p>Edolpho can use Performance instead of Diplomacy to [[/act make-an-impression statistic=performance]] and instead of Intimidation to [[/act demoralize statistic=performance]]. He can also use an acting Performance instead of Deception to [[/act impersonate statistic=performance]].</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Sneak Attack",
+                    "description": "<p>Edolpho deals an extra 1d6 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} creatures.</p>"
+                },
+                "Lore": {
+                    "name": "Lore"
+                }
+            }
+        },
+        "Eleukas": {
+            "name": "Eleukas",
+            "items": {
+                "xWewcy3iYRh0sbly": {
+                    "name": "Visperath",
+                    "description": "<p>Visperath deals an additional 1 acid damage, and an additional 1d4 persistent acid damage on a critical hit.</p>"
+                },
+                "Breastplate": {
+                    "name": "Breastplate",
+                    "description": "<p>Though referred to as a breastplate, this type of armor consists of several pieces of plate or half-plate armor that protect the torso, chest, neck, and sometimes the hips and lower legs. It strategically grants some of the protection of plate while allowing greater flexibility and speed.</p>"
+                },
+                "Healing Potion (Minor)": {
+                    "name": "Healing Potion (Minor)",
+                    "description": "<p>A healing potion is a vial of a ruby-red liquid that imparts a tingling sensation as the drinker's wounds heal rapidly. When you drink a healing potion, you regain @Damage[1d8[healing]] Hit Points.</p>"
+                },
+                "Qw0Nc9ihPSaA8u37": {
+                    "name": "Visperath"
+                },
+                "WdsJsf0Gh1AWZ6K5": {
+                    "name": "Dagger"
+                },
+                "4nMkd7NjtPzRnE56": {
+                    "name": "Dagger"
+                },
+                "Lunge": {
+                    "name": "Lunge",
+                    "description": "<p>Eleukas makes a Strike with a melee weapon, increasing the reach of the Strike by 5 feet.</p>"
+                }
+            }
+        },
+        "Firebrand Brass Dragon (Ancient)": {
+            "name": "Firebrand Brass Dragon (Ancient)",
+            "publicNotes": "<p>Brass dragons are whimsical tricksters who delight in humor and play. They particularly enjoy conversations with humans and other civilized humanoids, delighting in the naive customs of these diminutive races without showing them haughtiness or scorn. While they may seem merely curious, brass dragons engage in this sort of conversation with the goal of keeping up to date on regional politics so they can anticipate future conflicts. Along the way, they create extensive information networks that begin with their own allies but stretch across all levels of humanoid society-networks which the brass dragon then uses to subtly assist settlements near their lair. Unlike the schemes and manipulations of blue dragons, brass dragons use their informant networks to establish justice and equality.</p>\n<p>These carefree dragons value independence and feel that all creatures deserve to live as they please, provided they don't harm others. They are emotional creatures and tend to have short attention spans, sometimes falling victim to depression in their twilight years. To combat this, some brass dragons keep pets and houseplants that they can care for.</p>\n<p>Though they may seem childlike in their curiosity concerning mortal affairs, a brass dragon's prowess in battle is no laughing matter. A brass dragon whose territory or allies are threatened is a terrifying foe indeed, quick to shed their innocent guise and unleash their terrifying might upon evildoers.</p>\n<p>Most brass dragons live in desert climates, and while they keep their lairs hidden, they often build near humanoid settlements.</p>",
+            "allSavesBonus": "+1 status to all saves vs. magic",
+            "languagesDetails": "speak with animals",
+            "items": {
+                "Arcane Innate Spells": {
+                    "name": "Arcane Innate Spells"
+                },
+                "Speak with Animals (Constant)": {
+                    "name": "Speak with Animals (Constant)",
+                    "duration": "10 minutes"
+                },
+                "Jaws": {
+                    "name": "Jaws"
+                },
+                "Claw": {
+                    "name": "Claw"
+                },
+                "Wing": {
+                    "name": "Wing"
+                },
+                "Battle Cry": {
+                    "name": "Battle Cry",
+                    "description": "<p><strong>Trigger</strong> The Brass Dragon rolls initiative.</p>\n<hr />\n<p><strong>Effect</strong> The Brass Dragon roars out a mighty challenge and attempts to [[/act demoralize]] a creature it can see.</p>"
+                },
+                "Bravo's Determination": {
+                    "name": "Bravo's Determination",
+                    "description": "<p><strong>Trigger</strong> A foe's Strike reduces you to 0 Hit Points; you were not at 1 Hit Point and you would not be killed.</p>\n<hr />\n<p>Your confidence borders on self-delusion, but it keeps you going against overwhelming odds. Attempt a Deception check against the attack DC of the triggering Strike. You take a penalty to this check equal to twice your wounded value, if any. If the triggering attack was a critical hit, use the result one degree of success worse than what you rolled.</p>\n<hr />\n<p><strong>Critical Success</strong> You avoid being knocked out and remain at 1 Hit Point.</p>\n<p><strong>Success</strong> You avoid being knocked out and remain at 1 Hit Point, but you increase your @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{Wounded} value by 1.</p>"
+                },
+                "Frightful Presence": {
+                    "name": "Frightful Presence",
+                    "description": "<p>90 feet. @Check[will|dc:37|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
+                },
+                "Wing Deflection": {
+                    "name": "Wing Deflection",
+                    "description": "<p><strong>Trigger</strong> The dragon is targeted with an attack.</p>\n<hr />\n<p><strong>Effect</strong> The dragon raises its wing, gaining a +2 circumstance bonus to AC against the triggering attack. If the dragon is flying, it descends 10 feet after the attack is complete.</p>"
+                },
+                "Breath Weapon": {
+                    "name": "Breath Weapon",
+                    "description": "<p>The brass dragon breathes in one of two ways.</p>\n<p>The dragon can't use Breath Weapon again for [[/gmr 1d4 #Recharge Breath Weapon]]{1d4 rounds}.</p>\n<ul>\n<li><strong>Flame</strong> The dragon breathes fire in a @Template[line|distance:100] that deals @Damage[16d6[fire]|options:area-damage] damage (@Check[reflex|dc:41|basic|options:area-effect] save).</li>\n<li><strong>Sleep Gas</strong> The dragon breathes an @Template[cone|distance:80] of sleep gas. Each creature within the cone must succeed at a @Check[fortitude|dc:41|options:area-effect,inflicts:unconscious] save or fall @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Unconscious} for [[/gmr 1d6 #rounds]]{1d6 rounds}, or 1 minute on a critical failure.</li></ul>"
+                },
+                "Desert Wind": {
+                    "name": "Desert Wind",
+                    "description": "<p><strong>Frequency</strong> three times per day.</p>\n<hr />\n<p><strong>Effect</strong> The dragon calls upon the desert wind. This has the same effect as @UUID[Compendium.pf2e.spells-srd.Item.g8QqHpv2CWDwmIm1]{Gust of Wind} (@Check[fortitude|dc:39|options:area-effect,inflicts:blinded]) but in a @Template[cone|distance:60]. A creature that fails its save is also @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Blinded} until the end of its next turn (or for 1 minute on a critical failure).</p>"
+                },
+                "Draconic Frenzy": {
+                    "name": "Draconic Frenzy",
+                    "description": "<p>The dragon makes two claw Strikes and one jaws Strike in any order.</p>"
+                },
+                "Draconic Momentum": {
+                    "name": "Draconic Momentum",
+                    "description": "<p>When the dragon scores a critical hit with a strike, it recharges Breath Weapon.</p>"
+                }
+            }
+        },
+        "Floolf": {
+            "name": "Floolf",
+            "items": {
+                "Jaws": {
+                    "name": "Jaws"
+                },
+                "Cute Aggression": {
+                    "name": "Cute Aggression",
+                    "description": "<p>Floolf pups are so adorable that any creature that is either a mammal, or has an Intelligence above 3 that sees or touches a floolf pup must succeed at a @Check[will|dc:27] save or it will defend the floolf pup with its life. This effect ends when the creature is no longer able to perceive the pup.</p>\n<p>If the creature can speak, anytime it remembers the floolf pup, it feels a compulsion (@Check[will|dc:15] save) to tell their story of the encounter, invariably ending with the phrase, \"I would die for that floolf.\"</p>"
+                },
+                "Pack Attack": {
+                    "name": "Pack Attack",
+                    "description": "<p>The floolf's attack deals 1d8 extra damage to creatures within the reach of at least two of floolf's allies.</p>"
+                }
+            }
+        },
+        "Goblin Zombie": {
+            "name": "Goblin Zombie",
+            "hpDetails": "void healing",
+            "items": {
+                "Fist": {
+                    "name": "Fist"
+                },
+                "Jaws": {
+                    "name": "Jaws",
+                    "description": "<p><strong>Requirement</strong> The goblin zombie has a creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrained}</p>"
+                },
+                "Alchemical Rupture": {
+                    "name": "Alchemical Rupture",
+                    "description": "<p>When the goblin zombie is reduced to 0 Hit Points, an alchemical device jammed in its belly ruptures. Roll 1d4 and consult the following for the effect:</p><table class=\"pf2e\"><thead><tr><th>[[/gmr 1d4 #Alchemical Rupture]]</th><th>Alchemical Effect</th></tr></thead><tbody><tr><td>1</td><td>creatures in a @Template[emanation|distance:5] take @Damage[1d3[persistent,acid]|options:area-damage] damage</td></tr><tr><td>2</td><td>creatures in a 5-foot emanation take @Damage[1d4[fire]|options:area-damage] damage (@Check[reflex|dc:16|basic|options:area-effect] save)</td></tr><tr><td>3</td><td>creatures in a 5-foot emanation take @Damage[1d4[poison]|options:area-damage] damage (@Check[fortitude|dc:16|basic|options:area-effect] save)</td></tr><tr><td>4</td><td>smoke billows out in a 5-foot emanation for 1 round (creatures in that area are @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Concealed}, and all other creatures are concealed to them)</td></tr></tbody></table>"
+                },
+                "Slow": {
+                    "name": "Slow",
+                    "description": "<p>A goblin zombie is permanently @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} and can't use reactions.</p>"
+                }
+            }
+        },
+        "Gristleburst": {
+            "name": "Gristleburst",
+            "items": {
+                "Alchemist's Tools": {
+                    "name": "Alchemist's Tools",
+                    "description": "<p>This mobile collection of vials and chemicals can be used for simple alchemical tasks.</p>"
+                },
+                "Formula Scraps (as Formula Book)": {
+                    "name": "Formula Scraps (as Formula Book)",
+                    "description": "<p>A formula book holds the formulas necessary to make items other than the common equipment from this chapter; alchemists typically get one for free. Each formula book can hold the formulas for up to 100 different items. Formulas can also appear on parchment sheets, tablets, and almost any other medium; there's no need for you to copy them into a specific book as long as you can keep them on hand to reference them.</p>"
+                },
+                "Infused Reagents": {
+                    "name": "Infused Reagents"
+                },
+                "qtitqUWLk197Ri3j": {
+                    "name": "Dagger"
+                },
+                "iSIORMoKGVEC1H5G": {
+                    "name": "Dagger"
+                },
+                "Lesser Alchemist's Fire": {
+                    "name": "Lesser Alchemist's Fire"
+                },
+                "Lesser Acid Flask": {
+                    "name": "Lesser Acid Flask"
+                },
+                "Infused Items": {
+                    "name": "Infused Items",
+                    "description": "<p>Gristleburst carries the following infused items, which last for 24 hours or until the next time he makes his daily preparations:</p>\n<p>@UUID[Compendium.pf2e.equipment-srd.Item.M1k5QQc1qQLxzyCK]{Acid Flask (Lesser)} (2)</p>\n<p>@UUID[Compendium.pf2e.equipment-srd.Item.yd3kEK21YknZLlcT]{Alchemist's Fire (Lesser)} (4)</p>\n<p>@UUID[Compendium.pf2e.equipment-srd.Item.7Y2yOr4ltpP2tyuL]{Eagle Eye Elixir (Lesser)} (2)</p>"
+                },
+                "Quick Bomber": {
+                    "name": "Quick Bomber",
+                    "description": "<p>Gristleburst draws an alchemical bomb with an Interact action and throws it as a ranged Strike.</p>"
+                },
+                "Quick Smoke Bomb": {
+                    "name": "Quick Smoke Bomb",
+                    "description": "<p><strong>Cost</strong> 1 batch of infused reagents</p>\n<hr />\n<p><strong>Effect</strong> Gristleburst mixes up a short-lived lesser acid flask or lesser alchemist's fire without attempting a Crafting check. It remains potent only until the end of his next turn. When he throws this bomb, in addition to its normal effects, it creates a cloud of smoke in a 10-foot radius burst. Creatures in that area have the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Concealed} condition, and other creatures are concealed to them. This smoke lasts for 1 minute or until dissipated by a strong wind.</p>"
+                }
+            }
+        },
+        "Hellknight Centaur": {
+            "name": "Hellknight Centaur",
+            "items": {
+                "Longsword": {
+                    "name": "Longsword",
+                    "description": "<p>Longswords can be one-edged or two-edged swords. Their blades are heavy and they're between 3 and 4 feet in length.</p>"
+                },
+                "Splint Mail": {
+                    "name": "Splint Mail",
+                    "description": "<p>This type of armor is chain mail reinforced with flexible, interlocking metal plates, typically located on the wearer's torso, upper arms, and legs. A suit of this armor comes with an undercoat of padded armor (see above) and a pair of gauntlets.</p>"
+                },
+                "Hoof": {
+                    "name": "Hoof"
+                },
+                "Halberd": {
+                    "name": "Halberd"
+                },
+                "6x1ifYyHfPuozXyM": {
+                    "name": "Spear"
+                },
+                "Trample": {
+                    "name": "Trample",
+                    "description": "<p>Medium or smaller, hoof, @Check[reflex|dc:20|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>"
+                }
+            }
+        },
+        "Kobold Tunnelrunner": {
+            "name": "Kobold Tunnelrunner",
+            "skills": {
+                "crafting": {
+                    "special": {
+                        "0": {
+                            "label": "traps"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "8HSBkWhpaNC8N8fC": {
+                    "name": "Light Pick"
+                },
+                "Sneak Attack": {
+                    "name": "Sneak Attack",
+                    "description": "<p>The kobold tunnelrunner deals an extra 1d4 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} creatures.</p>"
+                },
+                "Lore": {
+                    "name": "Lore"
+                }
+            }
+        },
+        "Lisavet": {
+            "name": "Lisavet",
+            "items": {
+                "Divine Prepared Spells": {
+                    "name": "Divine Prepared Spells"
+                },
+                "Cleric Domain Spells": {
+                    "name": "Cleric Domain Spells"
+                },
+                "Bless": {
+                    "name": "Bless",
+                    "description": "<p>Blessings from beyond help your companions strike true. You and your allies gain a +1 status bonus to attack rolls while within the emanation. Once per turn, starting the turn after you cast bless, you can use a single action, which has the concentrate trait, to increase the emanation's radius by 5 feet.</p>\n<p>Bless can counteract @UUID[Compendium.pf2e.spells-srd.Item.7ZinJNzxq0XF0oMx]{Bane}.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Gqy7K6FnbLtwGpud]{Spell Effect: Bless}</p>"
+                },
+                "Burning Hands": {
+                    "name": "Burning Hands",
+                    "description": "<p>Gouts of flame rush from your hands. You deal 2d6 fire damage to creatures in the area.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                },
+                "Detect Magic": {
+                    "name": "Detect Magic",
+                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                },
+                "Heal": {
+                    "name": "Heal",
+                    "description": "<p>You channel vitality energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is undead, you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, somatic, verbal)</strong> You disperse vitality energy in a 30-foot emanation. This targets all living and undead creatures in the burst.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                },
+                "Light": {
+                    "name": "Light",
+                    "description": "<p>The object glows, casting bright light in a 20-foot radius (and dim light for the next 20 feet) like a torch. If you cast this spell again on a second object, the light spell on the first object ends.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{Spell Effect: Light}</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The object sheds bright light in a 60-foot radius (and dim light for the next 60 feet).</p>",
+                    "duration": "until the next time you make your daily preparations",
+                    "target": "1 object of 1 Bulk or less, either unattended or possessed by you or a willing ally"
+                },
+                "Shield": {
+                    "name": "Shield",
+                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Shield Block} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Force Barrage} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                },
+                "Stabilize": {
+                    "name": "Stabilize",
+                    "description": "<p>Vitality energy shuts death's door. The target loses the @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{Dying} condition, though it remains @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Unconscious} at 0 Hit Points.</p>"
+                },
+                "Religious Symbol of Sarenrae": {
+                    "name": "Religious Symbol of Sarenrae",
+                    "description": "<p>This piece of wood or silver is emblazoned with an image representing a deity. Some divine spellcasters, such as clerics, can use a religious symbol of their deity as a divine focus to use certain abilities and cast some spells. A religious symbol must be held in one hand to use it.</p>"
+                },
+                "Jzay2fvR98v5PPO6": {
+                    "name": "Healing Potion (Minor)",
+                    "description": "<p>A healing potion is a vial of a ruby-red liquid that imparts a tingling sensation as the drinker's wounds heal rapidly. When you drink a healing potion, you regain @Damage[1d8[healing]] Hit Points.</p>"
+                },
+                "YAnXz8MwyCgSWHyO": {
+                    "name": "Healing Potion (Minor)",
+                    "description": "<p>A healing potion is a vial of a ruby-red liquid that imparts a tingling sensation as the drinker's wounds heal rapidly. When you drink a healing potion, you regain @Damage[1d8[healing]] Hit Points.</p>"
+                },
+                "bPtrtNhzQeHOVqdR": {
+                    "name": "Healing Potion (Minor)",
+                    "description": "<p>A healing potion is a vial of a ruby-red liquid that imparts a tingling sensation as the drinker's wounds heal rapidly. When you drink a healing potion, you regain @Damage[1d8[healing]] Hit Points.</p>"
+                },
+                "Zvktbcswdkomd1zh": {
+                    "name": "Staff",
+                    "description": "<p>(two-hand d8)</p>"
+                },
+                "Healing Hands": {
+                    "name": "Healing Hands",
+                    "description": "<p>When Lisavet casts @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Heal}, she rolls d10s instead of d8s.</p>"
+                },
+                "Turn Undead": {
+                    "name": "Turn Undead",
+                    "description": "<p>When Lisavet uses heal to damage undead, each level 2 or lower undead that critically fails its save gains the fleeing condition for 1 round.</p>"
+                },
+                "Lore": {
+                    "name": "Lore"
+                }
+            }
+        },
+        "Morlibint": {
+            "name": "Morlibint",
+            "blurb": "Male human wizard",
+            "items": {
+                "Arcane Prepared Spells": {
+                    "name": "Arcane Prepared Spells"
+                },
+                "Focus Spells": {
+                    "name": "Focus Spells"
+                },
+                "Comprehend Language": {
+                    "name": "Comprehend Language"
+                },
+                "Dispel Magic": {
+                    "name": "Dispel Magic",
+                    "description": "<p>You unravel the magic behind a spell or effect. Attempt a counteract check against the target. If you succeed against a spell effect, you counteract it. If you succeed against a magic item, the item becomes a mundane item of its type for 10 minutes. This doesn't change the item's non-magical properties. If the target is an artifact or similar item, you automatically fail.</p>"
+                },
+                "Illusory Creature": {
+                    "name": "Illusory Creature",
+                    "description": "<p>You create an illusory image of a Large or smaller creature. It generates the appropriate sounds, smells, and feels believable to the touch. If you and the image are ever farther than 500 feet apart, the spell ends.</p>\n<p>The image can't speak, but you can use your actions to speak through the creature, with the spell disguising your voice as appropriate. You might need to attempt a Deception or Performance check to mimic the creature, as determined by the GM. This is especially likely if you're trying to imitate a specific person and engage with someone that person knows.</p>\n<p>In combat, the illusion can use 2 actions per turn, which it uses when you Sustain the Spell. It uses your spell attack roll for attack rolls and your spell DC for its AC. Its saving throw modifiers are equal to your spell DC - 10. It is substantial enough that it can flank other creatures. If the image is hit by an attack or fails a save, the spell ends.</p>\n<p>The illusion can cause damage by making the target believe the illusion's attacks are real, but it cannot otherwise directly affect the physical world. If the illusory creature hits with a Strike, the target takes mental damage equal to 1d4 plus your spellcasting ability modifier. This is a mental effect. The illusion's Strikes are nonlethal. If the damage doesn't correspond to the image of the monster-for example, if an illusory Large dragon deals only 5 damage-the GM might allow the target to attempt a Perception check to disbelieve the spell as a free action. Any relevant resistances and weaknesses apply if the target thinks they do, as judged by the GM. For example, if the illusion wields a warhammer and attacks a creature resistant to bludgeoning damage, the creature would take less mental damage. However, illusory damage does not deactivate regeneration or trigger other effects that require a certain damage type. The GM should track illusory damage dealt by the illusion.</p>\n<p>Any creature that touches the image or uses the Seek action to examine it can attempt to disbelieve your illusion. When a creature disbelieves the illusion, it recovers from half the damage it had taken from it (if any) and doesn't take any further damage from it.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage of the image's Strikes increases by 1d4, and the maximum size of creature you can create increases by one (to a maximum of Gargantuan).</p>"
+                },
+                "Color Spray": {
+                    "name": "Color Spray",
+                    "description": "<p>Swirling colors affect viewers based on their Will saves.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Dazzled} for 1 round.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}, @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Blinded} for 1 round, and Dazzled for 1 minute.</p>\n<p><strong>Critical Failure</strong> The creature is Stunned for 1 round and Blinded for 1 minute.</p>"
+                },
+                "Dancing Lights": {
+                    "name": "Dancing Lights",
+                    "description": "<p>You create up to four floating lights, no two of which are more than 10 feet apart. Each sheds light like a torch. When you Sustain the Spell, you can move any number of lights up to 60 feet. Each light must remain within 120 feet of you and within 10 feet of all others, or it winks out.</p>"
+                },
+                "Daze": {
+                    "name": "Daze",
+                    "description": "<p>You cloud the target's mind and daze it with a mental jolt. The jolt deals mental damage equal to your spellcasting ability modifier; the target must attempt a basic Will save. If the target critically fails the save, it is also @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The damage increases by 1d6.</p>",
+                    "duration": "1 round"
+                },
+                "Detect Magic": {
+                    "name": "Detect Magic",
+                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                },
+                "Mage Hand": {
+                    "name": "Mage Hand",
+                    "description": "<p>You create a single magical hand, either invisible or ghostlike, that grasps the target object and moves it slowly up to 20 feet. Because you're levitating the object, you can move it in any direction. When you Sustain the Spell, you can move the object an additional 20 feet. If the object is in the air when the spell ends, the object falls.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You can target an unattended object with a Bulk of 1 or less.</p>\n<p><strong>Heightened (5th)</strong> The range increases to 60 feet, and you can target an unattended object with a Bulk of 1 or less.</p>\n<p><strong>Heightened (7th)</strong> The range increases to 60 feet, and you can target an unattended object with a Bulk of 2 or less.</p>"
+                },
+                "Magic Missile": {
+                    "name": "Magic Missile",
+                    "description": "<p>You send a dart of force streaking toward a creature that you can see. It automatically hits and deals 1d4+1 force damage. For each additional action you use when Casting the Spell, increase the number of missiles you shoot by one, to a maximum of three missiles for 3 actions. You choose the target for each missile individually. If you shoot more than one missile at the same target, combine the damage before applying bonuses or penalties to damage, resistances, weaknesses, and so forth.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> You shoot one additional missile with each action you spend.</p>"
+                },
+                "Telekinetic Projectile": {
+                    "name": "Telekinetic Projectile",
+                    "description": "<p>You hurl a loose, unattended object that is within range and that has 1 Bulk or less at the target. Make a spell attack roll against the target. If you hit, you deal bludgeoning, piercing, or slashing damage-as appropriate for the object you hurled-equal to 1d6 plus your spellcasting ability modifier. No specific traits or magic properties of the hurled item affect the attack or the damage.</p>\n<hr />\n<p><strong>Critical Success</strong> You deal double damage.</p>\n<p><strong>Success</strong> You deal full damage.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d6.</p>"
+                },
+                "Unseen Servant": {
+                    "name": "Unseen Servant",
+                    "description": "<p>You summon an unseen servant, which you can command as part of Sustaining the Spell. It serves you until its Hit Points are reduced to 0, at which point the spell ends, or until you stop Sustaining the Spell. The unseen servant gains the summoned trait.</p>\n<p><strong>Unseen Servant</strong> [Creature] [-1] [No Alignment] [Medium]</p>\n<hr />\n<p><strong>AC</strong> 13, <strong>Fort</strong> +0, <strong>Ref</strong> +4, <strong>Will</strong> +0 <strong>HP</strong> 4</p>\n<p><strong>Immunities</strong> disease, mental, non-magical attacks, paralysis, poison, precision, @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Unconscious}</p>\n<p><strong>Resistances</strong> all damage 5 (except force or ghost touch)</p>\n<p><strong>Speed</strong> fly 30 feet</p>\n<p><strong>Force Body</strong> An unseen servant's physical body is made of force. It can't use attack actions. It can move and use Interact actions to do things such as fetch objects, open unstuck or unlocked doors, hold chairs, and clean. It can't pass through solid objects.</p>"
+                },
+                "+1 Staff": {
+                    "name": "+1 Staff"
+                },
+                "Spellbook": {
+                    "name": "Spellbook",
+                    "description": "<p><strong>Cantrips</strong></p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.60sgbuMWN0268dB7]{Telekinetic Projectile}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.4gBIw4IDrSfFHik4]{Daze}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]{Detect Magic}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.WBmvzNDfpwka3qT4]{Light}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.pwzdSlJgYqN7bs2w]{Telekinetic Hand}</p>\n<hr />\n<p><strong>1st Level</strong></p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.UKsIOWmMx4hSpafl]{Dizzying Colors}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Force Barrage}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.xqmHD8JIjak15lRk]{Phantasmal Minion}</p>\n<hr />\n<p><strong>2nd Level</strong></p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.vTQvfYu2llKQedmY]{Translate}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Dispel Magic}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.f8SBoXiXQjlCKqly]{Illusory Creature}</p>"
+                },
+                "Healing Potion (Minor)": {
+                    "name": "Healing Potion (Minor)",
+                    "description": "<p>A healing potion is a vial of a ruby-red liquid that imparts a tingling sensation as the drinker's wounds heal rapidly. When you drink a healing potion, you regain @Damage[1d8[healing]] Hit Points.</p>"
+                },
+                "Scroll of Knock (Level 2)": {
+                    "name": "Scroll of Knock (Level 2)",
+                    "description": "<p>Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.</p>\n<p>To Cast a Spell from a scroll, the spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack roll and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).</p>\n<p>Any physical material components and costs are provided when a scroll is created, so you don't need to provide them when Casting a Spell from a scroll. You must replace any required material component for that spell with a somatic component. If the spell requires a focus, you must have that focus to Cast the Spell from a scroll.</p>"
+                },
+                "Scroll of Invisibility (Level 2)": {
+                    "name": "Scroll of Invisibility (Level 2)",
+                    "description": "<p>Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.</p>\n<p>To Cast a Spell from a scroll, the spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack roll and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).</p>\n<p>Any physical material components and costs are provided when a scroll is created, so you don't need to provide them when Casting a Spell from a scroll. You must replace any required material component for that spell with a somatic component. If the spell requires a focus, you must have that focus to Cast the Spell from a scroll.</p>"
+                },
+                "Scholarly Journal Compendium (Fictional Literature)": {
+                    "name": "Scholarly Journal Compendium (Fictional Literature)"
+                },
+                "Staff": {
+                    "name": "Staff"
+                },
+                "Call Bonded Item": {
+                    "name": "Call Bonded Item",
+                    "description": "<p>Morlibint teleports his scholarly journal into his hand from up to 1 mile away.</p>"
+                },
+                "Drain Bonded Item": {
+                    "name": "Drain Bonded Item",
+                    "description": "<p><strong>Frequency</strong> twice per day</p>\n<p><strong>Requirements</strong> Morlibint hasn't acted yet on his turn</p>\n<hr />\n<p><strong>Effect</strong> Morlibint draws some of the power in his scholarly journal. He gains the ability to cast one spell he prepared today and already cast, without spending a spell slot. He must still Cast the Spell and meet the spell's other requirements.</p>"
+                },
+                "Academia Lore": {
+                    "name": "Academia Lore"
+                }
+            }
+        },
+        "Nonsequitaur": {
+            "name": "Nonsequitaur",
+            "items": {
+                "Hoof": {
+                    "name": "Hoof"
+                },
+                "IZIVL3MCsYjKlihz": {
+                    "name": "Spear"
+                },
+                "LB1zJ5tXsdunl12V": {
+                    "name": "Spear"
+                },
+                "Centaur out of Nowhere": {
+                    "name": "Centaur out of Nowhere",
+                    "description": "<p><strong>Trigger</strong> The PCs round a corner, open a chest or door, unmask a villain, or draw back a particularly plush curtain</p>\n<p><strong>Requirements</strong> The PCs are not thinking about centaurs</p>\n<hr />\n<p><strong>Effect</strong> A nonsequitaur appears whenever it is least expected. A nonsequitaur comes into being and everyone rolls initiative.</p>"
+                },
+                "At Least That's Over": {
+                    "name": "At Least That's Over",
+                    "description": "<p><strong>Trigger</strong> The nonsequitaur is reduced to 0 Hit Points</p>\n<hr />\n<p><strong>Effect</strong> It isn't, not yet. The nonsequitaur uses MORE! CENTAURS! as a reaction, then dies.</p>"
+                },
+                "Forget about Me?": {
+                    "name": "Forget about Me?",
+                    "description": "<p><strong>Trigger</strong> The nonsequitaur leaves the field of view of all of the PCs</p>\n<hr />\n<p><strong>Effect</strong> The nonsequitaur feels ignored. It uses MORE! CENTAURS! as a reaction.</p>"
+                },
+                "You Should Have Paid Attention to the Centaur": {
+                    "name": "You Should Have Paid Attention to the Centaur",
+                    "description": "<p><strong>Trigger</strong> A creature ends its turn without attacking, casting spells at, using skills on, or otherwise acknowledging the nonsequitaur</p>\n<hr />\n<p><strong>Effect</strong> The nonsequitaur dominates all forms of interaction. It uses MORE! CENTAURS! as a reaction.</p>"
+                },
+                "MORE! CENTAURS!": {
+                    "name": "MORE! CENTAURS!",
+                    "description": "<p>The nonsequitaur decides that this could be improved by more centaurs. It causes another nonsequitaur to spontaneously come into being in an unoccupied space within 60 feet.</p>\n<p>Before you ask, YES this summoned nonsequitaur can use MORE! CENTAURS! as well, NO this is not a design oversight. I write the blog, them's the breaks.</p>"
+                },
+                "Trample": {
+                    "name": "Trample",
+                    "description": "<p>Medium or smaller, Hoof, @Check[reflex|dc:18|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>"
+                }
+            }
+        },
+        "Nosferotter": {
+            "name": "Nosferotter",
+            "hpDetails": "void healing",
+            "items": {
+                "Claw": {
+                    "name": "Claw"
+                },
+                "Jaw": {
+                    "name": "Jaw"
+                },
+                "Throw Rock and/or Skull": {
+                    "name": "Throw Rock and/or Skull"
+                },
+                "Aquatic Ambush": {
+                    "name": "Aquatic Ambush",
+                    "description": "<p>30 feet</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.AquaticAmbush]</p>"
+                },
+                "Dead Gaze": {
+                    "name": "Dead Gaze",
+                    "description": "<p>Look into its beady little eyes. You are now @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned} for 1 round unless you succeeded on a @Check[will|dc:20] save.</p>"
+                },
+                "Squeak of Doom": {
+                    "name": "Squeak of Doom",
+                    "description": "<p>The nosferotter lets out an ominous, but cute, squeak. All creatures within 30 feet must attempt a @Check[will|dc:20] save.</p>\n<p>They are then temporarily immune for 1 day.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature can do nothing but wonder whether the nosferotter is cute or terrifying for 1 round.</p>\n<p><strong>Failure</strong> The creature is so confused that it attacks its allies for 1 round.</p>\n<p><strong>Critical Failure</strong> As failure, but permanently. It's that bad.</p>"
+                }
+            }
+        },
+        "Ogre Hurler": {
+            "name": "Ogre Hurler",
+            "items": {
+                "Fist": {
+                    "name": "Fist"
+                },
+                "BnLBzgDLTbRcg9U8": {
+                    "name": "Spear"
+                },
+                "v0flMbrFL0bTFlZP": {
+                    "name": "Spear"
+                },
+                "Toss Kobold": {
+                    "name": "Toss Kobold",
+                    "description": "<p><strong>Requirements</strong> A kobold is within 10 feet of the ogre</p>\n<hr />\n<p><strong>Effect</strong> The ogre picks up the kobold and hurls it at another creature within 30 feet. This ranged Strike has a +14 attack modifier and deals 2d8+6 bludgeoning damage. The kobold takes half the damage dealt to the target and is @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}.</p>"
+                }
+            }
+        },
+        "Pr'rall": {
+            "name": "Pr'rall",
+            "items": {
+                "J8NSvH5EuQY6anjk": {
+                    "name": "+1 Striking Temple Sword",
+                    "description": "<p>This heavy blade is favored by guardians of religious sites. It has a distinctive, crescent-shaped blade that seems to be a mix of a sickle and sword. It often has holes drilled into the blade or the pommel so that bells or other holy trinkets can be affixed to the weapon as an aid for prayer or mediation.</p>"
+                },
+                "GpZCmTxauX9RpNQO": {
+                    "name": "+1 Temple Sword",
+                    "description": "<p>This heavy blade is favored by guardians of religious sites. It has a distinctive, crescent-shaped blade that seems to be a mix of a sickle and sword. It often has holes drilled into the blade or the pommel so that bells or other holy trinkets can be affixed to the weapon as an aid for prayer or mediation.</p>"
+                },
+                "Mbp6WtHfMwW7RZE5": {
+                    "name": "+1 Striking Temple Sword"
+                },
+                "mwQwM7asul48nORT": {
+                    "name": "+1 Temple Sword"
+                },
+                "Bola": {
+                    "name": "Bola",
+                    "description": "<p>(nonlethal, ranged trip, thrown 20-feet)</p>"
+                },
+                "Light Paws": {
+                    "name": "Light Paws",
+                    "description": "<p>Pr'rall can balance on his toes to step carefully over obstructions. He Strides and then Steps, or Steps and then Strides, ignoring difficult terrain during this movement.</p>"
+                },
+                "Swift Sneak": {
+                    "name": "Swift Sneak",
+                    "description": "<p>Pr'rall moves full speed while Sneaking.</p>"
+                },
+                "Double Slice": {
+                    "name": "Double Slice",
+                    "description": "<p><strong>Requirements</strong> You are wielding two melee weapons, each in a different hand.</p>\n<hr />\n<p><strong>Effect</strong> Pr'rall lashes out at a foe with both weapons. Make two Strikes, one with each of his two melee weapons, each using his current multiple attack penalty. Both Strikes must have the same target. If the second Strike is made with a weapon that doesn't have the agile trait, it takes a -2 penalty. If both attacks hit, combine their damage, and then add any other applicable effects from both weapons. Add any precision damage only once. Combine the damage from both Strikes and apply resistances and weaknesses only once. This counts as two attacks when calculating multiple attack penalty.</p>"
+                },
+                "Dual-Weapon Blitz": {
+                    "name": "Dual-Weapon Blitz",
+                    "description": "<p><strong>Requirements</strong> Pr'rall is wielding two one-handed melee weapons, each in a different hand</p>\n<hr />\n<p><strong>Effect</strong> Pr'rall attacks as he dashes among foes. He Strides up to his Speed. At any point during this movement, he can Strike once with each of the two required weapons. These Strikes can be against the same or different targets, as he sees fit.</p>"
+                },
+                "Flensing Slice": {
+                    "name": "Flensing Slice",
+                    "description": "<p><strong>Requirements</strong> Pr'rall's last action was a Double Slice, and both attacks hit the target</p>\n<hr />\n<p><strong>Effect</strong> When Pr'rall hits with both attacks with Double Slice, he flenses the target, making it bleed and creating a weak spot. The target takes @Damage[2d8[bleed]], becomes <strong>@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard}</strong>, and its resistances to any physical damage types are reduced by 5; these two effects last until the beginning of Pr'rall's next turn.</p>"
+                },
+                "Hunting Lore": {
+                    "name": "Hunting Lore"
+                }
+            }
+        },
+        "Psstpsstmitl": {
+            "name": "Psstpsstmitl",
+            "items": {
+                "Jaws": {
+                    "name": "Jaws"
+                },
+                "Claw": {
+                    "name": "Claw"
+                },
+                "Dander": {
+                    "name": "Dander",
+                    "description": "<p>30 feet. Any time a nonfeline creature within the aura attempts to use an action that has the concentrate trait, it must attempt a @Check[flat|dc:5] check. On a failure, the action is lost as the creature is too distracted by sneezing to act.</p>"
+                },
+                "Pounce": {
+                    "name": "Pounce",
+                    "description": "<p>The psstpsstmitl Strides and makes a Strike at the end of that movement. If the psstpsstmitl began this action @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Hidden}, it remains hidden until after this ability's Strike.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Sneak Attack",
+                    "description": "<p>The psstpsstmitl deals 2d6 extra precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} creatures</p>"
+                },
+                "Topple": {
+                    "name": "Topple",
+                    "description": "<p>The psstpsstmitl swipes one giant paw across the battlefield in a @Template[cone|distance:30]. All creatures in the cone must attempt a Reflex save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target is pushed 10 feet away from the psstpsstmitl and is knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}</p>\n<p><strong>Failure</strong> The target is pushed 20 feet away from the psstpsstmitl and is knocked prone.</p>\n<p><strong>Critical Failure</strong> As failure, and the target is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 2}</p>"
+                }
+            }
+        },
+        "Rt5rrmn": {
+            "name": "Rt5rrmn",
+            "publicNotes": "<p>The rt5rrmn is a catlike creature that loves to purr at those they encounter, convincing others to pamper them instead of fight. It would rather be friends than enemies, but if spooked it will viciously attack whoever is in its sights. If they aren't able to make friends, the rt5rrmn will quickly grow defensive, and leap to attack.</p>",
+            "privateNotes": "<p><em>Note - Paizo did not provide an attack modifier for any of the attacks. We used the moderate Strike Attack Bonus for the creature level (GM Core pg. 120).</em></p>",
+            "languagesDetails": "(can't speak any language)",
+            "items": {
+                "b9000": {
+                    "name": "b9000"
+                },
+                "g7ujik": {
+                    "name": "g7ujik"
+                },
+                "But I'm Adorable": {
+                    "name": "But I'm Adorable",
+                    "description": "<p><strong>Trigger</strong> An enemy targets the rt5rrmn with a melee attack</p><hr /><p><strong>Effect</strong> The rt5rrmn erkijs, the vibrating sound convincing the enemy to stop hurting it. The target must attempt a @Check[will|dc:26] save.</p><hr /><p><strong>Critical Success</strong> The target is unaffected, ignoring the seduction of the erkij.</p>\n<p><strong>Success</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Fascinated} by the rt5rrmn's erkij until the end of the rt5rrmn's next turn.</p>\n<p><strong>Failure</strong> As success, and the target is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} as it focuses on the rt5rrmn's erkij.</p>\n<p><strong>Critical Failure</strong> As failure, but the target is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 2}.</p>"
+                },
+                "Extra Reverberation": {
+                    "name": "Extra Reverberation",
+                    "description": "<p>If the rt5rrmn is targeted with an ability that restores Hit Points, it gains an additional use of But I'm Adorable that lasts until the end of its next turn.</p>"
+                },
+                "Rt5rrmn Yyumn": {
+                    "name": "Rt5rrmn Yyumn",
+                    "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:24]</p>\n<p><strong>Maximum Duration</strong> 1 week</p>\n<p><strong>Stage 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (1 hour)</p>\n<p><strong>Stage 2</strong> sickened 1 and the creature can't reduce its sickened value below 1 (1 day)</p>\n<p><strong>Stage 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} and the creature can't reduce its sickened value below 1 (1 day)</p>"
+                },
+                "Yidsfh": {
+                    "name": "Yidsfh",
+                    "description": "<p>The rt5rrmn Strides and then makes two g7ujik Strikes at a single target. Both count toward its multiple attack penalty, but the penalty increases only after both attacks are made. The rt5rrmn must be able to move at least half its Speed to yidsfh.</p>"
+                }
+            }
+        },
+        "Squirrelwind": {
+            "name": "Squirrelwind",
+            "speedsDetails": "swiftness",
+            "items": {
+                "Gust": {
+                    "name": "Gust"
+                },
+                "Squirrel": {
+                    "name": "Squirrel"
+                },
+                "Chittering": {
+                    "name": "Chittering",
+                    "description": "<p>60 feet. The chitters of wind-buffeted squirrels disrupts the senses, making air and ground within the emanation difficult terrain for all creatures that hear the sound.</p>"
+                },
+                "Squirrel Surge": {
+                    "name": "Squirrel Surge",
+                    "description": "<p>Each enemy within the squirrelwind's chittering aura takes @Damage[1d8[slashing]] damage.</p>"
+                },
+                "Swiftness": {
+                    "name": "Swiftness",
+                    "description": "<p>The squirrelwind's movement doesn't trigger reactions.</p>"
+                },
+                "Push 10 feet": {
+                    "name": "Push 10 feet"
+                }
+            }
+        },
+        "Urok": {
+            "name": "Urok",
+            "blurb": "Male aphorite kobold infiltrator",
+            "items": {
+                "+1 Striking Returning Dagger": {
+                    "name": "+1 Striking Returning Dagger"
+                },
+                "xQ7zCt6xdKapkAWh": {
+                    "name": "Dagger"
+                },
+                "xlHrE616WwNf6Ddf": {
+                    "name": "Dagger"
+                },
+                "Draconic Exemplar (Green Dragon)": {
+                    "name": "Draconic Exemplar (Green Dragon)",
+                    "description": "<p>Urok draws minor powers from his green draconic exemplar. This determines his scale color and appearance, and dragons sometimes look more favorably upon those kobolds who resemble them, at the GM's discretion. His exemplar also determines details of other abilities:</p>\n<p><strong>Breath weapon</strong> cone <strong>Damage type</strong> poison <strong>Saving throw</strong> Fortitude</p>"
+                },
+                "Crystalline Dust": {
+                    "name": "Crystalline Dust",
+                    "description": "<p><strong>Frequency</strong> once per day</p>\n<hr />\n<p><strong>Effect</strong> Urok disperses the crystalline motes coating his body as a haze. He becomes @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Concealed}, though he can't use this concealment to Hide or Sneak. The motes stay within an inch of his skin, move with you, and last for 4 rounds.</p>"
+                },
+                "Preemptive Reconfiguration": {
+                    "name": "Preemptive Reconfiguration",
+                    "description": "<p><strong>Frequency</strong> once per day</p>\n<p><strong>Trigger</strong> Urok would take bludgeoning piercing, or slashing damage</p>\n<hr />\n<p><strong>Effect</strong> Urok's body anticipates the blow and the impact area briefly reorganizes into a strengthened tissue lattice that blunts the attack. He gains resistance 9 against the triggering damage type, which applies against the triggering damage Urok can expend his daily use of Crystalline Dust when using this reaction. If he does, his daily use of isn't expended and he can use it a second time.</p>"
+                },
+                "Kobold Breath": {
+                    "name": "Kobold Breath",
+                    "description": "<p>Urok breathes a poisonous mist that deals @Damage[5d4[poison]|options:area-damage] damage in a @Template[cone|distance:15] (@Check[fortitude|dc:25|basic|options:area-effect] save).</p>\n<p>He can't use Kobold Breath again for [[/gmr 1d4 #Recharge Kobold Breath]]{1d4 rounds}.</p>"
+                },
+                "Mastermind": {
+                    "name": "Mastermind",
+                    "description": "<p>If Urok successfully identifies a creature using Recall Knowledge, that creature is off-guard against his attacks until the start of his next turn; if he critically succeeds, it's off-guard against his attacks for 1 minute.</p>"
+                },
+                "Skirmish Strike": {
+                    "name": "Skirmish Strike",
+                    "description": "<p><strong>Frequency</strong> once per round</p>\n<hr />\n<p><strong>Effect</strong> Urok either Steps and then Strike, or Strikes and then Steps.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Sneak Attack",
+                    "description": "<p>Urok deals an extra 2d6 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} creatures.</p>"
+                },
+                "LPHqRt80Stp0mHDP": {
+                    "name": "Lore"
+                },
+                "XucAzPdyjIt2KtKJ": {
+                    "name": "Lore"
+                }
+            }
+        },
+        "Wendlyn": {
+            "name": "Wendlyn",
+            "items": {
+                "7tbBugk6A0Qo30qZ": {
+                    "name": "Alchemist's Fire (Lesser)",
+                    "description": "<p><strong>Activate</strong> <span class=\"action-glyph\">A</span> Strike</p>\n<p>Alchemist's fire is a combination of volatile liquids that ignite when exposed to air. Alchemist's fire deals 1d8 fire damage, 1 persistent fire damage, and 1 fire splash damage.</p>"
+                },
+                "7cNLpFxybJh0J4uA": {
+                    "name": "Alchemist's Fire (Lesser)",
+                    "description": "<p><strong>Activate</strong> <span class=\"action-glyph\">A</span> Strike</p>\n<p>Alchemist's fire is a combination of volatile liquids that ignite when exposed to air. Alchemist's fire deals 1d8 fire damage, 1 persistent fire damage, and 1 fire splash damage.</p>"
+                },
+                "Thieves' Tools": {
+                    "name": "Thieves' Tools",
+                    "description": "<p>You need thieves' tools to Pick Locks or Disable Devices (of some types) using the Thievery skill.</p>\n<p>If your thieves' tools are broken, you can repair them by replacing the lock picks with @UUID[Compendium.pf2e.equipment-srd.Item.Sw7MBLASN3xK4Y44]{Replacement Picks} appropriate to your tools; this doesn't require using the Repair action.</p>"
+                },
+                "upOhTApNZPrIzdNj": {
+                    "name": "Shortsword"
+                },
+                "srFFOfv4iZ6vgNpB": {
+                    "name": "Shortbow"
+                },
+                "Lesser Alchemist's Fire": {
+                    "name": "Lesser Alchemist's Fire"
+                },
+                "Mobility": {
+                    "name": "Mobility",
+                    "description": "<p>Wendlyn doesn't trigger reactions from movement when she Strides half her Speed or less.</p>"
+                },
+                "Nimble Dodge": {
+                    "name": "Nimble Dodge",
+                    "description": "<p><strong>Trigger</strong> Wendlyn is targeted with an attack by an attacker she can see</p>\n<hr />\n<p><strong>Effect</strong> Wendlyn gains a +2 circumstance bonus to AC against the triggering attack.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Sneak Attack",
+                    "description": "<p>Wendlyn deals an extra 1d6 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} creatures.</p>"
+                },
+                "Surprise Attack": {
+                    "name": "Surprise Attack",
+                    "description": "<p>On the first round of combat, if Wendlyn rolls Deception or Stealth for initiative, creatures that haven't acted yet are @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} to her.</p>"
+                },
+                "Otari Lore": {
+                    "name": "Otari Lore"
+                }
+            }
+        },
+        "Weredigo": {
+            "name": "Weredigo",
+            "sensesDetails": "hungersight",
+            "languagesDetails": "telepathy 1 mile",
+            "items": {
+                "Jaws": {
+                    "name": "Jaws"
+                },
+                "Fork": {
+                    "name": "Fork"
+                },
+                "Knife": {
+                    "name": "Knife"
+                },
+                "Telepathy (1 mile)": {
+                    "name": "Telepathy (1 mile)"
+                },
+                "Coven": {
+                    "name": "Coven",
+                    "description": "<p>A weredigo adds @UUID[Compendium.pf2e.spells-srd.Item.Mt6ZzkVX8Q4xigFq]{Create Food}, @UUID[Compendium.pf2e.spells-srd.Item.rdTEF1hfAWbN58NE]{Enhance Victuals}, and @UUID[Compendium.pf2e.spells-srd.Item.JhRuR7Jj3ViShpq7]{Ghoulish Cravings} to its coven's spells.</p>\n<p>In addition, a weredigo, wendigo, and hoodigo coven can perform a unique ritual to enter the dreams of a creature responsible for hosting an upcoming party and curse them incurable planning indecision.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Coven]</p>"
+                },
+                "Hungersight": {
+                    "name": "Hungersight",
+                    "description": "<p>A weredigo can precisely sense peckish creatures.</p>"
+                },
+                "Reduce Options": {
+                    "name": "Reduce Options",
+                    "description": "<p><strong>Requirements</strong> The weredigo is adjacent to two creatures that can't decide where to get brunch.</p>\n<hr />\n<p><strong>Effect</strong> The weredigo makes two fork Strikes and two knife Strikes against one of the adjacent creatures. These attacks don't count toward the weredigo's multiple attack penalty.</p>"
+                },
+                "Weredigo Torment": {
+                    "name": "Weredigo Torment",
+                    "description": "<p>A creature affected by weredigo torment can't recover beyond stage 1 until it has been restored to full HP.</p>\n<p><strong>Saving Throw</strong> @Check[will|dc:35]</p>\n<p><strong>Stage 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 4} (1 day)</p>\n<p><strong>Stage 2</strong> As stage 1 (1 day)</p>\n<p><strong>Stage 3</strong> The creature becomes permanently afflicted with analysis paralysis, unable to make even the simplest of dining decisions, absentmindedly sipping their water whenever asked for their order.</p>"
+                },
+                "Restaurant Lore": {
+                    "name": "Restaurant Lore"
+                }
+            }
+        },
+        "Whispering Way Medusa": {
+            "name": "Whispering Way Medusa",
+            "publicNotes": "<p>Monstrous humanoids that resemble humans with snakes instead of hair, medusas are best known for their petrifying gazes that-if lingered upon-can permanently transform mortals to stone. Medusas are shrewd and manipulative adversaries who collect and covet secrets, and who use threats and guile to exploit the fears of weaker creatures. A medusa may seek out powerful magic items, use divination magic to discover secret knowledge and unlock forbidden power, or infiltrate a society to beguile influential politicians. Their ability to worm their way into powerful organizations makes them natural leaders of criminal outfits and thieves' guilds, and their interest in magical phenomena leads some to pursue careers as oracles who offer to help adventurers find what they seek-for a price. Of course, if wit and deception proves insufficient, a medusa can always simply turn rivals into ornate stone decorations with little more than a glare.</p>\n<p>Exceptionally agile and surprisingly hardy, a medusa rarely backs down from a conflict even when cornered. Many adventurers who thought themselves readied to resist the effects of a medusa's gaze have nevertheless fallen to a medusa, as these creatures are also often deadly archers able to riddle their foes with venom-coated arrows from a distance. Still, a medusa may barter for their life if no alternatives remain, and the secrets carried by these powerful villains often make it more than worth sparing the monster's life.</p>",
+            "acDetails": "all-around vision",
+            "items": {
+                "+1 Composite Shortbow": {
+                    "name": "+1 Composite Shortbow"
+                },
+                "z9bTah65DoASEDhP": {
+                    "name": "Shortsword"
+                },
+                "Snake Fangs": {
+                    "name": "Snake Fangs"
+                },
+                "Composite Shortbow": {
+                    "name": "Composite Shortbow"
+                },
+                "Biting Snakes": {
+                    "name": "Biting Snakes",
+                    "description": "<p><strong>Trigger</strong> A creature ends its turn adjacent to the medusa.</p>\n<hr />\n<p><strong>Effect</strong> The medusa makes a snake fangs Strike against the creature.</p>"
+                },
+                "Petrifying Gaze": {
+                    "name": "Petrifying Gaze",
+                    "description": "<p>30 feet. When a creature ends its turn in the aura, it must attempt a @Check[fortitude|dc:27|options:area-effect,inflicts:slowed] save. If the creature fails, it becomes @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 minute. The medusa can deactivate or activate this aura by using a single action, which has the concentrate trait.</p>"
+                },
+                "Focus Gaze": {
+                    "name": "Focus Gaze",
+                    "description": "<p>The medusa fixes their glare at a creature they can see within 30 feet. The target must immediately attempt a @Check[fortitude|dc:27|options:inflicts:slowed,inflicts:petrified] save against the medusa's petrifying gaze. If the creature was already @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed} by petrifying gaze before attempting its save, a failed save causes it to be @UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{Petrified} permanently. After attempting its save, the creature is then temporarily immune until the start of the medusa's next turn.</p>"
+                },
+                "Serpent Venom": {
+                    "name": "Serpent Venom",
+                    "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:27]</p>\n<p><strong>Maximum Duration</strong> 6 rounds</p>\n<p><strong>Stage 1</strong> @Damage[1d6[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} (1 round)</p>\n<p><strong>Stage 2</strong> @Damage[2d6[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} (1 round)</p>"
+                },
+                "Undead Lore": {
+                    "name": "Undead Lore"
+                }
+            }
+        },
+        "Wordsmith": {
+            "name": "Wordsmith",
+            "publicNotes": "<p>With every strike of a wordsmith's hammer, a new onomatopoeia is formed. They swiftly grab the word as it flies off the anvil before nailing it to the pages of our favorite comics. POW! WHAM! SPLAT! The hammer crafts each and every sound. The humble wordsmith is often overlooked by their artisan peers, whose pictures are the primary focus of readers. However, many don't realize that while pictures can be sent to the printing press, sounds are not captured so easily on the page and must be hammered into place by a skilled wordsmith.</p>\n<p>While most wordsmiths are content to forge their words out of sight of the public, they are fierce defenders of their work and are quick to fight anyone who belittles it. They know the pen is mightier than the sword, but the hammer is mightiest of all, and they use it mercilessly to SMASH! through their foes.</p>\n<p>Though many wordsmiths are dwarves, they come from all kinds of backgrounds, each bringing their own unique sounds and noises from their culture. Tengu wordsmiths particularly favor onomatopoeias similar to bird calls like caw for crows or okalee for red-winged blackbirds. Meanwhile, leshy wordsmiths favor sounds inaudible to most non-plant creatures, such as the tr-tr-tr that reflects the sound of a plant growing.</p>",
+            "sensesDetails": "hearing (precise) 60 feet",
+            "languagesDetails": "truespeech",
+            "items": {
+                "Occult Innate Spells": {
+                    "name": "Occult Innate Spells"
+                },
+                "Truespeech (Constant)": {
+                    "name": "Truespeech (Constant)"
+                },
+                "Ventriloquism (At Will)": {
+                    "name": "Ventriloquism (At Will)"
+                },
+                "Anvil and Hammer": {
+                    "name": "Anvil and Hammer"
+                },
+                "Hammer": {
+                    "name": "Hammer"
+                },
+                "TWANG!": {
+                    "name": "TWANG!"
+                },
+                "Word Warp": {
+                    "name": "Word Warp",
+                    "description": "<p><strong>Trigger</strong> The wordsmith is the target of a linguistic effect</p>\n<hr />\n<p><strong>Effect</strong> The wordsmith twists the words and attempts to counter their foe's utterances with their hammer (counteract [[/gmr 1d20+16 #Counteract]]{+16}, 3rd rank).</p>"
+                },
+                "Forge Onomatopoeia": {
+                    "name": "Forge Onomatopoeia",
+                    "description": "<p>The wordsmith slams their hammer against a creature, creating a visual onomatopoeia like CRACK! or SMASH! that flies off at the site of impact. The target of the strike must attempt a @Check[will|dc:24] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} for 1 round.</p>\n<p><strong>Failure</strong> The creature is stupefied 1 for 1 minute.</p>\n<p><strong>Critical Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2} and gains weakness 1 to sonic damage for 1 minute.</p>"
+                },
+                "Mightier than the Sword": {
+                    "name": "Mightier than the Sword",
+                    "description": "<p>Any hammer gains the forceful trait, can't be disarmed, and becomes a +1 striking hammer while the Wordsmith wields it.</p>"
+                },
+                "Scribing Lore": {
+                    "name": "Scribing Lore"
+                }
+            }
+        },
+        "Zhang Yong": {
+            "name": "Zhang Yong",
+            "items": {
+                "+2 Axiomatic Striking Handwraps of Mighty Blows": {
+                    "name": "+2 Axiomatic Striking Handwraps of Mighty Blows",
+                    "rules": {
+                        "0": {
+                            "label": "Axiomatic rune"
+                        },
+                        "1": {
+                            "text": "Instead of rolling, count each weapon damage die as average damage rounded up (3 for d4, 4 for d6, 5 for d8, 6 for d10, 7 for d12).",
+                            "title": "Axiomatic Rune"
+                        }
+                    }
+                },
+                "Ghost Charge (Greater)": {
+                    "name": "Ghost Charge (Greater)",
+                    "description": "<p><strong>Usage</strong> held in 1 hand</p>\n<p><strong>Activate</strong> <span class=\"action-glyph\">A</span> Strike</p>\n<hr />\n<p>These spring-loaded metal canisters contain a mixture of chemicals and salts that drain and disintegrate nearby undead creatures.</p>\n<p>A ghost charge gives a +2 item bonus to attack rolls, deals 3d8 vitality damage and 3 vitality splash damage, though as usual for vitality damage, this damage harms only undead and creatures with void healing. A primary target that takes damage from a ghost charge becomes @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} until the start of your next turn.</p>\n<p>Ghost charges are designed to explode even on contact with a spiritual substance, making them ideal for damaging incorporeal undead.</p>"
+                },
+                "Soul Strike": {
+                    "name": "Soul Strike"
+                },
+                "Greater Ghost Charge": {
+                    "name": "Greater Ghost Charge"
+                },
+                "Grit Teeth": {
+                    "name": "Grit Teeth",
+                    "description": "<p>Zhang Yong fails or critically fails a saving throw against an enchantment or fear effect Effect Zhang Yong succeeds on the saving throw instead and takes @Damage[2d6[mental]] damage. If he critically failed on the triggering saving throw, he also takes @Damage[2d6[persistent,mental]] and cannot use this ability again while taking persistent mental damage.</p>"
+                },
+                "Disrupting Strikes": {
+                    "name": "Disrupting Strikes",
+                    "description": "<p>Zhang Yong calls forth vitality energy from within to help him destroy undead. His weapons and unarmed Strikes gain the effects of a greater disrupting property rune until the start of his next turn.</p>\n<hr />\n<p>A Greater Disrupting weapon pulses with vitality energy, dealing an extra 2d6 vitality damage to undead On a critical hit, instead of being enfeebled 1, the undead creature must attempt a @Check[fortitude|dc:31 |name:Greater Disrupting] save with the following effects. This is an incapacitation effect.</p>\n<hr />\n<p><strong>Critical Success</strong> It's @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} until the end of your next turn.</p>\n<p><strong>Success</strong> It's @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} until the end of your next turn.</p>\n<p><strong>Failure</strong> It's @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 3} until the end of your next turn.</p>\n<p><strong>Critical Failure</strong> It's destroyed.</p>"
+                },
+                "Reach Beyond": {
+                    "name": "Reach Beyond",
+                    "description": "<p>Zhang Yong has learned to move his spiritual energy past himself to attack spirits where others can't. He can make melee Strikes against incorporeal creatures that are inside solid objects as long as the object is within his reach. An incorporeal creature inside of a solid object is hidden, requiring him to succeed at a @Check[flat|dc:11|name:Attacking Incorporeal Creature in an Object] check when he targets it. He can spend an action, which has the concentrate trait, to focus on a creature inside of a solid object. If he does, the next melee Strike he makes this turn requires him to succeed at only a @Check[flat|dc:6|name:Focused Attack on Incorporeal Creature] check to affect the creature.</p>"
+                },
+                "Soul Dance Stance": {
+                    "name": "Soul Dance Stance",
+                    "description": "<p>Zhang Yong begins a stance that aligns him with the River of Souls and he can make soul strike attacks that seem almost incorporeal. These deal 1d8 bludgeoning damage; are in the brawling group; and have the agile, finesse, nonlethal, and unarmed traits. Soul Strikes treat cover against living and incorporeal undead targets as degree less severe (greater cover becomes standard cover, standard cover becomes lesser cover, and lesser cover is ignored).</p>"
+                },
+                "Haunt Lore": {
+                    "name": "Haunt Lore"
+                }
+            }
+        }
+    }
+}

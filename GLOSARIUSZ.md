@@ -1,0 +1,101 @@
+# Glosariusz Pathfinder 2e
+
+[Indeks EN → PL](glossary.json) obejmuje nazwy z interfejsu i kompendiów. Wybierz dział, a następnie wyszukaj angielski termin. Na przykład w dziale „Akcje” znajdziesz „Stride” pod nazwą „Bieg”, a w dziale „Stany” hasło „Off-Guard” pod nazwą „Odsłonięty”. Nazwy własne mogą mieć tę samą pisownię w obu językach.
+
+Poniższe zalecenia opisują słownictwo do nowych przekładów. Starsze opisy mogą stosować inne warianty. Przy kolejnych aktualizacjach sprawdzaj kontekst mechaniczny i formę gramatyczną.
+
+W indeksie znajdziesz również nazwy efektów, bóstw, zdolności z bestiariusza, akcji z przygód, bonusów Stowarzyszenia Odkrywców i pojazdów. Gdy nazwa występuje w kilku działach, kieruj się kompendium wskazanym przez odsyłacz. Na przykład *Invisibility* w zaklęciach to „Niewidzialność”, a w ekwipunku „Runa Niewidzialności”.
+
+## Postać i karta
+
+| EN | PL | Użycie |
+|---|---|---|
+| Ancestry | Pochodzenie | Np. człowiek, elf. |
+| Heritage | Dziedzictwo | Wariant pochodzenia lub dziedzictwo wszechstronne. |
+| Background | Przeszłość | Zajęcie, doświadczenia i wychowanie postaci. |
+| Class / Class Feature | Klasa / Zdolność Klasowa | Np. Magus i Tajemna Kaskada. |
+| Feat / Skill Feat | Atut / Atut Umiejętności | Atut można wybrać lub otrzymać z innego źródła. |
+| Attribute / Attribute Boost | Atrybut / Zwiększenie Atrybutu | W Remaster sprawdzaj zmianę modyfikatora. |
+| Strength / Dexterity / Constitution | Siła / Zręczność / Kondycja | Atrybuty fizyczne. |
+| Intelligence / Wisdom / Charisma | Inteligencja / Mądrość / Charyzma | Atrybuty umysłowe. |
+| Trait | Cecha | Np. koncentracja, ogień. |
+| Skill / Lore | Umiejętność / Wiedza | W specjalizacji odmieniaj nazwę, np. „Wiedza o Górach”. |
+| Hit Points / Temporary HP | Punkty Wytrzymałości / tymczasowe PW | Wartość i koszt zapisuj np. „5 PW”. |
+| Hero Points / Focus Points | Punkty Bohaterstwa / Punkty Skupienia | Oddzielne zasoby. |
+| Stamina Points | Punkty Staminy | Skrót PS. |
+| Armor Class / Class DC | Klasa Pancerza / Klasowe ST | Skróty KP i ST. |
+| Bulk / Speed | Masa / Szybkość | Np. „Szybkość pływania 15 stóp”. |
+| Familiar / Animal Companion | Chowaniec / Zwierzęcy Towarzysz | Oddzielne rodzaje towarzyszy. |
+| Game Master / Non-Player Character | Mistrz Gry / Bohater Niezależny | Skróty MG i BN. |
+
+## Testy i efekty
+
+| EN | PL |
+|---|---|
+| Check / Flat Check | Test / Płaski Test |
+| Difficulty Class (DC) | Stopień Trudności (ST) |
+| Saving Throw | Rzut obronny |
+| Fortitude / Reflex / Will | Wytrwałość / Refleks / Wola |
+| Basic Reflex save | Podstawowy rzut obronny na Refleks |
+| Will DC / Fortitude DC | ST Woli / ST Wytrwałości |
+| Perception / Stealth | Percepcja / Ukrycie |
+| Proficiency | Biegłość |
+| Untrained / Trained / Expert / Master / Legendary | Bez treningu / Trening / Ekspert / Mistrz / Legenda |
+| Critical Success / Success / Failure / Critical Failure | Krytyczny Sukces / Sukces / Porażka / Krytyczna Porażka |
+| Bonus / Penalty | Premia / Kara |
+| Circumstance / Status / Item bonus | Premia okolicznościowa / statusowa / z przedmiotu |
+| Resistance / Weakness / Immunity | Odporność / Podatność / Niewrażliwość |
+| Persistent Damage | Trwałe Obrażenia |
+| Damage Roll / Damage Die | Rzut na obrażenia / kość obrażeń |
+| Bludgeoning / Piercing / Slashing | Obuchowe / kłute / cięte |
+| Force / Spirit / Void / Vitality | Od mocy / duchowe / od pustki / od witalności |
+| Temporary Immunity | Tymczasowa niewrażliwość |
+| Off-Guard (dawniej Flat-Footed) | Odsłonięty |
+| Hidden / Undetected / Unnoticed | Ukryty / Niewykryty / Niezauważony |
+| Concealed / Invisible | Przysłonięty / Niewidzialny |
+| Frightened / Fleeing | Przestraszony / Ucieczka |
+| Dying / Wounded / Doomed / Drained | Umierający / Ranny / Potępiony / Wysączony |
+| Prone / Grabbed / Restrained | Przewrócony / Pochwycony / Obezwładniony |
+
+## Akcje i magia
+
+| EN | PL |
+|---|---|
+| Action / Free Action / Reaction | Akcja / Darmowa Akcja / Reakcja |
+| Encounter / Exploration / Downtime | Starcie Bojowe / Eksploracja / Przestój |
+| Stride / Step / Leap | Bieg / Krok / Skok |
+| Strike / Attack Roll | Atak / Rzut na Atak |
+| Reactive Strike | Reaktywne Uderzenie |
+| Raise a Shield / Take Cover | Podniesienie Tarczy / Znalezienie Osłony |
+| Hide / Sneak / Seek | Ukrywanie / Skradanie się / Szukanie |
+| Aid / Recall Knowledge / Treat Wounds | Wsparcie / Przywołanie Wiedzy / Leczenie Ran |
+| Spell / Cantrip / Focus Spell | Zaklęcie / Sztuczka / Zaklęcie Skupienia |
+| Cast a Spell / Sustain / Refocus | Rzuć Zaklęcie / Podtrzymanie / Ponowne Skupienie |
+| Spell Rank / Spell DC | Ranga Zaklęcia / ST zaklęć |
+| Heightened / Counteract | Wzmocnienie / Przeciwdziałanie |
+| Emanation / Burst / Cone | Emanacja / wybuch / stożek |
+| Spell Effect / Effect | Efekt Zaklęcia / Efekt |
+| Arcane / Divine / Occult / Primal | Tajemny / Boski / Okultystyczny / Pierwotny |
+| Rune / Invocation | Runa / Przywołanie |
+| Necromancer / Runesmith | Nekromanta / Kowal Run |
+
+## Ekwipunek i aktywacja
+
+| EN | PL |
+|---|---|
+| Activate / Trigger / Frequency | Aktywacja / Wyzwalacz / Częstotliwość |
+| Requirements / Craft Requirements | Wymagania / Wymagania przy wytwarzaniu |
+| Hardness / Broken Threshold | Twardość / Próg Uszkodzenia (PU) |
+| Striking / Resilient | Runa Uderzeń / Runa Ochrony |
+| Interact / Concentrate / Manipulate | Interakcja / koncentracja / manipulacja |
+| Range Increment | Przyrost zasięgu |
+| Stage / Maximum Duration | Etap / Maksymalny czas trwania |
+
+## Zasady redakcyjne
+
+- W nazwie wpisu stosuj formę z indeksu. W zdaniu odmieniaj ją naturalnie, np. „próba Przywołania Wiedzy”. Przy zmianie nazwy sprawdź też podpisy łączy i pola efektów.
+- Przy niejednoznacznych nazwach sprawdź kompendium w odsyłaczu. Przykładowo „Invisibility” w zaklęciach to „Niewidzialność”, a w ekwipunku „Runa Niewidzialności”.
+- Zachowaj wartość stanu, np. „Przestraszony 2”. Rozróżniaj poziom postaci i rangę zaklęcia. „Sukces poprawia się o jeden stopień” oznacza zmianę wyniku, a nie dodanie premii do rzutu.
+- W zwykłym tekście stosuj polskie jednostki i zapis „1k6”. W kodzie rzutu zachowaj angielskie litery, parametry i wartości. Odległość w stopach pozostaje punktem odniesienia dla siatki. Karty zaklęć pokazują również przelicznik gry 5 stóp ≈ 1,5 m.
+- W `@UUID[…]{Podpis}` tłumacz podpis, zachowując identyfikator. Zachowuj też parametry takie jak `{actor}`, `@Check[…]`, `@Damage[…]`, `@Localize[…]`, `@Embed[…]` i `[[/act …]]`.
+- Nie zmieniaj kluczy Babele, identyfikatorów, formuł, predykatów ani nazw plików. Po edycji uruchom `python3 tools/localize.py check` i `python3 tools/report.py`. Indeks odtwarza się z katalogów EN i PL.

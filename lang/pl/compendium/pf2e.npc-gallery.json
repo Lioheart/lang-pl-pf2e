@@ -1,0 +1,352 @@
+{
+    "label": "Galeria Bohaterów Niezależnych",
+    "mapping": {
+        "name": "name",
+        "publicNotes": "system.details.publicNotes",
+        "hpDetails": "system.attributes.hp.details",
+        "items": {
+            "path": "items",
+            "converter": "document",
+            "documentType": "Item",
+            "cardinality": "many",
+            "mapping": {
+                "name": "name",
+                "description": "system.description.value",
+                "duration": "system.duration.value",
+                "target": "system.target.value",
+                "heightening": {
+                    "path": "system.heightening.levels",
+                    "converter": "structured",
+                    "cardinality": "many",
+                    "container": "keyed",
+                    "mapping": {
+                        "description": "description.value",
+                        "areadetails": "area.details",
+                        "cost": "cost.value",
+                        "duration": "duration.value",
+                        "range": "range.value",
+                        "requirements": "requirements",
+                        "target": "target.value",
+                        "time": "time.value",
+                        "primarycheck": "ritual.primary.check",
+                        "secondarycheck": "ritual.secondary.checks"
+                    }
+                }
+            }
+        }
+    },
+    "entries": {
+        "Acolyte of Nethys": {
+            "name": "Akolita Nethysa",
+            "publicNotes": "<p>Podrzędni klerycy wciąż uczą się zasad swojej wiary i odpowiadają przed wyższym kapłanem. Dni spędzają na oddaniu i nauce, zamknięci w świątyniach.</p>\n<hr />\n<p>Religie inspirują pobożne jednostki do podtrzymywania ich zasad. Wielu z tych wyznawców stara się przynieść wytchnienie i nadzieję, ale inni mają mroczniejsze motywy.</p>",
+            "items": {
+                "Divine Prepared Spells": {
+                    "name": "Boskie Przygotowywane Zaklęcia"
+                },
+                "Cleric Domain Spells": {
+                    "name": "Zaklęcia Domenowe Kapłana"
+                },
+                "Chill Touch": {
+                    "name": "Lodowaty Dotyk",
+                    "description": "<p>Siphoning void energy into yourself, your hand radiates a pale darkness. Your touch weakens the living and disorients undead, possibly even causing them to flee. The effect depends on whether the target is living or undead.</p>\n<ul>\n<li><strong>Living Creature</strong> The spell deals void damage equal to 1d4 plus your spellcasting modifier. The target attempts a basic Fortitude save, but is also @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} for 1 round on a critical failure.</li>\n<li><strong>Undead Creature</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} for 1 round on a failed Fortitude save. On a critical failure, the target is also @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Ucieczka} for 1 round unless it succeeds at a Will save.</li>\n</ul>\n<hr />\n<p><strong>Heightened (+1)</strong> The void damage to living creatures increases by 1d4.</p>",
+                    "target": "1 żywa lub nieumarła istota"
+                },
+                "Detect Magic": {
+                    "name": "Wykrycie Magii",
+                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                },
+                "Harm": {
+                    "name": "Krzywda",
+                    "description": "<p>You channel void energy to harm the living or heal the undead. If the target is a living creature, you deal 1d8 void damage to it, and it gets a basic Fortitude save. If the target is a willing undead creature, you restore that amount of Hit Points. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing an undead creature, increase the Hit Points restored by 8.</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, verbal, somatic)</strong> You disperse void energy in a 30-foot emanation. This targets all living and undead creatures in the area.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                },
+                "Heal": {
+                    "name": "Leczenie",
+                    "description": "<p>You channel vitality energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is undead, you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, somatic, verbal)</strong> You disperse vitality energy in a 30-foot emanation. This targets all living and undead creatures in the burst.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                },
+                "Light": {
+                    "name": "Światło",
+                    "description": "<p>The object glows, casting bright light in a 20-foot radius (and dim light for the next 20 feet) like a torch. If you cast this spell again on a second object, the light spell on the first object ends.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{Spell Effect: Light}</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The object sheds bright light in a 60-foot radius (and dim light for the next 60 feet).</p>",
+                    "duration": "aż do następnego razu, gdy będziesz czynić codzienne przygotowania",
+                    "target": "1 przedmiot o Masie 1 lub mniejszej, bez nadzoru albo w posiadaniu twoim lub chętnego sojusznika"
+                },
+                "Magic Missile": {
+                    "name": "Magiczny Pocisk",
+                    "description": "<p>You send a dart of force streaking toward a creature that you can see. It automatically hits and deals 1d4+1 force damage. For each additional action you use when Casting the Spell, increase the number of missiles you shoot by one, to a maximum of three missiles for 3 actions. You choose the target for each missile individually. If you shoot more than one missile at the same target, combine the damage before applying bonuses or penalties to damage, resistances, weaknesses, and so forth.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> You shoot one additional missile with each action you spend.</p>"
+                },
+                "Prestidigitation": {
+                    "name": "Kuglarstwo",
+                    "description": "<p>The simplest magic does your bidding. You can perform simple magical effects for as long as you Sustain the Spell. Each time you Sustain the Spell, you can choose one of four options.</p>\n<ul>\n<li><strong>Cook</strong> Cool, warm, or flavor 1 pound of nonliving material.</li>\n<li><strong>Lift</strong> Slowly lift an unattended object of light Bulk or less 1 foot off the ground.</li>\n<li><strong>Make</strong> Create a temporary object of negligible Bulk, made of congealed magical substance. The object looks crude and artificial and is extremely fragile-it can't be used as a tool, weapon, or spell component.</li>\n<li><strong>Tidy</strong> Color, clean, or soil an object of light Bulk or less. You can affect an object of 1 Bulk with 10 rounds of concentration, and a larger object a 1 minute per Bulk.</li>\n</ul>\n<p>Prestidigitation can't deal damage or cause adverse conditions. Any actual change to an object (beyond what is noted above) persists only as long as you Sustain the Spell.</p>"
+                },
+                "Read Aura": {
+                    "name": "Wyczuwanie Aury",
+                    "description": "<p>You focus on the target object, opening your mind to perceive magical auras. When the casting is complete, you know whether that item is magical, and if it is, you learn the school of magic.</p>\n<p>If the object is illusory, you detect this only if the effect's level is lower than the rank of your read aura spell.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You can target up to 10 objects.</p>\n<p><strong>Heightened (6th)</strong> You can target any number of objects.</p>"
+                },
+                "Shield": {
+                    "name": "Tarcza",
+                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                },
+                "Religious Symbol of Nethys": {
+                    "name": "Symbol Religijny Nethys",
+                    "description": "<p>Ten kawałek drewna lub srebra jest ozdobiony wizerunkiem reprezentującym bóstwo. Niektórzy boscy zaklinacze, tacy jak klerycy, mogą używać symbolu religijnego swojego bóstwa jako boskiego skupienia, aby używać pewnych zdolności i rzucać niektóre zaklęcia. Aby użyć symbolu religijnego, należy trzymać go w jednej ręce.</p>"
+                },
+                "Religious Text of Nethys": {
+                    "name": "Tekst Religijny Nethys",
+                    "description": "<p>Ten rękopis zawiera pisma określonej religii. Niektórzy boscy zaklinacze, tacy jak klerycy, mogą używać tekstu religijnego jako boskiego fokusu do korzystania z określonych zdolności i rzucania niektórych zaklęć. Tekst religijny musi być trzymany w jednej ręce, aby można było go użyć.</p>"
+                },
+                "uMvy7NgRGRADz6zB": {
+                    "name": "Kostur"
+                },
+                "zKVUU94IzSXLEDLT": {
+                    "name": "Kusza"
+                }
+            }
+        },
+        "Antipaladin": {
+            "name": "Antypaladyn",
+            "publicNotes": "<p>Nie ma chyba nic bardziej anatematycznego dla pokoju niż antypaladyni. Antypaladyni, święci wojownicy oddani najmroczniejszym i najohydniejszym bóstwom, pracują nad spełnianiem nikczemnych życzeń swoich złych panów. Zapał, z jakim wcielają w życie plany mrocznych bogów, czyni z nich naprawdę przerażających przeciwników dla każdego, kto jest sprzymierzony z siłami dobra.</p>\n<hr />\n<p>Złoczyńcy dążą do samolubnych i okrutnych celów, depcząc każdego, kto jest na tyle głupi lub czysty, by stanąć im na drodze.</p>",
+            "items": {
+                "Champion Devotion Spells": {
+                    "name": "Zaklęcia Pobożności Czempiona"
+                },
+                "Touch of the Void": {
+                    "name": "Dotyk Pustki",
+                    "description": "<p>You infuse the target with void energy. If the target is living, this deals 1d6 void damage (basic Fortitude save); on a failed save, the target also takes a –2 status penalty to AC for 1 round.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.GhNVAYtoF5hK3AlD]{Spell Effect: Touch of the Void}</p>\n<p>If the target is a willing undead creature, the target instead regains 6 Hit Points, and if you are the undead target, you also gain a +2 status bonus to damage rolls for 1 round.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.GhNVAYtoF5hK3AlD]{Spell Effect: Touch of the Void (Healing)}</p>\n<hr />\n<p><strong>Heightened (+1)</strong> Increase the damage dealt to a living creature by 1d6 or increase the Hit Points regained by undead by 6.</p>"
+                },
+                "ZjgPLpEe5iol2515": {
+                    "name": "Topór Dwuręczny",
+                    "description": "<p>Ten duży topór bojowy jest zbyt ciężki, by władać nim jedną ręką. Wiele toporów dwuręcznych posiada dwa ostrza i często są one \"brodate\", z hakiem u dołu, aby zwiększyć siłę cięcia.</p>"
+                },
+                "Half Plate": {
+                    "name": "Zbroja Półpłytowa",
+                    "description": "<p>Zbroja półpłytowa składa się z większości płyt górnej części ciała używanych w pełnej płycie, z lżejszą lub rzadszą stalową płytą chroniącą ramiona i nogi. Zapewnia to część ochrony pełnej zbroi płytowej przy większej elastyczności i szybkości. Pancerz tego typu wyposażony jest w dodatkową warstwę przeszywalnicy i parę rękawic.</p>"
+                },
+                "Cheetah's Elixir (Lesser)": {
+                    "name": "Eliksir Geparda (Mniejszy)",
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<hr />\n<p>Związki enzymatyczne zawarte w tym eliksirze wzmacniają i pobudzają mięśnie nóg. Przez 1 minutę zyskujesz premię +5 do szybkości.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lNWACCNe9RYgaFxb]{Efekt: Eliksir Geparda (Mniejszy)}</p>"
+                },
+                "ZcVfcVHFVcJZhIQI": {
+                    "name": "Topór Dwuręczny"
+                },
+                "087PGXgVjLNGs7lG": {
+                    "name": "Oszczep"
+                },
+                "Destructive Vengeance": {
+                    "name": "Niszczycielska Zemsta",
+                    "description": "<p><strong>Wyzwalacz</strong> Wróg w promieniu 15 stóp zadaje antypaladynowi obrażenia</p>\n<hr />\n<p><strong>Efekt</strong> Antypaladyn zwiększa ilość otrzymywanych obrażeń o [[/r 2d6]] i zadaje 2k6 wyzwalającemu przeciwnikowi, wybierając obrażenia typu @Damage[2d6[spirit]] lub @Damage[2d6[void]]. Ponadto antypaladyn zadaje 2 dodatkowe obrażenia wybranego typu swoimi atakami przeciwko wyzwalającemu stworzeniu do końca następnej tury antypaladyna.</p>"
+                },
+                "Intimidating Strike": {
+                    "name": "Zastraszający Atak",
+                    "description": "<p>Antypaladyn wykonuje atak wręcz. Jeśli trafi i zada obrażenia, cel jest @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1} lub @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2} przy trafieniu krytycznym.</p>"
+                }
+            }
+        },
+        "Barkeep": {
+            "name": "Barman",
+            "publicNotes": "<p>Barmani są często przyjaciółmi i mentorami w danej społeczności, służąc radą podczas dostarczania trunków. Najlepsi barmani mają talent do opowiadania historii i przekazywania cennych rad.</p>\n<hr />\n<p>Niezliczone przygody rozpoczynają się w tawernie lub pubie. Może to dlatego, że takie miejsca przyciągają ryzykantów, a może dlatego, że każdy potrzebuje trochę płynnej odwagi, zanim zdecyduje się zmierzyć z grupą szalejących ogrów.</p>",
+            "items": {
+                "Barkeep's Apron": {
+                    "name": "Fartuch Barmański",
+                    "description": "<p>Ta zbroja to po prostu warstwa ciężkiego, pikowanego materiału, ale czasami jest używana, ponieważ jest tak tania. Wyściełany pancerz jest łatwiejszy do uszkodzenia i zniszczenia niż inne rodzaje pancerzy. Ciężka zbroja jest dostarczana z wyściełanym pancerzem wliczonym w cenę, choć traci on cechę komfortu, gdy jest noszony pod ciężką zbroją. Możesz nosić tylko ten wyściełany pancerz lub podkład do spania, jeśli twój ciężki pancerz zostanie zniszczony lub gdy nie nosisz pełnego ciężkiego pancerza. Pozwala to zachować dostrojoną zbroję i korzystać z mocy run na powiązanej zbroi ciężkiej, ale nikt inny nie może nosić zbroi ciężkiej bez wyściełanego podkładu.</p>"
+                },
+                "JtEtXdQY26QW7Yh7": {
+                    "name": "Cynowy Kubek"
+                },
+                "Flask of Whiskey": {
+                    "name": "Flaszka Whisky",
+                    "description": "<p>Alcohol is a common substance available in stunning variety. The Price of a dose of alcohol depends on the specific beverage. You can't recover from the sickened condition from alcohol while affected.</p>\n<p>If you fail a saving throw against alcohol other than initial saves, the affliction's stage doesn't increase; the only way to increase the stage of alcohol's affliction is to consume more alcohol.</p>\n<hr />\n<p><strong>Activate</strong> <span class=\"action-glyph\">A</span> Interact (Ingested)</p>\n<p><strong>Saving Throw</strong> @Check[fortitude|dc:12|name:Alcohol]</p>\n<p><strong>Onset</strong> 10 minutes</p>\n<p><strong>Stage 1</strong> +1 item bonus to saving throws against fear (10 minutes)</p>\n<p><strong>Stage 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}, +1 item bonus to saving throws against fear effects (10 minutes)</p>\n<p><strong>Stage 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1}, off-guard, @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2} (10 minutes)</p>\n<p><strong>Stage 4</strong> clumsy 2 and @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} (10 minutes)</p>\n<p><strong>Stage 5</strong> clumsy 2, sickened 2, and stupefied 2 (10 minutes)</p>\n<p><strong>Stage 6</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (8 hours)</p>\n<p><strong>Stage 7</strong> death</p>"
+                },
+                "MlZNOt3aiHAeXqiD": {
+                    "name": "Głuszak"
+                },
+                "Fist": {
+                    "name": "Pięść"
+                },
+                "McH1gJqQMQRVSagF": {
+                    "name": "Cynowy Kubek"
+                },
+                "Bar Brawler": {
+                    "name": "Karczemna Rozróba",
+                    "description": "<p>Barman brał udział w wystarczającej liczbie barowych bójek, by wiedzieć, jak zadać kilka ciosów. Walcząc w swoim barze i wykonując nieśmiercionośny atak, barman zyskuje premię +1 do rzutów ataku i zadaje dodatkowo 1k4 obrażeń.</p>"
+                },
+                "Barkeep's Advice": {
+                    "name": "Rada Barmana",
+                    "description": "<p><strong>Częstotliwość</strong> raz na dzień</p>\n<hr />\n<p><strong>Efekt</strong> Barman udziela trafnej rady jednej istocie innej niż on sam. Przez 24 godziny, gdy ta istota nie zda testu umiejętności lub rzutu obronnego, może przypomnieć sobie tę radę i przerzucić test, używając zamiast tego drugiego wyniku. Gdy ta istota użyje tej zdolności, jej efekt wygasa.</p>\n<p>Istota, która otrzyma Radę Barmana jest tymczasowo odporna na tę umiejętność przez 1 miesiąc.</p>"
+                },
+                "Alcohol Lore": {
+                    "name": "Wiedza o Alkoholach"
+                }
+            }
+        },
+        "Nyctessa": {
+            "name": "Nyktessa",
+            "hpDetails": "leczenie pustką",
+            "items": {
+                "Arcane Prepared Spells": {
+                    "name": "Tajemne Przygotowywane Zaklęcia"
+                },
+                "Create Undead": {
+                    "name": "Stworzenie Nieumarłego",
+                    "description": "<p>You transform the target into an undead creature with a level up to that allowed in the Creature Creation Rituals table. There are many versions of this ritual, each specific to a particular type of undead (one ritual for all zombies, one for skeletons, one for ghouls, and so on), and the rituals that create rare undead are also rare. Some forms of undead, such as liches, form using their own unique methods and can't be created with a version of <em>create undead</em>.</p>\n<hr />\n<p><strong>Critical Success</strong> The target becomes an undead creature of the appropriate type. If it's at least 4 levels lower than you, you can make it a minion. This gives it the minion trait, meaning it can use 2 actions when you command it, and commanding it is a single action that has the auditory and concentrate traits. You can have a maximum of four minions under your control. If it's intelligent and doesn't become a minion, the undead is helpful to you for awakening it, though it's still a horrid and evil creature. If it's unintelligent and doesn't become a minion, you can give it one simple command. It pursues that goal single-mindedly, ignoring any of your subsequent commands.</p>\n<p><strong>Success</strong> As critical success, except an intelligent undead that doesn't become your minion is only friendly to you, and an unintelligent undead that doesn't become your minion leaves you alone unless you attack it. It marauds the local area rather than following your command.</p>\n<p><strong>Failure</strong> You fail to create the undead.</p>\n<p><strong>Critical Failure</strong> You create the undead, but its soul, tortured by your foul necromancy, is full of nothing but hatred for you. It attempts to destroy you.</p>\n<h2>Creatures Creation Rituals</h2>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Creature Level</th>\n<th>Spell Rank Required</th>\n<th>Cost</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>-1 or 0</td>\n<td>2</td>\n<td>15 gp</td>\n</tr>\n<tr>\n<td>1</td>\n<td>2</td>\n<td>60 gp</td>\n</tr>\n<tr>\n<td>2</td>\n<td>3</td>\n<td>105 gp</td>\n</tr>\n<tr>\n<td>3</td>\n<td>3</td>\n<td>180 gp</td>\n</tr>\n<tr>\n<td>4</td>\n<td>4</td>\n<td>300 gp</td>\n</tr>\n<tr>\n<td>5</td>\n<td>4</td>\n<td>480 gp</td>\n</tr>\n<tr>\n<td>6</td>\n<td>5</td>\n<td>750 gp</td>\n</tr>\n<tr>\n<td>7</td>\n<td>5</td>\n<td>1,080 gp</td>\n</tr>\n<tr>\n<td>8</td>\n<td>6</td>\n<td>1,500 gp</td>\n</tr>\n<tr>\n<td>9</td>\n<td>6</td>\n<td>2,100 gp</td>\n</tr>\n<tr>\n<td>10</td>\n<td>7</td>\n<td>3,000 gp</td>\n</tr>\n<tr>\n<td>11</td>\n<td>7</td>\n<td>4,200 gp</td>\n</tr>\n<tr>\n<td>12</td>\n<td>8</td>\n<td>6,000 gp</td>\n</tr>\n<tr>\n<td>13</td>\n<td>8</td>\n<td>9,000 gp</td>\n</tr>\n<tr>\n<td>14</td>\n<td>9</td>\n<td>13,500 gp</td>\n</tr>\n<tr>\n<td>15</td>\n<td>9</td>\n<td>19,500 gp</td>\n</tr>\n<tr>\n<td>16</td>\n<td>10</td>\n<td>30,000 gp</td>\n</tr>\n<tr>\n<td>17</td>\n<td>10</td>\n<td>45,000 gp</td>\n</tr>\n</tbody>\n</table>"
+                },
+                "Daze": {
+                    "name": "Oszołomienie",
+                    "duration": "1 runda"
+                },
+                "Detect Magic": {
+                    "name": "Wykrycie Magii",
+                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                },
+                "Spellbook": {
+                    "name": "Księga Zaklęć"
+                },
+                "Oil of Unlife (Lesser)": {
+                    "name": "Olej Nieżycia (Mniejszy)",
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">1</span> (manipulacja)</p><hr /><p>Ten cienki, czarny płyn wywołuje przenikliwy chłód, jednocześnie szybko naprawiając fizyczną lub duchową formę nieumarłej istoty. Kiery rozprowadzasz <em>olej nieżycia</em> na nieumarłą istotę lub żywą istotę z leczeniem pustką, olej szybko wchłania się w jej ciało, a istota odzyskuje @Damage[(2d8+5)[healing]] Punktów Wytrzymałości. Możesz wlać <em>olej nieżycia</em> na bezcielesnym nieumarłym; w tym przypadku stworzenie wchłania olej w siebie.</p>"
+                },
+                "w3mUZdnSGcG4CWVk": {
+                    "name": "Kostur Nyctessy"
+                },
+                "Fangs": {
+                    "name": "Kły"
+                },
+                "Adept Crafter": {
+                    "name": "Adept Rzemiosła",
+                    "description": "<p>Nyctessa może używać aktywności @UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]{Wytwarzanie} do tworzenia alchemicznych i magicznych przedmiotów. Oprócz znanych jej zaklęć, jej księga zawiera formuły dla podanych przedmiotów: @UUID[Compendium.pf2e.equipment-srd.Item.p4ZEGzwteCB5fz6i], @UUID[Compendium.pf2e.equipment-srd.Item.UqinuuCWePTYGhVO], @UUID[Compendium.pf2e.equipment-srd.Item.3Klm2gPmzOw6ntVb], @UUID[Compendium.pf2e.equipment-srd.Item.biHvCGfajSjUDGBS], @UUID[Compendium.pf2e.equipment-srd.Item.BSInwFNVBVkfFK0B], @UUID[Compendium.pf2e.equipment-srd.Item.EGhUorZhB7nV73Ev] i @UUID[Compendium.pf2e.equipment-srd.Item.1gBkH409yTYM6jeZ].</p>"
+                },
+                "Deathly Inquisition": {
+                    "name": "Śmiercionośna Inkwizycja",
+                    "description": "<p>Raz dziennie Nyctessa może rzucić @UUID[Compendium.pf2e.spells-srd.Item.FM3SmEW8N1FCRjqt] jako wrodzone zaklęcie okultystyczne na @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomioną} lub chętną nieumarłą istotę (ST 21), z czasem rzucania wynoszącym 1 minutę. Zapewnia to bardziej szczegółowe odpowiedzi niż rozmowa z nieumarłymi zwłokami.</p>"
+                },
+                "Drain Bonded Staff": {
+                    "name": "Wysączenie Powiązanego Kostura",
+                    "description": "<p><strong>Częstotliwość</strong> raz na dzień</p>\n<hr />\n<p><strong>Efekt</strong> Nyctessa zużywa moc zgromadzoną w swoim kosturze. W tej turze może rzucić jedno zaklęcie, które przygotowała dzisiaj i już rzuciła, bez wydawania miejsca na zaklęcie.</p>"
+                },
+                "Sepulchral Drain": {
+                    "name": "Grobowe Wysączenie",
+                    "description": "<p>Kiedy <em>Kostur Nyctessy</em> zadaje obrażenia żywej istocie za pomocą Ataku, ta istota zyskuje podatność 2 na obrażenia od pustki do końca następnej tury Nyctessy.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.HiLwUXS35dNZgnfC]{Efekt: Grobowe Wysączenie}</p>"
+                },
+                "Taste Blood": {
+                    "name": "Posmakuj Krwi",
+                    "description": "<p><strong>Wymagania</strong> Ostatnią akcją Nyctessy był atak kłami, który spowodował obrażenia celu</p>\n<hr />\n<p><strong>Efekt</strong> Nyctessa wypija krew z celu, którym musi być żywy humanoid, zyskując 5 tymczasowych Punktów Wytrzymałości na 10 minut. Cel musi wykonać rzut obronny @Check[fortitude|dc:21] lub zostać @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 1}. Niezależnie od wyniku, cel jest tymczasowo niewrażliwy na akcję Posmakuj Krwi Nyctessy przez 1 dzień.</p>"
+                }
+            }
+        },
+        "Priest of Pharasma": {
+            "name": "Kapłan Pharasmy",
+            "publicNotes": "<p>Klasztorni kapłani strzegą swoich świątyń i społeczności. Są niezłomnymi strażnikami doktryn swoich bogów i poświęcają się ich szerzeniu. Ich przewodnictwo lub usługi uzdrawiania kosztują darowiznę.</p>\n<hr />\n<p>Religie inspirują pobożne jednostki do podtrzymywania ich zasad. Wielu z tych wyznawców stara się przynieść wytchnienie i nadzieję, ale inni mają mroczniejsze motywy.</p>",
+            "items": {
+                "Divine Prepared Spells": {
+                    "name": "Boskie Przygotowywane Zaklęcia"
+                },
+                "Cleric Domain Spells": {
+                    "name": "Zaklęcia Domenowe Kapłana"
+                },
+                "Circle of Protection": {
+                    "name": "Krąg Obrony",
+                    "description": "<p>You ward a creature and those nearby against a specified alignment. Choose chaotic, evil, good, or lawful; this spell gains the opposing trait. Creatures in the area gain a +1 status bonus to AC against attacks by creatures of the chosen alignment and to saves against effects from such creatures. This bonus increases to +3 against effects from such creatures that directly control the target and attacks made by summoned creatures of the chosen alignment. Summoned creatures of the chosen alignment can't willingly enter the area without succeeding at a Will save; repeated attempts use the first save result.</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The duration increases to 1 hour.</p>"
+                },
+                "Searing Light": {
+                    "name": "Searing Light",
+                    "description": "<p>You shoot a blazing ray of light tinged with holy energy. Make a ranged spell attack. The ray deals 5d6 fire damage. If the target is a fiend or undead, you deal an extra 5d6 spirit damage.</p>\n<p>If the light passes through an area of magical darkness or targets a creature affected by magical darkness, <em>searing light</em> attempts to counteract the darkness. If you need to determine whether the light passes through an area of darkness, draw a line between yourself and the spell's target</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes double fire damage, as well as double spirit damage if a fiend or undead.</p>\n<p><strong>Success</strong> The target takes full damage</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The fire damage increases by 2d6, and the spirit damage against fiends and undead increases by 2d6.</p>\n<p>@Damage[((@item.level*2)-1)d6[spirit]]{Scaling Spirit Damage}</p>"
+                },
+                "Consecrate": {
+                    "name": "Konsekracja",
+                    "description": "<p>You consecrate a site to your deity, chanting praises and creating a sacred space. While within the area, worshippers of your deity gain a +1 status bonus to attack rolls, skill checks, saving throws, and Perception checks, and creatures anathema to your deity (such as undead for @UUID[Compendium.pf2e.deities.Item.QZD0u1jxwz0kj8uI]{Pharasma} or @UUID[Compendium.pf2e.deities.Item.BNycwu3I21dTh4D9]{Sarenrae}) take a -1 status penalty to those checks. Attacks made by worshippers of your deity within the area deal 1 damage of one of your deity's alignment types (your choice); if your deity is true neutral, you don't gain this benefit.</p>\n<hr />\n<p><strong>Critical Success</strong> The consecration succeeds, and it either lasts for 10 years instead of 1 or covers an area with twice the radius. Occasionally, with your deity's favor, this might produce an even more amazing effect, such as a permanently consecrated area or the effect covering an entire cathedral.</p>\n<p><strong>Success</strong> The consecration succeeds.</p>\n<p><strong>Failure</strong> The consecration fails.</p>\n<p><strong>Critical Failure</strong> The consecration fails spectacularly and angers your deity, who sends a sign of displeasure. For at least 1 year, further attempts to consecrate the site fail.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The consecrated area also gains the effects of the @UUID[Compendium.pf2e.spells-srd.Item.XZE4BawIlTf88Yl9]{Pieczęć Planarna} spell, but the effect doesn't attempt to counteract teleportation by worshippers of your deity. The cost increases to 200 gp × the spell rank.</p>"
+                },
+                "Gentle Repose": {
+                    "name": "Gentle Repose",
+                    "description": "<p>The targeted corpse doesn't decay, nor can it be transformed into an undead. If the corpse is subject to a spell that requires the corpse to have died within a certain amount of time (for example, raise dead), do not count the duration of gentle repose against that time. This spell also prevents ordinary bugs and pests (such as maggots) from consuming the body.</p>\n<hr />\n<p><strong>Heightened (5th)</strong> The spell's duration is unlimited, but the spell takes one more action to cast and requires a material component and a cost (embalming fluid worth 6 gp).</p>"
+                },
+                "Silence": {
+                    "name": "Wyciszenie",
+                    "description": "<p>The target makes no sound, preventing creatures from noticing it using hearing or other senses alone. The target can't use sonic attacks, nor can it use actions with the auditory trait. This prevents it from casting spells that include verbal components.</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The spell effect emanates from the touched creature, silencing all sound in or passing through a 10- foot radius and preventing any auditory and sonic effects in the affected area. While within the radius, creatures are subject to the same effects as the target. Depending upon the position of the effect, a creature might notice the lack of sound reaching it (blocking off the noise coming from a party, for example).</p>"
+                },
+                "Death's Call": {
+                    "name": "Zew Śmierci",
+                    "description": "<p><strong>Trigger</strong> A living creature within 20 feet of you dies, or an undead creature within 20 feet of you is destroyed.</p>\n<hr />\n<p>Seeing another pass from this world to the next invigorates you. You gain temporary Hit Points equal to the triggering creature's level plus your spellcasting ability modifier. If the triggering creature was undead, double the number of temporary Hit Points you gain. These last for the duration of the spell, and the spell ends if all the temporary Hit Points are depleted earlier.</p>"
+                },
+                "Detect Magic": {
+                    "name": "Wykrycie Magii",
+                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                },
+                "Disrupt Undead": {
+                    "name": "Disrupt Undead",
+                    "description": "<p>You lance the target with energy. You deal 2d6 vitality damage. The target must attempt a basic Fortitude save. If the creature critically fails the save, it is also @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} for 1 round.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d6.</p>",
+                    "target": "1 nieumarłe stworzenie"
+                },
+                "Infuse Vitality": {
+                    "name": "Infuzja Witalności",
+                    "description": "<p>You infuse weapons with vitality energy. Attacks with these weapons deal an extra 1d4 vitality damage to undead.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The damage increases to 2d4 damage.</p>\n<p><strong>Heightened (5th)</strong> Target up to three weapons, and the damage increases to 3d4 damage.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.X7RD0JRxhJV9u2LC]{Spell Effect: Infuse Vitality}</p>",
+                    "target": "up to two weapons, each of which must be wielded by you or a willing ally, or else unattended",
+                    "heightening": {
+                        "5": {
+                            "target": "up to three weapons, each of which must be wielded by you or a willing ally, or else unattended"
+                        }
+                    }
+                },
+                "Heal": {
+                    "name": "Leczenie",
+                    "description": "<p>You channel vitality energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is undead, you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, somatic, verbal)</strong> You disperse vitality energy in a 30-foot emanation. This targets all living and undead creatures in the burst.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                },
+                "Light": {
+                    "name": "Światło",
+                    "description": "<p>The object glows, casting bright light in a 20-foot radius (and dim light for the next 20 feet) like a torch. If you cast this spell again on a second object, the light spell on the first object ends.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{Spell Effect: Light}</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The object sheds bright light in a 60-foot radius (and dim light for the next 60 feet).</p>",
+                    "duration": "aż do następnego razu, gdy będziesz czynić codzienne przygotowania",
+                    "target": "1 przedmiot o Masie 1 lub mniejszej, bez nadzoru albo w posiadaniu twoim lub chętnego sojusznika"
+                },
+                "Read Aura": {
+                    "name": "Wyczuwanie Aury",
+                    "description": "<p>You focus on the target object, opening your mind to perceive magical auras. When the casting is complete, you know whether that item is magical, and if it is, you learn the school of magic.</p>\n<p>If the object is illusory, you detect this only if the effect's level is lower than the rank of your read aura spell.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You can target up to 10 objects.</p>\n<p><strong>Heightened (6th)</strong> You can target any number of objects.</p>"
+                },
+                "Shield": {
+                    "name": "Tarcza",
+                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                },
+                "Spirit Link": {
+                    "name": "Duchowa Więź",
+                    "description": "<p>You form a spiritual link with another creature, taking in its pain. When you Cast this Spell and at the start of each of your turns, if the target is below maximum Hit Points, it regains 2 Hit Points (or the difference between its current and maximum Hit Points, if that's lower). You lose as many Hit Points as the target regained.</p>\n<p>This is a spiritual transfer, so no effects apply that would increase the Hit Points the target regains or decrease the Hit Points you lose. This transfer also ignores any temporary Hit Points you or the target have. Since this effect doesn't involve vitality or void energy, spirit link works even if you or the target is undead. While the duration persists, you gain no benefit from regeneration or fast healing. You can Dismiss this spell, and if you're ever at 0 Hit Points, spirit link ends automatically.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The number of Hit Points transferred each time increases by 2.</p>"
+                },
+                "Religious Symbol of Pharasma": {
+                    "name": "Symbol Religijny Pharasmy",
+                    "description": "<p>Ten kawałek drewna lub srebra jest ozdobiony wizerunkiem reprezentującym bóstwo. Niektórzy boscy zaklinacze, tacy jak klerycy, mogą używać symbolu religijnego swojego bóstwa jako boskiego skupienia, aby używać pewnych zdolności i rzucać niektóre zaklęcia. Aby użyć symbolu religijnego, należy trzymać go w jednej ręce.</p>"
+                },
+                "dbDMr7uWS78nPenZ": {
+                    "name": "Sztylet"
+                },
+                "ufJVnIjBde8zNbAj": {
+                    "name": "Sztylet"
+                },
+                "Healing Hands": {
+                    "name": "Uzdrawiające Dłonie",
+                    "description": "<p>Kiedy kapłan rzuca @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Leczenie}, rzuca k10 zamiast k8.</p>"
+                },
+                "Steady Spellcasting": {
+                    "name": "Pewne Czarowanie",
+                    "description": "<p>Jeśli reakcja innej istoty zakłóciłaby akcję rzucania zaklęcia przez kapłana, wykonuje on @Check[flat|dc:15]. Jeśli mu się powiedzie, jego akcja nie zostanie przerwana.</p>"
+                }
+            }
+        },
+        "Server": {
+            "name": "Kelner",
+            "publicNotes": "<p>Zawsze w ruchu od klienta do klienta, serwery są kręgosłupem każdej tawerny lub restauracji. Ich praca doskonali zarówno ich zwinność, jak i dyplomację.</p>\n<hr />\n<p>Niezliczone przygody rozpoczynają się w tawernie lub pubie. Może to dlatego, że takie miejsca przyciągają ryzykantów, a może dlatego, że każdy potrzebuje trochę płynnej odwagi, zanim zdecyduje się zmierzyć z grupą szalejących ogrów.</p>",
+            "items": {
+                "qX24xR2DF5OwD6iF": {
+                    "name": "Cynowy Kubek"
+                },
+                "Serving Tray": {
+                    "name": "Tacka do serwowania"
+                },
+                "Fist": {
+                    "name": "Pięść"
+                },
+                "1dkm6dgNqE06TZD0": {
+                    "name": "Cynowy Kubek"
+                },
+                "Quick Catch": {
+                    "name": "Szybki Chwyt",
+                    "description": "<p><strong>Wyzwalacz</strong> Przedmiot, który kelner mógłby trzymać w jednej ręce, zostaje upuszczony w zasięgu kelnera.</p>\n<p><strong>Wymagania</strong> Kelner ma co najmniej jedną rękę wolną</p>\n<hr />\n<p><strong>Efekt</strong> Kelner łapie upuszczony przedmiot, zanim uderzy on o podłogę lub opuści jego zasięg.</p>"
+                }
+            }
+        }
+    }
+}

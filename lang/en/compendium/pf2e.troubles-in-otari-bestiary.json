@@ -1,0 +1,578 @@
+{
+    "label": "Troubles in Otari",
+    "mapping": {
+        "name": "name",
+        "publicNotes": "system.details.publicNotes",
+        "hpDetails": "system.attributes.hp.details",
+        "languagesDetails": "system.details.languages.details",
+        "disable": "system.details.disable",
+        "reset": "system.details.reset",
+        "routine": "system.details.routine",
+        "stealth": "system.attributes.stealth.details",
+        "descriptionHazard": "system.details.description",
+        "skills": {
+            "path": "system.skills",
+            "converter": "pf2eText"
+        },
+        "items": {
+            "path": "items",
+            "converter": "document",
+            "documentType": "Item",
+            "cardinality": "many",
+            "mapping": {
+                "name": "name",
+                "description": "system.description.value",
+                "duration": "system.duration.value",
+                "target": "system.target.value",
+                "rules": {
+                    "path": "system.rules",
+                    "converter": "pf2eText"
+                }
+            }
+        }
+    },
+    "entries": {
+        "Brimstone Rat": {
+            "name": "Brimstone Rat",
+            "skills": {
+                "athletics": {
+                    "special": {
+                        "0": {
+                            "label": "to Climb or Swim"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Jaws": {
+                    "name": "Jaws"
+                }
+            }
+        },
+        "Bugbear Marauder": {
+            "name": "Bugbear Marauder",
+            "items": {
+                "cKYaNE7yKhd6hlHL": {
+                    "name": "Longsword",
+                    "description": "<p>Longswords can be one-edged or two-edged swords. Their blades are heavy and they're between 3 and 4 feet in length.</p>"
+                },
+                "wBuoAb6EXYtmwPmo": {
+                    "name": "Longsword"
+                },
+                "Fist": {
+                    "name": "Fist"
+                },
+                "UMd6rwUlzKFS3lvJ": {
+                    "name": "Javelin"
+                },
+                "Bushwhack": {
+                    "name": "Bushwhack",
+                    "description": "<p>The bugbear marauder Strides up to 10 feet and attempts to @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Grapple} a creature that can't see them and doesn't know where they are. If the bugbear succeeds, they also deal fist damage to that creature.</p>"
+                },
+                "Mauler": {
+                    "name": "Mauler",
+                    "description": "<p>The bugbear marauder gains a +3 circumstance bonus to damage rolls against creatures they have @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed}.</p>"
+                }
+            }
+        },
+        "Collapsing Porch": {
+            "name": "Collapsing Porch",
+            "disable": "<p>@Check[crafting|dc:15] (trained) to replace or cover the weak sections of flooring, or @Check[survival|dc:15] (trained) to crumble the rotten floorboards from a safe distance</p>",
+            "reset": "<p>Once this section of the porch has collapsed, creatures can still fall through the hole until the porch is Repaired.</p>",
+            "stealth": "<p>(or 0 after the hazard is triggered)</p>",
+            "descriptionHazard": "<p>A section of splintery and rotten floorboards drop a creature 6 feet onto uneven rocks and piercing shards of wood.</p>",
+            "items": {
+                "Collapse": {
+                    "name": "Collapse",
+                    "description": "<p>If a creature walks on the area marked on the map, it falls through the weakened floorboards onto uneven rocks and sharp shards of wood, taking @Damage[1d4[piercing],1d6[bludgeoning]]{1d4 piercing damage and 1d6 bludgeoning damage}. The creature can use the @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Grab an Edge} reaction to avoid the fall and the damage.</p>"
+                }
+            }
+        },
+        "Hargrit Leadbuster": {
+            "name": "Hargrit Leadbuster",
+            "skills": {
+                "diplomacy": {
+                    "special": {
+                        "0": {
+                            "label": "against Devils"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Divine Prepared Spells": {
+                    "name": "Divine Prepared Spells"
+                },
+                "See Invisibility": {
+                    "name": "See Invisibility",
+                    "description": "<p>You can see @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Invisible} creatures and objects. They appear to you as translucent shapes, and they are @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Concealed} to you.</p>\n<hr />\n<p><strong>Heightened (5th)</strong> The spell has a duration of 8 hours.</p>"
+                },
+                "Burning Hands": {
+                    "name": "Burning Hands",
+                    "description": "<p>Gouts of flame rush from your hands. You deal 2d6 fire damage to creatures in the area.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                },
+                "Command": {
+                    "name": "Command",
+                    "description": "<p>You shout a command that's hard to ignore. You can command the target to approach you, run away (as if it had the @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Fleeing} condition), release what it's holding, drop @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}, or stand in place. It can't Delay or take any reactions until it has obeyed your command. The effects depend on the target's Will save.</p>\n<hr /><p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> For the first action on its next turn, the creature must use a single action to do as you command.</p>\n<p><strong>Critical Failure</strong> The target must use all its actions on its next turn to obey your command.</p>\n<hr /><p><strong>Heightened (5th)</strong> You can target up to 10 creatures.</p>"
+                },
+                "Daze": {
+                    "name": "Daze",
+                    "description": "<p>You cloud the target's mind and daze it with a mental jolt. The jolt deals mental damage equal to your spellcasting ability modifier; the target must attempt a basic Will save. If the target critically fails the save, it is also @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The damage increases by 1d6.</p>",
+                    "duration": "1 round"
+                },
+                "Heal": {
+                    "name": "Heal",
+                    "description": "<p>You channel vitality energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is undead, you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, somatic, verbal)</strong> You disperse vitality energy in a 30-foot emanation. This targets all living and undead creatures in the burst.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                },
+                "Light": {
+                    "name": "Light",
+                    "description": "<p>The object glows, casting bright light in a 20-foot radius (and dim light for the next 20 feet) like a torch. If you cast this spell again on a second object, the light spell on the first object ends.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{Spell Effect: Light}</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The object sheds bright light in a 60-foot radius (and dim light for the next 60 feet).</p>",
+                    "duration": "until the next time you make your daily preparations",
+                    "target": "1 object of 1 Bulk or less, either unattended or possessed by you or a willing ally"
+                },
+                "Message": {
+                    "name": "Message",
+                    "description": "<p>You mouth words quietly, but instead of coming out of your mouth, they're transferred directly to the ears of the target. While others can't hear your words any better than if you normally mouthed them, the target can hear your words as if they were standing next to you.</p>\n<p>The target can give a brief response as a reaction, or as a free action on their next turn if they wish, but they must be able to see you and be within range to do so. If they respond, their response is delivered directly to your ear, just like the original message.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The spell's range increases to 500 feet.</p>"
+                },
+                "Sigil": {
+                    "name": "Sigil",
+                    "description": "<p>You harmlessly place your unique magical sigil, which is about 1 square inch in size, on the targeted creature or object. The mark can be visible or invisible, and you can change it from one state to another by using an Interact action to touch the target. The mark can be scrubbed or scraped off with 5 minutes of work. If it's on a creature, it fades naturally over the course of a week. The time before the mark fades increases depending on your heightened level.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The sigil instead fades after 1 month.</p>\n<p><strong>Heightened (5th)</strong> The sigil instead fades after 1 year.</p>\n<p><strong>Heightened (7th)</strong> The sigil never fades.</p>"
+                },
+                "Half Plate": {
+                    "name": "Half Plate",
+                    "description": "<p>Half plate consists of most of the upper body plates used in full plate, with lighter or sparser steel plate protection for the arms and legs. This provides some of the protection of full plate with greater flexibility and speed. A suit of this armor comes with an undercoat of padded armor and a pair of gauntlets.</p>"
+                },
+                "Religious Symbol of Asmodeus (Wooden)": {
+                    "name": "Religious Symbol of Asmodeus (Wooden)",
+                    "description": "<p>This piece of wood or silver is emblazoned with an image representing a deity. Some divine spellcasters, such as clerics, can use a religious symbol of their deity as a divine focus to use certain abilities and cast some spells. A religious symbol must be held in one hand to use it.</p>"
+                },
+                "Area Map": {
+                    "name": "Area Map",
+                    "description": "<p>This map shows Maunder Castle, the logging camp, logger movements, and plans of attack.</p>\n<hr />\n<p>Maps are uncommon. Most maps you can find are simple and functional. A survey map details a single location in excellent detail.</p>\n<p>One of these maps gives you a +1 item bonus to Survival checks and any skill checks to Recall Knowledge, provided the checks are related to the location detailed on the map.</p>",
+                    "rules": {
+                        "0": {
+                            "label": "Area Map (mapped area)"
+                        }
+                    }
+                },
+                "Scroll of Magic Weapon (Level 1)": {
+                    "name": "Scroll of Magic Weapon (Level 1)",
+                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.TFitdEOpQC4SzKQQ]{Runic Weapon}</p><hr /><p>Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.</p>\n<p>To Cast a Spell from a scroll, the spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack roll and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).</p>\n<p>Any physical material components and costs are provided when a scroll is created, so you don't need to provide them when Casting a Spell from a scroll. You must replace any required material component for that spell with a somatic component. If the spell requires a focus, you must have that focus to Cast the Spell from a scroll.</p>\n<hr />\n<p><em>Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.</em></p>"
+                },
+                "qEbFimPOeE5aFvE7": {
+                    "name": "Dagger"
+                },
+                "8hva3s7KDSqeUTKh": {
+                    "name": "Dagger"
+                },
+                "Unburdened Iron": {
+                    "name": "Unburdened Iron",
+                    "description": "<p>Hargrit ignores the reduction to his Speed from armor and deducts 5 feet from any one penalty to his Speed (such as from a spell)</p>"
+                },
+                "Fiend Lore": {
+                    "name": "Fiend Lore"
+                }
+            }
+        },
+        "Kobold Trapmaster": {
+            "name": "Kobold Trapmaster",
+            "publicNotes": "<p>Kobold trapmasters are the masterminds behind crafting and implementing wily traps in kobold lairs, and are widely respected among their kind.</p>",
+            "items": {
+                "nDnP6GpXjTbXqbXB": {
+                    "name": "Spike Trap",
+                    "description": "<p>This basic snare consists of hidden spikes that rely on a creature's momentum to lacerate or potentially impale it as it enters the snare's square, dealing 2d8 piercing damage. The creature must attempt a @Check[reflex|dc:17|basic] saving throw.</p>"
+                },
+                "QfWg8mYxqbJly84b": {
+                    "name": "Shortsword"
+                },
+                "u4infcHTr2ku9Uxi": {
+                    "name": "Spear"
+                },
+                "Hurried Retreat": {
+                    "name": "Hurried Retreat",
+                    "description": "<p>If the kobold is adjacent to at least one enemy, the kobold Strides up to 30 feet and gains a +2 circumstance bonus to AC against reactions triggered by this movement. They must end this movement in a space that's not adjacent to any enemy.</p>"
+                },
+                "Quick Trap": {
+                    "name": "Quick Trap",
+                    "description": "<p>The kobold trapmaster deploys one spike trap in an adjacent square.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Sneak Attack",
+                    "description": "<p>The kobold trapmaster deals an extra 1d6 damage to creatures that have the @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} condition.</p>"
+                },
+                "ccosYJxMalM6rfN8": {
+                    "name": "Spike Trap",
+                    "description": "<p>Once this trap is deployed, anyone who steps on the square it's in takes @Damage[2d8[piercing]] damage and must attempt a @Check[reflex|dc:17|basic] saving throw.</p>"
+                }
+            }
+        },
+        "Kotgar Leadbuster": {
+            "name": "Kotgar Leadbuster",
+            "skills": {
+                "athletics": {
+                    "special": {
+                        "0": {
+                            "label": "to shove"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Half Plate": {
+                    "name": "Half Plate",
+                    "description": "<p>Half plate consists of most of the upper body plates used in full plate, with lighter or sparser steel plate protection for the arms and legs. This provides some of the protection of full plate with greater flexibility and speed. A suit of this armor comes with an undercoat of padded armor and a pair of gauntlets.</p>"
+                },
+                "aADQJA0W9vAaOmXT": {
+                    "name": "Maul"
+                },
+                "gqjrPshyFW4Y4vrS": {
+                    "name": "Javelin"
+                },
+                "Brutish Shove": {
+                    "name": "Brutish Shove",
+                    "description": "<p>If Kotgar has already attacked this turn and is holding a two-handed melee weapon, he can make a Strike with his two-handed melee weapon. If he hits a target that's Medium or smaller, he can push it back 5 feet, or 10 feet if his Strike was a critical hit. Kotgar can move to follow the target. Whether he hits or misses, the target is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} until the end of his current turn unless he critically fails.</p>"
+                },
+                "Powerful Shove": {
+                    "name": "Powerful Shove",
+                    "description": "<p>When a creature Kotgar Shoves has to stop moving because it would hit an object, it takes @Damage[4[bludgeoning]] damage.</p>",
+                    "rules": {
+                        "0": {
+                            "text": "<p><strong>{item|name}</strong></p><p>{item|system.description.value}</p>"
+                        }
+                    }
+                },
+                "Unburdened Iron": {
+                    "name": "Unburdened Iron",
+                    "description": "<p>Kotgar ignores the reduction to his Speed from armor and deducts 5 feet from any one penalty to his Speed (such as from a spell).</p>"
+                }
+            }
+        },
+        "Kurnugian Jackal": {
+            "name": "Kurnugian Jackal",
+            "publicNotes": "<p>Under specific planar conjunctions, Lamashtu bestows an unholy gift upon a jackal on the Material Plane. When that jackal bears a litter, one pup is born with a third eye in the center of its forehead. If the pup can survive to maturity, this jackal gains superior intelligence and psychic abilities, becoming a full-fledged Kurnugian jackal, so named after the Mother of Monsters' Abyssal realm. With increased cleverness comes an appetite to sow chaos in the name of Lamashtu. When a Kurnugian jackal reaches the pinnacle of their power, they appear twice as large as a regular jackal and far more cunning.</p>\n<p>A Kurnugian jackal enjoys stalking the outskirts of settlements, looking for lone individuals they can ambush. Once they spot their prey, they open their third eye to hypnotize and lure their target in. Often, a Kurnugian jackal leads victims into the wilderness and then releases their hold, leaving the victims lost with no memory of how they got there. Most succumb to exposure or the dangers of local wildlife as the jackal looks on gleefully. They seem to gain sustenance from their victims' predicament but also feast on the deceased victims' flesh. If their prey reaches safety, the Kurnugian jackal repeats the process on subsequent nights.</p>\n<p>Some Kurnugian jackals are adopted as objects of worship by Lamashtan cults, and others gather followers on their own. Their resemblance to Lamashtu's religious symbol affords them a great deal of reverence, and they sometimes claim to speak directly for the Mother of Monsters. A cult with a Kurnugian jackal often acts more boldly than one without.</p>",
+            "items": {
+                "Divine Innate Spells": {
+                    "name": "Divine Innate Spells"
+                },
+                "Hideous Laughter": {
+                    "name": "Hideous Laughter",
+                    "description": "<p>The target is overtaken with uncontrollable laughter. It must attempt a Will save.</p>\n<hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target is plagued with uncontrollable laughter. It can't use reactions.</p>\n<p><strong>Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} and can't use reactions.</p>\n<p><strong>Critical Failure</strong> The target falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone} and can't use actions or reactions for 1 round. It then suffers the failure effects.</p>"
+                },
+                "See Invisibility": {
+                    "name": "See Invisibility",
+                    "description": "<p>You can see @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Invisible} creatures and objects. They appear to you as translucent shapes, and they are @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Concealed} to you.</p>\n<hr />\n<p><strong>Heightened (5th)</strong> The spell has a duration of 8 hours.</p>"
+                },
+                "Jaws": {
+                    "name": "Jaws"
+                },
+                "Inflict Pain": {
+                    "name": "Inflict Pain",
+                    "description": "<p>When a target affected by the Kurnugian jackal's Hypnotic Stare ability takes damage, the jackal can focus the power of their third eye to intensify the pain of this damage, increasing the damage dealt by [[/r 1d6]]{1d6}.</p>"
+                },
+                "Hypnotic Stare": {
+                    "name": "Hypnotic Stare",
+                    "description": "<p>The Kurnugian jackal opens their third eye to look at a target within 30 feet that can see the jackal. That target takes a -2 penalty to Will saving throws until the end of the Kurnugian jackal's next turn. The Kurnugian jackal can maintain this stare against only one opponent at a time; if the jackal uses it on a second target, it ends for the first target. The jackal can dismiss it as a free action and use their Remove Memory ability if they so choose.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.qFDiWpzk8cuwQGyH]{Effect: Hypnotic Stare}</p>"
+                },
+                "Remove Memory": {
+                    "name": "Remove Memory",
+                    "description": "<p>The Kurnugian ends their Hypnotic Stare ability early, and just before this happens, the target must succeed at a @Check[will|dc:24] saving throw or forget any hostile activities the Kurnugian jackal performed against it.</p>"
+                }
+            }
+        },
+        "Magic Starknives Trap": {
+            "name": "Magic Starknives Trap",
+            "disable": "<p>@Check[thievery|dc:21|traits:action:disable-a-device] (expert) or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Dispel Magic} on any four of the six pillars disables the entire trap (the trap is a 2nd-rank spell and the DC to dispel it is 21). Destroying any four of the six pillars also disables the trap.</p>",
+            "reset": "<p>The trap deactivates 1 round after it has no target creatures and resets each day at sundown.</p>",
+            "routine": "<p>(3 actions) For each of its actions on its turn, a carving on a different pillar glows and makes a magical starknife Ranged Strike against a random creature within range. Creatures might have cover from this Strike, such as from one of the pillars in the room.</p>",
+            "stealth": "<p>to spot the magical energies reverberating in the pillars</p>",
+            "descriptionHazard": "<p>Starknife symbols on the six pillars glow and shoot across the room.</p>",
+            "items": {
+                "Starknife Attack": {
+                    "name": "Starknife Attack",
+                    "description": "<p>If a creature passes the middle pair of pillars, both doors leading out of the room slam shut and lock; while the trap is active, the doors must be battered open with a successful @Check[athletics|dc:23|name:Batter Open Door|traits:action:force-open] check or sufficient damage (Hardness 12; HP 48 [BT 24]). One of the starknife carvings glows with light, detaches from the pillar, and then flies outward, making a magical starknife Ranged Strike against a random creature within range. The trap then rolls initiative with its Stealth modifier of +12</p>"
+                },
+                "Magical Starknife": {
+                    "name": "Magical Starknife"
+                }
+            }
+        },
+        "Morgrym Leadbuster": {
+            "name": "Morgrym Leadbuster",
+            "skills": {
+                "diplomacy": {
+                    "special": {
+                        "0": {
+                            "label": "against Demons"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Arcane Prepared Spells": {
+                    "name": "Arcane Prepared Spells"
+                },
+                "Obscuring Mist": {
+                    "name": "Obscuring Mist",
+                    "description": "<p>You call forth a cloud of mist. All creatures within the mist become @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Concealed}, and all creatures outside the mist become Concealed to creatures within it. You can Dismiss the cloud.</p>"
+                },
+                "Command": {
+                    "name": "Command",
+                    "description": "<p>You shout a command that's hard to ignore. You can command the target to approach you, run away (as if it had the @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Fleeing} condition), release what it's holding, drop @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}, or stand in place. It can't Delay or take any reactions until it has obeyed your command. The effects depend on the target's Will save.</p>\n<hr /><p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> For the first action on its next turn, the creature must use a single action to do as you command.</p>\n<p><strong>Critical Failure</strong> The target must use all its actions on its next turn to obey your command.</p>\n<hr /><p><strong>Heightened (5th)</strong> You can target up to 10 creatures.</p>"
+                },
+                "Daze": {
+                    "name": "Daze",
+                    "description": "<p>You cloud the target's mind and daze it with a mental jolt. The jolt deals mental damage equal to your spellcasting ability modifier; the target must attempt a basic Will save. If the target critically fails the save, it is also @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The damage increases by 1d6.</p>",
+                    "duration": "1 round"
+                },
+                "Detect Magic": {
+                    "name": "Detect Magic",
+                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                },
+                "Gust of Wind": {
+                    "name": "Gust of Wind",
+                    "description": "<p>A violent wind issues forth from your palm, blowing from the point where you are when you cast the spell to the line's opposite end. The wind extinguishes small non-magical fires, disperses fog and mist, blows objects of light Bulk or less around, and pushes larger objects. Large or smaller creatures in the area must attempt a Fortitude save. Large or smaller creatures that later move into the gust must attempt the save on entering.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature can't move against the wind.</p>\n<p><strong>Failure</strong> The creature is knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}. If it was flying, it suffers the effects of critical failure instead.</p>\n<p><strong>Critical Failure</strong> The creature is pushed 30 feet in the wind's direction, knocked Prone, and takes 2d6 bludgeoning damage.</p>"
+                },
+                "Mage Hand": {
+                    "name": "Mage Hand",
+                    "description": "<p>You create a single magical hand, either invisible or ghostlike, that grasps the target object and moves it slowly up to 20 feet. Because you're levitating the object, you can move it in any direction. When you Sustain the Spell, you can move the object an additional 20 feet. If the object is in the air when the spell ends, the object falls.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You can target an unattended object with a Bulk of 1 or less.</p>\n<p><strong>Heightened (5th)</strong> The range increases to 60 feet, and you can target an unattended object with a Bulk of 1 or less.</p>\n<p><strong>Heightened (7th)</strong> The range increases to 60 feet, and you can target an unattended object with a Bulk of 2 or less.</p>"
+                },
+                "Magic Missile": {
+                    "name": "Magic Missile",
+                    "description": "<p>You send a dart of force streaking toward a creature that you can see. It automatically hits and deals 1d4+1 force damage. For each additional action you use when Casting the Spell, increase the number of missiles you shoot by one, to a maximum of three missiles for 3 actions. You choose the target for each missile individually. If you shoot more than one missile at the same target, combine the damage before applying bonuses or penalties to damage, resistances, weaknesses, and so forth.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> You shoot one additional missile with each action you spend.</p>"
+                },
+                "Message": {
+                    "name": "Message",
+                    "description": "<p>You mouth words quietly, but instead of coming out of your mouth, they're transferred directly to the ears of the target. While others can't hear your words any better than if you normally mouthed them, the target can hear your words as if they were standing next to you.</p>\n<p>The target can give a brief response as a reaction, or as a free action on their next turn if they wish, but they must be able to see you and be within range to do so. If they respond, their response is delivered directly to your ear, just like the original message.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The spell's range increases to 500 feet.</p>"
+                },
+                "Shield": {
+                    "name": "Shield",
+                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Shield Block} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Force Barrage} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                },
+                "Spellbook (Advanced Arcanomnemonics)": {
+                    "name": "Spellbook (Advanced Arcanomnemonics)"
+                },
+                "Material Component Pouch": {
+                    "name": "Material Component Pouch",
+                    "description": "<p>This pouch contains material components for those spells that require them. Though the components are used up over time, you can refill spent components during your daily preparations.</p>"
+                },
+                "Wand of Fear (Level 1)": {
+                    "name": "Wand of Fear (Level 1)",
+                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.4koZzrnMXhhosn0D]{Fear}</p>\n<hr />\n<p>This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.</p>\n<p><strong>Activate</strong> Cast a Spell</p>\n<p><strong>Frequency</strong> once per day, plus overcharge</p>\n<hr />\n<p><strong>Effect</strong> You Cast the Spell at the indicated level.</p>\n<p><strong>Craft Requirements</strong> Supply a listed-level casting of the spell.</p>"
+                },
+                "QZb6NNceGC3aMTMO": {
+                    "name": "Staff"
+                },
+                "Necromantic Defense": {
+                    "name": "Necromantic Defense",
+                    "description": "<p>If Morgrym is targeted by an attack and a lower-level undead creature is adjacent to him, Morgrym and the undead swap places, and the undead becomes the target of the attack.</p>"
+                },
+                "Arcane Bond": {
+                    "name": "Arcane Bond",
+                    "description": "<p>Once per day, Morgrym can drain his bonded item's power to choose a spell that he already cast today and cast it again. Recalling this spell is instant, but he still has to spend the actions to cast the spell.</p>"
+                },
+                "Necromancer": {
+                    "name": "Necromancer",
+                    "description": "<p>Morgrym deals with the grim powers of life and death and has focused his magic to aid him in this endeavor. He can cast @UUID[Compendium.pf2e.spells-srd.Item.4koZzrnMXhhosn0D]{Fear} as a school spell.</p>"
+                },
+                "Demon Lore": {
+                    "name": "Demon Lore"
+                }
+            }
+        },
+        "Nightmare Terrain": {
+            "name": "Nightmare Terrain",
+            "disable": "<p>@Check[arcana|dc:22], @Check[nature|dc:22], @Check[occultism|dc:22], or @Check[religion|dc:22] (by a hero with expert proficiency in that skill) three times to temporarily disrupt the magic, or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Dispel Magic} (3rd rank, DC 25)</p>",
+            "reset": "<p>The terrible visions cease after all creatures have left the affected area, but the hazard is immediately ready to inflict its visions on the next creature to enter.</p>",
+            "routine": "<p>(1 action) Terrible visions assail the minds of all creatures who can see within the affected area. Each creature must attempt a @Check[will|dc:24] saving throw.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2}.</p>\n<p><strong>Failure</strong> The creature takes @Damage[(2d8+9)[mental]] damage and is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 3}.</p>\n<p><strong>Critical Failure</strong> The creature takes @Damage[(4d8+18)[mental]] damage and is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 4}.</p>",
+            "stealth": "<p>@Check[perception|dc:22|traits:action:seek] to detect the subtle magical aura of the land</p>",
+            "descriptionHazard": "<p>What seems like an innocent stretch of land assaults trespassers with terrible illusions.</p>",
+            "items": {
+                "Step into Nightmares": {
+                    "name": "Step into Nightmares",
+                    "description": "<p>If a creature that can see moves 10 feet into the affected area, the hazard rolls Stealth (+16) for its initiative.</p>"
+                }
+            }
+        },
+        "Omblin Leadbuster": {
+            "name": "Omblin Leadbuster",
+            "items": {
+                "QVjozo4fqxCzzccc": {
+                    "name": "Rapier"
+                },
+                "088hXYj7GIHJtlm7": {
+                    "name": "Hand Crossbow"
+                },
+                "Sneak Attack": {
+                    "name": "Sneak Attack",
+                    "description": "<p>Omblin deals an extra 1d6 to creatures that have the @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} condition.</p>"
+                },
+                "Unbalancing Blow": {
+                    "name": "Unbalancing Blow",
+                    "description": "<p>When Omblin critically hits a target and deals damage, the target is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} against his attacks until the end of his next turn.</p>"
+                },
+                "Unburdened Iron": {
+                    "name": "Unburdened Iron",
+                    "description": "<p>Omblin ignores the reduction to his Speed from armor and deducts 5 feet from any one penalty to his Speed (such as from a spell).</p>"
+                }
+            }
+        },
+        "Orc Commander": {
+            "name": "Orc Commander",
+            "items": {
+                "lLR6EoZxZTWifZUj": {
+                    "name": "Maul"
+                },
+                "Fist": {
+                    "name": "Fist"
+                },
+                "uGR730eqkGcdJEfo": {
+                    "name": "Javelin"
+                },
+                "Battle Cry": {
+                    "name": "Battle Cry",
+                    "description": "<p>Bellowing mightily, the commander gives themself and all orc allies within @Template[emanation|distance:60]{60 feet} who can hear them a +1 status bonus to attack and damage rolls until the start of the orc commander's next turn.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.Yqq4AkZ9lrm4CcID]{Effect: Battle Cry}</p>"
+                }
+            }
+        },
+        "Orc Scrapper": {
+            "name": "Orc Scrapper",
+            "items": {
+                "Breastplate": {
+                    "name": "Breastplate",
+                    "description": "<p>Though referred to as a breastplate, this type of armor consists of several pieces of plate or half-plate armor that protect the torso, chest, neck, and sometimes the hips and lower legs. It strategically grants some of the protection of plate while allowing greater flexibility and speed.</p>"
+                },
+                "b200ENWSAzXNlSMf": {
+                    "name": "Battle Axe"
+                },
+                "Fist": {
+                    "name": "Fist"
+                },
+                "MKiOmYkknzLyP0Am": {
+                    "name": "Javelin"
+                }
+            }
+        },
+        "Scalliwing": {
+            "name": "Scalliwing",
+            "publicNotes": "<p>Couatls are large, brightly colored serpents with feathered wings. Good-natured, these creatures aid mortals and oppose evildoers, but sighting one presents a momentous occasion-these magnificent, albeit reclusive creatures rarely appear.</p>\n<p>The smallest members of the couatl family, Scalliwings resemble their larger kin but are roughly the size of a house cat, and a irascible mischievous streak tempers their kindly nature. While most couatls seek to right the world's wrongs or guide mortal civilization toward societal advancement, scalliwings work on a more individual level. They claim their role is to teach goodhearted spellcasters the ways of magic, and indeed they sometimes serve-or \"assist,\" as they're swift to correct-such spellcasters as familiars.</p>\n<p>With iridescent scales and bright feathers, scalliwings are remarkably pretty creatures. They seem well aware of this fact and use their appearance to ingratiate themselves with others. This beauty makes some of them slightly self-aggrandizing, but other scalliwings find that their small size and relatively weak defenses put them at the mercy of cruel, larger creatures who seek to imprison them as beautiful pets and trophies. While scalliwings might cheerfully reside in a single residence indefinitely of their own volition, captive scalliwings have orchestrated devious escapes, coordinating their efforts with other creatures to cause spectacular property damage in the process.</p>\n<p>Scalliwings measure about 2 feet long from nose to tail with wingspans of about the same length. They have life spans nearly as long as a human's. While a scalliwing appears slightly more common than their larger, reclusive kin, many mortals live entire lifetimes without ever encountering a scalliwing.</p>",
+            "items": {
+                "Divine Innate Spells": {
+                    "name": "Divine Innate Spells"
+                },
+                "Invisibility (Self Only)": {
+                    "name": "Invisibility (Self Only)",
+                    "description": "<p>Cloaked in illusion, the target becomes @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Invisible}. This makes it @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Undetected} to all creatures, though the creatures can attempt to find the target, making it @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Hidden} to them instead. If the target uses a hostile action, the spell ends after that hostile action is completed.</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The spell lasts 1 minute, but it doesn't end if the target uses a hostile action.</p>",
+                    "target": "self"
+                },
+                "Command": {
+                    "name": "Command",
+                    "description": "<p>You shout a command that's hard to ignore. You can command the target to approach you, run away (as if it had the @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Fleeing} condition), release what it's holding, drop @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}, or stand in place. It can't Delay or take any reactions until it has obeyed your command. The effects depend on the target's Will save.</p>\n<hr /><p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> For the first action on its next turn, the creature must use a single action to do as you command.</p>\n<p><strong>Critical Failure</strong> The target must use all its actions on its next turn to obey your command.</p>\n<hr /><p><strong>Heightened (5th)</strong> You can target up to 10 creatures.</p>"
+                },
+                "Daze": {
+                    "name": "Daze",
+                    "description": "<p>You cloud the target's mind and daze it with a mental jolt. The jolt deals mental damage equal to your spellcasting ability modifier; the target must attempt a basic Will save. If the target critically fails the save, it is also @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The damage increases by 1d6.</p>",
+                    "duration": "1 round"
+                },
+                "Guidance": {
+                    "name": "Guidance",
+                    "description": "<p>You ask for divine guidance, granting the target a +1 status bonus to one attack roll, Perception check, saving throw, or skill check the target attempts before the duration ends. The target chooses which roll to use the bonus on before rolling. If the target uses the bonus, the spell ends. Either way, the target is then temporarily immune for 1 hour.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3qHKBDF7lrHw8jFK]{Spell Effect: Guidance}</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3LyOkV25p7wA181H]{Effect: Guidance Immunity}</p>"
+                },
+                "vqr8eeUL8wpRxnut": {
+                    "name": "Heal",
+                    "description": "<p>You channel vitality energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is undead, you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, somatic, verbal)</strong> You disperse vitality energy in a 30-foot emanation. This targets all living and undead creatures in the burst.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                },
+                "Mage Hand": {
+                    "name": "Mage Hand",
+                    "description": "<p>You create a single magical hand, either invisible or ghostlike, that grasps the target object and moves it slowly up to 20 feet. Because you're levitating the object, you can move it in any direction. When you Sustain the Spell, you can move the object an additional 20 feet. If the object is in the air when the spell ends, the object falls.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You can target an unattended object with a Bulk of 1 or less.</p>\n<p><strong>Heightened (5th)</strong> The range increases to 60 feet, and you can target an unattended object with a Bulk of 1 or less.</p>\n<p><strong>Heightened (7th)</strong> The range increases to 60 feet, and you can target an unattended object with a Bulk of 2 or less.</p>"
+                },
+                "Message": {
+                    "name": "Message",
+                    "description": "<p>You mouth words quietly, but instead of coming out of your mouth, they're transferred directly to the ears of the target. While others can't hear your words any better than if you normally mouthed them, the target can hear your words as if they were standing next to you.</p>\n<p>The target can give a brief response as a reaction, or as a free action on their next turn if they wish, but they must be able to see you and be within range to do so. If they respond, their response is delivered directly to your ear, just like the original message.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The spell's range increases to 500 feet.</p>"
+                },
+                "Shield": {
+                    "name": "Shield",
+                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Shield Block} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Force Barrage} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                },
+                "Fangs": {
+                    "name": "Fangs"
+                },
+                "Wing Flash": {
+                    "name": "Wing Flash",
+                    "description": "<p>The scalliwing spreads their iridescent wings and flutters them in a hypnotizing pattern. Each creature within @Template[emanation|distance:30]{30 feet} that can see the scalliwing must attempt a @Check[will|dc:20|options:area-effect,inflicts:off-guard] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} until the start of its next turn.</p>\n<p><strong>Failure</strong> The creature is off-guard until the start of its next turn, and it must spend its first action on its next turn admiring the scalliwing.</p>\n<p><strong>Critical Failure</strong> The creature is off-guard until the start of its next turn. For 1 minute, the creature must spend its first action each turn admiring the scalliwing. This effect ends if the scalliwing attacks or uses another hostile action against the affected creature.</p>"
+                }
+            }
+        },
+        "Stinkweed Shambler": {
+            "name": "Stinkweed Shambler",
+            "publicNotes": "<p>Stinkweed shamblers are animate masses of foul vegetation that grow from necrotic soil where ghasts, disease-ridden zombies, or other putrid undead creatures have fallen. At a site where numerous undead creatures have been destroyed, an infestation of up to a dozen stinkweed shamblers might arise. Such \"rot-mates\" work well together, sharing a preternatural coordination. Stinkweed shamblers grow quickly, initially appearing as fast-growing green shoots with light-green leaves but soon growing into a humanoid form that can pull itself free from the ground and slowly move about on its own. Stinkweed shamblers' leaves are the source of their unpleasant smell, which is most pungent when the leaves are crushed or squeezed. Stinkweed shamblers are covered with several small, white flowers, each of which grows into the shape of a tiny skull.</p>\n<p>Stinkweed shamblers are nasty creatures, but their methods are uncomplicated. They like to capture and torment larger creatures such as livestock and humanoids. Aware that they aren't particularly strong and that their smell can give them away, stinkweed shamblers like to set simple traps such as deadfalls or pits. Their perverse fun ceases only when their prey has died from numerous injuries. Stinkweed shamblers don't consume their victims and in fact lack mouths; they gain all the sustenance they need from sunlight but also seem to derive some nutritional satisfaction from the pain that their torments engender.</p>\n<p>Most stinkweed shamblers grow to be about 3 feet tall and weigh only 30 pounds.</p>",
+            "languagesDetails": "(can't speak any language)",
+            "items": {
+                "Vine": {
+                    "name": "Vine"
+                },
+                "Seedpod": {
+                    "name": "Seedpod"
+                },
+                "Stench": {
+                    "name": "Stench",
+                    "description": "<p>10 feet. A creature entering the aura or starting its turn in the aura must succeed at a @Check[fortitude|dc:14|options:area-effect,inflicts:off-guard,inflicts:slowed] save or become @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} for 1 round (and @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 round on a critical failure). A creature that succeeds at its save is temporarily immune for 1 minute.</p>"
+                },
+                "Stinky Leaves": {
+                    "name": "Stinky Leaves",
+                    "description": "<p>The foul smell emitted by a stinkweed shambler becomes stronger when its leaves are crushed or burned. When a stinkweed shambler takes bludgeoning or fire damage, the DC for its Stench ability increases to 18 and its Stealth bonus decreases to +4. Both of these effects last for 1 minute.</p>"
+                },
+                "Waving Weed": {
+                    "name": "Waving Weed",
+                    "description": "<p>The stinkweed shambler Strides up to half its Speed. This movement doesn't provoke reactions.</p>"
+                },
+                "Woodland Stride": {
+                    "name": "Woodland Stride",
+                    "description": "<p>A stinkweed shambler ignores difficult terrain and greater difficult terrain from non-magical foliage.</p>"
+                }
+            }
+        },
+        "Tongues of Flame": {
+            "name": "Tongues of Flame",
+            "hpDetails": "to destroy a single nozzle; <strong>Door</strong> Hardness 6, <strong>HP</strong>  22 (BT 11) to break open a door and escape the hallway",
+            "disable": "<p>@Check[thievery|dc:22|traits:action:disable-a-device] to disable a single nozzle, @Check[thievery|dc:21|traits:action:pick-a-lock] twice to unlock a door, or @Check[thievery|dc:25|traits:action:disable-a-device] to deactivate the trap from the control panel. A hero who isn't trained in Thievery automatically fails these checks.</p>",
+            "reset": "<p>The trap deactivates and resets after 10 minutes. After the trap is activated for the fourth time, it runs out of fuel and must be reset manually.</p>",
+            "routine": "<p>(4 actions) The trap loses 1 action each turn for each disabled nozzle. On each action, a different nozzle fires a jet of flame down a different corridor, dealing @Damage[3d6[fire]] damage to each creature in the first 10 feet of the corridor past the intersection (@Check[reflex|dc:22|basic]).</p>\n<p>A creature standing in the corridor intersection can be hit by only one flame jet per round even if they're in the area of multiple flame jets. The creature attempts only one saving throw per round, but it takes a -2 circumstance penalty to its saving throw.</p>",
+            "descriptionHazard": "<p>Nozzles hidden in the ceiling of the four corridors leading to the intersection spray jets of flame along their lengths when the trap is triggered.</p>",
+            "items": {
+                "Seal the Doors": {
+                    "name": "Seal the Doors",
+                    "description": "<p>If a creature enters the corridor intersection, the four doors exiting this intersection close and lock, and the trap rolls Stealth (+13) for its initiative.</p>"
+                }
+            }
+        },
+        "Viper Urn": {
+            "name": "Viper Urn",
+            "disable": "<p>@Check[thievery|dc:15|traits:action:disable-a-device] (trained) to stabilize the urn, or @Check[athletics|dc:15] to carefully lower the heavy urn</p>",
+            "descriptionHazard": "<p>A ceramic urn containing a coiled viper tips and shatters when a tripwire is pulled.</p>",
+            "items": {
+                "Topple": {
+                    "name": "Topple",
+                    "description": "<p>When someone pulls the trip wire, the urn smashes against a creature in the doorway, making a shattering urn Strike against that creature, then releases a @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.1uVwkGlqYzyWaDMy]{Viper} into the square that contained the trap. The viper attacks any non-plant creature it detects.</p>"
+                },
+                "Shattering Urn": {
+                    "name": "Shattering Urn"
+                }
+            }
+        },
+        "Web Lurker Noose": {
+            "name": "Web Lurker Noose",
+            "disable": "<p>@Check[survival|dc:18] (trained) or @Check[thievery|dc:18|traits:action:disable-a-device] (expert) to rearrange the webbing</p>",
+            "descriptionHazard": "<p>Discreet webbing at throat level snags a creature that walks into it.</p>",
+            "items": {
+                "Noose": {
+                    "name": "Noose",
+                    "description": "<p>The target gains the @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed} condition is and pulled off the ground ([[/act escape dc=22]]).</p>"
+                },
+                "Web Noose": {
+                    "name": "Web Noose",
+                    "description": "<p>If a creature steps into the square with the web trip wire, the web lurker noose makes a noose Strike against the creature.</p>"
+                }
+            }
+        }
+    }
+}

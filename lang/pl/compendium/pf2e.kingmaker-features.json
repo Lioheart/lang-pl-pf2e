@@ -1,0 +1,656 @@
+{
+    "label": "Kingmaker – Zdolności",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        },
+        "prerequisites": {
+            "path": "system.prerequisites.value",
+            "converter": "pf2eText"
+        }
+    },
+    "folders": {
+        "Army Conditions": "Stany Armii",
+        "Army Tactics": "Taktyka Armii",
+        "Army War Actions (Basic)": "Działania Wojenne Armii (Podstawowe)",
+        "Army War Actions (Tactical)": "Działania Wojenne Armii (Taktyczne)",
+        "Effects": "Efekty",
+        "Kingdom Activities": "Aktywności Królestwa",
+        "Kingdom Feats": "Atuty Królestwa",
+        "Kingdom Features": "Cechy Królestwa"
+    },
+    "entries": {
+        "Abandon Hex": {
+            "name": "Porzuć Heksa",
+            "description": "<p><strong>Wymagania</strong> Heks, który ma zostać porzucony, musi być kontrolowany.</p>\n<hr />\n<p>Po dokładnym rozważeniu, gracz decyduje, że wolałby nie utrzymywać danego heksu jako części swojego terytorium. Zrzekasz się roszczeń do niego i wycofujesz wszystkich osadników i odkrywców. Wykonaj test podstawowy @Check[exploration|dc:resolve(@kingdom.control.dc)] lub @Check[wilderness|dc:resolve(@kingdom.control.dc)]. Możesz porzucić więcej niż jeden heks naraz, ale każdy kolejny porzucony heks zwiększa wartość ST tego testu o 1.</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Porzucasz heks lub heksy, zmniejszając rozmiar swojego królestwa o 1 za każdy porzucony heks (wpływa to na wszystkie statystyki określane przez Rozmiar; patrz strona 532). Osadnicy i odkrywcy wracają i osiedlają się w innych częściach królestwa, przynosząc ze sobą ocalałe fragmenty opuszczonych heksów. Zyskujesz 1 PZ za każdy opuszczony Heks.</p>\n<p><strong>Sukces</strong> Jak sukces krytyczny, ale nie otrzymujesz PZ i zwiększasz Niepokój o 1.</p>\n<p><strong>Porażka</strong> Opuszczasz heks lub heksy, zmniejszając rozmiar królestwa o 1 za każdy opuszczony heks (wpływa to na wszystkie statystyki określane przez Rozmiar; patrz strona 532). Niektórzy obywatele stają się niezadowolonymi uchodźcami, którzy odmawiają opuszczenia heksu. Zwiększ Niepokój o 2, a następnie podejmij próbę @Check[flat|dc:6]. Jeśli ci się nie powiedzie, uchodźcy staną się bandytami, a podczas twojej następnej fazy wydarzeń twoje królestwo automatycznie doświadczy wydarzenia Królestwo Włóczęgów oprócz wszelkich innych wydarzeń, które mogą się pojawić.</p>\n<p><strong>Krytyczna porażka</strong> Tak jak porażka, ale zwiększa Niepokój o 3 i automatycznie doświadcza wydarzenia Aktywność Bandytów w królestwie zamiast wydarzenia Włóczęgowie.</p>\n<p><strong>Specjalne</strong> Niepokój uzyskany z porzucenia heksu podwaja się, jeśli zawiera on osadę. Osada na opuszczonym heksie staje się posiadłością wolną.</p>"
+        },
+        "Advance": {
+            "name": "Naprzód",
+            "description": "<p>Twoja armia próbuje zmniejszyć dystans do wrogiej armii, z którą nie jest związana, wykonując test @Check[maneuver|defense:maneuver|roller:self|options:action:advance].</p>\n<p><strong>Krytyczny sukces</strong> Armia przeciwnika staje się @UUID[Compendium.pf2e.kingmaker-features.Item.2IqM1XHELKwARAx1]{Zwiazana} z twoją armią, nawet jeśli wcześniej posiadała ona @UUID[Compendium.pf2e.kingmaker-features.Item.8upne4E6Q7Da5T5w]{Dystans} (w którym to przypadku traci ten stan i staje się związana).</p>\n<p><strong>Sukces</strong> Jeśli armia będąca celem ataku jest oddalona, traci ten stan; w przeciwnym razie zostaje związana.</p>\n<p><strong>Porażka</strong> Próba natarcia twojej armii nie powiodła się.</p>\n<p><strong>Krytyczna Porażka</strong> Próba natarcia twojej armii nie powiodła się i została ona zdezorganizowana, stając się @UUID[Compendium.pf2e.kingmaker-features.Item.oVhkdym3D6TiTbrN]{Ugrzęźnięta 1} do początku swojej następnej tury.</p>"
+        },
+        "All-Out Assault": {
+            "name": "Atak z Pełną Mocą",
+            "description": "<p><strong>Wymagania</strong> @UUID[Compendium.pf2e.kingmaker-features.Item.QRwIcmCEHpDQm9DO]{Bezlitosny}</p>\n<hr />\n<p>Twoja armia atakuje z przerażającym wigorem. Wykonaj Atak w walce wręcz przeciwko KP wrogiej armii.</p>\n<p><strong>Krytyczny Sukces</strong> Twoja armia zadaje @Damage[3|domains:melee-damage,strike-damage] punktów obrażeń armii będącej celem ataku. Jeśli następna akcja wojenna twojej armii w tej turze jest akcją wojenną ataku przeciwko innej armii docelowej, zyskujesz premię +1 do okoliczności do Ataku, gdy twoja furia kontynuuje atak na nowy cel.</p>\n<p><strong>Sukces</strong> Twoja armia zadaje @Damage[2|domains:melee-damage,strike-damage] punktów obrażeń armii będącej celem ataku.</p>\n<p><strong>Porażka</strong> Twoja armia słabnie, ale nadal zadaje  @Damage[1|domains:melee-damage,strike-damage] punktów obrażeń dla armii będącej celem ataku.</p>\n<p><strong>Krytyczna Porażka</strong> Twoja armia nie zadaje żadnych obrażeń armii docelowej i staje się @UUID[Compendium.pf2e.kingmaker-features.Item.ibcMcEGRbPRtk9Pu]{Oskrzydlona} do początku swojej następnej tury.</p>",
+            "rules": {
+                "0": {
+                    "label": "Atak z Pełną Mocą Kontynuacja Ataku (Krytyczny Sukces)"
+                },
+                "1": {
+                    "label": "Atak z Pełną Mocą Kontynuacja (Krytyczny Sukces)"
+                }
+            }
+        },
+        "Ambush": {
+            "name": "Zasadzka",
+            "description": "<p>Twoi harcownicy są ekspertami od zasadzek. W pierwszej rundzie starcia wojennego, jeśli twoja tura nastąpi przed turą wrogiej armii, możesz rozpocząć starcie ze swoją armią już związaną z wrogą armią, której wynik inicjatywy jest niższy od twojego. Jeśli to zrobisz, twoja armia otrzyma premię +2 do statusu w pierwszej akcji wojennego ataku, którą wykona przeciwko tej armii w pierwszej rundzie spotkania.</p>",
+            "rules": {
+                "0": {
+                    "label": "Pierwszy Atak bojowy przeciwko przeciwnikowi w zasadzce"
+                }
+            }
+        },
+        "Battle": {
+            "name": "Bitwa",
+            "description": "<p>Twoja armia atakuje wrogą armię za pomocą Ataku przeciwko KP wrogiej armii. Możesz to zrobić za pomocą ataku wręcz tylko wtedy, gdy jesteś @UUID[Compendium.pf2e.kingmaker-features.Item.2IqM1XHELKwARAx1]{Związany} z armią będącą celem ataku. W przeciwnym razie musisz użyć ataku dystansowego.</p>\n<p>Armia może wykonać maksymalnie 5 ataków dystansowych na każde starcie wojenne (chyba że posiada taktykę @UUID[Compendium.pf2e.kingmaker-features.Item.DrUT5sE0EuU5dtPa]{Zwiększona ilość Amunicji}). Podobnie jak w przypadku każdego ataku, wielokrotne uderzenia w jednej rundzie otrzymują karę za wielokrotny atak.</p>\n<p>Maszyna oblężnicza może użyć akcji bitwy, aby zaatakować i uszkodzić fortyfikację.</p>\n<p><strong>Krytyczny sukces</strong> Zadajesz armii 2 punkty obrażeń.</p>\n<p><strong>Sukces</strong> Zadajesz armii 1 punkt obrażeń.</p>"
+        },
+        "Battlefield Medicine": {
+            "name": "Bitewna Medycyna",
+            "description": "<p><strong>Wymagania</strong> Pomoc w terenie</p>\n<hr />\n<p>Twoja armia próbuje opatrzyć rany sojuszniczej armii podczas bitwy. Po wykonaniu tej akcji wojennej na armii, armia ta jest tymczasowo odporna na działanie Medycyny Bojowej do końca spotkania wojennego. Wykonaj rzut @Check[scouting|dc:25] skuteczne sortowanie rannych w armii i zapewnienie szybkiego wsparcia.</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Przywracasz 2 PW docelowej armii.</p>\n<p><strong>Sukces</strong> Przywracasz 1 PW docelowej armii</p>\n<p><strong>Krytyczna porażka</strong> Próba uzdrowienia armii kończy się niepowodzeniem, a wartość stanu @UUID[Compendium.pf2e.kingmaker-features.Item.dmzpRlOrorEFUETl]{Zmęczenia} armii wzrasta o 1.</p>"
+        },
+        "Bloodied but Unbroken": {
+            "name": "Zakrwawiony, ale Niezłomny",
+            "description": "<p>Armia jest najsilniejsza w najbardziej rozpaczliwych momentach. Gdy liczba punktów wytrzymałości armii jest równa lub niższa od Progu Rozgromienia, zyskuje ona premię +1 do KP, Mobilności, Morale i rzutów ataku. Na 10. poziomie lub wyższym premia ta wzrasta do +2.</p>"
+        },
+        "Build Roads": {
+            "name": "Budowanie Dróg",
+            "description": "<p><strong>Wymagania</strong> Heks, na którym chcesz zbudować drogi, musi należeć do twojego królestwa.</p>\n<hr />\n<p>Rozkazujesz inżynierom swojego królestwa zbudować sieć solidnych dróg przez dany heks. Podróżowanie drogami wykorzystuje typ terenu o jeden stopień lepszy od otaczającego terenu; na przykład drogi przez heksy leśne - normalnie trudny teren - umożliwiają podróżowanie tak, jakby był to teren otwarty. Wydaj PZ zgodnie z najbardziej niegościnnym terenem heksu (patrz Budowanie na trudnym terenie na stronie 519; jeśli heks zawiera jakiekolwiek rzeki, które przecinają heks z jednej strony na drugą, musisz wydać podwójny normalny koszt PZ, aby zbudować również mosty; dodaje to strukturę mostu do tego heksu). Następnie spróbuj wykonać podstawowy test @Check[engineering|dc:resolve(@kingdom.control.dc)]. Współpracuj z GM, aby określić, gdzie twoje drogi pojawią się na mapie.</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Budujesz drogi do heksu docelowego i jednego sąsiadującego z nim heksu, na którym nie ma jeszcze dróg, a którego ukształtowanie terenu jest co najmniej tak gościnne, jak na heksie docelowym. Jeśli żaden sąsiadujący heks nie jest odpowiedni, potraktuj ten wynik jako Sukces.</p>\n<p><strong>Sukces</strong> Budujesz drogi na heksie.</p>\n<p><strong>Porażka</strong> Nie uda ci się zbudować dróg na Heksie.</p>\n<p><strong>Krytyczna porażka</strong> Próba budowy dróg kończy się katastrofą. Nie tylko nie udaje ci się zbudować dróg, ale tracisz kilku robotników w wyniku wypadku, bandytyzmu, okrutnego potwora lub innego nieprzewidzianego zdarzenia. Zyskujesz 1 niepokój.</p>"
+        },
+        "Build Structure": {
+            "name": "Budowa Struktury",
+            "description": "<p>Próbujesz zbudować konstrukcję w osadzie, która przyznaje Aktywność Obywatelską. Możesz wybrać dowolną strukturę, dla której spełniasz wymagania. Wybierz odpowiednią liczbę sąsiadujących ze sobą działek nadających się do zabudowy w jednym bloku, zgodnie z wpisem struktury, i wydaj określony koszt PZ i towarów. Następnie podejmij próbę sprawdzenia umiejętności budowli. Możesz również użyć tej czynności, aby spróbować naprawić konstrukcję, która została uszkodzona w wyniku zdarzenia, ale nie została zastąpiona przez gruz. Aby to zrobić, najpierw wydaj połowę PZ i kosztu towarów danej konstrukcji, a następnie wykonaj określony test. Istniejąca konstrukcja zapewnia premię +2 do wyniku testu. Jeśli test się powiedzie, nowa konstrukcja zostanie zapisana na siatce urbanistycznej. O ile wpis struktury nie stanowi inaczej, jej efekty są natychmiastowe; jeśli struktura dostosowuje sumę punktów ruin, dostosuj ją w momencie budowy.</p>"
+        },
+        "Capital Investment": {
+            "name": "Inwestycje Kapitałowe",
+            "description": "<p><strong>Wymagania</strong> Musisz znajdować się w obrębie osady, w której znajduje się co najmniej jeden bank..</p>\n<hr />\n<p>Gracz przekazuje środki ze swojego osobistego majątku dla dobra królestwa, w tym monety, klejnoty, biżuterię, broń i zbroje odzyskane od wrogów, przedmioty magiczne lub alchemiczne itp. Twój wkład generuje aktywność ekonomiczną w postaci PZ, które można wykorzystać w bieżącej turze królestwa lub w następnej turze królestwa (do wyboru). Możesz użyć Inwestycji Kapitałowych, aby spłacić fundusze pochodzące z aktywności Skorzystaj ze Skarbca. W takim przypadku nie trzeba wykonywać rzutu, a gracz po prostu odejmuje odpowiednią ilość środków ze swojego osobistego majątku, aby spłacić pożyczoną kwotę. Kiedy używasz inwestycji kapitałowych do generowania PZ, ilość sz wymagana do dokonania inwestycji jest określona przez poziom twojego królestwa. Inwestycje poniżej tej kwoty powodują automatyczną krytyczną porażkę, podczas gdy inwestycje powyżej tej kwoty są tracone. Wymagana inwestycja jest równa wartości wymienionej w Tabeli 10-9: Skarb stronnictwa według poziomu w Pathfinder Core Rulebook; użyj wartości dla poziomu królestwa w sekcji \"Monety na dodatkowego gracza\" jako wymaganej wartości inwestycji. Jest to podstawowy rzut @Check[trade|dc:resolve(@kingdom.control.dc)].</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Twoje królestwo czerpie korzyści z inwestycji. Natychmiast rzuć 4 kośćmi zasobów. Zdobądź PZ równe wynikowi.</p>\n<p><strong>Sukces</strong> Twoja inwestycja pomaga gospodarce. Natychmiast rzuć 2 kośćmi zasobów. Zdobądź PZ równe wynikowi.</p>\n<p><strong>Porażka</strong> Twoja inwestycja zostanie wykorzystana do uzupełnienia braków w innych miejscach. Zyskujesz [[/r 1d4 #RP]]{1k4 PZ}.</p>\n<p><strong>Krytyczna porażka</strong> Twoja inwestycja została zdefraudowana, utracona lub w inny sposób sprzeniewierzona. Wybierz jedną z następujących opcji: rzuć 1 kością zasobów i zyskaj PZ równe wynikowi, a także zwiększ swoje przestępstwo o taką samą wartość lub zyskaj 0 PZ i zwiększ przestępstwo o 1.</p>"
+        },
+        "Cavalry Experts": {
+            "name": "Eksperci Kawalerii",
+            "description": "<p>Eksperckie wyszkolenie armii w posługiwaniu się wierzchowcami zwiększa premię do statusu wynikającą ze zdolności Najazd do +2. Na 12. poziomie armia ignoruje karę statusową do premii do manewru i morale wynikającą ze zdolności Najazd.</p>"
+        },
+        "Celebrate Holiday": {
+            "name": "Obchody Świąt",
+            "description": "<p>Ogłaszasz dzień świętowania. Święta mogą być religijne, historyczne, wojenne lub po prostu świąteczne, ale wszystkie zwalniają twoich obywateli z pracy i dają im szansę na zabawę na koszt królestwa. Spróbuj wykonać podstawowy test @Check[folklore|dc:resolve(@kingdom.control.dc)], Ale jeśli twoje królestwo obchodziło święto w poprzedniej turze, ST wzrasta o 4, ponieważ twoje królestwo nie miało szansy dojść do siebie po poprzedniej gali.</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Twoje święta są rozkoszą dla Twoich ludzi. Wydarzenie jest kosztowne, ale dodatkowy dochód od świętujących pokrywa koszty. Do końca następnej tury królestwa zyskujesz premię +2 do okoliczności przy testach lojalności.</p>\n<p><strong>Sukces</strong> Twoje uroczystości są udane, ale też kosztowne. Zyskujesz premię +1 do okoliczności przy testach lojalności do końca następnej tury królestwa. Natychmiast rzuć 1 kością zasobów i wydaj PZ równe wynikowi. Jeśli nie stać cię na taki wydatek, potraktuj ten wynik jako krytyczną porażkę.</p>\n<p><strong>Porażka</strong> Obchody minęły bez większego entuzjazmu, ale nadal są kosztowne. Natychmiast rzuć 1 kością zasobów i wydaj PZ równe wynikowi. Jeśli nie stać cię na taki wydatek, potraktuj ten wynik jako Krytyczną Porażkę.</p>\n<p><strong>Krytyczna porażka</strong> Święto jest źle zorganizowane, a mieszkańcy aktywnie wyśmiewają nieudaną próbę świętowania. Podczas następnej tury zmniejsz sumę kości zasobów o 4. Porażka powoduje również, że do końca następnej tury królestwa otrzymujesz -1 karę okoliczności do testów lojalności.</p>"
+        },
+        "Civic Planning": {
+            "name": "Planowanie Obywatelskie",
+            "description": "<p>Podczas etapu Aktywności Obywatelskich w fazie Aktywności tury królestwa, jedna osada wybrana przez stronę może podjąć dwie aktywności obywatelskie zamiast jednej. Druga aktywność obywatelska ma miejsce po tym, jak wszystkie inne osady wykonają swoje indywidualne aktywności obywatelskie.</p>"
+        },
+        "Civil Service": {
+            "name": "Służba Cywilna",
+            "description": "<p>Każdy ma swoje miejsce i rolę, a dopóki te role są obsadzone, rząd funkcjonuje. Po wybraniu tego atutu należy wybrać jedną rolę przywódczą; rola ta jest teraz wspierana przez sprawnych urzędników służby cywilnej, więc kara za nieobsadzone stanowiska nie ma już zastosowania. Jeśli chcesz zmienić rolę przywódczą, do której odnosi się służba cywilna, możesz to zrobić za pomocą akcji nowego przywództwa na początku tury królestwa.</p>\n<p>Zyskujesz premię +2 do testów Nowego Przywództwa.</p>"
+        },
+        "Claim Hex": {
+            "name": "Przejmij Heks",
+            "description": "<p><strong>Wymagania</strong> Dokonałeś rekonesansu heksu, który ma zostać zajęty podczas eksploracji. Heks ten musi sąsiadować z co najmniej jednym heksem, który jest już częścią królestwa gracza. Jeśli heks, który ma zostać zajęty, zawiera niebezpieczne zagrożenia lub potwory, należy je najpierw usunąć - albo za pomocą standardowej przygody, albo aktywności Wyczyść Heks.</p>\n<hr />\n<p>Twoi geodeci w pełni badają Heks i próbują dodać go do terytorium twojego królestwa. Wydaj 1 PZ, a następnie podejmij próbę @Check[exploration|dc:resolve(@kingdom.control.dc)], @Check[intrigue|dc:resolve(@kingdom.control.dc)], @Check[magic|dc:resolve(@kingdom.control.dc)], lub @Check[wilderness|dc:resolve(@kingdom.control.dc)].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zajmujesz Heks i natychmiast dodajesz go do swojego terytorium, zwiększając Rozmiar królestwa o 1 (wpływa to na wszystkie statystyki określane przez Rozmiar; patrz strona 532). Zajęcie heksu przebiega tak sprawnie, że gracz może natychmiast podjąć kolejną akcję regionu.</p>\n<p><strong>Sukces</strong> Przejmujesz Heks i dodajesz go do swojego terytorium, zwiększając rozmiar królestwa o 1 (wpływa to na wszystkie statystyki określane przez rozmiar; patrz strona 532).</p>\n<p><strong>Porażka</strong> Nie udało ci się przejąć Heks.</p>\n<p><strong>Krytyczna Porażka</strong> Nie udało ci się przejąć Heksa, a wielu pierwszych osadników i odkrywców zostało straconych, przez co otrzymujesz karę okoliczności -1 do testów stabilności do końca następnej tury królestwa.</p>\n<p><strong>Specjalne</strong> Na 1. poziomie królestwa gracz może wybrać tę aktywność nie więcej niż raz, wybierając trzy działania w kroku Działania regionalne w fazie działań tury królestwa. Po osiągnięciu przez królestwo 4. poziomu gracz może wybrać tę czynność maksymalnie dwa razy na turę, a po osiągnięciu 9. poziomu - maksymalnie trzy razy na turę. Po pomyślnym zajęciu heksu gracz otrzymuje 10 PD królestwa (patrz strona 540). Wiele heksów posiada cechy terenu, które zapewniają korzyści królestwu po ich zajęciu; patrz Cechy terenu na stronie 535.</p>"
+        },
+        "Clandestine Business": {
+            "name": "Niejawne Interesy",
+            "description": "<p>Wiesz, że w twoim królestwie są przestępcy, a oni wiedzą, że ty wiesz. Zachęcasz ich do wysyłania rządowi łapówek w postaci zasobów i towarów, ale zwykli obywatele będą bardziej niż zdenerwowani, jeśli się o tym dowiedzą! To zaczyna się jako podstawowy rzut @Check[intrigue|dc:resolve(@kingdom.control.dc)] przeciwko twojemu ST Kontroli, ale w każdej kolejnej turze królestwa, w której prowadzisz Niejawne Interesy, ST wzrasta o 2. Każda tura królestwa, w której nie prowadzisz Niejawnych Interesów, zmniejsza ST o 1 (aż osiągniesz swój ST Kontroli).</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Natychmiast rzuć 2 kośćmi zasobów. Zdobądź PZ równe wynikowi. Dodatkowo zyskujesz 1k4 towarów luksusowych. Opinia publiczna o niczym się nie dowie.</p>\n<p><strong>Sukces</strong> Natychmiast rzuć 2 kośćmi zasobów i zyskaj PZ równe wynikowi lub zyskaj 1k4 towarów luksusowych. Niezależnie od dokonanego wyboru rozejdą się plotki o tym, skąd rząd bierze te \"prezenty\". Zwiększenie niepokojów o 1.</p>\n<p><strong>Porażka</strong> Natychmiast rzuć 1 kością zasobów i zdobądź PZ równe wynikowi. Plotki są poparte relacjami naocznych świadków. Zwiększają niepokój o 1 i korupcję o 1.</p>\n<p><strong>Krytyczna porażkae</strong> Nie zyskujesz nic dzięki tajnym interesom, oprócz wściekłych obywateli. Zwiększa Niepokój o 1k6, Korupcję o 2 i jedną inną wybraną Ruinę o 1.</p>"
+        },
+        "Clear Hex": {
+            "name": "Wyczyść Heks",
+            "description": "<p>Inżynierowie i najemnicy próbują przygotować heks pod budowę osady lub usuwają istniejące ulepszenie, niebezpieczne zagrożenie lub napotkaną przeszkodę. Jeśli próbujesz przygotować heks pod osadę lub zburzyć ulepszenie, które wcześniej zbudowałeś (lub które już znajdowało się na tym heksie), wydaj PZ określone przez najbardziej niegościnną cechę terenu na tym heksie (zobacz pasek boczny Budowanie na trudnym terenie obok). Następnie spróbuj wykonać podstawowy test @Check[engineering|dc:resolve(@kingdom.control.dc)]. Jeśli próbujesz usunąć zagrożenie lub spotkanie, zamiast tego spróbuj testu na @Check[exploration|dc:resolve(@kingdom.control.dc)]. ST tego testu zależy od najwyższego poziomu stworzenia lub zagrożenia w danym heksie (zgodnie z Tabelą 10-5: ST według poziomu, na stronie 503 podręcznika Pathfinder Core Rulebook). Jeśli na heksie, który próbujesz oczyścić, znajdują się ruiny lub istniejąca budowla, twoja akcja nie usuwa fizycznie budynków z tego obszaru i możesz później włączyć te budynki (lub naprawić zrujnowane) do osady, którą zbudujesz w tym miejscu później (patrz strona 542). Niezależnie od użytej umiejętności, zwiększ podstawowy ST o 2, jeśli Heks, który ma zostać oczyszczony, nie jest jeszcze częścią twojego królestwa.</p>\n<hr />\n<p><strong>Krytyczny Sukcess</strong> Heks został pomyślnie oczyszczony. Jeśli wydałeś PZ na wykonanie tej czynności, otrzymasz zwrot połowy kosztów PZ. Jeśli usuwałeś z heksu niebezpieczne stworzenia (ale nie zagrożenia), twoi odkrywcy i najemnicy odzyskują 2 towary luksusowe jako skarb.</p>\n<p><strong>Sukces</strong> Heks został pomyślnie wyczyszczony.</p>\n<p><strong>Porażka</strong> Nie udało ci się wyczyścić Heksa.</p>\n<p><strong>Krytyczna Porażka</strong> Katastrofalnie nie udaje ci się oczyścić heksu i kilku pracowników traci życie. Zyskujesz 1 niepokój.</p>"
+        },
+        "Collect Taxes": {
+            "name": "Zbieranie Podatków",
+            "description": "<p>Poborcy podatkowi podróżują przez ziemie, aby zbierać fundusze na rozwój królestwa. Spróbuj wykonać podstawowy rzut @Check[trade|dc:resolve(@kingdom.control.dc)].</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Twoi poborcy podatkowi odnoszą ogromne sukcesy! Przez pozostałą część tury królestwa zyskujesz premię okoliczności +2 do premii okoliczności przy testach związanych z gospodarką.</p>\n<p><strong>Sukces</strong> Twoi poborcy podatkowi zbierają wystarczająco dużo, aby zapewnić ci premię okoliczności +1 do premii okoliczności do testów opartych na gospodarce do końca tury królestwa. Jeśli próbowałeś zebrać podatki w poprzedniej turze, zwiększ Niepokój o 1.</p>\n<p><strong>Porażka</strong> Jak sukces, ale ludzie są niezadowoleni z podatków - zwiększ Niepokoje o 1 (lub o 2, jeśli próbowałeś zebrać podatki w poprzedniej turze).</p>\n<p><strong>Krytyczna porażka</strong> Poborcy podatkowi napotykają opór ze strony obywateli, a ich próby zebrania podatków są odrzucane. Chociaż poborcom podatkowym nadal udaje się zebrać wystarczającą ilość podatków, aby zaspokoić podstawowe potrzeby rządu, rozgniewali oni obywateli królestwa i zachęcili do buntów. Zwiększ Niepokój o 2 i wybierz jedną Ruinę, aby zwiększyć ją o 1.</p>"
+        },
+        "Concealed": {
+            "name": "Przysłonięty",
+            "description": "<p>Ukryta armia jest trudniejsza do namierzenia i zyskuje premię +2 do testów manewru. Ataki przeciwko niej otrzymują karę -2 do okoliczności. Stan ten trwa tak długo, jak długo trwa zdarzenie zapewniające ukrycie.</p>"
+        },
+        "Cooperative Leadership": {
+            "name": "Zgrane Współprzywódctwo",
+            "description": "<p>Przywódcy potrafią ze sobą współpracować. Kiedy lider używa aktywności królestwa Skupiona Uwaga, aby wesprzeć innego lidera w sprawdzeniu królestwa, premia okoliczności przyznawana za sukces zostaje zwiększona do +3.</p>\n<p>Na 11. poziomie styl współpracy liderów prowadzi ich do coraz większych sukcesów, gdy pracują razem. Kiedy przywódca używa aktywności królestwa \"Skupiona uwaga\", aby wesprzeć test innego przywódcy, traktuje krytyczną porażkę podczas wspomaganego testu jako porażkę. Jeśli twoje królestwo ma co najmniej rangę eksperta w umiejętności użytej do wspomaganego testu, potraktuj porażkę w tym teście jako sukces. (Nie pozwala to na poprawienie krytycznej porażki do sukcesu).</p>"
+        },
+        "Counterattack": {
+            "name": "Kontratak",
+            "description": "<p><strong>Wymagania</strong> @UUID[Compendium.pf2e.kingmaker-features.Item.mHWF5XwUi8RK2lET]{Elastyczna Taktyka}</p>\n<p><strong>Wyzwalacz</strong> Armia, z którą jesteś związany, próbuje wykonać manewr wojenny.</p>\n<hr />\n<p>Twoja armia rzuca się na wroga, gdy ten próbuje wykonać manewr. Wykonaj Atak w walce wręcz przeciwko KP wyzwalającej armii. Kontratak nie wlicza się do kary za wielokrotny atak, a kara za wielokrotny atak nie ma zastosowania do tego ataku.</p>\n<p><strong>Krytyczny Sukces</strong> Zadajesz armii 1 punkt obrażeń i zwiększasz jej wartość @UUID[Compendium.pf2e.kingmaker-features.Item.7LMDwpVijK7x5Jst]{Wstrząśnięcia} o 1.</p>\n<p><strong>Sukces</strong> Zadajesz armii 1 punkt obrażeń.</p>"
+        },
+        "Covering Fire": {
+            "name": "Ogień Osłonowy",
+            "description": "<p><strong>Wymagania</strong> @UUID[Compendium.pf2e.kingmaker-features.Item.lcNZMlMNPUrnMgQ2]{Strzelec Wyborowy}</p>\n<hr />\n<p>Ogień dystansowy twojej armii zapewnia osłonę i ochronę sojuszniczej armii podczas manewrów. Wykonaj atak dystansowy przeciwko KP armii będącej celem ataku.</p>\n<p><strong>Krytyczny Sukces</strong> Zadajesz 2 punkty obrażeń wybranej armii, która nie może podejmować reakcji wywołanych przez manewry wojenne żadnej armii do początku twojej następnej tury.</p>\n<p><strong>Sukces</strong> Zadajesz 1 punkt obrażeń wybranej armii, która nie może podejmować reakcji wywołanych akcjami manewrów wojennych żadnej armii do początku twojej następnej tury.</p>\n<p><strong>Porażka</strong> Twój atak nie zapewnia ognia osłonowego, ale zadajesz celowi 1 punkt obrażeń.</p>\n<p><strong>Krytyczna Porażka</strong> Twoja próba nie powiodła się.</p>"
+        },
+        "Craft Luxuries": {
+            "name": "Stwórz Towary Luksusowe",
+            "description": "<p>Zachęcasz swoich rzemieślników do wytwarzania dóbr luksusowych, a nawet możesz ich w tym wspierać. Rzuć 1 kością zasobów i wydaj PZ równe wynikowi. Następnie spróbuj wykonać podstawowy test @Check[arts|dc:resolve(@kingdom.control.dc)].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Twoi rzemieślnicy przekraczają oczekiwania i wytwarzają ekstrawaganckie towary. Zyskujesz 1k4 towarów luksusowych.</p>\n<p><strong>Sukces</strong> Twoi rzemieślnicy produkują wspaniałe towary. Zyskujesz 1 towar luksusowy.</p>\n<p><strong>Porażka</strong> Twoi rzemieślnicy nie produkują niczego godnego uwagi.</p>\n<p><strong>Krytyczna Porażka</strong> Twoi rzemieślnicy nie tylko nie wyprodukowali niczego godnego uwagi, ale niektórzy skorzystali z okazji, aby przeforsować własne plany lub zarobić więcej, sprzedając na podziemnych rynkach. Zwiększ wartość jednej ze swoich Ruin o 1.</p>"
+        },
+        "Create a Masterpiece": {
+            "name": "Stwórz Arcydzieło",
+            "description": "<p>Zachęcasz artystów ze swojego królestwa do stworzenia i zaprezentowania mistrzowskiego dzieła sztuki, aby wzmocnić reputację królestwa. Spróbuj podstawowego testu @Check[arts|dc:resolve(@kingdom.control.dc)]; wynik wpływa na sławę lub niesławę (w zależności od rodzaju prowadzonego królestwa). Próba stworzenia arcydzieła może zostać podjęta tylko raz na turę królestwa, niezależnie od liczby liderów wykonujących działania.</p>\n<hr />\n<p><strong>Krytyczny Sukcess</strong> Natychmiast zyskaj 1 punkt sławy lub niesławy, a na początku swojej następnej tury królestwa zyskaj 1 dodatkowy punkt sławy lub niesławy. Natychmiast rzuć 2 kośćmi zasobów. Zdobądź PZ równe wynikowi.</p>\n<p><strong>Sukces</strong> Natychmiastowe zdobycie 1 punktu sławy lub niesławy.</p>\n<p><strong>Porażka</strong> Próba stworzenia arcydzieła nie powiodła się.</p>\n<p><strong>Krytyczna Porażka</strong> Próba stworzenia arcydzieła nie tylko kończy się fiaskiem, ale też kończy się w dramatyczny i upokarzający sposób. Tracisz 1 punkt sławy lub niesławy; jeśli nie masz punktów sławy lub niesławy do stracenia, zamiast tego otrzymujesz [[/r 1d4 #Unrest]]{1k4 Niepokoju}.</p>"
+        },
+        "Creative Solution": {
+            "name": "Kreatywne Rozwiązanie",
+            "description": "<p>Współpracujesz z uczonymi, myślicielami i praktykami magicznych i przyziemnych eksperymentów w swoim królestwie, aby wymyślić nowe sposoby rozwiązywania problemów, gdy zwykły biznes po prostu nie działa. Wykonaj test podstawowy @Check[scholarship|dc:resolve(@kingdom.control.dc)].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Możesz skorzystać z tego rozwiązania, aby pomóc w rozpatrzeniu dowolnego testu umiejętności królestwa wykonanego do końca tej tury królestwa. Zrób to, gdy zostanie wykonany test umiejętności królestwa, ale zanim poznasz jego wynik. Natychmiast przerzuć ten test z premią +2 do okoliczności; musisz przyjąć nowy wynik. Jeśli nie użyjesz Kreatywnego Rozwiązania do końca tej tury, utracisz tę korzyść i zamiast tego otrzymasz 10 PD królestwa.</p>\n<p><strong>Sukces</strong> Jak sukces krytyczny, ale kreatywne rozwiązanie kosztuje królestwo 1k4 PZ na badania. Koszt ten jest ponoszony teraz, niezależnie od tego, czy użyjesz kreatywnego rozwiązania, czy nie.</p>\n<p><strong>Porażka</strong> Próba znalezienia kreatywnego rozwiązania kosztuje królestwo 2k6 PZ, ale ostatecznie kończy się porażką. Nie zapewnia ono żadnych korzyści.</p>\n<p><strong>Krytyczna Porażka</strong> Jak porażka, ale twoi uczeni i myśliciele są tak sfrustrowani, że do końca następnej tury królestwa otrzymujesz -1 karę okoliczności do testów opartych na kulturze.</p>\n<p><strong>Specjalne</strong> Nie można wpłynąć na test za pomocą Nadprzyrodzonego Rozwiązania i Kreatywnego Rozwiązania jednocześnie.</p>"
+        },
+        "Crush Dissent": {
+            "name": "Zmiażdżenie Sprzeciwu",
+            "description": "<p>Twoje rządy nie tolerują sprzeciwu i tępią zdrajców, dając im surowy przykład. Raz na turę królestwa, kiedy zyskujesz Niepokój, możesz podjąć próbę stłumienia sprzeciwu, wykonując podstawowy test @Check[warfare|dc:resolve(@kingdom.control.dc)]. W przypadku sukcesu, wzrost Niepokoju zostaje anulowany, ale w przypadku krytycznej porażki, wzrost Niepokoju zostaje podwojony. Ponadto zyskujesz premię statusu +1 do stanu przy sprawdzaniu, jak rozwiązać niebezpieczne wydarzenia w królestwie, które wiążą się z wewnętrznymi kłótniami, takimi jak Waśń.</p>",
+            "prerequisites": [
+                {
+                    "value": "wytrenowany w Wiedzy o Wojskowości"
+                }
+            ]
+        },
+        "Darkvision": {
+            "name": "Widzenie w Ciemności",
+            "description": "<p>W skład armii wchodzi kilku obserwatorów i zwiadowców, którzy posiadają widzenie w ciemności, a reszta żołnierzy została wyszkolona do podążania za ich wskazówkami, dzięki czemu armia funkcjonuje tak, jakby sama posiadała widzenie w ciemności.</p>"
+        },
+        "Defeated": {
+            "name": "Pokonany",
+            "description": "<p>Kiedy armia ma zero punktów wytrzymałości, zostaje pokonana. Pokonana armia nie może wykonywać akcji wojennych. Pokonana armia może zostać przywrócona do 1 punktu wytrzymałości za pomocą aktywności @UUID[Compendium.pf2e.kingmaker-features.Item.1wzNJEvPCuMwJdHe]{Regeneracji Armii} (chociaż podstawowy ST jest zwiększony o 5 dla tego testu). Każdy efekt, który przywraca pokonanej armii co najmniej 1 punkt wytrzymałości, usuwa stan pokonania. Pokonana armia może zostać przesunięta tylko o jeden Heks na raz za pomocą aktywności @UUID[Compendium.pf2e.kingmaker-features.Item.ysKkyZp02RMujObE]{Rozmieszczenia Armii}. Pokonana armia może być @UUID[Compendium.pf2e.kingmaker-features.Item.IWanYXCWh3cvC6ti]{Rozwiązana} normalnie. Nie może być użyta do żadnych innych działań armii, dopóki pozostaje pokonana. Jeśli pokonana armia otrzyma obrażenia, musi odnieść sukces w teście @Check[flat|dc:16] albo będzie @UUID[Compendium.pf2e.kingmaker-features.Item.aWIjuZ4sJI8SnK2D]{Zniszczona}. Jeśli wszystkie armie danej strony zostaną pokonane, zostaną one zniszczone.</p>"
+        },
+        "Defensive Stance": {
+            "name": "Postawa Obronna",
+            "description": "<p><strong>Wymagania</strong> Taktyka Obronna</p>\n<hr />\n<p>Twoja armia chowa się za tarczami, prezentuje broń drzewcową w ścianie ostrzy lub przesuwa się na pozycję, aby chronić sojuszniczą armię, która jest oskrzydlona. Próba @Check[maneuver|defense:maneuver] przeciwko wrogiej armii.</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Docelowa armia sojusznicza nie jest już oskrzydlana przez żadną armię.</p>\n<p><strong>Sukces</strong> Docelowa armia sojusznicza nie jest już oskrzydlana przez armię będącą celem ataku.</p>\n<p><strong>Krytyczna porażka</strong> Twoja postawa obronna nie powiodła się, a twoja armia została oskrzydlona przez wrogą armię będącą celem ataku.</p>"
+        },
+        "Defensive Tactics": {
+            "name": "Taktyka Obronna",
+            "description": "<p>Armia ta jest szczególnie dobra w stosowaniu taktyk obronnych. Armia zyskuje premię +1 do statusu przy testach manewru wykonywanych do @UUID[Compendium.pf2e.kingmaker-features.Item.phtwOol1wETryF7b]{Obrony}. Premia ta wzrasta do +2 na 9. poziomie i +3 na 17. poziomie.</p>\n<p>Armia może użyć taktyczną akcję wojenną @UUID[Compendium.pf2e.kingmaker-features.Item.1U9SbpBDXgsLGlzq]{Postawę Obronną}.</p>",
+            "rules": {
+                "1": {
+                    "label": "Testy Manewrów przeprowadzane na rzecz Obrony"
+                }
+            }
+        },
+        "Demolish": {
+            "name": "Wyburzenie",
+            "description": "<p>Wybierz jedną zajętą parcelę w jednej ze swoich osad i spróbuj wykonać podstawowy test @Check[engineering|dc:resolve(@kingdom.control.dc)] aby zredukować ją do gruzu, a następnie usuń gruz, aby przygotować nową strukturę. W przypadku budowli składających się z wielu działek, musisz wykonać kilka czynności Wyburzenia (lub odnieść krytyczny sukces w tej czynności), aby w pełni oczyścić wszystkie działki. Po rozpoczęciu wyburzania konstrukcji wieloparcelowej wszystkie parcele zajmowane przez tę konstrukcję przestają funkcjonować.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Wybierz jeden z następujących efektów: wyburzasz całą konstrukcję składającą się z wielu działek naraz i oczyszczasz wszystkie działki, które zajmowała, lub odzyskujesz 1k6 towarów (wybranych spośród drewna, kamienia i rudy) z gruzów po wyburzeniu pojedynczej działki.</p>\n<p><strong>Sukces</strong> Z powodzeniem wyburzasz działkę.</p>\n<p><strong>Porażka</strong> Nie udało ci się wyburzyć działki. Pozostaje ona w gruzowisku i nie może być użyta do dalszej budowy, dopóki nie uda ci się jej wyburzyć.</p>\n<p><strong>Krytyczna Porażka</strong> Podobnie jak porażka, ale wypadki podczas wyburzania kosztują życie niektórych pracowników. Zyskujesz 1 niepokój.</p>"
+        },
+        "Deploy Army": {
+            "name": "Rozmieszczenie Armii",
+            "description": "<p>Armia przemieszcza się przez twoje królestwo lub dalej. Ponieważ ta podróż trwa przez cały miesiąc poprzedzający turę królestwa, teren, który armia pokonuje podczas rozmieszczania, może być dość rozległy. Armię można rozmieścić za pomocą testu eksploracji, żeglugi lub magii.</p>\n<p>Kiedy używasz testu eksploracji, wybierz lokalizację w promieniu 20 heksów od aktualnego heksu armii. Jeśli punkt początkowy i końcowy armii są połączone drogą, zwiększ wynik o jeden stopień sukcesu. Policz bezdrożne heksy, które zawierają bagna lub góry, lub każdy heks, na którym musisz przekroczyć rzekę lub jezioro bez pomocy mostu, jako dwa heksy. Możesz wydać rozkaz wymuszenia marszu. Zapewnia to premię +4 do okoliczności podczas testu, ale powoduje, że stan zmęczenia armii wzrasta o 1 (lub o 2, jeśli test się nie powiedzie).</p>\n<p>Kiedy używasz testu żeglugi, punkt początkowy i końcowy armii muszą być połączone zbiornikiem wodnym; wybierz dowolną lokalizację w promieniu 20 heksów wzdłuż tej trasy.</p>\n<p>Musisz być co najmniej mistrzem magii, aby wykonać test magii. Kiedy to zrobisz, wybierz dowolną lokalizację w promieniu 30 heksów od aktualnego heksu armii, a następnie wykonaj test.</p>\n<p>Jeśli rozmieszczenie armii spowoduje przekroczenie granicy twojego królestwa, ST wzrasta o 5. Jeśli rozmieszczenie armii spowoduje przekroczenie granicy wrogiego królestwa, ST wzrasta o 10.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Armia przybywa znacznie szybciej, niż się spodziewałeś; dociera do celu, a następnie staje się skuteczna.</p>\n<p><strong>Sukces</strong> Armia dociera do celu.</p>\n<p><strong>Porażka</strong> Armia dotarła do celu, ale po drodze napotkała pewne problemy. Zwiększ stan zmęczenia armii o 1 i spróbuj wykonać test @Check[flat|dc:6]; W przypadku porażki zmniejsz PW armii o 1.</p>\n<p><strong>Krytyczna Porażka</strong> Zamiast dotrzeć do celu, armia gubi się, dopóki nie wyjdzie z tego stanu. Zwiększ Niepokój o 1k4 i spróbuj wykonać płaski test ST 11; w przypadku porażki zmniejsz PW armii o 1.</p>"
+        },
+        "Destroyed": {
+            "name": "Zniszczony",
+            "description": "<p>Armia została całkowicie zniszczona i nie można jej odbudować - można ją jedynie zastąpić nową armią. Wszelkie wyposażenie armii zostało zniszczone.</p>"
+        },
+        "Dirty Fighting": {
+            "name": "Nieczysta Walka",
+            "description": "<p><strong>Wymagania</strong> @UUID[Compendium.pf2e.kingmaker-features.Item.mHWF5XwUi8RK2lET]{Elastyczna Taktyka}</p>\n<hr />\n<p>Twoja armia używa podstępu, oszustwa i nieuczciwej taktyki, aby przeprowadzić niszczycielski atak na oskrzydloną armię. Wykonaj atak wręcz lub dystansowy przeciwko KP oskrzydlonej armii, która nie znajduje się daleko.</p>\n<p><strong>Krytyczny Sukces</strong> Armia docelowa staje się @UUID[Compendium.pf2e.kingmaker-features.Item.dmzpRlOrorEFUETl]{Zmęczona 2} do początku następnej tury.</p>\n<p><strong>Sukces</strong> Armia będąca celem ataku staje się zmęczona 1 do początku twojej następnej tury.</p>\n<p><strong>Krytyczna Porażka</strong> Atak nie zadaje żadnych obrażeń armii będącej celem ataku, która jest ośmielona nieudaną próbą nieczystej walki. Zmniejsza to wartość zmęczenia armii docelowej o 1.</p>"
+        },
+        "Disband Army": {
+            "name": "Rozwiąż Armię",
+            "description": "<p>Możesz rozwiązać armię bez konieczności sprawdzania jej stanu. Jeśli armia składała się z poborowych z twojego królestwa, żołnierze powracają do statusu obywateli. Jeśli armia rekrutowała się z istot napotkanych w dziczy, wracają one do swoich domów. Rozwiązana armia nie przyczynia się już do wzrostu konsumpcji królestwa.</p>"
+        },
+        "Disengage": {
+            "name": "Odstąpienie",
+            "description": "<p>Twoja armia próbuje oddalić się od wrogich armii, aby zwiększyć dystans między nią a przeciwnikiem.</p>\n<p>Wykonaj test @Check[maneuver|defense:maneuver|roller:self|options:action:disengage] przeciwko każdej twojej armii z @UUID[Compendium.pf2e.kingmaker-features.Item.2IqM1XHELKwARAx1]{Związaniem}.</p>\n<p><strong>Krytyczny Sukces</strong> Twoja armia nie jest już związana z armią będącą celem ataku. Dodatkowo, twoja armia automatycznie przestaje być związana z armiami, przeciwko którym nie wykonałeś jeszcze testu Manewru podczas tej akcji wojennej.</p>\n<p><strong>Sukces</strong> Twoja armia uwalnia się i nie jest już związana z armią będącą celem ataku.</p>\n<p><strong>Porażka</strong> Twoja armia pozostaje związana z armią celu.</p>\n<p><strong>Krytyczna Porażka</strong> Twoja armia pozostaje związana z armią będącą celem ataku i do końca tej tury nie może próbować odłączyć się od armii, z którą jest związana.</p>"
+        },
+        "Distant": {
+            "name": "Wycofanie",
+            "description": "<p>Armia, która znajduje się w stanie oddalenia, zdołała wycofać się na znaczną odległość od wrogich armii i jest potencjalnie gotowa do ucieczki z pola bitwy. Armie mogą próbować ataków dystansowych przeciwko odległym armiom, ale otrzymują karę -5 do tego ataku.</p>"
+        },
+        "Effect: Guard (Critical Success)": {
+            "name": "Efekt: Obrona (Krytyczny Sukces)",
+            "description": "<p>Armia ta zyskuje premię +2 do KP do początku swojej następnej tury; premia ta dotyczy wszystkich ataków.</p>",
+            "rules": {
+                "0": {
+                    "label": "Chroniony"
+                }
+            }
+        },
+        "Effect: Guard (Success)": {
+            "name": "Efekt: Obrona (Sukces)",
+            "description": "<p>Ta armia zyskuje premię +2 do KP do początku następnej tury przeciwko atakom armii będącej celem ataku.</p>",
+            "rules": {
+                "1": {
+                    "label": "Chroniony"
+                }
+            }
+        },
+        "Efficient": {
+            "name": "Wydajność",
+            "description": "<p>Armia wykonała akcję armii z taką szybkością, że można ją wykorzystać do natychmiastowej próby wykonania drugiej akcji armii, ale powoduje to utratę warunku efektywności. Druga akcja armii otrzymuje karę -5 do wyniku testu, a wynik testu drugiej akcji armii nie może przyznać statusu efektywności. Jeśli armia nie podejmie próby wykonania drugiego działania armii, zamiast tego traci status efektywności i zmniejsza wartość jednego wybranego statusu o 1.</p>"
+        },
+        "Endure Anarchy": {
+            "name": "Przetrwać Anarchię",
+            "description": "<p>Twoje królestwo trzyma się razem nawet w obliczu skrajnego zagrożenia. Jeśli Niepokój w królestwie wynosi 6 lub więcej i używasz aktywności królestwa, która zmniejsza Niepokój, zmniejsz Niepokój o dodatkowy 1. Nie popadniesz w anarchię, dopóki Niepokój w królestwie nie osiągnie 24 (patrz ostatni akapit kroku 2: Dostosuj Niepokój na stronie 538).</p>",
+            "prerequisites": [
+                {
+                    "value": "Wierność 14"
+                }
+            ]
+        },
+        "Engaged": {
+            "name": "Związany",
+            "description": "<p>Armia znajdująca się w zwarciu z jedną lub kilkoma wrogimi armiami staje się związana. Armia musi być związana, aby móc wykonywać ataki wręcz. Jeśli armia jest zaangażowana i próbuje wykonać manewr wojenny, który spowodowałby jej odłączenie się, prowokuje to reakcje wszystkich armii wroga, z którymi była związana.</p>"
+        },
+        "Engines of War": {
+            "name": "Silniki Wojny",
+            "description": "<p><em><strong>Uwaga</strong>: Podstawowe armie oblężnicze automatycznie znają Silniki Wojny i muszą \"wydać\" na nie swoją pierwszą taktykę.</em></p>\n<hr />\n<p>Silniki oblężnicze nie mogą być wyposażone w sprzęt. Nie mogą atakować @UUID[Compendium.pf2e.kingmaker-features.Item.2IqM1XHELKwARAx1]{Zaangażowanych} armii. Są trudniejsze do zniszczenia ze względu na wyższe punkty wytrzymałości niż inne podstawowe armie. Silnik oblężniczy może atakować i niszczyć fortyfikacje za pomocą ataków dystansowych w ramach akcji @UUID[Compendium.pf2e.kingmaker-features.Item.qCxyuNhzaaYlYBum]{Bitwa} lub @UUID[Compendium.pf2e.kingmaker-features.Item.HLu1o1RzCZxWjOJJ]{Przytłaczające Bombardowanie}.</p>"
+        },
+        "Envy of the World": {
+            "name": "Zawiść Świata",
+            "description": "<p>Twoje królestwo jest jednym z najważniejszych narodów na świecie. Za pierwszym razem w turze królestwa, gdy twoje królestwo zyska Niepokój lub Ruinę, zignoruj ten wzrost. Możesz zignorować kolejne wzrosty Niepokojów lub Ruiny w późniejszych turach, ale za każdym razem musisz wydać punkt Sławy lub Niesławy. Maksymalna liczba punktów sławy lub niesławy wzrasta o 1.</p>"
+        },
+        "Establish Farmland": {
+            "name": "Utworzenie Gruntów Rolnych",
+            "description": "<p><strong>Wymagania</strong> Dominującą cechą terenu na heksie są równiny lub wzgórza; heks znajduje się pod wpływem jednej z twoich osad.</p>\n<hr />\n<p>Sadzisz rośliny i hodujesz zwierzęta na stałych farmach, ranczach i innych uprawach, aby stworzyć pola uprawne. Jeśli próbujesz założyć pola uprawne na heksie, na którym przeważają równiny, musisz wydać 1 PZ, a test jest przeciwny do twojego ST kontroli. Jeśli celujesz w heks, w którym przeważają wzgórza, musisz wydać 2 PZ, a test jest przeciwko twojemu ST Kontroli + 5.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Tworzysz dwa sąsiadujące ze sobą heksy pól uprawnych zamiast jednego. Jeśli heks docelowy był heksem wzgórz, dodatkowy heks może być heksem wzgórz lub równin; w przeciwnym razie dodatkowy heks musi być heksem równin. Jeśli odpowiedni heks nie jest dostępny, potraktuj ten wynik jak zwykły sukces.</p>\n<p><strong>Sukces</strong> Ustanawiasz jeden Heks ziemi uprawnej.</p>\n<p><strong>Porażka</strong> Nie udało ci się ustanowić heksu pola uprawnego.</p>\n<p><strong>Krytyczna Porażka</strong> Nie udało ci się założyć heksu pól uprawnych, a twoja próba potencjalnie spowodowała rozprzestrzenienie się zarazy. Na początku każdej z dwóch następnych faz Wydarzenia podejmij próbę @Check[flat|dc:6]; W przypadku porażki twoje królestwo doświadcza wydarzenia \"Klęska Nieurodzaju\" na tym i wszystkich sąsiednich Heksach.</p>"
+        },
+        "Establish Settlement": {
+            "name": "Ustanowienie Osady",
+            "description": "<p><strong>Wymagania</strong> Heks, na którym zakładana jest osada, został oczyszczony i obecnie nie znajduje się na nim żadna osada (w tym posiadłość).</p>\n<hr />\n<p>Opracowujesz plany, zbierasz zasoby, zachęcasz mieszkańców i ustalasz granice, aby założyć nową osadę w Heksie. Wykonaj podstawowy test @Check[engineering|dc:resolve(@kingdom.control.dc)], Przemysłu, Polityki lub Nauki. Jeśli nie możesz zapłacić PZ wymaganych przez wynik tego testu, potraktuj wynik jako krytyczną porażkę. Osada zawsze zaczyna jako wioska. Więcej informacji na temat budowania osad znajduje się na stronie 540.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zakładasz osadę w dużej mierze z pomocą entuzjastycznych wolontariuszy. Wydaj [[/r 1d6 #RP]]{1k6 PZ}.</p>\n<p><strong>Sukces</strong> Zakładasz osadę. Wydaj [[/r 3d6 #RP]]{3k6 PZ}.</p>\n<p><strong>Porażka</strong> Zakładasz osadę, ale nieefektywnie i dużym kosztem. Wydaj [[/r 6d6 #RP]]{6k6 PZ}.</p>\n<p><strong>Krytyczna Porażka</strong> Nie udało się założyć osady.</p>"
+        },
+        "Establish Trade Agreement": {
+            "name": "Zawarcie Umowy Handlowej",
+            "description": "<p><strong>Wymagania</strong> Utrzymujesz stosunki dyplomatyczne z grupą, z którą chcesz zawrzeć umowę.</p>\n<p>Wysyłasz grupę kupców, aby zawarli umowę handlową między twoim królestwem a grupą, z którą nawiązałeś stosunki dyplomatyczne. Jeśli żeglowna rzeka łączy twoje królestwo z terytorium drugiej grupy, możesz spróbować wykonać test żeglugi, aby zawrzeć umowę handlową. Jeśli stopień biegłości w magii w twoim królestwie to Mistrz lub wyższy, możesz wykonać test magii. W przeciwnym razie należy wykonać test Handlu. ST tego testu to albo ST Negocjacji grupy (patrz pasek boczny) albo ST Kontroli twojego królestwa, w zależności od tego, który z nich jest wyższy.</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Udało ci się zawrzeć umowę handlową z celem, a twoi kupcy wrócili z prezentami! Natychmiast rzuć 2 kośćmi zasobów, a następnie zdobądź PZ równe wynikowi rzutu.</p>\n<p><strong>Sukces</strong> Udało ci się zawrzeć umowę handlową.</p>\n<p><strong>Porażka</strong> Twoi handlowcy dotarli do celu, ale muszą osłodzić transakcję, aby zabezpieczyć umowę handlową. Natychmiast rzuć 2 kośćmi zasobów, a następnie wydaj PZ równe wynikowi tego rzutu. Jeśli to zrobisz, pomyślnie zawrzesz umowę handlową, w przeciwnym razie próba zakończy się niepowodzeniem.</p>\n<p><strong>Krytyczna porażka</strong> Twoja umowa handlowa jest całkowicie przegrana, a kupcy nie wracają. Zyskujesz 1 Niepokój i do końca następnej tury królestwa otrzymujesz karę -1 do wszystkich testów związanych z gospodarką.</p>"
+        },
+        "Establish Work Site": {
+            "name": "Utworzenie Miejsca Pracy",
+            "description": "<p>Zatrudniasz ekipę robotników, aby udali się na heks, na którym znajduje się drewno, ruda lub kamień do pozyskania. Wydaj PZ zgodnie z najbardziej niegościnnym terenem heksu (patrz sekcja Budowanie na trudnym terenie na stronie 519). Następnie spróbuj wykonać podstawowy test @Check[engineering|dc:resolve(@kingdom.control.dc)]. Obozy drwali mogą być zakładane na każdym heksie, który zawiera znaczną ilość terenu leśnego. Kopalnie i kamieniołomy mogą być zakładane na każdym heksie, który zawiera znaczną ilość wzgórz lub gór.</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Zakładasz miejsce pracy w tym heksie i odkrywasz niespodziewanie bogate zasoby wysokiej jakości towarów. Do końca następnej tury królestwa wszystkie plony towarów z tego miejsca są podwajane.</p>\n<p><strong>Sukces</strong> Użytkownik ustanawia miejsce pracy w heksie.</p>\n<p><strong>Porażka</strong> Użytkownik nie ustanowi miejsca pracy w heksie.</p>\n<p><strong>Krytyczna porażka</strong> Nie tylko nie udało ci się stworzyć miejsca pracy, ale także straciłeś kilku pracowników w wyniku wypadku, bandytyzmu, okrutnego potwora lub innego nieprzewidzianego zdarzenia. Zyskujesz 1 Niepokój.</p>"
+        },
+        "Expansion Expert": {
+            "name": "Ekspert ds. Ekspansji",
+            "description": "<p>Twoje królestwo lepiej rozszerza swoje terytorium. Zyskujesz premię okoliczności +2 do testów umiejętności wykonywanych w celu zdobycia Heksa i możesz podjąć próbę zdobycia Heksa maksymalnie dwa razy podczas tury królestwa.</p>\n<p>Na 9. poziomie możesz podjąć próbę zdobycia Heksa do trzech razy podczas tury królestwa.</p>"
+        },
+        "Experienced Leadership": {
+            "name": "Doświadczone Przywództwo",
+            "description": "<p>Zainwestowane role przywódcze w królestwie zapewniają teraz premię statusu +2 do testów królestwa związanych z kluczową umiejętnością danej roli przywódczej.</p>\n<p>Na 16. poziomie premia ta wzrasta do +3 do statusu.</p>"
+        },
+        "Explosive Shot": {
+            "name": "Wybuchowy Strzał",
+            "description": "<p>Ataki dystansowe armii eksplodują i rozpryskują ogień, odłamki lub inny niszczący materiał we wszystkich kierunkach. Za każdym razem, gdy armia trafia krytycznie armię znajdującą się w innej odległości atakiem dystansowym, zadaje 1 punkt dodatkowych obrażeń innej wybranej armii wroga znajdującej się w innej odległości. Możesz użyć taktyczną akcję wojenną @UUID[Compendium.pf2e.kingmaker-features.Item.HLu1o1RzCZxWjOJJ]{Przytłaczające Bombardowanie} z armią.</p>"
+        },
+        "False Retreat": {
+            "name": "Fałszywy Odwrót",
+            "description": "<p><strong>Wymagania</strong> Elastyczna Taktyka</p>\n<p><strong>Wyzwalacz</strong> Twojej armii udaje się test morale.</p>\n<hr />\n<p>Twoja armia udaje porażkę, aby oszukać armię wroga. Podejmij próbę @Check[morale|defense:morale|roller:self] przeciwko armii docelowej.</p>\n<p><strong>Krytyczny Sukces</strong> Armia będąca celem ataku zostaje zaskoczona podstępem twojej armii. Staje się @UUID[Compendium.pf2e.kingmaker-features.Item.ibcMcEGRbPRtk9Pu]{Oskrzydlona} i nie jest w stanie podejmować reakcji do początku swojej następnej tury.</p>\n<p><strong>Sukces</strong> Armia będąca celem ataku zostaje zaskoczona podstępem twojej armii i zostaje oskrzydlona do początku swojej następnej tury.</p>\n<p><strong>Krytyczna Porażka</strong> Wróg przewidział twoją taktykę i postanowił wykorzystać sytuację. Twoja armia zostaje oskrzydlona do początku twojej następnej tury.</p>"
+        },
+        "Fame and Fortune": {
+            "name": "Szczęście i Sława",
+            "description": "<p>Rozgłos o wspaniałości waszego królestwa rozprzestrzenia się zewsząd, przyciągając gości, którzy chcą zobaczyć pokaz waszej wielkości i złożyć wyrazy czci. Za każdym razem, gdy osiągniecie krytyczny sukces w dowolnym teście umiejętności królestwa podczas fazy aktywności tury królestwa, zyskujecie 1 dodatkową Kość Zasobów na początku następnej tury królestwa.</p>"
+        },
+        "Favored Land": {
+            "name": "Ulubiona Ziemia",
+            "description": "<p>Teren twojej krainy staje się ulubionym terenem królestwa - terenem dzikiej przyrody, z którym ludność czuje najsilniejsze więzi emocjonalne i do którego chętnie przybywają zbieracze surowców. Raz na turę królestwa, podczas etapu Aktywności w regionie, gracz może podjąć dwie akcje regionu jednocześnie, o ile obie akcje mają miejsce w tym samym heksie, a heks ten zawiera ten sam teren, co serce królestwa. Otrzymujesz karę -2 do testów umiejętności królestwa wykonywanych podczas tych dwóch działań.</p>"
+        },
+        "Feint": {
+            "name": "Finta",
+            "description": "<p><strong>Wymagania</strong> Elastyczna Taktyka</p>\n<hr />\n<p>Twoja armia przeprowadza atak sondujący, mający na celu oszukanie wroga, by myślał, że atakujesz z jednej strony, podczas gdy twoje prawdziwe natarcie ma miejsce gdzie indziej.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Obrona armii będącej celem ataku zostaje odrzucona; jest ona @UUID[Compendium.pf2e.kingmaker-features.Item.ibcMcEGRbPRtk9Pu]{Oskrzydlona} do końca twojej tury.</p>\n<p><strong>Sukces</strong> Armia będąca celem ataku zostaje oszukana, ale tylko na chwilę. Zostaje oskrzydlona przed kolejnym atakiem wręcz, który twoja armia wykona przeciwko niej przed końcem twojej bieżącej tury.</p>\n<p><strong>Krytyczna Porażka</strong> Wróg przewidział twój podstęp i wykorzystał przewagę. Zostajesz oskrzydlony przez armię będącą celem ataku do końca swojej następnej tury.</p>"
+        },
+        "Field Triage": {
+            "name": "Pomoc w Terenie",
+            "description": "<p>Żołnierze armii są biegli w stosowaniu awaryjnych metod leczenia ran. Armia zyskuje taktyczną akcję wojenną @UUID[Compendium.pf2e.kingmaker-features.Item.agjqRWTTIWHwiKsd]{Bitewna Medycyna}.</p>"
+        },
+        "Fine Living": {
+            "name": "Dobra Jakość Życia",
+            "description": "<p>Twoi ludzie świętują twoje przywództwo, dając ci uczty i bogactwa. Wszystkie postacie powiązane z królestwem cieszą się dobrym standardem życia (Pathfinder Core Rulebook 294) bez ponoszenia żadnych kosztów, kiedy tylko znajdą się na terenie królestwa. Wszystkie postacie przebywające na wrogich pustkowiach, w lochach pełnych potworów lub w inny sposób odcięte od swoich obywateli muszą jak zwykle zapewnić sobie wyżywienie, nawet jeśli znajdują się w granicach królestwa.</p>\n<p>Zyskujesz premię okoliczności +1 do wszystkich testów Rzemiosła lub Zarabiania w swoim królestwie.</p>"
+        },
+        "Flaming Shot": {
+            "name": "Ognisty Strzał",
+            "description": "<p>Armia atakuje pociskami potraktowanymi alchemicznymi lub magicznymi olejami, które zapalają się podczas wystrzału. Kiedy twojej armii uda się Atak dystansowy, armia będąca celem ataku musi wykonać próbę @Check[maneuver|dc:resolve(@actor.strikes.ranged.variants.0.mod + 10)] przeciwko atakowi ST twojej armii; jeśli się nie powiedzie, Atak zadaje [[/r 1 #damage]] dodatkowy punkt obrażeń.</p>"
+        },
+        "Flexible Tactics": {
+            "name": "Elastyczna Taktyka",
+            "description": "<p>Armia stosuje niekonwencjonalne taktyki. Możesz użyć  taktyczne działania wojenne @UUID[Compendium.pf2e.kingmaker-features.Item.G2eBcOnUHb3yT7JL]{Nieczysta Walka} i @UUID[Compendium.pf2e.kingmaker-features.Item.Hi4LKGOKe6yMDOH5]{Finta} i @UUID[Compendium.pf2e.kingmaker-features.Item.8wjiF3ctXUjP9oyX]{Kontratak} i reakcje taktyczne @UUID[Compendium.pf2e.kingmaker-features.Item.AOFU8pOTMjVdiyNd]{Fałszywy Odwrót} z armią.</p>"
+        },
+        "Focused Attention": {
+            "name": "Skupiona Uwaga",
+            "description": "<p>Poświęcasz czas, by skupić się na wsparciu innego przywódcy w jakimś działaniu. Wybierz innego przywódcę i umiejętność królestwa, a następnie podejmij próbę sprawdzenia ST 20 przy użyciu wybranej umiejętności. Jeśli ci się powiedzie, przyznasz temu przywódcy premię okoliczności +2 do jednego testu królestwa przy użyciu tej umiejętności, pod warunkiem, że przywódca wykona test umiejętności w tej samej turze królestwa. Atut Zgrane Współprzywództwo zwiększa skuteczność tego działania.</p>"
+        },
+        "Focused Devotion": {
+            "name": "Skupione Oddanie",
+            "description": "<p>Armia jest szczególnie lojalna wobec twojej sprawy. Armia zyskuje premię +1 do statusu przy testach morale wykonywanych na @UUID[Compendium.pf2e.kingmaker-features.Item.8XXylMGJuqe1ozMk]{Mobilizację}. Premia ta wzrasta do +2 na 9. poziomie i +3 na 17. poziomie.</p>\n<p>Armia może użyć taktyczną akcję wojenną @UUID[Compendium.pf2e.kingmaker-features.Item.ggVahjiAlVICpiPA]{Prowokacja}.</p>",
+            "rules": {
+                "0": {
+                    "label": "Testy Morale przeprowadzane na rzecz Mobilizacji"
+                }
+            }
+        },
+        "Fortified": {
+            "name": "Ufortyfikowany",
+            "description": "<p>Armia zajmuje pozycję obronną w wyniku działania Obsadzenie Armii. Podczas gdy armia jest ufortyfikowana, wrogie armie nie mogą być związane z armią, a armia nie może być związana z wrogimi armiami. Ufortyfikowana armia zyskuje premię +4 do KP i do testów morale wykonywanych w celu zebrania się. Ufortyfikowana armia, która użyje wojennej akcji manewru, natychmiast traci stan ufortyfikowania.</p>"
+        },
+        "Fortified Fiefs": {
+            "name": "Umocnione Lenna",
+            "description": "<p>Wasi wasale poważnie podchodzą do obowiązku ochrony swoich poddanych, a inżynierowie kładą nacisk na silną obronę podczas budowania osad i umocnień. Zyskujecie premię okoliczności +2 do testów wykonywanych w ramach aktywności Umacniania Heksów oraz działań związanych z budową lub naprawą Koszar, Zamku, Garnizonu, Twierdzy, Kamiennego Muru lub Częstokołu. Dodatkowo, otrzymujecie premię statusu +1 do wszystkich testów królestwa wykonywanych podczas niebezpiecznych wydarzeń, które mają bezpośredni wpływ na obronę waszych osad.</p>",
+            "prerequisites": [
+                {
+                    "value": "wytrenowany w Obronie"
+                }
+            ]
+        },
+        "Fortify Hex": {
+            "name": "Umocnienie Heksa",
+            "description": "<p>Rozkazujesz swoim inżynierom zbudować chronione obozowisko, takie jak fort lub barbakan, które będzie służyć jako posterunek obronny na tym heksie. Wydaj PZ zgodnie z najbardziej niegościnnym terenem heksu (patrz sekcja Budowanie na trudnym terenie na stronie 519). Następnie spróbuj wykonać podstawowy test @Check[defense|dc:resolve(@kingdom.control.dc)]. Ufortyfikowany Heks zapewnia dodatkową premię w działaniach wojennych (patrz Dodatek 3), ale także daje podróżującym Postaciom graczy miejsce do odpoczynku, które uniemożliwia wędrującym potworom przerwanie odpoczynku.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Znajdujesz pozycję obronną dla swojej fortyfikacji i sprawnie kończysz budowę. Otrzymujesz zwrot połowy PZ wydanych na budowę na danym Heksie, a następnie zmniejszasz Niepokój o 1.</p>\n<p><strong>Sukces</strong> Tworzysz fortyfikację w tym heksie. Zmniejsz niepokój o 1.</p>\n<p><strong>Porażka</strong> Nie udało ci się ufortyfikować heksu.</p>\n<p><strong>Krytyczna Porażka</strong> Próba kończy się katastrofą. Nie tylko nie udaje ci się zbudować konstrukcji, ale tracisz kilku robotników w wyniku wypadku, bandytyzmu, okrutnego potwora lub innego nieprzewidzianego zdarzenia. Zyskujesz 1 Niepokój.</p>"
+        },
+        "Free and Fair": {
+            "name": "Wolność i Sprawiedliwość",
+            "description": "<p>Jesteście znani z przejrzystości i uczciwości w przeprowadzaniu wyborów, nominacji i innych zmian w rządzie, co wzbudza ogromne zaufanie publiczne. Zyskujecie premię okoliczności +2 do testów Wierności wykonywanych w ramach działań związanych z Nowym Przywództwem i Przysięgą Wierności. Jeśli nie powiedzie się lub krytycznie nie powiedzie się wam taki test, możecie wydać 2 PZ, aby powtórzyć test (ale bez premii +2 okoliczności); próba ta dodaje cechę Fortuna. Musicie przyjąć wynik drugiego rzutu, nawet jeśli jest on gorszy od pierwotnego.</p>"
+        },
+        "Garrison Army": {
+            "name": "Obsadzanie Armii",
+            "description": "<p>Przemieszczasz armię do fortyfikacji i przydzielasz ją do jej strzeżenia. Aby móc strzec fortyfikacji, armia musi znajdować się na heksie zawierającym schronienie, osadę lub miejsce pracy. Jeśli armia stacjonuje na polu Schronienia, należy wykonać podstawowy test @Check[defense|dc:resolve(@kingdom.control.dc)]. Jeśli stacjonujesz w osadzie, wykonaj podstawowy test @Check[politics|dc:resolve(@kingdom.control.dc)]. Jeśli garnizon armii znajduje się w Heksie Miejsca Pracy, należy wykonać podstawowy test @Check[engineering|dc:resolve(@kingdom.control.dc)]. ST tego testu wzrasta o 5, jeśli Heks nie jest częścią twojego królestwa, lub o 10, jeśli lokalizacja jest częścią wrogiego królestwa.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Armia zostaje ufortyfikowana do momentu jej rozmieszczenia. Dodatkowo efektywność obsadzania zmniejsza Zużycie tej armii o 2 (do minimum 1) do momentu jej rozmieszczenia.</p>\n<p><strong>Sukces</strong> Armia zostaje ufortyfikowana do momentu jej rozmieszczenia.</p>\n<p><strong>Porażka</strong> Armia zostaje ufortyfikowana do czasu rozpoczęcia następnej tury królestwa, kiedy to musisz ponownie użyć tej czynności, aby utrzymać stan ufortyfikowany.</p>\n<p><strong>Krytyczna Porażka</strong> Twoja armia wchodzi w konflikt z lokalnymi obywatelami, nadużywa ich władzy, dopuszcza się zaniedbania czujności i/lub prowokuje konfrontacje tam, gdzie nie jest potrzebna. Nie zostaje ona ufortyfikowana, a ty nie możesz próbować ponownie stacjonować tej armii w tej lokalizacji przez 4 tury królestwa. Zwiększa Niepokój o 1.</p>"
+        },
+        "Gather Livestock": {
+            "name": "Gromadzenie Żywego Inwentarza",
+            "description": "<p>Wykonaj podstawowy test @Check[wilderness|dc:resolve(@kingdom.control.dc)] do zbierania nadmiaru żywego inwentarza od lokalnych dzikich zwierząt, rancz i farm. Generuje to szereg towarów spożywczych.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zyskuje 1k4 towarów żywnościowych.</p>\n<p><strong>Sukces</strong> Zyskaj 1 towar żywnościowy.</p>\n<p><strong>Porażka</strong> Nie zyskuje żadnych towarów żywnościowych.</p>\n<p><strong>Krytyczna Porażka</strong> Tracisz 1k4 towarów żywnościowych z powodu zepsucia. Jeśli nie masz żywności do stracenia, zyskujesz 1 Niepokój.</p>"
+        },
+        "Go Fishing": {
+            "name": "Wędkarstwo",
+            "description": "<p><strong>Wymagania</strong> Musi posiadać co najmniej jeden heks z rzeką lub jeziorem.</p>\n<hr />\n<p>Wykonaj podstawowy test @Check[boating|dc:resolve(@kingdom.control.dc)] by łowić ryby w rzekach i jeziorach twojego królestwa.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zyskuje 1k4 towarów żywnościowych.</p>\n<p><strong>Sukces</strong> Zdobądź 1 towar żywnościowy.</p>\n<p><strong>Porażka</strong> Nie zyskuje żadnych towarów żywnościowych.</p>\n<p><strong>Krytyczna Porażka</strong> Tracisz kilku rybaków w wyniku tragicznych wypadków; zyskujesz 1 Niepokój.</p>"
+        },
+        "Guard": {
+            "name": "Straż",
+            "description": "<p>Twoja armia wydaje akcję wojenną na przyjęcie postawy obronnej - podniesienie tarcz, skupienie się na parowaniu ataków lub szukanie osłony. Spróbuj wykonać @Check[maneuver|defense:maneuver|roller:self|options:action:guard] przeciwko armii docelowej.</p>\n<p><strong>Krytyczny Sukces</strong> Twoja armia otrzymuje premię +2 do KP do początku twojej następnej tury; premia ta ma zastosowanie do wszystkich ataków przeciwko tej armii, nie tylko od armii będącej celem akcji.</p>\n<p>@UUID[Compendium.pf2e.kingmaker-features.Item.EmfxjNH1uxtDDqZu]{Efekt: Obrona (Krytyczny Sukces)}</p>\n<p><strong>Sukces</strong> Twoja armia zyskuje premię +2 do KP do początku twojej następnej tury przeciwko atakom armii będącej celem akcji.</p>\n<p>@UUID[Compendium.pf2e.kingmaker-features.Item.rF8Nsas5KrrBEeqr]{Efekt: Obrona (Sukces)}</p>\n<p><strong>Porażka</strong> Twoja armia nie zdołała obronić się przed armią będącą celem akcji.</p>\n<p><strong>Krytyczna Porażka</strong> Twoja armia ponosi spektakularną porażkę w obronie przed wrogą armią i staje się @UUID[Compendium.pf2e.kingmaker-features.Item.oVhkdym3D6TiTbrN]{Ugrzęźnięta 1}.</p>"
+        },
+        "Harvest Crops": {
+            "name": "Żniwa",
+            "description": "<p>Wykonaj podstawowy test @Check[agriculture|dc:resolve(@kingdom.control.dc)] do zbierania dzikich pokarmów lub nadwyżek plonów z gospodarstw rolnych.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zyskuje 1k4 towarów żywnościowych.</p>\n<p><strong>Sukces</strong> Zyskaj 1 towar żywnościowy.</p>\n<p><strong>Porażka</strong> Nie zyskuje żadnych towarów żywnościowych.</p>\n<p><strong>Krytyczna Porażka</strong> Tracisz 1k4 żywności z powodu zepsucia; jeśli nie masz żywności do stracenia, zyskujesz 1 Niepokój.</p>"
+        },
+        "Hire Adventurers": {
+            "name": "Wynajęcie Poszukiwaczy Przygód",
+            "description": "<p>Chociaż gracze mogą sami walczyć z trwającymi wydarzeniami, często bardziej efektywne jest wynajęcie poszukiwaczy przygód. Kiedy wynajmujesz poszukiwaczy przygód, aby pomogli ci zakończyć trwające wydarzenie, ST jest równy twojemu ST Kontroli skorygowanemu o modyfikator poziomu wydarzenia. Rzuć 1 kością zasobów i wydaj PZ równe wynikowi za każdym razem, gdy próbujesz wykonać tę czynność.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Kończysz trwające wydarzenie.</p>\n<p><strong>Sukces</strong> Trwające wydarzenie nie kończy się, ale gracz otrzymuje premię +2 do okoliczności, aby rozstrzygnąć wydarzenie podczas następnej fazy wydarzeń.</p>\n<p><strong>Porażka</strong> Nie udało ci się zakończyć trwającego wydarzenia. Jeśli ponownie spróbujesz zakończyć trwające wydarzenie, koszt w PZ wzrośnie do 2 kości zasobów.</p>\n<p><strong>Krytyczna Porażka</strong> Jako porażka, ale wieści szybko rozchodzą się po regionie - nie można już próbować zakończyć tego trwającego wydarzenia, wynajmując Poszukiwaczy Przygód.</p>"
+        },
+        "Hold the Line": {
+            "name": "Utrzymać Pozycję",
+            "description": "<p>Armia wyszkoliła się w utrzymywaniu pozycji nawet w obliczu przeważających liczebnie przeciwników. Armia zyskuje premię +1 do statusu przy testach morale wykonywanych, by oprzeć się ucieczce, a jej próg ucieczki jest równy 1/4 jej całkowitej liczby punktów wytrzymałości (zaokrąglonej w górę).</p>",
+            "rules": {
+                "1": {
+                    "label": "Testy Morale przeprowadzane na rzecz Rozgromienia"
+                }
+            }
+        },
+        "Improve Lifestyle": {
+            "name": "Poprawa Komfortu Życia",
+            "description": "<p>Wykonaj podstawowy test @Check[politics|dc:resolve(@kingdom.control.dc)] aby skorzystać ze skarbca królestwa i poprawić jakość życia swoich obywateli. Ta czynność może zostać wykonana tylko podczas fazy handlu w turze królestwa.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Twój nacisk na poprawę stylu życia zapewnia obywatelom znaczną ilość wolnego czasu na zajęcia rekreacyjne. Do końca tury królestwa zyskujesz premię +2 do okoliczności przy testach opartych na kulturze.</p>\n<p><strong>Sukces</strong> Poprawa stylu życia pomaga obywatelom cieszyć się życiem. Do końca tury królestwa zyskujesz premię +1 do okoliczności przy testach opartych na kulturze.</p>\n<p><strong>Porażka</strong> Jak sukces, ale nadwyrężyłeś swój skarbiec. Do końca tury królestwa otrzymujesz karę -1 do testów związanych z gospodarką.</p>\n<p><strong>Krytyczna Porażka</strong> Twoja próba poprawienia stylu życia kończy się fatalnie, ponieważ elementy przestępcze w twoim królestwie nadużywają twojej hojności. Przez resztę tury królestwa otrzymujesz -1 karę okoliczności do testów ekonomicznych, zyskujesz 1 niepokój i dodajesz 1 do wybranej ruiny.</p>"
+        },
+        "Increased Ammunition": {
+            "name": "Zwiększona Amunicja",
+            "description": "<p>Zwiększasz o 2 liczbę ataków dystansowych, których może użyć twoja armia w każdym spotkaniu wojennym. Tę taktykę można stosować wielokrotnie; za każdym razem zwiększasz maksymalną liczbę ataków dystansowych armii o 2.</p>"
+        },
+        "Infiltration": {
+            "name": "Infiltracja",
+            "description": "<p>Możesz wysłać szpiegów, by zebrali informacje na temat sąsiedniego narodu, kultu lub gildii złodziei w twoich granicach, niezdobytego regionu, a nawet niezbadanego miejsca na przygodę. Możesz też po prostu wysłać szpiegów, by zbadali aktualny stan twojego królestwa. Spróbuj podstawowego testu @Check[intrigue|dc:resolve(@kingdom.control.dc)].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Dowiadujesz się czegoś cennego lub pomocnego. Jeśli infiltrowałeś konkretny cel, GM decyduje, czego się dowiesz, ale informacje są dokładne i precyzyjne. Na przykład, jeśli infiltrowałeś niezbadane ruiny, możesz dowiedzieć się, że miejsce to jest zaatakowane przez czające się pajęczyny i roje pająków. Jeśli badałeś kondycję swojego królestwa, twoi szpiedzy ujawnili proste metody radzenia sobie z niezadowoleniem obywateli, pozwalając ci wybrać jedną z następujących opcji: zmniejszenie niepokojów o 1k4 lub zmniejszenie wybranej ruiny o 1.</p>\n<p><strong>Sukces</strong> Dowiadujesz się czegoś przydatnego o celu, ale informacje są niejasne i nieprecyzyjne. Na przykład, jeśli infiltrowałeś te same ruiny, o których wspomniałeś w krytycznym sukcesie powyżej, możesz dowiedzieć się, że jakaś aberracja wykorzystuje ruiny jako swoją kryjówkę. Jeśli badałeś stan zdrowia królestwa, twoi szpiedzy dowiedzieli się wystarczająco dużo, byś mógł podjąć działania. Zmniejsz Niepokój w królestwie o 1.</p>\n<p><strong>Porażka</strong> Twoi szpiedzy nie dowiedzieli się niczego ważnego, ale sami nie zostali skompromitowani.</p>\n<p><strong>Krytyczna Porażka</strong> Szpiedzy już nigdy się nie odezwą, ale ktoś na pewno! Otrzymujesz karę okolicznościową -2 do wszystkich testów królestwa do końca następnej tury królestwa, ponieważ kontr-infiltracja ze strony nieznanego wroga zakłóca wewnętrzne funkcjonowanie twojego królestwa.</p>"
+        },
+        "Insider Trading": {
+            "name": "Poufne Wymiany Informacji",
+            "description": "<p>Twoi czołowi obywatele dzielą się cennymi informacjami biznesowymi między sobą i ze współpracownikami z innych krain, a także zatrudniają się nawzajem, aby zapewnić siłę roboczą potrzebną do napędzania produkcji. Gracz otrzymuje premię +1 statusu za działania związane z zakładaniem miejsc pracy, zawieraniem umów handlowych i handlem towarami. Ponadto na początku każdej tury królestwa gracz otrzymuje 1 dodatkową kość zasobów.</p>",
+            "prerequisites": [
+                {
+                    "value": "wytrenowany w Przemyśle"
+                }
+            ]
+        },
+        "Inspiring Entertainment": {
+            "name": "Natchniona Rozrywka",
+            "description": "<p>Sztukmistrzowie i artyści rozrywkowi waszego królestwa są utalentowani i płodni, a nowych sztuk, oper, powieści, muzyki, rzeźb, obrazów i innych form rozrywki dla obywateli nigdy nie brakuje, nawet w czasach niepokojów. Podczas sprawdzania niepokojów w fazie utrzymania w turze królestwa, możesz rzucić testem opartym na kulturze, a nie na lojalności, aby określić wynik. Twoje królestwo zyskuje również premię statusu +2 do wszystkich testów umiejętności opartych na kulturze za każdym razem, gdy w królestwie występuje co najmniej 1 Niepokój.</p>"
+        },
+        "Irrigation": {
+            "name": "Nawadnianie",
+            "description": "<p><strong>Wymagania</strong> Kontrolujesz heks sąsiadujący z rzeką lub jeziorem, który sam nie zawiera rzeki lub jeziora.</p>\n<hr />\n<p>Gracz wysyła robotników do budowy dróg wodnych, kanałów lub systemów odwadniających w celu odprowadzania wody z obszarów, które mają naturalny dostęp do rzeki lub jeziora. Wydaj PZ zgodnie z najbardziej niegościnną cechą terenu na danym heksie (patrz sekcja Budowanie na trudnym terenie na stronie 519). Następnie spróbuj wykonać podstawowy test @Check[engineering|dc:resolve(@kingdom.control.dc)].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Heks zyskuje cechę terenu rzeki lub jeziora (lub zmieniasz efekty poprzedniej krytycznej porażki w Nawadnianiu w tym heksie na porażkę); współpracuj z GM, aby określić, gdzie te cechy pojawiają się w heksie. Ponadto twoi robotnicy byli wydajni i szybcy, a ty odzyskujesz połowę PZ wydanych na budowę dróg wodnych.</p>\n<p><strong>Sukces</strong> Jako sukces, ale bez odzyskiwania PZ.</p>\n<p><strong>Porażka</strong> Nie udaje się zbudować działającego systemu lub przywrócić poprzedniej krytycznej porażki, a Heks nie otrzymuje cechy terenu rzeki lub jeziora.</p>\n<p><strong>Krytyczna Porażka</strong> Podobnie jak porażka, ale próby nawadniania są tak bezużyteczne, że stają się siedliskiem chorób. Zdobądź 1 Niepokój. Od tego momentu, na początku fazy Wydarzeń twojej tury królestwa, podejmij próbę @Check[flat|dc:4]. ST tego płaskiego testu wzrasta o 1 za każdy Heks w królestwie, który zawiera krytycznie nieudaną próbę Nawadniania. Jeśli nie uda ci się wykonać tego płaskiego testu, twoje królestwo zostanie dotknięte wydarzeniem Plaga, oprócz innych wydarzeń, które może mieć. Możesz spróbować wykonać tę czynność ponownie w późniejszej turze królestwa, aby cofnąć krytycznie nieudaną próbę nawadniania.</p>"
+        },
+        "Keen Eyed": {
+            "name": "Bystre Oko",
+            "description": "<p>W skład armii wchodzi kilku szczególnie bystrych obserwatorów i zwiadowców. Armia zyskuje premię +2 do statusu przy testach inicjatywy.</p>"
+        },
+        "Keep up the Pressure": {
+            "name": "Utrzymuj Presję",
+            "description": "<p>Szybkie i zdecydowane polecenia dowódcy pomagają armii atakować dokładniej. Jeśli armia atakuje ten sam cel po raz drugi w rundzie, jej kara za wielokrotny atak wynosi -4 zamiast -5, a jeśli atakuje tę samą armię po raz trzeci w rundzie, jej kara za wielokrotny atak wynosi -8 zamiast -10.</p>"
+        },
+        "Kingdom Assurance": {
+            "name": "Pewność Królestwa",
+            "description": "<p>Nawet jeśli w innych obszarach sprawy idą źle, możesz liczyć na konsekwencję w wykonywaniu działań królestwa przy użyciu wybranej umiejętności. Wybierz jedną umiejętność królestwa, w której twoje królestwo jest wyszkolone. Raz na turę królestwa, podczas próby sprawdzenia tej umiejętności, możesz zrezygnować z rzutu i zamiast tego przyjąć wynik równy 10 + premia do biegłości; nie stosuj żadnych innych premii, kar ani modyfikatorów do tego wyniku.</p>\n<p><strong>Specjalne</strong> Możesz wybrać ten atut wielokrotnie. Za każdym razem wybierz inną umiejętność i uzyskaj korzyści z tego atutu dla tej umiejętności.</p>",
+            "prerequisites": [
+                {
+                    "value": "wytrenowany w co najmniej trzech umiejętnościach"
+                }
+            ]
+        },
+        "Life Of Luxury": {
+            "name": "Luksusowe Życie",
+            "description": "<p>Wasi ludzie zapewniają wam wszelkie wygody. Ta zasada jest identyczna z zasadą Dobra Jakość Życia, ale wszyscy przywódcy korzystają z ekstrawaganckiego standardu życia (Core Rulebook 294) bez ponoszenia żadnych kosztów, kiedy tylko znajdują się w królestwie.</p>\n<p>Zyskujecie premię okoliczności +2 do wszystkich testów Rzemiosła lub Zarabiania w swoim królestwie.</p>"
+        },
+        "Liquidate Resources": {
+            "name": "Upłynnienie Zasobów",
+            "description": "<p>Gospodarka królestwa może upłynnić zasoby w sytuacji awaryjnej, gdy skończą się fundusze. Za pierwszym razem podczas tury królestwa, gdy jesteś zmuszony wydać PZ w wyniku nieudanego testu umiejętności lub niebezpiecznego wydarzenia, a wydatek ten obniża twoją wartość do 0 PZ , możesz zamiast tego zmniejszyć swoją wartość PZ do 1 i potraktować ten wydatek tak, jakby został w pełni opłacony. Na początku następnej tury królestwa rzuć 4 kośćmi zasobów mniej niż normalnie.</p>",
+            "prerequisites": [
+                {
+                    "value": "Ekonomia 14"
+                }
+            ]
+        },
+        "Live off the Land": {
+            "name": "Życie z Uprawy Ziemi",
+            "description": "<p>Armia jest wyszkolona do samowystarczalności i utrzymuje się z polowań i zbieractwa, gdy przebywa w dziczy. Jeśli podczas fazy utrzymania w turze królestwa armia ta znajduje się na heksie, na którym nie ma osady, i jeśli armia nie jest obsadzona garnizonami, zmniejsza ona swoje zużycie o 1.</p>"
+        },
+        "Lost": {
+            "name": "Zagubieni",
+            "description": "<p>Gdy próba rozmieszczenia armii w nowej lokalizacji nie powiedzie się, może ona zostać zagubiona. Zagubiona armia nie może wykonywać żadnych akcji innych niż @UUID[Compendium.pf2e.kingmaker-features.Item.1wzNJEvPCuMwJdHe]{Regeneracja Armii}, i to tylko w celu usunięcia stanu zagubienia. Kiedy armia odzyskuje stan zagubienia, MG decyduje o nowej lokalizacji armii (zazwyczaj jest to przybliżony punkt środkowy między punktem początkowym armii a jej zamierzonym celem).</p>"
+        },
+        "Low-Light Vision": {
+            "name": "Widzenie w Słabym Świetle",
+            "description": "<p>Armia składa się z kilku obserwatorów i zwiadowców, którzy mają widzenie w słabym świetle, a reszta żołnierzy została przeszkolona, aby podążać za ich przykładem, dzięki czemu armia działa tak, jakby miała widzenie w słabym świetle.</p>"
+        },
+        "Manage Trade Agreements": {
+            "name": "Zarządzaj Umowami Handlowymi",
+            "description": "<p>Wysyłasz agentów do obsługi zawartych umów handlowych. Wydaj 2 PZ za każdą umowę handlową, którą chcesz zarządzać. Następnie spróbuj wykonać podstawowy test @Check[trade|dc:resolve(@kingdom.control.dc)]. Jeśli w poprzedniej turze zarządzałeś umowami handlowymi, zwiększ ten ST o 5.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Na początku następnej tury królestwa gracz otrzymuje 1 dodatkową kość zasobów za każdą umowę handlową i 1 wybrany towar za każdą umowę handlową (nie więcej niż połowa tych towarów może być luksusowa).</p>\n<p><strong>Sukces</strong> Jak krytyczny sukces, ale musisz wybrać między zdobyciem kości zasobów lub towarów.</p>\n<p><strong>Porażka</strong> Otrzymujesz 1 PZ za każdą umowę handlową na początku swojej następnej tury.</p>\n<p><strong>Krytyczna Porażka</strong> Nie odnosisz żadnych korzyści, ponieważ twoich kupców i handlarzy spotkał pech na drodze. Nie możesz zarządzać umowami handlowymi przez 1 turę królestwa.</p>"
+        },
+        "Merciless": {
+            "name": "Bezlitosny",
+            "description": "<p>Przed tą armią trudno uciec. ST Manewru armii zyskuje premię +2 do statusu, gdy inne armie próbują wykonać przeciwko niej testy Manewru podczas próby  @UUID[Compendium.pf2e.kingmaker-features.Item.Pu5bptxLrKFyEzFh]{Odstąpienia}.</p>\n<p>Armia ta może korzystać z taktycznej akcji wojennej @UUID[Compendium.pf2e.kingmaker-features.Item.Z6jMZgAxI1zRO7Sl]{Atak z Pełną Mocą}.</p>"
+        },
+        "Mired": {
+            "name": "Ugrzęźnięcie ",
+            "description": "<p>Ruch armii jest poważnie utrudniony. Może ugrzęznąć w błocie, śniegu, zaroślach, gruzach lub podobnym terenie, być obciążona ciężkimi ładunkami lub z jakiegokolwiek innego powodu. Ugrzęźnięcie zawsze ma wartość. Ugrzęźnięta armia otrzymuje karę okolicznościową do wszystkich manewrów równą jej wartości ugrzęźnięcia i do testów @UUID[Compendium.pf2e.kingmaker-features.Item.ysKkyZp02RMujObE]{Rozmieszczenia Armii}. Jeśli armia kiedykolwiek ugrzęźnie 4, staje się @UUID[Compendium.pf2e.kingmaker-features.Item.d5CJgabylXtTD2qj]{Przygwożdżona}.</p>"
+        },
+        "Muddle Through": {
+            "name": "Poradzimy sobie",
+            "description": "<p>Wasi ludzie są niezależni i zajmują się drobnymi sprawami w królestwie, nie pozwalając im narastać w większe problemy. Zwiększcie dwa progi Ruiny o 1, a jeden z nich o 2.</p>",
+            "prerequisites": [
+                {
+                    "value": "wytrenowany w Przyrodnictwie"
+                }
+            ]
+        },
+        "New Leadership": {
+            "name": "Nowe Przywództwo",
+            "description": "<p>Gracz ogłasza awans postaci na stanowisko przywódcze, niezależnie od tego, czy jest ona nowo mianowanym przywódcą, czy tylko zmienia rolę przywódczą. Zwykle wykonujesz tę czynność na początku tury królestwa, ale jeśli nieoczekiwane wydarzenia (takie jak śmierć postaci) usuną lidera z roli przywódczej, możesz natychmiast użyć czynności nowego przywództwa, aby spróbować przypisać nowego lidera do tej roli, nawet poza turą królestwa (stosując odpowiednio karę za wakat dla tej roli). Podejmij próbę podstawowego testu umiejętności @Check[intrigue|dc:resolve(@kingdom.control.dc)], @Check[politics|dc:resolve(@kingdom.control.dc)], @Check[statecraft|dc:resolve(@kingdom.control.dc)], lub @Check[warfare|dc:resolve(@kingdom.control.dc)]—podczas gdy każda z tych umiejętności może być wykorzystana, każda z nich jest szczególnie odpowiednia do przypisania dwóch konkretnych ról przywódczych.</p>\n<ul>\n<li>Intryga: Przyznaje premię okoliczności +2 do testów przydzielania emisariuszy i skarbników.</li>\n<li>Polityka: Przyznaje premię okoliczności +2 do testów przydzielania doradców i władców.</li>\n<li>Rządzenie: Przyznaje premię +2 do okoliczności przy sprawdzaniu przydziału magistrów i wicekrólów.</li>\n<li>Wojskowość: Przyznaje premię +2 do okoliczności przy sprawdzaniu przydziału generałów i strażników.</li>\n</ul>\n<p>Władcy są szczególnie trudni do przydzielenia; kiedy wykonujesz tę czynność, aby przydzielić nowego Władcę, otrzymujesz karę okoliczności -4 do sprawdzenia umiejętności i jeśli nie osiągniesz krytycznego sukcesu, otrzymujesz 1 dodatkowy Niepokój. Niezależnie od tego, czy jednocześnie przydzielasz przywódcę, czy nie, możesz również użyć tej czynności, aby spróbować ponownie wybrać cztery role przywódcze, które zainwestowałeś. Pozwala na to każdy wynik inny niż krytyczna porażka.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Lud kocha nowego przywódcę. Przywódca natychmiast zapewnia korzyści związane z objęciem nowej roli i zyskuje premię okoliczności +1 do wszystkich testów umiejętności królestwa, których spróbuje przed końcem następnej tury królestwa.</p>\n<p><strong>Sukces</strong> Ludzie akceptują nowego lidera. Lider natychmiast zapewnia korzyści związane z objęciem nowej roli.</p>\n<p><strong>Porażka</strong> Lud nie jest przekonany do nowego przywódcy. Przywódca otrzymuje karę okoliczności -1 do wszystkich testów okoliczności, które próbuje wykonać w ramach swoich działań podczas fazy aktywności każdej tury królestwa. Pod koniec następnej tury królestwa przywódca może wykonać dowolny test umiejętności podstawowej oparty na lojalności, aby zjednać sobie ludność. Przywódca może próbować wykonać ten test na koniec każdej tury królestwa, dopóki mu się to nie uda. Sukces usuwa tę karę, ale krytyczna porażka skutkuje zmianami opisanymi w sekcji Krytyczna porażka poniżej.</p>\n<p><strong>Krytyczna Porażka</strong> Lud odrzuca nowego przywódcę. Rola przywódcy jest traktowana jako nieobsadzona, a gracz musi podjąć próbę jej ponownego przydzielenia za pomocą działania Nowy przywódca na początku następnej tury królestwa. Niepokój wzrasta o 1.</p>"
+        },
+        "Offensive Gambit": {
+            "name": "Ofensywny Gambit",
+            "description": "<p><strong>Wymagania</strong> Masz co najmniej jedną armię na tym samym polu co armia przeciwnika.</p>\n<hr />\n<p>Rozkazujesz atak na wrogą armię, powodując rozpoczęcie starcia wojennego po zakończeniu tej tury królestwa. Test nie jest konieczny, jeśli chcesz zaatakować wroga bez próby uzyskania przewagi w inicjatywie. Jeśli chcesz uzyskać przewagę poprzez zaskoczenie wroga, wykonaj test Intrygi. Jeśli chcesz zyskać przewagę poprzez zastraszenie wroga, wykonaj test Działań Wojennych. W obu przypadkach ST jest równy ST Zwiadu wrogiej armii.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Twoje podejście zaskakuje lub zastrasza wroga. Twoje armie w tym heksie zyskują premię +2 do okoliczności przy testach inicjatywy, a jedna wroga armia wybrana przez drużynę w tym heksie zostaje wstrząśnięta 1.</p>\n<p><strong>Sukces</strong> Twoje podejście daje ci przewagę. Twoje armie w tym heksie zyskują premię +2 do okoliczności przy testach inicjatywy.</p>\n<p><strong>Porażka</strong> Nie zyskujesz żadnej przewagi w bitwie.</p>\n<p><strong>Krytyczna Porażka</strong> Nie tylko nie udało ci się uzyskać przewagi, ale siły wroga przewidziały atak. Wrogie armie znajdujące się w tym heksie w czasie Gambitu Ofensywnego zyskują premię +4 do okoliczności przy testach inicjatywy we wszystkich wynikających z tego starciach wojennych.</p>"
+        },
+        "Opening Salvo": {
+            "name": "Salwa Otwierająca",
+            "description": "<p>Twoja armia została przeszkolona do oddawania pierwszego strzału w kierunku odległych wrogów. W pierwszej rundzie starcia wojennego, jeśli twoja tura nastąpi przed turą armii przeciwnika, możesz rozpocząć starcie ze swoją @UUID[Compendium.pf2e.kingmaker-features.Item.8upne4E6Q7Da5T5w]{Wycofaną} armią od wszystkich armii wroga.</p>"
+        },
+        "Outfit Army": {
+            "name": "Wyposażenie Armii",
+            "description": "<p>Zapewniasz swojej armii lepszy sprzęt. Wybierz rodzaj sprzętu, który chcesz zapewnić swojej armii, z listy rozpoczynającej się na stronie 574. Poziom wybranego wyposażenia musi być równy lub niższy od poziomu armii. Jeśli wytwarzasz lub kupujesz ekwipunek, poziom wybranego ekwipunku musi być równy lub niższy od poziomu twojego królestwa. Jeśli rozdajesz zasoby zdobyte w bitwie, poziom wybranego sprzętu musi być równy lub niższy od najwyższego poziomu armii wroga pokonanej w tej bitwie. Jeśli kupujesz sprzęt, ta czynność wymaga podstawowego rzutu umiejętności @Check[trade|dc:resolve(@kingdom.control.dc)] i kosztuje standardową ilość PZ za ekwipunek; nie możesz kupić magicznego ekwipunku, chyba że twoje królestwo ma co najmniej rangę eksperta w magii. Jeśli rozdajesz ekwipunek zdobyty w walce, czynność ta wymaga podstawowego testu @Check[warfare|dc:resolve(@kingdom.control.dc)] i nie kosztuje PZ.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Sprzęt okazał się wyjątkowo łatwy do wyposażenia, a armia stała się wydajna.</p>\n<p><strong>Sukces</strong> Sprzęt jest wystarczający, a armia zostaje w niego wyposażona natychmiast.</p>\n<p><strong>Porażka</strong> Sprzęt okazuje się bezużyteczny i próba wyposażenia armii kończy się niepowodzeniem. Jeśli wydałeś PZ na sprawdzenie, zostaną one zwrócone.</p>\n<p><strong>Krytyczna Porażka</strong> Jak porażka, ale zużyte PZ nie są zwracane.</p>"
+        },
+        "Outflank": {
+            "name": "Flankowanie",
+            "description": "<p><strong>Wymagania</strong> @UUID[Compendium.pf2e.kingmaker-features.Item.Y8Gpb1Ma8w3Gb8qX]{Lekkomyślne Flankowanie}, nie jesteś związany.</p><hr /><p>Wysyłasz swoją armię wokół flanki wroga, aby uzyskać lepszą pozycję do ataku i zepchnąć przeciwnika w nieład. Wykonaj test @Check[maneuver|defense:maneuver] przeciwko armii będącej celem ataku.</p>\n<p><strong>Krytyczny Sukces</strong> Armia będąca celem ataku staje się @UUID[Compendium.pf2e.kingmaker-features.Item.ibcMcEGRbPRtk9Pu]{Oskrzydlona} do początku twojej następnej tury. Możesz wybrać, czy chcesz zostać @UUID[Compendium.pf2e.kingmaker-features.Item.2IqM1XHELKwARAx1]{Związany} z tą armią, czy nie.</p>\n<p><strong>Sukces</strong> Armia będąca celem ataku jest oskrzydlona do początku twojej następnej tury. Jesteś teraz związany z tą armią.</p>\n<p><strong>Krytyczna Porażka</strong> Nie doceniasz pozycji armii będącej celem ataku, przez co twoja armia zostaje oskrzydlona do początku twojej następnej tury.</p>"
+        },
+        "Outflanked": {
+            "name": "Oskrzydlony",
+            "description": "<p>Armia ma wrogów nadciągających z wielu kierunków i musi podzielić swoje siły, aby poradzić sobie z zagrożeniami z każdej strony. Armia otrzymuje karę okoliczności -2 do swojego KP.</p>"
+        },
+        "Overrun": {
+            "name": "Najazd",
+            "description": "<p><em><strong>Uwaga</strong>: Podstawowe armie kawalerii automatycznie znają Najazd i muszą \"wydać\" na niego swoją pierwszą taktykę.</em></p>\n<hr />\n<p>Armie kawalerii zyskują premię +1 do statusu przy atakach bronią przeciwko piechocie i armiom harcowników, ale otrzymują karę -1 do statusu przy rzutach manewrowych i testach morale przeciwko atakom obszarowym i mentalnym.</p>",
+            "rules": {
+                "0": {
+                    "label": "kontra Piechota i Harcownik"
+                },
+                "1": {
+                    "label": "kontra Ataki Obszarowe lub Psychiczne"
+                }
+            }
+        },
+        "Overwhelming Bombardment": {
+            "name": "Przytłaczające Bombardowanie",
+            "description": "<p><strong>Wymagania</strong> @UUID[Compendium.pf2e.kingmaker-features.Item.ZSUPsqeMBDTaX2H4]{Wybuchowy Strzał}</p>\n<hr />\n<p>Twoje machiny oblężnicze skupiają cały swój ogień na fortyfikacji. Ta akcja wojenna liczy się jako użycie dwóch ataków dystansowych w celu wyczerpania strzałów armii. Wykonaj Atak dystansowy przeciwko KP wybranej fortyfikacji.</p>\n<p><strong>Krytyczny Sukces</strong> Zadajesz 2 pkt obrażeń fortyfikacji. Zadajesz również 1 punkt obrażeń maksymalnie dwóm wybranym przez siebie armiom znajdującym się w obrębie fortyfikacji.</p>\n<p><strong>Sukces</strong> Zadajesz 1 punkt obrażeń fortyfikacji i dodatkowy 1 punkt obrażeń albo fortyfikacji, albo armii wewnątrz fortyfikacji (wybór należy do ciebie).</p>\n<p><strong>Porażka</strong> Zadajesz 1 obrażenie fortyfikacji.</p>\n<p><strong>Krytyczna Porażka</strong> Nie zadajesz żadnych obrażeń, a twoja armia staje się @UUID[Compendium.pf2e.kingmaker-features.Item.ibcMcEGRbPRtk9Pu]{Oskrzydlona} do początku swojej następnej tury.</p>"
+        },
+        "Pinned": {
+            "name": "Przygwożdżony",
+            "description": "<p>Armia nie może się swobodnie poruszać. Ma status @UUID[Compendium.pf2e.kingmaker-features.Item.ibcMcEGRbPRtk9Pu]{Oskrzydlony} i nie może używać żadnych manewrów wojennych. Przygwożdżona armia nie może być @UUID[Compendium.pf2e.kingmaker-features.Item.ysKkyZp02RMujObE]{rozmieszczona}.</p>"
+        },
+        "Pledge of Fealty (Trained)": {
+            "name": "Przysięga Wierności (Wyszkolenie)",
+            "description": "<p>Gdy twoi przedstawiciele napotkają wolnych posiadaczy, uchodźców, niezależne grupy lub inne grupy jednostek zebrane na pustyni, które nie są jeszcze częścią narodu, możesz zaoferować im miejsce w swoim królestwie, zapewniając im korzyści w postaci ochrony, bezpieczeństwa i dobrobytu w zamian za ich lojalność. Korzyści przyznawane królestwu mogą być bardzo różne, ale często objawiają się jako jednorazowe dobrodziejstwa dla twoich towarów lub unikalne premie przeciwko niektórym rodzajom wydarzeń. Tekst przygody w tej kampanii zawiera liczne przykłady grup, które mogą przyjąć przysięgę wierności. Możesz spróbować sprawdzić tę umiejętność za pomocą Intrygi, Rządzenia państwem lub Wojny; jednak niektóre grupy będą lepiej (lub gorzej) reagować na określone umiejętności. ST to ST Negocjacji grupy (patrz pasek boczny na stronie 519).</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Grupa staje się częścią królestwa gracza, zapewniając określone dobrodziejstwo lub przewagę wymienione we wpisie danej grupy. Jeśli do tej pory nie zająłeś heksu, na którym znajduje się grupa, natychmiast to robisz, zyskując 10 PD królestwa i zwiększając rozmiar królestwa o 1 (wpływa to na wszystkie statystyki określane przez rozmiar; patrz strona 532). Jeśli Heks nie graniczy z twoim królestwem, staje się terytorium drugorzędnym, a testy związane z tą lokalizacją otrzymują karę do Kontroli.</p>\n<p><strong>Sukces</strong> Jak sukces, ale nie zajmujesz Heksu, w którym znajduje się grupa. Natychmiast rzuć 1 kością zasobów. Musisz wydać PZ równe wynikowi, aby zintegrować grupę ze swoim królestwem.</p>\n<p><strong>Porażka</strong> Grupa odmawia złożenia przysięgi wierności. Możesz spróbować nakłonić ich do złożenia przysięgi wierności w następnej turze. Zwiększ Niepokój o 1.</p>\n<p><strong>Krytyczna Porażka</strong> Grupa odmawia złożenia ci przysięgi - co więcej, nigdy nie złoży przysięgi wierności twojemu królestwu, chyba że w trakcie gry nastąpią znaczące zmiany lub działania ze strony Graczy (z zastrzeżeniem zgody GM). Potencjalnie gwałtowne odrzucenie twojej oferty przez grupę zwiększa Niepokój o 2 i zwiększa wybraną przez ciebie Ruinę o 1.</p>"
+        },
+        "Practical Magic": {
+            "name": "Praktyczna Magia",
+            "description": "<p>Magia zajmuje honorowe miejsce w waszym społeczeństwie, a wasi ludzie włączają ją do swojej codziennej pracy, aby ułatwić sobie życie. Zyskujecie premię statusu +1 do testów magii i możecie używać magii zamiast inżynierii do testów. Ponadto, w miarę jak władający magią bohaterowie niezależni uznają wasz naród za wygodne miejsce do życia i pracy, zmniejszacie koszt korzystania z aktywności Wynajęcie poszukiwaczy przygód do 1 PZ.</p>",
+            "prerequisites": [
+                {
+                    "value": "wytrenowany w Magii"
+                }
+            ]
+        },
+        "Prognostication": {
+            "name": "Prognozowanie",
+            "description": "<p>Magowie twojego królestwa odczytują znaki i doradzają, jak najlepiej przygotować się na przyszłe wydarzenia. Wykonaj podstawowy test @Check[magic|dc:resolve(@kingdom.control.dc)].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Jeśli w tej turze ma miejsce losowe wydarzenie w królestwie, rzuć dwukrotnie, aby określić, które wydarzenie ma miejsce. Gracze wybierają, który z dwóch wyników nastąpi, a królestwo zyskuje premię +2 do okoliczności podczas rozpatrywania wydarzenia.</p>\n<p><strong>Sukces</strong> Zyskujesz premię +1 do okoliczności przy testach rozstrzygania losowych wydarzeń w królestwie w tej turze.</p>\n<p><strong>Porażka</strong> Twoi magowie nie otrzymują boskiego wsparcia.</p>\n<p><strong>Krytyczna Porażka</strong> Twoi magowie dostarczają niedokładnych odczytów przyszłości. W tej turze automatycznie dochodzi do losowego wydarzenia w królestwie. Rzuć dwa razy, aby określić wydarzenie, które ma miejsce; MG decyduje, który z dwóch wyników ma miejsce.</p>"
+        },
+        "Provide Care": {
+            "name": "Zapewnij Opiekę",
+            "description": "<p>Wykonaj podstawowy test @Check[defense|dc:resolve(@kingdom.control.dc)] aby zorganizować i zachęcić uzdrowicieli, aptekarzy, medyków i innych opiekunów w swoich osadach do zapewnienia opieki i wsparcia obywatelom w potrzebie.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zapewniasz ludziom nieoczekiwane wsparcie. Zmniejsz Niepokój o 1 i zmniejsz jedną wybraną Ruinę o 1.</p>\n<p><strong>Sukces</strong> Twoja opieka łagodzi zmartwienia i obawy ludności; zmniejsza Niepokój o 1.</p>\n<p><strong>Porażka</strong> Nie zapewniasz obywatelom żadnej godnej uwagi opieki, ale przynajmniej nie pogarszasz sytuacji.</p>\n<p><strong>Krytyczna Porażka</strong> Próba zapewnienia opieki nie powiodła się. Zwiększ swój Niepokój lub wybraną Ruinę o 1.</p>"
+        },
+        "Pull Together": {
+            "name": "Ciągnijmy wspólnie!",
+            "description": "<p>Możecie polegać na waszym ludzie, a ich szybkie podejmowanie decyzji sprawia, że większość projektów nie zbacza zbytnio z toru. Raz na turę królestwa, gdy wyrzucicie krytyczną porażkę podczas testu umiejętności królestwa, spróbujcie wykonać płaski test ST 11. Jeśli się powiedzie, obywatele posłuchają wezwania do dodatkowej pracy w celu złagodzenia skutków katastrofy; wynik testu poprawianej umiejętności królestwa potraktujcie jako porażkę. ST tego płaskiego testu wzrasta o 5 za każdym razem, gdy go użyjecie, ale spada o 1 (do minimum 11) za każdą turę królestwa nieużycia.</p>",
+            "prerequisites": [
+                {
+                    "value": "wytrenowany w Polityce"
+                }
+            ]
+        },
+        "Purchase Commodities": {
+            "name": "Zakup Towarów",
+            "description": "<p>Możesz wydać PZ na zakup towarów, ale jest to droższe niż ich zbieranie lub poleganie na umowach handlowych. Kupując towary, wybierz towar, który chcesz kupić (żywność, drewno, towary luksusowe, ruda lub kamień). Wydaj 8 PZ, jeśli kupujesz towary luksusowe, lub 4 PZ, jeśli kupujesz inne towary. Następnie spróbuj wykonać podstawowy test @Check[trade|dc:resolve(@kingdom.control.dc)].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Natychmiast zyskujesz 4 towary wybranego typu i 2 towary dowolnego innego typu (z wyjątkiem luksusów).</p>\n<p><strong>Sukces</strong> Otrzymujesz 2 towary wybranego typu.</p>\n<p><strong>Porażka</strong> Otrzymujesz 1 towar wybranego typu.</p>\n<p><strong>Krytyczna Porażka</strong> Nie otrzymujesz żadnych towarów.</p>"
+        },
+        "Quality of Life": {
+            "name": "Wygodne Życie",
+            "description": "<p>Prężna gospodarka królestwa sprawia, że wygody cywilizacyjne są łatwiej dostępne dla wszystkich, a nawet większe luksusy są łatwiejsze do zdobycia. Za pierwszym razem, gdy zdobędziesz towary luksusowe w turze królestwa, zwiększ sumę zdobytych towarów o 1. Wszystkie twoje osady są traktowane jako o 1 poziom wyższe niż ich rzeczywisty poziom w celu określenia, jakie rodzaje magicznych przedmiotów mogą być oferowane do sprzedaży na ich rynkach i w sklepach.</p>"
+        },
+        "Quell Unrest": {
+            "name": "Stłumienie Zamieszek",
+            "description": "<p>Wysyłasz swoich agentów wśród obywateli z zadaniem stłumienia sprzeciwu i uspokojenia niepokojów. Możesz spróbować podstawowego testu @Check[arts|dc:resolve(@kingdom.control.dc)], @Check[folklore|dc:resolve(@kingdom.control.dc)], @Check[intrigue|dc:resolve(@kingdom.control.dc)], @Check[magic|dc:resolve(@kingdom.control.dc)], @Check[politics|dc:resolve(@kingdom.control.dc)], lub @Check[warfare|dc:resolve(@kingdom.control.dc)] aby Stłumić Niepokoje, ale nigdy nie można użyć tej samej umiejętności w kolejnych turach królestwa. Tej czynności nie można wykonać więcej niż raz na turę królestwa.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zmniejszenie niepokojów o [[/r 1d6]].</p>\n<p><strong>Sukces</strong> Zmniejsz niepokój o 1.</p>\n<p><strong>Porażka</strong> Nie udało ci się zmniejszyć Niepokoju.</p>\n<p><strong>Krytyczna Porażka</strong> Nie tylko nie udaje ci się zmniejszyć niepokojów, ale wręcz podsycasz gniew wśród mieszkańców. Wybierz jedną z następujących opcji: Zwiększ niepokój o 1k4 lub zwiększ liczbę wybranych ruin o 1.</p>"
+        },
+        "Quick Recovery": {
+            "name": "Szybka Odnowa",
+            "description": "<p>Wasze królestwo prędko odzyskuje siły po niebezpieczeństwie i klęsce. Za każdym razem, gdy wykonujecie test umiejętności, aby zakończyć trwające szkodliwe wydarzenie w królestwie, zyskujecie premię statusu +4 do tego testu.</p>",
+            "prerequisites": [
+                {
+                    "value": "Stabilność 14"
+                }
+            ]
+        },
+        "Rally": {
+            "name": "Mobilizacja",
+            "description": "<p>Przywódcy armii starają się podnieść morale żołnierzy i zwalczyć skutki strachu i paniki. Podejmij próbę @Check[morale|defense:morale|roller:self|options:action:rally] przeciwko wybranej armii przeciwnika.</p>\n<p><strong>Krytyczny Sukces</strong> Jeśli twoja armia jest @UUID[Compendium.pf2e.kingmaker-features.Item.aZImSBBmTHff2POP]{Rozgromiona}, traci ten status. Zmniejsz wartość @UUID[Compendium.pf2e.kingmaker-features.Item.7LMDwpVijK7x5Jst]{Wstrząśnienia} o 2.</p>\n<p><strong>Sukces</strong> Zmniejsza stan wstrząśnięcia twojej armii o 1.</p>\n<p><strong>Krytyczna Porażka</strong> Próba zjednoczenia nie powiodła się - stan wstrząśnięcia armii wzrósł o 1.</p>"
+        },
+        "Reckless Flankers": {
+            "name": "Lekkomyślne Flankowanie",
+            "description": "<p>Twoja armia potrafi otaczać swoich wrogów i odwracać ich uwagę, kosztem zbytniego rozproszenia i większej podatności na ataki. Kiedy używasz akcji wojennej @UUID[Compendium.pf2e.kingmaker-features.Item.wHoXoyci1lddRR2R]{Naprzód} aby skutecznie związać się z armią, możesz przyjąć karę -2 do swojego KP, aby zyskać premię +1 do rzutów ataku. Jeśli to zrobisz, modyfikatory te pozostaną w mocy, dopóki nie przestaniesz być związany.</p>\n<p>Możesz użyć taktycznej akcji wojennej @UUID[Compendium.pf2e.kingmaker-features.Item.dEdTJgaaYiDitp5O]{Flankowanie}.</p>",
+            "rules": {
+                "0": {
+                    "label": "Lekkomyślne Flankowanie"
+                }
+            }
+        },
+        "Recover Army": {
+            "name": "Regeneracja Armii",
+            "description": "<p>Kiedy armia doświadcza złego losu, może zostać dotknięta negatywnymi stanami. Możesz użyć aktywności Regeneracja Armii, aby pozbyć się dolegliwości za pomocą testu umiejętności podstawowej (ten ST wzrasta o 5, jeśli próbujesz odzyskać siły po pokonanym stanie); umiejętność wymagana do testu zależy od dolegliwości (patrz tabela na stronie 569).</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Zmniejszasz wartość efektu o 2 (lub, w przypadku rannej armii, zwiększasz jej PW o 2 do wartości maksymalnej). Jeśli dana przypadłość nie ma wartości, zostaje usunięta.</p>\n<p><strong>Sukces</strong> Jak sukces krytyczny, ale zmniejszasz wartość efektu o 1 (lub w przypadku rannej armii zwiększasz jej PW o 1 do maksimum).</p>\n<p><strong>Porażka</strong> Nie udało ci się usunąć dolegliwości.</p>\n<p><strong>Krytyczna porażka</strong> Nie udaje ci się usunąć dolegliwości, a obniżone morale twoich żołnierzy szerzy niezadowolenie; zwiększ Niepokój o 1. Jeśli próbowałeś odzyskać rozbitą armię, zostaje ona zniszczona.</p>"
+        },
+        "Recruit Army": {
+            "name": "Rekrutacja Armii",
+            "description": "<p>Zauważ, że wykonujesz tę czynność podczas etapu Przywództwa w fazie Aktywności. Albo rekrutujesz armię spośród obywateli swojego królestwa, albo pozyskujesz lojalność wyspecjalizowanej armii, którą napotkałeś na Skradzionych Ziemiach. Jeśli rekrutujesz armię spośród obywateli swojego królestwa, wybierz jedną z podstawowych armii wymienionych na początku strony 570 i wykonaj test działań wojennych przeciwko ST rekrutacji armii. Jeśli chcesz pozyskać wyspecjalizowaną armię, musisz wykonać test Rządzenia w stosunku do ST rekrutacji; statystyki tych armii znajdują się na stronie 571.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Rekrutujesz armię, która staje się wydajna.</p>\n<p><strong>Sukces</strong> Rekrutujesz armię.</p>\n<p><strong>Porażka</strong> Nie udało ci się zrekrutować armii.</p>\n<p><strong>Krytyczna Porażka</strong> Wiele jednostek w armii, którą próbowałeś zwerbować, wyraziło niezadowolenie z tej próby. Zyskujesz 1 niepokój i nie możesz ponownie próbować rekrutować armii do następnej tury królestwa.</p>"
+        },
+        "Reduced Accuracy": {
+            "name": "Zmniejszona Dokładność",
+            "description": "<p><em><strong>Uwaga</strong>: Efekt ten nie reprezentuje samego stanu armii, ale zamiast tego jest używany do automatyzacji różnych wzmocnień, efektów i warunków, które zmniejszają celność atakującego, takich jak @UUID[Compendium.pf2e.kingmaker-features.Item.tWS8aMCyeGKcnFh1]{Przysłonięty}.</em></p>"
+        },
+        "Relocate Capital": {
+            "name": "Zmiana Stolicy",
+            "description": "<p><strong>Wymagania</strong> W jednej z osad, która nie jest aktualną stolicą, musi znajdować się zamek, pałac lub ratusz. Wszyscy przywódcy muszą przeznaczyć na tę czynność wszystkie swoje działania przywódcze w fazie aktywności tury królestwa.</p>\n<hr />\n<p>Przywódcy królestwa ogłaszają, że usuwają siedzibę rządu z obecnego miejsca zamieszkania i umieszczają ją w innej osadzie. Wykonaj próbę @Check[industry|dc:resolve(@kingdom.control.dc + 5)] o ST równym ST Kontroli królestwa + 5. Nie możesz ponownie przenieść swojej stolicy przez co najmniej 3 tury królestwa.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Przeniesienie przebiega znakomicie, a ludzie są podekscytowani nową stolicą i świętują mądrość przywódców.</p>\n<p><strong>Sukces</strong> Przeniesienie przebiega sprawnie i z minimalnymi zakłóceniami, ale niektórzy ludzie są zdenerwowani lub tęsknią za domem. Zwiększ poziom niepokoju o 1.</p>\n<p><strong>Porażka</strong> Ten ruch powoduje nieszczęście. Zyskujesz 1 Niepokój i zwiększasz dwie wybrane Ruiny o 1.</p>\n<p><strong>Krytyczna Porażka</strong> Mieszkańcy odrzucają pomysł nowej stolicy i żądają przeniesienia jej z powrotem. Przeniesienie nie powiodło się, a stolica pozostała niezmieniona. Zyskujesz [[/r 1d4 #Unrest]]{1k4 Niepokoju}. Zwiększ wartość trzech wybranych ruin o 1, a czwartej ruiny o 3.</p>"
+        },
+        "Repair Reputation (Trained)": {
+            "name": "Naprawa Reputacji (Wyszkolenie)",
+            "description": "<p>Gdy sprawy w królestwie wymknęły się spod kontroli, a reputacja narodu została nadszarpnięta, możesz skoncentrować wysiłki na kampanii mającej na celu uspokojenie obywateli i zbliżenie ich do siebie, stłumienie przestępczości, zorganizowanie napraw i konserwacji struktur publicznych lub dążenie do skorygowania złych opinii publicznych. Umiejętność używana do naprawy reputacji zależy od tego, którą sumę ruiny chcesz zmniejszyć. Jeśli chcesz zmniejszyć zepsucie, wykonujesz test umiejętności. Jeśli chcesz zmniejszyć przestępczość, wykonujesz test handlu. Jeśli chcesz zmniejszyć Rozkład, wykonujesz test Inżynierii. Jeśli chcesz zmniejszyć swoje konflikty, wykonujesz test Intrygi. We wszystkich przypadkach ST jest równy ST Kontroli + 2.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zmniejszasz wybraną Ruinę o 2 i zmniejszasz jej obecną karę za ruinę o 1 do minimum 0.</p>\n<p><strong>Sukces</strong> Zmniejszasz wybraną Ruinę o 1.</p>\n<p><strong>Porażka</strong> Nie udało ci się zmniejszyć wybranej Ruiny. Nie możesz próbować naprawić reputacji tej ruiny przez 1 turę królestwa.</p>\n<p><strong>Krytyczna Porażka</strong> Nie udało ci się zmniejszyć docelowej Ruiny w szczególnie publiczny i żenujący sposób. Niepokój wzrasta o 1k4, a ty nie możesz próbować naprawić reputacji przez 3 tury królestwa.</p>"
+        },
+        "Request Foreign Aid": {
+            "name": "Wsparcie Zewnętrzne",
+            "description": "<p><strong>Wymagania</strong> Utrzymujesz stosunki dyplomatyczne z grupą, od której żądasz wsparcia.</p>\n<hr />\n<p>W przypadku katastrofy gracz wysyła wezwanie o pomoc do innego narodu, z którym utrzymuje stosunki dyplomatyczne. ST tego testu jest równy ST +2 Negocjacji drugiej grupy (patrz pasek boczny na stronie 519).</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Wsparcie sojusznika zapewnia premię okoliczności +4 do dowolnego testu umiejętności królestwa wykonanego do końca tury królestwa. Możesz zastosować tę premię do dowolnego testu umiejętności królestwa po rzucie kością, ale musisz to zrobić przed poznaniem wyniku. Ponadto natychmiast rzuć 2 kośćmi zasobów i zyskaj PZ równe wynikowi; te PZ nie są przeliczane na PD na koniec tury, jeśli ich nie wydasz.</p>\n<p><strong>Sukces</strong> Tak jak w przypadku sukcesu, ale wybierz korzyść, jaką daje Wsparcie: rzuć 1 kością Zasobów i zyskaj PZ równe wynikowi lub zyskaj premię okoliczności +2 do testu.</p>\n<p><strong>Porażka</strong> Twój sojusznik gromadzi swoje zasoby, ale nie może dostarczyć ci wsparcia na czas, by poradzić sobie z obecną sytuacją. Na początku następnej tury królestwa zyskujesz [[/r 1d4 #RP]]{1k4 PZ}.</p>\n<p><strong>Krytyczna Porażka</strong> Twój sojusznik jest uwikłany we własne problemy i nie jest w stanie ci pomóc, jest obrażony twoją prośbą o pomoc lub może nawet mieć interes w tym, by twoje królestwo walczyło z jednym z trwających wydarzeń. Niezależnie od sytuacji, twoje błagania o pomoc sprawiają, że twoje królestwo wygląda na zdesperowane. Nie uzyskasz wsparcia, ale zwiększysz Niepokój o [[/r 1d4]].</p>"
+        },
+        "Rest and Relax": {
+            "name": "Odpoczynek i Relaks",
+            "description": "<p>Praca bez przerwy może wypalić nawet najbardziej oddaną i zaangażowaną osobę. W związku z tym ważne jest, aby znaleźć czas dla siebie, a tym samym dać dobry przykład narodowi. Poświęcasz czas na relaks i dajesz szansę na odpoczynek także swoim obywatelom. Umiejętność Królestwa, której użyjesz do określenia efektywności swojego czasu wolnego, zależy od tego, jak chcesz go spędzić: Użyj podstawowego testu @Check[arts|dc:resolve(@kingdom.control.dc)] do spędzania czasu związanego z rozrywką lub realizacją hobby. Użyj podstawowego testu @Check[boating|dc:resolve(@kingdom.control.dc)] aby cieszyć się wycieczkami po jeziorach i rzekach swojego królestwa. Użyj podstawowego testu @Check[scholarship|dc:resolve(@kingdom.control.dc)] aby spędzić czas na czytaniu lub studiowaniu tematu, który Cię interesuje poza codziennymi obowiązkami. Użyj podstawowego testu @Check[trade|dc:resolve(@kingdom.control.dc)] by spędzić czas na zakupach lub ucztowaniu. Użyj podstawowego testu Dziczy , aby uciec od zgiełku i zrelaksować się na wsi. Jeśli twoje królestwo odpoczywało i relaksowało się w poprzedniej turze królestwa, ST wzrasta o 4, ponieważ produkcja i wydajność twojego królestwa nie miała szansy nadrobić tych wszystkich wakacyjnych dni.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Mieszkańcy cieszą się wolnym czasem i są gotowi do powrotu do pracy. Zmniejsz niepokój o 1, a następna podjęta przez ciebie aktywność przywódcza otrzyma premię +2 do okoliczności.</p>\n<p><strong>Sukces</strong> Czas spędzony na relaksie uspokoił nerwy; zmniejsz Niepokój o 1.</p>\n<p><strong>Porażka</strong> Odpoczynek jest mile widziany, ale nie jest szczególnie korzystny w dłuższej perspektywie.</p>\n<p><strong>Krytyczna Porażka</strong> Czas jest zmarnowany, a po powrocie do pracy musisz poświęcić dodatkowy czas na nadrobienie zaległości. Otrzymujesz karę okoliczności -2 do następnego testu umiejętności wykonanego w ramach działania Przywódczego.</p>"
+        },
+        "Retreat": {
+            "name": "Odwrót",
+            "description": "<p><strong>Wymagania wstępne</strong> Twoja armia nie jest @UUID[Compendium.pf2e.kingmaker-features.Item.2IqM1XHELKwARAx1]{Związana}.</p>\n<hr />\n<p>Twoja armia próbuje uciec z pola bitwy. Jeśli twoja armia jest już @UUID[Compendium.pf2e.kingmaker-features.Item.8upne4E6Q7Da5T5w]{Wycofana}, ucieka z pola bitwy, nie jest już częścią starcia wojennego i staje się @UUID[Compendium.pf2e.kingmaker-features.Item.aZImSBBmTHff2POP]{Rozgromiona}. W przeciwnym razie twoja armia zyskuje status @UUID[Compendium.pf2e.kingmaker-features.Item.8upne4E6Q7Da5T5w]{Wycofania}.</p>"
+        },
+        "Routed": {
+            "name": "Rozgromienie",
+            "description": "<p>Armia wycofuje się, czy to z powodu magicznego przymusu, czy po prostu załamania morale. W swojej turze wycofana armia musi użyć akcji wojennej @UUID[Compendium.pf2e.kingmaker-features.Item.IhjlbJinff1wUSjL]{Odwrotu}. Gdy armia jest rozgromiona, otrzymuje karę okoliczności -2 do testów morale. Ten stan kończy się automatycznie po rozstrzygnięciu starcia wojennego, ale rozgromiona armia zwiększa swoją wartość @UUID[Compendium.pf2e.kingmaker-features.Item.7LMDwpVijK7x5Jst]{Wstrząśnięcia} o 1 w tym przypadku. Jeśli wszystkie armie po jednej stronie bitwy zostaną rozgromione jednocześnie, bitwa kończy się i zwycięża armia przeciwna.</p>"
+        },
+        "Ruin Resistance": {
+            "name": "Odporność na Zniszczenie",
+            "description": "<p>Na 5. poziomie, a następnie co 3 poziomy, królestwo staje się bardziej odporne na zniszczenie. Wybierz jedną z czterech kategorii zniszczenia i zwiększ jej próg o 2. Gdy to zrobisz, zresetuj karę za zniszczenie do 0. Zobacz strona 533, aby uzyskać więcej informacji o Zniszczeniu.</p>"
+        },
+        "Send Diplomatic Envoy": {
+            "name": "Wyślij Wysłannika Dyplomatycznego",
+            "description": "<p>Wysyłasz emisariuszy do innej grupy, aby wspierać pozytywne relacje i komunikację. ST tego testu jest równy ST negocjacji danej grupy (patrz pasek boczny na stronie 519). Próba wysłania wysłannika dyplomatycznego do narodu, z którym królestwo jest w stanie wojny, wiąże się z karą -4 do testu okoliczności i pogorszeniem wyniku o jeden stopień. Według uznania GM niektóre wojny mogą być tak zażarte, że takie działanie nie ma szans powodzenia.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Wysłannicy są przyjmowani dość ciepło i robią dobre pierwsze wrażenie. Nawiązujesz stosunki dyplomatyczne z tą grupą (więcej informacji na stronie 534) i zyskujesz premię +2 do wszystkich testów okoliczności wykonywanych z tą grupą do następnej tury królestwa.</p>\n<p><strong>Sukces</strong> Nawiązujesz stosunki dyplomatyczne.</p>\n<p><strong>Porażka</strong> Wysłannicy zostali przyjęci, ale organizacja docelowa nie jest gotowa na nawiązanie stosunków dyplomatycznych. Jeśli spróbujesz wysłać wysłannika dyplomatycznego do tej grupy w następnej turze królestwa, otrzymasz premię +2 do tego testu.</p>\n<p><strong>Krytyczna Porażka</strong> Katastrofa! Twój wysłannik nie dotrze do celu, zostanie zawrócony na granicy, wzięty do niewoli lub stracony, według uznania GM. Reperkusje dla morale i reputacji królestwa są znaczące. Wybierz jeden z poniższych rezultatów: otrzymaj [[/r 1d4 #Unrest]]{1k4 Niepokoju}, dodaj 1 do wybranej Ruiny lub natychmiast rzuć 2 kośćmi Zasobów i wydaj PZ równe wynikowi. W każdym przypadku nie możesz próbować wysłać wysłannika dyplomatycznego do tego samego celu przez następne 3 tury królestwa. Za pierwszym razem, gdy królestwu uda się nawiązać stosunki dyplomatyczne w kampanii, gracz otrzymuje 60 PD królestwa jako nagrodę za kamień milowy.</p>"
+        },
+        "Settlement Construction": {
+            "name": "Budowa Osady",
+            "description": "<p>Możesz natychmiast zakładać wioski w swoim królestwie (strona 542). Na 3. poziomie możesz rozbudować wioski w miasteczka. Na 9. poziomie możesz rozbudować miasta. Na 15. poziomie możesz rozbudować miasta w metropolie.</p>\n<p>Gdy wioski rozrastają się w większe osady, nie tylko zyskujesz więcej miejsca na budowę, ale także wzrasta maksymalna premia do przedmiotów, jaką możesz uzyskać ze struktur danej osady (patrz tabela na stronie 541).</p>"
+        },
+        "Shaken": {
+            "name": "Wstrząśnięcie",
+            "description": "<p>Morale armii zaczęło słabnąć, czy to ze strachu w obliczu potężnego wroga, nadprzyrodzonego efektu, takiego jak przerażająca obecność smoka, czy po prostu w wyniku złego losu na polu bitwy.</p>\n<p>Wstrząśnięcie zawsze ma wartość liczbową. Testy morale armii otrzymują karę okoliczności równą jej wartości wstrząśnięcia, a za każdym razem, gdy armia otrzyma obrażenia, musi odnieść sukces w teście @Check[flat|dc:11] lub jej wartość wstrząśnięcia wzrasta o 1. Armia, która zostanie wstrząśnięta 4, jest automatycznie @UUID[Compendium.pf2e.kingmaker-features.Item.aZImSBBmTHff2POP]{Rozgromiona}. Armia zmniejsza wartość tego warunku o 1 za każdą turę królestwa, podczas której nie wykona akcji armii ani nie będzie związana z wojną.</p>"
+        },
+        "Sharpshooter": {
+            "name": "Strzelec Wyborowy",
+            "description": "<p>Dowódca ćwiczy armię w precyzyjnych atakach dystansowych. Zyskujesz premię +1 do statusu przy atakach dystansowych, ale otrzymujesz premię -2 do statusu przy atakach wręcz. Na 9. poziomie kara do ataków wręcz zostaje zmniejszona do -1, a na 15. poziomie kara do ataków wręcz zostaje usunięta.</p>\n<p>Armia może użyć taktycznej akcji wojennej @UUID[Compendium.pf2e.kingmaker-features.Item.GIbm9qo8VuFgPywJ]{Ogień Osłonowy}.</p>"
+        },
+        "Skill Training": {
+            "name": "Trening Umiejętności",
+            "description": "<p>Wasze królestwo otrzymuje wyszkoloną biegłość w wybranej przez was umiejętności królestwa. Możecie wybrać ten atut wielokrotnie, za każdym razem wybierając nową umiejętność.</p>"
+        },
+        "Supernatural Solution": {
+            "name": "Nadprzyrodzone Rozwiązanie",
+            "description": "<p>Twoi magowie próbują rozwiązywać problemy, gdy przyziemne rozwiązania po prostu nie wystarczają. Spróbuj wykonać podstawowy test @Check[magic|dc:resolve(@kingdom.control.dc)].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Możesz wezwać nadprzyrodzone rozwiązanie swoich magów, aby wspomóc rozpatrzenie dowolnego testu umiejętności królestwa wykonanego do końca tej tury królestwa. Zrób to tuż przed wykonaniem testu umiejętności królestwa (przez siebie lub innego gracza). Wykonaj test magii z tym samym ST oprócz testu umiejętności królestwa i wybierz dowolny z dwóch wyników. Jeśli nie użyjesz swojego Nadprzyrodzonego Rozwiązania do końca tej tury królestwa, korzyść ta wygasa, a zamiast tego otrzymujesz 10 PD królestwa.</p>\n<p><strong>Sukces</strong> Jak krytyczny sukces, ale rozwiązanie kosztuje królestwo 1k4 PZ na badania. Koszt ten jest płacony teraz, niezależnie od tego, czy użyjesz nadprzyrodzonego rozwiązania.</p>\n<p><strong>Porażka</strong> Próba znalezienia nadprzyrodzonego rozwiązania kosztuje królestwo [[/r 2d6 #RP]]{2k6 PZ}, ale ostatecznie okazuje się porażką, nie zapewniając żadnych korzyści.</p>\n<p><strong>Krytyczna Porażka</strong> Jak porażka, ale zasoby i morale twoich magów zostają naruszone w taki sposób, że nie możesz ponownie podjąć próby Nadprzyrodzonego Rozwiązania przez 2 tury królestwa.</p>\n<p><strong>Specjalne</strong> Nie można wpłynąć na test za pomocą Nadprzyrodzonego Rozwiązania i Kreatywnego Rozwiązania jednocześnie</p>"
+        },
+        "Tap Treasury": {
+            "name": "Skorzystaj ze Skarbca",
+            "description": "<p>Wykorzystujesz rezerwy gotówkowe swojego królestwa do osobistego użytku Gracza lub w celu zapewnienia awaryjnego finansowania wydarzenia. Jest to podstawowy test @Check[statecraft|dc:resolve(@kingdom.control.dc)], ale po tym, jak odniesiesz sukces lub krytyczny sukces w tej czynności, wszystkie przyszłe próby Skorzystania ze Skarbca będą miały wyniki gorsze o dwa stopnie. Kara ta utrzymuje się, dopóki fundusze równe tym pobranym ze skarbca nie zostaną zwrócone za pośrednictwem inwestycji kapitałowych.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Wypłacasz środki równe wartości w kolumnie Monety na dodatkowego gracza w tabeli 10-9: Skarb stronnictwa według poziomu na stronie 509 podręcznika Pathfinder Core Rulebook (używając poziomu królestwa do ustalenia kwoty) lub pomyślnie finansujesz nieoczekiwane wydarzenie, które wymagało sięgnięcia do skarbca.</p>\n<p><strong>Sukces</strong> Jak krytyczny sukces, ale nadmiernie obciążasz swój skarbiec. Do końca następnej tury królestwa otrzymujesz karę -1 do wszystkich testów ekonomicznych.</p>\n<p><strong>Porażka</strong> Nie udaje ci się zdobyć potrzebnych funduszy, a pogłoski o potencjalnym niedoborze gotówki w królestwie sprawiają, że do końca następnej tury królestwa otrzymujesz karę -1 do wszystkich testów Lojalności i Ekonomii.</p>\n<p><strong>Krytyczna Porażka</strong> Jak porażka, ale plotki wymykają się spod kontroli. Zwiększ Niepokój o 1 i dodaj 1 do wybranej Ruiny.</p>"
+        },
+        "Taunt": {
+            "name": "Prowokacja",
+            "description": "<p><strong>Wymagania</strong> @UUID[Compendium.pf2e.kingmaker-features.Item.DxZRVOsPVnQvI0fe]{Skupione Oddanie}</p>\n<hr />\n<p>Twoja armia próbuje przestraszyć i stłamsić armię wroga. Podejmij próbę @Check[morale|defense:morale|roller:self] przeciwko armii docelowej.</p>\n<p><strong>Krytyczny Sukces</strong> Armia docelowa staje się @UUID[Compendium.pf2e.kingmaker-features.Item.7LMDwpVijK7x5Jst]{Wstrząśnięta 2} do początku następnej tury.</p>\n<p><strong>Sukces</strong> Armia będąca celem ataku zostaje wstrząśnięta o 1 do początku twojej następnej tury.</p>\n<p><strong>Krytyczna Porażka</strong>Nieudana próba podnosi wroga na duchu. Zmniejsza to wartość wstrząsu armii docelowej o 1.</p>"
+        },
+        "Toughened Soldiers": {
+            "name": "Zahartowani Żołnierze",
+            "description": "<p>Armia jest szczególnie wytrzymała. Zwiększ jej maksymalną liczbę punktów wytrzymałości o 1. Możesz zastosować tę taktykę wielokrotnie; za każdym razem, gdy to zrobisz, zwiększysz maksymalną liczbę punktów wytrzymałości armii o 1.</p>"
+        },
+        "Trade Commodities": {
+            "name": "Handel Towarami",
+            "description": "<p>Istnieje pięć różnych kategorii towarów: Żywność, Drewno, Dobra luksusowe, Ruda i Kamień. Kiedy handlujesz towarami, wybierz jeden towar, który twoje królestwo aktualnie przechowuje, i zmniejsz jego zapasy o maksymalnie 4. Następnie spróbuj wykonać podstawowy test @Check[industry|dc:resolve(@kingdom.control.dc)]. Jeśli handlujesz z grupą, z którą nawiązałeś stosunki dyplomatyczne, otrzymujesz premię okoliczności +1 do tego testu.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Na początku następnej tury królestwa gracz otrzymuje 2 dodatkowe kości zasobów za każdy punkt zapasów wydany z posiadanego teraz towaru.</p>\n<p><strong>Sukces</strong> Na początku następnej tury królestwa gracz otrzymuje 1 dodatkową kość zasobów za każdy punkt zapasów wydany z posiadanego teraz towaru.</p>\n<p><strong>Porażka</strong> Otrzymujesz 1 dodatkową kość zasobów na początku swojej następnej tury królestwa.</p>\n<p><strong>Krytyczna Porażka</strong> Nie otrzymujesz żadnych dodatkowych kości zasobów (ale towar pozostaje wyczerpany). Jeśli handlowałeś towarami w poprzedniej turze, zyskujesz 1 Niepokój.</p>"
+        },
+        "Train Army": {
+            "name": "Szkolenie Armii",
+            "description": "<p>Szkolisz armię w stosowaniu taktyki. Wybierz jedną z taktyk z listy zaczynającej się na stronie 575, a następnie wykonaj test Oświaty lub Działań Wojennych przeciwko ST wyszkolenia taktyki. Jeśli twoja armia nauczyła się już maksymalnej liczby taktyk, nowo nauczona taktyka zastępuje wybraną wcześniej taktykę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Armia uczy się taktyki, a następnie staje się skuteczna.</p>\n<p><strong>Sukces</strong> Armia uczy się tej taktyki.</p>\n<p><strong>Porażka</strong> Armia nie nauczyła się tej taktyki.</p>\n<p><strong>Krytyczna Porażka</strong> Armia nie tylko nie nauczyła się taktyki, ale stała się sfrustrowana i wyczerpana treningiem; zwiększ stan zmęczenia armii o 1.</p>"
+        },
+        "Weary": {
+            "name": "Zmęczony",
+            "description": "<p>Armia jest wyczerpana. Zmęczenie zawsze ma wartość liczbową. Zmęczona armia otrzymuje karę okolicznościową równą wartości zmęczenia do swojego KP, do swoich testów Manewru i do swoich testów Aktywności Armii; otrzymuje podwójną karę okolicznościową do testów Rozmieszczenia Armii. Armia zmniejsza wartość tego stanu o 1 za każdą turę królestwa, podczas której nie próbuje wykonać akcji armii ani nie bierze udziału w starciu wojennym.</p>"
+        }
+    }
+}

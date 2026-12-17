@@ -1,0 +1,888 @@
+{
+    "label": "Bestiariusz – Rusthenge",
+    "mapping": {
+        "name": "name",
+        "tokenName": "prototypeToken.name",
+        "publicNotes": "system.details.publicNotes",
+        "blurb": "system.details.blurb",
+        "hpDetails": "system.attributes.hp.details",
+        "allSavesBonus": "system.attributes.allSaves.value",
+        "speedsDetails": "system.attributes.speed.details",
+        "sensesDetails": "system.perception.details",
+        "languagesDetails": "system.details.languages.details",
+        "disable": "system.details.disable",
+        "reset": "system.details.reset",
+        "routine": "system.details.routine",
+        "stealth": "system.attributes.stealth.details",
+        "descriptionHazard": "system.details.description",
+        "skills": {
+            "path": "system.skills",
+            "converter": "pf2eText"
+        },
+        "items": {
+            "path": "items",
+            "converter": "document",
+            "documentType": "Item",
+            "cardinality": "many",
+            "mapping": {
+                "name": "name",
+                "description": "system.description.value",
+                "gmNote": "system.description.gm",
+                "cost": "system.cost.value",
+                "duration": "system.duration.value",
+                "target": "system.target.value"
+            }
+        }
+    },
+    "entries": {
+        "Ancient Apparatus": {
+            "name": "Starożytna Aparatura",
+            "disable": "<p>@Check[thievery|dc:18], aby rozstroić urządzenia tak, by zacięło się i przestało funkcjonować, lub @Check[religion|dc:21], aby zwrócić modlitwy ku nie-złemu bóstwu, co zakłóca działanie urządzenia w gromadzeniu mocy wiary.</p>",
+            "reset": "<p>Starożytne urządzenie powraca do trybu nieaktywnego i automatycznie się resetuje na koniec każdej rundy, w której nie ma widocznych celów do zaatakowania.</p>",
+            "routine": "<p>(3 akcje) Starożytne urządzenie emituje promienie światła w kolorze rdzy, poświęcając po jednej akcji na wykonanie dystansowego Ataku przeciwko każdemu z trzech celów w obszarze <strong>D3</strong>. Mechanizm może wybierać cele, jakby posiadał widzenie w ciemnościach, lecz nie rozróżnia sojuszników od wrogów. Nie może zaatakować tego samego celu więcej niż raz, a jeśli w zasięgu wzroku znajduje się więcej niż trzech przeciwników, wybiera swoje cele losowo spośród istot widocznych w pomieszczeniu. Starożytne urządzenie wykonuje tylko 1 akcję, jeśli jego Punkty Wytrzymałości spadną poniżej wartości PU.</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Złożone urządzenie wykonane z wielobarwnego metalu, przypominające połączenie zębatek, pająkowatych nóg i drgających ostrzy, z którego dochodzi ciągły, cichy tykający dźwięk. Cały metal w urządzeniu wydaje się być zardzewiały lub skorodowany.</p>",
+            "items": {
+                "Spin Up": {
+                    "name": "Pełna Moc",
+                    "description": "<p><strong>Wyzwalacz</strong> Starożytne urządzenie otrzymuje obrażenia lub próba jego wyłączenia kończy się niepowodzeniem.</p>\n<hr />\n<p><strong>Efekt</strong> Starożytne urządzenie zaczyna szybciej wirować i kręcić się. Jego ciche tykanie przechodzi w nieprzyjemny, wibrujący szum, a całość zaczyna świecić niepokojącym świetlistym, blaskiem rdzawego koloru. Wszystkie żywe istoty w obszarze <strong>D3</strong> doświadczają nieprzyjemnego smaku rdzy w ustach i muszą wykonać test @Check[fortitude|dc:18], aby uniknąć stanu @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Następnie starożytne urządzenie rzuca inicjatywę.</p>"
+                },
+                "Rusty Light Beam": {
+                    "name": "Promień Rdzawego Światła"
+                },
+                "Rust Creep": {
+                    "name": "Rdzawa Entropia",
+                    "description": "<p>U osób dotkniętych rdzawą entropią rozwijają się dokuczliwe, rdzawe siniaki na skórze. Cierpią one na bóle całego ciała, podobne do tych, które można odczuwać po wyczerpującym treningu. W miarę postępu dolegliwości, ich ciała, a także odzież i przedmioty, które noszą lub ze sobą mają, ulegają coraz większemu rozpadowi. Choroba kończy się bolesną śmiercią. Jeśli postać skutecznie oprze się zarażeniu rdzawą entropią lub wyzdrowieje z jej przypadku, staje się tymczasowo niewrażliwa na przyszłe infekcje tej choroby na 24 godziny.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:15]</p>\n<p><strong>Etap 1</strong> –1 kara statusu do testów Atletyki (1 dzień)</p>\n<p><strong>Etap 2</strong> jak etap 1 (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 dzień)</p>\n<p><strong>Etap 4</strong> Osłabiony 1 i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}, a także każda zbroja, odzież i przedmioty, które nosisz, a które mają poziom równy lub niższy od poziomu choroby, stają się Popsute, gdy rozkład się na nie przenosi (1 dzień; zniszczone przedmioty pozostają zniszczone)</p>\n<p><strong>Etap 5</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (1 dzień)</p>\n<p><strong>Etap 6</strong> Nieprzytomny (1 dzień)</p>\n<p><strong>Etap 7</strong> Śmierć</p>"
+                }
+            }
+        },
+        "Clockwork Belimarius": {
+            "name": "Mechaniczny Belimarius",
+            "publicNotes": "<p>Mechaniczny mag to śmiertelna mieszanka magii i maszyn. Każdy z tych mechanizmów jest nasycony tajemniczym kamieniem, który zasila zaklęcia za pomocą różdżki umieszczonej w jego klatce piersiowej.</p>\n<hr />\n<p>Skomplikowane, złożone maszyny, mechanizmy te są budowane z wielką starannością przez wysoko wykwalifikowanych inżynierów. Chociaż ich tworzenie wymaga pewnej dozy magii, są one przede wszystkim mechaniczne, wypełnione precyzyjnie dostrojonymi kołami zębatymi i sprężynami, które działają wspólnie.</p>\n<p>Solidna sprężyna główna w tym mechanizmie musi zostać nakręcona, aby zapewnić energię potrzebną do zasilania urządzenia. Niektóre większe mechanizmy zawierają szereg sprężyn dla różnych elementów, z których każdy wymaga nakręcenia. Twórca mechanizmu podczas jego budowy tworzy unikalny metalowy klucz; nakręcenie mechanizmu zazwyczaj polega na włożeniu klucza do tylnej części urządzenia i obróceniu go w kierunku zgodnym z ruchem wskazówek zegara. Większe mechanizmy wymagają większej siły do obrócenia klucza i zazwyczaj mają większe klucze, aby zapewnić większy moment obrotowy – niektóre z nich wymagają nawet zespołu osób do nakręcania, a nie jednej osoby. Programowanie mechanizmu wymaga zarówno klucza, jak i wiedzy niezbędnej do prawidłowego ustawienia programu, a informacje te są zazwyczaj zarezerwowane dla twórcy lub właściciela tego mechanizmu.</p>",
+            "blurb": "Wariant mechanicznego maga",
+            "items": {
+                "Arcane Innate Spells": {
+                    "name": "Tajemne Zaklęcia Wrodzone"
+                },
+                "Color Spray": {
+                    "name": "Color Spray",
+                    "description": "<p>Swirling colors affect viewers based on their Will saves.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} for 1 round.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}, @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} for 1 round, and Dazzled for 1 minute.</p>\n<p><strong>Critical Failure</strong> The creature is Stunned for 1 round and Blinded for 1 minute.</p>"
+                },
+                "Daze": {
+                    "name": "Oszołomienie",
+                    "description": "<p>You cloud the target's mind and daze it with a mental jolt. The jolt deals mental damage equal to your spellcasting ability modifier; the target must attempt a basic Will save. If the target critically fails the save, it is also @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The damage increases by 1d6.</p>",
+                    "duration": "1 runda"
+                },
+                "Mystic Armor": {
+                    "name": "Mistyczna Zbroja",
+                    "duration": "aż do następnego razu, gdy będziesz czynić codzienne przygotowania"
+                },
+                "Shield": {
+                    "name": "Tarcza",
+                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.QF6RDlCoTvkVHRo4]{Effect: Shield Immunity}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                },
+                "LNRtNrzHIseTefIq": {
+                    "name": "Mechaniczna Różdżka",
+                    "description": "<p>Mechaniczna różdżka to <em>@UUID[Compendium.pf2e.equipment-srd.Item.vJZ49cgi8szuQXAD]{Magiczna Różdżka}</em> zawierający ostatnie zaklęcie wrodzone 2. rangi rzucone przez mechanicznego maga (MG losowo określa zaklęcie, jeśli nie rzucił on żadnego kwalifikującego się zaklęcia). Zaklęcia są umieszczane w różdżce podczas tworzenia maga, a twórca może zastąpić je innymi zaklęciami tajemnymi odpowiedniej rangi.</p>\n<hr />\n<p>Ta pałka ma około 30 cm długości i zawiera jedno zaklęcie. Jej wygląd zazwyczaj odnosi się do zawartego w niej zaklęcia.</p>\n<p><strong>Aktywacja</strong> Rzucanie Zaklęcia</p>\n<p><strong>Częstotliwość</strong> raz na dzień, plus przeciążenie</p>\n<hr />\n<p><strong>Efekt</strong> Rzucasz zaklęcie na wskazanym poziomie.</p>\n<p><strong>Wymagania przy wytwarzaniu</strong> Możliwość rzucenia zaklęcia o określonej randze.</p>\n<hr />\n<p><em>Uwaga: Aby stworzyć zwój lub Różdżka określonego Zaklęcia, przeciągnij Zaklęcie z kompendium lub przeglądarki kompendiów do ekwipunku BG, BN lub aktora łupów.</em></p>"
+                },
+                "WQOlDXTuTi9ft8ls": {
+                    "name": "Halabarda"
+                },
+                "Wind-Up": {
+                    "name": "Nakręcanie",
+                    "description": "<p>24 godziny, [[/act disable-device dc=21]], tryb czuwania</p>\n<hr />\n<p>Aby mechanizm zegarowy mógł działać, musi zostać nakręcony unikalnym kluczem przez inną istotę. Zajmuje to 1 minutę. Po nakręceniu pozostaje on zdolny do działania przez określony czas, zazwyczaj 24 godziny, po czym staje się nieświadomy swojego otoczenia i nie może działać, dopóki nie zostanie ponownie nakręcony. Niektóre zdolności mechanizmów zegarowych wymagają, aby poświęciły część pozostałego im czasu operacyjnego. Nie mogą poświęcić więcej czasu, niż mają i natychmiast się wyłączają, gdy mają 0 pozostałego czasu. Jeśli nie jest wiadome, kiedy mechanizm zegarowy był ostatnio nakręcony, większość opiekunów nakręca wszystkie swoje mechanizmy o ustalonej porze, zazwyczaj o 8 rano.</p>\n<p>Mechanizm zegarowy, który ma wpis o trybie czuwania w swoim opisie nakręcania, może wejść w tryb czuwania jako czynność trwająca 3 akcje. Czas operacyjny nie zmniejsza się w trybie czuwania, a mechanizm może wyczuwać swoje otoczenie (z karą -2 do Percepcji). Nie może działać, z jednym wyjątkiem: gdy zauważy istotę, może opuścić tryb czuwania jako reakcję (rzucając na inicjatywę, jeśli to wymagane).</p>\n<p>Istota może spróbować @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Unieszkodliwić Urządzenie}, aby nakręcić mechanizm zegarowy w odwrotnym kierunku (z ST podanym w opisie nakręcania). Za każde udane wykonanie tej czynności, mechanizm traci 1 godzinę czasu operacyjnego. Można to zrobić nawet wtedy, gdy mechanizm jest w trybie czuwania.</p>"
+                },
+                "fH4zN6EufktPqbW4": {
+                    "name": "Mechaniczna Różdżka",
+                    "description": "<p>Mechaniczny mag używa mechanicznej różdżki jako skupiska energii magicznej. Różdżka ta jest wbudowana w klatkę piersiową mechanicznego maga, a widoczny jest tylko kryształ na jej końcu. Mag może usunąć różdżkę za pomocą Interakcji, lub ktoś inny może ją usunąć za pomocą testu @Check[thievery|dc:25|traits:action:disable-a-device] do @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Unieszkodliwienia Urządzenia}. Jeżeli różdżka zostanie usunięta mechaniczny mag nie może rzucać żadnych zaklęć z wyjątkiem sztuczek.</p>\n<p>Po wyjęciu mechaniczna różdżka jest <em>@UUID[Compendium.pf2e.equipment-srd.Item.vJZ49cgi8szuQXAD]{Magiczną Różdżką}</em> zawierającą ostatnie zaklęcie 1. rangi rzucone przez mechanicznego maga (@UUID[Compendium.pf2e.spells-srd.Item.4koZzrnMXhhosn0D], jeśli mechaniczna Belimarius nie rzuciła jeszcze zaklęcia 1. rangi w tej przygodzie). Zaklęcia są umieszczane w różdżce podczas tworzenia maga, a twórca może zastąpić je innymi zaklęciami tajemnymi odpowiedniej rangi.</p>"
+                },
+                "Dispelling Critical": {
+                    "name": "Krytyczne Rozproszenie",
+                    "description": "<p>W przypadku krytycznego trafienia halabardą, odłamki noqualu wbudowane w mechanizm Belimariusa świecą przez chwilę na zielono. Zamiast zadawać dodatkowe obrażenia od trafienia krytycznego, mechaniczna Belimarius próbuje wykonać test przeciwdziałania z premią [[/r 1d20+18 #Counteract]]{+18} przeciwko jednemu efektowi magicznemu, który jest aktywny na celu.</p>"
+                },
+                "Energize Clockwork Wand": {
+                    "name": "Zasilenie Mechanicznej Różdżki",
+                    "description": "<p><strong>Częstotliwość</strong> raz na 10 minut.</p>\n<hr />\n<p><strong>Efekt</strong> Mechaniczny mag odzyskuje zaklęcie, które już rzucił tego dnia. Musi poświęcić na to 1 godzinę swojego czasu działania lub 2 godziny, jeśli zaklęcie jest 3. rangi lub wyższej.</p>"
+                }
+            }
+        },
+        "Clockwork Serpent Spy": {
+            "name": "Mechaniczny Wężowy Szpieg",
+            "publicNotes": "<p>Inżynierowie, technolodzy i utalentowani mechanicy wykorzystują mechanicznych szpiegów – maleńkie, przypominające pająki konstrukcje zdolne do nagrywania i odtwarzania dźwięku – do potajemnego obserwowania swoich wrogów lub kradzieży tajemnic konkurencji. Ich smukłe ciała i delikatne elementy sprawiają, że nie nadają się one do walki; w rzeczywistości większość konstruktorów wyposaża mechanicznych szpiegów w mechanizm samozniszczenia, aby zapewnić, że ich działania nie będą mogły zostać powiązane z nimi.</p>\n<hr />\n<p>Skomplikowane, złożone maszyny, mechanizmy te są budowane z wielką starannością przez wysoko wykwalifikowanych inżynierów. Chociaż ich tworzenie wymaga pewnej dozy magii, są one przede wszystkim mechaniczne, wypełnione precyzyjnie dostrojonymi kołami zębatymi i sprężynami, które działają wspólnie.</p>\n<p>Solidna sprężyna główna w tym mechanizmie musi zostać nakręcona, aby zapewnić energię potrzebną do zasilania urządzenia. Niektóre większe mechanizmy zawierają szereg sprężyn dla różnych elementów, z których każdy wymaga nakręcenia. Twórca mechanizmu podczas jego budowy tworzy unikalny metalowy klucz; nakręcenie mechanizmu zazwyczaj polega na włożeniu klucza do tylnej części urządzenia i obróceniu go w kierunku zgodnym z ruchem wskazówek zegara. Większe mechanizmy wymagają większej siły do obrócenia klucza i zazwyczaj mają większe klucze, aby zapewnić większy moment obrotowy – niektóre z nich wymagają nawet zespołu osób do nakręcania, a nie jednej osoby. Programowanie mechanizmu wymaga zarówno klucza, jak i wiedzy niezbędnej do prawidłowego ustawienia programu, a informacje te są zazwyczaj zarezerwowane dla twórcy lub właściciela tego mechanizmu.</p>",
+            "blurb": "Wariant mechanicznego szpiega",
+            "items": {
+                "Sharpened Gear": {
+                    "name": "Zaostrzone Narzędzie"
+                },
+                "Record Audio": {
+                    "name": "Nagrywanie Dźwięku",
+                    "description": "<p>Mechaniczny szpieg rejestruje wszystkie dźwięki w promieniu @Template[emanation|distance:25]{25 stóp} na małym kamieniu szlachetnym o wartości 1 sztuki złota, wbudowanym w jego korpus. Mechaniczny szpieg może zarejestrować do 1 godziny dźwięku na jednym kamieniu szlachetnym. Po rozpoczęciu nagrywania nie można go przedwcześnie zatrzymać ani nagrać na kamieniu szlachetnym, który już zawiera nagranie.</p>\n<p>Niektórzy mechaniczni szpiedzy zawierają wiele kamieni szlachetnych, aby umożliwić serię nagrań. Ponieważ mechaniczni szpiedzy nie są inteligentni, należy im podawać proste polecenia dotyczące momentu rozpoczęcia nagrywania dźwięków. Mechaniczny szpieg potrafi rozróżniać różne rodzaje stworzeń, ale nie potrafi rozróżniać poszczególnych osobników.</p>\n<p>Szpieg może rozpocząć lub zatrzymać odtwarzanie nagranego dźwięku, wykonując jedną akcję. Wyjęcie kamienia szlachetnego z mechanicznego szpiega lub zamontowanie go do niego wymaga pomyślnego wyniku testu [[/act disable-device dc=14]]{ST 14 Złodziejstwo} na @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Unieszkodliwienie urządzenia}; w przypadku porażki klejnot pozostaje nieuszkodzony, ale wszelkie nagrane dźwięki zostają skasowane, a klejnot nadal nie może być użyty do wykonania kolejnego nagrania.</p>"
+                },
+                "Wind-Up": {
+                    "name": "Nakręcanie",
+                    "description": "<p>24 godziny, [[/act disable-device dc=17]], tryb czuwania</p>\n<hr />\n<p>Aby mechanizm zegarowy mógł działać, musi zostać nakręcony unikalnym kluczem przez inną istotę. Zajmuje to 1 minutę. Po nakręceniu pozostaje on zdolny do działania przez określony czas, zazwyczaj 24 godziny, po czym staje się nieświadomy swojego otoczenia i nie może działać, dopóki nie zostanie ponownie nakręcony. Niektóre zdolności mechanizmów zegarowych wymagają, aby poświęciły część pozostałego im czasu operacyjnego. Nie mogą poświęcić więcej czasu, niż mają i natychmiast się wyłączają, gdy mają 0 pozostałego czasu. Jeśli nie jest wiadome, kiedy mechanizm zegarowy był ostatnio nakręcony, większość opiekunów nakręca wszystkie swoje mechanizmy o ustalonej porze, zazwyczaj o 8 rano.</p>\n<p>Mechanizm zegarowy, który ma wpis o trybie czuwania w swoim opisie nakręcania, może wejść w tryb czuwania jako czynność trwająca 3 akcje. Czas operacyjny nie zmniejsza się w trybie czuwania, a mechanizm może wyczuwać swoje otoczenie (z karą -2 do Percepcji). Nie może działać, z jednym wyjątkiem: gdy zauważy istotę, może opuścić tryb czuwania jako reakcję (rzucając na inicjatywę, jeśli to wymagane).</p>\n<p>Istota może spróbować @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Unieszkodliwić Urządzenie}, aby nakręcić mechanizm zegarowy w odwrotnym kierunku (z ST podanym w opisie nakręcania). Za każde udane wykonanie tej czynności, mechanizm traci 1 godzinę czasu operacyjnego. Można to zrobić nawet wtedy, gdy mechanizm jest w trybie czuwania.</p>"
+                },
+                "Self-Destruct": {
+                    "name": "Samozniszczenie",
+                    "description": "<p>Mechaniczny szpieg musi wykorzystać tę reakcję, chyba że jego twórca zaprogramował go inaczej.</p>\n<p><strong>Wyzwalacz</strong> Punkty Wytrzymałości mechanicznego szpiega spadają do 0.</p>\n<hr />\n<p><strong>Efekt</strong> Szpieg rzuca się w popłochu i wydaje metaliczny krzyk, po którym następuje stały tykający dźwięk. Na początku swojej kolejnej tury zegarkowy szpieg eksploduje, zadając @Damage[1d12[piercing]|options:area-damage] obrażenia w @Template[emanation|distance:5]{promieniu 5 stóp} (@Check[reflex|dc:17|basic|options:area-effect] rzut obronny). Jego klejnot zostaje zniszczony, wraz z wszelkimi informacjami w nim zawartymi.</p>\n<p>Sąsiednia istota może anulować sekwencję samozniszczenia, wykonując pomyślnie test @Check[thievery|dc:17|traits:action:disable-a-device] na @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6].</p>"
+                },
+                "Bleeding Gash": {
+                    "name": "Krwawiące Rozcięcie",
+                    "description": "<p>W przypadku trafienia krytycznego zaostrzonym narzędziem, mechaniczny wąż-szpieg zadaje również obrażenia @Damage[1d4[persistent,bleed]] (@Check[fortitude|dc:17] rzut obronny neguje dodatkowe obrażenia krwawienia).</p>"
+                }
+            }
+        },
+        "Dretch": {
+            "name": "Dretch",
+            "publicNotes": "<p>Wśród najniższych i najsłabszych ze wszystkich demonów, dretchy są równie okrutne i bezlitosne jak ich potężniejsi bracia. Z radością wyładowują swoją frustrację na wszystkim, co jest słabsze od nich samych.</p>\n<p>Zrodzone z ludzkich dusz, demony te mają niejasno humanoidalny wygląd, z niezgrabnymi kończynami i obwisłą skórą zwisającą z ich ciał. Podobno jedna leniwa dusza o wystarczającej deprawacji i sile może spłodzić całą hordę tych stworzeń. Jednak jako słabsze demony, ich losem jest cierpienie z rąk potężniejszych drapieżników z Otchłani i tylko niewielka liczba dretchów kiedykolwiek udaje się osiągnąć coś więcej. Z tego powodu dretchy są dość uległe, gdy zostaną wezwane przez śmiertelników. Zazwyczaj zadowalają się pracą w warunkach, których niewielu innych przybyszów by zaakceptowało, chociaż nadal chętnie zwrócą się przeciwko nawet najbardziej życzliwym panom, którzy okażą choćby najmniejsze oznaki słabości.</p>\n<hr />\n<p>Śmiertelne dusze, które zostały wypaczone i zepsute przez grzech, czasami powstają w zaświatach jako demony. Te potężne i niszczycielskie potwory starają się szerzyć swój szczególny grzech, aby wypaczyć więcej dusz, zwiększając w ten sposób swoją liczbę i kontynuując cykl.</p>",
+            "languagesDetails": "telepatia 100 stóp",
+            "items": {
+                "Divine Innate Spells": {
+                    "name": "Boskie Zaklęcia Wrodzone"
+                },
+                "Abyssal Pact": {
+                    "name": "Abyssal Pact",
+                    "description": "<p>You call in a favor from another demon whose level is no more than double <em>Abyssal pact's</em> spell rank, two demons whose levels are each at least 2 less than double the spell rank, or three demons whose levels are each at least 3 less than double the spell rank.</p>\n<hr />\n<p><strong>Critical Success</strong> You conjure the demon or demons. They are eager to pursue the task, so they don't ask for a favor.</p>\n<p><strong>Success</strong> You conjure the demon or demons. They are not eager to pursue the task, so they require a favor in return.</p>\n<p><strong>Failure</strong> You don't conjure any demons.</p>\n<p><strong>Critical Failure</strong> The demon or demons are angry that you disturbed them. They appear before you, but they immediately attack you.</p>"
+                },
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "Heated Light Mace": {
+                    "name": "Rozgrzana Lekka Buława"
+                },
+                "Telepathy 100 feet": {
+                    "name": "Telepatia 100 stóp"
+                },
+                "Sloth": {
+                    "name": "Lenistwo",
+                    "description": "<p>Na początku każdej tury dretcha wykonaj rzut kostką [[/gmr 1d4 #Actions Regained]]{1k4}. Wynik to liczba akcji, które dretch odzyskuje w tej turze (maksymalnie 3).</p>\n<p>Efekty takie jak stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony} mogą dodatkowo zmniejszyć liczbę ich akcji.</p>"
+                },
+                "Cower": {
+                    "name": "Skulenie",
+                    "description": "<p>Dretch stara się zrobić jak najmniejszy, chroniąc kończynami swoje witalne organy. Zyskuje premię okoliczności +4 do KP, ale otrzymuje karę -2 do rzutów ataku. Efekt ten trwa, dopóki dretch nie opuści swojej obecnej pozycji, nie stanie się @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}, lub nie zakończy efektu w ramach darmowej akcji.</p>"
+                },
+                "Frenzied Slashes": {
+                    "name": "Szaleńcze Cięcia",
+                    "description": "<p>Dretch wykonuje trzy Ataki pazurami, każdy z karą -2, wszystkie wymierzone w ten sam cel. Kara za wielokrotne ataki dretcha nie zwiększa się, dopóki nie wykona wszystkich trzech ataków.</p>\n<p>Dretch zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} do początku swojej następnej tury.</p>"
+                },
+                "Vicious Criticals": {
+                    "name": "Złośliwe Trafienia Krytyczne",
+                    "description": "<p>A dretch makes the most of any weakness it finds. Whenever a dretch scores a critical hit with its claw Strike, the target takes an additional 1d6 persistent bleed damage.</p>"
+                }
+            }
+        },
+        "Fallen Acolyte": {
+            "name": "Upadły Akolita",
+            "blurb": "Ludzcy byli klerycy",
+            "items": {
+                "Rusted (Broken) Full Plate": {
+                    "name": "Zardzewiała (Uszkodzona) Pełna Zbroja Płytowa",
+                    "description": "<p>Zbroja płytowa składa się z połączonych ze sobą płyt, które otaczają niemal całe ciało stalową skorupą. Jest kosztowna i ciężka, a osoba ją nosząca często potrzebuje pomocy, aby ją prawidłowo założyć, ale zapewnia jedną z najlepszych form ochrony, jakie może zapewnić zbroja. Komplet tej zbroi zawiera podszewkę z wyściełanej zbroi oraz parę rękawic.</p>"
+                },
+                "Cek9eHPYmF3GkfmO": {
+                    "name": "Sierp"
+                },
+                "Warfare Lore": {
+                    "name": "Wiedza o Wojskowości"
+                }
+            }
+        },
+        "Glutu": {
+            "name": "Glutu",
+            "publicNotes": "<p>Boggard bagnowidz otrzymał dar magii dzięki czci, jaką oddaje demonicznemu władcy Gogunta, i wykorzystuje swoją moc do rządzenia wioską boggardów, utrzymując resztę mieszkańców w ryzach i planując najazdy na pobliskie społeczności.</p>\n<hr />\n<p>Boggardy to agresywne humanoidalne płazy, które żyją na bagnach, mokradłach, a nawet w niektórych lasach deszczowych. Boggardy wykluwają się z jaj jako kijanki, zaciekle walcząc o pożywienie, a nawet zjadając swoje rodzeństwo w tej walce. W ciągu 3 lat ocalałe boggardy rozwijają ręce, nogi i płuca, ucząc się podstaw łowiectwa, rzemiosła i sztuki wojennej – wszystkiego, co jest potrzebne do przetrwania w ich społeczeństwie, w którym siła stanowi prawo. Na szczycie większości hierarchii boggardów panuje potężny bagienny widzący, nasycony złowrogą boską magią.</p>",
+            "blurb": "Męski wariant boggarda bagnowidza",
+            "speedsDetails": "bagienny bieg",
+            "items": {
+                "Divine Prepared Spells": {
+                    "name": "Boskie Przygotowywane Zaklęcia"
+                },
+                "Sound Burst": {
+                    "name": "Wybuch Dźwięku",
+                    "description": "<p>A cacophonous noise blasts out, dealing 2d10 sonic damage. Each creature must attempt a Fortitude save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} for 1 round.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage, is Deafened for 1 minute, and is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d10.</p>"
+                },
+                "Bane": {
+                    "name": "Zguba",
+                    "description": "<p>You fill the minds of your enemies with doubt.</p>\n<p>Enemies in the area must succeed at a Will save or take a -1 status penalty to attack rolls as long as they are in the area.</p>\n<p>Once per turn, starting the turn after you cast bane, you can use a single action, which has the concentrate trait, to increase the emanation's radius by 5 feet and force enemies in the area that weren't yet affected to attempt another saving throw.</p>\n<p>Bane can counteract @UUID[Compendium.pf2e.spells-srd.Item.XSujb7EsSwKl19Uu]{Błogosławieństwo}.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.UTLp7omqsiC36bso]{Spell Effect: Bane}</p>"
+                },
+                "Chill Touch": {
+                    "name": "Lodowaty Dotyk",
+                    "description": "<p>Siphoning void energy into yourself, your hand radiates a pale darkness. Your touch weakens the living and disorients undead, possibly even causing them to flee. The effect depends on whether the target is living or undead.</p>\n<ul>\n<li><strong>Living Creature</strong> The spell deals void damage equal to 1d4 plus your spellcasting modifier. The target attempts a basic Fortitude save, but is also @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} for 1 round on a critical failure.</li>\n<li><strong>Undead Creature</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} for 1 round on a failed Fortitude save. On a critical failure, the target is also @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Ucieczka} for 1 round unless it succeeds at a Will save.</li>\n</ul>\n<hr />\n<p><strong>Heightened (+1)</strong> The void damage to living creatures increases by 1d4.</p>",
+                    "target": "1 żywa lub nieumarła istota"
+                },
+                "Harm": {
+                    "name": "Krzywda",
+                    "description": "<p>You channel void energy to harm the living or heal the undead. If the target is a living creature, you deal 1d8 void damage to it, and it gets a basic Fortitude save. If the target is a willing undead creature, you restore that amount of Hit Points. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing an undead creature, increase the Hit Points restored by 8.</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, verbal, somatic)</strong> You disperse void energy in a 30-foot emanation. This targets all living and undead creatures in the area.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                },
+                "Heal": {
+                    "name": "Leczenie",
+                    "description": "<p>You channel vitality energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is undead, you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, somatic, verbal)</strong> You disperse vitality energy in a 30-foot emanation. This targets all living and undead creatures in the burst.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                },
+                "Read Aura": {
+                    "name": "Wyczuwanie Aury",
+                    "description": "<p>You focus on the target object, opening your mind to perceive magical auras. When the casting is complete, you know whether that item is magical. You or anyone you advise about the aura gains a +2 circumstance bonus to @UUID[Compendium.pf2e.actionspf2e.Item.eReSHVEPCsdkSL4G]{Identyfikacja Magii} on the item. If the object is illusory, you detect this only if the effect's rank is lower than the rank of your <em>read aura</em> spell.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You can target up to 10 objects.</p>\n<p><strong>Heightened (6th)</strong> You can target any number of objects.</p>"
+                },
+                "Shield": {
+                    "name": "Tarcza",
+                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.QF6RDlCoTvkVHRo4]{Effect: Shield Immunity}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                },
+                "XNxveXiVJ369yWuM": {
+                    "name": "Bicz"
+                },
+                "Tongue": {
+                    "name": "Język"
+                },
+                "Drowning Drone": {
+                    "name": "Podwodne Brzęczenie",
+                    "description": "<p><strong>Wyzwalacz</strong> Boggard bagnowidz lub jeden z jego sojuszników w promieniu 60 stóp próbuje wykonać rzut obronny przeciwko efektowi słuchowemu lub dźwiękowemu.</p>\n<hr />\n<p><strong>Efekt</strong> Bagnowidz wydaje z siebie rechot, który zagłusza inne dźwięki. Rzuca test @Check[performance]. On i jego sojusznicy boggardowie w okolicy mogą użyć wyższego wyniku testu Występów bagnowidza lub swoich rzutów obronnych, aby rozstrzygnąć efekty przeciwko efektom słuchowym lub dźwiękowym.</p>"
+                },
+                "Swamp Stride": {
+                    "name": "Bagienny Bieg",
+                    "description": "<p>Boggard bagnowidz ignoruje trudny teren spowodowany cechami terenu bagiennego.</p>"
+                },
+                "Terrifying Croak": {
+                    "name": "Przerażający Rechot",
+                    "description": "<p>Boggard bagnowidz wydaje z siebie przerażający rechot. Każdy, kto nie jest boggardem i znajduje się w zasięgu @Template[emanation|distance:30] staje się @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}, chyba że powiedzie mu się rzut obronny @Check[will|dc:19].</p>\n<p>Ci, którzy odniosą krytyczny sukces są tymczasowo niewrażliwi przez 1 minutę.</p>"
+                },
+                "Tongue Grab": {
+                    "name": "Chwyt Językiem",
+                    "description": "<p>Jeśli boggard zwiadowca uderzy stworzenie swoim językiem, to stworzenie to zostaje przez niego  @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycone}. W przeciwieństwie do normalnego złapania, stworzenie nie jest @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomione}, ale nie może się poruszyć poza zasięg języka boggarda.</p>\n<p>Stworzenie może odciąć język Atakiem przeciwko KP 15 zadającym co najmniej 4 obrażenia cięte. Choć nie zadaje to obrażeń boggardowi, to powstrzymuje go przed używaniem Atatków językiem dopóki nie odrośnie, co zajmuje tydzień.</p>"
+                }
+            }
+        },
+        "Knurr Ragnulf": {
+            "name": "Knurr Ragnulf",
+            "items": {
+                "Rusty (Broken) Full Plate": {
+                    "name": "Zardzewiała (Uszkodzona) Pełna Zbroja Płytowa",
+                    "description": "<p>Zbroja płytowa składa się z połączonych ze sobą płyt, które otaczają niemal całe ciało stalową skorupą. Jest kosztowna i ciężka, a osoba ją nosząca często potrzebuje pomocy, aby ją prawidłowo założyć, ale zapewnia jedną z najlepszych form ochrony, jakie może zapewnić zbroja. Komplet tej zbroi zawiera podszewkę z wyściełanej zbroi oraz parę rękawic.</p>"
+                },
+                "o01ndzz2CTEgptbf": {
+                    "name": "Młot Bojowy"
+                },
+                "Intimidating Strike": {
+                    "name": "Zastraszający Atak",
+                    "description": "<p>Knurr wykonuje Atak wręcz, wykrzykując imię Xar-Azmaka. Jeśli trafi i zada obrażenia, cel otrzymuje @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}, lub @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2} w przypadku trafienia krytycznego.</p>"
+                }
+            }
+        },
+        "Meitremar": {
+            "name": "Meitremar",
+            "blurb": "Mężczyzna kultysta Xar-Azmaka",
+            "items": {
+                "Divine Spontaneous Spells": {
+                    "name": "Boskie Zaklęcia Spontaniczne"
+                },
+                "Demonic Bloodline Spells": {
+                    "name": "Demoniczne Zaklęcia Linii Krwi"
+                },
+                "Create Undead": {
+                    "name": "Stworzenie Nieumarłego",
+                    "description": "<p>You transform the target into an undead creature with a level up to that allowed in Table 7-1. There are many versions of this ritual, each specific to a particular type of undead (one ritual for all zombies, one for skeletons, one for ghouls, and so on), and the rituals that create rare undead are also rare. Some forms of undead, such as liches, form using their own unique methods and can't be created with a version of <em>create undead</em>.</p>\n<h2>Table 7-1: Creatures Creation Rituals</h2>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Creature Level</th>\n<th>Spell Rank Required</th>\n<th>Cost</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>-1 or 0</td>\n<td>2</td>\n<td>15 gp</td>\n</tr>\n<tr>\n<td>1</td>\n<td>2</td>\n<td>60 gp</td>\n</tr>\n<tr>\n<td>2</td>\n<td>3</td>\n<td>105 gp</td>\n</tr>\n<tr>\n<td>3</td>\n<td>3</td>\n<td>180 gp</td>\n</tr>\n<tr>\n<td>4</td>\n<td>4</td>\n<td>300 gp</td>\n</tr>\n<tr>\n<td>5</td>\n<td>4</td>\n<td>480 gp</td>\n</tr>\n<tr>\n<td>6</td>\n<td>5</td>\n<td>750 gp</td>\n</tr>\n<tr>\n<td>7</td>\n<td>5</td>\n<td>1,080 gp</td>\n</tr>\n<tr>\n<td>8</td>\n<td>6</td>\n<td>1,500 gp</td>\n</tr>\n<tr>\n<td>9</td>\n<td>6</td>\n<td>2,100 gp</td>\n</tr>\n<tr>\n<td>10</td>\n<td>7</td>\n<td>3,000 gp</td>\n</tr>\n<tr>\n<td>11</td>\n<td>7</td>\n<td>4,200 gp</td>\n</tr>\n<tr>\n<td>12</td>\n<td>8</td>\n<td>6,000 gp</td>\n</tr>\n<tr>\n<td>13</td>\n<td>8</td>\n<td>9,000 gp</td>\n</tr>\n<tr>\n<td>14</td>\n<td>9</td>\n<td>13,500 gp</td>\n</tr>\n<tr>\n<td>15</td>\n<td>9</td>\n<td>19,500 gp</td>\n</tr>\n<tr>\n<td>16</td>\n<td>10</td>\n<td>30,000 gp</td>\n</tr>\n<tr>\n<td>17</td>\n<td>10</td>\n<td>45,000 gp</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Critical Success</strong> The target becomes an undead creature of the appropriate type. If it's at least 4 levels lower than you, you can make it a minion. This gives it the minion trait, meaning it can use 2 actions when you command it, and commanding it is a single action that has the auditory and concentrate traits. You can have a maximum of four minions under your control. If it's intelligent and doesn't become a minion, the undead is helpful to you for awakening it, though it's still a horrid and evil creature. If it's unintelligent and doesn't become a minion, you can give it one simple command. It pursues that goal single-mindedly, ignoring any of your subsequent commands.</p>\n<p><strong>Success</strong> As critical success, except an intelligent undead that doesn't become your minion is only friendly to you, and an unintelligent undead that doesn't become your minion leaves you alone unless you attack it. It marauds the local area rather than following your command.</p>\n<p><strong>Failure</strong> You fail to create the undead.</p>\n<p><strong>Critical Failure</strong> You create the undead, but its soul, tortured by your foul necromancy, is full of nothing but hatred for you. It attempts to destroy you.</p>",
+                    "cost": "black onyx, see Table 7-1"
+                },
+                "Enlarge": {
+                    "name": "Powiększenie",
+                    "description": "<p>Bolstered by magical power, the target grows to size Large. Its equipment grows with it but returns to natural size if removed. The creature is @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1}. Its reach increases by 5 feet (or by 10 feet if it started out Tiny), and it gains a +2 status bonus to melee damage. This spell has no effect on a Large or larger creature.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.sPCWrhUHqlbGhYSD]{Spell Effect: Enlarge}</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The creature instead grows to size Huge. The status bonus to melee damage is +4 and the creature's reach increases by 10 feet (or 15 feet if the creature started out Tiny). The spell has no effect on a Huge or larger creature.</p>\n<p><strong>Heightened (6th)</strong> Choose either the 2nd-rank or 4th-rank version of this spell and apply its effects to up to 10 willing creatures.</p>"
+                },
+                "Ghoulish Cravings": {
+                    "name": "Upiorny Apetyt",
+                    "description": "<p>You touch the target to afflict it with ghoul fever, infesting it with hunger and a steadily decreasing connection to vitality energy; the target must attempt a Fortitude save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target is afflicted with ghoul fever at stage 1.</p>\n<p><strong>Failure</strong> The target is afflicted with ghoul fever at stage 2.</p>\n<p><strong>Critical Failure</strong> The target is afflicted with ghoul fever at stage 3.</p>\n<hr />\n<p><strong>Ghoul Fever</strong> (disease); <strong>Level</strong> 3</p>\n<p><strong>Stage 1</strong> carrier with no ill effects (1 day)</p>\n<p><strong>Stage 2</strong> 3d8 void damage and the creature regains half as many Hit Points from all healing (1 day)</p>\n<p><strong>Stage 3</strong> as stage 2 (1 day)</p>\n<p><strong>Stage 4</strong> 3d8 void damage and the creature gains no benefit from healing (1 day)</p>\n<p><strong>Stage 5</strong> as stage 4 (1 day)</p>\n<p><strong>Stage 6</strong> the creature dies and rises as a ghoul at the next midnight</p>"
+                },
+                "Inveigle": {
+                    "name": "Omotanie Umysłu",
+                    "description": "<p>You win over the target's mind, causing it to see you as a close and trusted friend and look upon your every suggestion as reasonable. The target is helpful toward you, so it will go out of its way to help you. As with any other helpful creature, there are limits to what you can ask of it. If you ever ask the target to do something completely against its nature or needlessly harmful to the target or its interests, not only does it refuse, but it also can attempt a Will save to end the effect early. Because of the casting time and range, it's generally difficult to cast this ritual unless the target is willing (perhaps convinced the ritual will have some other effect) or restrained. If the creature is unwilling to accept the ritual, it can attempt a Will save to negate the effect.</p>\n<hr />\n<p><strong>Critical Success</strong> The ritual succeeds and the target takes a -4 status penalty to Will saves to end the effect.</p>\n<p><strong>Success</strong> The ritual succeeds.</p>\n<p><strong>Failure</strong> The ritual fails.</p>\n<p><strong>Critical Failure</strong> The ritual fails and the target instead hates you, becoming hostile to you for the duration.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> You can use <em>inveigle</em> on a creature up to 1 mile away throughout the casting, as long as you have a lock of hair, a drop of blood, or some other piece of the creature's body, which you mix into the oils used in the cost. The base cost increases to 100 gp. The duration is shorter than normal, based on how large a piece of the creature's body you use. Blood, hair, scales, and the like cause the ritual to last 1 week, while a hand or other substantial body part causes the ritual to last 1 month.</p>",
+                    "target": "1 istota o poziomie nieprzekraczającym dwukrotności poziomu rytuału zauroczenia"
+                },
+                "Sudden Blight": {
+                    "name": "Nagła Zaraza",
+                    "description": "<p>You accelerate the processes of decay in the area. Each living creature in the area takes @Damage[2d10[void]] damage (basic Fortitude save). A creature afflicted by a disease takes a -2 circumstance penalty to this save.You can also direct the blight to rot all Small and Tiny non-creature plants in the area, eliminating non-magical undergrowth and any resulting difficult terrain, cover, and concealment. <em>Sudden blight</em> attempts to counteract any magical effect on the plants before withering them.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d10.</p>"
+                },
+                "Acid Splash": {
+                    "name": "Kwasowy Rozprysk",
+                    "description": "<p>You splash a glob of acid that splatters your target and nearby creatures. Make a spell attack. If you hit, you deal 1d6 acid damage plus 1 splash acid damage. On a critical success, the target also takes @Damage[(ceil(@item.level/2))[persistent,acid]] damage.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The initial damage increases to 2d6, and the persistent damage increases to 2.</p>\n<p><strong>Heightened (5th)</strong> The initial damage increases to 3d6, the persistent damage increases to 3, and the splash damage increases to 2.</p>\n<p><strong>Heightened (7th)</strong> The initial damage increases to 4d6, the persistent damage increases to 4, and the splash damage increases to 3.</p>\n<p><strong>Heightened (9th)</strong> The initial damage increases to 5d6, the persistent damage increases to 5, and the splash damage increases to 4.</p>"
+                },
+                "Bane": {
+                    "name": "Zguba",
+                    "description": "<p>You fill the minds of your enemies with doubt.</p>\n<p>Enemies in the area must succeed at a Will save or take a -1 status penalty to attack rolls as long as they are in the area.</p>\n<p>Once per turn, starting the turn after you cast bane, you can use a single action, which has the concentrate trait, to increase the emanation's radius by 5 feet and force enemies in the area that weren't yet affected to attempt another saving throw.</p>\n<p>Bane can counteract @UUID[Compendium.pf2e.spells-srd.Item.XSujb7EsSwKl19Uu]{Błogosławieństwo}.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.UTLp7omqsiC36bso]{Spell Effect: Bane}</p>"
+                },
+                "Command": {
+                    "name": "Rozkaz",
+                    "description": "<p>You shout a command that's hard to ignore. You can command the target to approach you, run away (as if it had the @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Ucieczka} condition), release what it's holding, drop @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, or stand in place. It can't Delay or take any reactions until it has obeyed your command. The effects depend on the target's Will save.</p>\n<hr /><p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> For the first action on its next turn, the creature must use a single action to do as you command.</p>\n<p><strong>Critical Failure</strong> The target must use all its actions on its next turn to obey your command.</p>\n<hr /><p><strong>Heightened (5th)</strong> You can target up to 10 creatures.</p>"
+                },
+                "Glutton's Jaw": {
+                    "name": "Glutton's Jaw",
+                    "description": "<p>Your mouth transforms into a shadowy maw bristling with pointed teeth. These jaws are an unarmed attack with the forceful trait dealing 1d8 piercing damage. If you hit with your jaws and deal damage, you gain 1d6 temporary Hit Points.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The temporary Hit Points increase by 1d6.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.mrSulUdNbwzGSwfu]{Spell Effect: Glutton's Jaws}</p>",
+                    "duration": "1 minuta"
+                },
+                "Guidance": {
+                    "name": "Wskazówki",
+                    "description": "<p>You ask for divine guidance, granting the target a +1 status bonus to one attack roll, Perception check, saving throw, or skill check the target attempts before the duration ends. The target chooses which roll to use the bonus on before rolling. If the target uses the bonus, the spell ends. Either way, the target is then temporarily immune for 1 hour.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3qHKBDF7lrHw8jFK]{Spell Effect: Guidance}</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3LyOkV25p7wA181H]{Effect: Guidance Immunity}</p>"
+                },
+                "Harm": {
+                    "name": "Krzywda",
+                    "description": "<p>You channel void energy to harm the living or heal the undead. If the target is a living creature, you deal 1d8 void damage to it, and it gets a basic Fortitude save. If the target is a willing undead creature, you restore that amount of Hit Points. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing an undead creature, increase the Hit Points restored by 8.</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, verbal, somatic)</strong> You disperse void energy in a 30-foot emanation. This targets all living and undead creatures in the area.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                },
+                "Heal": {
+                    "name": "Leczenie",
+                    "description": "<p>You channel vitality energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is undead, you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, somatic, verbal)</strong> You disperse vitality energy in a 30-foot emanation. This targets all living and undead creatures in the burst.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                },
+                "Shield": {
+                    "name": "Tarcza",
+                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.QF6RDlCoTvkVHRo4]{Effect: Shield Immunity}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                },
+                "Sigil": {
+                    "name": "Znak",
+                    "description": "<p>You harmlessly place your unique magical sigil, which is about 1 square inch in size, on the targeted creature or object. The mark can be visible or invisible, and you can change it from one state to another by using an Interact action to touch the target. The mark can be scrubbed or scraped off with 5 minutes of work. If it's on a creature, it fades naturally over the course of a week. The time before the mark fades increases depending on your heightened level.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The sigil instead fades after 1 month.</p>\n<p><strong>Heightened (5th)</strong> The sigil instead fades after 1 year.</p>\n<p><strong>Heightened (7th)</strong> The sigil never fades.</p>"
+                },
+                "Rusted (Broken) Breastplate": {
+                    "name": "Zardzewiały (Uszkodzony) Napierśnik",
+                    "description": "<p>Choć nazywany napierśnikiem, ten typ zbroi składa się z kilku części zbroi płytowej lub półpłytowej, które chronią tułów, klatkę piersiową, szyję, a czasem biodra i dolne partie nóg. Strategicznie zapewnia część ochrony płyty, jednocześnie pozwalając na większą elastyczność i szybkość.</p>"
+                },
+                "Tarnished Silver Religious Symbol (Xar-azmak)": {
+                    "name": "Zmatowiały Srebrny Symbol Religijny (Xar-azmak)",
+                    "description": "<p>Ten kawałek drewna lub srebra jest ozdobiony wizerunkiem reprezentującym bóstwo. Niektórzy boscy zaklinacze, tacy jak klerycy, mogą używać symbolu religijnego swojego bóstwa jako boskiego skupienia, aby używać pewnych zdolności i rzucać niektóre zaklęcia. Aby użyć symbolu religijnego, należy trzymać go w jednej ręce.</p>"
+                },
+                "Key": {
+                    "name": "Klucz",
+                    "gmNote": "<p>key to chest in area <strong>E2</strong></p>"
+                },
+                "Wand of Create Food (Level 2)": {
+                    "name": "Różdżka Tworzenia Jedzenia (Poziom 2)",
+                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.Mt6ZzkVX8Q4xigFq]</p> <hr /> <p> Pałeczka ta ma około stopy długości i zawiera jedno zaklęcie. Wygląd zazwyczaj odnosi się do zawartego w niej zaklęcia.</p>\n<p><strong>Aktywacja</strong> Rzucanie Zaklęcia</p>\n<p><strong>Częstotliwość</strong> raz na dzień, plus przeciążenie</p>\n<hr />\n<p><strong>Efekt</strong> Rzucasz zaklęcie na wskazanym poziomie.</p>\n<p><strong>Wymagania rzemieślnicze</strong> Możliwość rzucenia zaklęcia o określonej randze.</p>\n<hr />\n<p><em>Uwaga: Aby stworzyć zwój lub Różdżka określonego Zaklęcia, przeciągnij Zaklęcie z kompendium lub przeglądarki kompendiów do ekwipunku BG, BN lub aktora łupów.</em></p>"
+                },
+                "Wand of Restoration (Level 2)": {
+                    "name": "Różdżka Odnowy (Poziom 2)",
+                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.SnaLVgxZ9ryUFmUr]</p> <hr /> <p> Pałeczka ta ma około stopy długości i zawiera jedno zaklęcie. Wygląd zazwyczaj odnosi się do zawartego w niej zaklęcia.</p>\n<p><strong>Aktywacja</strong> Rzucanie Zaklęcia</p>\n<p><strong>Częstotliwość</strong> raz na dzień, plus przeciążenie</p>\n<hr />\n<p><strong>Efekt</strong> Rzucasz zaklęcie na wskazanym poziomie.</p>\n<p><strong>Wymagania rzemieślnicze</strong> Możliwość rzucenia zaklęcia o określonej randze.</p>\n<hr />\n<p><em>Uwaga: Aby stworzyć zwój lub Różdżka określonego Zaklęcia, przeciągnij Zaklęcie z kompendium lub przeglądarki kompendiów do ekwipunku BG, BN lub aktora łupów.</em></p>"
+                },
+                "bgQMWH9nQHUERk88": {
+                    "name": "Kilof"
+                },
+                "Reach Spell": {
+                    "name": "Zaklęcie Zasięgowe",
+                    "description": "<p>Jeśli następną akcją Meitremara w tej turze jest rzucenie zaklęcia o określonym zasięgu, zwiększa on zasięg tego zaklęcia o 30 stóp (lub zwiększa zasięg zaklęcia dotykowego do 30 stóp).</p>"
+                },
+                "Signature Spell": {
+                    "name": "Zaklęcie Popisowe",
+                    "description": "<p>Meitremar może dowolnie wzmacniać zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs].</p>"
+                }
+            }
+        },
+        "Ordwi": {
+            "name": "Ordwi",
+            "blurb": "Kobieta, kapłanka Caydena Caileana",
+            "items": {
+                "Divine Prepared Spells": {
+                    "name": "Boskie Przygotowywane Zaklęcia"
+                },
+                "Divine Focus Spells": {
+                    "name": "Boskie Zaklęcia Skupienia"
+                },
+                "Bless": {
+                    "name": "Błogosławieństwo",
+                    "description": "<p>Blessings from beyond help your companions strike true. You and your allies gain a +1 status bonus to attack rolls while within the emanation. Once per turn, starting the turn after you cast bless, you can use a single action, which has the concentrate trait, to increase the emanation's radius by 5 feet.</p>\n<p>Bless can counteract @UUID[Compendium.pf2e.spells-srd.Item.7ZinJNzxq0XF0oMx]{Zguba}.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Gqy7K6FnbLtwGpud]{Spell Effect: Bless}</p>"
+                },
+                "Daze": {
+                    "name": "Oszołomienie",
+                    "description": "<p>You cloud the target's mind and daze it with a mental jolt. The jolt deals mental damage equal to your spellcasting ability modifier; the target must attempt a basic Will save. If the target critically fails the save, it is also @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The damage increases by 1d6.</p>",
+                    "duration": "1 runda"
+                },
+                "Heal": {
+                    "name": "Leczenie",
+                    "description": "<p>You channel vitality energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is undead, you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, somatic, verbal)</strong> You disperse vitality energy in a 30-foot emanation. This targets all living and undead creatures in the burst.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                },
+                "Shield": {
+                    "name": "Tarcza",
+                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.QF6RDlCoTvkVHRo4]{Effect: Shield Immunity}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                },
+                "Spirit Link": {
+                    "name": "Duchowa Więź",
+                    "description": "<p>You form a spiritual link with another creature, taking in its pain. When you Cast this Spell and at the start of each of your turns, if the target is below maximum Hit Points, it regains 2 Hit Points (or the difference between its current and maximum Hit Points, if that's lower). You lose as many Hit Points as the target regained.</p>\n<p>This is a spiritual transfer, so no effects apply that would increase the Hit Points the target regains or decrease the Hit Points you lose. This transfer also ignores any temporary Hit Points you or the target have. Since this effect doesn't involve vitality or void energy, spirit link works even if you or the target is undead. While the duration persists, you gain no benefit from regeneration or fast healing. You can Dismiss this spell, and if you're ever at 0 Hit Points, spirit link ends automatically.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The number of Hit Points transferred each time increases by 2.</p>"
+                },
+                "Stabilize": {
+                    "name": "Stabilizacja",
+                    "description": "<p>Vitality energy shuts death's door. The target loses the @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{Umierający} condition, though it remains @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} at 0 Hit Points.</p>"
+                },
+                "Explorer's Clothing": {
+                    "name": "Ubranie Odkrywcy",
+                    "description": "<p>Ubranie odkrywcy jest na tyle wytrzymałe, że można je wzmocnić w celu ochrony, nawet jeśli nie jest to zbroja. Występuje w wielu postaciach, choć najpopularniejsze rodzaje przypominają szaty duchowne, mnisie lub czarodziejskie, ponieważ członkowie wszystkich trzech klas raczej unikają noszenia zbroi.</p>"
+                },
+                "Iron Religious Symbol": {
+                    "name": "Żelazny Symbol Religijny",
+                    "description": "<p>Ten kawałek drewna lub srebra jest ozdobiony wizerunkiem reprezentującym bóstwo. Niektórzy boscy zaklinacze, tacy jak klerycy, mogą używać symbolu religijnego swojego bóstwa jako boskiego skupienia, aby używać pewnych zdolności i rzucać niektóre zaklęcia. Aby użyć symbolu religijnego, należy trzymać go w jednej ręce.</p>"
+                },
+                "Healing Potion (Minor)": {
+                    "name": "Mikstura Leczenia (Pomniejsza)",
+                    "description": "<p>Mikstura leczenia to fiolka z rubinowo-czerwonym płynem, który wywołuje mrowienie i sprawia, że rany szybko się goją. Po wypiciu eliksiru leczniczego odzyskujesz @Damage[1d8[healing]] Punktów Wytrzymałości.</p>"
+                },
+                "G9G16E2ytvArWDU1": {
+                    "name": "Rapier"
+                },
+                "Divine Font": {
+                    "name": "Boski Aspekt",
+                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Leczenie}</p>"
+                },
+                "Healing Hands": {
+                    "name": "Uzdrawiające Dłonie",
+                    "description": "<p>Kiedy Ordwi rzuca @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs], wykonuje rzut 1k10 zamiast k8.</p>"
+                }
+            }
+        },
+        "Primordial Envy": {
+            "name": "Pierwotna Zazdrość",
+            "publicNotes": "<p>Pierwotna zazdrość najczęściej występuje w podziemnych ruinach w Edasseril. Napędza ją głód magii, którą wysysa z każdego źródła, z którym może się zetknąć. Głód ten mogą wykorzystać sprytni poszukiwacze przygód, którzy zwabią ją potężną magią niszczycielską. Pierwotna zazdrość jest jednym z najbardziej defensywnych grzechów i ma tendencję do nakładania na siebie zaklęć Odpychania, aby zarówno zwiększyć swoją odporność, jak i wzmocnić swoje ataki.</p>\n<hr />\n<p>Ruiny Thassilonu zawierają liczne źródła surowej mocy magicznej, które zostały utracone lub zapomniane. Ponieważ wiele z tych źródeł jest przesiąkniętych grzeszną energią duszy, wykorzystywaną przez władców runicznych do wzmocnienia swojej mocy, niektóre z nich „psują się”, tworząc grzeszny szlam – brudną wydzielinę, która rozwija się w prymitywną świadomość opartą na emocjach związanych z grzechem.</p>\n<h2>Inne Szlamy Grzechu</h2>\n<p>Pierwotna zazdrość jest najmniej niebezpiecznym szlamem grzechu. Połyskująca duma przyciąga ofiary, a następnie przeklina je nadmiernym i wybujałym ego, które często prowadzi do ich śmierci. Skostniałe lenistwo sprawia, że ofiary pogrążają się w letargu, aż umierają z głodu, a lśniąca chciwość więzi poszukiwaczy skarbów w skorupach z metali szlachetnych. Słodki zapach pełzającej żądzy urzeka ofiary ich najgłębszymi pragnieniami, rozpraszając je, gdy się żywi. Jednak najstraszniejsze z grzechów to żarłoczny gniew, który żywi się wybuchami niszczycielskiej energii, oraz zjełczała obżarstwo, które pochłania dusze i pozostawia ciała jako śmiercionośne nieumarłe istoty.</p>",
+            "allSavesBonus": "-2 statusu przeciwko wywoływaniu i nekromancji",
+            "sensesDetails": "wyczucie magii (precyzyjny) 30 stóp",
+            "items": {
+                "Pseudopod": {
+                    "name": "Nibynóżka"
+                },
+                "Magic Sense": {
+                    "name": "Wyczucie Magii",
+                    "description": "<p>Pierwotna zazdrość pozwala wykrywać magiczne aury, przedmioty i rzucających zaklęcia w promieniu 30 stóp.</p>"
+                },
+                "-2 Status Vs. Evocation and Necromancy": {
+                    "name": "-2 statusu przeciwko wywoływaniu i nekromancji"
+                },
+                "Confiscate Spell": {
+                    "name": "Konfiskata Zaklęcia",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota znajdująca się w odległości do 30 stóp, którą pierwotna zazdrość może wyczuć, rzuca zaklęcie.</p>\n<hr />\n<p><strong>Efekt</strong> Powierzchnia pierwotnej zazdrości mieni się kalejdoskopem kolorów, które rozświetlają wywołujące ją stworzenie. Pierwotna zazdrość próbuje przeciwdziałać zaklęciu, z modyfikatorem przeciwdziałania [[/r 1d20+12 #Counteract]]{+12}. W przypadku powodzenia zaklęcie zostaje zneutralizowane, a pierwotna zazdrość zyskuje [[/br 2d6 #Temp HP]] tymczasowych Punktów Wytrzymałości.</p>"
+                },
+                "Spell Drain": {
+                    "name": "Wysysanie Zaklęć",
+                    "description": "<p>The primordial envy attempts to drain magic from a spellcasting creature that it has @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}. The spellcasting creature must attempt a @Check[will|dc:20|options:damaging-effect,inflicts:stupefied] save.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected and is temporarily immune to Spell Drain for 24 hours.</p>\n<p><strong>Success</strong> The creature takes @Damage[1d6[mental]] damage.</p>\n<p><strong>Failure</strong> The creature takes @Damage[2d6[mental]] damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} for 1 hour.</p>\n<p><strong>Critical Failure</strong> As failure, but one of the creature's uncast spells or unused spell slots is lost, as if they had cast it. The spell or slot lost is one of the highest-rank spells the creature can cast, determined randomly if multiple prepared spells are available. If a cantrip is drained, the spellcaster loses access to that cantrip for 10 minutes. The primordial envy becomes @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Przyspieszony} 1 for 1 round, and can use the extra action to Stride or Strike.</p>"
+                }
+            }
+        },
+        "Rushing Waters": {
+            "name": "Rwące Wody",
+            "disable": "<p>@Check[thievery|dc:20] (ekspert), aby zetrzeć ukryte runy z sufitu, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (2. ranga, ST przeciwdziałania 18), aby przeciwdziałać pułapce.</p>",
+            "reset": "<p>Magia odnawia się w ciągu 10 minut, po czym zostaje ponownie naładowana i jest gotowa do ponownej aktywacji.</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Strumyki wody zaczynają spływać z kręgu kamieni i gromadzić się w rosnącej kałuży pośrodku.</p>",
+            "items": {
+                "Spherical Deluge": {
+                    "name": "Sferyczny Potop",
+                    "description": "<p><strong>Trigger</strong> A creature enters the area south of the ring of stones marked on the map</p><hr /><p><strong>Effect</strong> A deluge of water rises up from the ring of stones, then flows forcefully down the passageway to drain into the pit at area <strong>F1b</strong>. Large and smaller creatures in the water's path must attempt a @Check[fortitude|dc:20|options:area-effect,damaging-effect,forced-movement,inflicts:prone] save. The rushing waters vanish instantly upon striking the pit floor, but do leave everything down there sopping wet.</p><hr /><p><strong>Critical Success</strong> The creature withstands the force of the rushing waters and is unaffected.</p>\n<p><strong>Success</strong> The creature takes @Damage[1d10[bludgeoning]|options:area-damage] damage as the rushing waters slam them into a cave wall.</p>\n<p><strong>Failure</strong> The creature is knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} by the rushing waters, takes @Damage[(1d10+6)[bludgeoning]|options:area-damage] damage, and is pushed by the water to the spiky pit trap and triggers the trap.</p>\n<p><strong>Critical Failure</strong> As failure, but the creature can't attempt to @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycenie Krawędzi} if they fall into the spiky pit trap.</p>"
+                }
+            }
+        },
+        "Rust Zombie": {
+            "name": "Rdzawe Zombie",
+            "publicNotes": "<p>Zombie plagi są zarażone ohydnymi infekcjami.</p>\n<hr />\n<p>Jedynym pragnieniem zombie jest pożeranie żywych. Bezmyślne i zawsze zwiastujące śmierć, zombie zatrzymują się tylko wtedy, gdy zostaną zniszczone.</p>",
+            "hpDetails": "leczenie pustką",
+            "items": {
+                "Slowed": {
+                    "name": "Spowolniony",
+                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                },
+                "Fist": {
+                    "name": "Pięść"
+                },
+                "Jaws": {
+                    "name": "Szczęki",
+                    "description": "<p><strong>Wymagania</strong> Stworzenie jest dla zombie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycone} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładnione}.</p>"
+                },
+                "Slow": {
+                    "name": "Spowolnienie",
+                    "description": "<p>Zombie jest na stałe @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} i nie może używać reakcji.</p>"
+                },
+                "Rust Creep": {
+                    "name": "Rdzawa Entropia",
+                    "description": "<p>U osób dotkniętych rdzawą entropią rozwijają się dokuczliwe, rdzawe siniaki na skórze. Cierpią one na bóle całego ciała, podobne do tych, które można odczuwać po wyczerpującym treningu. W miarę postępu dolegliwości, ich ciała, a także odzież i przedmioty, które noszą lub ze sobą mają, ulegają coraz większemu rozpadowi. Choroba kończy się bolesną śmiercią. Jeśli postać skutecznie oprze się zarażeniu rdzawą entropią lub wyzdrowieje z jej przypadku, staje się tymczasowo niewrażliwa na przyszłe infekcje tej choroby na 24 godziny.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:15]</p>\n<p><strong>Etap 1</strong> –1 kara statusu do testów Atletyki (1 dzień)</p>\n<p><strong>Etap 2</strong> jak etap 1 (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 dzień)</p>\n<p><strong>Etap 4</strong> Osłabiony 1 i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}, a także każda zbroja, odzież i przedmioty, które nosisz, a które mają poziom równy lub niższy od poziomu choroby, stają się Popsute, gdy rozkład się na nie przenosi (1 dzień; zniszczone przedmioty pozostają zniszczone)</p>\n<p><strong>Etap 5</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (1 dzień)</p>\n<p><strong>Etap 6</strong> Nieprzytomny (1 dzień)</p>\n<p><strong>Etap 7</strong> Śmierć</p>"
+                }
+            }
+        },
+        "Rusted Cage Trap": {
+            "name": "Zardzewiała Klatka Pułapka",
+            "disable": "<p>@Check[thievery|dc:13], aby nieszkodliwie uruchomić pułapkę poprzez naciskanie płyty wyzwalającej, @Check[thievery|dc:20], aby ustabilizować płytę naciskową, tak aby nie została uruchomiona, lub @Check[athletics|dc:20], aby @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Uwolnić} się z klatki lub @UUID[Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx]{Siłowo otworzyć} klatkę po jej upadku</p>",
+            "reset": "<p>Mechanizm ręcznego resetowania tej pułapki znajduje się w obszarze <strong>D15</strong>.</p>",
+            "descriptionHazard": "<p>Zardzewiała klatka osadzona w suficie opada z brzękiem, próbując uwięzić stworzenie, które nadepnęło na płytkę naciskową pośrodku pomieszczenia.</p>",
+            "items": {
+                "Slam Down": {
+                    "name": "Powalający Cios",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie przechodzi pod klatką i naciska na płytkę naciskową.</p>\n<hr />\n<p><strong>Efekt</strong> Klatka opada z sufitu, aby uwięzić wywołujące ją stworzenie, które musi wykonać rzut obronny @Check[reflex|dc:17|traits:damaging-effect].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Stworzenie unika pułapki i wraca do miejsca, z którego właśnie wyszło, zamiast wejść do przestrzeni pułapki.</p>\n<p><strong>Sukces</strong> Jak w przypadku krytycznego sukcesu, ale pułapka powoduje uderzenie z boku i zadaje stworzeniu obrażenia @Damage[(1d6+3)[bludgeoning]], gdy potyka się ono do tyłu.</p>\n<p><strong>Porażka</strong> Pułapka spada na wywołujące ją stworzenie. Stworzenie średniej wielkości lub mniejsze zostaje uwięzione w klatce ([[/act escape dc=20]]). Duże lub większe stworzenie otrzymuje @Damage[(2d6+5)[bludgeoning]] obrażeń i zostaje @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócone}, gdy klatka odbija się od ciała stworzenia, ulegając przy tym zniszczeniu.</p>\n<p><strong>Krytyczna Porażka</strong> Tak jak w przypadku porażki, ale Średnie lub mniejsze stworzenie również zostaje poddane atakowi klatki, przewrócone, a następnie otrzymuje @Damage[(2d6+5)[bludgeoning]] obrażeń i zostaje @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomione} przez klatkę, która ląduje na jego kończynie.</p>"
+                }
+            }
+        },
+        "Rusted Door": {
+            "name": "Zardzewiałe Drzwi",
+            "disable": "<p>@Check[thievery|dc:18], aby zniszczyć ukryte runy, które umożliwiają aktywację pułapki, lub @Check[religion|dc:21], aby złożyć modlitwy do nie-złego bóstwa, aby przełamać starożytny wpływ Xar-Azmaka.</p>",
+            "reset": "<p>Zardzewiałe drzwi resetują się automatycznie po 1 rundzie.</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Od drzwi odłamują się kawałki rdzy, które osadzają się na ciele i ubraniach każdego, kto próbuje otworzyć lub wyrządzić obrażenia drzwiom.</p>",
+            "items": {
+                "Inflict Rust Creep": {
+                    "name": "Wywołanie Rdzawej Entropii",
+                    "description": "<p><strong>Wyzwalacz</strong> Osoba nieoddająca czci Xar-Azmakowi próbuje otworzyć drzwi lub powoduje obrażenia na nich poprzez Atak wręcz.</p><hr /><p><strong>Efekt</strong> Wyzwalająca istota jest narażona na działanie rdzy, ponieważ zardzewiałe plamy na drzwiach wydają się wydzielać rdzawoczerwone macki energii, które dziwnie delikatnie ocierają się o odsłoniętą skórę.</p>"
+                },
+                "Rust Creep": {
+                    "name": "Rdzawa Entropia",
+                    "description": "<p>U osób dotkniętych rdzawą entropią rozwijają się dokuczliwe, rdzawe siniaki na skórze. Cierpią one na bóle całego ciała, podobne do tych, które można odczuwać po wyczerpującym treningu. W miarę postępu dolegliwości, ich ciała, a także odzież i przedmioty, które noszą lub ze sobą mają, ulegają coraz większemu rozpadowi. Choroba kończy się bolesną śmiercią. Jeśli postać skutecznie oprze się zarażeniu rdzawą entropią lub wyzdrowieje z jej przypadku, staje się tymczasowo niewrażliwa na przyszłe infekcje tej choroby na 24 godziny.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:15]</p>\n<p><strong>Etap 1</strong> –1 kara statusu do testów Atletyki (1 dzień)</p>\n<p><strong>Etap 2</strong> jak etap 1 (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 dzień)</p>\n<p><strong>Etap 4</strong> Osłabiony 1 i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}, a także każda zbroja, odzież i przedmioty, które nosisz, a które mają poziom równy lub niższy od poziomu choroby, stają się Popsute, gdy rozkład się na nie przenosi (1 dzień; zniszczone przedmioty pozostają zniszczone)</p>\n<p><strong>Etap 5</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (1 dzień)</p>\n<p><strong>Etap 6</strong> Nieprzytomny (1 dzień)</p>\n<p><strong>Etap 7</strong> Śmierć</p>"
+                }
+            }
+        },
+        "Rustsworn Initiate": {
+            "name": "Rdzawy Akolita",
+            "blurb": "Ludzki kultysta",
+            "items": {
+                "PM94uqOyI3X2qPcU": {
+                    "name": "Sztylet"
+                },
+                "eAKQMYgUrUJKTmeN": {
+                    "name": "Sztylet"
+                },
+                "Gang Up": {
+                    "name": "Grupowe Działanie",
+                    "description": "<p>Wróg jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec ataków wręcz Rdzawych Akolitów z powodu flankowania, o ile wróg ten znajduje się zarówno w zasięgu ich, jak i ich sojuszników.</p>"
+                }
+            }
+        },
+        "Rusty Floor Spikes": {
+            "name": "Zardzewiałe Kolce Podłogowe",
+            "disable": "<p>@Check[thievery|dc:18] (wytrenowane) w celu wyłączenia płytek naciskowych.</p>",
+            "reset": "<p>Obróć koło resetujące we wschodniej stacji strażniczej (obszar <strong>C8b</strong>).</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Płyty naciskowe na podłodze w pobliżu północnych drzwi powodują, że z podłogi wyskakują zardzewiałe kolce w obszarze <strong>C3</strong>.</p>",
+            "items": {
+                "Spring Up": {
+                    "name": "Odbicie w górę",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie naciska na płytkę naciskową.</p>\n<hr />\n<p><strong>Efekt</strong> Kolce wyskakują, wykonując Atak na wszystkie stworzenia w korytarzu. Podłoga staje się trudniejszym terenem.</p>"
+                },
+                "Rusty Spike": {
+                    "name": "Zardzewiały Kolec"
+                },
+                "Tetanus": {
+                    "name": "Tężec",
+                    "description": "<p>Zakażenie przenoszone przez otwarte rany, tężec może powodować sztywność, skurcze mięśni na tyle silne, że mogą złamać kości, a ostatecznie doprowadzić do śmierci.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:14]</p>\n<p><strong>Początek</strong> 10 dni</p>\n<p><strong>Etap 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} (1 tydzień)</p>\n<p><strong>Etap 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} i nie może mówić (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} z drgawkami (1 dzień)</p>\n<p><strong>Etap 4</strong> śmierć</p>"
+                }
+            }
+        },
+        "Rusty Spike Launcher": {
+            "name": "Zardzewiała Wyrzutnia Kolców",
+            "disable": "<p>@Check[thievery|dc:20], aby odłączyć pręty wyzwalające, które powodują wysunięcie kolców, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG] (2. ranga; przeciwdziałanie ST 18), aby zneutralizować pułapkę.</p>",
+            "reset": "<p>Pułapka automatycznie resetuje się po zamknięciu drzwi.</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Gdy wielkie, zardzewiałe drzwi się otwierają, znikąd pojawia się masa zardzewiałych kolców, które gwałtownie wbijają się w pomieszczenie.</p>",
+            "items": {
+                "Launch Spikes": {
+                    "name": "Wystrzelenie Kolców",
+                    "description": "<p><strong>Wyzwalacz</strong> stworzenie otwiera drzwi bez uprzedniego odmówienia modlitwy do Xar-Azmaka</p>\n<hr />\n<p><strong>Efekt</strong> W otwartych drzwiach pojawia się masa zardzewiałych kolców, a następnie strzela w kierunku obszaru <strong>E1</strong>. Zardzewiałe kolce przecinają powietrze w poszukiwaniu celów – wszystkie stworzenia w obszarze <strong>E1</strong> muszą wykonać rzut obronny @Check[reflex|dc:20|traits:damaging-effect].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Stworzenie unika kolców i nie otrzymuje obrażeń.</p>\n<p><strong>Sukces</strong> Szpikulec muska stworzenie, zadając mu @Damage[2d10[piercing]] obrażenia.</p>\n<p><strong>Porażka</strong> Szpikulec przebija stworzenie, zadając @Damage[(2d10+13)[piercing]] obrażenia.</p>\n<p><strong>Krytyczna Porażka</strong> Jak porażka, ale kolce narażają również stworzenie na tężec.</p>"
+                },
+                "Tetanus": {
+                    "name": "Tężec",
+                    "description": "<p>Zakażenie przenoszone przez otwarte rany, tężec może powodować sztywność, skurcze mięśni na tyle silne, że mogą złamać kości, a ostatecznie doprowadzić do śmierci.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:14]</p>\n<p><strong>Początek</strong> 10 dni</p>\n<p><strong>Etap 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} (1 tydzień)</p>\n<p><strong>Etap 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} i nie może mówić (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} z drgawkami (1 dzień)</p>\n<p><strong>Etap 4</strong> śmierć</p>"
+                }
+            }
+        },
+        "Severed Head": {
+            "name": "Odcięta Głowa",
+            "publicNotes": "<p>Najczęściej ścięta głowa wygląda po prostu jak gnijąca głowa, ledwo zachowana dzięki magii, która ją stworzyła.</p>\n<hr />\n<p>Ścięte głowy to ożywione głowy ofiar dekapitacji. Te bezmyślne nieumarłe stworzenia latają w powietrzu lub wykonują rzut po ziemi, aby zaatakować swoją ofiarę.</p>",
+            "blurb": "Wariant odciętej głowy",
+            "hpDetails": "leczenie pustką",
+            "skills": {
+                "acrobatics": {
+                    "special": {
+                        "0": {
+                            "label": "do manewrowania w locie"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Gnash": {
+                    "name": "Zgrzytanie",
+                    "description": "<p><strong>Wymagania</strong> Poprzednim działaniem ściętego był Atak szczęką, który zadał obrażenia celowi.</p>\n<hr />\n<p><strong>Efekt</strong> Odcięta głowa wykonuje drugi Atak szczęką, gwałtownie się trzęsąc i próbując wyrwać kawałek mięsa. W przypadku powodzenia cel otrzymuje dodatkowe 1k4 obrażeń ciętych i 1 punkt obrażeń krwawienia oraz zostaje narażony na działanie rdzawej entropii.</p>"
+                },
+                "Rust Creep": {
+                    "name": "Rdzawa Entropia",
+                    "description": "<p>Te nieumarłe stworzenia powodują rdzewienie poprzez Atak szczęką. Stworzenie, które otrzymało obrażenia od Ataku szczęką lub Zgrzytania jednej z tych odciętych głów, musi wykonać rzut obronny na Wytrwałość o ST 15 lub zostanie dotknięte rdzawą entropią.</p>\n<p>U osób dotkniętych rdzawą entropią rozwijają się dokuczliwe, rdzawe siniaki na skórze. Cierpią one na bóle całego ciała, podobne do tych, które można odczuwać po wyczerpującym treningu. W miarę postępu dolegliwości, ich ciała, a także odzież i przedmioty, które noszą lub ze sobą mają, ulegają coraz większemu rozpadowi. Choroba kończy się bolesną śmiercią. Jeśli postać skutecznie oprze się zarażeniu rdzawą entropią lub wyzdrowieje z jej przypadku, staje się tymczasowo niewrażliwa na przyszłe infekcje tej choroby na 24 godziny.</p>\n<hr />\n<p><strong>Rdzawa Entropia</strong></p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:15]</p>\n<p><strong>Etap 1</strong> –1 kary statusu do testów Atletyki (1 dzień)</p>\n<p><strong>Etap 2</strong> jak etap 1 (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 dzień)</p>\n<p><strong>Etap 4</strong> osłabiony 1 i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}, plus wszelka zbroja, odzież i przedmioty, które nosisz, a które mają poziom równy lub niższy od poziomu choroby, ulegają zniszczeniu w miarę rozprzestrzeniania się zgnilizny (1 dzień; zniszczone przedmioty pozostają zniszczone)</p>\n<p><strong>Etap 5</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (1 dzień)</p>\n<p><strong>Etap 6</strong> nieprzytomny (1 dzień)</p>\n<p><strong>Etap 7</strong> śmierć</p>"
+                }
+            }
+        },
+        "Spiky Pit Trap": {
+            "name": "Kolczasta Pułapka",
+            "disable": "<p>@Check[thievery|dc:18] (trening), aby uruchomić pułapkę ręcznie, nie wpadając do niej, lub @Check[thievery|dc:25] (trening), aby przymocować skórę tak, by pułapka się nie uruchomiła.</p>",
+            "reset": "<p>Stworzenia nadal mogą wpaść do pułapki, ale aby znów ją ukryć, trzeba ręcznie rozłożyć zakrywającą ją skórę (czynność trwająca 10 minut).</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Kawałek skóry pokryty warstwą brudu i żwiru jest zawieszony nad 20-stopową jamą wypełnioną kolcami.</p>",
+            "items": {
+                "Pitfall": {
+                    "name": "Dół Pułapka",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie lub inny ciężki przedmiot (np. rwąca woda z poprzedniej pułapki) porusza się po pokrytej żwirem skórze</p>\n<hr />\n<p><strong>Efekt</strong> Wyzwalająca istota lub przedmiot spada i otrzymuje obrażenia od upadku (@Damage[10[bludgeoning]|options:fall-damage] obrażeń) oraz staje się celem ataku kolca. Spadająca istota może próbować @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycić się krawędzi} za pomocą rzutu obronnego @Check[reflex|dc:20] (rzut ten staje się rzutem @Check[reflex|dc:22], jeśli do jamy wlewa się rwąca woda).</p>"
+                },
+                "Spike": {
+                    "name": "Kolec"
+                }
+            }
+        },
+        "Starving Werebat": {
+            "name": "Głodujący Nietoperzołak",
+            "tokenName": "Werebat",
+            "publicNotes": "<p>Nietoperzołaki tworzą zorganizowane kolonie oportunistycznych łowców. Nie wahają się przemieniać innych stworzeń, aby powiększyć swoją kolonię, a nowoprzybyłych inicjują poprzez skomplikowane ceremonie społeczne i krwawe znęcanie się. Klątwa nietoperzołaków sprawia, że odczuwają silną potrzebę polowania na słabsze, samotne stworzenia. Prawdziwe nietoperzołaki są często niezwykle wysokie i szczupłe, o kanciastych rysach twarzy. W walce nietoperzołaki preferują ataki bez broni, ponieważ nie mogą latać, gdy trzymają broń w skrzydłach.</p>\n<hr />\n<p>Stworzenia zmiennokształtne to humanoidy, które pod wpływem światła księżyca w pełni przemieniają się w zwierzęta i hybrydy zwierzęco-humanoidalne. Los tych zmiennokształtnych stworzeń wynika z pradawnej klątwy, którą mogą one przekazywać poprzez swoje ugryzienia. Bloki statystyk w tej sekcji odzwierciedlają stworzenia zmiennokształtne w ich hybrydowych postaciach.</p>",
+            "blurb": "Słaby nietoperzołak svirfneblin",
+            "languagesDetails": "empatia nietoperza",
+            "items": {
+                "d1cyC0vptbTtXFE2": {
+                    "name": "Sztylet"
+                },
+                "Wo73VHAjF7M37ttK": {
+                    "name": "Sztylet"
+                },
+                "Bat Empathy": {
+                    "name": "Empatia Nietoperza",
+                    "description": "<p>Nietoperzołak może komunikować się z nietoperzami.</p>"
+                },
+                "Wing Thrash": {
+                    "name": "Łopot Skrzydeł",
+                    "description": "<p><strong>Wyzwalacz</strong> Sąsiedni wróg zadaje obrażenia nietoperzołakowi.</p>\n<hr />\n<p><strong>Efekt</strong> Nietoperzołak wykonuje jedno lub dwa Ataki skrzydłami, każde przeciwko innemu sąsiedniemu stworzeniu.</p>"
+                },
+                "Change Shape": {
+                    "name": "Zmiana Kształtu",
+                    "description": "<ul><li><p><strong>Człowiek</strong></p><ul><li><strong>Walka Wręcz</strong> pięść +8 <strong>Obrażenia</strong> 1k4</li><li>brak szybkości lotu</li></ul></li><li><p><strong>Olbrzymi Nietoperz</strong></p><ul><li><strong>Szybkość</strong> 15 stóp, lot 30 stóp</li></ul></li></ul><hr /><p>Zwierzołak zmienia się w postać humanoidalną, hybrydową lub zwierzęcą. Każdy kształt ma specyficzny, trwały wygląd. Naturalną formą prawdziwego zwierzołaka jest jego hybrydowa postać.</p>\n<p>W humanoidalnej formie zwierzołak używa swojego pierwotnego humanoidalnego rozmiaru, traci szczęki i pazury, a zyskuje uderzenie pięścią w walce wręcz, które zadaje obrażenia kłute równe obrażeniom ciętym zadawanym przez pazur.</p>\n<p>W zwierzęcej formie jego szybkość i rozmiar zmieniają się na takie same jak u zwierzęcia, zyskuje wszystkie specjalne efekty ataku zwierzęcia, których jeszcze nie posiadał (takie jak Chwyt) i traci swoje ataki bronią.</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
+                },
+                "Curse of the Werebat": {
+                    "name": "Klątwa Nietoperzołaka",
+                    "description": "<p>Ta klątwa dotyczy tylko humanoidów.</p>\n<hr />\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:15]</p>\n<p>Podczas każdej pełni księżyca, przeklęta istota musi wykonać kolejny rzut obronny Wytrwałości lub zmieni się w ten sam typ zwierzołaka aż do świtu. Stworzenie jest pod kontrolą MG i szaleje przez pół nocy, zanim padnie Nieprzytomne aż do świtu.</p>"
+                },
+                "Moon Frenzy": {
+                    "name": "Księżycowy Szał",
+                    "description": "<p>Gdy na nocnym niebie pojawia się księżyc w pełni, zwierzołak musi przyjąć formę hybrydową, nie może potem Zmieniać Kształtu, staje się o jeden rozmiar większy, zwiększa swój zasięg o 5 stóp oraz zwiększa obrażenia swojego Ataku szczękami (lub podobnego Ataku) o 2.</p>\n<p>Gdy księżyc zajdzie lub wzejdzie słońce, zwierzołak wraca do formy humanoida i jest @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} przez [[/br 2d4 #Fatigued duration]]{2k4 godzin}.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.dRe8n1nBWMIXd8jh]{Efekt: Księżycowy Szał}</p>"
+                }
+            }
+        },
+        "Theiltemar": {
+            "name": "Theiltemar",
+            "publicNotes": "<p>Wśród zmarłych nie ma tak licznych i tak różnorodnych postaci jak szkielety. Chociaż większość z nich składa się prawie wyłącznie z kości, niektóre zachowały fragmenty ciała, które działają jako elementy wspierające ruch, np. błony skrzydeł.</p>",
+            "blurb": "Męski wariant szkieletu",
+            "hpDetails": "leczenie pustką",
+            "items": {
+                "Divine Spontaneous Spells": {
+                    "name": "Boskie Zaklęcia Spontaniczne"
+                },
+                "Darkness": {
+                    "name": "Ciemność",
+                    "description": "<p>Tworzysz zasłonę ciemności, która uniemożliwia przenikanie światła lub jego emitowanie w obrębie obszaru. Światło nie wnika do obszaru zaklęcia, a wszelkie niemagiczne źródła światła, takie jak pochodnie czy latarnie, nie emitują światła, będąc wewnątrz obszaru, nawet jeśli ich zasięg światła wykraczałby poza ciemność. Zaklęcie to tłumi również magiczne światło o randze równej lub niższej niż ranga twojego zaklęcia ciemności. Światło nie może przenikać, więc istoty w obszarze nie widzą na zewnątrz. Od zewnątrz obszar wydaje się być kulą czystej ciemności.</p>\n<hr />\n<p><strong>Wzmocnienie (4. Ranga)</strong> Nawet istoty z widzeniem w ciemności (ale nie z większym widzeniem w ciemności) ledwo widzą przez tę magiczną zasłonę. Traktują cele dostrzeżone przez ciemność jako @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięte}.</p>"
+                },
+                "Sudden Blight": {
+                    "name": "Nagła Zaraza",
+                    "description": "<p>You accelerate the processes of decay in the area. Each living creature in the area takes @Damage[2d10[void]] damage (basic Fortitude save). A creature afflicted by a disease takes a -2 circumstance penalty to this save.You can also direct the blight to rot all Small and Tiny non-creature plants in the area, eliminating non-magical undergrowth and any resulting difficult terrain, cover, and concealment. <em>Sudden blight</em> attempts to counteract any magical effect on the plants before withering them.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d10.</p>"
+                },
+                "Bane": {
+                    "name": "Zguba",
+                    "description": "<p>You fill the minds of your enemies with doubt.</p>\n<p>Enemies in the area must succeed at a Will save or take a -1 status penalty to attack rolls as long as they are in the area.</p>\n<p>Once per turn, starting the turn after you cast bane, you can use a single action, which has the concentrate trait, to increase the emanation's radius by 5 feet and force enemies in the area that weren't yet affected to attempt another saving throw.</p>\n<p>Bane can counteract @UUID[Compendium.pf2e.spells-srd.Item.XSujb7EsSwKl19Uu]{Błogosławieństwo}.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.UTLp7omqsiC36bso]{Spell Effect: Bane}</p>"
+                },
+                "Command": {
+                    "name": "Rozkaz",
+                    "description": "<p>You shout a command that's hard to ignore. You can command the target to approach you, run away (as if it had the @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Ucieczka} condition), release what it's holding, drop @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, or stand in place. It can't Delay or take any reactions until it has obeyed your command. The effects depend on the target's Will save.</p>\n<hr /><p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> For the first action on its next turn, the creature must use a single action to do as you command.</p>\n<p><strong>Critical Failure</strong> The target must use all its actions on its next turn to obey your command.</p>\n<hr /><p><strong>Heightened (5th)</strong> You can target up to 10 creatures.</p>"
+                },
+                "Daze": {
+                    "name": "Oszołomienie",
+                    "description": "<p>You cloud the target's mind and daze it with a mental jolt. The jolt deals mental damage equal to your spellcasting ability modifier; the target must attempt a basic Will save. If the target critically fails the save, it is also @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The damage increases by 1d6.</p>",
+                    "duration": "1 runda"
+                },
+                "oU4rt6G8GVUV1GFR": {
+                    "name": "Krzywda",
+                    "description": "<p>You channel void energy to harm the living or heal the undead. If the target is a living creature, you deal 1d8 void damage to it, and it gets a basic Fortitude save. If the target is a willing undead creature, you restore that amount of Hit Points. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing an undead creature, increase the Hit Points restored by 8.</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, verbal, somatic)</strong> You disperse void energy in a 30-foot emanation. This targets all living and undead creatures in the area.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                },
+                "FDNzBKsVm6CBCK1j": {
+                    "name": "Krzywda",
+                    "description": "<p>You channel void energy to harm the living or heal the undead. If the target is a living creature, you deal 1d8 void damage to it, and it gets a basic Fortitude save. If the target is a willing undead creature, you restore that amount of Hit Points. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing an undead creature, increase the Hit Points restored by 8.</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, verbal, somatic)</strong> You disperse void energy in a 30-foot emanation. This targets all living and undead creatures in the area.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                },
+                "Prestidigitation": {
+                    "name": "Kuglarstwo",
+                    "description": "<p>The simplest magic does your bidding. You can perform simple magical effects for as long as you Sustain the Spell. Each time you Sustain the Spell, you can choose one of four options.</p>\n<ul>\n<li><strong>Cook</strong> Cool, warm, or flavor 1 pound of nonliving material.</li>\n<li><strong>Lift</strong> Slowly lift an unattended object of light Bulk or less 1 foot off the ground.</li>\n<li><strong>Make</strong> Create a temporary object of negligible Bulk, made of congealed magical substance. The object looks crude and artificial and is extremely fragile-it can't be used as a tool, weapon, or spell component.</li>\n<li><strong>Tidy</strong> Color, clean, or soil an object of light Bulk or less. You can affect an object of 1 Bulk with 10 rounds of concentration, and a larger object a 1 minute per Bulk.</li>\n</ul>\n<p>Prestidigitation can't deal damage or cause adverse conditions. Any actual change to an object (beyond what is noted above) persists only as long as you Sustain the Spell.</p>"
+                },
+                "Read Aura": {
+                    "name": "Wyczuwanie Aury",
+                    "description": "<p>You focus on the target object, opening your mind to perceive magical auras. When the casting is complete, you know whether that item is magical. You or anyone you advise about the aura gains a +2 circumstance bonus to @UUID[Compendium.pf2e.actionspf2e.Item.eReSHVEPCsdkSL4G]{Identyfikacja Magii} on the item. If the object is illusory, you detect this only if the effect's rank is lower than the rank of your <em>read aura</em> spell.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You can target up to 10 objects.</p>\n<p><strong>Heightened (6th)</strong> You can target any number of objects.</p>"
+                },
+                "Shield": {
+                    "name": "Tarcza",
+                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.QF6RDlCoTvkVHRo4]{Effect: Shield Immunity}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "Rusting Death": {
+                    "name": "Rdzewiejąca Śmierć",
+                    "description": "<p>Kiedy Theiltemar zostaje zniszczony, jego kości eksplodują, uwalniając energię nekromantyczną, która je spajała. Rozdziera to również jego zardzewiałą kolczugę, rozrzucając w każdym kierunku zardzewiałe odłamki postrzępionego metalu. Sąsiednie stworzenia otrzymują obrażenia @Damage[2d6[piercing]] (@Check[reflex|dc:21|basic] rzut obronny) i są narażone na działanie rdzawej entropii. Gdy jego szczątki opadają na podłogę, ściana mocy blokująca obszar <strong>F14</strong> migocze i zanika.</p>"
+                },
+                "Rust Creep": {
+                    "name": "Rdzawa Entropia",
+                    "description": "<p>U osób dotkniętych rdzawą entropią rozwijają się dokuczliwe, rdzawe siniaki na skórze. Cierpią one na bóle całego ciała, podobne do tych, które można odczuwać po wyczerpującym treningu. W miarę postępu dolegliwości, ich ciała, a także odzież i przedmioty, które noszą lub ze sobą mają, ulegają coraz większemu rozpadowi. Choroba kończy się bolesną śmiercią. Jeśli postać skutecznie oprze się zarażeniu rdzawą entropią lub wyzdrowieje z jej przypadku, staje się tymczasowo niewrażliwa na przyszłe infekcje tej choroby na 24 godziny.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:15]</p>\n<p><strong>Etap 1</strong> –1 kara statusu do testów Atletyki (1 dzień)</p>\n<p><strong>Etap 2</strong> jak etap 1 (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 dzień)</p>\n<p><strong>Etap 4</strong> Osłabiony 1 i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}, a także każda zbroja, odzież i przedmioty, które nosisz, a które mają poziom równy lub niższy od poziomu choroby, stają się Popsute, gdy rozkład się na nie przenosi (1 dzień; zniszczone przedmioty pozostają zniszczone)</p>\n<p><strong>Etap 5</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (1 dzień)</p>\n<p><strong>Etap 6</strong> Nieprzytomny (1 dzień)</p>\n<p><strong>Etap 7</strong> Śmierć</p>"
+                }
+            }
+        },
+        "Trygve": {
+            "name": "Trygve",
+            "blurb": "Ludzki kowal",
+            "items": {
+                "Breastplate": {
+                    "name": "Napierśnik",
+                    "description": "<p>Choć nazywany napierśnikiem, ten typ zbroi składa się z kilku części zbroi płytowej lub półpłytowej, które chronią tułów, klatkę piersiową, szyję, a czasem biodra i dolne partie nóg. Strategicznie zapewnia część ochrony płyty, jednocześnie pozwalając na większą elastyczność i szybkość.</p>"
+                },
+                "Key": {
+                    "name": "Klucz",
+                    "gmNote": "<p>Secure storage key</p>"
+                },
+                "LnabQ1JhwFYxawU1": {
+                    "name": "Lekki Młot"
+                },
+                "bR88FUEonSl2mfyu": {
+                    "name": "Lekki Młot"
+                },
+                "Smith's Fury": {
+                    "name": "Furia Kowala",
+                    "description": "<p>Trygve zadaje dodatkowe 1k6 obrażeń obuchowych przy trafieniu krytycznym, gdy Atakuje swoim lekkim młotem.</p>"
+                },
+                "Smithing Lore": {
+                    "name": "Wiedza o Kowalstwie"
+                }
+            }
+        },
+        "Vanda": {
+            "name": "Vanda",
+            "items": {
+                "Full Plate": {
+                    "name": "Pełna Zbroja Płytowa",
+                    "description": "<p>Zbroja płytowa składa się z połączonych ze sobą płyt, które otaczają niemal całe ciało stalową skorupą. Jest kosztowna i ciężka, a osoba ją nosząca często potrzebuje pomocy, aby ją prawidłowo założyć, ale zapewnia jedną z najlepszych form ochrony, jakie może zapewnić zbroja. Komplet tej zbroi zawiera podszewkę z wyściełanej zbroi oraz parę rękawic.</p>"
+                },
+                "jq8Y2TGAEMxRQftr": {
+                    "name": "Miecz Dwuręczny"
+                },
+                "Warfare Lore": {
+                    "name": "Wiedza o Wojskowości"
+                }
+            }
+        },
+        "Vlorian Cythnigot": {
+            "name": "Vlorian Cythnigot",
+            "publicNotes": "<p>Cythnigot to plugawy grzybiczy pasożyt, który rośnie i rozwija się w zwłokach małych stworzeń. Nosi te ciała niczym strój, jednocześnie dostosowując i przerabiając mięsistą powłokę do własnych potrzeb, przez co ciało ostatecznie wygląda równie obco jak wszystko inne zrodzone w Głębinach Otchłani. Najbardziej charakterystyczną cechą cythnigota jest długi trzon grzybni wyrastający z ciała stworzenia, zakończony zaskakująco silnymi, uzębionymi szczękami.</p>",
+            "blurb": "Wariant cythnigota",
+            "languagesDetails": "telepatia (tylko dotyk)",
+            "items": {
+                "Occult Innate Spells": {
+                    "name": "Okultystyczne Zaklęcia Wrodzone"
+                },
+                "Read Omens": {
+                    "name": "Czytanie Omenów",
+                    "description": "<p>You peek into the future. Choose a particular goal, event, or activity that will occur within 1 week. You learn a cryptic clue or piece of advice that could help with the chosen event, often in the form of a rhyme or omen.</p>"
+                },
+                "Detect Alignment (At will, Lawful only)": {
+                    "name": "Wykrycie Charakteru (Do woli, tylko praworządne)",
+                    "description": "<p>Your eyes glow as you sense aligned auras. Choose chaotic, evil, good, or lawful. You detect auras of that alignment. You receive no information beyond presence or absence. You can choose not to detect creatures or effects you're aware have that alignment.</p>\n<p>Only creatures of 6th level or higher-unless divine spellcasters, undead, or beings from the Outer Sphere-have alignment auras.</p>\n<hr />\n<p><strong>Heightened (2nd)</strong> You learn each aura's location and strength.</p>"
+                },
+                "Daze": {
+                    "name": "Oszołomienie",
+                    "description": "<p>You cloud the target's mind and daze it with a mental jolt. The jolt deals mental damage equal to your spellcasting ability modifier; the target must attempt a basic Will save. If the target critically fails the save, it is also @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The damage increases by 1d6.</p>",
+                    "duration": "1 runda"
+                },
+                "Detect Magic": {
+                    "name": "Wykrycie Magii",
+                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                },
+                "Phantom Pain": {
+                    "name": "Fantomowy Ból",
+                    "description": "<p>Illusory pain wracks the target, dealing 2d4 mental damage and 1d4 persistent mental damage. The target must attempt a Will save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes full initial damage but no persistent damage, and the spell ends immediately.</p>\n<p><strong>Failure</strong> The target takes full initial and persistent damage, and the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}. If the target recovers from being Sickened, the persistent damage ends and the spell ends.</p>\n<p><strong>Critical Failure</strong> As failure, but the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2}.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d4 and the persistent damage by 1d4.</p>\n<p>@Damage[(@item.level)d4[persistent,mental]]{Scaling Persistent Mental Damage}</p>"
+                },
+                "Bite": {
+                    "name": "Ugryzienie"
+                },
+                "Telepathy (Touch only)": {
+                    "name": "Telepatia (tylko dotyk)"
+                },
+                "Rust Creep": {
+                    "name": "Rdzawa Entropia",
+                    "description": "<p>Stworzenie ugryzione przez vloriańskiego cythnigota zostaje dotknięte rdzawą entropią, ale może wykonać rzut obronny na Wytrwałość o ST 20.</p>\n<hr />\n<p>U osób dotkniętych rdzawą entropią rozwijają się dokuczliwe, rdzawe siniaki na skórze. Cierpią one na bóle całego ciała, podobne do tych, które można odczuwać po wyczerpującym treningu. W miarę postępu dolegliwości, ich ciała, a także odzież i przedmioty, które noszą lub ze sobą mają, ulegają coraz większemu rozpadowi. Choroba kończy się bolesną śmiercią. Jeśli postać skutecznie oprze się zarażeniu rdzawą entropią lub wyzdrowieje z jej przypadku, staje się tymczasowo niewrażliwa na przyszłe infekcje tej choroby na 24 godziny.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:20|traits:divine,transmutation]</p>\n<p><strong>Etap 1</strong> –1 kara statusu do testów Atletyki (1 dzień)</p>\n<p><strong>Etap 2</strong> jak etap 1 (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 dzień)</p>\n<p><strong>Etap 4</strong> Osłabiony 1 i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}, a także każda zbroja, odzież i przedmioty, które nosisz, a które mają poziom równy lub niższy od poziomu choroby, stają się Popsute, gdy rozkład się na nie przenosi (1 dzień; zniszczone przedmioty pozostają zniszczone)</p>\n<p><strong>Etap 5</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (1 dzień)</p>\n<p><strong>Etap 6</strong> Nieprzytomny (1 dzień)</p>\n<p><strong>Etap 7</strong> Śmierć</p>"
+                },
+                "Sickening Display": {
+                    "name": "Odrażający Wygląd",
+                    "description": "<p>Cythnigot w pełni prezentuje swój okropny wygląd, a istoty w @Template[emanation|distance:10] muszą wykonać rzut obronny @Check[will|dc:20]. Gdy istota wykona rzut obronny, staje się tymczasowo niewrażliwa na kolejny Odrażający Wygląd przez 1 minutę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięte} do swojej następnej tury.</p>\n<p><strong>Porażka</strong> Stworzenie ma @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} i jest Odsłonięte tak długo, jak długo ma Mdłości.</p>\n<p><strong>Krytyczna Porażka</strong> Jak porażka, ale ma @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}.</p>"
+                }
+            }
+        },
+        "Zaiox": {
+            "name": "Zaiox",
+            "publicNotes": "<p>Magistrowie dero są przywódcami społeczeństwa dero. Wykonują większość okrutnych operacji i procedur zmieniających pamięć, którym poddawane są ich ofiary.</p>\n<hr />\n<p>Derowie to niskie, żylaste humanoidy o mlecznobiałych oczach, szaro-niebieskiej skórze i dzikich kosmykach włosów w kolorze złamanej bieli lub szarości. Jako potomkowie tajemniczej rasy wróżek porzuconych w najgłębszych, najciemniejszych jaskiniach Golarionu, derowie są przedmiotem przerażających legend i ludowych opowieści dla większości ras zamieszkujących powierzchnię świata. Skradają się pod wielkimi aglomeracjami miejskimi, przeprowadzając okrutne i pokręcone eksperymenty na niechętnych obiektach. Dero ma 3 stopy (90 cm) wzrostu i waży około 70 funtów (32 kg).</p>",
+            "blurb": "Wariant męskiego dero magistra",
+            "items": {
+                "Occult Spontaneous Spells": {
+                    "name": "Okultystyczne Zaklęcia Spontaniczne"
+                },
+                "Occult Innate Spells": {
+                    "name": "Okultystyczne Zaklęcia Wrodzone"
+                },
+                "Darkness (At Will)": {
+                    "name": "Ciemność (Do woli)",
+                    "description": "<p>Tworzysz zasłonę ciemności, która uniemożliwia przenikanie światła lub jego emitowanie w obrębie obszaru. Światło nie wnika do obszaru zaklęcia, a wszelkie niemagiczne źródła światła, takie jak pochodnie czy latarnie, nie emitują światła, będąc wewnątrz obszaru, nawet jeśli ich zasięg światła wykraczałby poza ciemność. Zaklęcie to tłumi również magiczne światło o randze równej lub niższej niż ranga twojego zaklęcia ciemności. Światło nie może przenikać, więc istoty w obszarze nie widzą na zewnątrz. Od zewnątrz obszar wydaje się być kulą czystej ciemności.</p>\n<hr />\n<p><strong>Wzmocnienie (4. Ranga)</strong> Nawet istoty z widzeniem w ciemności (ale nie z większym widzeniem w ciemności) ledwo widzą przez tę magiczną zasłonę. Traktują cele dostrzeżone przez ciemność jako @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięte}.</p>"
+                },
+                "Hideous Laughter": {
+                    "name": "Upiorny Śmiech",
+                    "description": "<p>The target is overtaken with uncontrollable laughter. It must attempt a Will save.</p>\n<hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target is plagued with uncontrollable laughter. It can't use reactions.</p>\n<p><strong>Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} and can't use reactions.</p>\n<p><strong>Critical Failure</strong> The target falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} and can't use actions or reactions for 1 round. It then suffers the failure effects.</p>"
+                },
+                "TuM7xwEDIHACG7NZ": {
+                    "name": "Wybuch Dźwięku",
+                    "description": "<p>A cacophonous noise blasts out, dealing 2d10 sonic damage. Each creature must attempt a Fortitude save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} for 1 round.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage, is Deafened for 1 minute, and is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d10.</p>"
+                },
+                "C2rsbTOD3F9y6irF": {
+                    "name": "Wybuch Dźwięku",
+                    "description": "<p>A cacophonous noise blasts out, dealing 2d10 sonic damage. Each creature must attempt a Fortitude save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} for 1 round.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage, is Deafened for 1 minute, and is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d10.</p>"
+                },
+                "Telekinetic Maneuver": {
+                    "name": "Telekinetyczny Manewr",
+                    "description": "<p>With a rush of telekinetic power, you move a foe or something they carry. You can attempt to Disarm, Shove, or Trip the target using a spell attack roll instead of an Athletics check.</p>"
+                },
+                "Chill Touch": {
+                    "name": "Lodowaty Dotyk",
+                    "description": "<p>Siphoning void energy into yourself, your hand radiates a pale darkness. Your touch weakens the living and disorients undead, possibly even causing them to flee. The effect depends on whether the target is living or undead.</p>\n<ul>\n<li><strong>Living Creature</strong> The spell deals void damage equal to 1d4 plus your spellcasting modifier. The target attempts a basic Fortitude save, but is also @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} for 1 round on a critical failure.</li>\n<li><strong>Undead Creature</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} for 1 round on a failed Fortitude save. On a critical failure, the target is also @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Ucieczka} for 1 round unless it succeeds at a Will save.</li>\n</ul>\n<hr />\n<p><strong>Heightened (+1)</strong> The void damage to living creatures increases by 1d4.</p>",
+                    "target": "1 żywa lub nieumarła istota"
+                },
+                "Dancing Lights": {
+                    "name": "Tańczące Światła",
+                    "description": "<p>You create up to four floating lights, no two of which are more than 10 feet apart. Each sheds light like a torch. When you Sustain the Spell, you can move any number of lights up to 60 feet. Each light must remain within 120 feet of you and within 10 feet of all others, or it winks out.</p>"
+                },
+                "Daze": {
+                    "name": "Oszołomienie",
+                    "description": "<p>You cloud the target's mind and daze it with a mental jolt. The jolt deals mental damage equal to your spellcasting ability modifier; the target must attempt a basic Will save. If the target critically fails the save, it is also @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The damage increases by 1d6.</p>",
+                    "duration": "1 runda"
+                },
+                "Detect Magic": {
+                    "name": "Wykrycie Magii",
+                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                },
+                "Message": {
+                    "name": "Wiadomość",
+                    "description": "<p>You mouth words quietly, but instead of coming out of your mouth, they're transferred directly to the ears of the target. While others can't hear your words any better than if you normally mouthed them, the target can hear your words as if they were standing next to you.</p>\n<p>The target can give a brief response as a reaction, or as a free action on their next turn if they wish, but they must be able to see you and be within range to do so. If they respond, their response is delivered directly to your ear, just like the original message.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The spell's range increases to 500 feet.</p>"
+                },
+                "Phantom Pain": {
+                    "name": "Fantomowy Ból",
+                    "description": "<p>Illusory pain wracks the target, dealing 2d4 mental damage and 1d4 persistent mental damage. The target must attempt a Will save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes full initial damage but no persistent damage, and the spell ends immediately.</p>\n<p><strong>Failure</strong> The target takes full initial and persistent damage, and the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}. If the target recovers from being Sickened, the persistent damage ends and the spell ends.</p>\n<p><strong>Critical Failure</strong> As failure, but the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2}.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d4 and the persistent damage by 1d4.</p>\n<p>@Damage[(@item.level)d4[persistent,mental]]{Scaling Persistent Mental Damage}</p>"
+                },
+                "Cytillesh Oil": {
+                    "name": "Olej z Cytilleshu",
+                    "description": "<p>This thick substance is distilled from the mind-robbing cytillesh fungus, though it lacks memory-altering capabilities.</p>\n<hr />\n<p><strong>Activate</strong> <span class=\"action-glyph\">2</span> Interact (Injury)</p>\n<p><strong>Saving Throw</strong> @Check[fortitude|dc:19]</p>\n<p><strong>Maximum Duration</strong> 4 rounds</p>\n<p><strong>Stage 1</strong> @Damage[1d10[poison]] damage (1 round)</p>\n<p><strong>Stage 2</strong> @Damage[1d12[poison]] damage (1 round)</p>\n<p><strong>Stage 3</strong> @Damage[2d10[poison]] damage (1 round)</p>"
+                },
+                "6N6oDDqKb0CaILEx": {
+                    "name": "Aklys"
+                },
+                "saoVl2MlopNbuTo8": {
+                    "name": "Aklys"
+                },
+                "Vulnerable to Sunlight": {
+                    "name": "Wrażliwy na Światło Słoneczne",
+                    "description": "<p>Magister dero otrzymuje @Damage[10[untyped]] obrażeń za każdą godzinę wystawienia na działanie światła słonecznego.</p>"
+                },
+                "Cytillesh Stare": {
+                    "name": "Wpatrywanie się w Cytillesh",
+                    "description": "<p><strong>Częstotliwość</strong> raz na rundę</p>\n<hr />\n<p><strong>Efekt</strong> Zaiox spogląda groźnie na stworzenie, które widzi w promieniu 30 stóp. Cel jest @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} przez 1 rundę i musi wykonać rzut obronny @Check[will|dc:21], aby uniknąć stanu @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} przez 1 rundę.</p>"
+                }
+            }
+        }
+    }
+}

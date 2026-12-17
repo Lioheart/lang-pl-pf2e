@@ -1,0 +1,54 @@
+@font-face {
+    font-family: "Girassol-Regular";
+    src: url('../Girassol-Regular.ttf');
+    font-display: swap;
+}
+
+:root {
+    --serif-condensed: "Girassol-Regular", "Modesto Condensed", serif;
+    --serif-condensed-old: "Modesto Condensed", serif;
+    --sans-serif: "Signika", Roboto, sans-serif;
+}
+
+html[data-pf2e-pl-pause] #pause figcaption {
+    font-family: var(--serif-condensed);
+}
+
+.pf2e-pl-original-name {
+    font: 500 var(--font-size-14) / 1.15 var(--font-primary);
+    padding: 2px 4px;
+    user-select: all;
+    overflow-wrap: anywhere;
+}
+
+.pf2e-pl-item-name {
+    flex: 1;
+    min-width: 0;
+}
+
+.pf2e-pl-item-name input {
+    width: 100%;
+}
+
+.pf2e-pl-item-name .pf2e-pl-original-name {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.pf2e-pl-spell-hint {
+    margin-inline-start: 0.4em;
+    font-size: var(--font-size-12);
+}
+
+html[data-pf2e-pl-pause="pathfinder"] #pause img.fa-spin {
+    animation: none;
+    opacity: 0.9;
+    content: url("../static/pathfinder_icon.svg");
+    filter: drop-shadow(4px 4px 4px var(--color-shadow-dark));
+}
+
+html[data-pf2e-pl-pause="workbench"] #pause img.fa-spin {
+    content: var(--xdy-pf2e-workbench-pause, normal);
+    opacity: 0.5;
+}

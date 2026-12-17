@@ -1,0 +1,180 @@
+{
+    "label": "Stany",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value"
+    },
+    "entries": {
+        "Blinded": {
+            "name": "Oślepiony",
+            "description": "<p>Nie widzisz. Każdy normalny teren jest dla ciebie trudnym terenem. Nie możesz wykryć niczego za pomocą wzroku. Automatycznie ponosisz krytyczną porażkę w testach percepcji, które wymagają zdolności widzenia, a jeśli wzrok jest twoim jedynym zmysłem precyzyjnym, otrzymujesz karę -4 do testów percepcji. Jesteś odporny na efekty wizualne. Oślepienie nadpisuje @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczenie}.</p>"
+        },
+        "Broken": {
+            "name": "Popsuty",
+            "description": "<p>Popsuty to stan, który wpływa tylko na przedmioty. Obiekt jest uszkodzony, gdy obrażenia zmniejszyły jego punkty wytrzymałości do wartości równej lub mniejszej niż próg uszkodzenia. Zepsuty przedmiot nie może być używany do swoich normalnych funkcji, ani nie zapewnia premii - z wyjątkiem zbroi. Zepsuta zbroja nadal zapewnia premię do KP, ale nakłada również karę statusową do KP w zależności od kategorii: -1 za uszkodzony lekki pancerz, -2 za uszkodzony średni pancerz lub -3 za uszkodzony ciężki pancerz.</p>\n<p>Uszkodzony przedmiot nadal nakłada kary i ograniczenia normalnie wynikające z jego noszenia, trzymania lub noszenia. Na przykład zepsuta zbroja nadal będzie nakładać modyfikator zręczności, karę za sprawdzenie i tak dalej.</p>\n<p>Jeśli efekt powoduje automatyczne uszkodzenie przedmiotu, a przedmiot ma więcej PW niż jego Próg Uszkodzenia, efekt ten zmniejsza również bieżące PW przedmiotu do Progu Uszkodzenia.</p>"
+        },
+        "Clumsy": {
+            "name": "Niezdarny",
+            "description": "<p>Twoje ruchy stają się niezdarne i niedokładne. Niezdarność zawsze zawiera wartość. Otrzymujesz karę statusu równą wartości stanu do rzutów opartych na Zręczności i ST, w tym KP, rzutów obronnych na Refleks, rzutów ataku dystansowego i testów umiejętności wykorzystujących Akrobatykę, Skradanie się i Złodziejstwo.</p>"
+        },
+        "Concealed": {
+            "name": "Przysłonięty",
+            "description": "<p>Jesteś trudny do ujrzenia przez jedną lub więcej istot z powodu gęstej mgły lub innej przesłony. Możesz być przysłonięty dla niektórych stworzeń, ale nie dla innych. Kiedy jesteś przysłonięty, nadal możesz być @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{Obserwowany}, ale trudniej w ciebie wycelować. Istota, przed którą jesteś przysłonięty, musi wykonać @Check[flat|showDC:all|dc:5], gdy celuje w ciebie atakiem, zaklęciem lub innym efektem. Jeśli test się nie powiedzie, nie będzie to miało na ciebie wpływu. Efekty obszarowe nie podlegają temu płaskiemu testowi.</p>"
+        },
+        "Confused": {
+            "name": "Zdezorientowany",
+            "description": "<p>Nie jesteś w pełni przytomny i atakujesz bezrozumnie. Jesteś @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}, nie traktujesz nikogo jako sojusznika (chociaż inni wciąż mogą traktować Ciebie jako swego), i nie możesz Opóźniać, Przygotowywać, ani używać reakcji.</p>\n<p>Używasz wszystkich akcji by Atakować lub rzucać ofensywne sztuczki, chociaż MG może prosić Cię o użycie innych akcji, które umożliwią atak, takich jak wyciągnięcie broni, przemieszczenie się tak aby cel znalazł się w twoim zasięgu, itd.. Twoje cele są wybierane losowo przez MG. Jeśli nie masz żadnych możliwych celów w zasięgu, celujesz w siebie, automatycznie trafiając, ale nie trafiając krytycznie. Jeśli rzucanie czarów lub atak są dla ciebie niemożliwe, paplasz nieskładnie, marnując swoje akcje.</p>\n<p>Za każdym razem kiedy otrzymasz obrażenia od ataku lub czaru, możesz spróbować wykonać @Check[flat|showDC:all|dc:11] by odzyskać zmysły i zakończyć stan.</p>"
+        },
+        "Controlled": {
+            "name": "Kontrolowany",
+            "description": "<p>Rozkazano ci, zdominowano cię magicznie lub w inny sposób złamano twoją wolę. Kontrolujący dyktuje ci sposób działania i może zmusić cię do użycia dowolnej z twoich akcji, w tym ataków, reakcji, a nawet @UUID[Compendium.pf2e.actionspf2e.Item.A72nHGUtNXgY5Ey9]{Opóźnienia}. Kontrolujący zazwyczaj nie musi wydawać własnych akcji podczas kontrolowania gracza.</p>"
+        },
+        "Cursebound": {
+            "name": "Przeklęty",
+            "description": "<p>Twoja klątwa wyroczni zaciska się wokół ciebie, gdy otrzymujesz boską karę za zbyt głębokie czerpanie z mocy swojej tajemnicy. Przeklęty to stan, który wpływa tylko na istoty z klątwą wyroczni, a przeklęty zawsze zawiera wartość. Konkretna klątwa wyroczni nakłada unikalne negatywne efekty w zależności od wartości klątwy. Stan związany z przekleństwem można usunąć tylko poprzez Ponowne Skupienie.</p>"
+        },
+        "Dazzled": {
+            "name": "Zamroczony",
+            "description": "<p>Twoje oczy są przeciążone a twój wzrok się rozmywa. Jeśli wzrok jest twoim jedynym precyzyjnym zmysłem, wszystkie stworzenia i obiekty są dla Ciebie @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięte}.</p>"
+        },
+        "Deafened": {
+            "name": "Ogłuchły",
+            "description": "<p>Nie słyszysz. Automatycznie otrzymujesz krytyczną porażkę w testach Percepcji, które wymagają zdolności słyszenia. Otrzymujesz karę statusu -2 do testów Percepcji dla inicjatywy i testów, które obejmują dźwięk, ale także polegają na innych zmysłach. Jeśli wykonujesz akcję z cechą słuchu, musisz odnieść sukces w @Check[flat|showDC:all|dc:5] lub akcja przepadnie; wykonaj test po wydaniu akcji, ale przed zastosowaniem jakichkolwiek efektów. Jesteś odporny na efekty słuchowe, gdy jesteś głuchy.</p>"
+        },
+        "Doomed": {
+            "name": "Potępiony",
+            "description": "<p>Twoja dusza została pochwycona przez potężną siłę, która zbliża cię do śmierci. Stan Potępiony zawsze zawiera wartość. Wartość @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{Umierania} , przy której umierasz, jest zmniejszana o wartość potępienia. Jeśli twoja maksymalna wartość umierania zostanie zmniejszona do 0, natychmiast umrzesz. Po śmierci nie jesteś już potępiony.</p>\n<p>Twoja wartość stanu Potępiony zmniejsza się o 1 za każdym razem, gdy w pełni wypoczniesz przez noc.</p>"
+        },
+        "Drained": {
+            "name": "Wysączony",
+            "description": "<p>Twoje zdrowie i witalność zostały uszczuplone, ponieważ straciłeś krew, siłę życiową lub inną esencję. Wysączenie zawsze zawiera wartość. Otrzymujesz karę statusu równą wartości wysączenia w testach opartych na Kondycji, takich jak rzuty obronne na Wytrwałość. Tracisz także liczbę Punktów Wytrzymałości równą twojemu poziomowi (minimum 1) pomnożonemu przez wartość wysączenia, a twoja maksymalna liczba PW zostaje zmniejszona o tę samą wartość. Na przykład, jeśli zostaniesz Wysączony 3 i jesteś postacią na 3 poziomie, tracisz 9 PW i zmniejszasz swoje maksymalne Punkty Wytrzymałości o 9. Utrata tych PW nie jest liczona jako otrzymanie obrażeń.</p>\n<p>Za każdym razem, gdy odpoczywasz przez całą noc, wartość twojego wysączenia spada o 1. Zwiększa to twoją maksymalną liczbę Punktów Wytrzymałości, ale nie odzyskujesz natychmiast utraconych PW.</p>"
+        },
+        "Dying": {
+            "name": "Umierający",
+            "description": "<p>Wykrwawiasz się lub jesteś bliski śmierci. W tym stanie jesteś @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}. Stan Umierający zawsze zawiera wartość, a jeśli kiedykolwiek osiągnie wartość 4, umierasz. Będąc umierający, na początku swojej tury w każdej rundzie musisz wykonać test stabilizacji, aby określić, czy twój stan się poprawi, czy pogorszy. Twój stan Umierający wzrasta o 1, jeśli otrzymasz obrażenia podczas jego trwania, lub o 2, jeśli otrzymasz obrażenia od trafienia krytycznego lub krytycznej porażki twojego rzutu obronnego.</p>\n<p>Jeśli utracisz stan Umierający poprzez udany test stabilizacji i nadal masz 0 Punktów Wytrzymałości, pozostaniesz Nieprzytomny, ale możesz się ocknąć, jak opisano w tym stanie. Automatycznie tracisz stan Umierający i odzyskujesz przytomność, jeśli masz 1 lub więcej Punktów Wytrzymałości. Za każdym razem, gdy utracisz stan Umierający, otrzymujesz stan @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{Ranny 1} lub zwiększasz stan Ranny o 1, jeśli już go posiadasz.</p>"
+        },
+        "Encumbered": {
+            "name": "Przeciążony",
+            "description": "<p>Nosisz więcej niż jesteś w stanie unieść. Kiedy jesteś przeciążony, jesteś @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} i otrzymujesz karę -10 stóp do każdego rodzaju Szybkości. Jak z każdą karą do Szybkości, ta również nie może zredukować jej poniżej 5 stóp.</p>"
+        },
+        "Enfeebled": {
+            "name": "Osłabiony",
+            "description": "<p>Jesteś fizycznie osłabiony. Osłabienie zawsze zawiera wartość. Kiedy jesteś osłabiony, otrzymujesz karę statusu równą wartości tego stanu do rzutów i wartości ST opartych na Sile, w tym rzutów ataku wręcz opartych na Sile, rzutów obrażeń opartych na Sile i testów Atletyki.</p>"
+        },
+        "Fascinated": {
+            "name": "Zafascynowany",
+            "description": "<p>Jesteś zmuszony skupić na czymś swoją uwagę, odwracając ją od wszystkiego, co dzieje się wokół ciebie. Otrzymujesz karę statusu -2 do Percepcji i testów umiejętności i nie możesz używać akcji z cechą koncentracja, chyba że są one (lub ich zamierzone konsekwencje) związane z przedmiotem twojej fascynacji, zgodnie z ustaleniami MG. Na przykład, możesz być w stanie @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukać} i @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Przywołać Wiedzę} na temat celu fascynacji, ale prawdopodobnie nie będziesz mógł rzucić zaklęcia na inną istotę. Ten warunek kończy się, jeśli istota użyje wrogich działań przeciwko tobie lub któremukolwiek z twoich sojuszników.</p>"
+        },
+        "Fatigued": {
+            "name": "Zmęczony",
+            "description": "<p>Jesteś zmęczony i nie możesz wykrzesać z siebie zbyt wiele energii. Otrzymujesz karę -1 do KP i rzutów obronnych. Nie możesz korzystać z czynności eksploracyjnych wykonywanych podczas podróży.</p>\n<p>Zmęczenie ustępuje po całonocnym odpoczynku.</p>"
+        },
+        "Fleeing": {
+            "name": "Ucieczka",
+            "description": "<p>Jesteś zmuszony do ucieczki. W swojej turze musisz wydać każdą swoją akcję na próbę ucieczki od źródła które wywołało stan ucieczki tak szybko, jak to możliwe (np. poprzez użycie akcji ruchu do ucieczki lub otwarcie drzwi blokujących ucieczkę). Źródłem jest zazwyczaj efekt lub istota, która dała ci ten stan, choć niektóre efekty mogą określić coś innego jako źródło. Nie możesz @UUID[Compendium.pf2e.actionspf2e.Item.A72nHGUtNXgY5Ey9]{Opóźniać} ani @UUID[Compendium.pf2e.actionspf2e.Item.dLgAMt3TbkmLkUqE]{Przygotowywać} akcji kiedy uciekasz.</p>"
+        },
+        "Friendly": {
+            "name": "Przyjazny",
+            "description": "<p>Stan ten odzwierciedla nastawienie istoty do konkretnej postaci i tylko efekty nadprzyrodzone (takie jak zaklęcie) mogą nałożyć ten stan na BG. Istota, która jest przyjaźnie nastawiona do danej postaci, lubi ją. Prawdopodobnie zgodzi się na @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Prośby} od tej postaci, o ile są one proste, bezpieczne i nie kosztują zbyt wiele. Jeśli postać (lub jeden z jej sojuszników) użyje wrogich działań przeciwko stworzeniu, stworzenie staje się gorzej nastawione w zależności od wagi wrogiego działania, zgodnie z ustaleniami MG.</p>"
+        },
+        "Frightened": {
+            "name": "Przestraszony",
+            "description": "<p>Ogarnia cię strach i z trudem panujesz nad nerwami. Stan Przestraszenia zawsze zawiera wartość. Przyjmujesz karę statusową równą tej wartości do wszystkich swoich testów i wartości ST. O ile nie określono inaczej, na koniec każdej tury wartość stanu Przestraszenia zmniejsza się o 1.</p>"
+        },
+        "Grabbed": {
+            "name": "Pochwycony",
+            "description": "<p>Jesteś przytrzymywany w miejscu przez inną istotę, co daje ci stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} i @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony}. Jeśli spróbujesz wykonać akcję manipulacji podczas pochwycenia, musisz odnieść sukces w @Check[flat|showDC:all|dc:5] lub zostanie ona utracona; wykonaj test po wykonaniu akcji, ale przed zastosowaniem jakichkolwiek efektów.</p>"
+        },
+        "Helpful": {
+            "name": "Pomocny",
+            "description": "<p>Warunek ten odzwierciedla nastawienie istoty do konkretnej postaci i tylko efekty nadprzyrodzone (takie jak zaklęcie) mogą nałożyć ten warunek na PC. Istota, która jest pomocna dla postaci, chce aktywnie pomagać tej postaci. Zaakceptuje ona rozsądne @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Prośby} od tej postaci, o ile takie prośby nie będą kosztem własnych celów lub jakości życia pomocnej istoty. Jeśli postać (lub jeden z jej sojuszników) użyje wrogiej akcji przeciwko stworzeniu, stworzenie zyskuje gorszy stan nastawienia w zależności od nasilenia wrogiej akcji, zgodnie z ustaleniami MG.</p>"
+        },
+        "Hidden": {
+            "name": "Ukryty",
+            "description": "<p>Kiedy jesteś Ukryty przed jakimś stworzeniem, to wie ono, mniej więcej w jakim obszarze się znajdujesz, ale nie może określić, gdzie dokładnie jesteś. Zazwyczaj stajesz się Ukryty używając @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrycia się}. Kiedy @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szuka się} istoty, używając jedynie niedokładnego zmysłu, pozostaje ona Ukryta, a nie @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{Obserwowana}. Istota przed którą jesteś Ukryty jest dla ciebie @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięta}, i musi wykonać @Check[flat|showDC:all|dc:11] test kiedy jesteś celem jej ataku, czaru, lub innego efektu. Przy obszarowych efektach nie trzeba wykonywać płaskiego testu.</p>\n<p>Istota może spróbować wykonać akcję Szukania aby cię odnaleźć.</p>"
+        },
+        "Hostile": {
+            "name": "Wrogi",
+            "description": "<p>Stan ten odzwierciedla nastawienie istoty do konkretnej postaci i tylko nadnaturalne efekty (takie jak zaklęcie) mogą nałożyć go na BG. Istota wrogo nastawiona do postaci aktywnie stara się ją skrzywdzić. Nie musi atakować, ale nie przyjmie @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Próśb} od postaci.</p>"
+        },
+        "Immobilized": {
+            "name": "Unieruchomiony",
+            "description": "<p>Jesteś niezdolny do poruszania się. Nie możesz używać żadnych akcji z cechą ruchu. Jeśli jesteś unieruchomiony przez coś, co trzyma cię w miejscu, a zewnętrzna siła miałaby przenieść cię poza twoje pole, siła ta musi wykonać udany test przeciwko ST efektu trzymającego cię w miejscu lub odpowiedniej obronie (zwykle ST Wytrzymałości) potwora trzymającego cię w miejscu.</p>"
+        },
+        "Indifferent": {
+            "name": "Obojętny",
+            "description": "<p>Ten stan odzwierciedla nastawienie istoty do konkretnej postaci i tylko efekty nadprzyrodzone (takie jak zaklęcie) mogą narzucić ten stan postaciom graczy. Istota, która jest obojętna wobec danej postaci, tak naprawdę nie dba o tę postać. Przyjmuje się, że stosunek istoty do danej postaci jest obojętny, chyba że określono inaczej.</p>"
+        },
+        "Invisible": {
+            "name": "Niewidzialny",
+            "description": "<p>Nie można cię zobaczyć. Jesteś @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty} dla każdego. Istota może @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukać} aby cię wykryć; jeśli powiedzie się jej test Percepcji przeciwko twojemu ST Ukrycia, stajesz się @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} dla tej istoty dopóki nie użyjesz @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradania się} aby znów stać się Niewykrytym. Jeśli staniesz się Niewidzialny, kiedy ktoś już cię widzi, zaczynasz od bycia Ukrytym dla niego (zamiast bycia Niewykrytym) dopóki nie uda ci się Skradanie. Nie możesz stać się @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{Obserwowany} będąc Niewidzialnym, za wyjątkiem specjalnych umiejętności lub magii.</p>"
+        },
+        "Observed": {
+            "name": "Obserwowany",
+            "description": "<p>Wszystko, co znajduje się na widoku, jest przez ciebie Obserwowane. Jeśli stworzenie podejmie kroki, aby uniknąć wykrycia, np. używając @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrycia się}, może stać się @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryte} lub @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryte}, zamiast bycia Obserwowanym. Jeśli masz inny dokładny zmysł, poza wzrokiem, możesz być w stanie obserwować istotę używając tego zmysłu zamiast wzroku. Możesz obserwować istoty wyłącznie dokładnym zmysłem. Kiedy @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukasz} istoty, używając wyłącznie niedokładnego zmysłu, pozostaje ona Ukryta, a nie Obserwowana.</p>"
+        },
+        "Off-Guard": {
+            "name": "Odsłonięty",
+            "description": "<p>Jesteś rozproszony lub w inny sposób niezdolny do skupienia pełnej uwagi na obronie. Otrzymujesz karę -2 do KP. Niektóre efekty sprawiają, że jesteś odsłonięty tylko przed niektórymi stworzeniami lub atakami. Inne - zwłaszcza warunki - mogą sprawić, że będziesz odsłonięty przed wszystkim. Jeśli zasada nie określa, że warunek ma zastosowanie tylko do niektórych okoliczności, ma on zastosowanie do każdej z nich, na przykład \"Cel jest odsłonięty\".</p>"
+        },
+        "Paralyzed": {
+            "name": "Sparaliżowany",
+            "description": "<p>Zostałeś zamrożony w miejscu. Posiadasz stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} i nie możesz działać, z wyjątkiem @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Przywołania Wiedzy} i użycia akcji, które wymagają tylko twojego umysłu (określonych przez MG). Twoje zmysły nadal działają, ale tylko w obszarach, które możesz dostrzec bez poruszania się, więc nie możesz @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukać}.</p>"
+        },
+        "Persistent Damage": {
+            "name": "Trwałe Obrażenia",
+            "description": "<p>Otrzymujesz obrażenia od trwającego efektu, takiego jak podpalenie. Pojawiają się one jako \"X trwałych obrażeń [typ]\", gdzie \"X\" to ilość zadanych obrażeń, a \"[typ]\" to typ obrażeń. Podobnie jak normalne obrażenia, mogą one zostać podwojone lub zmniejszone o połowę na podstawie wyników rzutu na atak lub rzutu obronnego. Zamiast otrzymywać trwałe obrażenia natychmiast, otrzymujesz je na koniec każdej swojej tury, dopóki posiadasz ten warunek, za każdym razem rzucając kośćmi obrażeń od nowa. Po otrzymaniu trwałych obrażeń, rzuć @Check[flat|showDC:all|dc:15], aby sprawdzić, czy otrząśniesz się z trwałych obrażeń. Jeśli ci się powiedzie, stan się kończy.</p>"
+        },
+        "Petrified": {
+            "name": "Spetryfikowany",
+            "description": "<p>Zostałeś zamieniony w kamień. Nie możesz działać ani niczego wyczuwać. Stajesz się obiektem o Masie dwukrotnie większej od normalnej (zazwyczaj 12 dla skamieniałej istoty Średniej lub 6 dla skamieniałej istoty Małej), KP 9, Twardości 8 i tych samych aktualnych Punktach Wytrzymałości, które miałeś za życia. Nie masz progu uszkodzenia. Po zakończeniu stanu petryfikacji masz taką samą liczbę Punktów Wytrzymałości, jaką miałeś jako posąg. Jeśli posąg zostanie zniszczony, natychmiast umierasz. Podczas stanu petryfikacji, twój umysł i ciało znajdują się w stazie, więc nie starzejesz się i nie zauważasz upływu czasu.</p>"
+        },
+        "Prone": {
+            "name": "Przewrócony",
+            "description": "<p>Leżysz na ziemi. Jesteś @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} i otrzymujesz karę sytuacyjną -2 do rzutów na atak. Jedyne akcje ruchu, jakie możesz wykonać będąc Przewróconym, to @UUID[Compendium.pf2e.actionspf2e.Item.Tj055UcNm6UEgtCg]{Czołganie Się} i @UUID[Compendium.pf2e.actionspf2e.Item.OdIUybJ3ddfL7wzj]{Wstanie}. Wstanie kończy stan Przewrócenia. Możesz @UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]{Znaleźć Osłonę} będąc Przewróconym i uzyskać większą osłonę przeciwko atakom zasięgowym, nawet jeśli nie masz za czym się schować, przez co otrzymasz premię sytuacyjną +4 do KP przeciwko atakom zasięgowym, (ale pozostajesz Odsłonięty).</p>\n<p>Jeśli zostaniesz Przewrócony podczas @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Wspinaczki} lub @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Latania}, spadniesz. Nie można Cię przewrócić kiedy @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Pływasz}.</p>"
+        },
+        "Quickened": {
+            "name": "Przyspieszony",
+            "description": "<p>Możesz działać szybciej. Zyskujesz 1 dodatkową akcję na początku swojej tury w każdej rundzie. Wiele efektów, które sprawiają, że jesteś przyspieszony, wymaga użycia tej dodatkowej akcji tylko w określony sposób. Jeśli zostałeś przyśpieszony z kilku źródeł, możesz użyć przyznanej ci dodatkowej akcji na dowolną pojedynczą akcję dozwoloną przez którykolwiek z efektów, które sprawiły, że zostałeś przyśpieszony. Ponieważ przyspieszenie wywołuje swój efekt na początku twojej tury, nie zyskujesz natychmiast akcji, jeśli zostaniesz przyspieszony podczas swojej tury.</p>"
+        },
+        "Restrained": {
+            "name": "Obezwładniony",
+            "description": "<p>Jesteś skrępowany i ledwo możesz się poruszać, albo jakiś stwór cię przygwoździł. Posiadasz stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} i @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} i nie możesz używać żadnych akcji ataku ani manipulacji, z wyjątkiem próby @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Ucieczki} lub @UUID[Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx]{Siłowego Otwarcia} więzów. Obezwładnienie zastępuje @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Schwytanie}.</p>"
+        },
+        "Sickened": {
+            "name": "Mdłości"
+        },
+        "Slowed": {
+            "name": "Spowolniony",
+            "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Kiedy odzyskujesz swoje akcje, zmniejsz liczbę odzyskanych akcji o wartość spowolnienia. Ponieważ gracz odzyskuje akcje na początku swojej tury, nie traci ich natychmiast, jeśli zostanie spowolniony podczas swojej tury.</p>"
+        },
+        "Stunned": {
+            "name": "Ogłuszony",
+            "description": "<p>Stałeś się pozbawiony zmysłów. Nie możesz działać. Ogłuszenie zwykle zawiera wartość, która wskazuje, ile całkowitych akcji straciłeś, być może przez kilka tur, z powodu bycia ogłuszonym. Za każdym razem, gdy odzyskasz akcje, zmniejsz liczbę odzyskanych akcji o wartość ogłuszenia, a następnie zmniejsz wartość ogłuszenia o liczbę utraconych akcji. Na przykład, jeśli zostałeś ogłuszony 4, straciłbyś wszystkie 3 akcje w swojej turze, co zredukowałoby cię do ogłuszonego 1; w następnej turze straciłbyś jeszcze 1 akcję, a następnie mógłbyś normalnie wykorzystać pozostałe 2 akcje. Ogłuszenie może mieć również określony czas trwania, na przykład \"ogłuszony na 1 minutę\", co powoduje utratę wszystkich akcji na ten czas.</p>\n<p>Ogłuszenie zastępuje @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolnienie}. Jeśli czas trwania twojego stanu ogłuszenia kończy się, gdy jesteś spowolniony, wliczasz akcje utracone z powodu stanu ogłuszenia do akcji utraconych z powodu bycia spowolnionym. Jeśli więc byłeś ogłuszony 1 i spowolniony 2 na początku swojej tury, straciłbyś 1 akcję z powodu ogłuszenia, a następnie straciłbyś tylko 1 dodatkową akcję z powodu spowolnienia, więc nadal miałbyś 1 akcję do wykorzystania w tej turze.</p>"
+        },
+        "Stupefied": {
+            "name": "Ogłupiony",
+            "description": "<p>Twoje myśli i instynkty są zamglone. Ogłupienie zawsze zawiera wartość. Otrzymujesz karę statusu równą tej wartości do rzutów i ST opartych na Inteligencji, Mądrości i Charyzmie, w tym rzutów obronnych na Wolę, modyfikatorów ataku zaklęć, ST zaklęć i testów umiejętności, które wykorzystują te modyfikatory atrybutów. Za każdym razem, gdy próbujesz @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Rzucić Zaklęcie} będąc ogłupionym, zaklęcie zostaje przerwane, chyba że uda ci się wykonać @Check[flat|showDC:all|dc:resolve(5+@item.badge.value)] o ST równym 5 + wartość ogłupienia.</p>"
+        },
+        "Unconscious": {
+            "name": "Nieprzytomny",
+            "description": "<p>Śpisz lub zostałeś znokautowany. Nie możesz działać. Otrzymujesz karę -4 do KP, Percepcji i Refleksu, a także jesteś @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} i @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}. Kiedy uzyskasz ten stan, staniesz się @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} i upuścisz przedmioty, które trzymasz, chyba że efekt stanowi inaczej lub MG określi, że jesteś ustawiony tak, abyś tego nie zrobił.</p>\n<p>Jeśli jesteś nieprzytomny, ponieważ jesteś @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{Umierający}, nie możesz się obudzić, dopóki masz 0 punktów wytrzymałości. Jeśli odzyskasz co najmniej 1 Punkt Wytrzymałości, utracisz stan umierania i nieprzytomności i będziesz mógł działać normalnie w swojej następnej turze.</p>\n<p>Jeśli jesteś nieprzytomny i masz 0 punktów wytrzymałości, ale nie jesteś umierający, powracasz do 1 Punktu Wytrzymałości i budzisz się po upływie wystarczającego czasu. MG określa, jak długo pozostaniesz nieprzytomny, od minimum 10 minut do kilku godzin. Jeśli zostaniesz uleczony, tracisz stan nieprzytomności i możesz działać normalnie w swojej następnej turze.</p>\n<p>Jeśli jesteś nieprzytomny i masz więcej niż 1 Punkt Wytrzymałości (zazwyczaj dlatego, że śpisz lub jesteś nieprzytomny z powodu jakiegoś efektu), możesz obudzić się na jeden z poniższych sposobów.</p>\n<ul>\n<li>Otrzymujesz obrażenia, ale jeśli obrażenia zredukują cię do 0 Punktów Wytrzymałości, pozostaniesz nieprzytomny i uzyskasz stan umierania jak zwykle.</li>\n<li>Otrzymujesz uzdrowienie inne niż naturalne uzdrowienie wynikające z odpoczynku.</li>\n<li>Ktoś potrząsa tobą za pomocą akcji @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interakcji}.</li>\n<li>Głośny hałas w pobliżu może cię obudzić. Na początku swojej tury automatycznie wykonujesz test Percepcji przeciwko ST hałasu (lub najniższemu ST, jeśli jest więcej niż jeden hałas), budząc się, jeśli ci się powiedzie. Jeśli istoty próbują zachować ciszę wokół ciebie, ten test Percepcji wykorzystuje ich ST Ukrycia. Niektóre efekty sprawiają, że śpisz tak głęboko, że nie pozwalają ci na wykonanie tego testu Percepcji.</li>\n<li>Jeśli po prostu śpisz, MG decyduje, że budzisz się, ponieważ miałeś spokojny sen lub coś zakłóciło ten odpoczynek.</li>\n</ul>"
+        },
+        "Undetected": {
+            "name": "Niewykryty",
+            "description": "<p>Kiedy jesteś Niewykryty przez istotę, ta nie widzi cię w ogóle, nie ma pojęcia, jaką przestrzeń zajmujesz i nie może cię namierzyć, choć nadal mogą na ciebie wpływać zdolności, które namierzają obszar. Kiedy jesteś Niewykryty przez istotę, to jest ona dla ciebie @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięta}.</p>\n<p>Stworzenie, wobec którego jesteś Niewykryty, może próbować zgadnąć, w którym polu się znajdujesz, aby cię zaatakować. Musi wybrać pole i wykonać atak. Działa to podobnie jak celowanie w @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukrytą} istotę (wymaga @Check[flat|showDC:all|dc:11|traits:secret] ), ale test i rzut ataku są rzucane w tajemnicy przez MG, który nie ujawnia, czy atak nie powiódł się z powodu nieudanego testu, nieudanego rzutu ataku, czy wybrania niewłaściwego pola. Może ona  @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukać}, aby spróbować cię znaleźć.</p>"
+        },
+        "Unfriendly": {
+            "name": "Nieprzyjazny",
+            "description": "<p>Stan ten odzwierciedla usposobienie danej istoty do konkretnej postaci i tylko efekty nadprzyrodzone (takie jak zaklęcie) mogą nałożyć ten stan na BG. Stworzenie, które jest nieprzyjazne dla postaci, nie lubi jej i nie ufa jej. Nieprzyjazna istota nie zaakceptuje @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Próśb} od postaci.</p>"
+        },
+        "Unnoticed": {
+            "name": "Niezauważony",
+            "description": "<p>Jeśli jesteś Niezauważony przez stworzenie, nie ma ono pojęcia o twojej obecności. Gdy jesteś Niezauważony, jesteś również @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty} przez daną istotę. Ten stan ma znaczenie dla zdolności, które mogą być użyte tylko przeciwko celom całkowicie nieświadomym twojej obecności.</p>"
+        },
+        "Wounded": {
+            "name": "Ranny",
+            "description": "<p>Zostałeś poważnie ranny. Jeśli stracisz stan @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{Umierający} i nie posiadasz jeszcze stanu Ranny, stajesz się Ranny 1. Jeśli posiadasz już stan Ranny w momencie utraty stanu Umierający, twoja wartość stanu Ranny wzrasta o 1. Jeśli uzyskasz stan Umierający będąc Rannym, zwiększ swoją wartość stanu Umierający o wartość stanu Ranny.</p>\n<p>Stan Ranny kończy się, jeśli ktoś z powodzeniem przywróci ci punkty wytrzymałości za pomocą @UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{Leczenia Ran}, lub jeśli przywrócono ci pełną liczbę Punktów Wytrzymałości dowolnym sposobem i odpoczywałeś przez 10 minut.</p>"
+        }
+    }
+}

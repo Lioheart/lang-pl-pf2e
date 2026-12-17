@@ -1,0 +1,155 @@
+"""Aktualizacja glosariusza i liczb w raporcie językowym. Nie zmienia katalogów EN ani PL."""
+
+import argparse
+import csv
+import json
+from collections import Counter
+
+if __package__:
+    from .localize import ROOT, leaves, read, unchanged_prose
+else:
+    from localize import ROOT, leaves, read, unchanged_prose
+
+# Osobne działy zachowują różne znaczenia tego samego angielskiego hasła.
+GLOSSARY_PACKS = (
+    "conditionitems", "classes", "ancestries", "heritages", "backgrounds",
+    "ancestryfeatures", "classfeatures", "actionspf2e", "familiar-abilities",
+    "feats-srd", "spells-srd", "equipment-srd",
+    "feat-effects", "spell-effects", "equipment-effects", "bestiary-effects", "deities",
+    "bestiary-family-ability-glossary", "adventure-specific-actions",
+    "pathfinder-society-boons", "campaign-effects", "vehicles",
+)
+
+
+def stats(en, pl, queue=None):
+    counts = Counter()
+    polish = dict(leaves(pl))
+    for key, value in leaves(en):
+        if key[0] == "mapping" or not isinstance(value, str) or not value.strip():
+            continue
+        counts["all"] += 1
+        counts["same"] += value == polish[key]
+        if len(key) == 3 and key[0] == "entries" and key[-1] in ("name", "description"):
+            field = key[-1]
+            counts[field] += 1
+            counts[field + "_same"] += value == polish[key]
+            if field == "description" and unchanged_prose(value, polish[key]):
+                counts["prose"] += 1
+                if queue is not None:
+                    queue.append(key[1])
+    return counts
+
+
+def documents(root, glossary, review):
+    for path in sorted((root / "en/compendium").glob("*.json")):
+        en = read(path)
+        pl = read(root / "pl/compendium" / path.name)
+        if path.name.endswith("._packs-folders.json"):
+            continue
+        pending = []
+        count = stats(en, pl, pending)
+        if review is not None:
+            for key in pending:
+                entry = en["entries"][key]
+                localized = pl["entries"][key]
+                review.append((root.name, path.stem, key, entry["name"], localized["name"],
+                               len(entry["description"]), "tak" if entry["description"] == localized["description"] else "nie"))
+        count["docs"] = len(en["entries"])
+        label = pl.get("label", path.stem)
+        if root.name == "lang" and path.stem.removeprefix("pf2e.") in GLOSSARY_PACKS:
+            pairs = {}
+            for key, entry in en["entries"].items():
+                name = entry["name"]
+                localized = pl["entries"][key]["name"]
+                if name in pairs and pairs[name] != localized:
+                    raise ValueError(f"{path.name} – różne przekłady hasła {name!r}")
+                pairs[name] = localized
+            glossary[path.stem.removeprefix("pf2e.")] = (label, pairs)
+        yield path.stem, label, count
+
+
+def summary(c):
+    return (f'{c["docs"]} | {c["name_same"]} / {c["name"]} | '
+            f'{c["description_same"]} / {c["description"]} | {c["prose"]} | {c["same"]} / {c["all"]}')
+
+
+def render(review=None):
+    en, pl = [read(ROOT / "lang" / code / f"{code}.json") for code in ("en", "pl")]
+    versions = read(ROOT / "addons/sources.json")
+    ui = stats(en, pl)
+    groups = {}
+    glossary = {}
+    for key, title in [("Skill", "Umiejętności"), ("SpecificLore", "Dziedziny wiedzy")]:
+        glossary[title] = {value: pl["PF2E"][key][k] for k, value in en["PF2E"][key].items()}
+    report = [
+        "# Stan polskiego tłumaczenia", "",
+        f'Foundry {versions["foundry"]} · PF2e {versions["pf2e"]} · liczba dodatków {len(versions["modules"])}', "",
+        f'Interfejs systemu zawiera **{ui["all"]}** pól tekstowych. '
+        f'W **{ui["all"] - ui["same"]}** polska wartość różni się od angielskiej. '
+        f'W **{ui["same"]}** jest identyczna.', "",
+        "Licznik przed ukośnikiem oznacza teksty identyczne z EN. Mianownik obejmuje wszystkie niepuste teksty danego typu. "
+        "Równość może oznaczać brak przekładu, nazwę własną, wspólny termin, liczbę lub kod. "
+        "Różnica nie przesądza o jakości ani kompletności przekładu.", "",
+        "Kolumna **Opisy do przeglądu** obejmuje opisy, których tekst poza znacznikami, makrami i podpisami łączy "
+        "jest taki sam w obu językach. Uwzględnia m.in. angielskie zdania z polskimi nazwami w odsyłaczach. "
+        "Ta liczba częściowo pokrywa się z kolumną „Opisy EN = PL”.", "",
+        "Pusta kolejka oznacza, że nie znaleziono opisów z niezmienioną prozą. "
+        "Test nie wykrywa wszystkich pojedynczych zwrotów angielskich, błędów znaczeniowych ani usterek stylistycznych. "
+        "Szczegóły metody przekładu i ograniczenia opisuje [README](README.md).", "",
+        "Nazwy i opisy obejmują tylko dokumenty główne. Ostatnia kolumna uwzględnia również elementy osadzone, "
+        "notatki, reguły, strony dzienników, wyniki tabel i nazwy folderów. "
+        "Pomija mapowania Babele oraz osobny plik folderów systemu. "
+        "Wiersz z 0 / 0 oznacza brak takiego pola, np. aktorzy mają notatki zamiast głównego opisu.", "",
+        "W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. "
+        "W [wykazie dodatków](addons/README.md) znajdują się wersje, źródła i uzasadnienia zmian.", "",
+    ]
+    for folder, title in [("lang", "System"), ("addons", "Dodatki")]:
+        entries = list(documents(ROOT / folder, groups, review))
+        total = sum((counts for _, _, counts in entries), Counter())
+        report.extend([
+            f"## {title} ({len(entries)} kompendiów)", "",
+            "| Plik | Dokumenty | Nazwy EN = PL | Opisy EN = PL | Opisy do przeglądu | Wszystkie pola EN = PL |",
+            "|---|---:|---:|---:|---:|---:|",
+            f"| **Razem** | {summary(total)} |"
+        ])
+        for stem, label, count in entries:
+            report.append(f"| [`{stem}`]({folder}/pl/compendium/{stem}.json) | {summary(count)} |")
+        report.append("")
+    for group in GLOSSARY_PACKS:
+        label, pairs = groups[group]
+        glossary[label] = dict(sorted(pairs.items(), key=lambda pair: pair[0].casefold()))
+    print(f"Glosariusz zawiera {sum(map(len, glossary.values()))} haseł w {len(glossary)} działach.")
+    return {"glossary.json": json.dumps(glossary, indent=2, ensure_ascii=False) + "\n",
+            "RAPORT.md": "\n".join(report)}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--check", action="store_true", help="Sprawdź bez zapisywania")
+    mode.add_argument("--queue", action="store_true", help="Zapisz również listę opisów z niezmienioną prozą w dist/")
+    args = parser.parse_args()
+    review = [] if args.queue else None
+    for name, content in render(review).items():
+        path = ROOT / name
+        if args.check:
+            if not path.is_file() or path.read_text(encoding="utf-8") != content:
+                parser.error(f"{name} wymaga aktualizacji. Uruchom python3 tools/report.py.")
+        else:
+            path.write_text(content, encoding="utf-8")
+    if review is not None:
+        path = ROOT / "dist/opisy-do-przegladu.tsv"
+        path.parent.mkdir(exist_ok=True)
+        with path.open("w", encoding="utf-8-sig", newline="") as stream:
+            writer = csv.writer(stream, delimiter="\t")
+            writer.writerow(["Katalog", "Kompendium", "Klucz Babele", "Nazwa EN", "Nazwa PL",
+                             "Znaki opisu EN z HTML", "Identyczne pole EN i PL"])
+            for row in review:
+                # Nazwy dodatków mogą zaczynać się od znaku formuły arkusza.
+                writer.writerow("'" + cell if isinstance(cell, str) and cell.lstrip().startswith(("=", "+", "-", "@"))
+                                else cell for cell in row)
+        print(f"Lista do przeglądu – {len(review)} opisów w {path}")
+
+
+if __name__ == "__main__":
+    main()

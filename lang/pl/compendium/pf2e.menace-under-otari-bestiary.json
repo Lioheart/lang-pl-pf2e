@@ -1,0 +1,2195 @@
+{
+    "label": "Bestiariusz – Menace Under Otari",
+    "mapping": {
+        "name": "name",
+        "tokenName": "prototypeToken.name",
+        "publicNotes": "system.details.publicNotes",
+        "blurb": "system.details.blurb",
+        "acDetails": "system.attributes.ac.details",
+        "hpDetails": "system.attributes.hp.details",
+        "allSavesBonus": "system.attributes.allSaves.value",
+        "sensesDetails": "system.perception.details",
+        "languagesDetails": "system.details.languages.details",
+        "disable": "system.details.disable",
+        "reset": "system.details.reset",
+        "routine": "system.details.routine",
+        "stealth": "system.attributes.stealth.details",
+        "descriptionHazard": "system.details.description",
+        "skills": {
+            "path": "system.skills",
+            "converter": "pf2eText"
+        },
+        "items": {
+            "path": "items",
+            "converter": "document",
+            "documentType": "Item",
+            "cardinality": "many",
+            "mapping": {
+                "name": "name",
+                "description": "system.description.value",
+                "selfEffect": "system.selfEffect.name",
+                "target": "system.target.value"
+            }
+        }
+    },
+    "folders": {
+        "Menace Under Otari": "Zagrożenie pod Otari",
+        "Secrets of the Unlit Star": "Sekrety Niewidzialnej Gwiazdy"
+    },
+    "entries": {
+        "Animated Armor (BB)": {
+            "name": "Ożywiony Pancerz (ZN)",
+            "tokenName": "Animated Armor",
+            "publicNotes": "<p>Przedmiotom można nadać pozory życia za pomocą rytuałów lub innej dziwnej magii, zamieniając je w ożywione obiekty. Obiekty te poruszają się, pracują i walczą w oparciu o polecenia wydawane im przez ich twórców, którzy zwykle ustawiają je na straży lub zlecają im wykonywanie drobnych prac.</p>\n<p>Ożywione zbroje mogą służyć jako strażnicy, ale czasami wysokiej klasy akademie walki używają ich jako partnerów treningowych. Najczęściej można je znaleźć w laboratoriach czarodziejów i starożytnych lochach.</p>",
+            "acDetails": "(13 po zerwaniu pancerza konstrukcyjnego), pancerz konstrukcyjny",
+            "items": {
+                "Longsword": {
+                    "name": "Długi Miecz"
+                },
+                "Armored Fist": {
+                    "name": "Opancerzona Pięść"
+                },
+                "Construct Armor": {
+                    "name": "Pancerz Konstruktu",
+                    "description": "<p>Ożywiony pancerz zmniejsza wszystkie otrzymywane obrażenia o 9. Jednak po trafieniu krytycznym, które zadaje obrażenia, lub gdy jego PW spadnie poniżej 10, jego pancerz konstrukcyjny pęka. Jego KP spada do 13 i nie redukuje już obrażeń o 9.</p>"
+                }
+            }
+        },
+        "Basilisk (BB)": {
+            "name": "Bazyliszek (ZN)",
+            "tokenName": "Basilisk",
+            "publicNotes": "<p>Bazyliszek to gad, który potrafi zamieniać istoty w kamień samym tylko spojrzeniem.</p>",
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Petrifying Glance": {
+                    "name": "Petryfikujące Spojrzenie",
+                    "description": "<p>Gdy istota, którą bazyliszek widzi w promieniu 30 stóp, rozpoczyna swoją turę, bazyliszek może użyć swojej reakcji, aby spojrzeć na tę istotę.</p>\n<p>Stworzenie musi wykonać rzut obronny na @Check[fortitude|dc:20|options:inflicts:slowed]. Jeśli się nie powiedzie, wówczas staje się @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} przez 1 minutę, gdy jego ciało powoli sztywnieje.</p>"
+                },
+                "Petrifying Gaze": {
+                    "name": "Petryfikujące Wejrzenie",
+                    "description": "<p>Bazyliszek wpatruje się w istotę, którą widzi w promieniu 30 stóp. Jeśli istota widzi bazyliszka, musi wykonać rzut obronny na @Check[fortitude|dc:22|options:inflicts:slowed,inflicts:petrified]. Jeśli mu się nie powiedzie, a nie uzyskał jeszcze stanu spowolnienia z Petryfikującego Spojrzenia lub tej zdolności, staje się @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1}. Jeśli istocie nie uda się wykonać tego rzutu obronnego, gdy jest już spowolniona przez tę zdolność lub Petryfikującego Spojrzenia, istota zostaje na stałe zmieniona w Kamień.</p>\n<p>Skamieniała w ten sposób istota pokryta świeżą krwią bazyliszka zostaje natychmiast przywrócona do ciała. Pojedynczy bazyliszek zawiera wystarczającą ilość krwi, aby pokryć w ten sposób do 2 stworzeń.</p>"
+                }
+            }
+        },
+        "Boar (BB)": {
+            "name": "Dzik (ZN)",
+            "tokenName": "Boar",
+            "publicNotes": "<p>Porywcze i wytrzymałe dziki są o wiele bardziej niebezpieczne niż udomowione świnie. Te wszystkożerne ssaki są intensywnie polowane, ponieważ ich mięso jest uważane za przysmak. Dziki najczęściej atakują humanoidów w samoobronie lub podczas okresu godowego w miesiącach zimowych, kiedy samcom rośnie dodatkowy centymetr tkanki, aby chronić swoje narządy podczas walki z rywalami. W niektórych kulturach dziki są trenowane, aby stały się znacznie bardziej agresywne i wykorzystywane jako bestie wojenne i strażnicy. Kiedy takie dziki uciekają z powrotem na wolność, mogą stać się prawdziwym postrachem regionu.</p>",
+            "items": {
+                "Tusk": {
+                    "name": "Tusk"
+                },
+                "Ferocity": {
+                    "name": "Zaciekłość",
+                    "description": "<p>Gdy liczba Punktów Wytrzymałości dzika spadnie do 0, może on użyć swojej reakcji, aby pozostać przytomnym z 1 Punktem Wytrzymałości, ale zyskuje przy tym stan @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{Ranny 1} (lub zwiększa wartość ranny o 1, jeśli ma już ten stan). Nie może użyć tej zdolności przy stanie ranny 3.</p>"
+                },
+                "Boar Charge": {
+                    "name": "Szarża Dzika",
+                    "description": "<p>Dzik podbiega dwukrotnie, a następnie wykonuje Atak kłem. Dopóki porusza się na odległość co najmniej 20 stóp, otrzymuje premię +2 do rzutu ataku.</p>"
+                }
+            }
+        },
+        "Brine Shark (BB)": {
+            "name": "Rekin Słonowodny (ZN)",
+            "tokenName": "Brine Shark",
+            "publicNotes": "<p>Żywiołaki wody przemierzają bezkresne oceany Planu Wody. Można je sprowadzić na świat za pomocą magii przywoływania lub klęsk żywiołowych, takich jak powodzie czy huragany. Chociaż żywiołaki wody mogą być bardzo destrukcyjne, nie zawsze są złośliwe. Tak jak woda może przynieść życie potrzebującym, tak jej fale mogą uderzać o brzegi, a deszcze zalewać miasta. Żywiołaki wody są również trudne do przewidzenia.</p>\n<p>Rekiny słonowodne przybierają formy przypominające rekiny wykonane w całości z wody i są zaciekłe, ale należą do słabszych żywiołaków wody. Często wślizgują się do oceanów śmiertelników, konkurując z naturalnymi drapieżnikami, a nawet dołączając do ławic rekinów z krwi i kości.</p>",
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Deep Plunge": {
+                    "name": "Głębokie Zanurzenie",
+                    "description": "<p>Rekin słonowodny nurkuje prosto do wody, płynąc do 100 stóp w linii pionowej. Może korzystać z tej umiejętności podczas @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Chwytania} stworzenia.</p>"
+                },
+                "Grab": {
+                    "name": "Złapanie",
+                    "description": "<p>Gdy rekinowi słonowodnemu uda się Atak szczękami, może użyć tej akcji natychmiast po tym, aby spróbować @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwycić} cel. Ten chwyt nie ma zastosowania ani nie wlicza się do kary za wielokrotny atak rekina.</p>"
+                }
+            }
+        },
+        "Bugbear Prowler (BB)": {
+            "name": "Strachun Bandzior (ZN)",
+            "tokenName": "Bugbear Prowler",
+            "publicNotes": "<p>Te podstępne i okrutne stworzenia uwielbiają siać strach i dręczyć swoje ofiary. Strachuny to potwory czające się w szafie i chowające się pod łóżkiem. Żerując w odległych gospodarstwach, strachuny ujawniają swoją obecność stukaniem w nocy lub skrzypieniem desek.</p>",
+            "items": {
+                "Fist": {
+                    "name": "Pięść"
+                },
+                "ZuNCqmpNMQxx6ijv": {
+                    "name": "Oszczep"
+                },
+                "aMZWUrThe7CH3J1F": {
+                    "name": "Długi Miecz"
+                },
+                "Bushwhack": {
+                    "name": "Atak Znienacka",
+                    "description": "<p>Strachun Bandzior pokonuje odległość do 10 stóp i próbuje [[/act grapple]] stworzenie, które go nie widzi i nie wie, gdzie się znajduje. Jeśli Strachunowi się to uda, zadaje temu stworzeniu dodatkowo obrażenia od Ataku Pieścią.</p>"
+                },
+                "Mauler": {
+                    "name": "Miażdżący Cios",
+                    "description": "<p>Strachun Bandzior zyskuje premię okoliczności +3 do rzutów na obrażenia przeciwko istotom, które są przez niego  @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Schwytane}.</p>"
+                }
+            }
+        },
+        "Bugbear Tormentor (BB)": {
+            "name": "Strachun Dręczyciel (ZN)",
+            "tokenName": "Bugbear Tormentor",
+            "publicNotes": "<p>Strachun Dręczyciel stara się zastraszyć swoją ofiarę zarówno poprzez psychiczne zastraszanie, jak i fizyczne znęcanie się.</p>",
+            "items": {
+                "EKsXoOQb9ljCsFIM": {
+                    "name": "Sztylet"
+                },
+                "sU1OqDrkU0nBKxP8": {
+                    "name": "Sztylet"
+                },
+                "EKdtU5DhQkmJGVeN": {
+                    "name": "Sierp"
+                },
+                "Sneak Attack": {
+                    "name": "Podstępny Atak",
+                    "description": "<p>Strachun dręczyciel zadaje 1k6 dodatkowych precyzyjnych obrażeń @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} istotom.</p>"
+                },
+                "Twin Feint": {
+                    "name": "Podwójna Finta",
+                    "description": "<p>Strachun dręczyciel wykonuje serię oślepiających ataków dwiema broniami, wykorzystując pierwszy atak, wobec @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętego} przeciwnika przed drugim atakiem pod innym kątem. Wykonuje jeden Atak każdą z dwóch broni do walki wręcz, oba wymierzone w ten sam cel. Cel jest automatycznie Odsłonięty przed drugim atakiem. Strachun dręczyciel stosuje swoją karę za wielokrotny atak do tych Ataków normalnie.</p>"
+                }
+            }
+        },
+        "Caligni Dancer (BB)": {
+            "name": "Tancerz Caligni (ZN)",
+            "tokenName": "Caligni Dancer",
+            "publicNotes": "<p>Caligni czają się w podziemnych miastach i lubią skradać się nocą nad ziemią, aby kraść zasoby, szpiegować mieszkańców powierzchni lub po prostu sprawiać kłopoty.</p>",
+            "items": {
+                "b7pvCa0efEab1eaa": {
+                    "name": "Buława"
+                },
+                "K5O9T8NTHScc6cH0": {
+                    "name": "Sztylet"
+                },
+                "Light Blindness": {
+                    "name": "Światłowstręt",
+                    "description": "<p>Po pierwszym kontakcie z jasnym światłem caligni nie widzą do końca swojej następnej tury. Wszystkie pola są dla nich trudnym terenem i otrzymują karę -4 do Percepcji. Jeśli spróbują zaatakować jakąś istotę, atak nie powiedzie się, chyba że uda im się @Check[flat|dc:11]. Światło nie oślepia ich ponownie przez 1 godzinę.</p>"
+                },
+                "Final Dance": {
+                    "name": "Ostateczny Taniec",
+                    "description": "<p>Kiedy tancerz caligni umiera, jego ciało rozpływa się w wir ciemności i światła. Wszystkie istoty w promieniu @Template[emanation|distance:10]{10 stóp} muszą wykonać rzut obronny @Check[will|dc:17] lub otrzymać karę -2 do wszystkich rzutów ataku przez 1 rundę.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Podstępny Atak",
+                    "description": "<p>Tancerz caligni zadaje dodatkowe 1k6 obrażeń @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} istotom.</p>"
+                }
+            }
+        },
+        "Caligni Hunter (BB)": {
+            "name": "Łowca Caligni (ZN)",
+            "tokenName": "Caligni Hunter",
+            "publicNotes": "<p>Caligni czają się w podziemnych miastach i lubią skradać się nocą nad ziemią, aby kraść zasoby, szpiegować mieszkańców powierzchni lub po prostu sprawiać kłopoty.</p>",
+            "items": {
+                "Occult Innate Spells": {
+                    "name": "Okultystyczne Zaklęcia Wrodzone"
+                },
+                "See the Unseen (At Will)": {
+                    "name": "Widzenie Niewidzialnego (Do woli)"
+                },
+                "Figment": {
+                    "name": "Wytwór Wyobraźni",
+                    "description": "<p>You create a simple illusory sound or vision. A sound adds the auditory trait to the spell and the sound can't include intelligible words or elaborate music. A vision adds the visual trait, can be no larger than a 5-foot cube, and is clearly crude and undetailed if viewed from within 15 feet. When you Cast or Sustain the Spell, you can attempt to @UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{Dywersja} with the illusion, gaining a +2 circumstance bonus to your Deception check. If the attempt fails against a creature, that creature disbelieves the <em>figment</em>.</p>"
+                },
+                "uUiu9Qj74wCa27mM": {
+                    "name": "Krótki Miecz"
+                },
+                "Light Blindness": {
+                    "name": "Światłowstręt",
+                    "description": "<p>Po pierwszym kontakcie z jasnym światłem caligni nie widzą do końca swojej następnej tury. Wszystkie pola są dla nich trudnym terenem i otrzymują karę -4 do Percepcji. Jeśli spróbują zaatakować jakąś istotę, atak nie powiedzie się, chyba że uda im się @Check[flat|dc:11]. Światło nie oślepia ich ponownie przez 1 godzinę.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Podstępny Atak",
+                    "description": "<p>Łowca caligni zadaje dodatkowe 1k6 obrażeń stworzeniom, które posiadają stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
+                },
+                "Final Fate": {
+                    "name": "Ostateczny Los",
+                    "description": "<p>Kiedy łowca caligni umiera, jego ciało eksploduje. Wszystkie stworzenia w obrębie @Template[emanation|distance:20]{20 stóp} otrzymują @Damage[5d6[fire]|options:area-damage]. Każda istota na tym obszarze musi wykonać rzut obronny @Check[reflex|dc:19|basic|options:area-effect].</p>"
+                },
+                "Darkening Poison": {
+                    "name": "Mroczna Trucizna",
+                    "description": "<p>Następnym razem, gdy łowca zada obrażenia za pomocą Ataku Mieczem Krótkim, cel musi odnieść sukces w rzucie obronnym @Check[fortitude|dc:16|traits:damaging-effect] lub otrzyma @Damage[1d8[poison]] obrażeń i traktują wszystkie stworzenia jak @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} na 1 rundę.</p>"
+                }
+            }
+        },
+        "Caligni Skulker (BB)": {
+            "name": "Czaszkowiec Caligni (ZN)",
+            "tokenName": "Caligni Skulker",
+            "publicNotes": "<p>Caligni czają się w podziemnych miastach i lubią skradać się nocą nad ziemią, aby kraść zasoby, szpiegować mieszkańców powierzchni lub po prostu sprawiać kłopoty.</p>",
+            "items": {
+                "vEjDAh49iO9W59cV": {
+                    "name": "Sztylet"
+                },
+                "QjnLmzeg0j3A55TJ": {
+                    "name": "Sztylet"
+                },
+                "Light Blindness": {
+                    "name": "Światłowstręt",
+                    "description": "<p>Po pierwszym kontakcie z jasnym światłem caligni nie widzą do końca swojej następnej tury. Wszystkie pola są dla nich trudnym terenem i otrzymują karę -4 do Percepcji. Jeśli spróbują zaatakować jakąś istotę, atak nie powiedzie się, chyba że uda im się @Check[flat|dc:11]. Światło nie oślepia ich ponownie przez 1 godzinę.</p>"
+                },
+                "Final Night": {
+                    "name": "Ostateczna Noc",
+                    "description": "<p>Kiedy caligni czaszkowiec umiera, jego ciało rozpływa się w mgle atramentowej ciemności. Wszystkie źródła światła w promieniu @Template[emanation|distance:20]{20 stóp} zostają wygaszone. Wszelkie zaklęcia świetlne na tym obszarze gasną na 1 rundę.</p>"
+                },
+                "Darkening Poison": {
+                    "name": "Mroczna Trucizna",
+                    "description": "<p>Następnym razem, gdy czaszkowiec zada obrażenia za pomocą Ataku sztyletem, cel musi odnieść sukces w rzucie obronnym @Check[fortitude|dc:16|traits:damaging-effect] lub otrzyma @Damage[1d8[poison]] obrażeń i traktują wszystkie stworzenia jak @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} na 1 rundę.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Podstępny Atak",
+                    "description": "<p>Czaszkowiec caligni zadaje dodatkowe 1k6 obrażeń stworzeniom, które posiadają stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
+                }
+            }
+        },
+        "Central Spears (BB)": {
+            "name": "Centralne Włócznie (ZN)",
+            "tokenName": "Central Spears",
+            "disable": "<p>Bohater musi odnieść sukces w @Check[thievery|dc:18|traits:hazard|name:Disable Mechanism] na wyzwalających kafelkach podłogowych lub gniazdach ściennych w zachodniej ścianie.</p>",
+            "reset": "<p>Centralne włócznie resetują się po 1 minucie.</p>",
+            "items": {
+                "Spear Barrage": {
+                    "name": "Zapora z Włóczni",
+                    "description": "<p>Gdy jakaś istota poruszy się do któregokolwiek z pól w zakreślonym obszarze, pułapka wystrzeliwuje trzy włócznie z zachodniej ściany. Wykonuje jeden atak dystansowy przeciwko najbardziej wysuniętej na zachód istocie w każdym rzędzie.</p>"
+                },
+                "Spear": {
+                    "name": "Włócznia"
+                }
+            }
+        },
+        "Cinder Rat (BB)": {
+            "name": "Żużlowy Szczur (ZN)",
+            "tokenName": "Cinder Rat",
+            "publicNotes": "<p>Żywiołaki ognia są destrukcyjnymi manifestacjami Planu Ognia. Czasami przychodzą na świat w potężnych miejscach gorąca i płomieni, gdzie tworzą się wiry żywiołów, takich jak wulkany.</p>\n<p>Żużlowe szczury to ogromne gryzonie stworzone z tlącego się węgla drzewnego i żywiołu ognia. Z ich płonących ciał nieustannie wydobywają się szkodliwe opary. Podobnie jak szczury lądowe, żużlowe szczury szukają odosobnionych nor i mogą szybko rozmnażać się, jeśli nie są kontrolowane.</p>",
+            "sensesDetails": "widzenie przez dym",
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Smoke Vision": {
+                    "name": "Widzenie przez Dym",
+                    "description": "<p>Żużlowy szczur ignoruje stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} od dymu.</p>"
+                },
+                "Fetid Fumes": {
+                    "name": "Cuchnące Opary",
+                    "description": "<p>Chmura dymu otacza żużlowego szczura. Wszystkie stworzenia wewnątrz obszaru @Template[emanation|distance:5]{5 stóp}, w tym żużlowy szczur, zyskują @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Zasłonięcie} od tego dymu. Istota, która zbliży się na odległość mniejszą niż 5 stóp od szczura żużlowego lub rozpocznie swoją turę w odległości mniejszej niż 5 stóp, musi odnieść sukces w rzucie obronnym @Check[fortitude|dc:22] lub otrzymać karę -1 do wszystkich testów i ST na 1 rundę <em>(Użycie @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1})</em>.</p>"
+                }
+            }
+        },
+        "Crawling Hand (BB)": {
+            "name": "Pełzająca Ręka (ZN)",
+            "tokenName": "Crawling Hand",
+            "publicNotes": "<p>Pełzające dłonie powstają, gdy odcięte kończyny zyskują prymitywną świadomość dzięki energii nekromancji, która zamienia je w niestrudzonych zabójców.</p>",
+            "items": {
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "Lifesense": {
+                    "name": "Wyczucie Życia",
+                    "description": "<p>Pełzająca dłoń wyczuwa energię życiową istot żywych i nieumarłych w promieniu 30 stóp. Zmysł ten pozwala odróżnić energię witalną ożywiającą istoty żywe od energii pustki ożywiającej istoty nieumarłe, podobnie jak wzrok pozwala rozróżniać kolory. Pełzająca dłoń nie widzi jednak, więc efekty wymagające wzroku lub widzenia nie działają na nią.</p>"
+                },
+                "Throat Grab": {
+                    "name": "Chwyt za gardło",
+                    "description": "<p>Gdy pełzająca dłoń wykona udany atak pazurami przeciwko stworzeniu średniej wielkości lub mniejszemu, może natychmiast po tym ataku podjąć test [[/act grapple]]. To chwycenie nie ma wpływu na karę za wielokrotny atak pełzającej dłoni ani nie wlicza się do niej. Stworzenie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Chwycone} w ten sposób ma trudności z mówieniem i musi poświęcić dodatkową akcję, aby wykonać jakąkolwiek czynność wymagającą mowy, w tym rzucanie zaklęć.</p>"
+                }
+            }
+        },
+        "Doppelganger (BB)": {
+            "name": "Doppelganger (ZN)",
+            "tokenName": "Doppelganger",
+            "publicNotes": "<p>Doppelgangery mogą przekształcać się w idealne kopie innych stworzeń, ale mają nieokreślone formy w swoich naturalnych stanach.</p>",
+            "items": {
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "End the Charade": {
+                    "name": "Koniec Szarady",
+                    "description": "<p>Gdy doppelganger zostanie przemieniony za pomocą funkcji Zmiana Kształtu i inna istota przemieści się w jego pobliże lub użyje przeciwko niemu Ataku lub innej wrogiej akcji, doppelganger może użyć swojej reakcji, aby powrócić do swojej naturalnej postaci i wykonać Atak przeciwko tej istocie.</p>\n<p>Jeśli dana istota nie wiedziała, że doppelganger jest w przebraniu, wówczas istota ta jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięta} przeciwko temu Atakowi.</p>"
+                },
+                "Change Shape": {
+                    "name": "Zmiana Kształtu",
+                    "description": "<p>Doppelganger przybiera wygląd dowolnego małego lub średniego humanoida, którego widział. Nie zmienia to prędkości poruszania się doppelgangera ani premii do ataku i obrażeń zadawanych przez jego uderzenia, ale może zmienić rodzaj obrażeń zadawanych przez jego uderzenia (zazwyczaj na obrażenia obuchowe).</p>"
+                },
+                "Mind Reading": {
+                    "name": "Czytanie Umysłu",
+                    "description": "<p>Doppelganger próbuje odczytać myśli jednej istoty w promieniu 30 stóp. Cel opiera się, jeśli uda mu się wykonać rzut obronny na @Check[will|dc:21].</p>"
+                }
+            }
+        },
+        "Drow Priestess (BB)": {
+            "name": "Kapłanka Drowów (ZN)",
+            "tokenName": "Drow Priestess",
+            "acDetails": "22 z podniesioną tarczą",
+            "items": {
+                "Cleric Spells": {
+                    "name": "Zaklęcia Kleryka"
+                },
+                "Command": {
+                    "name": "Rozkaz",
+                    "description": "<p>You shout a command that's hard to ignore. You can command the target to approach you, run away (as if it had the @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Ucieczka} condition), release what it's holding, drop @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, or stand in place. It can't Delay or take any reactions until it has obeyed your command. The effects depend on the target's Will save.</p>\n<hr /><p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> For the first action on its next turn, the creature must use a single action to do as you command.</p>\n<p><strong>Critical Failure</strong> The target must use all its actions on its next turn to obey your command.</p>\n<hr /><p><strong>Heightened (5th)</strong> You can target up to 10 creatures.</p>"
+                },
+                "Detect Magic": {
+                    "name": "Wykrycie Magii",
+                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                },
+                "Guidance": {
+                    "name": "Wskazówki",
+                    "description": "<p>You ask for divine guidance, granting the target a +1 status bonus to one attack roll, Perception check, saving throw, or skill check the target attempts before the duration ends. The target chooses which roll to use the bonus on before rolling. If the target uses the bonus, the spell ends. Either way, the target is then temporarily immune for 1 hour.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3qHKBDF7lrHw8jFK]{Spell Effect: Guidance}</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3LyOkV25p7wA181H]{Effect: Guidance Immunity}</p>"
+                },
+                "cHbUgNqDHYssIZFt": {
+                    "name": "Leczenie",
+                    "description": "<p>You channel vitality energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is undead, you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, somatic, verbal)</strong> You disperse vitality energy in a 30-foot emanation. This targets all living and undead creatures in the burst.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                },
+                "9EubrUESvMvR28HP": {
+                    "name": "Leczenie",
+                    "description": "<p>You channel vitality energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is undead, you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, somatic, verbal)</strong> You disperse vitality energy in a 30-foot emanation. This targets all living and undead creatures in the burst.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                },
+                "E4awmYbOGtCdDUff": {
+                    "name": "Leczenie",
+                    "description": "<p>You channel vitality energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is undead, you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, somatic, verbal)</strong> You disperse vitality energy in a 30-foot emanation. This targets all living and undead creatures in the burst.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                },
+                "Magic Weapon": {
+                    "name": "Magic Weapon",
+                    "description": "<p>The weapon glimmers with magic and energy. The target becomes a +1 striking weapon, gaining a +1 item bonus to attack rolls and increasing the number of weapon damage dice to two.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.GnWkI3T3LYRlm3X8]{Spell Effect: Runic Weapon}</p>",
+                    "target": "1 weapon that is unattended or wielded by you or a willing ally"
+                },
+                "Message": {
+                    "name": "Wiadomość",
+                    "description": "<p>You mouth words quietly, but instead of coming out of your mouth, they're transferred directly to the ears of the target. While others can't hear your words any better than if you normally mouthed them, the target can hear your words as if they were standing next to you.</p>\n<p>The target can give a brief response as a reaction, or as a free action on their next turn if they wish, but they must be able to see you and be within range to do so. If they respond, their response is delivered directly to your ear, just like the original message.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The spell's range increases to 500 feet.</p>"
+                },
+                "7hWNpLrPKvZMxbkH": {
+                    "name": "Tarcza",
+                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                },
+                "Stabilize": {
+                    "name": "Stabilizacja",
+                    "description": "<p>Vitality energy shuts death's door. The target loses the @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{Umierający} condition, though it remains @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} at 0 Hit Points.</p>"
+                },
+                "TdQYYWwQZNdBaUt2": {
+                    "name": "Tarcza",
+                    "description": "<p>A shield has 20 Hit Points. If a shield ever takes 10 damage or more, it becomes @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{Popsuty}. A broken shield can't be used for @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Podniesienie Tarczy} or @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}, but you can still @UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{Naprawa} it. If the shield loses all 20 Hit Points, it is completely destroyed.</p>"
+                },
+                "Chain Shirt": {
+                    "name": "Koszulka Kolcza",
+                    "description": "<p>Czasami nazywana hauberk, jest to długa koszula zbudowana z tych samych metalowych pierścieni co kolczuga. Jest ona jednak znacznie lżejsza od kolczugi i chroni jedynie tors, ramiona i nogi noszącego.</p>"
+                },
+                "Religious Symbol (Wooden)": {
+                    "name": "Symbol Religijny (Drewniany)",
+                    "description": "<p>Ten kawałek drewna lub srebra jest ozdobiony wizerunkiem reprezentującym bóstwo. Niektórzy boscy zaklinacze, tacy jak klerycy, mogą używać symbolu religijnego swojego bóstwa jako boskiego skupienia, aby używać pewnych zdolności i rzucać niektóre zaklęcia. Aby użyć symbolu religijnego, należy trzymać go w jednej ręce.</p>"
+                },
+                "6ii2IeWpDJ46u3xM": {
+                    "name": "Rapier"
+                },
+                "XPgz4pQn9aYVvddX": {
+                    "name": "Ręczna Kusza"
+                },
+                "Light Blindness": {
+                    "name": "Światłowstręt",
+                    "description": "<p>Przy pierwszym kontakcie z jasnym światłem, drow @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Nie widzi} do końca swojej następnej tury. Wszystkie kwadraty są dla nich trudnym terenem i otrzymują karę statusu -4 do Percepcji. Jeśli spróbują zaatakować istotę, atak nie powiedzie się, chyba że uda im się płaski test @Check[flat|dc:11]. Światło nie oślepia ich ponownie przez 1 godzinę.</p>"
+                },
+                "Shield Block": {
+                    "name": "Blok Tarczą",
+                    "description": "<p>Jeśli ona @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Podniosła Tarczę} od swojej ostatniej tury, kapłanka może wydać swoją reakcję, aby zablokować Atak. Zmniejsza to obrażenia Ataku o 5, ale wtedy zarówno ona, jak i tarcza otrzymują pozostałe obrażenia, prawdopodobnie @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{Psując} lub niszcząc tarczę.</p>"
+                }
+            }
+        },
+        "Drow Sneak (BB)": {
+            "name": "Drow Skradacz (ZN)",
+            "tokenName": "Drow Sneak",
+            "publicNotes": "<p>Samotnicy w głębi serca, drowy nie ufają nikomu - a już na pewno nie swoim pobratymcom. Te drowy polegają na świadomości i adaptacji, aby przetrwać w bezwzględnej naturze ich społeczeństwa.</p>",
+            "items": {
+                "jvZUoPLS8OA1SQTw": {
+                    "name": "Krótki Miecz"
+                },
+                "EajnVKV3NKyICaQ8": {
+                    "name": "Ręczna Kusza"
+                },
+                "Light Blindness": {
+                    "name": "Światłowstręt",
+                    "description": "<p>Przy pierwszym kontakcie z jasnym światłem, drow @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Nie widzi} do końca swojej następnej tury. Wszystkie kwadraty są dla nich trudnym terenem i otrzymują karę statusu -4 do Percepcji. Jeśli spróbują zaatakować istotę, atak nie powiedzie się, chyba że uda im się płaski test @Check[flat|dc:11]. Światło nie oślepia ich ponownie przez 1 godzinę.</p>"
+                },
+                "Quick Draw": {
+                    "name": "Szybkie Dobycie Broni",
+                    "description": "<p>Łotrzyk drow dobiera broń za pomocą akcji Interakcji, a następnie wykonuje Atak tą bronią.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Podstępny Atak",
+                    "description": "<p>Drow Skradacz zadaje dodatkowe 1k6 obrażeń stworzeniom, które posiadają stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
+                }
+            }
+        },
+        "Drow Warrior (BB)": {
+            "name": "Wojownik Drow (ZN)",
+            "tokenName": "Drow Warrior",
+            "publicNotes": "<p>Drowy są potomkami elfów zepsutych przez wielkie zło, które dawno temu uciekło głęboko pod ziemię.</p>",
+            "items": {
+                "iTaObjgnXpF66Sz5": {
+                    "name": "Rapier"
+                },
+                "RZBxog3E2iCbQY5r": {
+                    "name": "Sztylet"
+                },
+                "XDq62TH6LQA4rgny": {
+                    "name": "Ręczna Kusza"
+                },
+                "Light Blindness": {
+                    "name": "Światłowstręt",
+                    "description": "<p>Przy pierwszym kontakcie z jasnym światłem, drow @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Nie widzi} do końca swojej następnej tury. Wszystkie kwadraty są dla nich trudnym terenem i otrzymują karę statusu -4 do Percepcji. Jeśli spróbują zaatakować istotę, atak nie powiedzie się, chyba że uda im się płaski test @Check[flat|dc:11]. Światło nie oślepia ich ponownie przez 1 godzinę.</p>"
+                },
+                "Quick Draw": {
+                    "name": "Szybkie Dobycie Broni",
+                    "description": "<p>Wojownik drow dobiera broń za pomocą akcji Interakcji, a następnie wykonuje Atak tą bronią.</p>"
+                },
+                "Skewer": {
+                    "name": "Przebijanie",
+                    "description": "<p>Wojownik drowów atakuje swoim rapierem i zyskuje premię okoliczności +1 do rzutu ataku. Jeśli mu się powiedzie, cel otrzymuje @Damage[1d6[bleed]].</p>"
+                }
+            }
+        },
+        "Envenomed Lock (BB)": {
+            "name": "Zatruty Zamek (ZN)",
+            "disable": "<p>@Check[thievery|dc:17|traits:hazard|name:Disable the Spring Mechanism] na mechanizmie sprężynowym</p>",
+            "descriptionHazard": "<p>Sprężynowy, zatruty kolec jest ukryty w pobliżu dziurki od klucza w zamku. @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Dezaktywacja} lub zniszczenie pułapki nie wyłącza ani nie niszczy zamka.</p>",
+            "items": {
+                "Spring": {
+                    "name": "Sprężyna",
+                    "description": "<p>Kiedy stworzenie próbuje odblokować lub @UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Otworzyć zamek}, kolec rozciąga się, aby zaatakować tę istotę atakiem Kolcem.</p>"
+                },
+                "Spine": {
+                    "name": "Kolec"
+                }
+            }
+        },
+        "Falling Ceiling (BB)": {
+            "name": "Spadający Sufit (ZN)",
+            "tokenName": "Falling Ceiling",
+            "disable": "<p>Bohater musi odnieść sukces w @Check[thievery|dc:18|traits:hazard|name:Prevent Blocks from Falling] na polu aktywacji lub na suficie, aby zapobiec spadaniu kamiennych bloków.</p>",
+            "items": {
+                "Falling Stones": {
+                    "name": "Spadające Kamienie",
+                    "description": "<p>Kiedy stworzenie nadepnie na pole najbliżej północnych drzwi, pułapka zrzuca kamienne bloki wzdłuż korytarza. Wykonuje jeden Atak dystansowy przeciwko każdej istocie między drzwiami.</p>"
+                },
+                "Falling Block": {
+                    "name": "Spadający Blok"
+                }
+            }
+        },
+        "Falling Shelves": {
+            "name": "Spadające Półki",
+            "disable": "<p>Bohater musi zdać test @Check[athletics|dc:18] lub @Check[thievery|dc:18], aby zapobiec zawaleniu się półek.</p>",
+            "items": {
+                "Topple Over": {
+                    "name": "Przewracanie się",
+                    "description": "<p>Gdy jakakolwiek istota spróbuje dotknąć półek lub coś z nich wyjąć, półki się zawalają, rozrzucając gruz po całym pomieszczeniu. Pułapka zadaje jeden cios w walce wręcz każdej istocie znajdującej się w pomieszczeniu.</p>"
+                },
+                "Falling Debris": {
+                    "name": "Spadające Odłamki"
+                }
+            }
+        },
+        "Ferrous Butterfly (BB)": {
+            "name": "Żelazny Motyl (ZN)",
+            "tokenName": "Ferrous Butterfly",
+            "publicNotes": "<p>Piękny, ale śmiertelnie niebezpieczny motyl żelazny to owadopodobna istota wielkości indyka, pokryta dziesiątkami lśniących ostrzy o krawędziach ostrych jak brzytwa. Chociaż większość mieszkańców Planu Metalu uważa je za nieszkodliwe, stanowią one poważne zagrożenie dla istot organicznych, których bogata w żelazo krew jest dla nich nie do odparcia. Ostrza skrzydeł tych motyli mają tendencję do odłamywania się podczas żerowania i odrastają w naturalny sposób. Łuski te przypominają postrzępione skrawki metalu i mogą służyć jako zaskakująco skuteczna prowizoryczna broń.</p>",
+            "items": {
+                "Wing": {
+                    "name": "Skrzydło"
+                },
+                "A Thousand Cuts": {
+                    "name": "Tysiąc Cięć",
+                    "description": "<p>Skrzydła żelaznego motyla, ostre jak noże, powodują straszliwe rany szarpane, które nie przestają krwawić. Każda istota, która w wyniku ataku skrzydłami żelaznego motyla doznała obrażeń powodujących krwawienie, ma podatność 2 do obrażeń ciętych, dopóki krwawienie nie zostanie zatrzymane.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.Eecbbol29eIP3zvf]</p>"
+                },
+                "Swoop": {
+                    "name": "Nurkowanie",
+                    "description": "<p>Żelazny motyl leci z prędkością maksymalną i w dowolnym momencie tego ruchu wykonuje atak skrzydłami.</p>"
+                }
+            }
+        },
+        "Forest Troll (BB)": {
+            "name": "Leśny Troll (ZN)",
+            "tokenName": "Forest Troll",
+            "publicNotes": "<p>Leśne trolle to tępogłowe olbrzymy, które grasują na obrzeżach cywilizacji. Polegają na swojej niesamowitej sile, by obezwładniać wrogów swoimi okrutnymi pazurami. Niekończący się głód trolli skłania je do pożerania różnych żywych stworzeń. Trolle osiągają od 12 do 16 stóp wzrostu, choć wolą się przygarbić, by dać wrogom złudne poczucie bezpieczeństwa.</p>",
+            "hpDetails": "regeneracja 20 (dezaktywowane przez elektryczność lub ogień)",
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "Regeneration 20 (Deactivated by Electricity or Fire)": {
+                    "name": "Regeneracja 20 (Dezaktywowane przez Elektryczność lub Ogień)",
+                    "description": "<p>Troll odzyskuje 20 Punktów Wytrzymałości na początku swojej tury, chyba że od ostatniej tury otrzymał obrażenia od elektryczności lub ognia. Troll nie może zginąć, chyba że jego regeneracja zostanie wyłączona, gdy jego PW spadną do 0.</p>"
+                },
+                "Easily Misled": {
+                    "name": "Łatwy do przeoczenia",
+                    "description": "<p>Leśny troll otrzymuje karę okolicznościową -4 do ST Percepcji przeciwko testom Oszustwa.</p>"
+                },
+                "Rend": {
+                    "name": "Rozrywanie",
+                    "description": "<p>Jeśli trollowi uda się wykonać dwa Ataki Pazurami przeciwko tej samej istocie w tej samej turze, może użyć tej zdolności, aby automatycznie zadać obrażenia od Ataku Pazurami tej istocie.</p>"
+                }
+            }
+        },
+        "Gargoyle (BB)": {
+            "name": "Gargulec (ZN)",
+            "tokenName": "Gargoyle",
+            "publicNotes": "<p>Gargulce to potworne stworzenia łowieckie, w całości zbudowane z kamienia. Wyglądają jak ozdobne posągi i wykorzystują to jako kamuflaż, by w ciągu dnia ukrywać się na widoku w miastach, a nocą rzucać się na nieszczęsnych przechodniów. Najczęściej przybierają postać rogatego humanoida ze skrzydłami podobnymi do nietoperzich, ale poszczególne gargulce znacznie się od siebie różnią – niektóre wyglądają mniej lub bardziej jak ludzie, a inne przypominają coś zupełnie innego. Gargulce zazwyczaj polują samotnie, choć czasami łączą się w grupy zwane skrzydłami.</p>",
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "Clawed Feet": {
+                    "name": "Szponiaste Stopy",
+                    "description": "<p>Jeśli gargulec leci, a jakaś istota porusza się na sąsiednie pole pod nim, gargulec może użyć swojej reakcji, aby wykonać Atak Pazurami przeciwko tej istocie.</p>"
+                },
+                "Statue": {
+                    "name": "Statua",
+                    "description": "<p>Do następnego użycia akcji, gargulec wydaje się być posągiem. Stworzenie musi odnieść sukces w @Check[perception|dc:32] aby dowiedzieć się, że posąg jest naprawdę stworzeniem.</p>"
+                }
+            }
+        },
+        "Ghost Commoner (BB)": {
+            "name": "Duch Plebejusz (ZN)",
+            "tokenName": "Ghost Commoner",
+            "hpDetails": "przywracanie",
+            "items": {
+                "Ghostly Hand": {
+                    "name": "Widmowa Ręka"
+                },
+                "Site Bound": {
+                    "name": "Związany z miejscem",
+                    "description": "<p>Duch może oddalić się nie więcej niż 120 stóp od miejsca, w którym został zabity lub miejsca, które nawiedza. Niektóre są związane z przedmiotami lub stworzeniami, które były dla nich wyjątkowe, a nie z lokalizacją.</p>"
+                },
+                "Incorporeal": {
+                    "name": "Bezcielesny",
+                    "description": "<p>Duch nie ma ciała i może przechodzić przez obiekty fizyczne, choć nie może zakończyć swojej tury w jednym z nich. Większość testów wykorzystujących Siłę i wymagających ciała, takich jak @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwytanie}, nie działają przeciwko duchowi, a duch nie może próbować takich testów.</p>"
+                },
+                "Rejuvenation": {
+                    "name": "Przywracanie",
+                    "description": "<p>Naprawiając niesprawiedliwość, która doprowadziła do śmierci ducha, może on przejść do zaświatów. W przeciwnym razie, po zniszczeniu, duch powstaje ponownie po [[/gmr 2d4 #days]]{2k4 dniach} w miejscu, z którym jest związany, w pełni wyleczony.</p>"
+                },
+                "Frightful Moan": {
+                    "name": "Przeraźliwy Jęk",
+                    "description": "<p>Każda żywa istota wewnątrz obszaru @Template[emanation|distance:30]{30 stóp} która słyszy ducha, musi wykonać rzut obronny na @Check[will|dc:21|options:area-effect,inflicts:frightened]. W przypadku porażki, istota otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przerażenia 2} (lub @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przerażenia 3} w przypadku krytycznej porażki).</p>\n<p>W przypadku powodzenia, istota nie może zostać dotknięta Przeraźliwym Jękiem tego ducha przez 1 minutę.</p>"
+                }
+            }
+        },
+        "Ghoul Stalker (BB)": {
+            "name": "Ghul Łowca (ZN)",
+            "tokenName": "Ghoul Stalker",
+            "publicNotes": "<p>Żywiący się ciałem nieumarli, znani jako ghule, nawiedzają złowrogie miejsca, takie jak samotne cmentarze i zrujnowane krypty, żywiąc się zwłokami. Legendy głoszą, że osoby schwytane przez ghule słyszą ohydne szepty, które przeklinają ich, by łaknęli surowego mięsa, ostatecznie zamieniając ich w ghule.</p>",
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "Stench": {
+                    "name": "Smród",
+                    "description": "<p>Istota, która znajdzie się w odległości 10 stóp od ghula i wyczuje jego zapach, musi wykonać rzut obronny @Check[fortitude|dc:14|options:area-effect,inflicts:sickened]. W przypadku niepowodzenia, istota otrzymuje karę –1 do wszystkich testów i współczynników ST, dopóki nie użyje akcji, aby pozbyć się (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}). Istota, której uda się rzut obronny, nie jest pod wpływem smrodu ghula przez 1 minutę.</p>"
+                },
+                "Consume Flesh": {
+                    "name": "Pożarcie Ciała",
+                    "description": "<p>Ghul pożera kawałek istoty, która zginęła w ciągu ostatniej godziny i odzyskuje @Damage[1d6[healing]] Punktów Wytrzymałości.</p>\n<p>Ghul może odzyskać Punkty Wytrzymałości z danego ciała tylko raz.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Podstępny Atak",
+                    "description": "<p>Ghul łowca zadaje dodatkowe 1k4 obrażeń stworzeniom, które posiadają stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
+                },
+                "Swift Leap": {
+                    "name": "Błyskawiczny Skok"
+                }
+            }
+        },
+        "Giant Ant (BB)": {
+            "name": "Olbrzymia Mrówka (ZN)",
+            "tokenName": "Giant Ant",
+            "publicNotes": "<p>Olbrzymie mrówki tworzą rozległe podziemne kolonie, kopiąc głębokie nory lub infekując istniejące jaskinie. Gigantyczne mrówki wyglądają identycznie jak ich mniejsi krewni, ale ich rozmiar czyni je śmiertelnym zagrożeniem zarówno dla gospodarstw rolnych, jak i podróżników.</p>",
+            "items": {
+                "Mandible": {
+                    "name": "Żuchwa"
+                },
+                "Stinger": {
+                    "name": "Żądło"
+                },
+                "Giant Ant Venom": {
+                    "name": "Jad Olbrzymiej Mrówki",
+                    "description": "<p>Cel, który otrzyma obrażenia kłute od ciosu żądłem olbrzymiej mrówki, musi odnieść sukces w rzucie obronnym @Check[fortitude|dc:18|options:damaging-effect] lub otrzyma @Damage[1d10[poison]] obrażeń.</p>"
+                },
+                "Haul Away": {
+                    "name": "Odciąganie",
+                    "description": "<p>Jeśli gigantyczna mrówka posiada stworzenie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Chwycone} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładnione}, może wykorzystać tę akcję, aby wykonać Bieg o szybkości równej swojej, niosąc ze sobą tę istotę. Pod koniec Biegu umieść stworzenie na dowolnym wolnym polu przylegającym do gigantycznej mrówki.</p>"
+                },
+                "Grab": {
+                    "name": "Złapanie",
+                    "description": "<p>Gdy mrówce uda się wykonać atak szczękami, może ona natychmiast po nim podjąć próbę [[/act grapple]]. To chwycenie nie ma wpływu na karę za atak wielokrotny mrówki ani nie wlicza się do niej.</p>"
+                }
+            }
+        },
+        "Giant Centipede (BB)": {
+            "name": "Olbrzymia Skolopendra (ZN)",
+            "tokenName": "Giant Centipede",
+            "publicNotes": "<p>Stonogi to stosunkowo powszechne stawonogi, które żyją, polują i żerują wśród łajna i odpadków. Poruszając się z zaskakującą prędkością na licznych odnóżach przymocowanych do ich długich, segmentowanych ciał, stonogi uderzają zatrutymi żuchwami.</p>\n<p>Większość gigantycznych stonóg (zwanych stonogami ściekowymi, gdy występują w miastach) żyje w niewielkich grupach, ale poluje samotnie. Próby oswojenia gigantycznych stonóg w celu wykorzystania ich jako strażników lub zwierząt domowych zazwyczaj kończą się niepowodzeniem, jednak niektóre społeczności goblinów i koboldów opracowały skuteczne metody wykorzystania tych szkodników jako strażników. Niektóre społeczności pieką i jedzą stonogi, często z ostrą papryką, jako pikantny przysmak. Należy jednak zachować ostrożność podczas przygotowywania posiłku, aby uniknąć zanieczyszczenia mięsa jadem stworzenia.</p>",
+            "items": {
+                "Mandibles": {
+                    "name": "Żuchwy"
+                },
+                "Giant Centipede Venom": {
+                    "name": "Jad Olbrzymiej Skolopendry",
+                    "description": "<p>Cel, który otrzymał obrażenia kłute od ataku szczęk stonogi, musi wykonać rzut obronny @Check[fortitude|dc:14|options:damaging-effect] – w przeciwnym razie otrzyma @Damage[1d6[poison]] obrażeń.</p>"
+                }
+            }
+        },
+        "Giant Fly (BB)": {
+            "name": "Olbrzymia Mucha (ZN)",
+            "tokenName": "Giant Fly",
+            "publicNotes": "<p>Drgające kończyny tej ogromnej muchy wydają się nieustannie w ruchu, gdy nieustannie się oczyszcza i zbiera wszystko, co jadalne, do aparatu gębowego. Chociaż są to przede wszystkim padlinożercy, olbrzymie muchy polują czasem na zwierzęta hodowlane lub inne zwierzęta zbyt powolne, by uciec. Pozostawione same sobie, muchy te składają dziesiątki jaj w prawie całkowicie zjedzonych zwłokach. Z jaj wkrótce wykluwają się ogromne larwy, które rozpoczynają cykl padlinożerstwa od nowa.</p>",
+            "items": {
+                "Mandibles": {
+                    "name": "Żuchwy"
+                },
+                "Avoid the Swat": {
+                    "name": "Unikanie Ciosu",
+                    "description": "<p><strong>Wyzwalacz</strong> Olbrzymia mucha zostaje zaatakowana w zwarciu lub na dystans przez napastnika, którego widzi</p><hr /><p><strong>Efekt</strong> Olbrzymia mucha otrzymuje premię okolicznościową +2 do KP w przypadku ataku wywołującego efekt. Jeśli atak nie trafi, olbrzymie owady mogą wzbić się w powietrze z szybkością odpowiadającą ich szybkości lotu.</p>"
+                },
+                "Fly Pox": {
+                    "name": "Ospa Muchowa",
+                    "description": "<p>Olbrzymia mucha może być nosicielem dowolnej choroby, ale większość z nich przenosi poprzez ukąszenie infekcję zwaną ospą muchową. Postać, która zostanie trafiona krytycznie przez szczęki gigantycznej muchy, musi wykonać udany rzut obronny @Check[fortitude|dc:16|options:inflicts:enfeebled], w przeciwnym razie będzie @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiona 1} przez 1 dzień.</p>"
+                }
+            }
+        },
+        "Giant Rat (BB)": {
+            "name": "Olbrzymi Szczur (ZN)",
+            "tokenName": "Giant Rat",
+            "publicNotes": "<p>Olbrzymie szczury to ogromne wersje zwykłych szkodników. Zwykle występują w dużych ilościach, ale ponieważ nie mogą zmieścić się w zakamarkach, w których zwykle chowają się zwykłe szczury, są znacznie łatwiejsze do zlokalizowania i wytępienia. W rzeczywistości znalezienie i zabicie olbrzymiego szczura jest rytuałem przejścia dla wielu poszukiwaczy przygód. Takie zadania szybko stają się męczące, więc wielu weteranów zleca eksterminację nowym poszukiwaczom przygód.</p>\n<p>Olbrzymie szczury żyją głównie w kanałach, gdzie mogą zbierać śmieci z ulic powyżej, ale niektóre rodziny olbrzymich szczurów żyją w bardziej odległych miejscach, takich jak wilgotne jaskinie, lasy lub wzgórza. Szczury są niezwykle zdolne do przetrwania i można je znaleźć niemal na całym świecie, choć preferują umiarkowany lub ciepły klimat, a nie zimne regiony.</p>\n<p>Chociaż samo ich ugryzienie nie jest śmiertelne, z wyjątkiem bardzo słabych osób, niektóre olbrzymie szczury przenoszą niebezpieczną chorobę powszechną wśród gryzoni na całym świecie — zarazę bardziej niż zdolną do spustoszenia wiejskich społeczności. Szczury są jedynie nosicielami, bez ryzyka, że same zapadną na tę chorobę.</p>",
+            "skills": {
+                "athletics": {
+                    "special": {
+                        "0": {
+                            "label": "do wspinania lub pływania"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                }
+            }
+        },
+        "Giant Spider (BB)": {
+            "name": "Olbrzymi Pająk (ZN)",
+            "publicNotes": "<p>Niewiele codziennych szkodników budzi tyle strachu, co niesławny pająk. Olbrzymie pająki różnią się wielkością. Wersje wielkości człowieka, czasami nazywane pająkami myśliwskimi, są najczęstszym typem olbrzymiego pająka, choć nie największym.</p>",
+            "items": {
+                "Fangs": {
+                    "name": "Kły"
+                },
+                "Web": {
+                    "name": "Pajęczyna"
+                },
+                "Descend on a Web": {
+                    "name": "Opuszczanie się po sieci",
+                    "description": "<p>Olbrzymi pająk porusza się prosto w dół do 40 stóp, zawieszony na linie pajęczyny. Może zawisnąć na pajęczynie lub zsunąć się z niej. Odległość, na jaką pająk opuszcza się na pajęczynie, nie liczy się do obrażeń od upadku. Stworzenie może zaatakować sieć, która ma KP 20 i 8 PW. Jeśli PW pajęczyny spadnie do 0, pająk spada.</p>"
+                },
+                "Giant Spider Venom": {
+                    "name": "Jad Olbrzymiego Pająka",
+                    "description": "<p>Cel zraniony przez kły pająka musi odnieść sukces w rzucie obronnym na @Check[fortitude|dc:16|options:damaging-effect,inflicts:off-guard] lub otrzyma @Damage[1d10[poison]] obrażeń i zyska stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} na 1 rundę.</p>"
+                },
+                "Web Trap": {
+                    "name": "Pułapka z pajęczyny",
+                    "description": "<p>Istota trafiona Atakiem pajęczyny olbrzymiego pająka przykleja się do najbliższej powierzchni. Nie może się poruszać, dopóki nie [[/act escape dc=17]]{Uwolni się}.</p>"
+                }
+            }
+        },
+        "Giant Viper (BB)": {
+            "name": "Olbrzymia Żmija (ZN)",
+            "tokenName": "Giant Viper",
+            "publicNotes": "<p>Węże występują w najróżniejszych postaciach – od zamieszkujących dżunglę dusicieli, które owijają się wokół ofiary, po jadowite żmije o śmiertelnym ukąszeniu. Niezależnie od tego wszystkie węże połykają ofiarę w całości, rozciągając dolną szczękę i wykorzystując potężne mięśnie do przepchnięcia pokarmu przez gardło do żołądka.</p>\n<p>Kły żmii olbrzymiej, prawie tak długie jak sztylety, łatwo budzą strach. Jad wstrzyknięty przez żmiję olbrzymią może powodować poważne krzepnięcie krwi i zadawać ogromne obrażenia.</p>",
+            "items": {
+                "Fangs": {
+                    "name": "Kły"
+                },
+                "Coiled Opportunity": {
+                    "name": "Zwinięta Okazja",
+                    "description": "<p>Jeśli żmija olbrzymia jest zwinięta, a jakaś istota poruszy się do lub przez sąsiadujące z nią pole, żmija olbrzymia może użyć swojej reakcji, aby wykonać Atak Kłami przeciwko tej istocie.</p>"
+                },
+                "Coil": {
+                    "name": "Zwinięcie się",
+                    "description": "<p>Olbrzymia żmija wykorzystuje akcję, aby się zwinąć. Gdy jest owinąć, może zaatakować kłami istotę znajdującą się w odległości do 10 stóp. Po tym, jak olbrzymia żmija zaatakuje kłami, rozprostowuje się.</p>"
+                },
+                "Giant Viper Venom": {
+                    "name": "Jad Żmii Olbrzymiej",
+                    "description": "<p>Cel zraniony przez kły węża musi odnieść sukces w rzucie obronnym na @Check[fortitude|dc:17|options:damaging-effect] lub otrzyma @Damage[1d8[poison]] obrażeń.</p>"
+                }
+            }
+        },
+        "Goblin Commando (BB)": {
+            "name": "Goblin Komandos (ZN)",
+            "tokenName": "Goblin Commando",
+            "publicNotes": "<p>Większość społeczności goblinów znajduje się w stanie ledwo kontrolowanego chaosu — kolektyw istot działających w dużej mierze w oparciu o instynkt, rzadko podąża za jakimkolwiek wyraźnym kierunkiem. Nawet przywódcy goblinów bywają impulsywni, nieodpowiedzialni i generalnie nie są zbyt dobrzy w przewodzeniu.</p>\n<p>Teoretycznie goblińscy komandosi prowadzą goblińskie rajdy. W praktyce goblińscy komandosi rzadko przewodzą swoim towarzyszom po rozpoczęciu bitwy. Większość z nich uchyla się od swoich obowiązków, woląc wziąć udział w walce i odebrać chwałę swoim krewnym.</p>",
+            "items": {
+                "vlaxVTmdxiKNvnXt": {
+                    "name": "Miecz Dwuręczny"
+                },
+                "ut3Sw1HAgfYaoi2Q": {
+                    "name": "Krótki Łuk"
+                },
+                "Goblin Scuttle": {
+                    "name": "Gobliński Pęd",
+                    "description": "<p>Jeśli sojusznik goblinów zakończy akcję ruchu w sąsiedztwie komandosa goblinów, komandos może użyć swojej reakcji na Krok.</p>"
+                }
+            }
+        },
+        "Goblin Igniter (BB)": {
+            "name": "Goblin Zapalacz (ZN)",
+            "tokenName": "Goblin Igniter",
+            "publicNotes": "<p>Gobliny uważają ogień za fascynujący. Daje światło. Świetnie nadaje się do gotowania. To świetna zabawka! Niektóre gobliny posuwają się trochę za daleko w swoim uwielbieniu dla ognia i popadają w śmiertelną obsesję.</p>\n<p>Gobliny, które skupiają się na magii, aby nauczyć się wzniecać ogień z niczego, znane są jako gobliny podpalacze. Ci fanatycy ognia mogą być wielkim dobrodziejstwem dla bandy goblinów, którzy chcą podpalić swoich wrogów i siać spustoszenie. Częściej jednak ich obecność jest mieczem obosiecznym. W ferworze walki goblinom zdarza się stracić z oczu swój cel i po prostu podpalić wszystko, co się da — w tym własnych sojuszników!</p>",
+            "items": {
+                "Spells": {
+                    "name": "Zaklęcia"
+                },
+                "jzku4qcmz6H3dk9C": {
+                    "name": "Pochodnia"
+                },
+                "Goblin Scuttle": {
+                    "name": "Gobliński Pęd",
+                    "description": "<p>Jeśli sojusznik goblinów zakończy akcję ruchu w sąsiedztwie zapalnika goblinów, zapalnik może użyć swojej reakcji na Krok.</p>"
+                },
+                "Fire Lore": {
+                    "name": "Wiedza o Ogniu"
+                }
+            }
+        },
+        "Goblin Warrior (BB)": {
+            "name": "Goblin Wojownik (ZN)",
+            "tokenName": "Goblin Warrior",
+            "publicNotes": "<p>Pierwszoliniowi wojownicy plemion goblinów wolą walczyć w dużych grupach — zwłaszcza, gdy mogą przewyższyć liczebnie swoich wrogów o co najmniej trzy do jednego. Aby zostać goblińskim wojownikiem, nie trzeba intensywnego treningu ani wielkiej wytrzymałości. Każdy może aspirować do tej roli lub zostać do niej powołany w nagłych wypadkach.</p>\n<p>Wojownicy goblinów uwielbiają siać spustoszenie. Nie mają nic przeciwko zabijaniu zwierząt, kradzieży niemowląt czy podpalaniu budynków dla chwilowej przyjemności. Rozkoszują się płataniem złośliwych figli wyższym humanoidom, których nazywają \"długouchymi\". To, czego goblinom brakuje pod względem konsekwencji, długoterminowego planowania i zdrowego rozsądku, nadrabiają odwagą i zaangażowaniem.</p>",
+            "items": {
+                "CnmgzGmi2Avq67QA": {
+                    "name": "Krótki Miecz"
+                },
+                "4EXgRMqNIRLXxB1c": {
+                    "name": "Krótki Łuk"
+                },
+                "Goblin Scuttle": {
+                    "name": "Gobliński Pęd",
+                    "description": "<p>Jeśli sojusznik goblinów zakończy akcję ruchu w sąsiedztwie wojownika goblinów, wojownik może użyć swojej reakcji na Krok.</p>"
+                }
+            }
+        },
+        "Harpy (BB)": {
+            "name": "Harpia (ZN)",
+            "tokenName": "Harpy",
+            "publicNotes": "<p>Harpie są połączeniem człowieka i ptaka, wykorzystując swoją rodową kontrolę nad wiatrem, aby zwabić ofiarę, a nawet bezpośrednio przyciągnąć następny posiłek. Harpie są w stanie zjeść większość stworzeń, ale w szczególności preferują ludzi i elfy. Harpie żyją w grupach rodzinnych lub większych klanach, choć rzadko polują w dużych grupach, woląc zachować większość posiłków dla siebie.</p>",
+            "items": {
+                "Talon": {
+                    "name": "Szpon"
+                },
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Stench": {
+                    "name": "Smród",
+                    "description": "<p>Istota, która znajdzie się w odległości 30 stóp od harpii i wyczuje jej zapach, musi wykonać rzut obronny @Check[fortitude|dc:21|options:area-effect,inflicts:sickened]. W przypadku niepowodzenia, istota otrzymuje karę -1 do wszystkich testów i współczynników ST, dopóki nie wykona akcji wymiotowania @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}). Istota, której uda się wykonać rzut obronny, nie jest pod wpływem smrodu harpii przez 1 minutę.</p>"
+                },
+                "Hungry Winds": {
+                    "name": "Żarłoczne Skrzydła",
+                    "description": "<p>Harpia wykorzystuje wiatr, by przyciągnąć ofiarę bliżej. Cel znajdujący się w promieniu 20 stóp musi wykonać rzut obronny @Check[fortitude|dc:21|options:forced-movement] lub zostać przyciągnięty do harpii. Następnie harpia zadaje celowi cios szczękami. Jeśli cel zostanie wciągnięty w powietrze i nie może latać, spadnie.</p>"
+                }
+            }
+        },
+        "Hell Hound (BB)": {
+            "name": "Piekielny Ogar (ZN)",
+            "tokenName": "Hell Hound",
+            "publicNotes": "<p>Temperamentne i skłonne do agresywnych zachowań ogary piekielne to diabelskie psy z piekielnego wymiaru. Są utalentowanymi łowcami i potrafią zionąć płomieniami z paszczy. Wygląd ogara piekielnego nie pozostawia wątpliwości co do jego piekielnego pochodzenia — ciało w kolorze płonącej smoły, zęby ostre jak widły każdego diabła i całun wiecznie płonącego ognia piekielnego to cechy charakterystyczne. Choć nie potrafią mówić, rozumieją diaboliczny, piekielny język.</p>",
+            "languagesDetails": "(nie może mówić)",
+            "skills": {
+                "survival": {
+                    "special": {
+                        "0": {
+                            "label": "do tropienia"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Hellfire Breath": {
+                    "name": "Piekielne Zionięcie",
+                    "description": "<p>Ogar piekielny zionie płomieniami, które zadają @Damage[4d6[fire]|options:area-damage] obrażeń wszystkim stworzeniom w obszarze @Template[type:cone|distance:15]. Każda zaatakowana istota musi wykonać rzut obronny na @Check[reflex|dc:19|basic|options:area-effect].</p>\n<p>Ogar piekielny może ponownie użyć Broni Oddechowej po [[/gmr 1d4 #Recharge Hellfire Breath]]{1k4 rundach}. Jeśli ogar piekielny otrzyma obrażenia od ognia lub jest celem efektu ognia, jego Piekielny Oddech przeładowuje się.</p>"
+                },
+                "Pack Attack": {
+                    "name": "Grupowy Atak",
+                    "description": "<p>Atak szczęk ogara piekielnego zadaje dodatkowe 1k4 obrażeń istotom znajdującym się w zasięgu dwóch sojuszników ogara piekielnego.</p>"
+                }
+            }
+        },
+        "Hidden Pit (BB)": {
+            "name": "Ukryty Dół (ZN)",
+            "tokenName": "Hidden Pit",
+            "disable": "<p>@Check[thievery|dc:12|traits:hazard|name:Remove the Trapdoor] aby usunąć zapadnię.</p>",
+            "stealth": "<p>(lub @Check[perception|dc:0|traits:hazard] jeśli zapadnia jest wyłączona lub uszkodzona)</p>",
+            "descriptionHazard": "<p>Drewniana zapadnia przykrywa kwadratowy dół o boku 10 stóp i głębokości 20 stóp.</p>",
+            "items": {
+                "Pitfall": {
+                    "name": "Dół Pułapka",
+                    "description": "<p>Jeśli istota wejdzie na zapadnię, wpadnie do środka, chyba że wykona udany rzut obronny [[/act grab-an-edge dc=16]]{Refleks}, by złapać się krawędzi. Studnia ma głębokość 20 stóp i zadaje @Damage[10[bludgeoning]|options:fall-damage] każdemu, kto wpadnie na dno.</p>"
+                }
+            }
+        },
+        "Hobgoblin Archer (BB)": {
+            "name": "Hobgoblin Łucznik (ZN)",
+            "tokenName": "Hobgoblin Archer",
+            "publicNotes": "<p>W oddziałach żołnierzy hobgoblinów zazwyczaj znajduje się co najmniej jeden łucznik. W mniejszych grupach łucznik hobgoblin pełni również funkcję dowódcy oddziału. Łucznicy ci zazwyczaj dowodzą swoimi oddziałami z daleka lub z wyżej położonego terenu i wykorzystują swoje wyostrzone zmysły, by wypatrywać strategicznych okazji.</p>",
+            "items": {
+                "vUwGp8Kc7J2fDUxa": {
+                    "name": "Krótki Miecz"
+                },
+                "bwU9HIhgyMLShCWw": {
+                    "name": "Kusza"
+                },
+                "Formation": {
+                    "name": "Formacja",
+                    "description": "<p>Gdy sąsiaduje z co najmniej dwoma innymi sojusznikami, łucznik hobgoblinów zyskuje premię +1 do KP i rzutów obronnych.</p>"
+                },
+                "Crossbow Precision": {
+                    "name": "Precyzja Kuszy",
+                    "description": "<p>Za pierwszym razem, gdy łucznik trafi atakiem z kuszy w rundzie, zadaje 1k8 dodatkowych obrażeń precyzyjnych.</p>"
+                },
+                "Running Reload": {
+                    "name": "Przeładowanie w biegu",
+                    "description": "<p>Łucznik Biegnie, Kroczy lub @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skrada się}, a następnie wchodzi w Interakcję, aby przeładować.</p>"
+                }
+            }
+        },
+        "Hobgoblin Soldier (BB)": {
+            "name": "Hobgoblin Żołnierz (ZN)",
+            "tokenName": "Hobgoblin Soldier",
+            "publicNotes": "<p>Hobgoblins are devoted to war, and their entire civilization is built upon fostering and maintaining conflict while proving their battle superiority. Highly organized, they work efficiently in groups, whether that group is a small raiding party, a roving war band, or a fully regimented army. Physically, hobgoblins stand about as tall as humans and have gray, ashen skin.</p>",
+            "acDetails": "(20 z podniesioną tarczą)",
+            "items": {
+                "Shield": {
+                    "name": "Tarcza"
+                },
+                "PzpzmSnCSWrwxzDO": {
+                    "name": "Długi Miecz"
+                },
+                "CHS0DAe3ekrw8ve1": {
+                    "name": "Krótki Łuk"
+                },
+                "Formation": {
+                    "name": "Formacja",
+                    "description": "<p>Gdy hobgoblin sąsiaduje z co najmniej dwoma innymi sojusznikami, zyskuje premię okoliczności +1 do KP i rzutów obronnych.</p>"
+                },
+                "Raise a Shield": {
+                    "name": "Podniesienie tarczy",
+                    "description": "<p>The hobgoblin soldier lifts up their shield to get a +2 circumstance bonus to AC until the start of their next turn</p>",
+                    "selfEffect": "Efekt: Podniesienie Tarczy"
+                },
+                "Shield Block": {
+                    "name": "Blok Tarczą",
+                    "description": "<p>If they @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Raised a Shield} since their last turn, the hobgoblin can spend their reaction to block a Strike. Reduce the damage by 5, but the hobgoblin and the shield both take the remaining damage, possibly breaking or destroying the shield.</p>"
+                }
+            }
+        },
+        "Horned Dragon (Juvenile, BB)": {
+            "name": "Smok Rogaty (Młodociany, ZN)",
+            "tokenName": "Horned Dragon (Juvenile)",
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "Tail": {
+                    "name": "Ogon"
+                },
+                "Horn": {
+                    "name": "Róg"
+                },
+                "Twisting Tail": {
+                    "name": "Zwrotny Ogon",
+                    "description": "<p>When a creature within 10 feet uses a move action or leaves a square during a move action it's using, the dragon can use their reaction to make a tail Strike at the creature with a –2 penalty. If it hits, the creature stops moving in the square it was in when the dragon used this reaction.</p>"
+                },
+                "Draconic Frenzy": {
+                    "name": "Smoczy Szał",
+                    "description": "<p>Smok wykonuje dwa Ataki Pazurami i jeden Atak Ogonem w dowolnej kolejności.</p>"
+                },
+                "Draconic Momentum": {
+                    "name": "Smoczy Impet",
+                    "description": "<p>Gdy smok uzyska krytyczny sukces w Ataku, ładuje swoje Trujące Zionięcie.</p>"
+                },
+                "Poison Breath": {
+                    "name": "Trujące Zionięcie",
+                    "description": "<p>The dragon breathes a toxic cloud that deals @Damage[5d6[poison]|options:area-damage] damage in a @Template[type:cone|distance:30]. Each creature in the area must attempt a @Check[reflex|dc:21|basic|options:area-effect] save. The dragon can't use Poison Breath again for [[/gmr 1d4 #Recharge Poison Breath]]{1d4 rounds}.</p>"
+                }
+            }
+        },
+        "Kobold Boss Zolgran (BB)": {
+            "name": "Szefowa Koboldów Zolgran (ZN)",
+            "tokenName": "Kobold Boss Zolgran",
+            "items": {
+                "Wizard Spells": {
+                    "name": "Zaklęcia Czarodzieja"
+                },
+                "Detect Magic": {
+                    "name": "Wykrycie Magii",
+                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                },
+                "Eggshell Necklace": {
+                    "name": "Naszyjnik ze Skorupki Jajka"
+                },
+                "Iron Key": {
+                    "name": "Żelazny Klucz"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "QpOsIDOXtvTTXsS8": {
+                    "name": "Kostur"
+                },
+                "Sneak Attack": {
+                    "name": "Podstępny Atak",
+                    "description": "<p>Zolgran zadaje dodatkowe 1k6 obrażeń stworzeniom, które posiadają stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
+                },
+                "Dragon Lore": {
+                    "name": "Wiedza o Smokach"
+                }
+            }
+        },
+        "Kobold Mage (Black, BB)": {
+            "name": "Kobold Mag (Czarny, ZN)",
+            "tokenName": "Kobold Mage (Black)",
+            "publicNotes": "<p>Koboldy to małe, gadzie humanoidy, które często widuje się w służbie potężniejszych istot. Czają się w ciemnych miejscach, zwykle tunelach i kopalniach. Magowie koboldów używają magii do realizacji swoich planów, często w służbie smoka lub innych potężnych stworzeń.</p>",
+            "items": {
+                "Wizard Spells": {
+                    "name": "Zaklęcia Czarodzieja"
+                },
+                "Detect Magic": {
+                    "name": "Wykrycie Magii",
+                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                },
+                "Figment": {
+                    "name": "Wytwór Wyobraźni",
+                    "description": "<p>You create a simple illusory sound or vision. A sound adds the auditory trait to the spell and the sound can't include intelligible words or elaborate music. A vision adds the visual trait, can be no larger than a 5-foot cube, and is clearly crude and undetailed if viewed from within 15 feet. When you Cast or Sustain the Spell, you can attempt to @UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{Dywersja} with the illusion, gaining a +2 circumstance bonus to your Deception check. If the attempt fails against a creature, that creature disbelieves the <em>figment</em>.</p>"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "90eQFUneXcsHeKSK": {
+                    "name": "Kostur"
+                },
+                "Scamper": {
+                    "name": "Czmychnięcie",
+                    "description": "<p>Jeśli kobold sąsiaduje z co najmniej jednym wrogiem, kobold przemieszcza się na odległość do 30 stóp i zyskuje premię +2 do KP przeciwko reakcjom wywołanym przez ten Bieg. Kobold musi zakończyć ten Bieg w przestrzeni, która nie sąsiaduje z żadnym wrogiem.</p>"
+                },
+                "Dragon Lore": {
+                    "name": "Wiedza o Smokach"
+                }
+            }
+        },
+        "Kobold Mage (Blue, BB)": {
+            "name": "Kobold Mag (Niebieski, ZN)",
+            "tokenName": "Kobold Mage (Blue)",
+            "publicNotes": "<p>Koboldy to małe, gadzie humanoidy, które często widuje się w służbie potężniejszych istot. Czają się w ciemnych miejscach, zwykle tunelach i kopalniach. Magowie koboldów używają magii do realizacji swoich planów, często w służbie smoka lub innych potężnych stworzeń.</p>",
+            "items": {
+                "Wizard Spells": {
+                    "name": "Zaklęcia Czarodzieja"
+                },
+                "Detect Magic": {
+                    "name": "Wykrycie Magii",
+                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                },
+                "Figment": {
+                    "name": "Wytwór Wyobraźni",
+                    "description": "<p>You create a simple illusory sound or vision. A sound adds the auditory trait to the spell and the sound can't include intelligible words or elaborate music. A vision adds the visual trait, can be no larger than a 5-foot cube, and is clearly crude and undetailed if viewed from within 15 feet. When you Cast or Sustain the Spell, you can attempt to @UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{Dywersja} with the illusion, gaining a +2 circumstance bonus to your Deception check. If the attempt fails against a creature, that creature disbelieves the <em>figment</em>.</p>"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "90eQFUneXcsHeKSK": {
+                    "name": "Kostur"
+                },
+                "Scamper": {
+                    "name": "Czmychnięcie",
+                    "description": "<p>Jeśli kobold sąsiaduje z co najmniej jednym wrogiem, kobold przemieszcza się na odległość do 30 stóp i zyskuje premię +2 do KP przeciwko reakcjom wywołanym przez ten Bieg. Kobold musi zakończyć ten Bieg w przestrzeni, która nie sąsiaduje z żadnym wrogiem.</p>"
+                },
+                "Dragon Lore": {
+                    "name": "Wiedza o Smokach"
+                }
+            }
+        },
+        "Kobold Mage (Green, BB)": {
+            "name": "Kobold Mag (Zielony, ZN)",
+            "tokenName": "Kobold Mage (Green)",
+            "publicNotes": "<p>Koboldy to małe, gadzie humanoidy, które często widuje się w służbie potężniejszych istot. Czają się w ciemnych miejscach, zwykle tunelach i kopalniach. Magowie koboldów używają magii do realizacji swoich planów, często w służbie smoka lub innych potężnych stworzeń.</p>",
+            "items": {
+                "Wizard Spells": {
+                    "name": "Zaklęcia Czarodzieja"
+                },
+                "Detect Magic": {
+                    "name": "Wykrycie Magii",
+                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                },
+                "Figment": {
+                    "name": "Wytwór Wyobraźni",
+                    "description": "<p>You create a simple illusory sound or vision. A sound adds the auditory trait to the spell and the sound can't include intelligible words or elaborate music. A vision adds the visual trait, can be no larger than a 5-foot cube, and is clearly crude and undetailed if viewed from within 15 feet. When you Cast or Sustain the Spell, you can attempt to @UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{Dywersja} with the illusion, gaining a +2 circumstance bonus to your Deception check. If the attempt fails against a creature, that creature disbelieves the <em>figment</em>.</p>"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "90eQFUneXcsHeKSK": {
+                    "name": "Kostur"
+                },
+                "Scamper": {
+                    "name": "Czmychnięcie",
+                    "description": "<p>Jeśli kobold sąsiaduje z co najmniej jednym wrogiem, kobold przemieszcza się na odległość do 30 stóp i zyskuje premię +2 do KP przeciwko reakcjom wywołanym przez ten Bieg. Kobold musi zakończyć ten Bieg w przestrzeni, która nie sąsiaduje z żadnym wrogiem.</p>"
+                },
+                "Dragon Lore": {
+                    "name": "Wiedza o Smokach"
+                }
+            }
+        },
+        "Kobold Mage (Red, BB)": {
+            "name": "Kobold Mag (Czerwony, ZN)",
+            "tokenName": "Kobold Mage (Red)",
+            "publicNotes": "<p>Koboldy to małe, gadzie humanoidy, które często widuje się w służbie potężniejszych istot. Czają się w ciemnych miejscach, zwykle tunelach i kopalniach. Magowie koboldów używają magii do realizacji swoich planów, często w służbie smoka lub innych potężnych stworzeń.</p>",
+            "items": {
+                "Wizard Spells": {
+                    "name": "Zaklęcia Czarodzieja"
+                },
+                "Detect Magic": {
+                    "name": "Wykrycie Magii",
+                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                },
+                "Figment": {
+                    "name": "Wytwór Wyobraźni",
+                    "description": "<p>You create a simple illusory sound or vision. A sound adds the auditory trait to the spell and the sound can't include intelligible words or elaborate music. A vision adds the visual trait, can be no larger than a 5-foot cube, and is clearly crude and undetailed if viewed from within 15 feet. When you Cast or Sustain the Spell, you can attempt to @UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{Dywersja} with the illusion, gaining a +2 circumstance bonus to your Deception check. If the attempt fails against a creature, that creature disbelieves the <em>figment</em>.</p>"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "90eQFUneXcsHeKSK": {
+                    "name": "Kostur"
+                },
+                "Scamper": {
+                    "name": "Czmychnięcie",
+                    "description": "<p>Jeśli kobold sąsiaduje z co najmniej jednym wrogiem, kobold przemieszcza się na odległość do 30 stóp i zyskuje premię +2 do KP przeciwko reakcjom wywołanym przez ten Bieg. Kobold musi zakończyć ten Bieg w przestrzeni, która nie sąsiaduje z żadnym wrogiem.</p>"
+                },
+                "Dragon Lore": {
+                    "name": "Wiedza o Smokach"
+                }
+            }
+        },
+        "Kobold Mage (White, BB)": {
+            "name": "Kobold Mag (Biały, ZN)",
+            "tokenName": "Kobold Mage (White)",
+            "publicNotes": "<p>Koboldy to małe, gadzie humanoidy, które często widuje się w służbie potężniejszych istot. Czają się w ciemnych miejscach, zwykle tunelach i kopalniach. Magowie koboldów używają magii do realizacji swoich planów, często w służbie smoka lub innych potężnych stworzeń.</p>",
+            "items": {
+                "Wizard Spells": {
+                    "name": "Zaklęcia Czarodzieja"
+                },
+                "Detect Magic": {
+                    "name": "Wykrycie Magii",
+                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                },
+                "Figment": {
+                    "name": "Wytwór Wyobraźni",
+                    "description": "<p>You create a simple illusory sound or vision. A sound adds the auditory trait to the spell and the sound can't include intelligible words or elaborate music. A vision adds the visual trait, can be no larger than a 5-foot cube, and is clearly crude and undetailed if viewed from within 15 feet. When you Cast or Sustain the Spell, you can attempt to @UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{Dywersja} with the illusion, gaining a +2 circumstance bonus to your Deception check. If the attempt fails against a creature, that creature disbelieves the <em>figment</em>.</p>"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "90eQFUneXcsHeKSK": {
+                    "name": "Kostur"
+                },
+                "Scamper": {
+                    "name": "Czmychnięcie",
+                    "description": "<p>Jeśli kobold sąsiaduje z co najmniej jednym wrogiem, kobold przemieszcza się na odległość do 30 stóp i zyskuje premię +2 do KP przeciwko reakcjom wywołanym przez ten Bieg. Kobold musi zakończyć ten Bieg w przestrzeni, która nie sąsiaduje z żadnym wrogiem.</p>"
+                },
+                "Dragon Lore": {
+                    "name": "Wiedza o Smokach"
+                }
+            }
+        },
+        "Kobold Scout (BB)": {
+            "name": "Kobold Zwiadowca (ZN)",
+            "tokenName": "Kobold Scout",
+            "publicNotes": "<p>Większość koboldów napotkanych poza dobrze bronionymi legowiskami to koboldy zwiadowcze, wyszkolone do polowań i podchodów. Ich zadaniem jest przynoszenie żywności i cennych towarów z powrotem do społeczności. Koboldy z konieczności potrafią współpracować i często organizują zasadzki lub ataki typu \"uderz i uciekaj\", które pozwalają im wyrządzić jak największe szkody bez narażania się na większe ryzyko.</p>",
+            "items": {
+                "vTjkwNzpCJmsbg6R": {
+                    "name": "Krótki Miecz"
+                },
+                "38uEEYKxUvG8TDFw": {
+                    "name": "Kusza"
+                },
+                "Scamper": {
+                    "name": "Czmychnięcie",
+                    "description": "<p>Jeśli kobold sąsiaduje z co najmniej jednym wrogiem, kobold przemieszcza się na odległość do 30 stóp i zyskuje premię +2 do KP przeciwko reakcjom wywołanym przez ten Bieg. Kobold musi zakończyć ten Bieg w przestrzeni, która nie sąsiaduje z żadnym wrogiem.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Podstępny Atak",
+                    "description": "<p>Kobold Zwiadowca zadaje dodatkowe 1k6 obrażeń stworzeniom, które posiadają stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
+                }
+            }
+        },
+        "Kobold Trapmaster (BB)": {
+            "name": "Kobold Mistrz Pułapek (ZN)",
+            "tokenName": "Kobold Trapmaster",
+            "publicNotes": "<p>Koboldowi mistrzowie pułapek są mistrzami w tworzeniu i wdrażaniu podstępnych pułapek w legowiskach koboldów i są powszechnie szanowani wśród swojego gatunku.</p>",
+            "items": {
+                "Spike Trap": {
+                    "name": "Pułapka z Kolcami",
+                    "description": "<p>Ta podstawowa pułapka składa się z ukrytych kolców, które opierają się na pędzie stworzenia, raniąc je lub potencjalnie przebijając, gdy wchodzi ono w pole pułapki, zadając 2k8 obrażeń kłutych. Stworzenie musi wykonać rzut obronny na @Check[reflex|dc:17|basic].</p>"
+                },
+                "OmVVuah2jgqtqVVo": {
+                    "name": "Krótki Miecz"
+                },
+                "SL9owkerqt7KHiAD": {
+                    "name": "Włócznia"
+                },
+                "Quick Trap": {
+                    "name": "Szybka Pułapka",
+                    "description": "<p>Mistrz pułapek koboldów rozmieszcza jedną ze swoich kolczastych pułapek na sąsiednim polu.</p>\n<hr />\n<p>Po rozmieszczeniu tej pułapki na polu zadaje ona @Damage[2d8[piercing]|name:Spike Trap] obrażeń każdemu, kto nadepnie na to pole i musi wykonać rzut obronny @Check[reflex|dc:17|basic]. Bohater nie otrzymuje żadnych obrażeń w przypadku sukcesu krytycznego, połowę obrażeń w przypadku sukcesu, pełne obrażenia w przypadku porażki i podwójne obrażenia w przypadku porażki krytycznej. Pułapki te można wyłączyć za pomocą udanego @Check[thievery|dc:15|traits:action:disable-a-device].</p>"
+                },
+                "Scamper": {
+                    "name": "Czmychnięcie",
+                    "description": "<p>Jeśli kobold sąsiaduje z co najmniej jednym wrogiem, kobold przemieszcza się na odległość do 30 stóp i zyskuje premię +2 do KP przeciwko reakcjom wywołanym przez ten Bieg. Kobold musi zakończyć ten Bieg w przestrzeni, która nie sąsiaduje z żadnym wrogiem.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Podstępny Atak",
+                    "description": "<p>Kobold Mistrz Pułapek zadaje dodatkowe 1k6 obrażeń stworzeniom, które posiadają stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
+                }
+            }
+        },
+        "Kobold Warrior (BB)": {
+            "name": "Kobold Wojownik (ZN)",
+            "tokenName": "Kobold Warrior",
+            "publicNotes": "<p>Typowy kobold trenuje z prostą bronią. Koboldy są zdolne do wyprowadzania podstępnych ataków na niczego niepodejrzewających wrogów, ale równie szybko uciekają w bezpieczne miejsce, jeśli ich grupa nie przewyższa liczebnie wrogów co najmniej dwa do jednego.</p>\n<p>Koboldy wierzą w pragmatyzm, a pokonany kobold woli się poddać niż stawić czoła śmierci. Można nawet porzucić swoich koboldów i oddać się w służbę zwycięzcy, jeśli alternatywą jest przedwczesna śmierć.</p>",
+            "skills": {
+                "crafting": {
+                    "special": {
+                        "0": {
+                            "label": "pułapki"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "yDIuApGqKF4695Oq": {
+                    "name": "Włócznia"
+                },
+                "DyABhSgZNJ3ICo85": {
+                    "name": "Włócznia"
+                },
+                "Scamper": {
+                    "name": "Czmychnięcie",
+                    "description": "<p>Jeśli kobold sąsiaduje z co najmniej jednym wrogiem, kobold przemieszcza się na odległość do 30 stóp i zyskuje premię +2 do KP przeciwko reakcjom wywołanym przez ten Bieg. Kobold musi zakończyć ten Bieg w przestrzeni, która nie sąsiaduje z żadnym wrogiem.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Podstępny Atak",
+                    "description": "<p>Kobold Wojownik zadaje dodatkowe 1k4 obrażeń stworzeniom, które posiadają stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
+                }
+            }
+        },
+        "Leopard (BB)": {
+            "name": "Lampart (ZN)",
+            "tokenName": "Leopard",
+            "publicNotes": "<p>Leopards range from the iconic yellow with black spots to black panthers and white-furred snow leopards. Few predators can match their talent for stalking and stealth.</p>",
+            "skills": {
+                "stealth": {
+                    "special": {
+                        "0": {
+                            "label": "w zaroślach"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "Maul": {
+                    "name": "Ciężki Młot",
+                    "description": "<p>The leopard makes two claw Strikes against a creature it has @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}. The second attack uses the same multiple attack penalty as the first, but later attacks that turn take a –10 multiple attack penalty (or –8 for its claws).</p>"
+                },
+                "Pounce": {
+                    "name": "Doskok",
+                    "description": "<p>The leopard Strides and makes a Strike at the end of that movement. If the leopard successfully used [[/act hide]] before this action, the target has the @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} condition against this Strike.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Podstępny Atak",
+                    "description": "<p>Lampart zadaje dodatkowe 1k4 obrażeń stworzeniom, które posiadają stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
+                },
+                "Grab": {
+                    "name": "Złapanie",
+                    "description": "<p>When the leopard succeeds at its jaws Strike, it can use this action immediately after to attempt to [[/act grapple]] the target. This Grapple doesn't apply or count toward the leopard's multiple attack penalty.</p>"
+                }
+            }
+        },
+        "Lukahn": {
+            "name": "Lukahn",
+            "blurb": "variant shadow priest",
+            "items": {
+                "Occult Spontaneous Spells": {
+                    "name": "Okultystyczne Zaklęcia Spontaniczne"
+                },
+                "Shadow Hand": {
+                    "name": "Cienista Dłoń"
+                },
+                "Shadow Blast": {
+                    "name": "Wybuch Cieni"
+                },
+                "Incorporeal": {
+                    "name": "Bezcielesny",
+                    "description": "<p>Lukahn has no body and can pass through physical objects, though he can't end his turn inside one. Most checks that use Strength and require a body, such as @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwytanie} and @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Pchnięcie}, don't work against Lukahn, and he can't use them.</p>"
+                },
+                "Light Vulnerability": {
+                    "name": "Podatność na Światło",
+                    "description": "<p>Attacks against Lukahn are treated as magical if he or the weapon being used against him is in light.</p>"
+                },
+                "Shadow Veil": {
+                    "name": "Shadow Veil",
+                    "description": "<p><strong>Trigger</strong> Lukahn is targeted by a melee attack</p><hr /><p><strong>Effect</strong> Lukahn gains a +2 circumstance bonus to AC against the triggering attack.</p>"
+                }
+            }
+        },
+        "Magnetic Skink": {
+            "name": "Magnetic Skink",
+            "publicNotes": "<p>The scales of these large lizards are magnetic, drawing scraps of metal to their bodies. In addition to eating insects and other small prey, magnetic skinks also feed on small amounts of metal, so they're known to reside near settlements with access to these materials.</p>",
+            "skills": {
+                "athletics": {
+                    "special": {
+                        "0": {
+                            "label": "Do Wspinania"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Uncanny Climber": {
+                    "name": "Niesamowity Wspinacz",
+                    "description": "<p>A magnetic skink's feet allow it to climb virtually any surface, no matter how slick or sheer. If a skink attempts an Athletics check to [[/act climb]] and critically fails, it gets a failure instead.</p>"
+                },
+                "Launch Metal": {
+                    "name": "Launch Metal",
+                    "description": "<p>The skink repulses the metal attached to its body in all directions, dealing @Damage[2d6[bludgeoning]|options:area-damage] damage (@Check[reflex|dc:15|basic|options:area-effect] save) to all creatures adjacent to the skink. The skink can't use Launch Metal again for [[/gmr 1d4 #Recharge Launch Metal]]{1d4 rounds}.</p>"
+                },
+                "Unsteadying Magnetism": {
+                    "name": "Unsteadying Magnetism",
+                    "description": "<p>The skink amplifies its magnetic field and tries to pull the metal away from a creature within 20 feet. If that creature is wearing metal armor or holding a metal item, they must attempt a @Check[fortitude|dc:15] save. On a failure, that creature is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} until the start of the skink's next turn.</p>"
+                }
+            }
+        },
+        "Mermaid Fountain (BB)": {
+            "name": "Fontanna Syreny (ZN)",
+            "tokenName": "Mermaid Fountain",
+            "disable": "<p>@Check[thievery|dc:20|traits:complex,hazard|name:Disable Mechanism] na każdym mechanizmie narożnym (aby wyłączyć pułapkę, należy wyłączyć wszystkie trzy działające narożniki)</p>\n<p>Każdy mechanizm narożny ma twardość 8 i 15 PW</p>",
+            "routine": "<p>W każdej turze fontanna zużywa 1 akcję. Wykonaj rzut kostką [[/gmr 1d10]] i sprawdź wynik na poniższej liście, aby określić, jaką akcję wykona w tej rundzie.</p><ul><li><strong>1-4 Pojedynczy cel</strong> Posąg obraca się i rozpryskuje wodę na jeden losowy cel w pomieszczeniu. Rzuć kostką [[/gmr 1d4]] i policz od liczby, którą wyrzuciłeś, zaczynając od gracza po twojej lewej stronie, aby określić, który bohater zostanie zaatakowany. Rozprysk wody jest Atakiem dystansowym.</li><li><strong>5-7 Narożne Pryśnięcie</strong> Posąg obraca się, strzelając strumieniem wody w każdy róg pomieszczenia, w którym nadal działa mechanizm narożny. Trafia to każdą istotę znajdującą się w pobliżu mechanizmu narożnego, zadając @Damage[2d6[bludgeoning]|options:area-damage] obrażenia. Każdy bohater musi wykonać @Check[reflex|dc:15|basic|options:area-effect|traits:hazard], nie otrzymując obrażeń w przypadku krytycznego sukcesu, połowę obrażeń w przypadku sukcesu, pełne obrażenia w przypadku porażki i podwójne obrażenia w przypadku krytycznej porażki.</li><li><strong>8-9 Połowa Pomieszczenia</strong> Posąg obraca się, rozpryskując wodę na połowę pomieszczenia. Rzuć dowolną kostką. Jeśli wynik jest parzysty, spryskuje zachodnią połowę, w przeciwnym razie spryskuje wschodnią połowę. Zadaje to @Damage[2d6[bludgeoning]|options:area-damage] obrażenia każdej istocie w tej połowie pomieszczenia, a każdy bohater musi wykonać rzut obronny @Check[reflex|dc:15|basic|options:area-effect|traits:hazard].</li><li><strong>10 Całe Pomieszczenie</strong> Działa to tak samo jak atak na połowę pomieszczenia, ale jest skierowany przeciwko wszystkim osobom znajdującym się w pomieszczeniu.</li></ul>",
+            "stealth": "<p><strong>Uwaga</strong> Test na @Check[perception|dc:20|traits:complex,hazard]</p>",
+            "items": {
+                "Spray": {
+                    "name": "Rozprysk"
+                }
+            }
+        },
+        "Mimic (BB)": {
+            "name": "Mimik (ZN)",
+            "tokenName": "Mimic",
+            "publicNotes": "<p>Uważane za wynik nieudanego eksperymentu mającego na celu ożywienie przedmiotów lub złowrogiego stworzenia Alghollthu, mimiki to sprytne potwory, które mogą przybrać formę zwykłych przedmiotów. Mimiki są drapieżnikami z zasadzki i żarłocznymi zjadaczami, zaskakującymi swoje ofiary dzięki niesamowitej zdolności do naśladowania formy zwykłych mebli i różnych przedmiotów. Pozostają w ukryciu, dopóki niczego niepodejrzewający poszukiwacze przygód nie znajdą się w pobliżu, a następnie atakują z zasadzki.</p>\n<p>Mimicy posiadają złożone, obce umysły i choć często są okrutni i egoistyczni, od czasu do czasu lubią rozmawiać ze swoimi ofiarami. Z nieznanych powodów są szczególnie zainteresowani humanoidami. Mimicy mają silną niechęć do innych przedstawicieli swojego gatunku i zwykle żyją samotnie. Mimik może pozostać w swojej alternatywnej formie przez niezwykle długi okres czasu, czasami pozostając w przebraniu w komnacie lochu przez dziesięciolecia. Niezależnie od tego, jak długo czeka, mimik pozostaje czujny i gotowy do ataku w każdej chwili.</p>",
+            "items": {
+                "Pseudopod": {
+                    "name": "Nibynóżka"
+                },
+                "Adhesive": {
+                    "name": "Lepkość",
+                    "description": "<p>Any creature that touches the mimic (usually from a fist Strike, the mimic's pseudopod, or a @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwytanie} or @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Pchnięcie}) must succeed at a @Check[reflex|dc:23|options:inflicts:grabbed] save or gain the @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} condition. The DC to [[/act escape dc=23]] is 23. A melee or thrown weapon that hits the mimic sticks to it. A character can spend an action to attempt a @Check[athletics|dc:23] check, removing the weapon on a success. The adhesive dissolves 1 minute after the mimic dies.</p>"
+                },
+                "Object Lesson": {
+                    "name": "Lekcja Przedmiotu",
+                    "description": "<p>Jeśli stworzenie dotknie mimika, gdy ten jest przemieniony w przedmiot, mimik może wydać swoją reakcję na użycie lepkości bez rzutu obronnego. Następnie mimik wykonuje Atak Nibynóżką. Lekcja Przedmiotu nie może zostać użyta ponownie, dopóki mimik nie ucieknie i nie przyjmie nowego przebrania.</p>"
+                },
+                "Mimic Object": {
+                    "name": "Obiekt Naśladujący",
+                    "description": "<p>Mimik przyjmuje kształt dowolnego średniego obiektu. Zmienia to jego wygląd, ale nie rozmiar. To wymaga rzutu @Check[perception|dc:28] aby stwierdzić, że obiekt jest stworzeniem.</p>"
+                }
+            }
+        },
+        "Minotaur Hunter (BB)": {
+            "name": "Minotaur Łowca (ZN)",
+            "tokenName": "Minotaur Hunter",
+            "publicNotes": "<p>Minotaur to duży humanoid z bydlęcą głową i kopytami. Choć często mylone z agresywnymi brutalami, wiele minotaurów to wykwalifikowani rzemieślnicy. Samotne minotaury zwykle tworzą swoje legowiska w labiryncie lub starych ruinach, polując na każdego, kto odważy się wtargnąć do ich labiryntowego domu.</p>",
+            "items": {
+                "ZbGvfggdVHs60uHl": {
+                    "name": "Topór Dwuręczny"
+                },
+                "Horn": {
+                    "name": "Róg"
+                },
+                "Perfect Orienteering": {
+                    "name": "Perfekcyjna Orientacja",
+                    "description": "<p>A minotaur automatically critically succeeds on Survival checks to [[/act sense-direction]] or [[/act track]]</p>"
+                },
+                "Axe Swipe": {
+                    "name": "Zamach Toporem",
+                    "description": "<p>The minotaur makes two Strikes with their greataxe against two adjacent enemies, both of whom are within their reach. The second attack uses the same multiple attack penalty as the first, but attacks they make after this take a –10 multiple attack penalty.</p>"
+                },
+                "Powerful Charge": {
+                    "name": "Potężna Szarża",
+                    "description": "<p>Minotaur robi dwukrotny Bieg, a następnie zadaje Atak rogiem. Jeśli przemieścili się co najmniej 20 stóp od pozycji początkowej, obrażenia zadawane przez atak zostają zwiększone do 2k8+10.</p>"
+                }
+            }
+        },
+        "Ogre Warrior (BB)": {
+            "name": "Ogr Wojownik (ZN)",
+            "tokenName": "Ogre Warrior",
+            "publicNotes": "<p>Ogres embody cruel greed and brutish, amoral violence. Standing 10 feet tall and densely muscled, ogres are as strong as they are vicious. They typically enjoy remorseless violence in all of its forms. Although they prefer to vent their violent urges on smaller humanoids—the smaller, the better—ogres promise a horrifying fate for anyone unlucky enough to fall within their meaty grasp.</p>\n<p>Always eager for mayhem and murder, ogre warriors are quick to turn on their kin when there's a shortage of smaller folk to torment, so those who lead ogres do their best to keep them constantly distracted with new opportunities for raids and ruin. An ogre's deficits in both patience and intelligence make them easy to trick, giving cunning captives many ways to get the better of them.</p>",
+            "items": {
+                "qjYI8SCJrXWZopn6": {
+                    "name": "Topór Dwuręczny"
+                },
+                "kN3B1jnfTS7LsbUS": {
+                    "name": "Oszczep"
+                }
+            }
+        },
+        "Orc Commander (BB)": {
+            "name": "Ork Dowódca (ZN)",
+            "tokenName": "Orc Commander",
+            "publicNotes": "<p>When orcs raid, the strongest is chosen as the leader. Bonds of blood are especially strong among orcs and the mightiest orc holds are typically made up of siblings who have chosen a strong commander to protect their kinfolk.</p>",
+            "items": {
+                "fI8bsqTQlNTlSpdF": {
+                    "name": "Ciężki Młot"
+                },
+                "Fist": {
+                    "name": "Pięść"
+                },
+                "v9Xt73Wj9wclc3ef": {
+                    "name": "Oszczep"
+                },
+                "Ferocity": {
+                    "name": "Zaciekłość",
+                    "description": "<p>Gdy liczba Punktów Wytrzymałości orka spadnie do 0, może on użyć swojej reakcji, aby zachować przytomność z 1 Punktem Wytrzymałości, ale otrzyma stan @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{Ranny 1} (lub zwiększa wartość rannego o 1, jeśli już posiada ten stan). Ork nie może użyć tej zdolności przy stanie ranny 3.</p>"
+                },
+                "Battle Cry": {
+                    "name": "Okrzyk Bitewny",
+                    "description": "<p>Bellowing mightily, the commander gives themself and all orc allies within 60 feet who can hear them a +1 status bonus to attack rolls and damage rolls until the start of the orc commander's next turn.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.Yqq4AkZ9lrm4CcID]{Effect: Battle Cry}</p>"
+                }
+            }
+        },
+        "Orc Scrapper (BB)": {
+            "name": "Ork Złomiarz (ZN)",
+            "tokenName": "Orc Scrapper",
+            "publicNotes": "<p>Orcs are proud, strong humanoids that live by the rule that might makes right. They amass in warbands both large and small, conquering territory and robbing those unlucky enough to cross their path. Countless small settlements, outposts, and forts have fallen at the hands of orc raiders, whose sheer destructiveness leaves an indelible mark on the lands they conquer. The furious and undisciplined rank-and-file scrappers make up the bulk of an orc warband.</p>",
+            "items": {
+                "DmNGJHLmXcMGdmUS": {
+                    "name": "Topór Bojowy"
+                },
+                "Fist": {
+                    "name": "Pięść"
+                },
+                "TS7iVUZNmP0Szdfh": {
+                    "name": "Oszczep"
+                },
+                "Ferocity": {
+                    "name": "Zaciekłość",
+                    "description": "<p>Gdy liczba Punktów Wytrzymałości orka spadnie do 0, może on użyć swojej reakcji, aby zachować przytomność z 1 Punktem Wytrzymałości, ale otrzyma stan @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{Ranny 1} (lub zwiększa wartość rannego o 1, jeśli już posiada ten stan). Ork nie może użyć tej zdolności przy stanie ranny 3.</p>"
+                }
+            }
+        },
+        "Orc Veteran (BB)": {
+            "name": "Weteran Orków (ZN)",
+            "tokenName": "Orc Veteran",
+            "publicNotes": "<p>The typical orc trooper is a violent combatant familiar to many adventurers. Orc warriors fight for their holds, for riches, and—perhaps most of all—for glory. Proving their own strength improves their station within their orc hold, so battle is a crucial part of life for any orc who aspires to one day lead or go down in history.</p>",
+            "items": {
+                "mHS7Uj0GKGKhQiNo": {
+                    "name": "Topór Bojowy"
+                },
+                "54j0gybWlIAueFkZ": {
+                    "name": "Krótki Miecz"
+                },
+                "Fist": {
+                    "name": "Pięść"
+                },
+                "freYXZtmDhD5zIrA": {
+                    "name": "Oszczep"
+                },
+                "Ferocity": {
+                    "name": "Zaciekłość",
+                    "description": "<p>Gdy liczba Punktów Wytrzymałości orka spadnie do 0, może on użyć swojej reakcji, aby zachować przytomność z 1 Punktem Wytrzymałości, ale otrzyma stan @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{Ranny 1} (lub zwiększa wartość rannego o 1, jeśli już posiada ten stan). Ork nie może użyć tej zdolności przy stanie ranny 3.</p>"
+                }
+            }
+        },
+        "Owlbear (BB)": {
+            "name": "Sowoniedźwiedź (ZN)",
+            "tokenName": "Owlbear",
+            "publicNotes": "<p>Sowoniedźwiedź to drapieżnik terytorialny o ciele niedźwiedzia brunatnego, ale głowie - i wynikających z tego wyostrzonych zmysłach - sowy.</p>",
+            "items": {
+                "Talon": {
+                    "name": "Szpon"
+                },
+                "Beak": {
+                    "name": "Dziób"
+                },
+                "Bloodcurdling Screech": {
+                    "name": "Rozdzierający Wrzask",
+                    "description": "<p>Każda istota w obszarze @Template[emanation|distance:80]{80 stóp} kto słyszy wrzask sowoniedźwiedzia, musi wykonać rzut obronny na @Check[will|dc:20]. Stworzenie nie może zostać dotknięte innym wrzaskiem przez 1 minutę. W przypadku sukcesu krytycznego, nie ma to wpływu na stworzenie; w przypadku sukcesu, stworzenie otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszenia 1}; w przypadku porażki, stworzenie otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszenia 2}; przy krytycznej porażce, stworzenie otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszenia 3} i musi spędzić swoją następną turę uciekając przed sowoniedźwiedziem.</p>"
+                },
+                "Screeching Advance": {
+                    "name": "Skrzeczące Natarcie",
+                    "description": "<p>Sowoniedźwiedź wydaje z siebie Rozdzierający Wrzask i wykonuje podwójny Bieg. Wszystkie istoty w promieniu @Template[emanation|distance:80]{80 stóp} od sowoniedźwiedzia w dowolnym momencie tego ruchu podlegają efektom Rozdzierającego Wrzasku.</p>"
+                },
+                "Grab": {
+                    "name": "Złapanie",
+                    "description": "<p>Gdy sowoniedźwiedziowi powiedzie się Atak szponem, może użyć tej akcji natychmiast po tym, aby automatycznie przyznać celowi stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Chwycony} do końca swojej następnej tury.</p>"
+                }
+            }
+        },
+        "Pugwampi (BB)": {
+            "name": "Pugwampi (ZN)",
+            "tokenName": "Pugwampi",
+            "publicNotes": "<p>Gremliny to okrutni oszuści i sabotażyści, którzy lubią powodować pomysłowe zniszczenia. Pugwampisy o psich twarzach są tchórzliwe i czerpią wielką radość z wypadków i pomyłek spowodowanych złym losem, który magicznie wywołują.</p>",
+            "sensesDetails": "(-2 do słyszenia)",
+            "items": {
+                "kFgfAbXaJbI8otfZ": {
+                    "name": "Krótki Miecz"
+                },
+                "a4I77q6CzdLCZCG6": {
+                    "name": "Krótki Łuk"
+                },
+                "-2 Penalty on Perception to Hear things": {
+                    "name": "-2 kary do Percepcji za słyszenie rzeczy"
+                },
+                "Animal Talker": {
+                    "name": "Mówca Zwierząt",
+                    "description": "<p>Pugwampisy potrafią rozmawiać ze zwierzętami i je rozumieć.</p>"
+                },
+                "Unluck Aura": {
+                    "name": "Aura Nieszczęścia",
+                    "description": "<p>Stworzenia inne niż zwierzęta, gremliny i gnolle w obrębie @Template[emanation|distance:20]{20 stóp} stają się wyjątkowo pechowi. Muszą wykonać rzut obronny na @Check[will|dc:16], rzucając dwa razy test Woli i używając gorszego wyniku.</p>\n<p>Jeśli test się powiedzie, istota nie może być dotknięta aurą pecha pugwampi przez 24 godziny. W przypadku porażki, istota musi rzucić dwa razy i użyć gorszego wyniku we wszystkich testach, dopóki znajduje się w promieniu 20 stóp od pugwampi.</p>\n<p>Kilka pugwampisów nie zwiększa efektu.</p>"
+                }
+            }
+        },
+        "Reefclaw (BB)": {
+            "name": "Rafoskorpiak (ZN)",
+            "tokenName": "Reefclaw",
+            "publicNotes": "<p>Rafoskorpiaki to wodne potwory przypominające ogromne krewetki lub homary. Chociaż nie potrafią mówić, są wystarczająco inteligentne, by rozumieć lokalny język humanoidów w pobliżu ich terenów łowieckich.</p>",
+            "skills": {
+                "athletics": {
+                    "special": {
+                        "0": {
+                            "label": "do pływania"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "Death Frenzy": {
+                    "name": "Szał Śmierci",
+                    "description": "<p>Gdy liczba Punktów Wytrzymałości Rafoskorpiaka spadnie do 0, może on wydać tę reakcję, aby wykonać Atak Pazurami przed śmiercią.</p>"
+                },
+                "Constrict": {
+                    "name": "Zaciskanie",
+                    "description": "<p>Jeśli rafoskorpiaka ma stworzenie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycone} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, może poświęcić jedną akcję na zmiażdżenie ich w swoich szczypcach. Stworzenie otrzymuje @Damage[1d6[bludgeoning]] obrażeń w zależności od jego rzutu obronnego @Check[fortitude|dc:17|basic].</p>"
+                },
+                "Reefclaw Venom": {
+                    "name": "Jad Rafoskorpiaka",
+                    "description": "<p>Cel, który otrzyma obrażenia cięte od ciosu pazurem rafoskorpiaka, musi odnieść sukces w rzucie obronnym @Check[fortitude|dc:17|traits:damaging-effect] lub otrzyma @Damage[1d6[poison]] obrażeń.</p>"
+                },
+                "Grab": {
+                    "name": "Złapanie",
+                    "description": "<p>Kiedy rafoskorpiakowi uda się Atak szponem, może użyć tej akcji natychmiast po tym, aby spróbować @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwycić} cel. Ten chwyt nie ma zastosowania ani nie wlicza się do kary za wielokrotny atak.</p>"
+                }
+            }
+        },
+        "Scythe Blades (BB)": {
+            "name": "Ostrza Kosy (ZN)",
+            "tokenName": "Scythe Blades",
+            "disable": "<p>@Check[thievery|dc:21|traits:hazard|name:Disable Blade] aby wyłączyć każde ostrze.</p>",
+            "descriptionHazard": "<p>Dwa ostrza, każde ukryte w szczelinie pod sufitem o długości 15 stóp, są połączone z linką wyzwalającą.</p>",
+            "items": {
+                "Falling Scythes": {
+                    "name": "Spadające Ostrza Kosy",
+                    "description": "<p>Gdy linka pułapki zostanie pociągnięta lub przecięta, oba ostrza opadają, atakując wszystkie stworzenia znajdujące się pod rowkami w suficie. Pułapka wykonuje atak wręcz każdym z ostrzy, otrzymując premię +17 do każdego rzutu na trafienie. Ataki te nie podlegają karze za ataki wielokrotne. W przypadku trafienia ostrze zadaje 2k12+4 obrażeń ciętych. W przypadku trafienia krytycznego obrażenia są podwajane i zwiększane o dodatkowe 6 obrażeń.</p>"
+                },
+                "Scythe": {
+                    "name": "Kosa",
+                    "description": "<p>Brak kary za atak wielokrotny</p>"
+                }
+            }
+        },
+        "Sea Hag (BB)": {
+            "name": "Sea Hag (BB)",
+            "tokenName": "Sea Hag",
+            "publicNotes": "<p>Hags are malevolent predators who use magic and manipulation to lure children and young adults into their clutches. They seek out targets who are unhappy, innocent, or otherwise vulnerable, preying on their weaknesses before snatching them up. A sea hag has the upper half of a humanoid and the lower half of an octopus, with translucent skin and glowing lights visible beneath their flesh.</p>",
+            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "items": {
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "+1 Status to All Saves vs. Magic": {
+                    "name": "+1 premii statusowej do wszystkich rzutów obronnych przeciwko magii"
+                },
+                "Dread Gaze": {
+                    "name": "Spojrzenie Strachu",
+                    "description": "<p>The hag gazes upon a creature, afflicting it with a gnawing sense of impending doom, with a result depending on its @Check[will|dc:20|options:inflicts:frightened,inflicts:slowed] save. The target doesn't need to be able to see the sea hag.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}.</p>\n<p><strong>Failure</strong> The creature is frightened 1 and is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 round.</p>\n<p><strong>Critical Failure</strong> As failure, but the creature is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2} and slowed 1 for 1 minute.</p>"
+                }
+            }
+        },
+        "Severed Head (BB)": {
+            "name": "Severed Head (BB)",
+            "tokenName": "Severed Head",
+            "publicNotes": "<p>Severed heads are the reanimated heads of decapitation victims. These mindless undead fly through the air or roll around to attack their prey. In addition to attacking the living like other undead, severed heads can sometimes be drawn to things important to them in life. Scholars argue that this is likely due to particularly powerful thoughts that can break through momentarily in what's left of a severed head's mind. Unfortunately, their mindless state prevents them from recognizing their goal, and they remain violent even after encountering what they seek.</p>",
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Gnash": {
+                    "name": "Zgrzytanie",
+                    "description": "<p>When the severed head succeeds at its jaws Strike, it can use this action immediately after to make a second jaws Strike at the same target as it violently shakes itself, trying to rip away a mouthful of flesh. On a success, the target takes an additional 1d4 slashing damage and 1 persistent bleed damage.</p>"
+                }
+            }
+        },
+        "Sewer Ooze (BB)": {
+            "name": "Szlam Kanałowy (ZN)",
+            "tokenName": "Sewer Ooze",
+            "publicNotes": "<p>Te amorficzne masy ścieków i zanieczyszczeń przemieszczają się brudnymi kanałami pod miastami. Niektóre z nich osiągają ogromne rozmiary i mają nienasycony apetyt.</p>",
+            "skills": {
+                "stealth": {
+                    "special": {
+                        "0": {
+                            "label": "w kanałach"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Pseudopod": {
+                    "name": "Nibynóżka"
+                },
+                "Motion Sense 60 feet": {
+                    "name": "Wyczucie Ruchu 60 stóp",
+                    "description": "<p>Kanałowy szlam może wyczuwać ruch w pobliżu poprzez wibracje i ruch powietrza, co pozwala mu walczyć tak dobrze, jakby mógł widzieć. Kanałowy szlam nie widzi, więc efekty, które zależą od wzroku lub zdolności widzenia, nie działają na niego.</p>"
+                },
+                "Filth Wave": {
+                    "name": "Fala Szlamu",
+                    "description": "<p>Kanałowy szlam uwalnia falę brudu, pokrywając wszystkie istoty w promieniu @Template[emanation|distance:20]{20 stóp} od siebie. Każda istota w tym obszarze musi odnieść sukces w rzucie obronnym na @Check[reflex|dc:17|options:area-effect,damaging-effect] lub otrzyma @Damage[1d4[acid]|options:area-damage] obrażeń i karę –10 stóp do jego Szybkości przez 1 minutę (przy krytycznej porażce istota również przewraca się i otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}). Istota może wejść w Interakcję, aby kogoś zmyć. Zmniejsza to karę do szybkości do -5 stóp po 1 akcji lub do braku kary po 2 akcjach. Po użyciu Fali Szlamu, kanałowy szlam nie może użyć jej ponownie przez 1 minutę.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.Qomp2EujVCbzJb4X]{Efekt: Fala Szlamu}</p>"
+                }
+            }
+        },
+        "Shadow (BB)": {
+            "name": "Cień (ZN)",
+            "tokenName": "Runa Cienia",
+            "publicNotes": "<p>Nieumarłe cienie żywią się tymi, którzy oddalają się od światła.</p>",
+            "items": {
+                "Shadow Hand": {
+                    "name": "Cienista Dłoń"
+                },
+                "Incorporeal": {
+                    "name": "Bezcielesny",
+                    "description": "<p>Cień nie ma ciała i może przechodzić przez obiekty fizyczne, choć nie może zakończyć swojej tury w jednym z nich. Większość testów wykorzystujących Siłę i wymagających ciała, takich jak @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwytanie} i @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Pchnięcie}, nie działają przeciwko cieniowi, a cień nie może próbować takich testów.</p>"
+                },
+                "Light Vulnerability": {
+                    "name": "Podatność na Światło",
+                    "description": "<p>Ataki przeciwko cieniowi są traktowane jako magiczne, jeśli cień lub używana broń są w świetle.</p>"
+                },
+                "Slink in Shadows": {
+                    "name": "Przemykając w cieniu",
+                    "description": "<p>The shadow can [[/act hide]] or end its [[/act sneak]] in a creature's or object's shadow.</p>"
+                },
+                "Steal Shadow": {
+                    "name": "Kradzież Cienia",
+                    "description": "<p>If the shadow hits a living creature with a Strike on its previous action, it can use this action to pull at the target's shadow, imposing a –1 status penalty to Athletics and to attack rolls and damage rolls that use Strength (@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1}). The penalty increases each time a shadow uses this ability to a maximum of –4. The penalty decreases by 1 every hour.</p>"
+                }
+            }
+        },
+        "Shadow Bat": {
+            "name": "Shadow Bat",
+            "publicNotes": "<p>The shadowy magical energies related to some wicked deities, evil forces, or the shadowy plane of existence called the Netherworld sometimes manifest in the form of corrupted living creatures. The shadow bat has the physique of a giant bat made of shadows with the magical ability to create powerful gusts of wind.</p>",
+            "items": {
+                "Fangs": {
+                    "name": "Kły"
+                },
+                "Wing": {
+                    "name": "Skrzydło"
+                },
+                "Echolocation": {
+                    "name": "Echolokacja",
+                    "description": "<p>The bat can \"see\" using its hearing at the listed range, allowing it to function just as well in darkness.</p>"
+                },
+                "Screeching Gust": {
+                    "name": "Screeching Gust",
+                    "description": "<p>The shadow bat flaps its wings and lets out a mighty screech, creating a cone of tearing winds and piercing sound. All creatures in a @Template[type:cone|distance:15] take @Damage[3d6[sonic]|options:area-damage] damage, with a @Check[reflex|dc:16|basic|options:area-effect,forced-movement] saving throw. Creatures that fail are pushed backwards 10 feet by the wind.</p>\n<p>Using its wings in this way exhausts the shadow bat, causing it to fall harmlessly to the ground immediately after using this ability and preventing it from taking flight or using Screeching Gust again for [[/gmr 1d4 #Recharge Screeching Gust]]{1d4 rounds}.</p>"
+                }
+            }
+        },
+        "Shadow Gargoyle": {
+            "name": "Shadow Gargoyle",
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "Clawed Feet": {
+                    "name": "Szponiaste Stopy",
+                    "description": "<p>Jeśli gargulec leci, a jakaś istota porusza się na sąsiednie pole pod nim, gargulec może użyć swojej reakcji, aby wykonać Atak Pazurami przeciwko tej istocie.</p>"
+                }
+            }
+        },
+        "Shadow Priest": {
+            "name": "Shadow Priest",
+            "publicNotes": "<p>Sometimes, followers of unholy deities will transform into shadows upon their death, a gift from their wicked patrons.</p>",
+            "items": {
+                "Shadow Hand": {
+                    "name": "Cienista Dłoń"
+                },
+                "Shadow Blast": {
+                    "name": "Wybuch Cieni"
+                },
+                "Incorporeal": {
+                    "name": "Bezcielesny",
+                    "description": "<p>The shadow priest has no body and can pass through physical objects, though they can't end their turn inside one. Most checks that use Strength and require a body, such as @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwytanie} and @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Pchnięcie}, don't work against the shadow priest, and the shadow priest can't use them.</p>"
+                },
+                "Light Vulnerability": {
+                    "name": "Podatność na Światło",
+                    "description": "<p>Attacks against the shadow priest are treated as magical if the shadow priest or the weapon being used against them is in light.</p>"
+                },
+                "Shadow Veil": {
+                    "name": "Shadow Veil",
+                    "description": "<p>If the shadow priest is targeted by a melee attack, they can use their reaction to gain a +2 circumstance bonus to AC against the triggering attack.</p>"
+                }
+            }
+        },
+        "Shadow Twigjack": {
+            "name": "Shadow Twigjack",
+            "publicNotes": "<p>„Prawdziwe” drzewne skazy, za jakich się uważają, występują w dzikich lasach u boku feyów, którym hołdują.</p>\n<hr />\n<p>Niedostosowani mieszkańcy lasu, gałązkowe skazy mają postać okrutnego i żartobliwego połączenia fey i samego lasu, w którym żyją. Ciało gałązkowej skazy składa się z kolczastych jeżyn splecionych z pnączami. Kudłaty, omszały porost, podobny do włosów, wieńczy jego głowę. Jego pysk to tylko kanion rozszczepionych i połamanych patyków przecinających jego twarz. Z ciała stwora losowo wyrastają liście i gałązki nowych roślin. W wielu gęstych lasach Golarionu żyje co najmniej garstka gałązkowych skaz.</p>\n<p>Choć są krnąbrne i agresywne, gałązkowe skazy bardzo dbają o to, co uważają za swoje lasy. Stworzenia te nękają przybyszów, którzy zapuszczają się w głąb ich leśnych domen, odpychając nawet najbardziej zdeterminowanych odkrywców, leśników i podróżników, zwłaszcza gdy ci intruzi przecinają drogi przez las. Nie są jednak zbyt terytorialne, jeśli chodzi o inne leśne stworzenia. Kiedy leśne stworzenia, zwłaszcza fey, zbierają się przeciwko zewnętrznemu zagrożeniu, gałązkowe skazy w okolicy chętnie przybywają do walki, nawet jeśli nie zostały zaproszone.</p>",
+            "items": {
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "Splinter": {
+                    "name": "Drzazga"
+                },
+                "Bramble Jump": {
+                    "name": "Skok w Krzaki",
+                    "description": "<p>When the twigjack is in undergrowth, it can instantly teleport to a square of undergrowth within 60 feet. This movement doesn't trigger reactions.</p>"
+                },
+                "Splinter Spray": {
+                    "name": "Rozprysk Drzazg",
+                    "description": "<p>The twigjack sprays a barrage of splinters and brambles from its body that deals @Damage[3d6[piercing]|options:area-damage] damage in a @Template[type:cone|distance:15]. Each creature in the area must attempt a @Check[reflex|dc:18|basic|options:area-effect] save. The twigjack can't use Splinter Spray again for [[/gmr 1d4 #Recharge Splinter Spray]]{1d4 rounds}.</p>"
+                }
+            }
+        },
+        "Shadow Walls": {
+            "name": "Shadow Walls",
+            "hpDetails": "Wall HP 15",
+            "disable": "<p>@Check[arcana|dc:20], @Check[nature|dc:20], @Check[occultism|dc:20], or @Check[religion|dc:20] on each of the shadow walls (disabling three of the four walls ends the hazard), or activating the orrery with the <em>unlit star</em> as noted in \"The Orrery of Light.\"</p>",
+            "routine": "<p>Each turn, the walls use 1 action. Roll a [[/gmr 1d10 #Routine Result]]{d10} and look up the result on the following list to determine which action the walls uses that round.</p><p><strong>1–4 Single Target</strong> The walls lash out at a random hero in the room. Roll a [[/gmr 1d4 #Random Hero]]{d4} and count to the number you rolled, starting with the player on your left, to determine which hero gets attacked. The shadow lash is a ranged Strike with +10 to hit. On a hit, it deals @Damage[2d6[void]] damage (doubled on a critical hit as normal).</p><p><strong>5–7 Wall Barrage</strong> The shadow arms lunge out from their respective wall, assaulting any one near an active wall. This hits any creature within 10 feet of an active wall (within 10 feet of a shadow hand on the map), dealing @Damage[2d6[void]|options:area-damage] damage. Each hero must attempt a @Check[reflex|dc:15|basic|options:area-effect] save, taking no damage on a critical success, half damage on a success, full damage on a failure, and double damage on a critical failure.</p><p><strong>8–9 Split Assault</strong> The shadows lash out against one half of the room. Roll [[/gmr 1d20 #Even Western Half, Odd Eastern Half]]{any die}. If the result is even, they assault the western half; otherwise, they assault the eastern half. This deals @Damage[2d6[void]|options:area-damage] damage to each creature in that half of the room, and each hero must attempt a @Check[reflex|dc:15|basic|options:area-effect] save.</p><p><strong>10 Overwhelming Assault</strong> Like the split assault attack, but it targets everyone in the room.</p>",
+            "items": {
+                "Shadow Lash": {
+                    "name": "Shadow Lash",
+                    "description": "<p><em>Note: This Strike can only be used with the <strong>Single Target</strong> result of the Shadow Walls' routine.</em></p>"
+                }
+            }
+        },
+        "Shulzara": {
+            "name": "Shulzara",
+            "publicNotes": "<p>Hags are malevolent predators who use magic and manipulation to lure children and young adults into their clutches. They seek out targets who are unhappy, innocent, or otherwise vulnerable, preying on their weaknesses before snatching them up. A sea hag has the upper half of a humanoid and the lower half of an octopus, with translucent skin and glowing lights visible beneath their flesh.</p>",
+            "blurb": "variant sea hag",
+            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "items": {
+                "Arcane Spontaneous Spells": {
+                    "name": "Tajemne Zaklęcia Spontaniczne"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "+1 Status to All Saves vs. Magic": {
+                    "name": "+1 premii statusowej do wszystkich rzutów obronnych przeciwko magii"
+                },
+                "Slithering Steps": {
+                    "name": "Slithering Steps",
+                    "description": "<p>Shulzara is not affected by difficult terrain due to water.</p>"
+                }
+            }
+        },
+        "Skeletal Giant (BB)": {
+            "name": "Szkielet Gigant (ZN)",
+            "tokenName": "Skeletal Giant",
+            "publicNotes": "<p>Ożywione kości olbrzymów są doskonałymi nekromantycznymi niewolnikami, a szkieletowe giganty stworzone z byczych minotaurów nie są wyjątkiem. Bezmyślne szkielety stosują podobną taktykę, więc użycie większego, bardziej wytrzymałego szkieletu jest jedynym sposobem, w jaki nekromanta może uzyskać potężniejszego niewolnika.</p>",
+            "items": {
+                "Half Plate": {
+                    "name": "Zbroja Półpłytowa",
+                    "description": "<p>Zbroja półpłytowa składa się z większości płyt górnej części ciała używanych w pełnej płycie, z lżejszą lub rzadszą stalową płytą chroniącą ramiona i nogi. Zapewnia to część ochrony pełnej zbroi płytowej przy większej elastyczności i szybkości. Pancerz tego typu wyposażony jest w dodatkową warstwę przeszywalnicy i parę rękawic.</p>"
+                },
+                "4uWQE7ermpG8oEr3": {
+                    "name": "Topór Dwuręczny"
+                },
+                "Horns": {
+                    "name": "Rogi"
+                },
+                "Broad Swipe": {
+                    "name": "Szerokie Zamachnięcie",
+                    "description": "<p>Szkieletowy olbrzym wykonuje dwa Ataki wielkim toporem przeciwko dwóm sąsiadującym wrogom, z których obaj znajdują się w jego zasięgu. Drugi atak wykorzystuje tę samą karę do wielokrotnego ataku co pierwszy, ale ataki, które wykona po nim, otrzymują karę -10 do wielokrotnego ataku (lub karę -8 do wielokrotnego ataku za rogi).</p>"
+                },
+                "Terrifying Charge": {
+                    "name": "Przerażająca Szarża",
+                    "description": "<p>Gigant biegnie i wykonuje atak rogami z premią +4 do obrażeń okolicznościowych.</p>\n<p>Jeśli atak trafi, gigant próbuje [[/act demoralize]] cel.</p>"
+                }
+            }
+        },
+        "Skeleton Guard (BB)": {
+            "name": "Strażnik Szkielet (ZN)",
+            "tokenName": "Skeleton Guard",
+            "publicNotes": "<p>Szkielety, stworzone z kości połączonych nekromancją, często nawiedzają stare lochy i patrolują zapomniane cmentarze. Wielu mistrzów zła woli trzymać wiecznie czujnych nieumarłych jako sługusów, aby uniknąć kosztów związanych z karmieniem i zaspokajaniem psychologicznych potrzeb żywych strażników.</p>\n<p>Zwykli szkieletowi strażnicy pozostają najpopularniejszymi szkieletowymi pupilami. Szkielety te są bezmyślne, co oznacza, że nie są w stanie rozumować, ale mogą wykonywać swoje podstawowe obowiązki polegające na pilnowaniu i atakowaniu intruzów. Grupa kilku szkieletów broniących tego samego miejsca zazwyczaj składa się z wojowników walczących wręcz i łuczników, którzy strzelają strzałami z daleka.</p>",
+            "items": {
+                "jL9PDQ27Dz6UAMOH": {
+                    "name": "Bułat"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "7ODNVUAaNraSivsT": {
+                    "name": "Krótki Łuk"
+                }
+            }
+        },
+        "Slamming Door (BB)": {
+            "name": "Trzaskające Drzwi (ZN)",
+            "tokenName": "Slamming Door",
+            "disable": "<p>@Check[thievery|dc:15|traits:hazard|name:Disable Floor Panels] na panelach podłogowych, zanim płyta opadnie.</p>",
+            "descriptionHazard": "<p>Wrażliwe na nacisk panele w podłodze łączą się z kamienną płytą ukrytą w suficie korytarza.</p>",
+            "items": {
+                "Slam Shut": {
+                    "name": "Zatrzaśnięcie",
+                    "description": "<p>When pressure is placed on a floor tile, the door falls, closing off the hallway. The stone slab deals @Damage[3d8[bludgeoning]] damage to anyone beneath or adjacent to the slab when it drops and pushes them out of its space in a random direction. A creature that succeeds at a @Check[reflex|dc:17|options:damaging-effect] save takes no damage and rolls out of the way in a random direction. On a critical success, they roll out of the way and can choose which direction. Lifting the fallen slab requires a successful @Check[athletics|dc:25] check. Hitting the floor panels triggers the trap. The slab uses the same AC and saves as the trap, but it has Hardness 12, HP 48 (BT 24).</p>"
+                }
+            }
+        },
+        "Sod Hound (BB)": {
+            "name": "Darniowy Ogar (ZN)",
+            "tokenName": "Sod Hound",
+            "publicNotes": "<p>Żywiołaki ziemi, takie jak darniowe ogary, są doskonałymi ochroniarzami dla spelunkowców i idealnymi obrońcami ważnych podziemnych lokacji. Pochodzą z Planu Ziemi i często pojawiają się w jaskiniach głęboko pod ziemią.</p>\n<p>Darniowe Ogary przybierają postać omszałych psów zbudowanych ze zbitej ziemi i kamyków. Mogą łączyć się w grupy z innymi psami, podróżując jako stado.</p>",
+            "sensesDetails": "kryształowy zmysł 60 stóp",
+            "skills": {
+                "survival": {
+                    "special": {
+                        "0": {
+                            "label": "do tropienia"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Crystal Sense 60 feet": {
+                    "name": "Kryształowy Zmysł 60 stóp",
+                    "description": "<p>Darniowe ogary potrafią wyczuwać kryształy lub kamienie szlachetne w promieniu 60 stóp.</p>"
+                },
+                "Earth Glide": {
+                    "name": "Ziemny Ślizg",
+                    "description": "<p>Darniowy ogar przekopuje się przez każdą materię ziemną, w tym skały. Przemieszcza się na odległość do 20 stóp, nie pozostawiając po sobie żadnych tuneli ani innych śladów.</p>"
+                },
+                "Knockdown": {
+                    "name": "Powalenie",
+                    "description": "<p>Gdy ogarowi uda się Atak szczękami, może użyć tej akcji natychmiast po tym, aby spróbować @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Przewrócić} cel. Przewracanie to nie ma zastosowania ani nie wlicza się do kary za wielokrotny atak ogara.</p>"
+                }
+            }
+        },
+        "Spear Launcher (BB)": {
+            "name": "Wyrzutnia Włóczni (ZN)",
+            "tokenName": "Spear Launcher",
+            "disable": "<p>@Check[thievery|dc:18|traits:hazard|name:Disable Mechanism] na płytce podłogowej lub gnieździe ściennym.</p>",
+            "descriptionHazard": "<p>Gniazdo ścienne ładowane przy użyciu włóczni łączy się z płytką podłogową w jednym kwadracie o boku 5 stóp.</p>",
+            "items": {
+                "dKlUXGzoOpojAKGv": {
+                    "name": "Włócznia",
+                    "description": "<p>Po wywarciu nacisku na płytkę podłogową pułapka wystrzeliwuje włócznię, wykonując atak przeciwko stworzeniu lub obiektowi na płytce podłogowej. Pułapka wykonuje dystansowy atak włócznią.</p>"
+                },
+                "p27dLxTbXpewe8ZR": {
+                    "name": "Włócznia"
+                }
+            }
+        },
+        "String Slime (BB)": {
+            "name": "String Slime (BB)",
+            "tokenName": "String Slime",
+            "skills": {
+                "athletics": {
+                    "special": {
+                        "0": {
+                            "label": "do pchania"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Pseudopod": {
+                    "name": "Nibynóżka"
+                },
+                "Motion Sense": {
+                    "name": "Wyczucie Ruchu",
+                    "description": "<p>Łańcuchowy śluz wyczuwa ruch w pobliżu poprzez wibracje i ruch powietrza.</p>"
+                },
+                "Split": {
+                    "name": "Podział",
+                    "description": "<p>Whenever a string slime would take slashing damage (if it weren't immune) and has at least 10 Hit Points, it splits into two identical slimes with half the original's Hit Points. One string slime is in the same space as the original, and the other appears in an adjacent unoccupied space. If no adjacent space is unoccupied, move smaller creatures and objects out of the way to make a space or the split is canceled at the GM's discretion.</p>"
+                },
+                "Tag Team": {
+                    "name": "Zespół Tagów",
+                    "description": "<p>The slime arcs acidic protoplasm to another string slime within 30 feet along a straight line. Each creature in that line takes @Damage[3d6[acid]] damage with a @Check[reflex|dc:16|basic|options:area-effect,inflicts:prone] save. A creature that fails its save is also knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
+                }
+            }
+        },
+        "Twigjack (BB)": {
+            "name": "Twigjack (BB)",
+            "tokenName": "Twigjack",
+            "publicNotes": "<p>„Prawdziwe” drzewne skazy, za jakich się uważają, występują w dzikich lasach u boku feyów, którym hołdują.</p>\n<hr />\n<p>Niedostosowani mieszkańcy lasu, gałązkowe skazy mają postać okrutnego i żartobliwego połączenia fey i samego lasu, w którym żyją. Ciało gałązkowej skazy składa się z kolczastych jeżyn splecionych z pnączami. Kudłaty, omszały porost, podobny do włosów, wieńczy jego głowę. Jego pysk to tylko kanion rozszczepionych i połamanych patyków przecinających jego twarz. Z ciała stwora losowo wyrastają liście i gałązki nowych roślin. W wielu gęstych lasach Golarionu żyje co najmniej garstka gałązkowych skaz.</p>\n<p>Choć są krnąbrne i agresywne, gałązkowe skazy bardzo dbają o to, co uważają za swoje lasy. Stworzenia te nękają przybyszów, którzy zapuszczają się w głąb ich leśnych domen, odpychając nawet najbardziej zdeterminowanych odkrywców, leśników i podróżników, zwłaszcza gdy ci intruzi przecinają drogi przez las. Nie są jednak zbyt terytorialne, jeśli chodzi o inne leśne stworzenia. Kiedy leśne stworzenia, zwłaszcza fey, zbierają się przeciwko zewnętrznemu zagrożeniu, gałązkowe skazy w okolicy chętnie przybywają do walki, nawet jeśli nie zostały zaproszone.</p>",
+            "items": {
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "Splinter": {
+                    "name": "Drzazga"
+                },
+                "Bramble Jump": {
+                    "name": "Skok w Krzaki",
+                    "description": "<p>When the twigjack is in undergrowth, it can instantly teleport to a square of undergrowth within 60 feet. This movement doesn't trigger reactions.</p>"
+                },
+                "Splinter Spray": {
+                    "name": "Rozprysk Drzazg",
+                    "description": "<p>The twigjack sprays a barrage of splinters and brambles from its body that deals @Damage[4d6[piercing]|options:area-damage] damage in a @Template[type:cone|distance:15]. Each creature in the area must attempt a @Check[reflex|dc:20|basic|options:area-effect] save. The twigjack can't use Splinter Spray again for [[/gmr 1d4 #Recharge Splinter Spray]]{1d4 rounds}.</p>"
+                }
+            }
+        },
+        "Umbral Gnome Rockwarden (BB)": {
+            "name": "Umbral Gnome Rockwarden (BB)",
+            "tokenName": "Umbral Gnome Rockwarden",
+            "publicNotes": "<p>A notable subgroup of gnomes called umbral gnomes typically have gray or brown skin with a stony texture, and thin, pale hair or bald pates. Umbral gnomes are most numerous in the Darklands, where they go by the name drathnelar. While they are not as sinister or ruthless as other Darklands denizens, those who seek their aid should remember that they don't welcome strangers with open arms.</p>\n<p>Umbral gnome rockwardens follow druidic teachings and commune with the natural elemental influences and denizens of the Darklands.</p>",
+            "items": {
+                "Spells": {
+                    "name": "Zaklęcia"
+                },
+                "HQrZGDENHs9wuZxK": {
+                    "name": "Proca"
+                },
+                "sGL3Lvg3UhqE3St0": {
+                    "name": "Kosa"
+                }
+            }
+        },
+        "Umbral Gnome Scout (BB)": {
+            "name": "Umbral Gnome Scout (BB)",
+            "tokenName": "Umbral Gnome Scout",
+            "publicNotes": "<p>Umbral gnome scouts patrol the tunnels that lead into their settlements. They make use of the darkness of these tunnels to hide from any would-be trespassers. While umbral gnome scouts prefer to use their stealth for reconnaissance, they aren't afraid to strike from the shadows to deal with threats. They are adept at moving between areas of darkness for hit-and-run tactics.</p>",
+            "skills": {
+                "stealth": {
+                    "special": {
+                        "0": {
+                            "label": "pod ziemią"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Spells": {
+                    "name": "Zaklęcia"
+                },
+                "2vwlAmF93myITMjw": {
+                    "name": "Proca"
+                },
+                "HvOrC6UZtPuVOsto": {
+                    "name": "Sierp"
+                },
+                "Hidden Movement": {
+                    "name": "Ukryty Ruch",
+                    "description": "<p>If the umbral gnome scout starts their turn @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty} or @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} to a creature, that creature is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} against the umbral gnome scout's attacks until the end of the turn.</p>"
+                }
+            }
+        },
+        "Umbral Gnome Warrior (BB)": {
+            "name": "Umbral Gnome Warrior (BB)",
+            "tokenName": "Umbral Gnome Warrior",
+            "publicNotes": "<p>Umbral gnome warriors are quick to charge into battle, but focus on defending their kin and their homes over more aggressive tactics when a choice is available. These warriors tend to work in groups and use their shields to intercept attacks.</p>",
+            "acDetails": "(20 z podniesioną tarczą)",
+            "items": {
+                "Primal Innate Spells": {
+                    "name": "Pierwotne Zaklęcia Wrodzone"
+                },
+                "0IyzaM7Q6UJqM2St": {
+                    "name": "Włócznia"
+                },
+                "xYOVclWnoxsqGBCY": {
+                    "name": "Ciężka Kusza"
+                },
+                "Raise a Shield": {
+                    "name": "Podniesienie tarczy",
+                    "description": "<p>The umbral gnome warrior lifts up their shield to get a +2 circumstance bonus to AC until the start of their next turn.</p>",
+                    "selfEffect": "Efekt: Podniesienie Tarczy"
+                },
+                "Shield Block": {
+                    "name": "Blok Tarczą",
+                    "description": "<p>If the umbral gnome warrior has their shield raised, they can spend your reaction to block a physical attack. Reduce the amount of damage by 5, but then the umbral gnome warrior and their shield both take any damage leftover. This might break or destroy the shield. The shield has a maximum of 20 Hit Points.</p>"
+                }
+            }
+        },
+        "Viper (BB)": {
+            "name": "Żmija (ZN)",
+            "tokenName": "Viper",
+            "publicNotes": "<p>Każdy członek tej rodziny jadowitych węży ma długie, składane kły, które wstrzykują ofiarom silny jad. Różne żmije wstrzykują różne rodzaje jadu, które mogą powodować paraliż, skrajny ból i obrzęk, krzepnięcie krwi, a nawet nagłe zatrzymanie akcji serca ofiary.</p>\n<p>Choć jest znacznie mniejszym zagrożeniem fizycznym niż żmija olbrzymia, żmija zwyczajna stanowi znacznie większe niebezpieczeństwo, niż wskazywałyby na to jej rozmiary. Żmija poluje głównie na małe ssaki lub jaszczurki, ale zaatakuje humanoida, którego postrzega jako zagrożenie.</p>",
+            "skills": {
+                "athletics": {
+                    "special": {
+                        "0": {
+                            "label": "do wspinania"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Fangs": {
+                    "name": "Kły"
+                },
+                "Slink": {
+                    "name": "Umknięcie",
+                    "description": "<p>Jeśli istota zakończy swój ruch w sąsiedztwie żmii lub na jej obszarze, żmija może użyć swojej reakcji na Bieg, @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Wspinaczkę}, lub @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Pływanie} do 10 stóp. Musi zakończyć swój ruch w miejscu, które nie znajduje się w promieniu 5 stóp od wroga. Ruch ten nie wywołuje reakcji.</p>"
+                },
+                "Viper Venom": {
+                    "name": "Jad Żmii",
+                    "description": "<p>Cel zraniony przez kły żmii musi odnieść sukces w rzucie obronnym na @Check[fortitude|dc:16] lub otrzyma @Damage[1d10[poison]] obrażeń.</p>"
+                }
+            }
+        },
+        "Warg (BB)": {
+            "name": "Warg (ZN)",
+            "tokenName": "Warg",
+            "publicNotes": "<p>Wargi są często mylone z wilkami, ale cechuje je inteligencja i zdolność mówienia. Wargi często tworzą grupy łowieckie z orkami i hobgoblinami. Większość wargów zgadza się na taki układ, ale jeśli zabraknie pożywienia, wargi są bardziej niż chętne do włączenia mięsa goblinów do swojej diety.</p>",
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Avenging Bite": {
+                    "name": "Mściwe Ugryzienie",
+                    "description": "<p>Gdy istota znajdująca się w zasięgu ugryzienia warga atakuje jednego z jego sojuszników, warg może wydać swoją reakcję na wykonanie Ataku szczękami przeciwko tej istocie.</p>"
+                },
+                "Pack Attack": {
+                    "name": "Grupowy Atak",
+                    "description": "<p>Atak szczęk warga zadaje 1k4 dodatkowych obrażeń istotom znajdującym się w zasięgu dwóch sojuszników warga.</p>"
+                },
+                "Shred": {
+                    "name": "Szarpanie",
+                    "description": "<p>If the warg has a creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}, they can spend one action to shred it with their teeth. The creature takes @Damage[1d6[slashing]] damage and can attempt a @Check[fortitude|dc:18|basic] save.</p>"
+                },
+                "Grab": {
+                    "name": "Złapanie",
+                    "description": "<p>When the warg succeeds at its jaws Strike, it can use this action immediately after to attempt to [[/act grapple]] the target. This Grapple doesn't apply or count toward the warg's multiple attack penalty.</p>"
+                }
+            }
+        },
+        "Water Scamp (BB)": {
+            "name": "Water Scamp (BB)",
+            "tokenName": "Water Scamp",
+            "publicNotes": "<p>Elemental scamps are bat-like critters marked by elemental powers. Water scamps are marked apart from other scamps by sleek fur that traps a layer of water next to their skin. Although they can fly like their kin and conjure enough water to never dry out, water scamps leave the water only when they must.</p>",
+            "hpDetails": "szybkie leczenie 2 (pod wodą)",
+            "items": {
+                "Spells": {
+                    "name": "Zaklęcia"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "Fast Healing 2 (While Underwater)": {
+                    "name": "Szybkie Leczenie 2 (Pod wodą)"
+                },
+                "Acid Breath": {
+                    "name": "Kwasowe Zionięcie",
+                    "description": "<p>The water scamp breathes acid that deals @Damage[2d6[acid]|options:area-damage] damage in a @Template[type:cone|distance:15]. Each creature in the area must attempt a @Check[reflex|dc:17|basic|options:area-effect] save. The water scamp can't use Acid Breath again for [[/gmr 1d4 #Recharge Acid Breath]]{1d4 rounds}.</p>"
+                },
+                "Drench": {
+                    "name": "Zalanie",
+                    "description": "<p>The water scamp shakes out a seemingly endless supply of water from its fur to put out all non-magical fires within 5 feet.</p>"
+                }
+            }
+        },
+        "Web Lurker (BB)": {
+            "name": "Pajęczy Skradacz (ZN)",
+            "tokenName": "Web Lurker",
+            "publicNotes": "<p>Pajęczy skadacze, znane również jako ettercapy, to paskudne potwory, które nie tylko zamieszkują legowiska pająków i rojów, ale także aktywnie hodują i pasterzują takie robactwo. Pajęczy skadacze polują w lasach, na bagnach lub zarośniętych wzgórzach. Budują konstrukcje ze swoich pajęczyn wysoko na drzewach lub w skalistych, wysokich kanionach i otaczają swoje terytorium pułapkami zbudowanymi z tych samych pajęczyn i naturalnego materiału.</p>",
+            "languagesDetails": "pajęcza mowa",
+            "items": {
+                "Fangs": {
+                    "name": "Kły"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "Web": {
+                    "name": "Pajęczyna"
+                },
+                "Spider Speak": {
+                    "name": "Pajęcza Mowa",
+                    "description": "<p>Pajęczy skradacz potrafi rozmawiać z pająkami i je rozumieć.</p>"
+                },
+                "Web Lurker Venom": {
+                    "name": "Jad Pajęczego Skradacza",
+                    "description": "<p>Cel zraniony przez kły pajęczego skradacza musi odnieść sukces w rzucie obronnym na @Check[fortitude|dc:19] lub otrzyma @Damage[1d12[poison]] obrażeń i zyska stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} na 1 rundę.</p>"
+                },
+                "Web Trap": {
+                    "name": "Pułapka z pajęczyny",
+                    "description": "<p>Istota trafiona Atakiem pajęczyny pajęczego skradacza przykleja się do najbliższej powierzchni. Nie może się poruszać, dopóki nie [[/act escape dc=20]]{Uwolni się}.</p>"
+                }
+            }
+        },
+        "Wight (BB)": {
+            "name": "Zjawa (ZN)",
+            "tokenName": "Wight",
+            "publicNotes": "<p>Zjawy to nieumarłe humanoidy, które czają się na cmentarzach, w katakumbach i innych miejscach przebywania zmarłych.</p>",
+            "items": {
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "BINqxIzSWT2GuH4w": {
+                    "name": "Sztylet"
+                },
+                "Final Spite": {
+                    "name": "Ostateczna Złośliwość",
+                    "description": "<p>When the wight is reduced to 0 Hit Points, they can use their reaction to make a Strike before being destroyed. They don't gain any Hit Points from corrupting spite on this Strike.</p>"
+                },
+                "Corrupting Spite": {
+                    "name": "Niszcząca Złośliwość",
+                    "description": "<p>When the wight deals damage to a living creature with their claw or dagger Strike, the wight regains @Damage[2[healing]] Hit Points and the target must succeed at a @Check[fortitude|dc:17|options:damaging-effect] save or take @Damage[2] damage that can't be healed. The wight can use corrupting spite multiple times, but a single creature can't take more than 8 unhealable damage. Each full night of rest heals 2 of the unhealable damage, and a full day of bed rest increases the recovery of the unhealable damage to 4.</p>"
+                }
+            }
+        },
+        "Wolf (BB)": {
+            "name": "Wilk (ZN)",
+            "tokenName": "Wolf",
+            "publicNotes": "<p>Wolves roam forests, hills, and other wild lands where they live and hunt in packs. Contrary to popular belief, these packs aren't led by the strongest in the group, but typically consist of a mated pair, their pups, and juvenile offspring from previous mating seasons. Offspring generally leave their parents' pack upon reaching maturity, at which point they seek out mates of their own to form their own packs elsewhere. Wolves don't typically view humanoids as prey animals, but extraordinary circumstances can lead wolves to attack people, especially in winter months and other situations where traditional prey (such as deer and elk) are scarce.</p>",
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Pack Attack": {
+                    "name": "Grupowy Atak",
+                    "description": "<p>Atak szczęk wilka zadaje 1k4 dodatkowych obrażeń istotom znajdującym się w zasięgu dwóch sojuszników wilka.</p>"
+                },
+                "Knockdown": {
+                    "name": "Powalenie",
+                    "description": "<p>When the wolf succeeds at its jaws Strike, it can use this action immediately after to attempt to [[/act trip]] the target. This Trip doesn't apply or count toward the wolf's multiple attack penalty.</p>"
+                }
+            }
+        },
+        "Xulgath Leader (BB)": {
+            "name": "Xulgath Przywódca (ZN)",
+            "tokenName": "Xulgath Leader",
+            "publicNotes": "<p>Przywódcy Xulgath wykazują większą siłę i skłonność do przemocy niż inni członkowie społeczności Xulgath.</p>",
+            "items": {
+                "JWlYLXxlI4IRYbeF": {
+                    "name": "Topór Dwuręczny"
+                },
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "VcMwjaxqor5ucwyE": {
+                    "name": "Oszczep"
+                },
+                "Stench": {
+                    "name": "Smród",
+                    "description": "<p>A creature that comes @Template[emanation|distance:30]{within 30} feet of the xulgath and can smell the xulgath must attempt a @Check[fortitude|dc:19|options:inflicts:sickened] save. On a failure, the creature takes a –1 status penalty to all checks and DCs until it uses an action to retch (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}). A creature that succeeds at its save isn't affected by any xulgaths' stenches for 1 minute.</p>"
+                },
+                "Swipe": {
+                    "name": "Zamaszysty Atak",
+                    "description": "<p>The xulgath leader makes two Strikes with their greataxe against two adjacent foes, both of whom are within their reach, with a +1 circumstance bonus. The second attack uses the same multiple attack penalty as the first, but attacks the xulgath boss makes after this take a –10 multiple attack penalty (or a –8 multiple attack penalty for its claw).</p>"
+                }
+            }
+        },
+        "Xulgath Warrior (BB)": {
+            "name": "Xulgath Wojownik (ZN)",
+            "tokenName": "Xulgath Warrior",
+            "publicNotes": "<p>Reptiliańskie humanoidy żyjące pod ziemią, xulgathowie (znani jako troglodyci wielu mieszkańcom powierzchni) atakują intruzów na swoim terytorium na pierwszy rzut oka. Żyją w rodzinnych społecznościach, walcząc o przetrwanie z rywalizującymi grupami i innymi agresywnymi mieszkańcami podziemi. Od czasu do czasu napadają na osady na powierzchni, zwykle na rozkaz okrutnych, żądnych krwi przywódców. Typowy xulgath ma matowoszare, ciemnoszare lub popielate łuski z długim ogonem i kościstymi wypukłościami wzdłuż kręgosłupa.</p>",
+            "items": {
+                "puh52kwYDM4gZi1Z": {
+                    "name": "Maczuga"
+                },
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "MfBsuZaAMldux4Xb": {
+                    "name": "Oszczep"
+                },
+                "Stench": {
+                    "name": "Smród",
+                    "description": "<p>A creature that comes within 30 feet of the xulgath and can smell the xulgath must attempt a @Check[fortitude|dc:16|options:inflicts:sickened] save. On a failure, the creature takes a –1 status penalty to all checks and DCs until it uses an action to retch (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}). A creature that succeeds at its save isn't affected by any xulgaths' stenches for 1 minute.</p>"
+                }
+            }
+        },
+        "Zephyr Hawk (BB)": {
+            "name": "Jastrząb Zefiru (ZN)",
+            "tokenName": "Zephyr Hawk",
+            "publicNotes": "<p>Żywiołaki powietrza, takie jak jastrząb zefiru, występują w różnych rozmiarach i kształtach. Pochodzące z Planu Powietrza jastrzęby zefiru są często przywoływane jako powietrzni posłańcy. Żywiołaki powietrza mogą również pojawiać się spontanicznie podczas potężnych burz i tornad, gdzie tworzą się wiry żywiołów.</p>\n<p>Jastrzęby Zephyr wydają się być stworzone z chmur, z wyraźnymi kształtami, które nadają im wygląd skrzydeł i dziobów ptaków. Kiedy ktoś widzi chmury przypominające zwierzęta, często nieświadomie obserwuje żywiołaki powietrza. Jastrzęby zefirowe czasami dryfują wśród prądów wiatru w wielkich stadach zwanych rzeszami.</p>",
+            "items": {
+                "Wing": {
+                    "name": "Skrzydło"
+                },
+                "Circling Attack": {
+                    "name": "Atak Okrążający",
+                    "description": "<p>Jastrząb zefiru leci do połowy swojej szybkości, wykonuje dwa ataki skrzydłami, a następnie ponownie leci do połowy swojej szybkości, aby powrócić do pierwotnej lokalizacji. Druga połowa tego ruchu nie wywołuje reakcji takich jak Reaktywne Uderzenie. Drugi atak wykorzystuje tę samą karę za wielokrotny atak, co pierwszy, ale ataki, które wykonuje po nim, otrzymują karę -8 za wielokrotny atak.</p>"
+                }
+            }
+        },
+        "Zombie Shambler (BB)": {
+            "name": "Zombie Szwędacz (ZN)",
+            "tokenName": "Zombie Shambler",
+            "publicNotes": "<p>Jedynym pragnieniem zombie jest pożeranie żywych. Nieprzemyślane i zawsze szokujące zwiastuny śmierci, zombie zatrzymują się tylko wtedy, gdy zostaną zniszczone. Wśród żywych trupów, zombie są najczęściej wykorzystywane jako mięso armatnie, osłabiając obronę, zanim potężniejsi nieumarli zadadzą zabójczy cios. Zombie nie potrafią myśleć samodzielnie, ale mogą być dowodzone przez innych sprzymierzonych nieumarłych i potężnych nekromantów.</p>",
+            "items": {
+                "Fist": {
+                    "name": "Pięść"
+                },
+                "Jaws": {
+                    "name": "Szczęki",
+                    "description": "<p>If the zombie has a creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, it can attempt this special Strike against the grabbed or restrained creature.</p>"
+                },
+                "Slow": {
+                    "name": "Spowolnienie",
+                    "description": "<p>Zombie ma tylko 2 akcje w swojej turze i nie może używać reakcji.</p>"
+                },
+                "Grab": {
+                    "name": "Złapanie",
+                    "description": "<p>When the zombie succeeds at its fist Strike, it can use this action immediately after to attempt to [[/act grapple]] the target. This Grapple doesn't apply or count toward the zombie's multiple attack penalty.</p>"
+                }
+            }
+        }
+    }
+}

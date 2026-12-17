@@ -1,0 +1,1703 @@
+{
+    "label": "Pojazdy",
+    "mapping": {
+        "name": "name",
+        "tokenName": "prototypeToken.name",
+        "crew": "system.details.crew",
+        "passengers": "system.details.passengers",
+        "pilotingCheck": "system.details.pilotingCheck",
+        "speed": "system.details.speed",
+        "description": "system.details.description",
+        "items": {
+            "path": "items",
+            "converter": "document",
+            "documentType": "Item",
+            "cardinality": "many",
+            "mapping": {
+                "name": "name",
+                "description": "system.description.value",
+                "selfEffect": "system.selfEffect.name"
+            }
+        }
+    },
+    "folders": {
+        "Lost Omens: Cheliax, Infernal Inheritance": "Lost Omens: Cheliax, Infernal Inheritance",
+        "Lost Omens: Hellfire Dispatches": "Lost Omens: Hellfire Dispatches",
+        "Pathfinder Battlecry!": "Pathfinder Battlecry!"
+    },
+    "entries": {
+        "Adaptable Paddleboat": {
+            "name": "Adaptowalna Łódź z wiosłami",
+            "crew": "1 woźnica",
+            "passengers": "1",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 16), Wiedza o Żeglarstwie (ST 16) lub Rzemiosło (ST 18)",
+            "speed": "pływanie 15 stóp (mechanizm)",
+            "description": "<p>Ta amfibia porusza się po wodzie za pomocą mechanicznych kół wodnych, aby utrzymać powolne, stałe tempo. W razie potrzeby łódź wykorzystuje pomysłowy mechanizm zegarowy, aby zmienić położenie kół wodnych i przekształcić je w koła odpowiednie do poruszania się po lądzie.</p>",
+            "items": {
+                "Deploy Wheels": {
+                    "name": "Rozkładanie Kół",
+                    "description": "<p>Pilot uruchamia dźwignię, która aktywuje elementy mechanizmu zegarowego w celu przekształcenia kół wodnych adaptowalnej łodzi wiosłowej w koła do toczenia się po ziemi. Zapewnia to adaptowalnej łodzi wiosłowej prędkość 20 stóp i zmniejsza jej prędkość pływania do 5 stóp. Ta transformacja trwa, dopóki pilot nie wyłączy kół poprzez ponowne użycie tej czynności.</p>"
+                },
+                "Wind-Up": {
+                    "name": "Nakręcanie",
+                    "description": "<p>nakręcanie 10 minut, 1 godzina czasu operacyjnego, ST 16, tryb czuwania</p>"
+                }
+            }
+        },
+        "Air Cycle": {
+            "name": "Powietrzny Rower",
+            "crew": "1 woźnica",
+            "passengers": "1",
+            "pilotingCheck": "Atletyka (ST 21) lub Wiedza o Pilotażu (ST 19)",
+            "speed": "latanie 25 stóp (mechaniczny, wiatr)",
+            "description": "<p>Ten mechaniczny pojazd składa się z małej platformy na kółkach umieszczonej pod parą skrzydeł wykonanych z lekkiej drewnianej ramy pokrytej wytrzymałą tkaniną. Powietrzny rower musi być wystrzelony z dużej wysokości, podobnie jak szybowiec. Jednak po wzbiciu się w powietrzu powietrzny rower może utrzymywać się w powietrzu i być sterowany za pomocą systemu pedałów i uchwytów kierowniczych, które kontrolują jego szybkość i kierunek. Jeśli przestaniesz pedałować, powietrzny rower działa jak szybowiec.</p>",
+            "items": {
+                "Aerial Launch": {
+                    "name": "Powietrzny Zrzut",
+                    "description": "<p>Powietrzne rowery mogą być przenoszone do walki pod większym statkiem powietrznym i zrzucane z większych wysokości.</p>"
+                },
+                "Wind-Up": {
+                    "name": "Nakręcanie",
+                    "description": "<p>10 minut nakręcania, 1 godzina działania, [[/act disable-device dc=19]]{ST 19}, tryb czuwania.</p>"
+                }
+            }
+        },
+        "Airship": {
+            "name": "Sterowiec",
+            "crew": "1 woźnica, 5 członków załogi",
+            "passengers": "15",
+            "pilotingCheck": "Arkana (ST 32), Rzemiosło (ST 32), Natura (ST 32), lub Wiedza o Pilotażu (ST 30)",
+            "speed": "latanie 50 stóp (alchemiczny, magiczny)",
+            "items": {
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                }
+            }
+        },
+        "Ambling Surveyor": {
+            "name": "Wędrowny Geodeta",
+            "crew": "1 woźnica, 2 członków załogi",
+            "passengers": "7",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 32) lub Rzemiosło (ST 34)",
+            "speed": "15 stóp (mechanizm, magiczny)",
+            "description": "<p>Ten ogromny, magiczny mechaniczny łazik porusza się po ciągłym pasie ciężkich bieżników, które ułatwiają urządzeniu nawigację w różnych niekorzystnych stanach. Zawiera magiczne ptaki mechaniczne, które mogą przesyłać informacje wizualne z powrotem do geodety.</p>",
+            "items": {
+                "Continous Track": {
+                    "name": "Ciągły Tor",
+                    "description": "<p>Pojazd ten porusza się po ciągłym pasie ciężkich bieżników napędzanych przez szereg przekładni i kół, umożliwiając mu łatwe pokonywanie nierównego terenu. Ziemia, skały, gruz, zbocza i zarośla nie są trudnym terenem dla wędrownego geodety. Wędrowny geodeta ignoruje trudny teren związany z ziemią, skałami, gruzem, zboczami i zaroślami, a większy trudny teren spowodowany tymi cechami jest normalnym trudnym terenem dla wędrownego geodety.</p>"
+                },
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                },
+                "Survey": {
+                    "name": "Badanie",
+                    "description": "<p><strong>Wymagania</strong> Wędrowny geodeta nie jest w ruchu</p>\n<hr />\n<p><strong>Efekt</strong> Pilot i załoga wypuszczają kolekcję sześciu mechanicznych ptaków, które spędzają dwie godziny latając nad otaczającym obszarem w promieniu 1 mili wokół wędrownego geodety. Wszystko, co widzą ptaki, jest w magiczny sposób przesyłane z powrotem do załogi wędrownego geodety w postaci iluzorycznych obrazów, które załoga musi skatalogować w czasie rzeczywistym, jeśli chce wykorzystać informacje do pełnego zbadania obszaru i stworzenia mapy. Po dwóch godzinach ptaki powracają. Ptaki używają podstawowych statystyk @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.9Uc7T3x3cxNo7lvY]{Mechaniczny Szpieg}, jeśli zostaną zaatakowane lub jeśli ich Percepcja jest ważna, aby określić, co mogą zobaczyć, chociaż wykonują tylko akcję Badanie i nie mają żadnych innych zdolności Mechanicznego Szpiega. Zastępcze ptaki kosztują 250 sz za sztukę.</p>"
+                },
+                "Wind-Up": {
+                    "name": "Nakręcanie",
+                    "description": "<p>nakręcanie 10 minut, 1 godzina czasu operacyjnego, ST 32, tryb czuwania</p>"
+                }
+            }
+        },
+        "Apparatus of the Octopus": {
+            "name": "Aparatura Ośmiornicy",
+            "crew": "1 woźnica",
+            "passengers": "1 (the passenger can optionally act as crew but more crew isn't necessary)",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 28) lub Rzemiosło (ST 30)",
+            "speed": "5 stóp, pływanie 40 stóp (mechanizm, magia)",
+            "description": "<p>To urządzenie, które ma kształt ośmiornicy (lub rzadziej kałamarnicy lub innego stworzenia wodnego), wykorzystuje prawie całkowicie magiczny napęd. Części mechaniczne składają się na elementy sterujące i mechanizmy poprawiające niektóre funkcje, ale magia porusza trybikami i kołami zębatymi pojazdu. Chociaż potrzebuje tylko pilota, może opcjonalnie pomieścić drugiego członka załogi, co może być przydatne, jeśli drugi członek załogi kontroluje ręce lub oczy urządzenia.</p>",
+            "items": {
+                "Manipulate Hands": {
+                    "name": "Manipulowanie Rękami",
+                    "description": "<p>Członek załogi obsługuje dźwignię skonfigurowaną jak joystick, umożliwiając temu członkowi wysuwanie i manipulowanie rękami urządzenia. Ręce nie mogą atakować i wykonywać drobnych czynności, takich jak @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Dezaktywacja urządzenia}, @UUID[Compendium.pf2e.actionspf2e.Item.RDXXE7wMrSPCLv5k]{Kradnięcie} czegoś lub otwieranie korka na butelce z eliksirem, ale mogą chwycić i utrzymać do 50 Mas.</p>"
+                },
+                "Open Eyes": {
+                    "name": "Otwórz Oczy",
+                    "description": "<p>Członek załogi pociąga za dźwignię, aby otworzyć oczy urządzenia, które świecą jasnym światłem w promieniu 20 stóp i słabym światłem w promieniu kolejnych 20 stóp. Członek załogi może ponownie wykonać tę akcję, aby zamknąć oczy.</p>"
+                },
+                "Open Portholes": {
+                    "name": "Otwórz Iluminatory",
+                    "description": "<p>Członek załogi pociąga za dźwignię, aby otworzyć dwa iluminatory, dzięki czemu załoga może widzieć na zewnątrz urządzenia, a inne stworzenia mogą do niego zajrzeć. Członek załogi może ponownie wykonać tę akcję, aby zamknąć iluminatory.</p>"
+                },
+                "Submersible": {
+                    "name": "Zanurzalny",
+                    "description": "<p>Aparatura ośmiornicy może chronić załogę i pasażerów przed ciśnieniem wody do maksymalnej głębokości 5000 stóp i zawiera wystarczającą ilość powietrza na 12 godzin dla samego pilota lub 6 godzin dla pilota i pasażera lub członka załogi.</p>"
+                }
+            }
+        },
+        "Armored Carriage": {
+            "name": "Wóz Opancerzony",
+            "crew": "1 woźnica",
+            "passengers": "3",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 20) lub Rzemiosło (ST 22)",
+            "speed": "25 stóp (mechanizm)",
+            "description": "<p>Powolny, ale stabilny, opancerzony wóz łączy mechanizm zegarowy z ochronnym kadłubem, zapewniając bezpieczną i wygodną jazdę.</p>",
+            "items": {
+                "Weapon Mount": {
+                    "name": "Mocowanie Broni",
+                    "description": "<p>Ten pojazd ma jedno tylne mocowanie broni, które można wyposażyć w broń dystansową. W momencie zakupu to mocowanie broni jest puste. Zainstalowanie lub odinstalowanie broni na tym uchwycie wymaga 10 minut, udanego @Check[crafting|dc:20|name:Attach weapon], a także odpowiedniej broni do zainstalowania.</p>"
+                },
+                "Wind-Up": {
+                    "name": "Nakręcanie",
+                    "description": "<p>nakręcanie 10 minut, 1 godzina czasu operacyjnego, ST 20, tryb czuwania</p>"
+                }
+            }
+        },
+        "Armored Sleigh": {
+            "name": "Opancerzone Sanie",
+            "crew": "2 woźnice, 8 członków załogi",
+            "passengers": "20",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 36) lub Natura (ST 38 do ST 46, w zależności od ciągniętej istoty)",
+            "speed": "Szybkość najwolniejszej ciągnącej istoty (ciągniętej przez 4 Wielkie istoty)",
+            "description": "<p>Zaprojektowane z myślą o poruszaniu się w zamarzniętych klimatach, opancerzone sanie są zbudowane z ciężkiego drewna dębowego pokrytego żelazem. Te masywne pojazdy mogą z łatwością poruszać się po zamarzniętej i pokrytej śniegiem powierzchni, chroniąc pilota i załogę przed zimnem.</p>",
+            "items": {
+                "Space": {
+                    "name": "Przestrzeń",
+                    "description": "<p>60 stóp długości, 30 stóp szerokości, 20 stóp wysokości</p>"
+                },
+                "Ice Traverser": {
+                    "name": "Trawers Lodowy",
+                    "description": "<p>Opancerzone sanie nie mają problemów z trudnym terenem spowodowanym przez lód lub śnieg.</p>"
+                },
+                "Insulated": {
+                    "name": "Izolowany",
+                    "description": "<p>Z przodu pojazdu znajdują się zabezpieczenia przed lodowatym terenem, zapewniające schronienie przed zimnem. Woźnica i załoga są chronieni przed silnym i ekstremalnym zimnem. Woźnica zyskuje również odporność 10 na wszystkie obrażenia od zimna.</p>"
+                },
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                }
+            }
+        },
+        "Atakebune": {
+            "name": "Atakebune",
+            "crew": "1 woźnica, 8 wioślarzy",
+            "passengers": "60",
+            "pilotingCheck": "Wiedza o Żeglarstwie (ST 27), Dyplomacja (ST 29), lub Zastraszanie (ST 29)",
+            "speed": "30 stóp (wiosłowanie)",
+            "description": "<p>Konstrukcja tych gigantycznych okrętów jest w całości pokryta żelazem. Statki te przypominają raczej pływające fortece niż prawdziwe okręty wojenne i są zwykle wykorzystywane w działaniach przybrzeżnych i blokadach rzek. Do napędu używają wioseł, ponieważ ich pełna żelazna powłoka, a także ich masa, utrudniają napęd za pomocą żagli.</p>\n<p>Wiele z tych statków jest pięknie złoconych z czerwonymi i złotymi inkrustacjami na ich żelaznych okładzinach. Ta dodatkowa waga tylko dodatkowo przyczynia się do ich podejrzanej stabilności.</p>",
+            "items": {
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                }
+            }
+        },
+        "Augustana's Pride": {
+            "name": "Duma Augustany",
+            "crew": "1 pilot, 50 crew",
+            "passengers": "50",
+            "pilotingCheck": "Sailing Lore (DC 40), Diplomacy (DC 42), or Intimidation (DC 42)",
+            "speed": "swim 35 feet (wind)",
+            "description": "<p>Majestatyczna <em>Duma Augustany</em> zwykle stoi przy nabrzeżu portu, od którego wzięła nazwę. W czasach wielkiej potrzeby wzywa się ją jednak do czynnej służby. Ten okręt wojenny, zbudowany niemal w całości z drewna zmierzchu i ozdobiony błękitem i złotem Andoranu, jest klejnotem floty.</p>",
+            "items": {
+                "Inspiring Presence": {
+                    "name": "Inspirująca Obecność",
+                    "description": "<p>300 feet. The sight of the Andoren navy's flagship bolsters its fleet and its crew. At the beginning of their turns or when they enter the aura, allied creatures on board the ship and allied creatures within a @Template[type:emanation|distance:300] who can see the ship gain a +1 status bonus to attack rolls, damage rolls, and saves against fear for 1 round.</p>"
+                },
+                "Weapon Mounts": {
+                    "name": "Mocowania Broni",
+                    "description": "<p>This vehicle has 6 weapon mounts, three on each side of the vehicle. At purchase, these weapon mounts are initially empty. Installing or uninstalling a weapon into a mount requires 1 day, a successful @Check[crafting|dc:40] check, and an appropriate weapon. The weapon mounts can be equipped with Huge or smaller ranged siege weapons.</p>"
+                }
+            }
+        },
+        "Automated Cycle": {
+            "name": "Zautomatyzowany Rower",
+            "crew": "1 woźnica",
+            "passengers": "2",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 15) lub Rzemiosło (ST 17)",
+            "speed": "30 stóp (mechanizm)",
+            "description": "<p>Ten mechanizm zegarowy zapewnia większość swojej mobilności dzięki trybikom i przekładniom, które pozwalają mu poruszać się w rozsądnym tempie bez konieczności znacznego wysiłku ze strony pilota. Pilot używa systemu pedałów i kierownicy do kontrolowania prędkości i kierunku pojazdu. Pojazd jest wyposażony w dwa wózki boczne, po jednym z każdej strony pilota.</p>",
+            "items": {
+                "Sidecars": {
+                    "name": "Wózki Boczne",
+                    "description": "<p>Każdy z dwóch wózków bocznych może pomieścić 1 pasażera lub 10 ładunków Mas. Szybkość zautomatyzowanego roweru zmniejsza się o 5 stóp za każdy wózek boczny, w którym znajduje się pasażer lub ładunek.</p>"
+                },
+                "Wind-Up": {
+                    "name": "Nakręcanie",
+                    "description": "<p>nakręcanie 10 minut, 1 godzina czasu operacyjnego, ST 14, tryb czuwania</p>"
+                }
+            }
+        },
+        "Backpack Balloon": {
+            "name": "Plecak Balonowy",
+            "crew": "1 woźnica",
+            "pilotingCheck": "Atletyka (ST 24) lub Wiedza o Pilotażu (ST 22)",
+            "speed": "latanie 20 stóp (alchemiczny, mechaniczny, wiatr)",
+            "description": "<p>To, co wygląda na prosty, choć nieporęczny plecak, kryje w sobie mechaniczne urządzenia, które mogą napełnić dwa duże balony, unosząc noszącego plecak na krótki czas w powietrze. Dodatkowo śmigła pozwalają woźnicy poruszać się w powietrzu.</p>",
+            "items": {
+                "Deploy Balloons": {
+                    "name": "Rozmieszczanie Balonów",
+                    "description": "<p>Woźnica uruchamia dźwignię, która jest związana z mechanizmem, aby wystrzelić dwa duże balony na uwięzi i napełnić je gazem lżejszym od powietrza. Na zewnątrz plecaka znajduje się małe śmigło zegarowe. Pozwala to użytkownikowi na nakręcenie i pilotowanie pojazdu.</p>\n<p>Ta transformacja trwa do momentu, gdy woźnica odłączy balony, ponownie wykonując tę czynność.</p>"
+                },
+                "Stowable": {
+                    "name": "Składany",
+                    "description": "<p>Poświęcając 10 minut na spakowanie, balony plecakowe można schować po ich odłączeniu przez woźnicę.</p>"
+                },
+                "Wind-Up": {
+                    "name": "Nakręcanie",
+                    "description": "<p>10 minut nakręcania, 30 minut pracy, [[/act disable-device dc=22]], tryb czuwania</p>\n<hr />\n<p>Aby mechanizm zegarowy mógł działać, musi zostać nakręcony unikalnym kluczem przez inną istotę. Zajmuje to 1 minutę. Po nakręceniu pozostaje on zdolny do działania przez określony czas, zazwyczaj 24 godziny, po czym staje się nieświadomy swojego otoczenia i nie może działać, dopóki nie zostanie ponownie nakręcony. Niektóre zdolności mechanizmów zegarowych wymagają, aby poświęciły część pozostałego im czasu operacyjnego. Nie mogą poświęcić więcej czasu, niż mają i natychmiast się wyłączają, gdy mają 0 pozostałego czasu. Jeśli nie jest wiadome, kiedy mechanizm zegarowy był ostatnio nakręcony, większość opiekunów nakręca wszystkie swoje mechanizmy o ustalonej porze, zazwyczaj o 8 rano.</p>\n<p>Mechanizm zegarowy, który ma wpis o trybie czuwania w swoim opisie nakręcania, może wejść w tryb czuwania jako czynność trwająca 3 akcje. Czas operacyjny nie zmniejsza się w trybie czuwania, a mechanizm może wyczuwać swoje otoczenie (z karą -2 do Percepcji). Nie może działać, z jednym wyjątkiem: gdy zauważy istotę, może opuścić tryb czuwania jako reakcję (rzucając na inicjatywę, jeśli to wymagane).</p>\n<p>Istota może spróbować Unieszkodliwić Urządzenie, aby nakręcić mechanizm zegarowy w odwrotnym kierunku (z ST podanym w opisie nakręcania). Za każde udane wykonanie tej czynności, mechanizm traci 1 godzinę czasu operacyjnego. Można to zrobić nawet wtedy, gdy mechanizm jest w trybie czuwania.</p>"
+                }
+            }
+        },
+        "Baochuan": {
+            "name": "Baochuan",
+            "crew": "1 woźnica, 200 członków załogi",
+            "passengers": "400",
+            "pilotingCheck": "Wiedza o Żeglarstwie (ST 31) lub Natura (ST 33)",
+            "speed": "pływanie 30 stóp (wiatr)",
+            "description": "<p>Stępka tych statków składa się z drewnianych belek połączonych żelaznymi obręczami w celu zapewnienia dodatkowej stabilności podczas rejsów oceanicznych. Podczas sztormowej pogody otwory w dziobie częściowo wypełniają się wodą, gdy statek przechyla się do przodu, zmniejszając gwałtowne turbulencje powodowane przez fale. Baochuan, znane ze swojej wytrzymałości na morzu, były często wybierane do transportu cennych skarbów lub ważnych emisariuszy podczas sztormowych pór roku. W związku z tym są one często nazywane „statkami skarbów” i bardzo poszukiwanymi nagrodami przez piratów.</p>",
+            "items": {
+                "Weakness 10 fire until broken": {
+                    "name": "Podatność na ogień 10 do czasu rozbicia"
+                }
+            }
+        },
+        "Bathysphere": {
+            "name": "Batysfera",
+            "crew": "1 woźnica",
+            "passengers": "4",
+            "pilotingCheck": "Rzemiosło (ST 22), Wiedza o Inżynierii (ST 20) lub Wiedza o Pilotażu (ST 20)",
+            "speed": "pływanie 20 stóp (alchemiczne; tylko podwodny)",
+            "items": {
+                "Cable": {
+                    "name": "Kabel",
+                    "description": "<p>Batysfera jest podnoszona i opuszczana za pomocą kabla na powierzchni i może poruszać się tylko w pionie.</p>"
+                },
+                "Tether Buoy": {
+                    "name": "Boja na Uwięzi",
+                    "description": "<p>Załoga i pasażerowie mogą oddychać, gdy pojazd znajduje się pod wodą na głębokości do 500 stóp.</p>"
+                },
+                "Ballast Release": {
+                    "name": "Zwolnienie Balastu",
+                    "description": "<p>Pilot zwalnia balast batysfery. Na koniec tury pilota batysfera porusza się w kierunku powierzchni z szybkością 3 razy większą niż jej szybkość.</p>"
+                }
+            }
+        },
+        "Battery Tower": {
+            "name": "Wieża Akumulatorów",
+            "crew": "1 woźnica, 150 obrotników, 2200 popychaczy",
+            "passengers": "204",
+            "pilotingCheck": "Dyplomacja (ST 37), Zastraszanie (ST 37), lub Wiedza o Wojnie (ST 35)",
+            "speed": "10 stóp (pchany, obracany)",
+            "description": "<p>Wieże czarnoprochowe stosują te same zasady, co inne wieże oblężnicze.</p>",
+            "items": {
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                },
+                "Tiered": {
+                    "name": "Warstwowy",
+                    "description": "<p>Wieża akumulatorowa ma pięć poziomów. Załoga działa na dolnym poziomie, obracając gigantyczny kabestan, a na tym piętrze może zmieścić się do czterech pasażerów, co wystarcza dla pełnej załogi bombardii. Pozostałe poziomy mieszczą po 50 pasażerów. Piętra mają pełnić funkcję ochronną i zapewniać większą osłonę osobom znajdującym się w wieży akumulatorowej (lub standardową osłonę, jeśli wieża akumulatorowa jest zepsuta). Masywna drabina biegnie ukośnie przez środek wieży akumulatorowej, od przodu górnego poziomu do tyłu dolnego poziomu. Drabina jest na tyle szeroka, że mogą się po niej wspinać jednocześnie dwie osoby z załogi lub pasażerowie.</p>"
+                },
+                "Weaponry": {
+                    "name": "Wyposażenie w Broń",
+                    "description": "<p>Wieża akumulatorowa jest zwykle wyposażona w broń oblężniczą na czarny proch do ciężkich ataków, z bombardami na dwóch dolnych piętrach i działami na pozostałych piętrach. Ich cena jest wliczona w cenę wieży akumulatorowej. Budując wieżę akumulatorową, można zastąpić dowolną z nich inną bronią oblężniczą o niższej cenie. Jeśli gracz chce droższą broń oblężniczą, musi ją zakupić osobno. Pasażerowie wieży akumulatorowej mogą korzystać z tej broni oblężniczej.</p>"
+                }
+            }
+        },
+        "Battle Dirigible": {
+            "name": "Sterowiec Bojowy",
+            "crew": "1 woźnica, 9 członków załogi",
+            "passengers": "30",
+            "pilotingCheck": "Arkana (ST 37), Rzemiosło (ST 37), lub Wiedza o Pilotażu (ST 35)",
+            "speed": "latanie 50 stóp (alchemiczny, magiczny)",
+            "description": "<p>Te mocno opancerzone, sztywne statki powietrzne są unoszone w powietrze przez szereg ogromnych zbiorników gazu umieszczonych w konstrukcji kadłuba, chronionych przed obrażeniami przez powłokę ze skóry i metalu. Statki te, używane do kontrolowania pola bitwy z powietrza, przewożą zarówno własne uzbrojenie, jak i jeden lub więcej szybowców zamontowanych na szynach, umożliwiających szybkie rozmieszczenie po bokach i na górze.</p>",
+            "items": {
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                },
+                "Weapon Mounts": {
+                    "name": "Mocowania Broni",
+                    "description": "<p>Ten pojazd ma cztery uchwyty na broń, po jednym w każdym rogu gondoli. W momencie zakupu uchwyty te są puste. Zamontowanie lub wyjęcie broni z uchwytu zajmuje 3 godziny, wymaga pomyślnego wyniku testu @Check[crafting|dc:35] oraz odpowiedniej broni. Trzy z tych uchwytów można wyposażyć w średnią lub mniejszą broń oblężniczą dalekiego zasięgu, a czwarty można wyposażyć w dużą lub mniejszą broń oblężniczą dalekiego zasięgu.</p>"
+                },
+                "Space": {
+                    "name": "Przestrzeń",
+                    "description": "<p>100 stóp długości, 50 stóp szerokości, 50 stóp wysokości</p>"
+                }
+            }
+        },
+        "Bone Ship": {
+            "name": "Kościany Statek",
+            "crew": "1 woźnica, 12 członków załogi",
+            "passengers": "12",
+            "pilotingCheck": "Wiedza o Żeglarstwie (ST 40), Religia (ST 38); napęd statku to wiatr, jeśli użyto Wiedza o Żeglarstwie, lub magia, jeśli użyto Religia.",
+            "speed": "pływanie 40 stóp",
+            "description": "<p>Rzadko kiedy po przepłynięciu kościanego okrętu pozostaje coś żywego - tylko śmierć, zniszczenie i fale czerwone jak krew, które zderzają się ze sobą i spieniają. Kiedy kościany statek przybiera jakąś postać, nekromantyczna magia wydobywa z dna morskiego wielkie kości i powoli wygina je w złych intencjach. Żebra wielorybów zazwyczaj tworzą postać kadłuba, a ich wielkie kręgosłupy skręcają się w wysokie maszty. Mięśnie i ścięgna spajają statek, napinając się i rozluźniając, aby precyzyjnie obracać statkiem podczas żeglugi.</p>\n<p>Kiedy kościany statek napotka inny statek lub znajdzie inną okazję do siania śmierci, mniejsze ciała rozrzucone po całym statku ożywają, tworząc postać załogi i grupy abordażowej. Każdy członek załogi przypomina humanoidalny szkielet, ale może być zbudowany z kości wielu stworzeń. Na potrzeby bitwy, statek tworzy również magiczne działa w postaci kości, które wyrzucają odłamki kości i gruzu za pomocą podmuchów magii. Małe, czarne kamienie szlachetne, którymi pokryta jest konstrukcja statku, przechowują dusze utopionej załogi, ponieważ kościany statek jest przeklętym dziedzictwem zmarłych marynarzy.</p>\n<p>Kiedy na morzu dochodzi do masowej śmierci - często w wyniku zatonięcia całego statku daleko od brzegu - udręka umierających ofiar może zrodzić kościany statek. Zdarzenie to może mieć miejsce, gdy marynarz zwraca się z ostatnią prośbą do mrocznego boga lub gdy bóstwo korzysta z okazji, by połączyć dusze wielu martwych marynarzy w niszczycielskim pokazie boskiej mocy. Jeśli kościany statek nie zostanie stworzony w wyniku boskiej interwencji, może powoli i organicznie wyrosnąć z jednego ze statków pilotowanych przez nieumarłych marynarzy znanych jako @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.lCDygpomjUnutb5b]{Draugr}. W miarę jak draugry nękają morza i zatapiają inne statki, mogą zbierać więcej dusz i kości, stając się w końcu kościanymi statkami. Statki te różnią się od wielu innych kościanych statków patchworkowym lub asymetrycznym wyglądem.</p>\n<p>Statek kości jest niemal żarłoczny, posiadając nieustanny apetyt na śmierć, zniszczenie i nowe dusze, aby dodać je do swojej liczby. Pragnienia te wynikają z podstawowej przyczyny, albo umieszczonej w statku przez jego twórcę, albo z rozproszonych ostatnich życzeń jego martwych dusz. Na przykład, bóstwo może wysłać kościany statek na specjalną misję, aby przekazać wiadomość lub pozbyć się szczególnie uporczywego przeciwnika lub irytacji. Chociaż kościane statki zwykle podróżują na falach, nie muszą korzystać z powietrza i mogą wykonywać podwodne misje na polecenie swojego stwórcy.</p>\n<p>Kościane statki cieszą się legendarną reputacją wśród żeglarzy. Ci nieumarli mogą pojawić się znikąd, by siać zniszczenie, a jeśli ciała załogi znikną z wraku statku, nieszczęście może zostać przypisane kościanemu okrętowi. Morze może przynieść nagłą śmierć na wiele sposobów, ale wieczne zniewolenie duszy jest bardziej przerażającym losem niż sama śmierć.</p>"
+        },
+        "Bunta": {
+            "name": "Bunta",
+            "crew": "1 woźnica",
+            "pilotingCheck": "Arkana (ST 30), Natura (ST 30) lub Wiedza o Żeglarstwie (ST 32)",
+            "speed": "latanie 40 stóp (magiczne), pływanie 40 stóp (magiczne), pływanie20 stóp (wiosłowanie)",
+            "description": "<p>Ta ręcznie tkana korabia wydaje się wystarczająco duża, aby pomieścić tylko jedną osobę. Kiedy jednak pilotujesz łódź, możesz zabrać do tuzina pasażerów, którzy podróżują w twojej duszy. Podczas podróży ich ciała i wyposażenie są wchłaniane przez ciebie - są świadomi wszystkiego, co wyczuwasz i mogą komunikować się telepatycznie z tobą lub innymi pasażerami, ale poza tym nie mogą działać, z wyjątkiem Przywoływania Wiedzy i używania akcji, które wymagają jedynie użycia ich umysłu (zgodnie z ustaleniami MG). Mogą opuścić twoją duszę lub możesz usunąć dowolną ich liczbę za pomocą pojedynczej akcji - która ma cechę koncentracji - powodując, że pojawią się w przestrzeni sąsiadującej z  <em>Buntą</em>. Jeśli opuścisz <em>Buntę</em> lub zostaniesz zabity, wszystkie istoty w twojej duszy natychmiast opuszczą twoje ciało do najbliższej dostępnej przestrzeni. Jeśli opuścisz <em>Buntę</em> po pilotowaniu możesz użyć pojedynczej akcji, która ma cechę koncentracji, aby przechować łódź w swojej duszy. Możesz usunąć ją ze swojej duszy na sąsiednie pole za pomocą kolejnej takiej akcji. jeśli <em>Bunta</em> otrzyma obrażenia wystarczające do jego zniszczenia, rozpada się na złotą mgłę, a następnie reformuje się przez 24 godziny w duszy ostatniego pilota.</p>",
+            "items": {
+                "Activate": {
+                    "name": "Aktywacja",
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">T</span> polecenie, przewidywanie, Interakcja</p>\n<p><strong>Wymagania</strong> Pilotujesz <em>Buntę</em></p>\n<p><strong>Efekt</strong> Srebrna rzeka wypływa z twojego serca, płynąc naprzód w linii, która omija przeszkody niczym woda. Jeśli <em>Bunta</em> podróżuje z szybkością równą jej szybkości wzdłuż rzeki co rundę przez 10 minut, docierasz do innego planu tak, jakbyś rzucił @UUID[Compendium.pf2e.spells-srd.Item.5bTt2CvYHPvaR7QQ]{Planarna Teleportacja}. Trafiasz do wskazanego przez siebie miejsca docelowego lub do losowej lokacji, jeśli nie masz wyboru. Jeśli <em>Bunta</em> kiedykolwiek nie pokona przynajmniej swojej szybkości w rundzie, możesz przerwać tę aktywację. Jeśli będziesz kontynuować, masz 1% łącznej szansy na wylądowanie w losowej lokalizacji pozaplanarnej za każdą rundę, w której <em>Bunta</em> nie pokonała przynajmniej swojej szybkości, do maksymalnie 60% szansy, jeśli <em>Bunta</em> nie przekroczyła swojej szybkości przez pełne 10 minut. Tak długo, jak pozostajesz na <em>Buncie</em>, jesteś chroniony przed szkodliwym wpływem środowiska planu.</p>"
+                },
+                "Secret of Souls": {
+                    "name": "Sekret Dusz",
+                    "description": "<p>Sterujesz <em>Buntą</em> w duszę stworzenia, odnajdując i przywracając jego prawdziwą naturę. <em>Bunta</em> próbuje przeciwdziałać wszystkim magicznym efektom działającym na tę istotę. Ranga przeciwdziałania wynosi 20, a modyfikator przeciwdziałania [[/r 1d20+40 #Counteract]]{+40}.</p>"
+                },
+                "Destruction": {
+                    "name": "Zniszczenie",
+                    "description": "<p><em>Bunta</em> może zostać trwale zniszczona tylko wtedy, gdy Stary Mag Jatembe rozplata ją, a następnie zanurza każdą trzcinę w rzece Styks u podstawy Iglicy Pharasmy.</p>"
+                },
+                "Spirit Ship": {
+                    "name": "Duchowy Statek",
+                    "description": "<p><em>Bunta</em> mogą zostać uszkodzona przez zaklęcia takie jak @UUID[Compendium.pf2e.spells-srd.Item.PHVHBbdHeQRfjLmE]{Wybuch Dusz}, które bezpośrednio rani ducha istoty, a takie efekty ignorują twardość <em>Bunty</em>.</p>"
+                }
+            }
+        },
+        "Caisson": {
+            "name": "Keson",
+            "crew": "1 woźnica",
+            "passengers": "1",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 19) lub Rzemiosło (ST 21)",
+            "speed": "15 stóp (mechanizm)",
+            "description": "<p>Ten mocno opancerzony wagon jest przeznaczony do transportu prochu strzelniczego i innych łatwopalnych materiałów wybuchowych w strefach walk i wokół nich. Posiada dodatkowe opancerzenie, które zwiększa jego masę kilkukrotnie w stosunku do zwykłego wagonu. Ze względu na tę dodatkową masę opancerzony wagon jest dość powolny.</p>",
+            "items": {
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                },
+                "Wind-Up": {
+                    "name": "Nakręcanie",
+                    "description": "<p>1 godzina nakręcania, 6 godzin pracy, [[/act disable-device dc=19]], tryb czuwania</p>\n<hr />\n<p>Aby mechanizm zegarowy mógł działać, musi zostać nakręcony unikalnym kluczem przez inną istotę. Zajmuje to 1 minutę. Po nakręceniu pozostaje on zdolny do działania przez określony czas, zazwyczaj 24 godziny, po czym staje się nieświadomy swojego otoczenia i nie może działać, dopóki nie zostanie ponownie nakręcony. Niektóre zdolności mechanizmów zegarowych wymagają, aby poświęciły część pozostałego im czasu operacyjnego. Nie mogą poświęcić więcej czasu, niż mają i natychmiast się wyłączają, gdy mają 0 pozostałego czasu. Jeśli nie jest wiadome, kiedy mechanizm zegarowy był ostatnio nakręcony, większość opiekunów nakręca wszystkie swoje mechanizmy o ustalonej porze, zazwyczaj o 8 rano.</p>\n<p>Mechanizm zegarowy, który ma wpis o trybie czuwania w swoim opisie nakręcania, może wejść w tryb czuwania jako czynność trwająca 3 akcje. Czas operacyjny nie zmniejsza się w trybie czuwania, a mechanizm może wyczuwać swoje otoczenie (z karą -2 do Percepcji). Nie może działać, z jednym wyjątkiem: gdy zauważy istotę, może opuścić tryb czuwania jako reakcję (rzucając na inicjatywę, jeśli to wymagane).</p>\n<p>Istota może spróbować Unieszkodliwić Urządzenie, aby nakręcić mechanizm zegarowy w odwrotnym kierunku (z ST podanym w opisie nakręcania). Za każde udane wykonanie tej czynności, mechanizm traci 1 godzinę czasu operacyjnego. Można to zrobić nawet wtedy, gdy mechanizm jest w trybie czuwania.</p>"
+                },
+                "Space": {
+                    "name": "Przestrzeń",
+                    "description": "<p>10 stóp długości, 10 stóp szerokości, 8 stóp wysokości</p>"
+                }
+            }
+        },
+        "Carriage": {
+            "name": "Powóz",
+            "crew": "1 woźnica",
+            "passengers": "4",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 16) lub Natura (ST 18 do ST 26, w zależności od ciągniętej istoty)",
+            "speed": "Szybkości najwolniejszej ciągnącej istoty (ciągniętej przez 2 Duże istoty)"
+        },
+        "Cart": {
+            "name": "Wózek",
+            "crew": "1 woźnica",
+            "passengers": "1",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 14) lub Natura (ST 16 do ST 24, w zależności od ciągniętej istoty)",
+            "speed": "Szybkości najwolniejszej ciągnącej istoty (ciągniętej przez 1 Dużą istotę)"
+        },
+        "Cauldron of Flying": {
+            "name": "Latający Kociołek",
+            "crew": "1 woźnica",
+            "pilotingCheck": "Arkana (ST 24), Okultyzm (ST 20), lub Wiedza o Pilotażu (ST 22)",
+            "speed": "latanie 30 stóp (magiczne)",
+            "description": "<p>Duży kocioł do gotowania o wysokości 4 stóp i średnicy 5 stóp, lekko wybrzuszony w środku i rozszerzający się u góry.</p>",
+            "items": {
+                "Iron Rim": {
+                    "name": "Żelazna Obręcz",
+                    "description": "<p>Kociołek zapewnia pilotowi @UUID[Compendium.pf2e.other-effects.Item.I9lfZUiCwMiGogVi]{Standardową osłonę}, choć zazwyczaj nie zapewnia ona premii do testów Skradania, gdyż latający kociołek jest zarówno widoczny, jak i podejrzany.</p>"
+                }
+            }
+        },
+        "Cavern Crawler": {
+            "name": "Pełzacz Jaskiniowy",
+            "crew": "1 woźnica, 3 członków załogi",
+            "passengers": "30",
+            "pilotingCheck": "Arkana (ST 42) lub Wiedza o Prowadzeniu Pojazdów (ST 40)",
+            "speed": "30 stóp, przekopywanie 30 stóp (mechanizm, magiczny)",
+            "description": "<p>Ten potężny pojazd nieumarłych powstaje poprzez stworzenie kabiny woźnicy i przedziału ładunkowego w skorupie ogromnego robaka jaskiniowego, a następnie nasycenie szczątków energią próżni. Przedział ten posiada powietrze nadające się do oddychania, a także zamykane otwory na broń. Zaprojektowane specjalnie do kopania pod pozycjami wroga, a następnie za nimi, jaszczury jaskiniowe mogą atakować wrogów z flanki lub dostarczać zaopatrzenie i posiłki żołnierzom głęboko za liniami wroga.</p>",
+            "items": {
+                "Space": {
+                    "name": "Przestrzeń",
+                    "description": "<p>100 stóp długości, 30 stóp szerokości, 30 stóp wysokości</p>"
+                },
+                "Tunnel": {
+                    "name": "Tunel",
+                    "description": "<p>Pełzacz Jaskiniowy może przedzierać się przez twardą skałę z szybkością 15 stóp. Woźnica może zdecydować się na pozostawienie tunelu.</p>"
+                },
+                "Swallow": {
+                    "name": "Jaskółka",
+                    "description": "<p>Dwóch członków załogi wykonuje po 3 akcje w swojej turze, aby otworzyć paszczę pełzacza jaskiniowego i pożreć ogromną lub mniejszą istotę znajdującą się w pobliżu pojazdu, która musi wykonać rzut obronny @Check[fortitude|dc:40]. Stworzenie może zdecydować się na porażkę. W przypadku porażki stworzenie zostaje połknięte przez pełzacza jaskiniowego, przeniesione do przedziału pasażerskiego i @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócone}. Akcja ta kończy się niepowodzeniem, jeśli przedział pasażerski jest pełny.</p>"
+                }
+            }
+        },
+        "Chariot (Heavy)": {
+            "name": "Rydwan (Ciężki)",
+            "tokenName": "Heavy Chariot",
+            "crew": "1 woźnica",
+            "passengers": "3",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 18) lub Natura (ST 20 do ST 28, w zależności od ciągniętej istoty)",
+            "speed": "Szybkości najwolniejszej ciągnącej istoty (ciągniętej przez 2 Duże istoty)"
+        },
+        "Chariot (Light)": {
+            "name": "Rydwan (Lekki)",
+            "tokenName": "Light Chariot",
+            "crew": "1 woźnica",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 14) lub Natura (ST 16 do ST 24, w zależności od ciągniętej istoty)",
+            "speed": "Szybkości najwolniejszej ciągnącej istoty (ciągniętej przez 1 Dużą istotę)"
+        },
+        "Cliff Crawler": {
+            "name": "Gąsienica Klifowa",
+            "crew": "1 woźnica, 2 członków załogi",
+            "passengers": "3",
+            "pilotingCheck": "Arkana (ST 29), Wiedza o Inżynierii (ST 27), Wiedza o Pilotażu (ST 27), lub Natura (ST 29)",
+            "speed": "wspinanie 40 stóp (magiczne)",
+            "items": {
+                "Mountain Traverser": {
+                    "name": "Trawers Górski",
+                    "description": "<p>Skały i kamienie nie są trudnym terenem dla Gąsienicy Klifowej i może on przemierzać większość pionowych powierzchni skalnych i kamiennych z szybkością do połowy swojej szybkości.</p>"
+                }
+            }
+        },
+        "Clockwork Borer": {
+            "name": "Wiertło Mechaniczne",
+            "crew": "1 woźnica",
+            "passengers": "5",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 26) lub Rzemiosło (ST 28)",
+            "speed": "20 stóp, kopanie 10 stóp (mechanizm)",
+            "description": "<p>Wiertło z mechanizmem zegarowym to zasadniczo ogromne wiertło z adamantu przymocowane do dużego wózka na kółkach. Mechanizm zegarowy porusza wiertłem i obraca je, pozwalając na szybkie przebijanie się przez luźny materiał, a nawet przez lity kamień w wolniejszym tempie.</p>",
+            "items": {
+                "Adamantine Drill": {
+                    "name": "Wiertło Adamantynowe",
+                    "description": "<p>Podczas gdy większość szybkości nory pozwala stworzeniu lub pojazdowi poruszać się tylko po luźnym gruncie lub ziemi, ten pojazd jest wyposażony w wiertło z adamantyny i może przebijać się przez skały i kamienie z prędkością 5 stóp na minutę.</p>"
+                },
+                "Pivoting Seats": {
+                    "name": "Obrotowe Fotele",
+                    "description": "<p>Siedzenia tego pojazdu są zamontowane na obciążonej platformie, która obraca się podczas ruchu pojazdu, automatycznie dostosowując pozycję do grawitacji. Siedzące istoty pozostają w pozycji pionowej bez względu na pozycję lub kąt nachylenia pojazdu.</p>"
+                },
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Ponieważ jest powolny, pojazd ten musi poruszać się dwa razy dłużej niż wynosi jego długość na każdy obrót o 90 stopni.</p>"
+                },
+                "Wind-Up": {
+                    "name": "Nakręcanie",
+                    "description": "<p>nakręcanie 10 minut, 1 godzina czasu operacyjnego, ST 26, tryb czuwania</p>"
+                }
+            }
+        },
+        "Clockwork Bumblebee": {
+            "name": "Mechaniczny Trzmiel",
+            "crew": "1 woźnica, 2 członków załogi",
+            "passengers": "1",
+            "pilotingCheck": "Rzemiosło (ST 28) lub Wiedza o Prowadzeniu Pojazdów (ST 26)",
+            "speed": "latanie 30 stóp (mechanizm)",
+            "description": "<p>Ten kapryśny pojazd przewozi niewielką liczbę pasażerów i załogi. Jest zdolny do krótkich lotów, ale waga mechanizmów zegarowych uniemożliwia długotrwałe użytkowanie. Pilot, załoga i pasażer siedzą z tyłu, opierając się o kadłub na wbudowanych siodełkach.</p>",
+            "items": {
+                "Wind Up": {
+                    "name": "Nakręcanie",
+                    "description": "<p>(10-minutowy wiatr, 10-minutowa praca, ST 26, tryb gotowości)</p>\n<hr />\n<p>Aby mechanizm zegarowy mógł działać, musi zostać nakręcony unikalnym kluczem przez inną istotę. Zajmuje to 1 minutę. Po nakręceniu pozostaje on zdolny do działania przez określony czas, zazwyczaj 24 godziny, po czym staje się nieświadomy swojego otoczenia i nie może działać, dopóki nie zostanie ponownie nakręcony. Niektóre zdolności mechanizmów zegarowych wymagają, aby poświęciły część pozostałego im czasu operacyjnego. Nie mogą poświęcić więcej czasu, niż mają i natychmiast się wyłączają, gdy mają 0 pozostałego czasu. Jeśli nie jest wiadome, kiedy mechanizm zegarowy był ostatnio nakręcony, większość opiekunów nakręca wszystkie swoje mechanizmy o ustalonej porze, zazwyczaj o 8 rano.</p>\n<p>Mechanizm zegarowy, który ma wpis o trybie czuwania w swoim opisie nakręcania, może wejść w tryb czuwania jako czynność trwająca 3 akcje. Czas operacyjny nie zmniejsza się w trybie czuwania, a mechanizm może wyczuwać swoje otoczenie (z karą -2 do Percepcji). Nie może działać, z jednym wyjątkiem: gdy zauważy istotę, może opuścić tryb czuwania jako reakcję (rzucając na inicjatywę, jeśli to wymagane).</p>\n<p>Istota może spróbować Unieszkodliwić Urządzenie, aby nakręcić mechanizm zegarowy w odwrotnym kierunku (z ST podanym w opisie nakręcania). Za każde udane wykonanie tej czynności, mechanizm traci 1 godzinę czasu operacyjnego. Można to zrobić nawet wtedy, gdy mechanizm jest w trybie czuwania.</p>"
+                }
+            }
+        },
+        "Clockwork Castle": {
+            "name": "Mechaniczny Zamek",
+            "crew": "1 woźnica, 2 członków załogi",
+            "passengers": "10",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 35), Arkana (ST 39) lub Rzemiosło (ST 37)",
+            "speed": "40 stóp (mechanizm, magiczny)",
+            "description": "<p>Choć nazwa nieco przesadza z jego rozmiarem, magiczny zamek z mechanizmem zegarowym jest sporą, mobilną fortecą zbudowaną na dziesięciu pająkowatych, mechanicznych nogach, z trzema piętrami pałacowych kwater wewnątrz. Legendy mówią o wyjątkowym zamku z mechanizmem zegarowym, który jest znacznie większy nawet od tego, być może sam w sobie jest artefaktem.</p>",
+            "items": {
+                "Environmental Protections": {
+                    "name": "Ochrona Środowiskowa",
+                    "description": "<p>Temperatura wewnątrz pojazdu jest magicznie utrzymywana. Stworzenia wewnątrz tego pojazdu są chronione przed silnym zimnem, silnym gorącem, ekstremalnym zimnem i ekstremalnym gorącem.</p>"
+                },
+                "Luxurious Accommodations": {
+                    "name": "Luksusowe Udogodnienia",
+                    "description": "<p>Pojazd ten zawiera mostek, pomieszczenie inżynieryjne, prywatne sypialnie dla maksymalnie 13 osób oraz cztery dodatkowe pomieszczenia (zazwyczaj jadalnię, kuchnię, toaletę i salę konferencyjną).</p>"
+                },
+                "Maneuverable": {
+                    "name": "Zwrotność",
+                    "description": "<p>Pojazd ten jest zamontowany na dziesięciu pająkowatych nogach, które umożliwiają mu szybkie skręcanie, obracanie się w miejscu, a nawet poruszanie się do tyłu. Każdy obrót o 90 stopni wykonany w czasie krótszym niż długość pojazdu kosztuje 5 dodatkowych stóp ruchu; przykładowo, obrócenie się i rozpoczęcie jazdy do tyłu kosztuje 10 stóp ruchu. Ten pojazd traci te korzyści, gdy jest @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{Uszkodzony}.</p>"
+                },
+                "Weapon Mounts": {
+                    "name": "Mocowania Broni",
+                    "description": "<p>Ten pojazd ma cztery mocowania broni na dachu; po jednym na każdym rogu pojazdu. W momencie zakupu te uchwyty na broń są początkowo puste. Zainstalowanie lub odinstalowanie broni w uchwycie wymaga 10 minut, udanego @Check[crafting|dc:35|name:Attach a weapon] i odpowiedniej broni. Trzy z tych mocowań broni mogą być wyposażone w broń dystansową, a czwarte może być wyposażone w dystansową broń oblężniczą o rozmiarze Dużym lub mniejszym.</p>"
+                },
+                "Skewering Step": {
+                    "name": "Przekłuwający Krok",
+                    "description": "<p>Dwóch członków załogi wykonuje w swojej turze 3 akcje, aby przebić pobliskich wrogów nogami zegarowego zamku. Wszystkie istoty znajdujące się pod pojazdem lub sąsiadujące z nim na koniec tury drugiej postaci otrzymują @Damage[7d8[piercing]] obrażeń (@Check[reflex|dc:35|basic|name:Avoid leg]).</p>"
+                },
+                "Wind-Up": {
+                    "name": "Nakręcanie",
+                    "description": "<p>nakręcanie 10 minut, 1 godzina czasu operacyjnego, ST 35, tryb czuwania</p>"
+                }
+            }
+        },
+        "Clockwork Hopper": {
+            "name": "Mechaniczny Skoczek",
+            "crew": "1 woźnica",
+            "passengers": "2",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 22) lub Rzemiosło (ST 24)",
+            "speed": "Szybkość 35 stóp (zegar)",
+            "description": "<p>Mechaniczny skoczek przypomina kształtem dużego królika, wykonując podskakujące kroki, które omijają przeszkody terenowe, choć podskakujące skoki mogą być wyboiste i powodować chorobę lokomocyjną u niektórych jeźdźców.</p>",
+            "items": {
+                "Hopper": {
+                    "name": "Skoczek",
+                    "description": "<p>Ten pojazd przeskakuje przez teren, poruszając się po nim. Mechaniczny skoczek ignoruje trudny teren z ziemi, skał, gruzu, zboczy i zarośli, a większy trudny teren spowodowany przez te cechy jest normalnym trudnym terenem dla mechanicznego skoczka.</p>"
+                },
+                "Wind-Up": {
+                    "name": "Nakręcanie",
+                    "description": "<p>nakręcanie 10 minut, 1 godzina czasu operacyjnego, ST 22, tryb czuwania</p>"
+                },
+                "Massive Jump": {
+                    "name": "Potężny Skok",
+                    "description": "<p>Pilot związany jest z mechanizmem sprężynowym, który wystrzeliwuje mechanicznego skoczka w powietrze, w wielkim skoku. Pojazd wyskakuje w linii prostej w kierunku, w którym aktualnie zmierza, nie dotykając ziemi i lądując na przestrzeni do 70 stóp do przodu i do 30 stóp w górę. Stworzenia sąsiadujące z przestrzenią, w której wyląduje lej, otrzymują @Damage[4d10[bludgeoning]] obrażeń przy @Check[reflex|dc:22|basic|name:Avoid clockwork hopper] i zostają @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócone} przy krytycznej porażce. Mechaniczny skoczek nie może ponownie użyć Potężnego Skoku przez 1 minutę. Potężny Skok przestaje działać, jeśli mechaniczny skoczek jest @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{Zepsuty}.</p>"
+                }
+            }
+        },
+        "Clockwork Wagon": {
+            "name": "Mechaniczny Wóz",
+            "crew": "1 woźnica",
+            "passengers": "2",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 18) lub Rzemiosło (ST 20)",
+            "speed": "20 stóp (mechanizm)",
+            "description": "<p>Wóz z mechanizmem zegarowym to powolny, nieporęczny wóz z trybikami i kołami zębatymi biegnącymi wzdłuż jego wnętrza i na zewnątrz, co pozwala mu ciągnąć około dwa razy więcej ładunku niż zwykły wóz. Ma jednak mniej miejsca dla pasażerów niż zwykły wóz.</p>",
+            "items": {
+                "Hauler": {
+                    "name": "Transporter",
+                    "description": "<p>Pojazd ten jest przeznaczony do transportu ciężkich ładunków na duże odległości. Może pomieścić 400 ładunków Masowych.</p>"
+                },
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                },
+                "Wind-Up": {
+                    "name": "Nakręcanie",
+                    "description": "<p>nakręcanie 10 minut, 1 godzina czasu operacyjnego, ST 18, tryb czuwania</p>"
+                }
+            }
+        },
+        "Clunkerjunker": {
+            "name": "Złomownik",
+            "crew": "1 woźnica",
+            "passengers": "1",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 16) lub Rzemiosło (ST 18)",
+            "speed": "30 stóp (alchemiczny)",
+            "description": "<p>Ulubiony przez gobliny złomownik to zasadniczo opancerzony wózek zbudowany z rupieci, który wykorzystuje lotne łatwopalne chemikalia, eksplozje i reakcje alchemiczne, aby się poruszać. Chociaż początkowy pomysł jest imponujący, a koszt jego stworzenia jest zaskakująco niski, te złomowiki mają niestety silną tendencję do awarii i zawsze są o jedno złe uderzenie od katastrofy.</p>",
+            "items": {
+                "Volatile Flamethrower": {
+                    "name": "Lotny Miotacz Płomieni",
+                    "description": "<p>Pilot wykonuje w swojej turze czynność składającą się z trzech akcji, aby wyrzucić ogień alchemiczny przez boki pojazdu. Wymaga to trzech kolb pomniejszego ognia alchemicznego, które pilot ładuje do otworu wentylacyjnego w ramach tej czynności. Pilot musi następnie wykonać próbę @Check[flat|dc:5]. W przypadku powodzenia, istoty sąsiadujące z tym pojazdem otrzymują @Damage[1d8[fire]] obrażeń (@Check[reflex|dc:15|basic|name:Avoid Flames]). W przypadku porażki, pojazd wybucha, zadając @Damage[1d8[fire]] obrażeń pilotowi i pasażerom, bez rzutu obronnego.</p>"
+                },
+                "Fall Apart": {
+                    "name": "Rozpad Osłony",
+                    "description": "<p>Gdy pojazd odniesie obrażenia fizyczne, pilot musi wykonać @Check[flat|dc:11] (lub @Check[flat|dc:20], gdy otrzyma trafienie krytyczne). W przypadku porażki opancerzony kadłub pęka, a pojazd traci twardość i otrzymuje karę okolicznościową -4 do KP.</p>"
+                },
+                "Smog": {
+                    "name": "Smog",
+                    "description": "<p>10 stóp. Gdy pojazd jest pilotowany, nieustannie emituje cienką mgiełkę dymu i chemikaliów. Istoty znajdujące się w tej aurze (w tym pilot i pasażerowie) otrzymują karę -1 do testów Percepcji wzrokowej.</p>"
+                }
+            }
+        },
+        "Combat Catamaran": {
+            "name": "Katamaran Bojowy",
+            "crew": "2 woźnice, 5 członków załogi",
+            "passengers": "15",
+            "pilotingCheck": "Natura (ST 33) lub Wiedza o Żeglarstwie (ST 31)",
+            "speed": "pływanie 30 stóp lub 50 stóp przy użyciu spinakerów (wiatr)",
+            "description": "<p>Ten szybki żaglowiec został zaprojektowany do ścigania uciekających statków. Podczas podróży z wiatrem katamaran bojowy może rozłożyć parę ogromnych latawców przypominających spinakery, które znacznie zwiększają jego szybkość.</p>",
+            "items": {
+                "Space": {
+                    "name": "Przestrzeń",
+                    "description": "<p>40 stóp długości, 40 stóp szerokości, 80 stóp wysokości</p>"
+                },
+                "Deploy Spinnakers": {
+                    "name": "Rozstawienie Spinakerów",
+                    "description": "<p>Ten pojazd ma ogromne spinakery przypominające latawce. Rozłożenie i zwinięcie tych spinakerów wymaga udziału dwóch członków załogi, którzy wykonują po 3 akcje na swoją turę. Podczas gdy spinakery są rozłożone, broń zamontowana na uchwytach nie może strzelać.</p>"
+                },
+                "Weapon Mounts": {
+                    "name": "Mocowania Broni",
+                    "description": "<p>Ten pojazd posiada 2 uchwyty na broń, po jednym na każdym z kadłubów. W momencie zakupu uchwyty te są puste. Zamontowanie lub odinstalowanie broni z uchwytu wymaga 1 dnia, pomyślnego wyniku testu @Check[crafting|dc:31] oraz odpowiedniej broni. Uchwyty na broń mogą być wyposażone w ogromną lub mniejszą broń oblężniczą dalekiego zasięgu.</p>"
+                }
+            }
+        },
+        "Combat Kite": {
+            "name": "Latawiec Bojowy",
+            "crew": "1 woźnica",
+            "passengers": "0",
+            "pilotingCheck": "Natura (ST 24) lub Wiedza o Pilotażu (ST 22)",
+            "speed": "latanie 15 stóp (magiczne, wiatr)",
+            "items": {
+                "Cargo Release": {
+                    "name": "Zwolnienie Ładunku",
+                    "description": "<p>Latawiec bojowy może przenosić szybowiec lub do 20 jednostek materiałów. Szybowiec lub materiały można zdalnie zwolnić, wchodząc w interakcję z magiczną linką.</p>"
+                }
+            }
+        },
+        "Combat Transport": {
+            "name": "Transporter Bojowy",
+            "crew": "1 woźnica, 3 członków załogi",
+            "passengers": "40",
+            "pilotingCheck": "Rzemiosło (ST 36) lub Wiedza o Pilotażu (ST 34)",
+            "speed": "latanie 40 stóp (alchemiczny, mechaniczny, wiatr)",
+            "description": "<p>Te ogromne pojazdy wyposażone są w wiele wypełnionych gazem zbiorników i mechanizm zegarowy, który umożliwia szybkie rozmieszczenie żołnierzy na polu bitwy. Dzięki dużemu kadłubowi otoczonemu równie dużymi zbiornikami gazu, transportowce bojowe wykorzystują zarówno zamontowane z tyłu, jak i na spodzie wentylatory zegarowe, aby poruszać się i unosić w powietrzu.</p>",
+            "items": {
+                "Space": {
+                    "name": "Przestrzeń",
+                    "description": "<p>80 stóp długości, 60 stóp szerokości, 30 stóp wysokości</p>"
+                },
+                "Hover": {
+                    "name": "Unoszenie się",
+                    "description": "<p>Transportery bojowe mają sześć dużych wentylatorów z mechanizmem wbudowanych w płaską dolną część nadwozia. Wentylatory te można włączyć po zatrzymaniu pojazdu, aby umożliwić mu zawisnięcie w odległości do 5 stóp od powierzchni, dzięki czemu żołnierze mogą być szybko rozmieszczeni za pomocą przednich i tylnych ramp, niezależnie od charakteru terenu.</p>"
+                },
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                },
+                "Wind-Up": {
+                    "name": "Nakręcanie",
+                    "description": "<p>30 minut nakręcania, 3 godziny pracy, [[/act disable-device dc=34]], tryb czuwania</p>\n<hr />\n<p>Aby mechanizm zegarowy mógł działać, musi zostać nakręcony unikalnym kluczem przez inną istotę. Zajmuje to 1 minutę. Po nakręceniu pozostaje on zdolny do działania przez określony czas, zazwyczaj 24 godziny, po czym staje się nieświadomy swojego otoczenia i nie może działać, dopóki nie zostanie ponownie nakręcony. Niektóre zdolności mechanizmów zegarowych wymagają, aby poświęciły część pozostałego im czasu operacyjnego. Nie mogą poświęcić więcej czasu, niż mają i natychmiast się wyłączają, gdy mają 0 pozostałego czasu. Jeśli nie jest wiadome, kiedy mechanizm zegarowy był ostatnio nakręcony, większość opiekunów nakręca wszystkie swoje mechanizmy o ustalonej porze, zazwyczaj o 8 rano.</p>\n<p>Mechanizm zegarowy, który ma wpis o trybie czuwania w swoim opisie nakręcania, może wejść w tryb czuwania jako czynność trwająca 3 akcje. Czas operacyjny nie zmniejsza się w trybie czuwania, a mechanizm może wyczuwać swoje otoczenie (z karą -2 do Percepcji). Nie może działać, z jednym wyjątkiem: gdy zauważy istotę, może opuścić tryb czuwania jako reakcję (rzucając na inicjatywę, jeśli to wymagane).</p>\n<p>Istota może spróbować Unieszkodliwić Urządzenie, aby nakręcić mechanizm zegarowy w odwrotnym kierunku (z ST podanym w opisie nakręcania). Za każde udane wykonanie tej czynności, mechanizm traci 1 godzinę czasu operacyjnego. Można to zrobić nawet wtedy, gdy mechanizm jest w trybie czuwania.</p>"
+                }
+            }
+        },
+        "Cook's Caravan": {
+            "name": "Karawana Kucharza",
+            "crew": "5 woźniców, 25 członków załogi",
+            "passengers": "50",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 40) lub Natura (ST 42 do ST 45 w zależności od ciągniętych stworzeń)",
+            "speed": "Szybkość najwolniejszego stworzenia ciągnącego (ciągnionego przez 12 Dużych stworzeń)",
+            "description": "<p>Armia podróżuje na własnym żołądku, a ten skład wagonów został zaprojektowany tak, aby ten żołądek był pełny. Składający się z pięciu ciężkich wagonów połączonych elastycznymi korytarzami, ten karawana przewozi prowiant i zapewnia posiłki dla żołnierzy. Wagon prowadzący i środkowy zawierają w pełni wyposażone kuchnie, natomiast drugi i czwarty wagon są wypełnione po brzegi artykułami spożywczymi. Ostatni wagon w karawanie zawiera kocioł i zmywalnię do czyszczenia naczyń kuchennych i talerzy. Na dachu każdego wagonu znajduje się ogród ziołowy, który zapewnia świeże dostawy do wszystkich posiłków, a pod wszystkimi wagonami zamontowano zbiorniki na wodę i piwo. Każda karawana kucharzy przewozi zapasy wystarczające do wyżywienia załogi, pasażerów, 12 dużych stworzeń i 500 żołnierzy przez miesiąc, zanim konieczne będzie ponowne uzupełnienie zapasów.</p>",
+            "items": {
+                "Space": {
+                    "name": "Przestrzeń",
+                    "description": "<p>100 stóp długości, 30 stóp szerokości, 20 stóp wysokości</p>"
+                },
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                }
+            }
+        },
+        "Cutter": {
+            "name": "Kuter",
+            "crew": "1 woźnica, 3 członków załogi",
+            "passengers": "6",
+            "pilotingCheck": "Natura (ST 24), Wiedza o Żeglarstwie (ST 22)",
+            "speed": "pływanie 30 stóp (wiatr)",
+            "items": {
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                }
+            }
+        },
+        "Djong": {
+            "name": "Djong",
+            "crew": "1 woźnica, 400 wioślarzy",
+            "passengers": "100",
+            "pilotingCheck": "Wiedza o Żeglarstwie (ST 34), Dyplomacja (ST 36), lub Zastraszanie (ST 36)",
+            "speed": "pływanie 50 stóp (wiosłowanie, wiatr)",
+            "description": "<p>Djongi to ogromne wielopokładowe statki używane przez Tian-Sing do tranzytu w obrębie archipelagu Minata. Podobnie jak mniejsze karakoa, djongi miały otwarty kadłub, dzięki czemu były bardzo szybkie i wyjątkowo stabilne, mogąc pomieścić setki wioślarzy na pokładach, a także duży trójkątny żagiel na maszcie. Szerokie platformy na djongach czyniły je doskonałymi do przewożenia ładunków, a ich rozmiar i stabilność pozwalały na transport setek wojowników i ich ekwipunku. W czasie pokoju djongi są często wykorzystywane do organizowania ważnych uroczystości i ślubów, podczas których dygnitarze przywożą na swoich djongach liczną świtę, a następnie spływają na tratwach z innymi uczestnikami uroczystości w postaci pływającej wioski.</p>\n<p>Rozmiar djongów jest ograniczony dostępnością dużego drewna wymaganego do postaci każdego z bliźniaczych kadłubów. Wiele gigantycznych drzew nadających się do budowy djongów zostało wyciętych, przez co ocalałe djongi stały się jeszcze cenniejsze, a ich całkowita długość stała się wyznacznikiem statusu ich właścicieli.</p>",
+            "items": {
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                }
+            }
+        },
+        "Duskwood Corvette": {
+            "name": "Korweta z Drewna Zmierzchu",
+            "crew": "1 pilot, 10 crew, 10 rowers",
+            "passengers": "20",
+            "pilotingCheck": "Sailing Lore (DC 28), Diplomacy (DC 31), or Intimidation (DC 31)",
+            "speed": "pływanie 40 stóp (wiosłowanie, wiatr)",
+            "description": "<p>Ten trójmasztowy okręt wojenny zbudowano głównie z wytrzymałego drewna zmierzchu sprowadzanego z Doliny Mrocznego Księżyca w Andoranie. Zanim kapitan floty otrzyma stanowisko na tak cennej jednostce, musi dowieść swojej wartości.</p>",
+            "items": {
+                "Stealthy": {
+                    "name": "Stealthy",
+                    "description": "<p>Due to its ebony coloration, a duskwood corvette is difficult to detect under certain conditions. It is @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} in dim light.</p>"
+                },
+                "Weapon Mounts": {
+                    "name": "Mocowania Broni",
+                    "description": "<p>This vehicle has 2 weapon mounts, one on each side of the vehicle. At purchase, these weapon mounts are initially empty. Installing or uninstalling a weapon into a mount requires 1 day, a successful @Check[crafting|dc:28] check, and an appropriate weapon. The weapon mounts can be equipped with Huge or smaller ranged siege weapons.</p>"
+                }
+            }
+        },
+        "Firefly": {
+            "name": "Świetlik",
+            "crew": "1 woźnica",
+            "passengers": "3",
+            "pilotingCheck": "Wiedza o Pilotażu (ST 20), Arkana (ST 22) lub Rzemiosło (ST 22)",
+            "speed": "unoszenie się 20 stóp (elektryczne, magiczne)",
+            "description": "<p>Świetliki łączą w sobie magię i technologię, wykorzystując magię elektryczności i magnetyzm do unoszenia się tuż nad ziemią. Chociaż świetlik jest bardziej pudełkowaty niż owadzi, swoją nazwę zawdzięcza stałemu blaskowi światła i magii elektryczności, które go zasilają, a także magnesom stabilizującym, które wystają z jego boków mniej więcej w tej samej pozycji, w której znajdowałyby się skrzydła.</p>",
+            "items": {
+                "Flash": {
+                    "name": "Błysk",
+                    "description": "<p>Pilot przeciąża pojazd, powodując błysk światła. Wszystkie istoty znajdujące się w jasnym świetle jego aury muszą wykonać @Check[fortitude|dc:19|name:Avoid flash] lub zostać @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} na 1 minutę. Światło świetlika przygasa na 10 minut, redukując jego blask do 10 stóp przyćmionego światła, podczas którego nie może używać Błysku. Błysk przestaje działać, jeśli świetlik zostanie uszkodzony.</p>"
+                },
+                "Glow": {
+                    "name": "Poświata",
+                    "description": "<p>Napędzany magicznymi błyskawicami pojazd rzuca jasne światło w promieniu 20 stóp i przyćmione światło w promieniu kolejnych 20 stóp.</p>"
+                },
+                "Hover": {
+                    "name": "Unoszenie się",
+                    "description": "<p>Ten pojazd jest utrzymywany w powietrzu przez szybko obracające się śmigła, które pozwalają mu zawisnąć 1 stopę w powietrzu. Nie jest w stanie polecieć wyżej, a gdy pilot zatrzyma magię lub pojazd się zepsuje, opada 1 stopę na ziemię.</p>"
+                }
+            }
+        },
+        "Firework Pogo": {
+            "name": "Pogo z Fajerwerkami",
+            "crew": "1 woźnica",
+            "passengers": "0",
+            "pilotingCheck": "Rzemiosło (ST 21) lub Wiedza o Pilotażu (ST 19)",
+            "speed": "Odrzutowy Skok (Alchemiczny)",
+            "items": {
+                "Jump Jet": {
+                    "name": "Odrzutowy Skok",
+                    "description": "<p>Fajerwerkowe pogo porusza się wyłącznie za pomocą @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Skoku}. Za każdą akcję wydaną na @UUID[Compendium.pf2e.actionspf2e.Item.uS3qDAgOkZ7b8ERL]{Prowadzenie}, pogo wykonuje skok o 20 stóp w poziomie lub 10 stóp w pionie.</p>"
+                },
+                "Unstable Launch": {
+                    "name": "Niestabilne Uruchamianie",
+                    "description": "<p>Kiedy pilot użyje 3 akcji, aby lekkomyślnie @UUID[Compendium.pf2e.actionspf2e.Item.uS3qDAgOkZ7b8ERL]{Prowadzić} fajerwerkowe pogo, emituje ono wybuch płomieni podczas startu, który zadaje @Damage[3d6[fire]] obrażenia pilotowi, samemu pogo i każdej istocie w promieniu 10 stóp (rzut obronny @Check[reflex|dc:19|basic]).</p>"
+                }
+            }
+        },
+        "Floating Camouflage Blind": {
+            "name": "Pływająca Zasłona Maskująca",
+            "crew": "1 woźnica",
+            "passengers": "3",
+            "pilotingCheck": "Rzemiosło (ST 21) lub Wiedza o Żeglarstwie (ST 19",
+            "speed": "pływanie 10 stóp (mechanizm)",
+            "description": "<p>Pływająca zasłona maskująca składa się z drewnianej platformy przymocowanej do pary pontonów i jest napędzana małym silnikiem mechanicznym. Na platformie tej znajdują się cztery niskie ścianki, a płócienny pokrowiec zapewnia ochronę przed czynnikami atmosferycznymi. Zazwyczaj zewnętrzna strona zasłony jest pomalowana tak, aby wtapiała się w otaczającą roślinność. Pływające zasłony maskujące są często umieszczane w pobliżu ujść strategicznych dróg wodnych, aby można było potajemnie monitorować ruch.</p>",
+            "items": {
+                "Wind-Up": {
+                    "name": "Nakręcanie",
+                    "description": "<p>10 minut nakręcania, 1 godzina pracy, [[/act disable-device dc=19]], tryb czuwania</p>\n<hr />\n<p>Aby mechanizm zegarowy mógł działać, musi zostać nakręcony unikalnym kluczem przez inną istotę. Zajmuje to 1 minutę. Po nakręceniu pozostaje on zdolny do działania przez określony czas, zazwyczaj 24 godziny, po czym staje się nieświadomy swojego otoczenia i nie może działać, dopóki nie zostanie ponownie nakręcony. Niektóre zdolności mechanizmów zegarowych wymagają, aby poświęciły część pozostałego im czasu operacyjnego. Nie mogą poświęcić więcej czasu, niż mają i natychmiast się wyłączają, gdy mają 0 pozostałego czasu. Jeśli nie jest wiadome, kiedy mechanizm zegarowy był ostatnio nakręcony, większość opiekunów nakręca wszystkie swoje mechanizmy o ustalonej porze, zazwyczaj o 8 rano.</p>\n<p>Mechanizm zegarowy, który ma wpis o trybie czuwania w swoim opisie nakręcania, może wejść w tryb czuwania jako czynność trwająca 3 akcje. Czas operacyjny nie zmniejsza się w trybie czuwania, a mechanizm może wyczuwać swoje otoczenie (z karą -2 do Percepcji). Nie może działać, z jednym wyjątkiem: gdy zauważy istotę, może opuścić tryb czuwania jako reakcję (rzucając na inicjatywę, jeśli to wymagane).</p>\n<p>Istota może spróbować Unieszkodliwić Urządzenie, aby nakręcić mechanizm zegarowy w odwrotnym kierunku (z ST podanym w opisie nakręcania). Za każde udane wykonanie tej czynności, mechanizm traci 1 godzinę czasu operacyjnego. Można to zrobić nawet wtedy, gdy mechanizm jest w trybie czuwania.</p>"
+                }
+            }
+        },
+        "Flying Fortress": {
+            "name": "Latająca Forteca",
+            "crew": "1 woźnica, 25 członków załogi",
+            "passengers": "100",
+            "pilotingCheck": "Arkana (ST 42) lub Wiedza o Pilotażu (ST 40)",
+            "speed": "latanie 30 stóp (mechaniczny, magiczny, wiatr)",
+            "description": "<p>Ta ogromna latająca forteca, będąca doskonałym centrum dowodzenia na polu bitwy, służy jako platforma do przeprowadzania ataków powietrznych na pozycje wroga na lądzie i morzu. Unosząc się nad pozycjami wroga, latająca forteca może zniszczyć przeciwników, którzy nie dysponują bronią oblężniczą, ostrzeliwując ich linie obrony.</p>",
+            "items": {
+                "Space": {
+                    "name": "Przestrzeń",
+                    "description": "<p>70 stóp długości, 70 stóp szerokości, 80 stóp wysokości</p>"
+                },
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                },
+                "Weapon Mounts": {
+                    "name": "Mocowania Broni",
+                    "description": "<p>Ten pojazd posiada osiem uchwytów na broń, po dwa z każdej strony fortecy. W momencie zakupu uchwyty te są puste. Zamontowanie lub demontaż broni z uchwytu wymaga 1 dnia, pomyślnego wyniku testu @Check[crafting|dc:40] oraz odpowiedniej broni. Uchwyty te mogą być wyposażone w ogromną lub mniejszą broń oblężniczą dalekiego zasięgu.</p>"
+                }
+            }
+        },
+        "Flying Submersible": {
+            "name": "Latająca Łódź Podwodna",
+            "crew": "1 woźnica, 3 członków załogi",
+            "passengers": "30",
+            "pilotingCheck": "Atletyka (ST 38), Wiedza o Pilotażu (ST 38), Wiedza o Żeglarstwie (ST 36)",
+            "speed": "pływanie 30 stóp (alchemiczny, mechaniczny)",
+            "description": "<p>Ten rurowy pojazd lata z pomocą pary dużych balonów wypełnionych gazem. Dzięki napędzanemu mechanizmem zegarowemu śmigłu rufowemu pojazd może poruszać się do przodu, jeśli nie ma silnego wiatru. Po wylądowaniu na wodzie balony są opróżniane i chowane w pojeździe, a śmigło rufowe nadal porusza go po powierzchni wody. Po napełnieniu długiego zbiornika balastowego w kilu pojazdu może on zanurzyć się i poruszać pod wodą. Pojazd może pozostawać pod wodą tylko przez 1 godzinę, po czym musi wynurzyć się, aby uzupełnić zapas tlenu. Broń tego pojazdu znajduje się w specjalnej komorze, która umożliwia jej wystrzelenie i przeładowanie pod wodą.</p>",
+            "items": {
+                "Space": {
+                    "name": "Przestrzeń",
+                    "description": "<p>60 stóp długości, 40 stóp szerokości, 40 stóp wysokości</p>"
+                },
+                "Amphibious": {
+                    "name": "Amfibia",
+                    "description": "<p>Ten pojazd może lądować na wodzie, a następnie zanurzać się na głębokość do 200 stóp.</p>"
+                },
+                "Deploy Balloons": {
+                    "name": "Rozmieszczanie Balonów",
+                    "description": "<p>Woźnica uruchamia dźwignię, która aktywuje mechanizm, aby wystrzelić dwa ogromne balony na uwięzi i napełnić je gazem lżejszym od powietrza. Dzięki temu latająca łódź podwodna zyskuje szybkość lotu wynoszącą 30, ale traci szybkość pływania. Ta transformacja trwa do momentu, aż pilot ponownie wykona tę czynność, aby odłączyć balony.</p>"
+                },
+                "Weapon Mounts": {
+                    "name": "Mocowania Broni",
+                    "description": "<p>Ten pojazd posiada dwa uchwyty na broń. W momencie zakupu uchwyty te są puste. Zamontowanie lub zdemontowanie broni z uchwytu wymaga 1 dnia, pomyślnego wyniku testu @Check[crafting|dc:36] oraz odpowiedniej broni. Uchwyty na broń mogą być wyposażone w ogromną lub mniejszą broń oblężniczą dalekiego zasięgu.</p>"
+                }
+            }
+        },
+        "Galley": {
+            "name": "Galera",
+            "crew": "1 woźnica, 20 wioślarzy",
+            "passengers": "6",
+            "pilotingCheck": "Wiedza o Żeglarstwie (ST 27), Dyplomacja (ST 29), lub Zastraszanie (ST 29)",
+            "speed": "pływanie 30 stóp (wiosłowanie, wiatr)",
+            "items": {
+                "Maneuverable": {
+                    "name": "Zwrotność",
+                    "description": "<p>Z pełną obsadą wykwalifikowanych wioślarzy, galera wiosłowa może szybko skręcać, obracać się w miejscu, a nawet wiosłować do tyłu. Każdy obrót o 90 stopni wykonany w czasie krótszym niż długość pojazdu kosztuje 5 dodatkowych stóp ruchu. Pojazd może wiosłować do tyłu nie szybciej niż z szybkością równą połowie jego szybkości i nie może skręcać podczas wiosłowania do tyłu.</p>"
+                }
+            }
+        },
+        "Geobukseon": {
+            "name": "Żółwi Okręt",
+            "crew": "1 woźnica, 80 wioślarzy",
+            "passengers": "50",
+            "pilotingCheck": "Wiedza o Żeglarstwie (ST 30), Dyplomacja (ST 32), lub Zastraszanie (ST 32)",
+            "speed": "pływanie 30 stóp (wiosłowanie)",
+            "description": "<p>Te przysadziste okręty są zbudowane z ochronną powłoką przypominającą skorupę na pokładzie, zamiast otwartego głównego pokładu większości żaglowców. W pełni zakryty pokład chroni 80 wioślarzy i 50 żołnierzy przed strzałami i bronią zapalającą. Dodatkowo, ten opancerzony pokład jest pokryty żelaznymi kolcami, aby zniechęcić wrogów do prób wejścia na pokład.</p>\n<p>Na dziobie statku znajduje się głowa smoka, która może emitować dym siarkowy, aby skutecznie ukryć swój ruch w walce w zwarciu. Poniżej głowy smoka zamontowana jest duża kotwica z drewnianym grzebieniem w kształcie twarzy, której można użyć do taranowania wrogich statków.</p>",
+            "items": {
+                "Smoking Breath": {
+                    "name": "Dymne Zionięcie",
+                    "description": "<p>Kiedy żółwi okręt się zatrzyma, zostaje @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} dymem na 1 rundę lub do czasu kolejnego ruchu. Żółwi okręt nie może użyć tego przysłoniętego dymu, aby @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukryć się} lub @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradać się}.</p>"
+                },
+                "Turtleback Spikes": {
+                    "name": "Żółwiowe Kolce",
+                    "description": "<p>Dach żółwiowego okrętu jest trudnym i niebezpiecznym terenem. Istota, która porusza się po dachu, otrzymuje @Damage[1d6[piercing]] obrażeń za każdy kwadrat tego obszaru, na który się porusza. @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócenie} na dach żółwiowego okrętu zadaje @Damage[5d6[piercing]] obrażeń.</p>"
+                }
+            }
+        },
+        "Glider": {
+            "name": "Szybowiec",
+            "crew": "1 woźnica",
+            "pilotingCheck": "Wiedza o Pilotażu (ST 14) lub Natura (ST 16)",
+            "speed": "latanie 25 stóp (wiatr)",
+            "items": {
+                "Starting Drop": {
+                    "name": "Początkowy Spadek",
+                    "description": "<p>Jedynym sposobem na wystrzelenie szybowca jest skok ze stromego wzniesienia przy sprzyjającym stanie wiatru. Szybowiec jest niekontrolowany i spada o 60 stóp co rundę, dopóki pilotowi nie uda się @UUID[Compendium.pf2e.actionspf2e.Item.yh9O9BQjwWrAIiuf]{Przejąć kontroli}. Jeśli szybowiec uderzy o ziemię przed udanym przejęciem kontroli przez pilota, pilot i szybowiec otrzymają obrażenia od upadku.</p>"
+                }
+            }
+        },
+        "Helepolis": {
+            "name": "Helepolis",
+            "crew": "1 woźnica, 200 obrotników, 3000 popychaczy",
+            "passengers": "306",
+            "pilotingCheck": "Dyplomacja (ST 37), Zastraszanie (ST 37), lub Wiedza o Wojnie (ST 35)",
+            "speed": "10 stóp (pchany, obracany)",
+            "description": "<p>Do obracania kabestanu helepolis wykorzystuje zarówno napęd pchany, jak i obracany. Napęd skrętny wykorzystuje te same zasady, co napęd wiosłowy. Napęd pchany wykorzystuje te same zasady, co napęd ciągniony.</p>",
+            "items": {
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                },
+                "Tiered": {
+                    "name": "Warstwowy",
+                    "description": "<p>Helepolis ma sześć poziomów. Załoga działa na dolnym poziomie, obracając gigantyczny kabestan. Na tym poziomie znajduje się miejsce dla maksymalnie sześciu pasażerów (wystarczające dla pełnej załogi ciężkiej balisty oblężniczej; patrz Uzbrojenie). Każdy z pozostałych pięciu poziomów może pomieścić do 60 pasażerów. Poziomy mają pełnić funkcję ochronną i zapewniać osobom znajdującym się w helepolis większą osłonę (lub standardową osłonę, jeśli helepolis jest @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{Zepsute}). Masywna drabina biegnie ukośnie przez środek helepolis, od przedniej części górnej kondygnacji do tylnej części dolnej kondygnacji. Drabina jest wystarczająco szeroka, by mogło się po niej wspinać jednocześnie dwóch członków załogi lub pasażerów.</p>"
+                },
+                "Weaponry": {
+                    "name": "Wyposażenie w Broń",
+                    "description": "<p>Wieża oblężnicza jest wypełniona po brzegi bronią oblężniczą - zazwyczaj ciężkimi balistami na pierwszym i drugim poziomie oraz balistami na trzecim, czwartym i piątym. Cena tej broni jest wliczona w cenę helepolis. Budując helepolis, możesz zastąpić dowolną z tych broni inną bronią oblężniczą o niższej cenie. Jeśli chcesz droższą broń oblężniczą, musisz ją zakupić osobno. Ze względu na strukturę helepolis, każda znajdująca się w nim broń oblężnicza musi wystrzelić swój ładunek na wprost. Na przykład, balista lub sprężynowiec mogą działać w helepolis, ale nie katapulta czy trebusz. Pasażerowie helepolis mogą obsługiwać tę broń oblężniczą.</p>"
+                }
+            }
+        },
+        "Hellclad Trireme": {
+            "name": "Piekielna Triera Pancerna",
+            "crew": "1 pilot, 10 crew, 10 rowers",
+            "passengers": "20",
+            "pilotingCheck": "Sailing Lore (DC 31), Diplomacy (DC 33), or Intimidation (DC 33)",
+            "speed": "pływanie 30 stóp (wiosłowanie, wiatr)",
+            "description": "<p>Ten imponujący okręt wojenny słynie z tego, że gdy na otwory wiosłowe opadają najeżone kolcami płyty z czernionego żelaza, staje się niepowstrzymanym pancernikiem. Większość piekielnych trier pancernych zdobią groźne galiony w kształcie wrzeszczących diabłów.</p>",
+            "items": {
+                "Armor of Nessus": {
+                    "name": "Armor of Nessus",
+                    "description": "<p>Over the course of 1 minute, the ship's crew lowers spiky metal plates across key sections of the hull. The ship gains a +2 circumstance bonus to its AC and immunity to precision damage. Its collision damage becomes piercing damage. Its weakness to fire is reduced to 5, but its swim Speed is reduced to 15 feet and it can no longer be rowed. The crew can retract the plates by taking another minute.</p>"
+                },
+                "Weapon Mounts": {
+                    "name": "Mocowania Broni",
+                    "description": "<p>This vehicle has 2 weapon mounts, one on each side of the vehicle. At purchase, these weapon mounts are initially empty. Installing or uninstalling a weapon into a mount requires 1 day, a successful @Check[crafting|dc:31] check, and an appropriate weapon. The weapon mounts can be equipped with Huge or smaller ranged siege weapons.</p>"
+                }
+            }
+        },
+        "Hillcross Glider": {
+            "name": "Szybowiec Wzgórzowy",
+            "crew": "1 woźnica",
+            "pilotingCheck": "Wiedza o Pilotażu (ST 19) lub Natura (ST 21)",
+            "speed": "latanie 35 stóp (wiatr)",
+            "description": "<p>Szybowce z Hillcross wykonuje się z kości i naciągniętych skór, wiąże ścięgnami i uszczelnia klejem z tłuszczu zwierzęcego.</p>",
+            "items": {
+                "Starting Drop": {
+                    "name": "Początkowy Spadek",
+                    "description": "<p>Jedynym sposobem na wystrzelenie szybowca wzgórzowego jest skok ze stromego wzniesienia przy sprzyjającym stanie wiatru. Szybowiec jest niekontrolowany i spada o 60 stóp co rundę, dopóki pilotowi nie uda się @UUID[Compendium.pf2e.actionspf2e.Item.yh9O9BQjwWrAIiuf]{Przejąć kontroli}. Jeśli szybowiec uderzy o ziemię przed przejęciem kontroli przez pilota, pilot i szybowiec otrzymają obrażenia od upadku.</p>"
+                }
+            }
+        },
+        "Hot Air Balloon": {
+            "name": "Balon na gorące powietrze",
+            "crew": "1 woźnica",
+            "passengers": "5",
+            "pilotingCheck": "Wiedza o Pilotażu (ST 16) lub Natura (ST 18)",
+            "speed": "latanie 20 stóp (wiatr)",
+            "items": {
+                "Drifter": {
+                    "name": "Dryfowanie",
+                    "description": "<p>Balon na ogrzane powietrze nie jest sterowany i polega na sprzyjających prądach wiatru, które niosą go we właściwym kierunku. Jeśli pilot nie utrzyma kontroli nad balonem na ogrzane powietrze, balon dryfuje zgodnie z kierunkiem wiatru, poruszając się z szybkością do czterech razy większą niż jego szybkość w każdej rundzie, zgodnie z ustaleniami MG.</p>"
+                }
+            }
+        },
+        "Ice Breaker": {
+            "name": "Lodołamacz",
+            "crew": "1 woźnica, 25 członków załogi",
+            "passengers": "100",
+            "pilotingCheck": "Arkana (ST 42) lub Wiedza o Żeglarstwie (ST 40)",
+            "speed": "pływać 40 stóp lub 20 stóp w grubej pokrywie lodowej (mechaniczny, magiczny)",
+            "description": "<p>Zimniejsze oceany często pokryte są grubą warstwą lodu morskiego, co stanowi naturalną barierę dla ataków i bombardowań z morza. Aby temu przeciwdziałać, a także aby zaopatrywać oddziały w tych obszarach, inżynierowie zaprojektowali potężne lodołamacze napędzane parą. Napędzane tuzinem kotłów parowych rozpalanych tajemniczymi płomieniami statki te mogą przedzierać się przez grube pola lodowe, które zmiażdżyłyby większość jednostek pływających, pozostawiając za sobą otwarty kanał, którym mogą płynąć inne statki.</p>",
+            "items": {
+                "Space": {
+                    "name": "Przestrzeń",
+                    "description": "<p>120 stóp długości, 40 stóp szerokości, 50 stóp wysokości</p>"
+                },
+                "Ice Passage": {
+                    "name": "Przejście przez lód",
+                    "description": "<p>Statek ten może poruszać się po lodzie morskim o grubości do 20 stóp, pozostawiając za sobą otwartą wodę.</p>"
+                },
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                },
+                "Weapon Mounts": {
+                    "name": "Mocowania Broni",
+                    "description": "<p>Ten pojazd posiada osiem uchwytów na broń: po jednym na dziobie i rufie oraz po trzy z każdej strony. W momencie zakupu uchwyty te są puste. Zamontowanie lub demontaż broni z uchwytu wymaga 1 dnia, pomyślnego wyniku testu @Check[crafting|dc:40] oraz odpowiedniej broni. Uchwyty mogą być wyposażone w broń oblężniczą o zasięgu dalekim, wielkości Wielkiej lub mniejszej.</p>"
+                }
+            }
+        },
+        "Iceboat": {
+            "name": "Łódź Lodowa",
+            "crew": "1 woźnica, 1 załoga",
+            "passengers": "2",
+            "pilotingCheck": "Natura (ST 24) lub Wiedza o Żeglarstwie (ST 22)",
+            "speed": "50 stóp na lodzie (wiatr), pływanie 30 stóp (wiatr)",
+            "description": "<p>Oprócz żeglugi po otwartych wodach, statek ten może również poruszać się z dużą szybkością po zamarzniętych rzekach, jeziorach, oceanach i fiordach.</p>",
+            "items": {
+                "Ice Traverser": {
+                    "name": "Trawers Lodowy",
+                    "description": "<p>Lód nie stanowi trudnego terenu dla łodzi lodowych. Nie są one jednak w stanie poruszać się po lądzie, chyba że jest on całkowicie pokryty lodem.</p>"
+                },
+                "Steel Keel": {
+                    "name": "Stalowy Kadłub",
+                    "description": "<p>Łodzie lodowe mają stalowe ostrza przymocowane do kilów i wysięgników, które umożliwiają im poruszanie się po lodzie z ogromną szybkością.</p>"
+                }
+            }
+        },
+        "Ironclad": {
+            "name": "Pancernik",
+            "crew": "1 woźnica, 19 członków załogi",
+            "passengers": "30",
+            "pilotingCheck": "Arkana (ST 42) lub Wiedza o Żeglarstwie (ST 40)",
+            "speed": "pływanie 40 stóp (magiczne)",
+            "description": "<p>Ta ciężka kanonierka posiada solidne drewniane belki pokryte grubymi płytami żelaznymi, połączonymi nitami, które chronią części statku znajdujące się powyżej linii wodnej. Belki te są nachylone pod kątem do wewnątrz, aby zmniejszyć skuteczność pocisków oblężniczych i wystrzałów armatnich. Statek jest napędzany przez dwie pary śrub napędzanych parą z kotłów, które są magicznie rozpalane, wydzielając świecący niebieski dym przez dwie pary kominów. Pancerniki są tak potężne, że jeden z nich był w stanie samodzielnie zablokować cały port przed bardziej tradycyjnymi drewnianymi statkami.</p>",
+            "items": {
+                "Space": {
+                    "name": "Przestrzeń",
+                    "description": "<p>100 stóp długości, 60 stóp szerokości, 20 stóp wysokości</p>"
+                },
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                },
+                "Weapon Mounts": {
+                    "name": "Mocowania Broni",
+                    "description": "<p>Ten pojazd posiada cztery uchwyty na broń, po dwa z każdej strony pojazdu. W momencie zakupu uchwyty te są puste. Zamontowanie lub zdemontowanie broni z uchwytu wymaga 1 dnia, pomyślnego wyniku testu @Check[crafting|dc:40] oraz odpowiedniej broni. Uchwyty mogą być wyposażone w ogromną lub mniejszą broń oblężniczą dalekiego zasięgu.</p>"
+                }
+            }
+        },
+        "Karakoa": {
+            "name": "Karakoa",
+            "crew": "1 woźnica, 20 wioślarzy",
+            "passengers": "40",
+            "pilotingCheck": "Wiedza o Żeglarstwie (ST 20) lub Atletyka (ST 22)",
+            "speed": "pływanie 40 stóp (wiosłowanie, wiatr)",
+            "description": "<p>Karakoa to duże, dwukadłubowe statki używane przez Tian-Sing do przemieszczania się po ogromnym archipelagu Minata. Szybkie i wytrzymałe karakoa różnią się od innych statków Tian tym, że są wyposażone w platformy do transportu wojowników i walki na morzu. W czasie pokoju są również wykorzystywane jako statki handlowe, mogące przewozić towary i pasażerów. Choć są zdolne do przemierzania oceanów, ich otwarty kadłub może słabo sprawdzać się na wzburzonym morzu, ponieważ łamiące się fale mogą zalać jednostkę.</p>",
+            "items": {
+                "Weakness 10 fire until broken": {
+                    "name": "Podatność na ogień 10 do czasu rozbicia"
+                }
+            }
+        },
+        "Longship": {
+            "name": "Drakkar",
+            "crew": "1 woźnica, 10 wioślarzy",
+            "passengers": "4",
+            "pilotingCheck": "Wiedza o Żeglarstwie (ST 26), Dyplomacja (ST 28) lub Zastraszanie (ST 28)",
+            "speed": "pływanie 40 stóp (wiosłowanie, wiatr)",
+            "items": {
+                "Maneuverable": {
+                    "name": "Zwrotność",
+                    "description": "<p>Z pełną obsadą wykwalifikowanych wioślarzy, drakkar może szybko skręcać, obracać się w miejscu, a nawet wiosłować do tyłu. Każdy obrót o 90 stopni wykonany w czasie krótszym niż długość pojazdu kosztuje 5 dodatkowych stóp ruchu. Pojazd może wiosłować do tyłu nie szybciej niż z szybkością równą połowie jego szybkości i nie może skręcać podczas wiosłowania do tyłu.</p>"
+                }
+            }
+        },
+        "Medical Wagon": {
+            "name": "Wagon Medyczny",
+            "crew": "1 woźnica, 1 załoga",
+            "passengers": "1",
+            "speed": "Szybkości najwolniejszej ciągnącej istoty (ciągniętej przez 1 Dużą istotę)",
+            "description": "<p>W pobliżu pola bitwy często można spotkać wozy medyczne. Wozy te przewożą różne zwykłe i magiczne środki medyczne, a obsługuje je zazwyczaj lekarz. Z tyłu wozu zamontowane jest małe nosze służące do transportu personelu lub jako stół operacyjny w nagłych wypadkach.</p>",
+            "items": {
+                "Enhanced Medicinal Tools": {
+                    "name": "Ulepszone Narzędzia Medyczne",
+                    "description": "<p>Podczas próby wykonania testu Medycyny wewnątrz wagonu medycznego otrzymujesz premię +2 przedmiotu.</p>"
+                }
+            }
+        },
+        "Mobile Command Post": {
+            "name": "Mobilne Stanowisko Dowodzenia",
+            "crew": "1 woźnica, 9 członków załogi",
+            "passengers": "40",
+            "pilotingCheck": "Arkana (ST 37), Rzemiosło (ST 37), lub Wiedza o Prowadzeniu Pojazdów (ST 35)",
+            "speed": "20 stóp (mechanizm, magiczny)",
+            "description": "<p>Ten użytkowy pojazd przypomina mały obóz, wyposażony w bariery ochronne, kuchnię, sypialnie i wydzielone biura, a wszystko to zamontowane na żelaznych belkach. Pod belkami znajduje się szereg kół zębatych i kół, otoczonych solidnym łańcuchem wykonanym z żelaznych płyt. Łańcuchy te umożliwiają mobilnemu stanowisku dowodzenia poruszanie się po każdym terenie, choć w wolnym tempie. Po zajęciu pozycji gąsienice składają się, umożliwiając oparcie podstawy pojazdu na ziemi, zapewniając jednocześnie dodatkową ochronę po bokach pojazdu.</p>",
+            "items": {
+                "Space": {
+                    "name": "Przestrzeń",
+                    "description": "<p>90 stóp długości, 50 stóp szerokości, 20 stóp wysokości</p>"
+                },
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                }
+            }
+        },
+        "Mobile Inn": {
+            "name": "Mobilny Zajazd",
+            "crew": "1 woźnica",
+            "passengers": "3 (can hold up to 5 by stripping accommodations)",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 24) lub Rzemiosło (ST 26)",
+            "speed": "Szybkość 30 stóp (alchemiczny)",
+            "description": "<p>Mobilny zajazd to kolejny krok naprzód w stosunku do opancerzonego powozu, zapewniający ograniczone wygody zwykłego (i ciasnego) zajazdu, aby uczynić dalekie podróże bardziej znośnymi dla zamożnych podróżników. Zasadniczo jest to niewielka gospoda na kołach, napędzana alchemicznymi katalizatorami i silnikiem parowym, wyposażona w kuchenkę, szafkę, umywalkę, stół, dwie ławki i kompaktowe poddasze sypialne wystarczająco duże, by pomieścić cztery osoby. Można go zmodyfikować, aby pomieścić jednego pasażera w znacznie większym komforcie lub z łatwością pomieścić 5 pasażerów, usuwając dodatki.</p>"
+        },
+        "Necro Roamer": {
+            "name": "Nekrowędrowiec",
+            "crew": "1 woźnica, 2 członków załogi",
+            "passengers": "3",
+            "pilotingCheck": "Arkana (ST 36) lub Wiedza o Prowadzeniu Pojazdów (ST 34)",
+            "speed": "30 stóp (magiczne)",
+            "description": "<p>Ten pojazd, ulubiony przez nekromantów, to mocno ufortyfikowana, opancerzona drewniana szopa zamontowana na nogach tuzina nieumarłych stworzeń.</p>",
+            "items": {
+                "Weapon Mounts": {
+                    "name": "Mocowania Broni",
+                    "description": "<p>Ten pojazd posiada dwa uchwyty na broń na dachu. W momencie zakupu uchwyty te są puste. Zamontowanie lub zdemontowanie broni z uchwytu wymaga 1 dnia, pomyślnego wyniku testu @Check[crafting|dc:36] oraz odpowiedniej broni. Uchwyty te mogą być wyposażone w duże lub mniejsze bronie oblężnicze.</p>"
+                }
+            }
+        },
+        "Nighthawk": {
+            "name": "Nocny Łowca",
+            "crew": "1 woźnica",
+            "passengers": "6",
+            "pilotingCheck": "Atletyka (ST 29) lub Wiedza o Pilotażu (ST 27)",
+            "speed": "latanie 35 stóp (wiatr)",
+            "items": {
+                "Aerial Launch": {
+                    "name": "Powietrzny Zrzut",
+                    "description": "<p>Nocny łowca może być przenoszony do walki pod większym statkiem powietrznym i zrzucany z większych wysokości.</p>"
+                }
+            }
+        },
+        "Raft": {
+            "name": "Tratwa",
+            "crew": "1 woźnica",
+            "passengers": "4",
+            "pilotingCheck": "Atletyka (ST 14) lub Wiedza o Żeglarstwie (ST 12)",
+            "speed": "pływanie 10 stóp (wiosłowanie)",
+            "items": {
+                "Portaged": {
+                    "name": "Przenoszony",
+                    "description": "<p>Tratwa może być przenoszona lądem przez 2 Średnie stworzenia lub 1 Duże stworzenie. Te stworzenia są obciążone.</p>"
+                }
+            }
+        },
+        "Rowboat": {
+            "name": "Łódź z wiosłami",
+            "crew": "1 woźnica",
+            "passengers": "2",
+            "pilotingCheck": "Atletyka (ST 16) lub Wiedza o Żeglarstwie (ST 14)",
+            "speed": "pływanie 20 stóp (wiosłowanie)",
+            "items": {
+                "Portaged": {
+                    "name": "Przenoszony",
+                    "description": "<p>Łódź wiosłowa może być transportowana drogą lądową przez 2 Średnie stworzenia lub 1 Duże stworzenie. Stworzenia te są przy tym obciążone.</p>"
+                }
+            }
+        },
+        "Sailing Ship": {
+            "name": "Żaglówka",
+            "crew": "1 woźnica, 8 członków załogi",
+            "passengers": "10",
+            "pilotingCheck": "Wiedza o Żeglarstwie (ST 26), Dyplomacja (ST 28) lub Zastraszanie (ST 28)",
+            "speed": "pływanie 40 stóp (wiatr)",
+            "items": {
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                }
+            }
+        },
+        "Sand Barge": {
+            "name": "Barka Piaskowa",
+            "crew": "1 woźnica, 2 członków załogi",
+            "passengers": "5",
+            "pilotingCheck": "Dyplomacja (ST 24), Zastraszanie (ST 24) lub Wiedza o Żeglarstwie (ST 22)",
+            "speed": "40 stóp (wiosłowanie, wiatr)",
+            "items": {
+                "Sand Skimmer": {
+                    "name": "Piaskowe Przemieszczanie",
+                    "description": "<p>Barka piaskowa może równie dobrze poruszać się po piasku, wodzie i ruchomych piaskach, ale nie może przemierzać stałego gruntu.</p>"
+                }
+            }
+        },
+        "Sand Diver": {
+            "name": "Piaskowy Nurek",
+            "crew": "1 woźnica",
+            "passengers": "2",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 18) lub Rzemiosło (ST 20)",
+            "speed": "20 stóp, kopanie 10 stóp (alchemiczna)",
+            "description": "<p>Nurek piaskowy to pojazd w kształcie skorpiona, który wykorzystuje reakcje alchemiczne do napędzania się. Struktura przypominająca ogon działa jak radiator i uwalnia opary alchemiczne za nurkiem podczas kopania. Zamiast szczypiec ma dwa mechanizmy z przodu, które pozwalają mu kopać w piasku.</p>",
+            "items": {
+                "Shard Trail": {
+                    "name": "Szlak Odłamków",
+                    "description": "<p>Nurek piaskowy może jedynie @UUID[Compendium.pf2e.actionspf2e.Item.H6v1VgowHaKHnVlG]{Przekopywać się} przez piasek, wykorzystując ciepło i płomień ze swojego alchemicznego rdzenia do powolnego przekopywania się. Pozostawione opary alchemiczne zostają uwięzione pod ziemią, tymczasowo katalizując fragmenty piasku w produkt uboczny przypominający szkło. Stworzenia, które przedostaną się przez przestrzeń, przez którą ten pojazd przedostał się w ciągu ostatnich 24 godzin, otrzymują @Damage[1d12[piercing]] obrażeń od odłamków (@Check[fortitude|dc:17|basic|name:Avoid shards]). Stworzenie, które kontynuuje zagrzebywanie się w tej samej przestrzeni, w której ostatnio zagrzebał się nurek, musi kontynuować próbę wykonania tego rzutu obronnego za pierwszym razem w każdej rundzie, w której zagrzebuje się w odłamkach.</p>"
+                },
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                }
+            }
+        },
+        "Sand Racer": {
+            "name": "Ścigacz Piaskowy",
+            "crew": "1 woźnica",
+            "passengers": "1",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 30), Rzemiosło (ST 35), lub Arkana (ST 36)",
+            "speed": "90 stóp (thasteron)",
+            "items": {
+                "Burning Exhaust": {
+                    "name": "Spaliny",
+                    "description": "<p>Wykonaj dwuakcyjny test pilotażu, aby poprowadzić piaskowy ścigacz.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Piaskowy ścigacz porusza się z prędkością odpowiadającą jego Szybkości i może się normalnie obracać. Wybierz maksymalnie dwie istoty, do których piaskowy ścigacz przylegał w momencie rozpoczęcia ruchu. Obie te istoty otrzymują @Damage[6d6[fire]] obrażeń od płonących spalin piaskowego ścigacza (@Check[reflex|dc:30|basic]).</p>\n<p><strong>Sukces</strong> Jak krytyczny sukces, ale wybierz tylko jedną istotę.</p>\n<p><strong>Porażka</strong> Jak sukces, ale istota zyskuje premię +4 do rzutu obronnego na Refleks, a piaskowy ścigacz porusza się w linii prostej.</p>\n<p><strong>Krytyczna Porażka</strong> Nie udaje ci się zdmuchnąć żadnych stworzeń płonącymi spalinami. Piaskowy ścigacz porusza się w linii prostej i staje się niekontrolowany.</p>"
+                },
+                "Speed Boost": {
+                    "name": "Zwiększenie Prędkości",
+                    "description": "<p><strong>Częstotliwość</strong> raz na 10 minut</p><hr /><p><strong>Efekt</strong> Woźnica uruchamia wtrysk thasteronu bezpośrednio do silnika piaskowego ścigacza, aby na krótko zwiększyć jego szybkość. Na 1 rundę szybkość piaskowego ścigacza wzrasta do 180 stóp, wszystkie testy pilotażu z piaskowym ścigaczem zyskują cechę nieostrożność, a woźnica zyskuje +2 okoliczności do wszelkich testów Akrobatyki lub pilotażu wykonywanych w celu pokonania określonych wyzwań. Zwiększenie szybkości jest strasznie nieefektywne i zużywa paliwo na cały dzień.</p>"
+                },
+                "Exploratory Kit": {
+                    "name": "Zestaw Badawczy",
+                    "description": "<p>Piaskowe ścigacze zostały zbudowane, aby pomóc w długodystansowej eksploracji piaszczystych pustkowi Akitonu i mogą pomieścić 14 dni @UUID[Compendium.pf2e.equipment-srd.Item.L9ZV076913otGtiB]{Racji} dla średniego stworzenia i 14 dni paliwa. Posiadają również mały schowek z przodu, przeznaczony do przechowywania @UUID[Compendium.pf2e.equipment-srd.Item.vLGDUFrg4yGzpTQX]{Zestawu naprawczego} i części zamiennych do delikatniejszych elementów maszyn.</p>"
+                }
+            }
+        },
+        "Sandsailer": {
+            "name": "Żaglowiec piaskowy",
+            "crew": "1 woźnica, 2 członków załogi",
+            "passengers": "6",
+            "pilotingCheck": "Atletyka (ST 39), Wiedza o Prowadzeniu Pojazdów (ST 34), Wiedza o Żeglarstwie (ST 34), lub Natura (ST 39)",
+            "speed": "80 stóp (wiatr)"
+        },
+        "Sea Fort": {
+            "name": "Morski Fort",
+            "crew": "1 woźnica, 8 członków załogi",
+            "passengers": "10",
+            "pilotingCheck": "Arcana (DC 29) or Sailing Lore (DC 27)",
+            "speed": "swim 15 feet (magical)",
+            "description": "<p>Morskie forty to olbrzymie masy stali utrzymywane na wodzie dzięki magii. Stworzyła je armada Corentynu do utrzymywania blokad. Choć nie są szczególnie szybkie ani zwrotne, trudno je zlekceważyć ze względu na wysoką odporność na uszkodzenia i możliwość zwiększenia zasięgu za pomocą dodatkowych murów. Floty często kotwiczą je w obronie wąskiego kanału lub zagrożonego celu na lądzie albo zapewniają za ich pomocą osłonę mniejszym, zwinniejszym jednostkom szykującym się do ataku.</p>",
+            "items": {
+                "Extend Blockade": {
+                    "name": "Extend Blockade",
+                    "description": "<p>The pilot deploys steel walls that extend from the hull of the ship by 50 feet in each direction, increasing its length to 250 feet. The sea fort can Extend Blockade only while its swim Speed is 0, and Extend Blockade can't be active at the same time as Raise Ramparts.</p>"
+                },
+                "Hunker Down": {
+                    "name": "Hunker Down",
+                    "description": "<p>The pilot drops the sea fort's anchor, reducing its swim Speed to 0 and securing it to its current position in the sea. While anchored, it gains a +2 circumstance bonus to its AC and Fortitude saving throws. The pilot can use this activity again to raise the anchor.</p>"
+                },
+                "Raise Ramparts": {
+                    "name": "Wznieść Wały",
+                    "description": "<p>The pilot deploys magnetized steel walls that extend from the sea fort's sides, increasing its height to 60 feet. The ramparts have an AC of 20, Hardness 10, and 80 HP (BT 40). Thanks to the magnetic runes, metal projectiles fired at the sea fort strike the ramparts first and can't damage the ship itself until they're broken. The sea fort can Raise Ramparts only while its swim Speed is 0, and Raise Ramparts can't be active at the same time as Extended Blockade. If the ramparts are destroyed, Raise Ramparts can't be used until they're repaired.</p>"
+                }
+            }
+        },
+        "Second Kiss": {
+            "name": "Drugi Pocałunek",
+            "crew": "1 woźnica, 3 członków załogi",
+            "passengers": "8",
+            "pilotingCheck": "Wiedza o Pilotażu (ST 30) lub Rzemiosło (ST 32)",
+            "speed": "latanie 30",
+            "description": "<p>Drugi Pocałunek to masywny, usztywniony sterowiec. Owalna powłoka z tkaniny rozciągnięta na drewniano-metalowej ramie zawiera tuzin zamkniętych poduszek gazowych z floraniną, które zapewniają siłę nośną statku. Para napędzanych mechanizmem zegarowym śmigieł zamontowanych w gondolach po obu stronach kabiny załogi zapewnia ruch do przodu. Załoga steruje statkiem za pomocą sterów i lotek w czterech masywnych płetwach ogonowych.</p>",
+            "items": {
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                }
+            }
+        },
+        "Shadow Chaser": {
+            "name": "Łowca Cieni",
+            "crew": "1 woźnica, 4 członków załogi",
+            "passengers": "4",
+            "pilotingCheck": "Arcana (DC 24), Sailing Lore (DC 22), or Stealth (DC 24)",
+            "speed": "wim 40 feet (magical)",
+            "description": "<p>Okręt typu <em>łowca cieni</em> może pływać zarówno po powierzchni, jak i pod wodą, korzystając z maskującej magii, by zbierać informacje o statkach i wodnych stworzeniach. <em>Łowców cieni</em> zaprojektowano do obserwacji, więc zwykle unikają bezpośrednich starć, zwabiając ścigające je jednostki w pobliże silniej uzbrojonych okrętów nawodnych.</p>",
+            "items": {
+                "Air Bubble": {
+                    "name": "Bańka Powietrza",
+                    "description": "<p><strong>Frequency</strong> once per hour</p><hr /><p><strong>Effect</strong> The pilot activates runes that generate an air bubble around the ship for 10 minutes. The thickened air allows creatures on board to breathe while the shadow chaser is Submerged and deflects projectiles, granting the vehicle a +2 circumstance bonus to AC against physical ranged attacks.</p>",
+                    "selfEffect": "Efekt: Bańka Powietrza"
+                },
+                "Submerge": {
+                    "name": "Zanurzenie",
+                    "description": "<p>The <em>shadow chaser</em> sinks 20 feet below the water's surface, becoming @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} to all creatures and objects on the surface. This activity can be used again to return to the surface, and if the vehicle is below another creature or object, the contact is treated as a collision.</p>"
+                }
+            }
+        },
+        "Shark Diver": {
+            "name": "Nurek Rekinowy",
+            "crew": "1 woźnica, 4 członków załogi",
+            "passengers": "6",
+            "pilotingCheck": "Rzemiosło (ST 30) lub Wiedza o Pilotażu (ST 28)",
+            "speed": "Pływanie 40 stóp (alchemiczny)",
+            "items": {
+                "Electrify": {
+                    "name": "Elektryfikacja",
+                    "description": "<p><strong>Częstotliwość</strong> raz na minutę</p>\n<hr />\n<p><strong>Efekt</strong> Dwóch członków załogi wykonuje w swojej turze 2 akcyjną aktywność, aby wyemitować impuls elektryczny, który zadaje obrażenia @Damage[6d6[electricity]] wszystkim istotom w promieniu @Template[emanation|distance:10]{10 stóp} od nurka rekinowego. Załoga i pasażerowie nurka rekinowego pozostają nienaruszeni. Dotknięte istoty muszą wykonać rzut obronny @Check[fortitude|dc:28|basic].</p>"
+                },
+                "Submersible": {
+                    "name": "Zanurzalny",
+                    "description": "<p>Nurek rekinowy może przemieszczać się pod powierzchnią wody, przenosząc zbiornik powietrza odpowiedni do utrzymania 11 średnich stworzeń przez maksymalnie 24 godziny. Nurek rekinowy może bezpiecznie dotrzeć na głębokość do 300 stóp. W przypadku uszkodzenia, nurek rekinowy traci powietrze ze swojego zbiornika, zmniejszając jego zapas o 10 minut na rundę. Uszkodzony nurek rekinowy ma maksymalną głębokość zmniejszoną o połowę.</p>"
+                }
+            }
+        },
+        "Siege Barge": {
+            "name": "Barka Oblężnicza",
+            "crew": "1 woźnica, 4 członków załogi",
+            "passengers": "20",
+            "pilotingCheck": "Natura (ST 41 do 46 w zależności od ciągniętych stworzeń) lub Wiedza o Żeglarstwie (ST 39)",
+            "speed": "Szybkość najwolniejszej ciągnącej istoty (ciągniętej przez 4 Wielkie istoty)",
+            "description": "<p>Te specjalne barki zostały zaprojektowane do oblężania fortec nadrzecznych i nadmorskich oraz obozów wroga. Oprócz dwóch ogromnych machin oblężniczych i ich załóg, barki te mogą również przewozić różnorodne kamienie i inne pociski oblężnicze.</p>",
+            "items": {
+                "Space": {
+                    "name": "Przestrzeń",
+                    "description": "<p>60 stóp długości, 30 stóp szerokości, 20 stóp wysokości</p>"
+                },
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                },
+                "Weapon Mounts": {
+                    "name": "Mocowania Broni",
+                    "description": "<p>Ten pojazd posiada dwa uchwyty na broń. W momencie zakupu uchwyty te są puste. Zamontowanie lub zdemontowanie broni z uchwytu wymaga 1 dnia, pomyślnego wyniku testu @Check[crafting|dc:39] oraz odpowiedniej broni. Uchwyty na broń mogą być wyposażone w ogromną lub mniejszą broń oblężniczą dalekiego zasięgu.</p>"
+                }
+            }
+        },
+        "Siege Dragon": {
+            "name": "Smok Oblężniczy",
+            "crew": "1 woźnica, 3 członków załogi",
+            "passengers": "6",
+            "pilotingCheck": "Arkana (ST 41), Rzemiosło (ST 41) lub Wiedza o Pilotażu (ST 39)",
+            "speed": "Latanie 40 stóp, 120 stóp (mechaniczne, magiczne, wiatr)",
+            "description": "<p>Ten pojazd, który z daleka wygląda jak potężny smok z adamantytu, ma straszyć cywilów i zastraszać wrogie armie na polu bitwy.</p>",
+            "items": {
+                "Frightful": {
+                    "name": "Przerażający",
+                    "description": "<p>Istota znajdująca się w odległości 100 stóp od smoka oblężniczego na początku jego tury musi wykonać rzut obronny @Check[will|dc:39] lub otrzymać @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2}. Niezależnie od wyniku rzutu obronnego, istota ta jest następnie tymczasowo niewrażliwa na ten efekt przez 24 godziny.</p>"
+                },
+                "Weapon Mounts": {
+                    "name": "Mocowania Broni",
+                    "description": "<p>Ten pojazd posiada uchwyt na broń. W momencie zakupu uchwyt ten jest pusty. Zamontowanie lub zdemontowanie broni z uchwytu wymaga 3 godzin, pomyślnego wyniku testu @Check[crafting|dc:39] oraz odpowiedniej broni. Uchwyt może być wyposażony w dużą lub mniejszą broń oblężniczą.</p>"
+                }
+            }
+        },
+        "Siege Tower": {
+            "name": "Wieża Oblężnicza",
+            "crew": "1 woźnica, 9 popychaczy",
+            "passengers": "40",
+            "pilotingCheck": "Dyplomacja (DC21), Zastraszanie (DC21) lub Wiedza o Wojnie (ST 19)",
+            "speed": "10 stóp (pchane przez pchaczy w załodze)",
+            "description": "<p>Wieża oblężnicza wykorzystuje napęd pchany, który działa na tych samych zasadach, co napęd ciągniony.</p>",
+            "items": {
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                },
+                "Tiered": {
+                    "name": "Warstwowy",
+                    "description": "<p>Wieża oblężnicza ma pięć poziomów. Dolny poziom mieści załogę, a każdy wyższy poziom może pomieścić do 10 pasażerów. Poziomy mają pełnić funkcję ochronną i zapewniać większą osłonę osobom znajdującym się wewnątrz wieży oblężniczej (lub standardową osłonę, jeśli wieża oblężnicza jest uszkodzona). Każdy poziom jest połączony z wyższym za pomocą 7-metrowej drabiny.</p>\n<p>Na najwyższym poziomie wieży oblężniczej znajduje się korwus: pionowy most, który można opuścić, aby umożliwić stworzeniom przejście przez szczeliny. Opuszczenie korwusa zajmuje łącznie 3 akcje Interakcji. Poruszanie się wieżą oblężniczą, gdy most jest opuszczony, jest bardzo niebezpieczne, zwłaszcza dla osób znajdujących się na moście. Gdy wieża jest otwarta, stworzenia na górnym poziomie nie mają osłony od strony, z której znajduje się korwus, a stworzenia na opuszczonym korwusie nie mają osłony, chyba że od dołu.</p>"
+                }
+            }
+        },
+        "Skimmer": {
+            "name": "Ślizgacz",
+            "crew": "1 woźnica, 3 członków załogi",
+            "passengers": "2",
+            "pilotingCheck": "Natura (ST 30) lub Wiedza o Żeglarstwie (ST 28)",
+            "speed": "pływanie 30 stóp lub 60 stóp przy użyciu wodolotu (wiatr)",
+            "description": "<p>Ten elegancki statek zazwyczaj wygląda jak szybko poruszający się katamaran. Dzięki parze mechanizmów główne kadłuby mogą zostać podniesione nad wodę, a jedynie wąskie ostrza ich kilów pozostają nieco poniżej powierzchni, zamieniając ślizgacz w jeszcze szybszy wodolot, podwajając jego normalną szybkość.</p>",
+            "items": {
+                "Deploy Hydrofoil": {
+                    "name": "Rozmieszczenie Wodolotu",
+                    "description": "<p>Wodne skrzydła ślizgacza są uruchamiane poprzez pociągnięcie dźwigni, co podwaja szybkość pojazdu. Jednakże powoduje to zmniejszenie zwrotności pojazdu, który musi pokonać odległość równą dwukrotnej długości pojazdu, aby wykonać każdy skręt o 90 stopni przy uruchomionych wodnych skrzydłach. Woźnica może ponownie wykonać tę czynność, aby schować wodne skrzydła i przywrócić ślizgaczowi normalną szybkość i zwrotność.</p>"
+                }
+            }
+        },
+        "Sky Chariot (Heavy)": {
+            "name": "Podniebny Rydwan (Ciężki)",
+            "tokenName": "Heavy Sky Chariot",
+            "crew": "1 woźnica",
+            "passengers": "7",
+            "pilotingCheck": "Arkana (ST 33), Natura (ST 33 do 41, w zależności od ciągniętej istoty) lub Wiedza o Pilotażu (ST 31).",
+            "speed": "Szybkość lotu najwolniejszej ciągnącej istoty (ciągniętej przez 6 Wielkich istot, 2 Ogromne istoty lub 1 istotę Gigantyczną)"
+        },
+        "Sky Chariot (Light)": {
+            "name": "Podniebny Rydwan (Lekki)",
+            "tokenName": "Light Sky Chariot",
+            "crew": "1 woźnica",
+            "passengers": "1",
+            "pilotingCheck": "Arkana (ST 25), Natura (ST 25 do 33, w zależności od ciągniętej istoty) lub Wiedza o Pilotażu (ST 23).",
+            "speed": "Szybkość lotu najwolniejszej ciągnącej istoty (ciągniętej przez 2 Duże istoty lub 1 Ogromną istotę)"
+        },
+        "Sky Chariot (Medium)": {
+            "name": "Podniebny Rydwan (Średni)",
+            "tokenName": "Medium Sky Chariot",
+            "crew": "1 woźnica",
+            "passengers": "3",
+            "pilotingCheck": "Arkana (ST 29), Natura (ST 29 do 37, w zależności od ciągniętego stworzenia), lub Wiedza o Pilotażu (ST 27).",
+            "speed": "Szybkość lotu najwolniejszej ciągnącej istoty (ciągniętej przez 4 Duże istoty, 2 Ogromne istoty lub 1 Gigantyczną istotę)"
+        },
+        "Sky Chariot, Armored": {
+            "name": "Podniebny Rydwan, Opancerzony",
+            "crew": "1 woźnica, 2 członków załogi",
+            "passengers": "4",
+            "pilotingCheck": "Arkana (ST 34), Natura (ST 34 do 42 w zależności od ciągniętego stworzenia), lub Wiedza o Pilotażu (ST 32).",
+            "speed": "Szybkość lotu najwolniejszej ciągnącej istoty (ciągniętej przez 6 Wielkich istot, 2 Ogromne istoty lub 1 istotę Gigantyczną)",
+            "description": "<p>Ten pojazd otwarty jest zbudowany podobnie do sań, z czterema kołami zamiast płoz i zestawem rozłożystych skrzydeł wystających z boków. Drewniana karoseria pojazdu jest opancerzona, aby chronić pasażerów, którzy mogą strzelać z broni ręcznej ponad burty, aby uzyskać osłonę przed atakami z dystansu.</p>",
+            "items": {
+                "Alchemical Launcher": {
+                    "name": "Alchemiczna Wyrzutnia",
+                    "description": "<p>Dwóch członków załogi wykonuje po 3 akcje w swojej turze, aby wystrzelić potężną miksturę alchemiczną z rydwanu. Mikstura eksploduje przy uderzeniu, zadając @Damage[10d6[fire]|options:area-damage] obrażenia każdej istocie w @Template[type:burst|distance:15] w promieniu do 50 stóp (@Check[reflex|dc:30|basic] rzut obronny).</p>"
+                }
+            }
+        },
+        "Sled": {
+            "name": "Sanki",
+            "crew": "1 woźnica",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 14) lub Natura (ST 16 do ST 24, w zależności od ciągniętej istoty)",
+            "speed": "Szybkość najwolniejszej ciągnącej istoty (ciągniętej przez 2 Średnie lub 4 Małe istoty)",
+            "items": {
+                "Ice Traverser": {
+                    "name": "Trawers Lodowy",
+                    "description": "<p>Lód i śnieg nie są trudnym terenem dla sanek, ale wszystkie inne tereny są dla nich trudne.</p>"
+                },
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                }
+            }
+        },
+        "Sleigh": {
+            "name": "Sanie",
+            "crew": "1 woźnica",
+            "passengers": "1",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 15) lub Natura (ST 17 do ST 25, w zależności od ciągniętego stworzenia)",
+            "speed": "Szybkość najwolniejszej ciągnącej istoty (ciągniętej przez 2 Duże istoty lub 6 Średnich istot)",
+            "items": {
+                "Ice Traverser": {
+                    "name": "Trawers Lodowy",
+                    "description": "<p>Lód i śnieg nie są trudnym terenem dla sań, ale wszystkie inne tereny są dla nich trudne.</p>"
+                },
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                }
+            }
+        },
+        "Smuggler's Speronara": {
+            "name": "Speronara Przemytnika",
+            "crew": "1 pilot, 2 crew, 4 rowers",
+            "passengers": "5",
+            "pilotingCheck": "Sailing Lore (DC 23), Diplomacy (DC 25), or Intimidation (DC 25)",
+            "speed": "pływanie 30 stóp (wiosłowanie, wiatr)",
+            "description": "<p>Ten jednomasztowy statek handlowy nie ma pokładu. Stosunkowo płytki kadłub mieści ładunek, a w kilku ukrytych schowkach można przemycać zakazane towary.</p>",
+            "items": {
+                "Maneuverable": {
+                    "name": "Zwrotność",
+                    "description": "<p>With a full complement of skilled rowers, a rowed speronara can turn swiftly, turn in place, and even row backward. Each 90-degree turn made in less than a vehicle length costs 5 extra feet of movement. It can row backward no faster than half its speed, and it can't turn while rowing backward.</p>"
+                },
+                "Smuggling Compartments": {
+                    "name": "Smuggling Compartments",
+                    "description": "<p>The speronara can hold up to 20 Bulk of items in secret compartments that require a successful @Check[perception|dc:23] check to find.</p>"
+                }
+            }
+        },
+        "Snail Coach": {
+            "name": "Ślimaczy Powóz",
+            "crew": "1 woźnica",
+            "passengers": "6",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 23) lub Rzemiosło (ST 25)",
+            "speed": "15 stóp, wspinaczka 15 stóp (alchemiczna, magiczna)",
+            "description": "<p>Kształtem przypominający swojego zwierzęcego imiennika, powóz ślimaka jest wózkiem napędzanym kombinacją magii i alchemicznych klejów, z twardą zewnętrzną skorupą chroniącą przed atakami. Ślad kleju pozwala mu się wspinać i stanowi przeszkodę dla ścigających go wrogów.</p>",
+            "items": {
+                "Adhesive Secretions": {
+                    "name": "Lepkie Wydzieliny",
+                    "description": "<p>Ten pojazd wydziela alchemiczny klej, który pozwala mu przywierać i wspinać się po twardych powierzchniach. Przestrzenie, przez które porusza się powóz, stają się trudnym terenem na 1 rundę. Każda istota, która zakończy swoją turę na kleju, musi odnieść sukces w @Check[reflex|dc:23|name:Avoid adhesive] lub otrzymać karę statusową –10 stóp do swojej Szybkości na 1 rundę. W przypadku krytycznej porażki, stworzenie zostaje również @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomione} na 1 rundę ([[/act escape dc=23]]).</p>"
+                }
+            }
+        },
+        "Speedster": {
+            "name": "Pędziwiatr",
+            "crew": "1 woźnica",
+            "passengers": "1",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 27) lub Rzemiosło (ST 29)",
+            "speed": "50 stóp (alchemiczny, mechaniczny)",
+            "description": "<p>Pędziwiatr to lekki, opływowy, hybrydowy pojazd alchemiczny napędzany parą i zegarem, przypominający kształtem konia lub inne stworzenie stworzone do szybkiej jazdy. Speedstery są zbudowane tak, aby utrzymywać szybkie tempo, które może stać się jeszcze szybsze na krótkie okresy czasu poprzez uwolnienie zgromadzonego ciśnienia pary w celu uzyskania dodatkowej prędkości.</p>",
+            "items": {
+                "Speed Boost": {
+                    "name": "Zwiększenie Prędkości",
+                    "description": "<p>Pilot uwalnia ciśnienie nagromadzone w alchemicznym silniku parowym speedstera, aby tymczasowo zwiększyć jego prędkość. Przez [[/r 1d4 #rounds]]{1k4 rundy} szybkość speedstera wynosi 80 stóp, a wszystkie akcje ruchu wykonywane przez pilota zyskują cechę nieostrożność. Kiedy pilot wykonuje akcję, która już miałaby cechę nieostrożność, używa stopnia sukcesu o jeden gorszego niż ten, który wyrzucił podczas testu pilotażu. Speedster nie może ponownie użyć Zwiększenia prędkości przez 1 godzinę, ponieważ ciśnienie wymaga czasu, aby się odbudować.</p>"
+                },
+                "Streamlined": {
+                    "name": "Usprawniony",
+                    "description": "<p>Ten lekki pojazd nie ma dodatkowej przestrzeni ładunkowej.</p>"
+                },
+                "Wind-Up": {
+                    "name": "Nakręcanie",
+                    "description": "<p>nakręcanie 10 minut, 2 godziny czasu operacyjnego, ST 28, tryb czuwania</p>"
+                }
+            }
+        },
+        "Steam Cart": {
+            "name": "Parowóz",
+            "crew": "1 woźnica",
+            "passengers": "1",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 16) lub Rzemiosło (ST 18)",
+            "speed": "25 stóp (alchemiczny)",
+            "description": "<p>Parowóz wygląda jak wózek z alchemicznym kotłem, który wytwarza parę napędzającą ruch wózka za pomocą prostego silnika.</p>",
+            "items": {
+                "Steam Cloud": {
+                    "name": "Chmura Parowa",
+                    "description": "<p>Za każdym razem, gdy parowóz otrzyma obrażenia od kolizji, jego silnik wyrzuca gęstą chmurę pary w @Template[emanation|distance:5]. Parowóz i wszystkie istoty znajdujące się w parze stają się @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięte}, a istoty znajdujące się poza parą stają się przysłonięte dla istot znajdujących się w niej. Para rozprasza się w ciągu 1 rundy.</p>"
+                }
+            }
+        },
+        "Steam Giant": {
+            "name": "Parowy Gigant",
+            "crew": "1 woźnica, 3 członków załogi",
+            "passengers": "4",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 32) lub Rzemiosło (ST 34)",
+            "speed": "20 stóp (alchemiczny)",
+            "items": {
+                "Flame Jet": {
+                    "name": "Płomienny Odrzut",
+                    "description": "<p>Dwóch członków załogi wykonuje w swojej turze 3 akcyjną aktywność, aby wytworzyć strumień płomieni, który wybucha pod koniec tury drugiej postaci z dowolnego rogu przestrzeni zajmowanej przez parowego giganta. Płomienie zadają obrażenia @Damage[6d8[fire]] każdej istocie w @Template[cone|distance:30] (rzut obronny @Check[reflex|dc:32|basic]). Strumień ognia przestaje działać, jeśli parowy gigant zostanie uszkodzony.</p>"
+                }
+            }
+        },
+        "Steam Trolley": {
+            "name": "Wóz parowy",
+            "crew": "1 woźnica, 1 załoga",
+            "passengers": "6",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 19) lub Rzemiosło (ST 21)",
+            "speed": "25 stóp (alchemiczny)",
+            "description": "<p>Wóz parowy jest zasadniczo znacznie większym wózkiem parowym, z cięższym kotłem alchemicznym i piecem zasilającym większy silnik parowy.</p>"
+        },
+        "Steam Turtle": {
+            "name": "Żółw Parowy",
+            "crew": "1 woźnica, 3 członków załogi",
+            "passengers": "40",
+            "pilotingCheck": "Rzemiosło (ST 37) lub Wiedza o Żeglarstwie (ST 35)",
+            "speed": "pływanie 30 stóp (alchemiczny)",
+            "description": "<p>Ten silnie opancerzony pojazd wodny przypomina gigantycznego żółwia morskiego pokrytego stalowymi płytami. Żółw parowy jest przeznaczony do desantów na plaży i ataków na obiekty portowe. Po unieruchomieniu fortyfikacji wroga wysuwa długą rampę, po której żołnierze mogą zejść na ląd i rozlokować się.</p>",
+            "items": {
+                "Space": {
+                    "name": "Przestrzeń",
+                    "description": "<p>80 stóp długości, 50 stóp szerokości, 40 stóp wysokości</p>"
+                },
+                "Sluggish": {
+                    "name": "Powolny",
+                    "description": "<p>Pojazd ten musi poruszyć się o dwukrotność swojej długości na każdy obrót o 90 stopni.</p>"
+                },
+                "Release Steam": {
+                    "name": "Zwolnienie Pary",
+                    "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p><hr /><p><strong>Efekt</strong> Dwóch członków załogi wykonuje po kolei 3 akcje, aby uwolnić ogromną ilość pary zgromadzonej wokół pojazdu, zadając @Damage[11d6[fire]|options:area-damage] obrażeń każdej istocie w @Template[type:emanation|distance:10] (@Check[reflex|dc:35|basic] rzut obronny). Mechanizm uwalniania przestaje działać, jeśli pojazd jest uszkodzony.</p>"
+                }
+            }
+        },
+        "Steelstone Assault Engine": {
+            "name": "Silnik Szturmowy Steelstone",
+            "crew": "1 woźnica, 5 członków załogi",
+            "passengers": "2",
+            "pilotingCheck": "Rzemiosło (ST 41) lub Wiedza o Prowadzeniu Pojazdów (ST 39)",
+            "speed": "25 stóp (alchemiczny, mechaniczny)",
+            "description": "<p>Ten pojazd napędzany parą posiada osiem zestawów osi, z których każdy wyposażony jest w parę ogromnych, kolczastych metalowych kół, które są niezależnie napędzane i mogą się niezależnie poruszać w górę i w dół. Dzięki temu silnik może utrzymać stałą szybkość nawet w trudnym terenie. Na dachu pojazdu znajduje się obrotowa platforma uzbrojenia wyposażona w działo ze stali.</p>"
+        },
+        "Strider": {
+            "name": "Maszyna Krocząca",
+            "crew": "1 woźnica",
+            "passengers": "2",
+            "pilotingCheck": "Arkana (ST 25), Rzemiosło (ST 25), Wiedza o Inżynierii (ST 23), lub Wiedza o Pilotażu (ST 23)",
+            "speed": "30 stóp (alchemiczny, magiczny)",
+            "items": {
+                "Long Reach": {
+                    "name": "Daleki Zasięg",
+                    "description": "<p>Maszyna Krocząca może pokonać przepaść o szerokości nawet 30 stóp, przeskakując nad nią.</p>"
+                }
+            }
+        },
+        "The Dark Prince": {
+            "name": "Mroczny Książę",
+            "crew": "1 pilot, 50 crew",
+            "passengers": "50",
+            "pilotingCheck": "Sailing Lore (DC 40), Diplomacy (DC 42), or Intimidation (DC 42)",
+            "speed": "swim 20 feet (wind)",
+            "description": "<p>Potężny czerwono-czarny okręt wojenny <em>Mroczny Książę</em> ma imponujący galion przedstawiający Asmodeusza i przerażające twarze wyrzeźbione wzdłuż nadburć. Patroluje okolice Łuku Arodena, chroniąc te wody przed piratami i wrogimi jednostkami.</p>",
+            "items": {
+                "Dreadful Aura": {
+                    "name": "Dreadful Aura",
+                    "description": "<p>The flagship of the Chelaxian navy exudes a malevolent air. At the beginning of their turns or when they enter the aura, enemy creatures on board the ship and enemy creatures within a @Template[type:emanation|distance:300] who can see the ship must succeed at a @Check[will|dc:39] save or become @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1} (or @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2} on a critical failure). Regardless of the result, the creature is temporarily immune to this aura for 1 minute. However, an enemy creature on board can't reduce its frightened condition below 1 until it is no longer on board.</p>"
+                },
+                "Weapon Mounts": {
+                    "name": "Mocowania Broni",
+                    "description": "<p>This vehicle has 6 weapon mounts, three on each side of the vehicle. At purchase, these weapon mounts are initially empty. Installing or uninstalling a weapon into a mount requires 1 day, a successful @Check[crafting|dc:40] check, and an appropriate weapon. The weapon mounts can be equipped with Huge or smaller ranged siege weapons.</p>"
+                }
+            }
+        },
+        "Titanic Stomper": {
+            "name": "Tytaniczny Kroczący",
+            "crew": "1 woźnica, 3 członków załogi",
+            "passengers": "6",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 34) lub Rzemiosło",
+            "speed": "40 stóp (elektryczne, magiczne)",
+            "description": "<p>Jeden z najniebezpieczniejszych pojazdów stworzonych w Ustalav przy użyciu mieszanki magii i nowej technologii Stasian, tytaniczny kroczący ma kształt długiej, falistej jaszczurki lub behira ze starannie rozmieszczonymi stasianskimi zwojami i ośmioma wielkimi, tupiącymi nogami. Tytaniczny kroczący miał niszczyć armie nieumarłych. Istnieją tylko dwa, co czyni je niemal unikalnymi, a środki do stworzenia większej liczby zostały ograniczone, ponieważ niektórzy z kluczowych wynalazców zginęli podczas próby zaprojektowania kolejnej technologii, mniejszego, ale potężniejszego zmechanizowanego pancerza zwanego Grobelarch, który ostatecznie oszalał i zabił swoich twórców.</p>",
+            "items": {
+                "Bolt Blast": {
+                    "name": "Piorunujący Podmuch",
+                    "description": "<p>Dwóch członków załogi wykonuje trzyakcyjną aktywność w swojej turze, aby wystrzelić linię błyskawic pod koniec tury drugiej postaci. Ta linia błyskawic wybucha z przodu tytanicznego kroczącego pod wybranym przez członków załogi kątem i zadaje obrażenia @Damage[5d12[electricity]] każdemu stworzeniu w linii 120 stóp (@Check[reflex|dc:34|basic|name:Avoid the blast]). Piorunujący Podmuch przestaje działać, jeśli Tytaniczny Kroczący jest @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{Zepsuty}.</p>"
+                },
+                "Electrical Absorption": {
+                    "name": "Elektryczna Absorpcja",
+                    "description": "<p><strong>Wyzwalacz</strong> Tytaniczny Kroczący jest celem lub znajduje się w obszarze działania efektu zadającego obrażenia od elektryczności</p>\n<hr />\n<p><strong>Efekt</strong> Pilot używa swojej reakcji, aby aktywować cewki Stasian, które kierują energię elektryczną do silnika elektrycznego tytanicznego kroczącego. Następnym razem, gdy Piorunujący Podmuch zostanie użyty w ciągu następnej minuty, zadawane przez niego obrażenia wzrosną do @Damage[7d12[electricity]].</p>"
+                },
+                "Quaking Step": {
+                    "name": "Trzeszczący Krok",
+                    "description": "<p>Ziemia trzęsie się przy każdym kroku tytanicznego kroczącego. Za każdym razem, gdy ten pojazd się porusza, istoty na ziemi w promieniu 20 stóp od jego toru ruchu muszą spróbować @Check[reflex|dc:32|name:Stay standing]. W przypadku porażki zostają odrzuceni @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięci} na 1 rundę, a w przypadku krytycznej porażki zostają @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewróceni}.</p>"
+                }
+            }
+        },
+        "Two-Person Submersible": {
+            "name": "Podwodna Łódź Dwuosobowa",
+            "crew": "1 woźnica",
+            "passengers": "1",
+            "pilotingCheck": "Rzemiosło (ST 18) lub Wiedza o Żeglarstwie (ST 16)",
+            "speed": "pływanie 20 stóp (mechanizm)",
+            "description": "<p>Ten pojazd z napędem mechanicznym może poruszać się tuż pod powierzchnią wody przez krótki czas, aby ominąć blokady wroga lub potajemnie wylądować na plażach wroga.</p>",
+            "items": {
+                "Wind-Up": {
+                    "name": "Nakręcanie",
+                    "description": "<p>30 minut nakręcania, 3 godziny pracy, [[/act disable-device dc=16]], tryb czuwania</p>\n<hr />\n<p>Aby mechanizm zegarowy mógł działać, musi zostać nakręcony unikalnym kluczem przez inną istotę. Zajmuje to 1 minutę. Po nakręceniu pozostaje on zdolny do działania przez określony czas, zazwyczaj 24 godziny, po czym staje się nieświadomy swojego otoczenia i nie może działać, dopóki nie zostanie ponownie nakręcony. Niektóre zdolności mechanizmów zegarowych wymagają, aby poświęciły część pozostałego im czasu operacyjnego. Nie mogą poświęcić więcej czasu, niż mają i natychmiast się wyłączają, gdy mają 0 pozostałego czasu. Jeśli nie jest wiadome, kiedy mechanizm zegarowy był ostatnio nakręcony, większość opiekunów nakręca wszystkie swoje mechanizmy o ustalonej porze, zazwyczaj o 8 rano.</p>\n<p>Mechanizm zegarowy, który ma wpis o trybie czuwania w swoim opisie nakręcania, może wejść w tryb czuwania jako czynność trwająca 3 akcje. Czas operacyjny nie zmniejsza się w trybie czuwania, a mechanizm może wyczuwać swoje otoczenie (z karą -2 do Percepcji). Nie może działać, z jednym wyjątkiem: gdy zauważy istotę, może opuścić tryb czuwania jako reakcję (rzucając na inicjatywę, jeśli to wymagane).</p>\n<p>Istota może spróbować Unieszkodliwić Urządzenie, aby nakręcić mechanizm zegarowy w odwrotnym kierunku (z ST podanym w opisie nakręcania). Za każde udane wykonanie tej czynności, mechanizm traci 1 godzinę czasu operacyjnego. Można to zrobić nawet wtedy, gdy mechanizm jest w trybie czuwania.</p>"
+                },
+                "Submersible": {
+                    "name": "Zanurzalny",
+                    "description": "<p>Ten pojazd może poruszać się tuż pod powierzchnią wody.</p>"
+                }
+            }
+        },
+        "Undersurf Boat": {
+            "name": "Łódź Zanurzalna",
+            "crew": "1 pilot, 2 rowers",
+            "passengers": "2",
+            "pilotingCheck": "Sailing Lore (DC 20), Diplomacy (DC 22), Intimidation (DC 22), or Nature (DC 22)",
+            "speed": "pływanie 30 stóp (wiosłowanie)",
+            "description": "<p>Ta zanurzalna łódź przypomina duży kajak z wiosłami i zamykanymi włazami. Szkutnicy azarketi zaprojektowali ją do pływania zarówno po falach, jak i pod nimi.</p>",
+            "items": {
+                "Submersible": {
+                    "name": "Zanurzalny",
+                    "description": "<p>This vehicle can travel below the surface of the water, usually to a depth of no deeper than 60 feet. Though enclosed, it is not watertight, so crew and passengers must hold their breath or be able to breathe underwater.</p>"
+                }
+            }
+        },
+        "Velocipede": {
+            "name": "Welocyped",
+            "crew": "1 woźnica",
+            "pilotingCheck": "Atletyka (ST 15), Wiedza o Pilotażu (ST 17)",
+            "speed": "Szybkość pilota (pedałowanie [jak wiosłowanie])",
+            "items": {
+                "Fragile": {
+                    "name": "Kruchy",
+                    "description": "<p>Jazda welocypedem po trudnym terenie zwiększa ST o dodatkowe 2 i zyskuje cechę nieostrożność.</p>"
+                },
+                "Portable": {
+                    "name": "Runa Przenośności",
+                    "description": "<p>Welocyped może być ciągnięty po ziemi na swoim kole przez średnią istotę. Stworzenie jest obciążone.</p>"
+                }
+            }
+        },
+        "Vonthos's Golden Bridge": {
+            "name": "Złoty Most Vonthosa",
+            "crew": "1 woźnica",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 36) lub Arkana (ST 38)",
+            "speed": "latanie 40 stóp (mechaniczny, magia)",
+            "description": "<p>Stworzony przez czarnoksiężnika Vonthosa w ramach jego próby Testu Gwiezdnego Kamienia w Absalom, ten dziwny pojazd jest uważany za magiczny i technologiczny cud. Złoty Most Vonthosa to latająca kula wykonana z tronu otoczonego kilkoma pierścieniami zegara pokrytymi złotem i klejnotami nasyconymi potężnymi abjuracjami adaptacyjnymi, które nadają mu unikalne zdolności.</p>",
+            "items": {
+                "Captivating Wealth": {
+                    "name": "Urzekające Bogactwo",
+                    "description": "<p>40 stóp. Złoto, klejnoty i inne ozdoby, które zdobią tę latającą kulę, emitują iskrzący blask zdolny oczarować stworzenia. Każda istota, która rozpoczyna swoją turę w obrębie aury, musi wykonać @Check[will|dc:36|traits:magic]; w przypadku porażki, istota zostaje @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Zafascynowana} i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiona 2} tak długo, jak pozostaje w obrębie aury. Istota, której się to uda, zyskuje tymczasową niewrażliwość na 1 godzinę. Za każdym razem, gdy aktywowana jest Obrona Pryzmatyczna, obszar działania Zniewalającego Bogactwa zostaje zmniejszony o 10 stóp na 1 godzinę, do minimum 0 stóp.</p>"
+                },
+                "Protective Barrier": {
+                    "name": "Bariera Ochronna",
+                    "description": "<p>Chociaż wirujące pierścienie pojazdu nie osłaniają w pełni pilota, zapewniają niesamowitą ochronę, magicznie utrzymując temperaturę wewnątrz i eliminując ataki fizyczne. Pilot jest chroniony przed silnym zimnem, silnym gorącem, ekstremalnym zimnem i ekstremalnym gorącem. Pilot zyskuje również odporność 10 na wszystkie obrażenia fizyczne (z wyjątkiem adamantyny).</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.exwQF6E1FWmuxwBc]{Efekt: Bariera Ochronna}</p>"
+                },
+                "Prismatic Defense": {
+                    "name": "Obrona Pryzmatyczna",
+                    "description": "<p>Pilot wykorzystuje moc magicznych kamieni szlachetnych ukrytych wśród ekstrawaganckich ozdób tego pojazdu, aby zapewnić mu dodatkową ochronę. Pojazd zyskuje odporność 20 na jeden z następujących typów obrażeń energetycznych: kwas, zimno, elektryczność, ogień, siła lub dźwięk. Niewrażliwość ta utrzymuje się do następnej aktywacji Obrony Pryzmatycznej.</p>"
+                },
+                "Wind-Up": {
+                    "name": "Nakręcanie",
+                    "description": "<p>nakręcanie 10 minut, 1 godzina czasu operacyjnego, ST 37, tryb czuwania</p>"
+                }
+            }
+        },
+        "Wagon": {
+            "name": "Wóz",
+            "crew": "1 woźnica",
+            "passengers": "4",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 15) lub Natura (ST 17 do ST 25, w zależności od ciągniętego stworzenia)",
+            "speed": "Szybkość najwolniejszej ciągnącej istoty (ciągniętej przez 2 Duże istoty)"
+        },
+        "War Strider": {
+            "name": "Wojenna Maszyna Krocząca",
+            "crew": "1 woźnica, 5 członków załogi",
+            "passengers": "10",
+            "pilotingCheck": "Rzemiosło (ST 40) lub Wiedza o Prowadzeniu Pojazdów (ST 38)",
+            "speed": "30 stóp (alchemiczny, mechaniczny), ignoruje trudny teren",
+            "description": "<p>Ten potężny pojazd napędzany parą przypomina gigantycznego owada z sześcioma przegubowymi nogami, zwieńczonymi bulwiastą wieżyczką, która może obracać się o 360 stopni, aby skierować zamontowaną z przodu broń w dowolnym kierunku na wrogów. Po obu stronach głowy posiada otwory na broń, które wyglądają jak oczy. Dzięki długim, zmechanizowanym nogom może z łatwością pokonywać przeszkody i szerokie przepaści.</p>",
+            "items": {
+                "Weapon Mounts": {
+                    "name": "Mocowania Broni",
+                    "description": "<p>Ten pojazd posiada dwa przednie uchwyty na broń. W momencie zakupu uchwyty te są puste. Zamontowanie lub zdemontowanie broni z uchwytu wymaga 1 dnia, pomyślnego wyniku testu @Check[crafting|dc:37] oraz odpowiedniej broni. Uchwyty na broń mogą być wyposażone w ogromną lub mniejszą broń oblężniczą dalekiego zasięgu.</p>"
+                },
+                "Long Stride": {
+                    "name": "Długi Bieg",
+                    "description": "<p>Wojenna maszyna krocząca może pokonać odległość do 30 stóp podczas akcji ruchu, o ile ma wystarczającą ilość punktów ruchu.</p>"
+                }
+            }
+        },
+        "War Wagon": {
+            "name": "Wóz Bojowy",
+            "crew": "1 woźnica, 1 załoga",
+            "passengers": "6",
+            "pilotingCheck": "Wiedza o Prowadzeniu Pojazdów (ST 24) lub Natura (ST 26 do ST 34 w zależności od ciągniętych stworzeń",
+            "speed": "Szybkość najwolniejszej ciągnącej istoty (ciągniętej przez 6 Dużych istot)",
+            "description": "<p>Często ozdobiony kolcami i innymi elementami obronnymi, wóz bojowy stanowi przerażający widok na każdym polu bitwy. Może przewozić zarówno żołnierzy, jak i broń oblężniczą.</p>",
+            "items": {
+                "Weapon Mounts": {
+                    "name": "Mocowania Broni",
+                    "description": "<p>Ten pojazd posiada jedno miejsce na broń. W momencie zakupu miejsce to jest puste. Zamontowanie lub demontaż broni zajmuje 1 dzień, wymaga pomyślnego wyniku testu @Check[crafting|dc:24] oraz odpowiedniej broni. To miejsce można wyposażyć w dużą lub mniejszą broń oblężniczą.</p>"
+                },
+                "Countermeasures": {
+                    "name": "Środki Zaradcze",
+                    "description": "<p>Stworzenie, które atakuje w wóz bojowy bronią białą o ograniczonym zasięgu lub atakiem bez broni, otrzymuje obrażenia @Damage[3d8[piercing]] (@Check[reflex|dc:24|basic] rzut obronny).</p>"
+                }
+            }
+        },
+        "Yellow-Sailed Schooner": {
+            "name": "Szkuner o Żółtych Żaglach",
+            "crew": "1 pilot, 10 crew",
+            "passengers": "30",
+            "pilotingCheck": "Wiedza o Żeglarstwie (ST 26), Dyplomacja (ST 28) lub Zastraszanie (ST 28)",
+            "speed": "pływanie 30 stóp (wiatr)",
+            "description": "<p>Ten szkuner z Okeno zwykle ukrywa, komu służy, dopóki nie zbliży się na odległość pozwalającą na abordaż i nie rozwinie szafranowych żagli.</p>",
+            "items": {
+                "Unfurl Yellow Sails": {
+                    "name": "Unfurl Yellow Sails",
+                    "description": "<p>With the pull of a rope, the pilot or one of the crew unfurls the yellow sails that Okeno freebooters are so infamous for. Each enemy creature within a @Template[type:emanation|distance:100] who can see the sails must succeed at a @Check[will|dc:26] save or become @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1} (or @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2} on a critical failure). Regardless of the save's results, the creature is temporarily immune to Unfurl Yellow Sails for 24 hours.</p>"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,75 @@
+{
+  "name": "name",
+  "description": "system.description.value",
+  "gmNote": "system.description.gm",
+  "trainedCustom": "system.trainedSkills.custom",
+  "selfEffect": "system.selfEffect.name",
+  "ancestryName": "system.ancestry.name",
+  "otherAttack": "system.attacks.other.name",
+  "areadetails": "system.area.details",
+  "cost": "system.cost.value",
+  "duration": "system.duration.value",
+  "range": "system.range.value",
+  "requirements": "system.requirements",
+  "target": "system.target.value",
+  "time": "system.time.value",
+  "primarycheck": "system.ritual.primary.check",
+  "secondarycheck": "system.ritual.secondary.checks",
+  "rules": {
+    "path": "system.rules",
+    "converter": "pf2eText"
+  },
+  "badges": {
+    "path": "system.badge.labels",
+    "converter": "pf2eText"
+  },
+  "trainedLore": {
+    "path": "system.trainedSkills.lore",
+    "converter": "pf2eText"
+  },
+  "prerequisites": {
+    "path": "system.prerequisites.value",
+    "converter": "pf2eText"
+  },
+  "skillVariants": {
+    "path": "system.variants",
+    "converter": "pf2eText"
+  },
+  "heightening": {
+    "path": "system.heightening.levels",
+    "converter": "structured",
+    "cardinality": "many",
+    "container": "keyed",
+    "mapping": {
+      "description": "description.value",
+      "areadetails": "area.details",
+      "cost": "cost.value",
+      "duration": "duration.value",
+      "range": "range.value",
+      "requirements": "requirements",
+      "target": "target.value",
+      "time": "time.value",
+      "primarycheck": "ritual.primary.check",
+      "secondarycheck": "ritual.secondary.checks"
+    }
+  },
+  "spellVariants": {
+    "path": "system.overlays",
+    "converter": "structured",
+    "cardinality": "many",
+    "container": "keyed",
+    "mapping": {
+      "name": "name",
+      "description": "system.description.value",
+      "areadetails": "system.area.details",
+      "cost": "system.cost.value",
+      "duration": "system.duration.value",
+      "range": "system.range.value",
+      "requirements": "system.requirements",
+      "target": "system.target.value",
+      "time": "system.time.value",
+      "primarycheck": "system.ritual.primary.check",
+      "secondarycheck": "system.ritual.secondary.checks"
+    }
+  }
+}

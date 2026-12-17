@@ -1,0 +1,1333 @@
+{
+    "label": "Bestiariusz – Blog",
+    "mapping": {
+        "name": "name",
+        "publicNotes": "system.details.publicNotes",
+        "privateNotes": "system.details.privateNotes",
+        "blurb": "system.details.blurb",
+        "acDetails": "system.attributes.ac.details",
+        "hpDetails": "system.attributes.hp.details",
+        "allSavesBonus": "system.attributes.allSaves.value",
+        "speedsDetails": "system.attributes.speed.details",
+        "sensesDetails": "system.perception.details",
+        "languagesDetails": "system.details.languages.details",
+        "skills": {
+            "path": "system.skills",
+            "converter": "pf2eText"
+        },
+        "items": {
+            "path": "items",
+            "converter": "document",
+            "documentType": "Item",
+            "cardinality": "many",
+            "mapping": {
+                "name": "name",
+                "description": "system.description.value",
+                "duration": "system.duration.value",
+                "target": "system.target.value",
+                "rules": {
+                    "path": "system.rules",
+                    "converter": "pf2eText"
+                }
+            }
+        }
+    },
+    "folders": {
+        "Foolish Housekeeping and Other Articles": "Głupie Sprzątanie i Inne Artykuły"
+    },
+    "entries": {
+        "Ailuran": {
+            "name": "Ailuran",
+            "publicNotes": "<p>Ailurany to skryte istoty z obsesją na punkcie srebra. Ta obsesja sprawia, że są one utrapieniem zarówno dla górników wydobywających srebro, jak i dla wilkołaków. Chociaż stworzenia te niekoniecznie żywią złe intencje wobec innych i wolą po prostu, aby pozostawiono je w spokoju, górnicy uważają je za szkodniki. Ailurany, zwane czasem poszukiwaczami srebra, są znane z tego, że zakradają się lub włamują do kopalni srebra, aby zdobyć przedmiot swojego pożądania – srebro. Górnicy, nie chcąc być okradani, czujnie obserwują działania ailuranów. Nie wiadomo, dlaczego ailurany żywią niechęć do zmiennokształtnych, ale ich obsesja na punkcie srebra dobrze im w tym służy. Niektóre ailurany wykorzystują zebrane srebro do produkcji srebrnej broni, której używają do polowania na te zmiennokształtne stworzenia. Stworzenia świadome tej wrogości zazwyczaj unikają regionów, w których żyją ailurany. Ailurany żyją w małych grupach w odosobnionych, zalesionych wzgórzach i górach – zazwyczaj w miejscach, w których srebro występuje w dużych ilościach. Kiedy nie napadają na kopalnie, ailurany można spotkać na drzewach, gdzie często zakładają swoje domy. Posiadają nadprzyrodzoną zdolność wyczuwania obecności srebra i znani są z tego, że zatrzymują podróżnych i pobierają od nich opłatę w srebrze za przejście przez ich tereny. Chociaż nie są zbyt przyjaźni, wielu ailuranów jest otwartych na handel i wymienia się towarami z istotami przechodzącymi przez ich lasy. Jeśli jednak przybysz wywrze na nich złe wrażenie, stworzenia te czasami używają swojej magii iluzji, aby stworzyć fałszywe srebrne przedmioty, którymi handlują, pozostawiając podróżnego z pustymi rękami po wygaśnięciu działania magii.</p>",
+            "allSavesBonus": "+1 statusu do wszystkich rzutów przeciwko truciznom",
+            "sensesDetails": "wyczucie srebra (nieprecyzyjny) 30 stóp",
+            "items": {
+                "Primal Innate Spells": {
+                    "name": "Pierwotne Zaklęcia Wrodzone"
+                },
+                "Passwall": {
+                    "name": "Passwall",
+                    "description": "<p>You create a visible tunnel through the wall in the chosen area, replacing the area with empty space. If the wall is thicker than 10 feet, the tunnel ends 10 feet in. Even a small layer of metal in the wall prevents this spell from functioning. This spell doesn't reduce the integrity of the structure. When the spell ends, anyone inside the tunnel is shunted to the nearest exit.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The tunnel can be up to 20 feet deep. The areas of the wall that contain your tunnel's entrance appear completely normal (unless viewed with true seeing or a similar effect), despite the tunnel's existence. The tunnel's entrance functions as a solid wall, but you can specify a password or a trigger, allowing creatures to enter the tunnel freely.</p>"
+                },
+                "Glitterdust": {
+                    "name": "Błyszczący Pył",
+                    "description": "<p>Creatures in the area are outlined by glittering dust. Each creature must attempt a Reflex save. If a creature has its invisibility negated by this spell, it is @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} instead of @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}. This applies both if the creature was already Invisible and if it benefits from new invisibility effects before the end of the invisibility negation effect from this spell.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target's invisibility is negated for 2 rounds.</p>\n<p><strong>Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} for 1 minute and its invisibility is negated for 1 minute.</p>\n<p><strong>Critical Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} for 1 round and Dazzled for 10 minutes. Its invisibility is negated for 10 minutes.</p>"
+                },
+                "Illusory Object (At Will) (Silver Objects only)": {
+                    "name": "Iluzoryczny Przedmiot (Do woli) (Tylko srebrne przedmioty)",
+                    "description": "<p>You create an illusory visual image of a stationary object. The entire image must fit within the spell's area. The object appears to animate naturally, but it doesn't make sounds or generate smells. For example, water would appear to pour down an illusory waterfall, but it would be silent.</p>\n<p>Any creature that touches the image or uses the Seek action to examine it can attempt to disbelieve your illusion.</p>\n<hr />\n<p><strong>Heightened (2nd)</strong> Your image makes appropriate sounds, generates normal smells, and feels right to the touch. The spell gains the auditory trait. The duration increases to 1 hour.</p>\n<p><strong>Heightened (5th)</strong> As the 2nd-rank version, but the duration is unlimited.</p>"
+                },
+                "Speak with Animals (Constant)": {
+                    "name": "Rozmowa ze Zwierzętami (Stałe)",
+                    "duration": "10 minut"
+                },
+                "Dancing Lights": {
+                    "name": "Tańczące Światła",
+                    "description": "<p>You create up to four floating lights, no two of which are more than 10 feet apart. Each sheds light like a torch. When you Sustain the Spell, you can move any number of lights up to 60 feet. Each light must remain within 120 feet of you and within 10 feet of all others, or it winks out.</p>"
+                },
+                "UStJ3WVC6m7ukGim": {
+                    "name": "Maczuga"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "16cTQWbA7Yun3F0B": {
+                    "name": "Bumerang"
+                },
+                "Silversense": {
+                    "name": "Wyczucie Srebra",
+                    "description": "<p>Wyczucie Srebra pozwala ailurianinowi wyczuwać obecność srebrnych przedmiotów.</p>"
+                },
+                "+1 Status to All Saves vs. Poison": {
+                    "name": "+1 Statusu do wszystkich Rzutów Obronnych przeciwko Truciznom"
+                },
+                "Silver Sustenance": {
+                    "name": "Srebrny Pokarm",
+                    "description": "<p>Ailuran zjada ilość srebra równą 10 ss i odzyskuje @Damage[1d6[healing]] Punktów Wytrzymałości. Ailuran może utrzymać się przy życiu spożywając srebro zamiast normalnego pożywienia.</p>"
+                },
+                "Returning Throw": {
+                    "name": "Powracający Rzut",
+                    "description": "<p>Ailuran wykonuje Atak Bumerangiem, po którym bumerang wraca do ręki ailurana.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Podstępny Atak",
+                    "description": "<p>Ailuran zadaje 1k6 dodatkowych obrażeń precyzyjnych @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} istotom.</p>"
+                },
+                "Silver Lore": {
+                    "name": "Wiedza o Srebrze"
+                }
+            }
+        },
+        "Blarghest": {
+            "name": "Blarghest",
+            "items": {
+                "Divine Innate Spells": {
+                    "name": "Boskie Zaklęcia Wrodzone"
+                },
+                "Command": {
+                    "name": "Rozkaz",
+                    "description": "<p>You shout a command that's hard to ignore. You can command the target to approach you, run away (as if it had the @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Ucieczka} condition), release what it's holding, drop @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, or stand in place. It can't Delay or take any reactions until it has obeyed your command. The effects depend on the target's Will save.</p>\n<hr /><p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> For the first action on its next turn, the creature must use a single action to do as you command.</p>\n<p><strong>Critical Failure</strong> The target must use all its actions on its next turn to obey your command.</p>\n<hr /><p><strong>Heightened (5th)</strong> You can target up to 10 creatures.</p>"
+                },
+                "Message": {
+                    "name": "Wiadomość",
+                    "description": "<p>You mouth words quietly, but instead of coming out of your mouth, they're transferred directly to the ears of the target. While others can't hear your words any better than if you normally mouthed them, the target can hear your words as if they were standing next to you.</p>\n<p>The target can give a brief response as a reaction, or as a free action on their next turn if they wish, but they must be able to see you and be within range to do so. If they respond, their response is delivered directly to your ear, just like the original message.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The spell's range increases to 500 feet.</p>"
+                },
+                "Prestidigitation": {
+                    "name": "Kuglarstwo",
+                    "description": "<p>The simplest magic does your bidding. You can perform simple magical effects for as long as you Sustain the Spell. Each time you Sustain the Spell, you can choose one of four options.</p>\n<ul>\n<li><strong>Cook</strong> Cool, warm, or flavor 1 pound of nonliving material.</li>\n<li><strong>Lift</strong> Slowly lift an unattended object of light Bulk or less 1 foot off the ground.</li>\n<li><strong>Make</strong> Create a temporary object of negligible Bulk, made of congealed magical substance. The object looks crude and artificial and is extremely fragile-it can't be used as a tool, weapon, or spell component.</li>\n<li><strong>Tidy</strong> Color, clean, or soil an object of light Bulk or less. You can affect an object of 1 Bulk with 10 rounds of concentration, and a larger object a 1 minute per Bulk.</li>\n</ul>\n<p>Prestidigitation can't deal damage or cause adverse conditions. Any actual change to an object (beyond what is noted above) persists only as long as you Sustain the Spell.</p>"
+                },
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "Slack of Opportunity": {
+                    "name": "Lenistwo Okazji",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota celuje w blarghesta, wykonując wrogą akcję</p>\n<hr />\n<p><strong>Efekt</strong> Blarghest przewraca oczami i wzdycha, nakładając głębokie poczucie... blargh... na atakującego. Atakujący musi wykonać rzut obronny @Check[will|dc:18]; w przypadku porażki decyduje, że jego działanie jest zbyt pracochłonne i akcja wyzwalająca zostaje utracona. W przypadku krytycznej porażki, stworzenie zostaje również ogarnięte letargiem, stając się @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszonym} do początku swojej następnej tury.</p>"
+                },
+                "Consider Shape": {
+                    "name": "Rozważanie Kształtu",
+                    "description": "<p>Blarghest zastanawia się nad przybraniem kształtu goblinoida (goblina, hobgoblina lub niedźwiedzia) lub wilka, ale ostatecznie decyduje, że zrobienie tego jest zbyt pracochłonne.</p>"
+                },
+                "Placeholder": {
+                    "name": "Symbol Zastępczy",
+                    "description": "<p>Blarghest wykrzykuje \"Blargh!\", aby wywołać efekty dowolnego zaklęcia zawierającego komponent słowny. Ta akcja zyskuje cechy tego zaklęcia</p>"
+                }
+            }
+        },
+        "Cacaodaemon": {
+            "name": "Kakodemon",
+            "languagesDetails": "telepatia 100 stóp",
+            "skills": {
+                "deception": {
+                    "special": {
+                        "0": {
+                            "label": "do pojawienia się jako obiekt nieożywiony"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Nib Teeth": {
+                    "name": "Stalowy Ząb"
+                },
+                "Telepathy 100 feet": {
+                    "name": "Telepatia 100 stóp"
+                },
+                "Aromatic": {
+                    "name": "Aromatyczny",
+                    "description": "<p>Kiedy kakodemon traci połowę PW, pęknięcia na jego skórze wydzielają aromatyczny tropikalny zapach. Stworzenia w promieniu 10 stóp od kakodemona otrzymują -1 karę okolicznościową do rzutów obronnych Woli, dopóki cacaodaemon nie umrze lub nie zostanie wyleczony powyżej połowy swoich PW.</p>"
+                },
+                "Bitter Heart": {
+                    "name": "Gorzkie Serce",
+                    "description": "<p>Dysonans między słodkim zapachem kakodemona a gorzkim wnętrzem wysysa ducha ofiary</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:17]</p>\n<p><strong>Maksymalny Czas Trwania</strong> 6 rounds</p>\n<p><strong>Etap 1</strong> @Damage[1d8[mental]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięcie} (1 runda).</p>\n<p><strong>Etap 2</strong> @Damage[1d8[mental]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} (1 runda)</p>\n<p><strong>Etap 3</strong> @Damage[1d12[mental]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 2} (1 runda)</p>"
+                }
+            }
+        },
+        "Chea": {
+            "name": "Chea",
+            "items": {
+                "Monk Focus Spells": {
+                    "name": "Zaklęcia Skupienia Mnicha"
+                },
+                "Ki Rush (Focus)": {
+                    "name": "Pęd Qi (Skupienie)",
+                    "description": "<p>Accelerated by your ki, you move with such speed you become a blur. Move two times: two Strides, two Steps, or one Stride and one @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Krok} (in either order). You gain the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition during this movement and until the start of your next turn.</p>"
+                },
+                "Ki Strike (Focus)": {
+                    "name": "Uderzenie Qi (Skupienie)",
+                    "description": "<p>You focus your ki into magical attacks. Make an unarmed Strike or Flurry of Blows (this doesn't change the limit on using only one flourish per turn). You gain a +1 status bonus to your attack rolls with the Strikes, and the Strikes deal 1d6 extra damage. This damage can be any of the following types of your choice, chosen each time you Strike: force, lawful (only if you're lawful), negative, or positive.</p>\n<hr />\n<p><strong>Heightened (+4)</strong> The extra damage increases by 1d6.</p>"
+                },
+                "+1 Striking Handwraps of Mighty Blows": {
+                    "name": "Owijki Potężnych Ciosów Uderzeń +1"
+                },
+                "Fist": {
+                    "name": "Pięść"
+                },
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Wind Crash": {
+                    "name": "Uderzenie Wichru"
+                },
+                "Change Shape": {
+                    "name": "Zmiana Kształtu",
+                    "description": "<p>Chea zmienia swoją humanoidalną lub hybrydową postać. Zyskuje Cios bez broni szczękami, gdy jest w swojej hybrydowej formie.</p>"
+                },
+                "Quick Change": {
+                    "name": "Szybka Podmiana",
+                    "description": "<p><strong>Wyzwalacz</strong> Chea rzuca inicjatywę</p>\n<hr />\n<p><strong>Efekt</strong> Chea zaczyna działać instynktownie i przyjmuje agresywną postawę. Chea używa Zmiany Kształtu, aby wejść w swoją hybrydową formę.</p>"
+                },
+                "Animalistic Resistance": {
+                    "name": "Zwierzęca Odporność",
+                    "description": "<p>Chea zyskuje premię okoliczności +2 do odporności na choroby i trucizny.</p>"
+                },
+                "Flurry of Blows": {
+                    "name": "Grad Ciosów",
+                    "description": "<p>Chea wykonuje dwa Ataki bez broni. Jeśli oba trafią tę samą istotę, ich obrażenia zostaną połączone na potrzeby odporności i słabości.</p>"
+                },
+                "Flying Kick": {
+                    "name": "Kopnięcie w locie",
+                    "description": "<p>Chea rzuca się na przeciwnika. Wykonuje skok, wzwyż lub w dal. Pod koniec skoku, jeśli znajduje się obok wroga, może natychmiast uderzyć go atakiem bez broni, nawet jeśli wróg znajduje się w powietrzu. Po wykonaniu Ataku upada na ziemię. Jeśli odległość, na jaką spada, nie przekracza wysokości jej skoku, Chea ląduje pionowo i nie otrzymuje żadnych obrażeń.</p>"
+                },
+                "Pack Tactics": {
+                    "name": "Taktyka Stada",
+                    "description": "<p>Jeśli wróg znajduje się w zasięgu Chei i co najmniej dwóch jej sojuszników, ten wróg jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} przeciwko Chei.</p>"
+                },
+                "Powerful Fists": {
+                    "name": "Potężne Pięści",
+                    "description": "<p>Ataki pięścią Chei są traktowane jak uderzenia zimnym żelazem i srebrem i nie otrzymują kar podczas wykonywania śmiertelnych ataków.</p>"
+                },
+                "Lore": {
+                    "name": "Wiedza"
+                }
+            }
+        },
+        "Demom": {
+            "name": "Demama",
+            "languagesDetails": "telepatia na odległość 100 stóp (wie, o czym myślisz)",
+            "items": {
+                "Hug": {
+                    "name": "Uścisk"
+                },
+                "Stern Look": {
+                    "name": "Surowe Spojrzenie"
+                },
+                "Telepathy 100 feet": {
+                    "name": "Telepatia 100 stóp"
+                },
+                "Maternal Aura": {
+                    "name": "Macierzyńska Aura",
+                    "description": "<p>50 stóp. Wszystkie istoty, które mają za sobą tragiczną historię, w której straciły rodziców, otrzymują karę -4 do wszystkich rzutów obronnych na Wolę, ponieważ nagle ogarnia je uczucie matczynej miłości.</p>"
+                },
+                "Shut It": {
+                    "name": "Zamknij to",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota atakuje demamę wrogim zaklęciem, które zawiera komponent werbalny.</p>\n<hr />\n<p><strong>Efekt</strong> Demama mówi: \"Nie odzywaj się do mnie!\". Rzucający musi wykonać rzut obronny @Check[will|dc:18]; w przypadku porażki natychmiast zamyka usta i wpatruje się w ziemię, rozmyślając o tym, jak bardzo na to nie zasługuje.</p>"
+                },
+                "Ground Target": {
+                    "name": "Cel Uziemiony",
+                    "description": "<p>Demama zwęża oczy na cel i oznajmia \"Masz szlaban!\". Cel musi wykonać rzut obronny @Check[will|dc:18]; w przypadku porażki musi złożyć broń, rozbić obóz i usiąść w namiocie.</p>"
+                },
+                "There, There": {
+                    "name": "Dobrze, już dobrze",
+                    "description": "<p><strong>Requirements</strong> The demom has a creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}.</p>\n<hr />\n<p><strong>Effect</strong> The demom embraces the creature and pats its back soothingly as it whispers reassurances, restoring @Damage[10[healing]] Hit Points to the creature.</p>"
+                }
+            }
+        },
+        "Divine Warden of Brigh": {
+            "name": "Boski Strażnik Brigh",
+            "publicNotes": "<p>Nasiąknięci boską energią bogini mechanizmów i wynalazków, boscy strażnicy Brigh odgrywają ważną rolę w Alkenstar jako strażnicy świątyni Brigh. Brązowa Pani ma prawdopodobnie najwięcej wyznawców właśnie w tej metropolii. Jednak atmosfera rozkwitu miasta sprawia, że bezpieczeństwo jest problemem nawet na świętej ziemi. Mieszkańcy i odwiedzający Alkenstar wiedzą o mechanicznych strażnikach lub szybko się o nich dowiadują. Wysoka Matka Zegarowa, główna kapłanka świętego miejsca Brigh, utrzymuje boskich strażników na podobieństwo bogini widocznych w sanktuarium i na terenie świątyni. Te automaty są zarówno ostrzeżeniem dla potencjalnych złodziei lub awanturników, jak i inspiracją dla wyznawców Brigh. Połączenie boskości i tajemniczości w tych konstrukcjach ma na celu pokazanie innowacyjności i przywołanie mocy Brigh nad ziemią, ogniem, metalem i dymem.</p>\n<p>Chociaż boscy strażnicy Brigh mogą przybierać dowolną postać, większość z nich to mechaniczne istoty stworzone na podobieństwo bogini.</p><hr /><p>Stworzeni w wyniku złożonych rytuałów wykonywanych przez wyznawców danej religii, boscy strażnicy zostali nasyceni cząstką mocy, która przepływa przez mistrza lub kapłana konkretnego bóstwa. Ta boska iskra pozwala boskiemu strażnikowi pełnić rolę obrońcy świątyni, sanktuarium lub innego świętego miejsca. Tacy strażnicy nie są z natury przywiązani do stałej lokalizacji, ale rzadko opuszczają świątynię lub miejsce, nad którym czuwają.</p>\n<p>Większość boskich strażników została wykonana z gliny, kamienia, drewna lub podobnych materiałów i zazwyczaj ma cechy przypominające bóstwo lub herolda bóstwa. Boscy strażnicy często posiadają inne zdolności typowe dla konstruktów, takie jak pancerz, umiejętność przebrania się za posągi lub inne podobne korzyści.</p>\n<p>Wierni wyznawcy, którzy tworzą boskich strażników, zazwyczaj ożywiają te konstrukty za pomocą specjalnego rytuału, podczas którego błagają swojego boga o nadanie mocy strażnikowi. Boskie upoważnienie, które nadaje boskiemu strażnikowi moc, pozwala mu również rozpoznawać wrogów swojego boga i zapobiega atakowaniu innych wyznawców tej samej religii, chyba że to oni zaatakują go pierwsi.</p>\n<p>W rzadkich przypadkach lub w szczególnie trudnych czasach bóstwo może stworzyć boskiego strażnika, ożywiając istniejący posąg lub bożek, aby pomagał wiernym wyznawcom. Tych boskich strażników najczęściej można spotkać poza ich pierwotnymi lokalizacjami, gdzie pomagają wysiedlonym wiernym lub ścigają tych, którzy mogą wyrządzić krzywdę wiernym.</p>",
+            "items": {
+                "Arcane Innate Spells": {
+                    "name": "Tajemne Zaklęcia Wrodzone"
+                },
+                "Divine Innate Spells": {
+                    "name": "Boskie Zaklęcia Wrodzone"
+                },
+                "Divine Domain Spells": {
+                    "name": "Boskie Zaklęcia Domenowe"
+                },
+                "Detect Magic": {
+                    "name": "Wykrycie Magii",
+                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                },
+                "Grease": {
+                    "name": "Tłuszcz",
+                    "description": "<p>Wyczarowujesz tłuszcz, wybierając obszar lub cel.</p>\n<ul>\n<li><strong>Obszar</strong> <strong>[4 sąsiadujące kwadraty o boku 5 stóp]</strong> Cały stały grunt w okolicy zostaje pokryty tłuszczem. Każda istota stojąca na tłustej powierzchni musi wykonać rzut obrony na Refleks lub test Akrobatyki przeciwko ST zaklęcia lub będzie @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócona}. Istoty używające akcji, aby przejść przez tłustą powierzchnię w czasie trwania zaklęcia, muszą wykonać rzut obronny na Refleks lub test Akrobatyki, aby @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Balansować}. Stworzenie, które wykonuje Krok lub Czołga się, nie musi wykonywać testu ani rzutu obronnego.</li>\n<li><strong>Cel</strong> <strong>[1 obiekt o masie 1 lub mniejszej]</strong> Jeśli rzucisz zaklęcie na przedmiot bez nadzoru, każda osoba próbująca go podnieść musi wykonać test Akrobatyki lub rzut na Refleks przeciwko ST zaklęcia, aby tego dokonać. Jeśli rzucisz zaklęcie na przedmiot znajdujący się pod nadzorem, istota posiadająca przedmiot musi wykonać test Akrobatyki lub rzut obronny na Refleks. W przypadku porażki, posiadacz lub istota trzymająca przedmiot otrzymuje karę -2 do wszystkich testów, które wymagają użycia przedmiotu; w przypadku krytycznej porażki, posiadacz lub istota trzymająca przedmiot upuszcza go. Przedmiot ląduje na sąsiednim polu wybranym przez MG. Jeśli rzucisz to zaklęcie na noszony przedmiot, osoba nosząca go, zyskuje premię okoliczności +2 do obrony przed próbą pochwycenia przedmiotu.</li>\n</ul>"
+                },
+                "YC1wzBQQY1vlq5p5": {
+                    "name": "Mechaniczna Różdżka"
+                },
+                "Fist": {
+                    "name": "Pięść"
+                },
+                "AKebXIwizoImus0D": {
+                    "name": "Lekki Młot"
+                },
+                "Wp5ivE69EuwjkJO2": {
+                    "name": "Lekki Młot"
+                },
+                "Wind-Up": {
+                    "name": "Nakręcanie",
+                    "description": "<p>24 godziny, [[/act disable-device dc=27]], tryb czuwania</p>\n<hr />\n<p>Aby mechanizm zegarowy mógł działać, musi zostać nakręcony unikalnym kluczem przez inną istotę. Zajmuje to 1 minutę. Po nakręceniu pozostaje on zdolny do działania przez określony czas, zazwyczaj 24 godziny, po czym staje się nieświadomy swojego otoczenia i nie może działać, dopóki nie zostanie ponownie nakręcony. Niektóre zdolności mechanizmów zegarowych wymagają, aby poświęciły część pozostałego im czasu operacyjnego. Nie mogą poświęcić więcej czasu, niż mają i natychmiast się wyłączają, gdy mają 0 pozostałego czasu. Jeśli nie jest wiadome, kiedy mechanizm zegarowy był ostatnio nakręcony, większość opiekunów nakręca wszystkie swoje mechanizmy o ustalonej porze, zazwyczaj o 8 rano.</p>\n<p>Mechanizm zegarowy, który ma wpis o trybie czuwania w swoim opisie nakręcania, może wejść w tryb czuwania jako czynność trwająca 3 akcje. Czas operacyjny nie zmniejsza się w trybie czuwania, a mechanizm może wyczuwać swoje otoczenie (z karą -2 do Percepcji). Nie może działać, z jednym wyjątkiem: gdy zauważy istotę, może opuścić tryb czuwania jako reakcję (rzucając na inicjatywę, jeśli to wymagane).</p>\n<p>Istota może spróbować Unieszkodliwić Urządzenie, aby nakręcić mechanizm zegarowy w odwrotnym kierunku (z ST podanym w opisie nakręcania). Za każde udane wykonanie tej czynności, mechanizm traci 1 godzinę czasu operacyjnego. Można to zrobić nawet wtedy, gdy mechanizm jest w trybie czuwania.</p>"
+                },
+                "Axxvj6LfOpIaRubB": {
+                    "name": "Mechaniczna Różdżka",
+                    "description": "<p>Boski strażnik używa mechanicznej różdżki jako skupiska energii magicznej. Różdżka ta jest wbudowana w klatkę piersiową boskiego strażnika, a widoczny jest tylko kryształ na jej końcu. Strażnik może użyć akcji Interakcji, aby wyjąć różdżkę, lub ktoś inny może ją wyjąć, wykonując test Złodziejstwa o ST [[/act disable-device skill=thievery dc=32]]. Po wyjęciu różdżki boski strażnik nie może rzucać żadnych zaklęć z wyjątkiem zaklęć podstawowych.</p>\n<p>Po usunięciu <em>mechanicznej różdżki</em> jest magiczną różdżką zawierającą ostatnie zaklęcie wrodzone 2. rangi rzucone przez boskiego strażnika (MG losowo określa zaklęcie, jeśli boski strażnik nie rzucił żadnego kwalifikującego się zaklęcia). Zaklęcia są umieszczane w różdżce podczas tworzenia boskiego strażnika, a twórca może zastąpić je innymi zaklęciami tajemnymi odpowiedniej rangi.</p>"
+                },
+                "Divine Destruction": {
+                    "name": "Boskie Zniszczenie",
+                    "description": "<p>Kiedy PW boskiego strażnika spadną do 0, wybucha on boską energią w @Template[emanation|distance:30], zadając @Damage[10d6[vitality]|options:area-damage] obrażeń. Każda istota w obszarze musi wykonać rzut obronny @Check[will|dc:29|options:area-effect,damaging-effect,inflicts:enfeebled,inflicts:stupefied] z następującymi wynikami.</p><hr /><p><strong>Krytyczny Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje pełne obrażenia.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia i zostaje tymczasowo przeklęte przez Brigha. Stworzenie staje się @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabione 1} i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupione 1} na 1 dzień; jest to efekt klątwy o współczynniku przeciwdziałania ST wynoszącym 29.</p>\n<p><strong>Krytyczna Porażka</strong> Jak porażka, z wyjątkiem sytuacji, gdy stworzenie staje się @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabione 2} i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupione 2}.</p>"
+                },
+                "Faith Bound": {
+                    "name": "Związany Wiarą",
+                    "description": "<p>Boski strażnik nie może zaatakować stworzenia, które otwarcie nosi lub eksponuje symbol religijny Brigha, chyba że stworzenie to jako pierwsze wykona wrogą akcję wobec boskiego strażnika.</p>"
+                },
+                "Energize Clockwork Wand": {
+                    "name": "Zasilenie Mechanicznej Różdżki",
+                    "description": "<p><strong>Częstotliwość</strong> raz na 10 minut</p><hr /><p><strong>Efekt</strong> Boski strażnik odzyskuje zaklęcie, które już rzucił tego dnia. Musi poświęcić na to 1 godzinę swojego czasu działania lub 2 godziny, jeśli zaklęcie jest 3. lub wyższego poziomu.</p>"
+                },
+                "Faithful Weapon": {
+                    "name": "Wierna Broń",
+                    "description": "<p>Lekki młot, runy <em>uderzeń</em></p><hr /><p>Boski strażnik zawsze dzierży broń preferowaną przez swojego patrona. Jeśli jest to broń dystansowa, boski strażnik automatycznie generuje nową amunicję przy każdym ataku. Boski strażnik 4. lub wyższego poziomu sprawia, że broń preferowana przez bóstwo zyskuje efekty runy <em>@UUID[Compendium.pf2e.equipment-srd.Item.DxCuJKynlnMQZHgp]{Uderzeń}</em> gdy dzierży ją boski strażnik; na 12. poziomie efekty te są zastępowane przez runę <em>@UUID[Compendium.pf2e.equipment-srd.Item.KCQRFvUgbyclvOGi]{Większych Uderzeń}</em>, a na 19 poziomie zastępują one runą <em>@UUID[Compendium.pf2e.equipment-srd.Item.woxl2FrrgAcJDu0t]{Potężniejszych Uderzeń}</em>.</p>"
+                },
+                "Instrument of Faith": {
+                    "name": "Narzędzie Wiary",
+                    "description": "<p>Boski strażnik jest symbolem wiary Brigha. Kapłan Brigha może rzucić zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs] poprzez boskiego strażnika Brigha, którego widzi w promieniu 60 stóp. Kapłan określa cele lub obszar działania zaklęcia tak, jakby stały one w miejscu boskiego strażnika.</p>"
+                }
+            }
+        },
+        "Duhgik": {
+            "name": "Duhgik",
+            "items": {
+                "+1 Sling": {
+                    "name": "Proca +1"
+                },
+                "Snare Kit (Specialist)": {
+                    "name": "Zestaw do Tworzenia Sideł (Specjalistyczny)",
+                    "description": "<p>Ten zestaw zawiera narzędzia i materiały do tworzenia sideł. Zestaw do tworzenia sideł umożliwia tworzenie sideł przy użyciu umiejętności Rzemiosło. Specjalistyczny zestaw do tworzenia sideł daje premię +1 do testu przedmiotu.</p>",
+                    "rules": {
+                        "0": {
+                            "label": "Zestaw do Tworzenia Sideł (Wytwarzanie sideł)"
+                        }
+                    }
+                },
+                "4el41cxVehrBegnC": {
+                    "name": "Gryzące Sidła",
+                    "description": "<p>Szczęki sideł zamykają się na nodze istoty, która na nie nadepnie. Sidła zadają 5k6 obrażeń kłutych pierwszemu stworzeniu, które wejdzie na ich pole; stworzenie to musi wykonać rzut obronny @Check[reflex|dc:18].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia i otrzymuje karę statusu –10 stóp do swojej Szybkości, dopóki nie odzyska co najmniej 1 Punktu Wytrzymałości.</p>"
+                },
+                "DQK1Qtg8FGKgE9VA": {
+                    "name": "Gryzące Sidła",
+                    "description": "<p>Szczęki sideł zamykają się na nodze istoty, która na nie nadepnie. Sidła zadają 5k6 obrażeń kłutych pierwszemu stworzeniu, które wejdzie na ich pole; stworzenie to musi wykonać rzut obronny @Check[reflex|dc:18].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia i otrzymuje karę statusu –10 stóp do swojej Szybkości, dopóki nie odzyska co najmniej 1 Punktu Wytrzymałości.</p>"
+                },
+                "Healing Potion (Lesser)": {
+                    "name": "Mikstura Leczenia (Mniejsza)",
+                    "description": "<p>Mikstura leczenia to fiolka z rubinowo-czerwonym płynem, który wywołuje mrowienie i sprawia, że rany szybko się goją. Po wypiciu eliksiru leczniczego odzyskujesz @Damage[(2d8+5)[healing]] Punktów Wytrzymałości.</p>"
+                },
+                "Nauseating Snare": {
+                    "name": "Sidła Mdłości",
+                    "description": "<p>Umieszczasz szczególnie cuchnące substancje tak, aby rozpryskiwały się nad stworzeniem. Pierwsza istota, która wejdzie do kwadratu, musi wykonać rzut obronny na Wytrzymałość ST 20.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie dostaje @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}.</p>\n<p><strong>Porażka</strong> Stworzenie dostaje @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie dostaje @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 3}.</p>"
+                },
+                "EuRaJ2wLZZZFWhlA": {
+                    "name": "Sztylet"
+                },
+                "Sling": {
+                    "name": "Proca",
+                    "description": "<p>(range 50 feet, reload 1)</p>"
+                },
+                "Cringe": {
+                    "name": "Zażenowanie",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota, której Duhgik jest świadoma, odnosi krytyczny sukces w Ataku przeciwko niej i zadaje jej obrażenia.</p>\n<hr />\n<p><strong>Efekt</strong> Z żałosną pozą sprawia, że jej wróg cofa się przed śmiertelnym atakiem. Atakująca istota otrzymuje karę okoliczności -8 do obrażeń zadawanych przez wyzwalający Atak. Kara ta obowiązuje po podwojeniu obrażeń za trafienie krytyczne. Atakujący jest wtedy odporny na Duhgika przez 24 godziny.</p>"
+                },
+                "Remote Trigger": {
+                    "name": "Zdalny Wyzwalacz",
+                    "description": "<p>Duhgik nauczyła się wyzwalać sidła z daleka, tworząc zagrożenia dystansowe, które atakują jej przeciwników, i pozwalając jej na nieszkodliwe rozbrajanie sideł wrogów. Może zaatakować sidła, aby uruchomić je przedwcześnie. Jeśli sama stworzyła sidła, automatycznie trafia. Jeśli stworzył ją ktoś inny, musi wykonać Atak dystansowy przeciwko ST Wytwarzania, uruchamiając sidła tylko wtedy, gdy trafi.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Podstępny Atak",
+                    "description": "<p>Duhgik zadaje dodatkowe 1k6 precyzyjnych obrażeń @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} istotom.</p>"
+                },
+                "Surprise Snare": {
+                    "name": "Zaskakujące Sidła",
+                    "description": "<p>Duhgik instaluje jedno ze swoich sideł przygotowanych do szybkiego rozstawienia w miejscu zajmowanym przez przeciwnika. Musi to być pułapka, której wykonanie zajmuje zwykle 1 minutę lub mniej. Wnyki uruchamiają się automatycznie, ale otrzymują karę -2 do ST ataku, a także do wszystkich rzutów ataku lub innych testów, które wykonają sidła.</p>"
+                },
+                "Lore": {
+                    "name": "Wiedza"
+                }
+            }
+        },
+        "Dust Bunny Swarm": {
+            "name": "Rój Kurzowych Króliczków",
+            "publicNotes": "<p>W szczególności kurzowe króliczki mają skłonność do rojenia się. Może to nastąpić, gdy duża ich liczba zostanie pozostawiona sama sobie na dłuższy czas, a następnie zostanie spłoszona przez poszukiwaczy przygód lub powracającego czarodzieja. Innym razem pojedynczy kurzowy króliczek rośnie w tak dużej liczbie (a rozmnażają się one bardzo szybko!), że czarodziej nie jest w stanie zaspokoić wszystkich, karmiąc je i poświęcając im uwagę. W takiej sytuacji zjednoczą się one w buncie przeciwko swojemu panu.</p>\n<p>Nie wolno dopuścić do rozmnożenia się kurzowych króliczków, ponieważ gdy już się pojawią, bardzo trudno się ich pozbyć. Chociaż są stosunkowo łatwe do rozproszenia i nie stanowią zagrożenia dla zdrowia, w ciągu tygodnia ponownie się pojawią, chyba że miejsce zostanie dokładnie wyczyszczone.</p>",
+            "items": {
+                "Cloud of Allergens": {
+                    "name": "Chmura Alergenów",
+                    "description": "<p><strong>Wyzwalacz</strong> Rój rzuca inicjatywę</p><hr /><p><strong>Efekt</strong> Kłęby kurzu wzbijają się w chmurę o promieniu @Template[type:burst|distance:15] wokół roju, która utrzymuje się przez 1 minutę. Stworzenia, które wejdą lub rozpoczną swoją turę w tej chmurze, muszą wykonać rzut obronny @Check[fortitude|dc:16] lub otrzymać karę okoliczności -1 do wszystkich testów umiejętności wymagających koncentracji oraz wszystkich testów Percepcji, ponieważ ich zmysły zostają osłabione.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.pVd4mbG2u8Y1mqgL]{Efekt: Chmura Alergenów}</p>"
+                },
+                "Dust to Dust": {
+                    "name": "Proch do Prochu",
+                    "description": "<p>Po zniszczeniu roju kurzowych królików, ponownie przybierają one tę postać po upływie [[/gmr 2d4 #days]]{2k4 dni} w miejscu, w którym zostały zniszczone, chyba że miejsce to zostało dokładnie oczyszczone z kurzu i śmieci.</p>"
+                },
+                "Pummeling Dust": {
+                    "name": "Grzmiący Pył",
+                    "description": "<p>Każdy wróg w przestrzeni roju otrzymuje obrażenia równe @Damage[1d6[bludgeoning]] przy rzucie obronnym @Check[reflex|dc:16|basic]. Stworzenie, które poniesie porażkę w rzucie obronnym, nie może używać reakcji przez 1 rundę, ponieważ nie może powstrzymać kichania.</p>"
+                }
+            }
+        },
+        "Edolpho Phinelli": {
+            "name": "Edolpho Phinelli",
+            "blurb": "Półelf mężczyzna , szarlatan",
+            "items": {
+                "Occult Spontaneous Spells": {
+                    "name": "Okultystyczne Zaklęcia Spontaniczne"
+                },
+                "Bard Composition Spells": {
+                    "name": "Zaklęcia Kompozycji Barda"
+                },
+                "76ZBuHRexEpWvE8n": {
+                    "name": "Iluzoryczne Przebranie",
+                    "description": "<p>You create an illusion that causes you to appear as another creature of the same body shape, and with roughly similar height (within 6 inches) and weight (within 50 pounds), as yourself. The disguise is typically good enough to hide your identity, but not to impersonate a specific individual. The spell doesn't change your voice, scent, or mannerisms. You can change the appearance of your clothing and worn items, such as making your armor look like a dress. Held items are unaffected, and any worn item you remove returns to its true appearance.</p>\n<p>Casting illusory disguise counts as setting up a disguise for the @UUID[Compendium.pf2e.action-macros.Macro.k5nW4jGyXD0Oq9LR]{Impersonate} use of Deception; it ignores any circumstance penalties you might take for disguising yourself as a dissimilar creature, it gives you a +4 status bonus to Deception checks to prevent others from seeing through your disguise, and you add your level even if you're untrained. You can Dismiss this spell.</p>\n<hr />\n<p><strong>Heightened (2nd)</strong> The spell also disguises your voice and scent, and it gains the auditory trait.</p>\n<p><strong>Heightened (3rd)</strong> You can appear as any creature of the same size, even a specific individual. You must have seen an individual to take on their appearance. The spell also disguises your voice and scent, and it gains the auditory trait.</p>"
+                },
+                "Invisibility": {
+                    "name": "Niewidzialność",
+                    "description": "<p>Cloaked in illusion, the target becomes @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}. This makes it @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty} to all creatures, though the creatures can attempt to find the target, making it @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} to them instead. If the target uses a hostile action, the spell ends after that hostile action is completed.</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The spell lasts 1 minute, but it doesn't end if the target uses a hostile action.</p>"
+                },
+                "Counter Performance": {
+                    "name": "Kontrujący Występ",
+                    "description": "<p><strong>Trigger</strong> You or an ally within 60 feet rolls a saving throw against an auditory or visual effect.</p>\n<hr />\n<p>Your performance protects you and your allies. Roll a Performance check for a type you know: an auditory performance if the trigger was auditory, or a visual one for a visual trigger. You and allies in the area can use the better result between your Performance check and the saving throw.</p>"
+                },
+                "Daze": {
+                    "name": "Oszołomienie",
+                    "description": "<p>You cloud the target's mind and daze it with a mental jolt. The jolt deals mental damage equal to your spellcasting ability modifier; the target must attempt a basic Will save. If the target critically fails the save, it is also @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The damage increases by 1d6.</p>",
+                    "duration": "1 runda"
+                },
+                "kL7q9unoKK4ztHC1": {
+                    "name": "Iluzoryczne Przebranie",
+                    "description": "<p>You create an illusion that causes you to appear as another creature of the same body shape, and with roughly similar height (within 6 inches) and weight (within 50 pounds), as yourself. The disguise is typically good enough to hide your identity, but not to impersonate a specific individual. The spell doesn't change your voice, scent, or mannerisms. You can change the appearance of your clothing and worn items, such as making your armor look like a dress. Held items are unaffected, and any worn item you remove returns to its true appearance.</p>\n<p>Casting illusory disguise counts as setting up a disguise for the @UUID[Compendium.pf2e.action-macros.Macro.k5nW4jGyXD0Oq9LR]{Impersonate} use of Deception; it ignores any circumstance penalties you might take for disguising yourself as a dissimilar creature, it gives you a +4 status bonus to Deception checks to prevent others from seeing through your disguise, and you add your level even if you're untrained. You can Dismiss this spell.</p>\n<hr />\n<p><strong>Heightened (2nd)</strong> The spell also disguises your voice and scent, and it gains the auditory trait.</p>\n<p><strong>Heightened (3rd)</strong> You can appear as any creature of the same size, even a specific individual. You must have seen an individual to take on their appearance. The spell also disguises your voice and scent, and it gains the auditory trait.</p>"
+                },
+                "Inspire Courage": {
+                    "name": "Natchnienie Odwagą",
+                    "description": "<p>You inspire your allies with words or tunes of encouragement. You and all allies in the area gain a +1 status bonus to attack rolls, damage rolls, and saves against fear effects.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.beReeFroAx24hj83]{Spell Effect: Courageous Anthem}</p>"
+                },
+                "Mage Hand": {
+                    "name": "Magiczna Dłoń",
+                    "description": "<p>You create a single magical hand, either invisible or ghostlike, that grasps the target object and moves it slowly up to 20 feet. Because you're levitating the object, you can move it in any direction. When you Sustain the Spell, you can move the object an additional 20 feet. If the object is in the air when the spell ends, the object falls.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You can target an unattended object with a Bulk of 1 or less.</p>\n<p><strong>Heightened (5th)</strong> The range increases to 60 feet, and you can target an unattended object with a Bulk of 1 or less.</p>\n<p><strong>Heightened (7th)</strong> The range increases to 60 feet, and you can target an unattended object with a Bulk of 2 or less.</p>"
+                },
+                "Magic Aura": {
+                    "name": "Magic Aura",
+                    "description": "<p>You alter the appearance of an item's magic aura. You can choose to have the target's aura appear as that of common magic item of twice magic aura's level or lower, or to have it register as being under the effects of a spell of your choice of magic aura's level or lower. If the target is magical, you can instead choose to have it appear as entirely non-magical. A caster using detect magic or read aura of an equal or higher spell rank can attempt to disbelieve the illusion from magic aura. Magic aura doesn't mask the aura of spells that are 9th level or higher or of items that are 19th level or higher.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You can target a creature instead of an object. When you do, you can either conceal the auras of all magic items it has or have that creature's aura appear as if it were under the effect of a spell you know.</p>",
+                    "duration": "aż do następnego razu, gdy będziesz czynić codzienne przygotowania",
+                    "target": "1 przedmiot o Masie do 3"
+                },
+                "Message": {
+                    "name": "Wiadomość",
+                    "description": "<p>You mouth words quietly, but instead of coming out of your mouth, they're transferred directly to the ears of the target. While others can't hear your words any better than if you normally mouthed them, the target can hear your words as if they were standing next to you.</p>\n<p>The target can give a brief response as a reaction, or as a free action on their next turn if they wish, but they must be able to see you and be within range to do so. If they respond, their response is delivered directly to your ear, just like the original message.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The spell's range increases to 500 feet.</p>"
+                },
+                "Prestidigitation": {
+                    "name": "Kuglarstwo",
+                    "description": "<p>The simplest magic does your bidding. You can perform simple magical effects for as long as you Sustain the Spell. Each time you Sustain the Spell, you can choose one of four options.</p>\n<ul>\n<li><strong>Cook</strong> Cool, warm, or flavor 1 pound of nonliving material.</li>\n<li><strong>Lift</strong> Slowly lift an unattended object of light Bulk or less 1 foot off the ground.</li>\n<li><strong>Make</strong> Create a temporary object of negligible Bulk, made of congealed magical substance. The object looks crude and artificial and is extremely fragile-it can't be used as a tool, weapon, or spell component.</li>\n<li><strong>Tidy</strong> Color, clean, or soil an object of light Bulk or less. You can affect an object of 1 Bulk with 10 rounds of concentration, and a larger object a 1 minute per Bulk.</li>\n</ul>\n<p>Prestidigitation can't deal damage or cause adverse conditions. Any actual change to an object (beyond what is noted above) persists only as long as you Sustain the Spell.</p>"
+                },
+                "Unseen Servant": {
+                    "name": "Niewidzialny Sługa",
+                    "description": "<p>You summon an unseen servant, which you can command as part of Sustaining the Spell. It serves you until its Hit Points are reduced to 0, at which point the spell ends, or until you stop Sustaining the Spell. The unseen servant gains the summoned trait.</p>\n<p><strong>Unseen Servant</strong> [Creature] [-1] [No Alignment] [Medium]</p>\n<hr />\n<p><strong>AC</strong> 13, <strong>Fort</strong> +0, <strong>Ref</strong> +4, <strong>Will</strong> +0 <strong>HP</strong> 4</p>\n<p><strong>Immunities</strong> disease, mental, non-magical attacks, paralysis, poison, precision, @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}</p>\n<p><strong>Resistances</strong> all damage 5 (except force or ghost touch)</p>\n<p><strong>Speed</strong> fly 30 feet</p>\n<p><strong>Force Body</strong> An unseen servant's physical body is made of force. It can't use attack actions. It can move and use Interact actions to do things such as fetch objects, open unstuck or unlocked doors, hold chairs, and clean. It can't pass through solid objects.</p>"
+                },
+                "Disguise Kit": {
+                    "name": "Zestaw Przebrań",
+                    "description": "<p>To małe drewniane pudełko zawiera kosmetyki, sztuczny zarost, gumę spirytusową i kilka prostych peruk. Zwykle potrzebujesz zestawu do tworzenia przebrań, aby podszyć się pod kogoś przy użyciu umiejętności Oszustwo. Jeśli stworzyłeś dużą liczbę przebrań, możesz uzupełnić zapas kosmetyków o kosmetyki zastępcze odpowiednie dla typu zestawu przebrania.</p>"
+                },
+                "Lute": {
+                    "name": "Lutnia"
+                },
+                "Thieves' Tools": {
+                    "name": "Zestaw Narzędzi Złodzieja",
+                    "description": "<p>Do otwierania zamków lub wyłączania urządzeń (niektórych typów) przy użyciu umiejętności Złodziejstwo potrzebne są narzędzia złodziejskie.</p>\n<p>Jeśli twoje narzędzia złodziejskie są uszkodzone, możesz je naprawić, wymieniając wytrychy na @UUID[Compendium.pf2e.equipment-srd.Item.Sw7MBLASN3xK4Y44]{Wytrychy zastępcze} odpowiednie dla twoich narzędzi; nie wymaga to użycia akcji Naprawy.</p>"
+                },
+                "p5U1PHx54bTfgTYT": {
+                    "name": "Krótki Miecz"
+                },
+                "d7yetnVgXrSME2AX": {
+                    "name": "Głuszak"
+                },
+                "Versatile Performance": {
+                    "name": "Wszechstronne Występy",
+                    "description": "<p>Edolpho może używać umiejętności Występy zamiast Dyplomacji, aby [[/act make-an-impression statistic=performance]] oraz zamiast Zastraszania, aby [[/act demoralize statistic=performance]]. Może również używać umiejętności Występy zamiast Oszustwa, aby [[/act impersonate statistic=performance]].</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Podstępny Atak",
+                    "description": "<p>Edolpho zadaje dodatkowe 1k6 precyzyjnych obrażeń @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} istotom.</p>"
+                },
+                "Lore": {
+                    "name": "Wiedza"
+                }
+            }
+        },
+        "Eleukas": {
+            "name": "Eleukas",
+            "items": {
+                "xWewcy3iYRh0sbly": {
+                    "name": "Visperath",
+                    "description": "<p>Visperath zadaje dodatkowe 1 obrażenie od kwasu i dodatkowe 1k4 trwałe obrażenia od kwasu przy trafieniu krytycznym.</p>"
+                },
+                "Breastplate": {
+                    "name": "Napierśnik",
+                    "description": "<p>Choć nazywany napierśnikiem, ten typ zbroi składa się z kilku części zbroi płytowej lub półpłytowej, które chronią tułów, klatkę piersiową, szyję, a czasem biodra i dolne partie nóg. Strategicznie zapewnia część ochrony płyty, jednocześnie pozwalając na większą elastyczność i szybkość.</p>"
+                },
+                "Healing Potion (Minor)": {
+                    "name": "Mikstura Leczenia (Pomniejsza)",
+                    "description": "<p>Mikstura leczenia to fiolka z rubinowo-czerwonym płynem, który wywołuje mrowienie i sprawia, że rany szybko się goją. Po wypiciu eliksiru leczniczego odzyskujesz @Damage[1d8[healing]] Punktów Wytrzymałości.</p>"
+                },
+                "Qw0Nc9ihPSaA8u37": {
+                    "name": "Visperath"
+                },
+                "WdsJsf0Gh1AWZ6K5": {
+                    "name": "Sztylet"
+                },
+                "4nMkd7NjtPzRnE56": {
+                    "name": "Sztylet"
+                },
+                "Lunge": {
+                    "name": "Wykrok",
+                    "description": "<p>Eleukas wykonuje Atak bronią do walki wręcz, zwiększając zasięg Ataku o 5 stóp.</p>"
+                }
+            }
+        },
+        "Firebrand Brass Dragon (Ancient)": {
+            "name": "Mosiężny Smok Wichrzyciel (Pradawny)",
+            "publicNotes": "<p>Mosiężne smoki są kapryśnymi figlarzami, którzy uwielbiają humor i zabawę. Szczególnie lubią rozmawiać z ludźmi i innymi cywilizowanymi humanoidami, zachwycając się naiwnymi zwyczajami tych pomniejszych ras bez okazywania im wyniosłości czy pogardy. Choć mogą wydawać się jedynie ciekawskie, mosiężne smoki związane są z tego rodzaju rozmowami w celu bycia na bieżąco z polityką regionalną, aby móc przewidzieć przyszłe konflikty. Po drodze tworzą rozległe sieci informacyjne, które zaczynają się od ich własnych sojuszników, ale rozciągają się na wszystkie poziomy humanoidalnego społeczeństwa - sieci, które mosiężny smok następnie wykorzystuje do subtelnego wspomagania osad w pobliżu swojego legowiska. W przeciwieństwie do planów i manipulacji niebieskich smoków, mosiężne smoki wykorzystują swoje sieci informacyjne do ustanowienia sprawiedliwości i równości.</p>\n<p>Te beztroskie smoki cenią sobie niezależność i uważają, że wszystkie stworzenia zasługują na to, by żyć tak, jak im się podoba, pod warunkiem, że nie krzywdzą innych. Są emocjonalnymi stworzeniami i mają tendencję do krótkiej koncentracji uwagi, czasami padając ofiarą depresji u schyłku życia. Aby temu zaradzić, niektóre mosiężne smoki trzymają zwierzęta i rośliny domowe, którymi mogą się opiekować.</p>\n<p>Choć mogą wydawać się dziecinne w swej ciekawości dotyczącej spraw śmiertelników, ich sprawność w walce nie jest powodem do śmiechu. Mosiężny smok, którego terytorium lub sojusznicy są zagrożeni, jest naprawdę przerażającym wrogiem, który szybko zrzuca swoje niewinne przebranie i uwalnia swoją przerażającą moc na złoczyńcach.</p>\n<p>Większość mosiężnych smoków żyje w klimacie pustynnym i choć trzymają swoje legowiska w ukryciu, często budują je w pobliżu osad humanoidów.</p>",
+            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "languagesDetails": "rozmowa ze zwierzętami",
+            "items": {
+                "Arcane Innate Spells": {
+                    "name": "Tajemne Zaklęcia Wrodzone"
+                },
+                "Speak with Animals (Constant)": {
+                    "name": "Rozmowa ze Zwierzętami (Stałe)",
+                    "duration": "10 minut"
+                },
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "Wing": {
+                    "name": "Skrzydło"
+                },
+                "Battle Cry": {
+                    "name": "Okrzyk Bitewny",
+                    "description": "<p><strong>Wyzwalacz</strong> Mosiężny Smok rzuca inicjatywą.</p>\n<hr />\n<p><strong>Efekt</strong> Mosiężny Smok rzuca potężne wyzwanie i próbuje użyć [[/act demoralize]] na istocie, którą widzi.</p>"
+                },
+                "Bravo's Determination": {
+                    "name": "Determinacja Odwagi",
+                    "description": "<p><strong>Wyzwalacz</strong> Atak przeciwnika obniża twoje Punkty Wytrzymałości do 0; nie miałeś 1 Punktu Wytrzymałości i nie zostałeś zabity.</p>\n<hr />\n<p>Twoja pewność siebie graniczy z samooszukiwaniem się, ale pozwala ci przetrwać w obliczu przytłaczających przeciwności losu. Spróbuj wykonać test Oszustwa przeciwko ST ataku wyzwalającego. Otrzymujesz karę do tego testu równą podwojonej wartości obrażeń, jeśli takie posiadasz. Jeśli atak wyzwalający był trafieniem krytycznym, użyj wyniku o jeden stopień gorszego niż ten, który wyrzuciłeś.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Unikasz znokautowania i pozostajesz z 1 Punktem Wytrzymałości.</p>\n<p><strong>Sukces</strong> Unikasz znokautowania i pozostajesz z 1 Punktem Wytrzymałości, ale zwiększasz swój stan @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{Ranny} o 1.</p>"
+                },
+                "Frightful Presence": {
+                    "name": "Przerażająca Obecność",
+                    "description": "<p>90 stóp. @Check[will|dc:37|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
+                },
+                "Wing Deflection": {
+                    "name": "Odbicie Skrzydłem",
+                    "description": "<p><strong>Wyzwalacz</strong> Smok jest celem ataku.</p>\n<hr />\n<p><strong>Efekt</strong> Smok unosi skrzydło, zyskując premię +2 do KP przeciwko atakowi wyzwalającemu. Jeśli smok leci, po zakończeniu ataku opada na wysokość 10 stóp.</p>"
+                },
+                "Breath Weapon": {
+                    "name": "Zionięcie",
+                    "description": "<p>Mosiężny smok zieje na jeden z dwóch sposobów.</p>\n<p>Smok nie może ponownie użyć Broni Oddechowej przez [[/gmr 1d4 #Recharge Breath Weapon]]{1k4 rund}.</p>\n<ul>\n<li><strong>Płomień</strong> Smok zionie ogniem w obszarze @Template[line|distance:100], które zadają @Damage[16d6[fire]|options:area-damage] obrażeń (rzut obronny @Check[reflex|dc:41|basic|options:area-effect]).</li>\n<li><strong>Gaz Usypiający</strong> Smok zionie w obszarze @Template[cone|distance:80] gaz usypiający. Każda istota w obrębie stożka musi wykonać rzut obronny @Check[fortitude|dc:41|options:area-effect,inflicts:unconscious] lub paść @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomna} przez [[/gmr 1d6 #rounds]]{1k6 rund}, lub 1 minutę w przypadku krytycznej porażki.</li></ul>"
+                },
+                "Desert Wind": {
+                    "name": "Pustynny Wiatr",
+                    "description": "<p><strong>Częstotliwość</strong> trzy razy dziennie.</p>\n<hr />\n<p><strong>Efekt</strong> Smok wzywa pustynny wiatr. Ma to taki sam efekt jak @UUID[Compendium.pf2e.spells-srd.Item.g8QqHpv2CWDwmIm1]{Podmuch Wiatru} (@Check[fortitude|dc:39|options:area-effect,inflicts:blinded]) ale w obszarze @Template[cone|distance:60]. Istota, której nie uda się rzut obronny, zostaje @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiona} do końca swojej następnej tury (lub na 1 minutę w przypadku porażki krytycznej).</p>"
+                },
+                "Draconic Frenzy": {
+                    "name": "Smoczy Szał",
+                    "description": "<p>Smok wykonuje dwa Ataki Pazurami i jeden Atak Szczękami w dowolnej kolejności.</p>"
+                },
+                "Draconic Momentum": {
+                    "name": "Smoczy Impet",
+                    "description": "<p>Gdy smok uzyska trafienie krytyczne, ładuje broń oddechową.</p>"
+                }
+            }
+        },
+        "Floolf": {
+            "name": "Floolf",
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Cute Aggression": {
+                    "name": "Urocza Agresja",
+                    "description": "<p>Szczenięta floolfa są tak urocze, że każda istota będąca ssakiem lub posiadająca Inteligencję powyżej 3, która zobaczy lub dotknie szczenięcia floolfa, musi wykonać rzut obronny @Check[will|dc:27] lub będzie bronić szczenięcia floolfa swoim życiem. Efekt ten kończy się, gdy istota nie jest już w stanie dostrzec szczenięcia.</p>\n<p>Jeśli istota potrafi mówić, za każdym razem, gdy przypomni sobie szczenię Floolfa, odczuwa przymus (rzut obronny @Check[will|dc:15]), by opowiedzieć swoją historię spotkania, niezmiennie kończącą się frazą \"Umarłbym za tego Floolfa\".</p>"
+                },
+                "Pack Attack": {
+                    "name": "Grupowy Atak",
+                    "description": "<p>Atak Floolfa zadaje 1k8 dodatkowych obrażeń istotom znajdującym się w zasięgu co najmniej dwóch sojuszników Floolfa.</p>"
+                }
+            }
+        },
+        "Goblin Zombie": {
+            "name": "Goblin Zombie",
+            "hpDetails": "leczenie pustką",
+            "items": {
+                "Fist": {
+                    "name": "Pięść"
+                },
+                "Jaws": {
+                    "name": "Szczęki",
+                    "description": "<p><strong>Wymagania</strong> Stworzenie jest dla zombie goblina  @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycone} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładnione}.</p>"
+                },
+                "Alchemical Rupture": {
+                    "name": "Rozerwanie Alchemiczne",
+                    "description": "<p>Kiedy punkty wytrzymałości goblina zombie spadną do 0, urządzenie alchemiczne w jego brzuchu pęka. Rzuć 1k4 i sprawdź poniżej, jaki jest efekt:</p><table class=\"pf2e\"><thead><tr><th>[[/gmr 1d4 #Alchemical Rupture]]</th><th>Efekt alchemiczny</th></tr></thead><tbody><tr><td>1</td><td>stworzenia w @Template[emanation|distance:5] otrzymują obrażenia @Damage[1d3[persistent,acid]|options:area-damage]</td></tr><tr><td>2</td><td>stworzenia w promieniu 5 stóp otrzymują obrażenia @Damage[1d4[fire]|options:area-damage] (@Check[reflex|dc:16|basic|options:area-effect] rzut obronny)</td></tr><tr><td>3</td><td>stworzenia w promieniu 5 stóp otrzymują obrażenia @Damage[1d4[poison]|options:area-damage] (@Check[fortitude|dc:16|basic|options:area-effect] rzut obronny)</td></tr><tr><td>4</td><td>dym unosi się na wysokość 1,5 metra przez 1 rundę (stworzenia w tym obszarze są @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięte}, a wszystkie inne stworzenia są dla nich również przysłonięte)</td></tr></tbody></table>"
+                },
+                "Slow": {
+                    "name": "Spowolnienie",
+                    "description": "<p>Zombie goblin jest na stałe @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} i nie może używać reakcji.</p>"
+                }
+            }
+        },
+        "Gristleburst": {
+            "name": "Gristleburst",
+            "items": {
+                "Alchemist's Tools": {
+                    "name": "Narzędzia Alchemika",
+                    "description": "<p>Ta mobilna kolekcja fiolek i chemikaliów może być używana do prostych zadań alchemicznych.</p>"
+                },
+                "Formula Scraps (as Formula Book)": {
+                    "name": "Świstki papieru z formułami (jako książka z formułami)",
+                    "description": "<p>Księga receptur zawiera formuły niezbędne do tworzenia przedmiotów innych niż zwykły sprzęt z tego rozdziału; postacie z klasy alchemika zazwyczaj otrzymują jedną za darmo. Każda księga receptur może zawierać receptury do 100 różnych przedmiotów. Formuły mogą być również zapisane na pergaminach, tabliczkach i niemal każdym innym nośniku; nie ma potrzeby kopiowania ich do konkretnej księgi, o ile można mieć je pod ręką, aby się do nich odwoływać.</p>"
+                },
+                "Infused Reagents": {
+                    "name": "Nasączone Odczynniki"
+                },
+                "qtitqUWLk197Ri3j": {
+                    "name": "Sztylet"
+                },
+                "iSIORMoKGVEC1H5G": {
+                    "name": "Sztylet"
+                },
+                "Lesser Alchemist's Fire": {
+                    "name": "Ogień Alchemiczny Mniejszy"
+                },
+                "Lesser Acid Flask": {
+                    "name": "Mniejsza Kolba Kwasu"
+                },
+                "Infused Items": {
+                    "name": "Nasączone Przedmioty",
+                    "description": "<p>Gristleburst ma przy sobie następujące przedmioty, które działają przez 24 godziny lub do czasu, gdy następnym razem dokona codziennych przygotowań:</p>\n<p>@UUID[Compendium.pf2e.equipment-srd.Item.M1k5QQc1qQLxzyCK]{Kolba Kwasu (Mniejsza)} (2)</p>\n<p>@UUID[Compendium.pf2e.equipment-srd.Item.yd3kEK21YknZLlcT]{Ogień Alchemiczny (Mniejsza)} (4)</p>\n<p>@UUID[Compendium.pf2e.equipment-srd.Item.7Y2yOr4ltpP2tyuL]{Eliksir Orlego Oka (Mniejsza)} (2)</p>"
+                },
+                "Quick Bomber": {
+                    "name": "Szybki Bombowiec",
+                    "description": "<p>Gristleburst losuje bombę alchemiczną w ramach akcji Interakcji i rzuca nią jako atak dystansowy.</p>"
+                },
+                "Quick Smoke Bomb": {
+                    "name": "Szybka Bomba Dymna",
+                    "description": "<p><strong>Koszt</strong> 1 partia odczynników do infuzji</p>\n<hr />\n<p><strong>Efekt</strong> Gristleburst przygotowuje krótkotrwałą mniejszą kolbę kwasu lub mniejszy ogień alchemiczny bez konieczności sprawdzania umiejętności rzemieślniczych. Pozostaje ona skuteczna tylko do końca jego następnej tury. Kiedy rzuca tę bombę, oprócz jej normalnych efektów, tworzy ona chmurę dymu w promieniu 10 stóp. Istoty w tym obszarze mają stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}, a inne istoty są dla nich Przysłonięte. Dym utrzymuje się przez 1 minutę lub do momentu rozproszenia przez silny wiatr.</p>"
+                }
+            }
+        },
+        "Hellknight Centaur": {
+            "name": "Centaur Piekielnego Rycerza",
+            "items": {
+                "Longsword": {
+                    "name": "Długi Miecz",
+                    "description": "<p>Miecze długie mogą być jedno- lub obosieczne. Ich ostrza są ciężkie i mają od 3 do 4 stóp długości.</p>"
+                },
+                "Splint Mail": {
+                    "name": "Zbroja Płytkowa",
+                    "description": "<p>Ten rodzaj zbroi to kolczuga wzmocniona elastycznymi, zazębiającymi się metalowymi płytkami, zwykle umieszczonymi na tułowiu, ramionach i nogach użytkownika. Pancerz tego typu wyposażony jest w wyściełaną zbroję (patrz wyżej) i parę rękawic.</p>"
+                },
+                "Hoof": {
+                    "name": "Kopyto"
+                },
+                "Halberd": {
+                    "name": "Halabarda"
+                },
+                "6x1ifYyHfPuozXyM": {
+                    "name": "Włócznia"
+                },
+                "Trample": {
+                    "name": "Tratowanie",
+                    "description": "<p>Średni lub mniejszy, kopyto, @Check[reflex|dc:20|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>"
+                }
+            }
+        },
+        "Kobold Tunnelrunner": {
+            "name": "Kobold Tunelowy Biegacz",
+            "skills": {
+                "crafting": {
+                    "special": {
+                        "0": {
+                            "label": "pułapki"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "8HSBkWhpaNC8N8fC": {
+                    "name": "Lekki Kilof"
+                },
+                "Sneak Attack": {
+                    "name": "Podstępny Atak",
+                    "description": "<p>Kobold tunelowy biegacz zadaje dodatkowe 1k4 precyzyjnych obrażeń @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} istotom.</p>"
+                },
+                "Lore": {
+                    "name": "Wiedza"
+                }
+            }
+        },
+        "Lisavet": {
+            "name": "Lisavet",
+            "items": {
+                "Divine Prepared Spells": {
+                    "name": "Boskie Przygotowywane Zaklęcia"
+                },
+                "Cleric Domain Spells": {
+                    "name": "Zaklęcia Domenowe Kapłana"
+                },
+                "Bless": {
+                    "name": "Błogosławieństwo",
+                    "description": "<p>Blessings from beyond help your companions strike true. You and your allies gain a +1 status bonus to attack rolls while within the emanation. Once per turn, starting the turn after you cast bless, you can use a single action, which has the concentrate trait, to increase the emanation's radius by 5 feet.</p>\n<p>Bless can counteract @UUID[Compendium.pf2e.spells-srd.Item.7ZinJNzxq0XF0oMx]{Zguba}.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Gqy7K6FnbLtwGpud]{Spell Effect: Bless}</p>"
+                },
+                "Burning Hands": {
+                    "name": "Burning Hands",
+                    "description": "<p>Gouts of flame rush from your hands. You deal 2d6 fire damage to creatures in the area.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                },
+                "Detect Magic": {
+                    "name": "Wykrycie Magii",
+                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                },
+                "Heal": {
+                    "name": "Leczenie",
+                    "description": "<p>You channel vitality energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is undead, you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, somatic, verbal)</strong> You disperse vitality energy in a 30-foot emanation. This targets all living and undead creatures in the burst.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                },
+                "Light": {
+                    "name": "Światło",
+                    "description": "<p>The object glows, casting bright light in a 20-foot radius (and dim light for the next 20 feet) like a torch. If you cast this spell again on a second object, the light spell on the first object ends.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{Spell Effect: Light}</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The object sheds bright light in a 60-foot radius (and dim light for the next 60 feet).</p>",
+                    "duration": "aż do następnego razu, gdy będziesz czynić codzienne przygotowania",
+                    "target": "1 przedmiot o Masie 1 lub mniejszej, bez nadzoru albo w posiadaniu twoim lub chętnego sojusznika"
+                },
+                "Shield": {
+                    "name": "Tarcza",
+                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                },
+                "Stabilize": {
+                    "name": "Stabilizacja",
+                    "description": "<p>Vitality energy shuts death's door. The target loses the @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{Umierający} condition, though it remains @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} at 0 Hit Points.</p>"
+                },
+                "Religious Symbol of Sarenrae": {
+                    "name": "Symbol Religijny Sarenrae",
+                    "description": "<p>Ten kawałek drewna lub srebra jest ozdobiony wizerunkiem reprezentującym bóstwo. Niektórzy boscy zaklinacze, tacy jak klerycy, mogą używać symbolu religijnego swojego bóstwa jako boskiego skupienia, aby używać pewnych zdolności i rzucać niektóre zaklęcia. Aby użyć symbolu religijnego, należy trzymać go w jednej ręce.</p>"
+                },
+                "Jzay2fvR98v5PPO6": {
+                    "name": "Mikstura Leczenia (Pomniejsza)",
+                    "description": "<p>Mikstura leczenia to fiolka z rubinowo-czerwonym płynem, który wywołuje mrowienie i sprawia, że rany szybko się goją. Po wypiciu eliksiru leczniczego odzyskujesz @Damage[1d8[healing]] Punktów Wytrzymałości.</p>"
+                },
+                "YAnXz8MwyCgSWHyO": {
+                    "name": "Mikstura Leczenia (Pomniejsza)",
+                    "description": "<p>Mikstura leczenia to fiolka z rubinowo-czerwonym płynem, który wywołuje mrowienie i sprawia, że rany szybko się goją. Po wypiciu eliksiru leczniczego odzyskujesz @Damage[1d8[healing]] Punktów Wytrzymałości.</p>"
+                },
+                "bPtrtNhzQeHOVqdR": {
+                    "name": "Mikstura Leczenia (Pomniejsza)",
+                    "description": "<p>Mikstura leczenia to fiolka z rubinowo-czerwonym płynem, który wywołuje mrowienie i sprawia, że rany szybko się goją. Po wypiciu eliksiru leczniczego odzyskujesz @Damage[1d8[healing]] Punktów Wytrzymałości.</p>"
+                },
+                "Zvktbcswdkomd1zh": {
+                    "name": "Kostur",
+                    "description": "<p>(dwuręczny k8)</p>"
+                },
+                "Healing Hands": {
+                    "name": "Uzdrawiające Dłonie",
+                    "description": "<p>Kiedy Lisavet rzuca @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Leczenie}, rzuca k10 zamiast k8.</p>"
+                },
+                "Turn Undead": {
+                    "name": "Odpędzanie Nieumarłych",
+                    "description": "<p>Kiedy Lisavet używa Leczenia, by zadać obrażenia nieumarłym, każdy nieumarły poziomu 2 lub niższego, któremu krytycznie nie uda się rzut obronny, zyskuje stan ucieczki na 1 rundę.</p>"
+                },
+                "Lore": {
+                    "name": "Wiedza"
+                }
+            }
+        },
+        "Morlibint": {
+            "name": "Morlibint",
+            "blurb": "Mężczyzna człowiek, Czarodziej",
+            "items": {
+                "Arcane Prepared Spells": {
+                    "name": "Tajemne Przygotowywane Zaklęcia"
+                },
+                "Focus Spells": {
+                    "name": "Zaklęcia Skupienia"
+                },
+                "Comprehend Language": {
+                    "name": "Comprehend Language"
+                },
+                "Dispel Magic": {
+                    "name": "Rozproszenie Magii",
+                    "description": "<p>You unravel the magic behind a spell or effect. Attempt a counteract check against the target. If you succeed against a spell effect, you counteract it. If you succeed against a magic item, the item becomes a mundane item of its type for 10 minutes. This doesn't change the item's non-magical properties. If the target is an artifact or similar item, you automatically fail.</p>"
+                },
+                "Illusory Creature": {
+                    "name": "Iluzoryczne Stworzenie",
+                    "description": "<p>You create an illusory image of a Large or smaller creature. It generates the appropriate sounds, smells, and feels believable to the touch. If you and the image are ever farther than 500 feet apart, the spell ends.</p>\n<p>The image can't speak, but you can use your actions to speak through the creature, with the spell disguising your voice as appropriate. You might need to attempt a Deception or Performance check to mimic the creature, as determined by the GM. This is especially likely if you're trying to imitate a specific person and engage with someone that person knows.</p>\n<p>In combat, the illusion can use 2 actions per turn, which it uses when you Sustain the Spell. It uses your spell attack roll for attack rolls and your spell DC for its AC. Its saving throw modifiers are equal to your spell DC - 10. It is substantial enough that it can flank other creatures. If the image is hit by an attack or fails a save, the spell ends.</p>\n<p>The illusion can cause damage by making the target believe the illusion's attacks are real, but it cannot otherwise directly affect the physical world. If the illusory creature hits with a Strike, the target takes mental damage equal to 1d4 plus your spellcasting ability modifier. This is a mental effect. The illusion's Strikes are nonlethal. If the damage doesn't correspond to the image of the monster-for example, if an illusory Large dragon deals only 5 damage-the GM might allow the target to attempt a Perception check to disbelieve the spell as a free action. Any relevant resistances and weaknesses apply if the target thinks they do, as judged by the GM. For example, if the illusion wields a warhammer and attacks a creature resistant to bludgeoning damage, the creature would take less mental damage. However, illusory damage does not deactivate regeneration or trigger other effects that require a certain damage type. The GM should track illusory damage dealt by the illusion.</p>\n<p>Any creature that touches the image or uses the Seek action to examine it can attempt to disbelieve your illusion. When a creature disbelieves the illusion, it recovers from half the damage it had taken from it (if any) and doesn't take any further damage from it.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage of the image's Strikes increases by 1d4, and the maximum size of creature you can create increases by one (to a maximum of Gargantuan).</p>"
+                },
+                "Color Spray": {
+                    "name": "Color Spray",
+                    "description": "<p>Swirling colors affect viewers based on their Will saves.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} for 1 round.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}, @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} for 1 round, and Dazzled for 1 minute.</p>\n<p><strong>Critical Failure</strong> The creature is Stunned for 1 round and Blinded for 1 minute.</p>"
+                },
+                "Dancing Lights": {
+                    "name": "Tańczące Światła",
+                    "description": "<p>You create up to four floating lights, no two of which are more than 10 feet apart. Each sheds light like a torch. When you Sustain the Spell, you can move any number of lights up to 60 feet. Each light must remain within 120 feet of you and within 10 feet of all others, or it winks out.</p>"
+                },
+                "Daze": {
+                    "name": "Oszołomienie",
+                    "description": "<p>You cloud the target's mind and daze it with a mental jolt. The jolt deals mental damage equal to your spellcasting ability modifier; the target must attempt a basic Will save. If the target critically fails the save, it is also @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The damage increases by 1d6.</p>",
+                    "duration": "1 runda"
+                },
+                "Detect Magic": {
+                    "name": "Wykrycie Magii",
+                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                },
+                "Mage Hand": {
+                    "name": "Magiczna Dłoń",
+                    "description": "<p>You create a single magical hand, either invisible or ghostlike, that grasps the target object and moves it slowly up to 20 feet. Because you're levitating the object, you can move it in any direction. When you Sustain the Spell, you can move the object an additional 20 feet. If the object is in the air when the spell ends, the object falls.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You can target an unattended object with a Bulk of 1 or less.</p>\n<p><strong>Heightened (5th)</strong> The range increases to 60 feet, and you can target an unattended object with a Bulk of 1 or less.</p>\n<p><strong>Heightened (7th)</strong> The range increases to 60 feet, and you can target an unattended object with a Bulk of 2 or less.</p>"
+                },
+                "Magic Missile": {
+                    "name": "Magiczny Pocisk",
+                    "description": "<p>You send a dart of force streaking toward a creature that you can see. It automatically hits and deals 1d4+1 force damage. For each additional action you use when Casting the Spell, increase the number of missiles you shoot by one, to a maximum of three missiles for 3 actions. You choose the target for each missile individually. If you shoot more than one missile at the same target, combine the damage before applying bonuses or penalties to damage, resistances, weaknesses, and so forth.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> You shoot one additional missile with each action you spend.</p>"
+                },
+                "Telekinetic Projectile": {
+                    "name": "Telekinetyczny Pocisk",
+                    "description": "<p>You hurl a loose, unattended object that is within range and that has 1 Bulk or less at the target. Make a spell attack roll against the target. If you hit, you deal bludgeoning, piercing, or slashing damage-as appropriate for the object you hurled-equal to 1d6 plus your spellcasting ability modifier. No specific traits or magic properties of the hurled item affect the attack or the damage.</p>\n<hr />\n<p><strong>Critical Success</strong> You deal double damage.</p>\n<p><strong>Success</strong> You deal full damage.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d6.</p>"
+                },
+                "Unseen Servant": {
+                    "name": "Niewidzialny Sługa",
+                    "description": "<p>You summon an unseen servant, which you can command as part of Sustaining the Spell. It serves you until its Hit Points are reduced to 0, at which point the spell ends, or until you stop Sustaining the Spell. The unseen servant gains the summoned trait.</p>\n<p><strong>Unseen Servant</strong> [Creature] [-1] [No Alignment] [Medium]</p>\n<hr />\n<p><strong>AC</strong> 13, <strong>Fort</strong> +0, <strong>Ref</strong> +4, <strong>Will</strong> +0 <strong>HP</strong> 4</p>\n<p><strong>Immunities</strong> disease, mental, non-magical attacks, paralysis, poison, precision, @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}</p>\n<p><strong>Resistances</strong> all damage 5 (except force or ghost touch)</p>\n<p><strong>Speed</strong> fly 30 feet</p>\n<p><strong>Force Body</strong> An unseen servant's physical body is made of force. It can't use attack actions. It can move and use Interact actions to do things such as fetch objects, open unstuck or unlocked doors, hold chairs, and clean. It can't pass through solid objects.</p>"
+                },
+                "+1 Staff": {
+                    "name": "Kostur +1"
+                },
+                "Spellbook": {
+                    "name": "Księga Zaklęć",
+                    "description": "<p><strong>Sztuczki</strong></p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.60sgbuMWN0268dB7]{Telekinetyczny Pocisk}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.4gBIw4IDrSfFHik4]{Oszołomienie}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]{Wykrycie Magii}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.WBmvzNDfpwka3qT4]{Światło}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.pwzdSlJgYqN7bs2w]{Telekinetyczna Dłoń}</p>\n<hr />\n<p><strong>Ranga 1.</strong></p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.UKsIOWmMx4hSpafl]{Oszałamiające Kolory}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.xqmHD8JIjak15lRk]{Fantazmatyczny Pupil}</p>\n<hr />\n<p><strong>Ranga 2.</strong></p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.vTQvfYu2llKQedmY]{Tłumaczenie}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.f8SBoXiXQjlCKqly]{Iluzoryczne Stworzenie}</p>"
+                },
+                "Healing Potion (Minor)": {
+                    "name": "Mikstura Leczenia (Pomniejsza)",
+                    "description": "<p>Mikstura leczenia to fiolka z rubinowo-czerwonym płynem, który wywołuje mrowienie i sprawia, że rany szybko się goją. Po wypiciu eliksiru leczniczego odzyskujesz @Damage[1d8[healing]] Punktów Wytrzymałości.</p>"
+                },
+                "Scroll of Knock (Level 2)": {
+                    "name": "Zwój z zaklęciem Pukanie (Ranga 2)",
+                    "description": "<p>Rzucanie zaklęcia ze zwoju, wymaga trzymania zwoju w jednej ręce i aktywowania go za pomocą działania Rzucanie Zaklęcia, używając normalnej liczby akcji dla tego zaklęcia.</p>\n<p>Aby rzucić zaklęcie ze zwoju, musi ono znajdować się na twojej liście zaklęć. Ponieważ to ty rzucasz zaklęcie, użyj swojego rzutu ataku czarem i ST zaklęć. Zaklęcie uzyskuje również odpowiednią cechę dla twojej tradycji (tajemna, boska, okultystyczna lub pierwotna).</p>\n<p>Wszystkie fizyczne składniki materialne i koszty są dostarczane przy tworzeniu zwoju, więc nie musisz ich dostarczać podczas rzucania zaklęcia z zwoju. Musisz zastąpić wszelkie wymagane składniki materialne dla tego zaklęcia składnikiem somatycznym. Jeśli zaklęcie wymaga Punktów Skupienia, musisz je mieć, aby rzucić zaklęcie z zwoju.</p>"
+                },
+                "Scroll of Invisibility (Level 2)": {
+                    "name": "Zwój z zaklęciem Niewidzialność (Ranga 2)",
+                    "description": "<p>Rzucanie zaklęcia ze zwoju, wymaga trzymania zwoju w jednej ręce i aktywowania go za pomocą działania Rzucanie Zaklęcia, używając normalnej liczby akcji dla tego zaklęcia.</p>\n<p>Aby rzucić zaklęcie ze zwoju, musi ono znajdować się na twojej liście zaklęć. Ponieważ to ty rzucasz zaklęcie, użyj swojego rzutu ataku czarem i ST zaklęć. Zaklęcie uzyskuje również odpowiednią cechę dla twojej tradycji (tajemna, boska, okultystyczna lub pierwotna).</p>\n<p>Wszystkie fizyczne składniki materialne i koszty są dostarczane przy tworzeniu zwoju, więc nie musisz ich dostarczać podczas rzucania zaklęcia z zwoju. Musisz zastąpić wszelkie wymagane składniki materialne dla tego zaklęcia składnikiem somatycznym. Jeśli zaklęcie wymaga Punktów Skupienia, musisz je mieć, aby rzucić zaklęcie z zwoju.</p>"
+                },
+                "Scholarly Journal Compendium (Fictional Literature)": {
+                    "name": "Kompendium czasopism naukowych (literatura piękna)"
+                },
+                "Staff": {
+                    "name": "Kostur"
+                },
+                "Call Bonded Item": {
+                    "name": "Przywołanie Powiązanego Przedmiotu",
+                    "description": "<p>Morlibint teleportuje swój dziennik naukowy do ręki z odległości do 1 mili.</p>"
+                },
+                "Drain Bonded Item": {
+                    "name": "Wysączenie Powiązanego Przedmiotu",
+                    "description": "<p><strong>Częstotliwość</strong> dwa razy dziennie</p>\n<p><strong>Wymagania</strong> Morlibint nie wykonał jeszcze akcji w swojej turze</p>\n<hr />\n<p><strong>Efekt</strong> Morlibint czerpie część mocy ze swojego dziennika naukowego. Zyskuje możliwość rzucenia jednego zaklęcia, które przygotował dzisiaj i już rzucił, bez wydawania miejsca na zaklęcie. Nadal musi rzucić zaklęcie i spełnić pozostałe wymagania zaklęcia.</p>"
+                },
+                "Academia Lore": {
+                    "name": "Wiedza Akademicka"
+                }
+            }
+        },
+        "Nonsequitaur": {
+            "name": "Niekonsekwentny",
+            "items": {
+                "Hoof": {
+                    "name": "Kopyto"
+                },
+                "IZIVL3MCsYjKlihz": {
+                    "name": "Włócznia"
+                },
+                "LB1zJ5tXsdunl12V": {
+                    "name": "Włócznia"
+                },
+                "Centaur out of Nowhere": {
+                    "name": "Centaur Znikąd",
+                    "description": "<p><strong>Wyzwalacz</strong> Postacie przechodzą zza rogo, otwierają skrzynię lub drzwi, demaskują złoczyńcę lub odsuwają wyjątkowo pluszową zasłonę</p>\n<p><strong>Wymagania</strong> Postacie nie myślą o centaurach</p>\n<hr />\n<p><strong>Efekt</strong> Niekonsekwentny pojawia się w najmniej oczekiwanym momencie. Pojawia się niekonsekwentny i wszyscy rzucają inicjatywą.</p>"
+                },
+                "At Least That's Over": {
+                    "name": "Przynajmniej to już koniec",
+                    "description": "<p><strong>Wyzwalacz</strong> Niekonsekwentny zostaje zredukowany do 0 Punktów Wytrzymałości</p>\n<hr />\n<p><strong>Efekt</strong> Nie, to jeszcze nie koniec. Niekonsekwentny używa WIĘCEJ! CENTAURÓW! jako reakcji, po czym umiera.</p>"
+                },
+                "Forget about Me?": {
+                    "name": "Zapomniałeś o mnie?",
+                    "description": "<p><strong>Wyzwalacz</strong> Niekonsekwentny opuszcza pole widzenia wszystkich postaci</p>\n<hr />\n<p><strong>Efekt</strong> Niekonsekwentny czuje się ignorowany. Używa WIĘCEJ! CENTAURÓW! jako reakcji.</p>"
+                },
+                "You Should Have Paid Attention to the Centaur": {
+                    "name": "Powinieneś Zwracać Uwagę na Centaura",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota kończy swoją turę nie atakując, nie rzucając zaklęć, nie używając umiejętności ani w żaden inny sposób nie rozpoznając Niekonsekwentnego</p>\n<hr />\n<p><strong>Efekt</strong> Niekonsekwentny dominuje we wszystkich formach interakcji. Używa WIĘCEJ! CENTAURÓW! jako reakcji.</p>"
+                },
+                "MORE! CENTAURS!": {
+                    "name": "WIĘCEJ! CENTAURÓW!",
+                    "description": "<p>Niekonsekwentny decyduje, że można by to ulepszyć dzięki większej liczbie centaurów. Powoduje, że kolejny Niekonsekwentny spontanicznie powstaje w niezajętej przestrzeni w promieniu 60 stóp.</p>\n<p>Zanim zapytasz, TAK, ten przywołany Niekonsekwentny może używać WIĘCEJ! CENTAURÓW! NIE, to nie jest niedopatrzenie projektowe. Piszę bloga, takie są przerwy.</p>"
+                },
+                "Trample": {
+                    "name": "Tratowanie",
+                    "description": "<p>Średni lub mniejszy, Kopyto, @Check[reflex|dc:18|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>"
+                }
+            }
+        },
+        "Nosferotter": {
+            "name": "Nosferotter",
+            "hpDetails": "leczenie pustką",
+            "items": {
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "Jaw": {
+                    "name": "Szczęka"
+                },
+                "Throw Rock and/or Skull": {
+                    "name": "Rzut Kamieniem i/lub Czaszką"
+                },
+                "Aquatic Ambush": {
+                    "name": "Wodna Zasadzka",
+                    "description": "<p>30 stóp</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.AquaticAmbush]</p>"
+                },
+                "Dead Gaze": {
+                    "name": "Martwe Spojrzenie",
+                    "description": "<p>Spójrz w jego małe, paciorkowate oczy. Jesteś teraz @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony} na 1 rundę, chyba że uda ci się rzut obronny @Check[will|dc:20].</p>"
+                },
+                "Squeak of Doom": {
+                    "name": "Skrzek Zagłady",
+                    "description": "<p>The nosferotter lets out an ominous, but cute, squeak. All creatures within 30 feet must attempt a @Check[will|dc:20] save.</p>\n<p>They are then temporarily immune for 1 day.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature can do nothing but wonder whether the nosferotter is cute or terrifying for 1 round.</p>\n<p><strong>Failure</strong> The creature is so confused that it attacks its allies for 1 round.</p>\n<p><strong>Critical Failure</strong> As failure, but permanently. It's that bad.</p>"
+                }
+            }
+        },
+        "Ogre Hurler": {
+            "name": "Ogr Miotacz",
+            "items": {
+                "Fist": {
+                    "name": "Pięść"
+                },
+                "BnLBzgDLTbRcg9U8": {
+                    "name": "Włócznia"
+                },
+                "v0flMbrFL0bTFlZP": {
+                    "name": "Włócznia"
+                },
+                "Toss Kobold": {
+                    "name": "Podrzucenie Koboldem",
+                    "description": "<p><strong>Requirements</strong> A kobold is within 10 feet of the ogre</p>\n<hr />\n<p><strong>Effect</strong> The ogre picks up the kobold and hurls it at another creature within 30 feet. This ranged Strike has a +14 attack modifier and deals 2d8+6 bludgeoning damage. The kobold takes half the damage dealt to the target and is @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
+                }
+            }
+        },
+        "Pr'rall": {
+            "name": "Pr'rall",
+            "items": {
+                "J8NSvH5EuQY6anjk": {
+                    "name": "Świątynny Miecz Uderzeń +1",
+                    "description": "<p>To ciężkie ostrze jest preferowane przez strażników miejsc kultu religijnego. Ma charakterystyczne ostrze w kształcie półksiężyca, które wydaje się być połączeniem sierpa i miecza. Często ma otwory wywiercone w ostrzu lub głowicy, dzięki czemu do broni można przymocować dzwonki lub inne święte drobiazgi jako pomoc w modlitwie lub medytacji.</p>"
+                },
+                "GpZCmTxauX9RpNQO": {
+                    "name": "Świątynny Miecz +1",
+                    "description": "<p>To ciężkie ostrze jest preferowane przez strażników miejsc kultu religijnego. Ma charakterystyczne ostrze w kształcie półksiężyca, które wydaje się być połączeniem sierpa i miecza. Często ma otwory wywiercone w ostrzu lub głowicy, dzięki czemu do broni można przymocować dzwonki lub inne święte drobiazgi jako pomoc w modlitwie lub medytacji.</p>"
+                },
+                "Mbp6WtHfMwW7RZE5": {
+                    "name": "Świątynny Miecz Uderzeń +1"
+                },
+                "mwQwM7asul48nORT": {
+                    "name": "Świątynny Miecz +1"
+                },
+                "Bola": {
+                    "name": "Bolas",
+                    "description": "<p>(nieśmiercionośny, dystansowe przewracanie , rzucany na odległość 20 stóp)</p>"
+                },
+                "Light Paws": {
+                    "name": "Lekkie Łapy",
+                    "description": "<p>Pr'rall może balansować na palcach, aby ostrożnie pokonywać przeszkody. Biegnie, a następnie wykonuje Krok lub wykonuje Krok, a następnie Biegnie, ignorując trudny teren podczas tego ruchu.</p>"
+                },
+                "Swift Sneak": {
+                    "name": "Błyskawiczne Skradanie",
+                    "description": "<p>Pr'rall porusza się z pełną prędkością podczas Skradania się.</p>"
+                },
+                "Double Slice": {
+                    "name": "Podwójne Cięcie",
+                    "description": "<p><strong>Wymagania</strong> Dzierżysz dwie bronie do walki wręcz, każdą w innej ręce.</p>\n<hr />\n<p><strong>Efekt</strong> Pr'rall atakuje wroga obiema broniami. Wykonaj dwa Ataki, po jednym każdą ze swoich dwóch broni do walki wręcz, każdy z wykorzystaniem aktualnej kary za wielokrotny atak. Oba ataki muszą mieć ten sam cel. Jeśli drugi atak zostanie wykonany bronią, która nie posiada cechy zwinna, otrzymuje karę -2. Jeśli oba ataki trafią, połącz ich obrażenia, a następnie dodaj wszelkie inne efekty z obu broni. Obrażenia precyzyjne należy dodać tylko raz. Połącz obrażenia z obu ataków i zastosuj odporności i słabości tylko raz. Przy obliczaniu kary za wielokrotny atak liczy się to jako dwa ataki.</p>"
+                },
+                "Dual-Weapon Blitz": {
+                    "name": "Błyskawiczna Walka z Podwójną Bronią",
+                    "description": "<p><strong>Wymagania</strong> Pr'rall dzierży dwie jednoręczne bronie do walki wręcz, każdą w innej ręce</p>\n<hr />\n<p><strong>Efekt</strong> Pr'rall atakuje, przemykając między wrogami. Pr'rall porusza się ze swoją Szybkością. W dowolnym momencie tego ruchu może uderzyć raz każdą z dwóch wymaganych broni. Ataki mogą być wymierzone w te same lub różne cele, w zależności od uznania Pr'ralla.</p>"
+                },
+                "Flensing Slice": {
+                    "name": "Krojenie na plasterki",
+                    "description": "<p><strong>Wymagania</strong> Ostatnią akcją Pr'ralla było Podwójne Cięcie i oba ataki trafiły w cel</p>\n<hr />\n<p><strong>Efekt</strong> Kiedy Pr'rall trafia oboma atakami Podwójnego Cięcia, osłabia cel, powodując krwawienie i tworząc słaby punkt. Cel otrzymuje @Damage[2d8[bleed]], jest <strong>@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}</strong>, a jego odporność na obrażenia fizyczne zostaje zmniejszona o 5; te dwa efekty utrzymują się do początku następnej tury Pr'rall.</p>"
+                },
+                "Hunting Lore": {
+                    "name": "Wiedza o Myślistwie"
+                }
+            }
+        },
+        "Psstpsstmitl": {
+            "name": "Psstpsstmitl",
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Claw": {
+                    "name": "Pazur"
+                },
+                "Dander": {
+                    "name": "Łupież",
+                    "description": "<p>30 stóp. Za każdym razem, gdy istota niebędąca kotem znajdująca się w obrębie aury próbuje użyć akcji posiadającej cechę koncentracji, musi wykonać test @Check[flat|dc:5]. W przypadku porażki, akcja zostaje utracona, ponieważ istota jest zbyt rozproszona przez kichanie, aby działać.</p>"
+                },
+                "Pounce": {
+                    "name": "Doskok",
+                    "description": "<p>Psstpsstmitl wykonuje Bieg i wyprowadza Atak na końcu tego ruchu. Jeśli psstpsstmitl rozpoczął tę akcję @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty}, pozostaje ukryty aż do zakończenia Ataku tej zdolności.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Podstępny Atak",
+                    "description": "<p>Psstpsstmitl zadaje 2k6 dodatkowych obrażeń precyzyjnych @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} istotom.</p>"
+                },
+                "Topple": {
+                    "name": "Przewracanie",
+                    "description": "<p>Psstpsstmitl przesuwa jedną gigantyczną łapą po polu bitwy w obszarze @Template[cone|distance:30]. Wszystkie istoty w stożku muszą wykonać rzut obronny na Refleks.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na cel.</p>\n<p><strong>Sukces</strong> Cel zostaje odepchnięty na odległość 10 stóp od psstpsstmitl i jest @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}</p>\n<p><strong>Porażka</strong> Cel zostaje odepchnięty na odległość 20 stóp od psstpsstmitl i przewrócony na ziemię.</p>\n<p><strong>Krytyczna Porażka</strong> Jako porażka, a cel jest @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 2}</p>"
+                }
+            }
+        },
+        "Rt5rrmn": {
+            "name": "Rt5rrmn",
+            "publicNotes": "<p>Rt5rrmn to stworzenie podobne do kota, które uwielbia mruczeć do wszystkich, których spotyka, przekonując innych, aby je rozpieszczali zamiast z nimi walczyć. Woli być przyjacielem niż wrogiem, ale jeśli zostanie spłoszone, zaciekle zaatakuje każdego, kto znajdzie się w zasięgu jego wzroku. Jeśli nie uda mu się nawiązać przyjaźni, rt5rrmn szybko przechodzi w stan obronny i rzuca się do ataku.</p>",
+            "privateNotes": "<p><em>Uwaga – Paizo nie podało modyfikatora ataku dla żadnego z ataków. Zastosowaliśmy umiarkowaną premię do ataku za poziom stworzenia. (GM Core pg. 120).</em></p>",
+            "languagesDetails": "(nie mówi w żadnym języku)",
+            "items": {
+                "b9000": {
+                    "name": "b9000"
+                },
+                "g7ujik": {
+                    "name": "g7ujik"
+                },
+                "But I'm Adorable": {
+                    "name": "Ale ja jestem uroczy!",
+                    "description": "<p><strong>Wyzwalacz</strong> Wróg atakuje rt5rrmn atakiem wręcz.</p><hr /><p><strong>Efekt</strong> Wibrysy Rt5rrmn wydają wibrujący dźwięk przekonujący wroga, aby przestał go krzywdzić. Cel musi wykonać rzut obronny @Check[will|dc:26].</p><hr /><p><strong>Krytyczny Sukces</strong> Cel pozostaje niezmieniony, ignorując uwodzenie wibrysów.</p>\n<p><strong>Sukces</strong> Cel jest @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Zafascynowany} przez wibrysy rt5rrmn do końca następnej tury rt5rrmn.</p>\n<p><strong>Porażka</strong> Jak sukces, a cel jest @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1}, ponieważ skupia się na wibrysach rt5rrmn.</p>\n<p><strong>Krytyczna Porażka</strong> Jak porażka, ale cel jest @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 2}.</p>"
+                },
+                "Extra Reverberation": {
+                    "name": "Dodatkowy Pogłos",
+                    "description": "<p>Jeśli rt5rrmn zostanie objęty zdolnością przywracającą Punkty Wytrzymałości, zyskuje dodatkowe użycie zdolności Ale ja jestem uroczy, które trwa do końca jego następnej tury.</p>"
+                },
+                "Rt5rrmn Yyumn": {
+                    "name": "Mniam Rt5rrmn",
+                    "description": "<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:24]</p>\n<p><strong>Maksymalny Czas Trwania</strong> 1 tydzień</p>\n<p><strong>Etap 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} (1 godzina)</p>\n<p><strong>Etap 2</strong> mdłości 1, a stworzenie nie może obniżyć swojej wartości mdłości poniżej 1 (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2} a stworzenie nie może obniżyć swojej wartości Mdłości poniżej 1 (1 dzień)</p>"
+                },
+                "Yidsfh": {
+                    "name": "Yidsfh",
+                    "description": "<p>Rt5rrmn wykonuje Bieg, a następnie dwa ataki g7ujik na jeden cel. Oba ataki wliczają się do kary za wielokrotny atak, ale kara wzrasta dopiero po wykonaniu obu ataków. Rt5rrmn musi być w stanie poruszyć się z co najmniej połową swojej szybkości, aby wykonać yidsfh.</p>"
+                }
+            }
+        },
+        "Squirrelwind": {
+            "name": "Wiewiórczy Wicher",
+            "speedsDetails": "błyskawiczność",
+            "items": {
+                "Gust": {
+                    "name": "Podmuch"
+                },
+                "Squirrel": {
+                    "name": "Wiewiórka"
+                },
+                "Chittering": {
+                    "name": "Świergot",
+                    "description": "<p>60 stóp. Świergot poruszanych wiatrem wiewiórek zakłóca zmysły, sprawiając, że powietrze i ziemia w obrębie emanacji stają się trudnym terenem dla wszystkich istot, które słyszą ten dźwięk.</p>"
+                },
+                "Squirrel Surge": {
+                    "name": "Wiewiórczy Przypływ",
+                    "description": "<p>Każdy wróg w aurze wiewiórczego świergotu otrzymuje @Damage[1d8[slashing]] obrażeń.</p>"
+                },
+                "Swiftness": {
+                    "name": "Błyskawiczność",
+                    "description": "<p>Ruch wiewiórczego wichru nie wywołuje reakcji.</p>"
+                },
+                "Push 10 feet": {
+                    "name": "Pchnięcie 10 stóp"
+                }
+            }
+        },
+        "Urok": {
+            "name": "Urok",
+            "blurb": "Samiec kobolda aforytowego, infiltrator",
+            "items": {
+                "+1 Striking Returning Dagger": {
+                    "name": "Sztylet Uderzeń Powracania +1"
+                },
+                "xQ7zCt6xdKapkAWh": {
+                    "name": "Sztylet"
+                },
+                "xlHrE616WwNf6Ddf": {
+                    "name": "Sztylet"
+                },
+                "Draconic Exemplar (Green Dragon)": {
+                    "name": "Smoczy Ideał (Zielony Smok)",
+                    "description": "<p>Urok czerpie pomniejsze moce ze swojego zielonego smoczego ideału. Określa on kolor jego łusek i wygląd, a smoki czasami patrzą przychylniej na te koboldy, które są do nich podobne, według uznania MG. Jego wzorzec określa również szczegóły innych umiejętności:</p>\n<p><strong>Broń oddechowa</strong> stożek<strong>Typ obrażeń</strong> trucizna<strong>Rzut Obronny</strong> Wytrwałość</p>"
+                },
+                "Crystalline Dust": {
+                    "name": "Krystaliczny Pył",
+                    "description": "<p><strong>Częstotliwość</strong> raz na dzień</p>\n<hr />\n<p><strong>Efekt</strong> Urok rozprasza krystaliczne cętki pokrywające jego ciało w postaci mgiełki. Staje się @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}, ale nie może użyć tego przysłonięcia do Ukrycia lub Skradania się. Cętki pozostają na centymetr od jego skóry, poruszają się wraz z nim i działają przez 4 rundy.</p>"
+                },
+                "Preemptive Reconfiguration": {
+                    "name": "Wyprzedzająca Rekonfiguracja",
+                    "description": "<p><strong>Częstotliwość</strong> raz na dzień</p>\n<p><strong>Wyzwalacz</strong> Urok otrzymałby obrażenia obuchowe, kłute lub cięte</p>\n<hr />\n<p><strong>Efekt</strong> Ciało Uroka przewiduje cios, a obszar uderzenia na krótko reorganizuje się we wzmocnioną siatkę tkankową, która powstrzymuje atak. Urok zyskuje odporność 9 na obrażenia typu wyzwalającego, która ma zastosowanie przeciwko obrażeniom wyzwalającym. Urok może wydać swoje dzienne użycie Krystalicznego Pyłu podczas korzystania z tej reakcji. Jeśli to zrobi, jego dzienne użycie nie zostanie zużyte i będzie mógł użyć go po raz drugi.</p>"
+                },
+                "Kobold Breath": {
+                    "name": "Zionięcie Kobolda",
+                    "description": "<p>Urok zionie trującą mgłą, która zadaje @Damage[5d4[poison]|options:area-damage] obrażeń w obszarze @Template[cone|distance:15] (rzut obronny @Check[fortitude|dc:25|basic|options:area-effect]).</p>\n<p>Nie może ponownie użyć Zionięcia Kobolda za [[/gmr 1d4 #Recharge Kobold Breath]]{1k4 rund}.</p>"
+                },
+                "Mastermind": {
+                    "name": "Mistrz Intryg",
+                    "description": "<p>Jeśli Urok z powodzeniem zidentyfikuje istotę za pomocą Przywołania Wiedzy, ta istota jest odsłonięta względem jego ataków do początku jego następnej tury; jeśli krytycznie się powiedzie, jest odsłonięta względem jego ataków przez 1 minutę.</p>"
+                },
+                "Skirmish Strike": {
+                    "name": "Potyczka",
+                    "description": "<p><strong>Częstotliwość</strong> raz na rundę</p>\n<hr />\n<p><strong>Efekt</strong> Urok albo robi krok, a potem atakuje, albo atakuje, a potem robi krok.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Podstępny Atak",
+                    "description": "<p>Urok zadaje dodatkowe 2k6 precyzyjnych obrażeń @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} istotom.</p>"
+                },
+                "LPHqRt80Stp0mHDP": {
+                    "name": "Wiedza"
+                },
+                "XucAzPdyjIt2KtKJ": {
+                    "name": "Wiedza"
+                }
+            }
+        },
+        "Wendlyn": {
+            "name": "Wendlyn",
+            "items": {
+                "7tbBugk6A0Qo30qZ": {
+                    "name": "Ogień Alchemiczny (Mniejszy)",
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to połączenie lotnych cieczy, które zapalają się pod wpływem powietrza. Ogień alchemika zadaje 1k8 obrażeń od ognia, 1 trwałe obrażenie od ognia i 1 obrażenie od rozprysków ognia.</p>"
+                },
+                "7cNLpFxybJh0J4uA": {
+                    "name": "Ogień Alchemiczny (Mniejszy)",
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to połączenie lotnych cieczy, które zapalają się pod wpływem powietrza. Ogień alchemika zadaje 1k8 obrażeń od ognia, 1 trwałe obrażenie od ognia i 1 obrażenie od rozprysków ognia.</p>"
+                },
+                "Thieves' Tools": {
+                    "name": "Zestaw Narzędzi Złodzieja",
+                    "description": "<p>Do otwierania zamków lub wyłączania urządzeń (niektórych typów) przy użyciu umiejętności Złodziejstwo potrzebne są narzędzia złodziejskie.</p>\n<p>Jeśli twoje narzędzia złodziejskie są uszkodzone, możesz je naprawić, wymieniając wytrychy na @UUID[Compendium.pf2e.equipment-srd.Item.Sw7MBLASN3xK4Y44]{Wytrychy zastępcze} odpowiednie dla twoich narzędzi; nie wymaga to użycia akcji Naprawy.</p>"
+                },
+                "upOhTApNZPrIzdNj": {
+                    "name": "Krótki Miecz"
+                },
+                "srFFOfv4iZ6vgNpB": {
+                    "name": "Krótki Łuk"
+                },
+                "Lesser Alchemist's Fire": {
+                    "name": "Ogień Alchemiczny Mniejszy"
+                },
+                "Mobility": {
+                    "name": "Mobilność",
+                    "description": "<p>Wendlyn nie wywołuje reakcji na ruch, gdy porusza się z prędkością równą połowie jej Szybkości lub mniejszą.</p>"
+                },
+                "Nimble Dodge": {
+                    "name": "Zwinny Unik",
+                    "description": "<p><strong>Wyzwalacz</strong> Wendlyn zostaje zaatakowana przez napastnika, którego widzi</p>\n<hr />\n<p><strong>Efekt</strong> Wendlyn zyskuje premię okoliczności +2 do KP przeciwko atakowi wyzwalającemu.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Podstępny Atak",
+                    "description": "<p>Wendlyn zadaje dodatkowe 1k6 precyzyjnych obrażeń @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} istotom.</p>"
+                },
+                "Surprise Attack": {
+                    "name": "Atak z Zaskoczenia",
+                    "description": "<p>W pierwszej rundzie walki, jeśli Wendlyn rzuci Oszustwem lub Skradaniem w celu uzyskania inicjatywy, istoty, które jeszcze nie wykonały akcji, są @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięte} wobec niej.</p>"
+                },
+                "Otari Lore": {
+                    "name": "Wiedza o Otari"
+                }
+            }
+        },
+        "Weredigo": {
+            "name": "Weredigo",
+            "sensesDetails": "wyczuwanie głodu",
+            "languagesDetails": "Telepatia 1 mila",
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Fork": {
+                    "name": "Widelec"
+                },
+                "Knife": {
+                    "name": "Nóż"
+                },
+                "Telepathy (1 mile)": {
+                    "name": "Telepatia (1 mila)"
+                },
+                "Coven": {
+                    "name": "Sabat",
+                    "description": "<p>Weredigo dodaje @UUID[Compendium.pf2e.spells-srd.Item.Mt6ZzkVX8Q4xigFq]{Stworzenie Żywności}, @UUID[Compendium.pf2e.spells-srd.Item.rdTEF1hfAWbN58NE]{Ulepszenie Prowiantu}, i @UUID[Compendium.pf2e.spells-srd.Item.JhRuR7Jj3ViShpq7]{Upiorny Apetyt} do zaklęć sabatu.</p>\n<p>Ponadto, sabat weredigo, wendigo i hoodigo może wykonać unikalny rytuał, aby wejść do snów istoty odpowiedzialnej za organizację nadchodzącego przyjęcia i przekląć ją na nieuleczalne niezdecydowanie w planowaniu.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Coven]</p>"
+                },
+                "Hungersight": {
+                    "name": "Wyczuwanie Głodu",
+                    "description": "<p>Weredigo potrafi precyzyjnie wyczuwać głodne stworzenia.</p>"
+                },
+                "Reduce Options": {
+                    "name": "Ograniczone Opcje",
+                    "description": "<p><strong>Wymagania</strong> Weredigo sąsiaduje z dwoma stworzeniami, które nie mogą się zdecydować, gdzie zjeść późne śniadanie.</p>\n<hr />\n<p><strong>Efekt</strong> Weredigo wykonuje dwa Ataki Widelcem i dwa Ataki Nożem przeciwko jednemu z sąsiadujących stworzeń. Ataki te nie wliczają się do kary za wielokrotny atak weredigo.</p>"
+                },
+                "Weredigo Torment": {
+                    "name": "Katorga Weredigo",
+                    "description": "<p>Istota dotknięta katorgą weredigo nie może wyleczyć się z tej choroby poniżej etapu 1, dopóki nie odzyska pełnych PW.</p>\n<p><strong>Rzut Obronny</strong> @Check[will|dc:35]</p>\n<p><strong>Etap 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 4} (1 dzień)</p>\n<p><strong>Etap 2</strong> Jak etap 1 (1 dzień)</p>\n<p><strong>Etap 3</strong> Istota zostaje trwale dotknięta paraliżem analitycznym, niezdolna do podejmowania nawet najprostszych decyzji dotyczących posiłków, w roztargnieniu popijając wodę, gdy tylko zostanie poproszona o zamówienie.</p>"
+                },
+                "Restaurant Lore": {
+                    "name": "Wiedza o Restauracji"
+                }
+            }
+        },
+        "Whispering Way Medusa": {
+            "name": "Szepcząca Droga Meduzy",
+            "publicNotes": "<p>Potworne humanoidy, które przypominają ludzi z wężami zamiast włosów, meduzy są najbardziej znane ze swoich przerażających spojrzeń, które - jeśli się na nich zatrzymają - mogą trwale przekształcić śmiertelników w kamień. Meduzy są przebiegłymi i manipulacyjnymi przeciwnikami, którzy gromadzą i pożądają tajemnic, a także używają gróźb i podstępu, aby wykorzystać strach słabszych stworzeń. Meduzy mogą poszukiwać potężnych magicznych przedmiotów, używać magii wróżbiarskiej, aby odkryć tajną wiedzę i odblokować zakazaną moc, lub infiltrować społeczeństwo, aby zwodzić wpływowych polityków. Ich zdolność do przedostawania się do potężnych organizacji czyni z nich naturalnych przywódców grup przestępczych i gildii złodziei, a ich zainteresowanie zjawiskami magicznymi prowadzi niektórych do kariery wyroczni, które oferują pomoc poszukiwaczom przygód w znalezieniu tego, czego szukają - za odpowiednią cenę. Oczywiście, jeśli spryt i podstęp okażą się niewystarczające, meduza zawsze może po prostu zamienić rywali w ozdobne kamienne dekoracje za pomocą niewiele więcej niż spojrzenia.</p>\n<p>Wyjątkowo zwinne i zaskakująco wytrzymałe, meduzy rzadko wycofują się z konfliktu, nawet gdy są osaczone. Wielu poszukiwaczy przygód, którzy myśleli, że są gotowi oprzeć się efektom spojrzenia meduzy, mimo to padło jej ofiarą, ponieważ stworzenia te są również często śmiertelnie niebezpiecznymi łucznikami, zdolnymi z dystansu razić wrogów strzałami pokrytymi jadem. Mimo to, meduza może targować się o ich życie, jeśli nie ma innej alternatywy, a sekrety tych potężnych złoczyńców często sprawiają, że warto oszczędzić życie potwora.</p>",
+            "acDetails": "wszechstronne widzenie",
+            "items": {
+                "+1 Composite Shortbow": {
+                    "name": "Krótki Łuk Refleksyjny +1"
+                },
+                "z9bTah65DoASEDhP": {
+                    "name": "Krótki Miecz"
+                },
+                "Snake Fangs": {
+                    "name": "Kły Węża"
+                },
+                "Composite Shortbow": {
+                    "name": "Krótki Łuk Refleksyjny"
+                },
+                "Biting Snakes": {
+                    "name": "Kąsające Węże",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie kończy swoją turę w sąsiedztwie meduzy.</p>\n<hr />\n<p><strong>Efekt</strong> Meduza wykonuje cios kłami węża przeciwko stworzeniu.</p>"
+                },
+                "Petrifying Gaze": {
+                    "name": "Petryfikujące Wejrzenie",
+                    "description": "<p>30 stóp. Kiedy istota zakończy swoją turę w aurze, musi wykonać rzut obronny @Check[fortitude|dc:27|options:area-effect,inflicts:slowed]. Jeśli istota poniesie porażkę, staje się @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniona 1} na 1 minutę. Meduza może dezaktywować lub aktywować tę aurę za pomocą pojedynczej akcji, która ma cechę koncentracji.</p>"
+                },
+                "Focus Gaze": {
+                    "name": "Skupiony Wzrok",
+                    "description": "<p>Meduza kieruje swój wzrok na istotę, którą widzi w promieniu 30 stóp. Cel musi natychmiast wykonać rzut obronny na @Check[fortitude|dc:27|options:inflicts:slowed,inflicts:petrified] przeciwko petryfikującemu spojrzeniu meduzy. Jeśli istota była już @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniona} przez petryfikujące spojrzenie przed wykonaniem rzutu obronnego, nieudany rzut obronny spowoduje, że zostanie @UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{Spetryfikowana} na stałe. Po wykonaniu rzutu obronnego, istota jest tymczasowo odporna do początku następnej tury meduzy.</p>"
+                },
+                "Serpent Venom": {
+                    "name": "Jad Węża",
+                    "description": "<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:27]</p>\n<p><strong>Maksymalny Czas Trwania</strong> 6 rund</p>\n<p><strong>Etap 1</strong> @Damage[1d6[poison]] obrażeń i  @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 runda)</p>\n<p><strong>Etap 2</strong> @Damage[2d6[poison]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2} (1 runda)</p>"
+                },
+                "Undead Lore": {
+                    "name": "Wiedza o Nieumarłych"
+                }
+            }
+        },
+        "Wordsmith": {
+            "name": "Kowal Słów",
+            "publicNotes": "<p>Z każdym uderzeniem młota kowala słów powstaje nowa onomatopeja. Szybko chwytają słowo, gdy zlatuje z kowadła, a następnie przybijają je do stron naszych ulubionych komiksów. POW! WHAM! SPLAT! Młotek tworzy każdy dźwięk. Skromny kowal słów jest często pomijany przez swoich rówieśników-rzemieślników, których obrazy są głównym celem czytelników. Jednak wielu nie zdaje sobie sprawy, że podczas gdy obrazy można wysłać do prasy drukarskiej, dźwięki nie są tak łatwo uchwycone na stronie i muszą być wbijane na miejsce przez wykwalifikowanego kowala słów.</p>\n<p>Podczas gdy większość kowali słów jest zadowolona z wykuwania swoich słów poza zasięgiem wzroku opinii publicznej, są oni zaciekłymi obrońcami swojej pracy i szybko walczą z każdym, kto ją umniejsza. Wiedzą, że pióro jest potężniejsze niż miecz, ale młot jest najpotężniejszy ze wszystkich i używają go bezlitośnie, aby ZMIAŻDŻYĆ! swoich wrogów.</p>\n<p>Choć wielu kowali słów to krasnoludy, pochodzą oni z różnych środowisk, a każdy z nich wnosi własne unikalne dźwięki i odgłosy ze swojej kultury. Tengu szczególnie preferują onomatopeje podobne do ptasich nawoływań, takich jak krakanie wron czy śpiew kosów rdzawoskrzydłych. Tymczasem leszy faworyzują dźwięki niesłyszalne dla większości stworzeń niebędących roślinami, takie jak tr-tr-tr, który odzwierciedla dźwięk rosnącej rośliny.</p>",
+            "sensesDetails": "słuch (precyzyjny) 60 stóp",
+            "languagesDetails": "prawdomówność",
+            "items": {
+                "Occult Innate Spells": {
+                    "name": "Okultystyczne Zaklęcia Wrodzone"
+                },
+                "Truespeech (Constant)": {
+                    "name": "Prawdomówność (Stałe)"
+                },
+                "Ventriloquism (At Will)": {
+                    "name": "Brzuchomówstwo (Do woli)"
+                },
+                "Anvil and Hammer": {
+                    "name": "Młot i Kowadło"
+                },
+                "Hammer": {
+                    "name": "Młotek"
+                },
+                "TWANG!": {
+                    "name": "BANG!"
+                },
+                "Word Warp": {
+                    "name": "Wypaczenie Słów",
+                    "description": "<p><strong>Trigger</strong> The wordsmith is the target of a linguistic effect</p>\n<hr />\n<p><strong>Effect</strong> The wordsmith twists the words and attempts to counter their foe's utterances with their hammer (counteract [[/gmr 1d20+16 #Counteract]]{+16}, 3rd rank).</p>"
+                },
+                "Forge Onomatopoeia": {
+                    "name": "Wykuwanie Onomatopei",
+                    "description": "<p>Kowal słów uderza swoim młotem w stworzenie, tworząc wizualną onomatopeję, taką jak BĘC! lub BUM! która odlatuje w miejscu uderzenia. Cel ataku musi wykonać rzut obronny @Check[will|dc:24].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupione 1} przez 1 rundę.</p>\n<p><strong>Porażka</strong> Stworzenie jest ogłupione 1 na 1 minutę.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupione 2} i zyskuje podatność 1 do obrażeń dźwiękowych na 1 minutę.</p>"
+                },
+                "Mightier than the Sword": {
+                    "name": "Potężniejszy od Miecza",
+                    "description": "<p>Każdy młot zyskuje cechę siły, nie można go rozbroić i staje się młotem uderzeń +1, gdy włada nim Kowal Słów.</p>"
+                },
+                "Scribing Lore": {
+                    "name": "Wiedza o Skrybach"
+                }
+            }
+        },
+        "Zhang Yong": {
+            "name": "Zhang Yong",
+            "items": {
+                "+2 Axiomatic Striking Handwraps of Mighty Blows": {
+                    "name": "Owijki Potężnych Ciosów Uderzeń Aksjomatu +2",
+                    "rules": {
+                        "0": {
+                            "label": "Runa aksjomatu"
+                        },
+                        "1": {
+                            "text": "Zamiast rzucać, policz każdą kość obrażeń broni jako średnie obrażenia zaokrąglone w górę (3 dla k4, 4 dla k6, 5 dla k8, 6 dla k10, 7 dla k12).",
+                            "title": "Axiomatic Rune"
+                        }
+                    }
+                },
+                "Ghost Charge (Greater)": {
+                    "name": "Duchowy Ładunek (Większy)",
+                    "description": "<p><strong>Używany</strong> trzymany w 1 ręce</p>\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<hr />\n<p>Te sprężynowe metalowe kanistry zawierają mieszankę chemikaliów i soli, które wysysają i dezintegrują pobliskie nieumarłe stworzenia.</p>\n<p>Duchowy Ładunek daje premię +2 do rzutów ataku, zadaje 3k8 obrażeń witalnych i 3 obrażenia od rozprysków witalności, choć jak zwykle w przypadku obrażeń witalnych, obrażenia te ranią tylko nieumarłych i istoty z pustym leczeniem. Główny cel, który otrzymuje obrażenia od duchowego ładunku, staje się @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2} do początku twojej następnej tury.</p>\n<p>Duchowe ładunki wybuchają nawet w kontakcie z substancją duchową, dzięki czemu idealnie nadają się do zadawania obrażeń bezcielesnym nieumarłym.</p>"
+                },
+                "Soul Strike": {
+                    "name": "Duchowe Uderzenie"
+                },
+                "Greater Ghost Charge": {
+                    "name": "Większy Duchowy Ładunek"
+                },
+                "Grit Teeth": {
+                    "name": "Zgrzytanie Zębami",
+                    "description": "<p>Zhang Yongowi nie udaje się lub krytycznie nie udaje się rzut obronny przeciwko efektowi zaklęcia lub strachu. Zamiast tego Zhang Yongowi udaje się rzut obronny i otrzymuje @Damage[2d6[mental]]. Jeśli krytycznie nie udało mu się wykonać rzutu obronnego, otrzymuje również @Damage[2d6[persistent,mental]] i nie może użyć tej zdolności ponownie, gdy otrzymuje trwałe obrażenia psychiczne.</p>"
+                },
+                "Disrupting Strikes": {
+                    "name": "Zakłócające Ataki",
+                    "description": "<p>Zhang Yong przywołuje energię witalną, która pomaga mu niszczyć nieumarłych. Jego bronie i ciosy bez broni zyskują efekty runy większej właściwości zakłócającej do początku jego następnej tury.</p>\n<hr />\n<p>Większa broń zakłócająca pulsuje energią witalną, zadając nieumarłym dodatkowe 2k6 obrażeń witalnych. Przy trafieniu krytycznym, zamiast osłabienia o 1, nieumarła istota musi wykonać rzut obronny @Check[fortitude|dc:31 |name:Greater Disrupting] z następującymi efektami. Jest to efekt z cechą obezwładnienia.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Jest @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} do końca twojej następnej tury.</p>\n<p><strong>Sukces</strong> Jest @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2} do końca twojej następnej tury.</p>\n<p><strong>Porażka</strong> Jest @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 3} do końca twojej następnej tury.</p>\n<p><strong>Krytyczna Porażka</strong> Jest zniszczony.</p>"
+                },
+                "Reach Beyond": {
+                    "name": "Sięgnąć poza horyzont",
+                    "description": "<p>Zhang Yong nauczył się przenosić swoją energię duchową poza siebie, aby atakować duchy tam, gdzie inni nie mogą. Zhang Yong może wykonywać ataki wręcz przeciwko bezcielesnym istotom znajdującym się wewnątrz stałych obiektów, o ile obiekt ten znajduje się w jego zasięgu. Bezcielesna istota znajdująca się wewnątrz solidnego obiektu jest ukryta, co wymaga od Yonga powodzenia w teście @Check[flat|dc:11|name:Attacking Incorporeal Creature in an Object] gdy ją namierzy. Może wydać akcję, która ma cechę koncentracji, aby skupić się na stworzeniu wewnątrz stałego obiektu. Jeśli to zrobi, następny Atak w walce wręcz, który wykona w tej turze, będzie wymagał od niego powodzenia tylko w teście @Check[flat|dc:6|name:Focused Attack on Incorporeal Creature] aby wpłynąć na stworzenie.</p>"
+                },
+                "Soul Dance Stance": {
+                    "name": "Postawa Tancerza Dusz",
+                    "description": "<p>Zhang Yong rozpoczyna postawę, która wyrównuje go z Rzeką Dusz i może wykonywać ataki duchowe, które wydają się niemal bezcielesne. Zadają one 1k8 obrażeń obuchowych, należą do grupy bijatyk i posiadają cechy zwinna, finezyjna, nieśmiercionośności i walki bez broni. Ataki Dusz traktują osłonę przeciwko żywym i bezcielesnym nieumarłym celom jako stopień mniej dotkliwy (większa osłona staje się standardową osłoną, standardowa osłona staje się mniejszą osłoną, a mniejsza osłona jest ignorowana).</p>"
+                },
+                "Haunt Lore": {
+                    "name": "Wiedza o Nawiedzeniach"
+                }
+            }
+        }
+    }
+}

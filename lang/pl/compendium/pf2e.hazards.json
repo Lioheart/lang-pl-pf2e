@@ -1,0 +1,809 @@
+{
+    "label": "Zagrożenia i pułapki",
+    "mapping": {
+        "name": "name",
+        "hpDetails": "system.attributes.hp.details",
+        "disable": "system.details.disable",
+        "reset": "system.details.reset",
+        "routine": "system.details.routine",
+        "stealth": "system.attributes.stealth.details",
+        "descriptionHazard": "system.details.description",
+        "items": {
+            "path": "items",
+            "converter": "document",
+            "documentType": "Item",
+            "cardinality": "many",
+            "mapping": {
+                "name": "name",
+                "description": "system.description.value"
+            }
+        }
+    },
+    "entries": {
+        "Armageddon Orb": {
+            "name": "Kula Armagedonu",
+            "disable": "<p>@Check[thievery|dc:48|name:Imbue Thieves' Tools|traits:action:disable-a-device] (legendarny), aby nasycić złodziejski zestaw narzędzi aspektami reprezentującymi Asmodeusa i Sarenrae i użyć ich do wyczerpania mocy kuli w ciągu 10 minut; postać próbująca wykonać ten test otrzymuje @Damage[5[fire]] obrażeń co rundę, dopóki kula się nie wyczerpie.</p>",
+            "stealth": "lub <em>wykrycie magii</em>",
+            "descriptionHazard": "<p>Jedno wirujące czerwone ciało niebieskie, stworzone z kropli krwi boga Rovaguga, spada na ziemię w postaci ognia, gdy spełniony zostaje określony warunek.</p>",
+            "items": {
+                "Burn It All": {
+                    "name": "Spal Wszystko",
+                    "description": "<p><strong>Wyzwalacz</strong> Występuje specjalny warunek ustalony przez twórcę pułapki, zazwyczaj zdarzenie jego śmierci.</p>\n<hr />\n<p><strong>Efekt</strong> Ogień pada z nieba w promieniu 100 mil, zadając obrażenia @Damage[10d6[fire]] istotom i obiektom na tym obszarze. Każda istota lub obiekt może podjąć test rzutu obronnego na @Check[reflex|dc:46|basic]. Każda istota, której obrażenia spadną do 0 Punkty Wytrzymałości ginie natychmiast. Nie są to obrażenia wystarczające do całkowitego spalenia lasu lub zrównania z ziemią całej góry lub miasta, ale zazwyczaj zabijają większość stworzeń w okolicy.</p>"
+                }
+            }
+        },
+        "Banshee's Symphony": {
+            "name": "Symfonia Banshee",
+            "disable": "<p>@Check[thievery|dc:42|name:Pierce Larynx|traits:action:disable-a-device] (mistrzowski) aby przebić niewidzialną krtań tak precyzyjnie, aby magia uwalniała się powoli zanim pułapka się aktywuje, @Check[thievery|dc:44|name:Deconstruct Larynx|traits:action:disable-a-device] (legendarny) trzy razy, aby zdekonstruować krtań podczas działania pułapki w taki sposób, że rozerwie zaklęcie, lub ST zaklęcia 38 (9. poziom), aby skontrować <em>lament banshee</em> zanim pułapka się aktywuje</p>",
+            "reset": "<p>Pułapka kończy się, gdy nie jest w stanie wywołać krzyku u żadnej istoty (zwykle dlatego, że wszystkie istoty zdały rzut obronny w poprzedniej turze lub dlatego, że odniosły krytyczny sukces w przeszłości). Następnie resetuje się po 24 godziny, gdy nowy krzyk narasta w zmumifikowanej krtani.</p>",
+            "routine": "<p>(1 akcja) Pułapka wykorzystuje swoją akcję, aby zmusić jedną losową istotę, która nie zdała rzutu obronnego przeciwko <em>lamentowi banshee</em> w poprzedniej turze, do wydania <em>lamentu banshee</em> o takich samych statystykach jak początkowo. Istota lamentuje, nawet jeśli jest martwa lub niezdolna do mówienia, bez względu na to, jak daleko od pułapki się znajduje. W przeciwieństwie do rzucenia zaklęcia, stan osłabienia wynikający z <em>lamentu banshee</em> tej pułapki zwiększa wartości stanu osłabienia celów. Istota, która odniesie krytyczny sukces w którykolwiek ze swoich rzutów obronnych, nadal może być dotknięta działaniem pułapki w przyszłych rundach, ale nie może być zmuszona do lamentu.</p>",
+            "stealth": "<p>(legendarny)</p>",
+            "descriptionHazard": "<p>Magicznie zaraźliwe <em>wycie banshee</em> jest uwięzione w krtani niewidzialnego, zmumifikowanego elfa.</p>",
+            "items": {
+                "Scream": {
+                    "name": "Krzyk",
+                    "description": "<p><strong>Wyzwalacz</strong> Trzy lub więcej żywych stworzeń pozostaje w promieniu 100 stóp od pułapki przez 6 sekund lub dłużej.</p>\n<hr />\n<p><strong>Efekt</strong> Pułapka wyzwala tajemny <em>lament banshee</em> (ST 40) o promieniu 100 stóp emanacji zamiast 40 stóp, celując we wszystkie żywe istoty na obszarze i rzuca na inicjatywę.</p>"
+                }
+            }
+        },
+        "Bloodthirsty Urge": {
+            "name": "Żądza Krwi",
+            "disable": "<p>@Check[religion|dc:29|name:Exorcise Spirit] (mistrz), aby egzorcyzmować ducha lub @Check[diplomacy|dc:31|name:Talk Down the Spirit] (ekspert), aby go uciszyć.</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Obiekt nawiedzany przez echa złośliwego umysłu próbuje zabić kogoś, kto się do niego zbliży.</p>",
+            "items": {
+                "Quietus": {
+                    "name": "Kres",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota zbliża się na odległość 10 stóp od nawiedzonego przedmiotu</p>\n<hr />\n<p><strong>Efekt</strong> Umysł przejmuje kontrolę nad istotą, która wyzwoliła efekt, zmuszając ją do zaatakowania samej siebie. Istota musi wykonać rzut obronny @Check[will|dc:29].</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Cel nie jest dotknięty efektem.</p>\n<p><strong>Sukces</strong> Cel wykonuje Atak przeciwko sobie i automatycznie trafia; cel staje się również @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}.</p>\n<p><strong>Porażka</strong> Cel wykonuje Atak przeciwko sobie i automatycznie uzyskuje trafienie krytyczne; cel staje się również @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2}.</p>\n<p><strong>Krytyczna porażka</strong> Cel próbuje wykonać rzut obronny na Wytrwałość. Jeśli cel odniesie sukces, podlega efektom porażki zamiast tego. Jeśli cel nie zda, jego PW spadają do 0 i umiera</p>"
+                }
+            }
+        },
+        "Bottomless Pit": {
+            "name": "Bezdenny Dół",
+            "disable": "<p>@Check[thievery|dc:28|name:Remove Trapdoor|traits:action:disable-a-device] (wytrenowany), aby usunąć pokrywę pułapki</p>",
+            "reset": "<p>Pułapka nadal powoduje, że stworzenia spadają w nieskończoność, jeśli do niej wpadną, ale zapadnia musi zostać ręcznie zresetowana, aby pułapka ponownie stała się Ukryta.</p>",
+            "stealth": "<p>(lub 0 jeśli właz dołu jest odsłonięty lub zniszczony) lub <em>wykrycie magii</em></p>",
+            "descriptionHazard": "<p>Żelazna zapadnia przykrywa nieskończenie głęboki dół o powierzchni 10 stóp kwadratowych.</p>",
+            "items": {
+                "Infinite Pitfall": {
+                    "name": "Nieskończona Pułapka",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota wchodzi na klapę w podłodze</p>\n<hr />\n<p><strong>Efekt</strong> Istota, która wyzwoliła pułapkę, wpada i nadal spada, potencjalnie w nieskończoność. Ta istota może spróbować @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Złapać się krawędź}, aby uniknąć upadku. ST dla Wspinaczki po ścianach lub Złapania krawędzi wynosi 26. Studnia zawiera wiele punktów zaczepienia, więc spadająca istota może próbować Złapać krawędź ponownie co 6 sekund. Jeśli istota odniesie sukces, może zacząć się Wspinać od tego punktu (chociaż może to być bardzo długa wspinaczka, w zależności od tego, jak daleko istota spadła). Ponieważ istota spada w nieskończoność, może odpoczywać, a nawet przygotowywać zaklęcia podczas spadania, chociaż przedmioty upuszczone podczas spadania są zwykle utracone na zawsze.</p>"
+                }
+            }
+        },
+        "Brown Mold": {
+            "name": "Brązowa Pleśń",
+            "disable": "<p>@Check[survival|dc:18|name:Remove Brown Mold|traits:environmental,fungus] (wytrenowany) w celu bezpiecznego usunięcia pleśni</p>",
+            "reset": "<p>Po rozszerzeniu brązowa pleśń nie może ponownie rosnąć przez 1 dzień.</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Ten niepozorny grzyb wysysa ciepło z powietrza.</p>",
+            "items": {
+                "Emit Cold": {
+                    "name": "Emitowanie Zimna",
+                    "description": "<p>5 stóp. Brązowa pleśń zadaje @Damage[2d6[cold]] obrażeń pobliskim stworzeniom.</p>"
+                },
+                "Leech Warmth": {
+                    "name": "Wysysanie Ciepła",
+                    "description": "<p><strong>Wyzwalacz</strong> Ogień zbliża się na odległość 5 stóp od brązowej pleśni.</p>\n<hr />\n<p><strong>Efekt</strong> Brązowa pleśń rozszerza się na każdy kwadrat sąsiadujący z jej przestrzenią. W miarę jak rośnie, pobiera więcej ciepła z otoczenia, powodując @Damage[(2d6+6)[cold]] obrażeń (rzut obronny na @Check[fortitude|dc:18|basic]) istotom znajdującym się w promieniu 10 stóp po jej rozszerzeniu.</p>"
+                }
+            }
+        },
+        "Confounding Betrayal": {
+            "name": "Kłopotliwa Zdrada",
+            "disable": "<p>@Check[deception|dc:28|name:Confound the Haunt] (ekspert) dwukrotnie, aby zmylić zjawę własnymi podstępami, lub @Check[occultism|dc:28|name:Create a Ward Against Influence] (wyszkolony) dwukrotnie, aby stworzyć ochronę przed mentalnym wpływem zjawy</p>",
+            "reset": "<p>Nawiedzenie dezaktywuje się 1 minutę po tym, jak wszystkie stworzenia opuszczą obszar, ale natychmiast się resetuje.</p>",
+            "routine": "<p>(1 akcja; iluzja, obezwładnienie, okultyzm) Zjawa nadal mąci zmysły ofiar i inspiruje je do popełniania aktów przemocy wobec siebie nawzajem. Każde stworzenie w obszarze działania zjawy musi wykonać test @Check[will|dc:26] obronny na Wolę.</p>\n<hr>\n<p><strong>Krytyczny sukces</strong> Stworzenie pozostaje niewzruszone i jest tymczasowo odporne przez 1 minutę.</p>\n<p><strong>Sukces</strong> Stworzenie pozostaje niewzruszone.</p>\n<p><strong>Porażka</strong> Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowane} przez 1 rundę.</p>\n<p><strong>Krytyczna porażka</strong> Stworzenie jest zdezorientowane przez 1 minutę.</p>",
+            "stealth": "<p>(ekspert)</p>",
+            "descriptionHazard": "<p>Sojusznicy zdają się zrzucać swoje przebrania i ujawniać, że są złowrogimi potworami.</p>",
+            "items": {
+                "Unmask": {
+                    "name": "Zdemaskowanie",
+                    "description": "<p><strong>Wyzwalacz</strong> Dwa lub więcej stworzeń wchodzi w obszar działania zjawy</p>\n<hr />\n<p><strong>Efekt</strong> Każde stworzenie widzi, jak kształty pobliskich istot zmieniają się i przekształcają, przybierając postać demonicznych lub wynaturzonych bytów żądnych krwi. Każde stworzenie w obszarze musi wykonać test @Check[will|dc:30] obronny na Wolę. Zjawa następnie rzuca na inicjatywę.</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Stworzenie całkowicie widzi przez iluzje i jest tymczasowo odporne na rutynowe działanie zjawy przez 1 minutę.</p>\n<p><strong>Sukces</strong> Stworzenie pozostaje niewzruszone dziwnymi obrazami.</p>\n<p><strong>Porażka</strong> Stworzenie wierzy, że iluzje są prawdziwe; jeśli stanie się @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowane} w wyniku rutynowego działania zjawy, nie może próbować testów zwykłych w celu zakończenia stanu zdezorientowania, gdy otrzymuje obrażenia.</p>\n<p><strong>Krytyczna porażka</strong> Jak w przypadku porażki, ale stworzenie pozostaje z utrzymującym się podejrzeniem wobec innych i nie może korzystać z reakcji Wsparcia przez 24 godziny.</p>"
+                }
+            }
+        },
+        "Dance Of Death": {
+            "name": "Taniec Śmierci",
+            "disable": "<p>@Check[intimidation|dc:42|name:Frighten the Orchestra|traits:action:demoralize] (ekspert) trzy razy, aby odstraszyć tancerzy i widmowych muzyków od udziału w śmiertelnym przedstawieniu, @Check[performance|dc:40|name:Disrupt Compulsion] (mistrz) dwa razy, aby wygenerować melodię na tyle dysonansową, aby zakłócić przymus, lub @Check[religion|dc:42|name:Banish Spirits] (mistrz) trzy razy, aby wygnać duchy modlitwami.</p>",
+            "reset": "<p>Niesamowita orkiestra spędza godzinę na dostrajaniu swoich fantazmatycznych instrumentów, po czym jest gotowa ponownie rozpoczyna swój występ.</p>",
+            "routine": "<p>(1 akcja; dźwiękowe, obezwładnienie, mentalne, okultyzm) Orkiestra wykonuje hałaśliwy utwór, zmuszając wszystkie stworzenia, które mogą go usłyszeć, do poświęcania akcji na taniec. W każdej rundzie stworzenie musi wykonać test @Check[will|dc:37] obronny na Wolę; wyniki tego testu modyfikują liczbę akcji, które stworzenie musi poświęcić na taniec w każdej rundzie. Jeśli miałoby to spowodować, że stworzenie poświęci na taniec więcej akcji, niż może wykorzystać w swojej turze, otrzymuje ono @Damage[10d6] obrażeń (lub podwójną wartość w przypadku krytycznej porażki) z powodu poruszania się szybciej, niż jego ciało jest w stanie znieść.</p>\n<hr>\n<p><strong>Krytyczny sukces</strong> Stworzenie zmniejsza liczbę akcji, które musi poświęcić na taniec o 1.</p>\n<p><strong>Sukces</strong> Brak efektu.</p>\n<p><strong>Porażka</strong> Stworzenie zwiększa liczbę akcji, które musi poświęcić na taniec o 1.</p>\n<p><strong>Krytyczna porażka</strong> Stworzenie zwiększa liczbę akcji, które musi poświęcić na taniec o 2.</p>",
+            "stealth": "<p>(mistrz)</p>",
+            "descriptionHazard": "<p>Niesamowita orkiestra zmusza wszystkich, którzy ją słyszą, do tańca, aż padną z wyczerpania.</p>",
+            "items": {
+                "Prelude": {
+                    "name": "Preludium",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie zbliża się na odległość 30 stóp od orkiestry</p>\n<hr />\n<p><strong>Efekt</strong> Orkiestra zmusza wszystkie stworzenia, które mogą ją usłyszeć, do rozpoczęcia tańca. Każde stworzenie musi wykonać test @Check[will|dc:41], z następującymi efektami. Następnie nawiedzone miejsce rzuca na inicjatywę.</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Stworzenie pozostaje niewzruszone.</p>\n<p><strong>Sukces</strong> Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięte} i nie może używać reakcji. Dodatkowo, musi poświęcić 1 ze swoich akcji w każdej rundzie na taniec. Taniec jest akcją ruchu, która pozwala stworzeniu na Bieg o długości do połowy jego Szybkości.</p>\n<p><strong>Porażka</strong> Jak sukces, z tym że stworzenie musi poświęcić 2 ze swoich akcji w każdej rundzie na taniec.</p>\n<p><strong>Krytyczna porażka</strong> Jak porażka, z tym że stworzenie musi poświęcić 3 ze swoje akcje w każdej rundzie na taniec.</p>"
+                }
+            }
+        },
+        "Drowning Pit": {
+            "name": "Dół Utonięć",
+            "hpDetails": "Wylewka Twardość 8, Wylewka PW 32 (PU 16)",
+            "disable": "<p>@Check[thievery|dc:18] (wytrenowanie), aby zapieczętować każdą dziurę z wodą, @Check[thievery|dc:22] (wytrenowanie), aby otworzyć zapadnię, lub @Check[athletics|dc:22], aby @UUID[Compendium.pf2e.action-macros.Macro.yMTKMnaYSGtDz4wk]{Otworzyć siłowo} klapę</p>",
+            "reset": "<p>Pułapkę można zresetować po ręcznym zamknięciu drzwi i ponownym napełnieniu zbiorników na wodę; można ją zresetować bez opróżniania studzienki, ale czyni to studzienkę mniej skuteczną.</p>",
+            "routine": "<p>(4 akcje) Pułapka traci 1 akcję w każdej turze za każdą wyłączoną dyszę wodną. Podczas każdej akcji pułapki wylewana jest woda, zwiększając głębokość wody o 5 stóp. Gdy dół wypełni się wodą, przestaje zużywać akcje, ale znajdujące się w nim stworzenia zaczynają tonąć.</p>",
+            "stealth": "<p>(wyszkolony); @Check[perception|dc:22|traits:action:seek] (ekspert), aby zauważyć tryskającą wodę po otwarciu szybu.</p>",
+            "descriptionHazard": "<p>Klapa w podłodze zakrywa kwadratową dziurę o boku 10 stóp, która ma 30 stóp głębokości i 5 stóp wody na dnie. Cztery wodne dysze w ścianach są połączone z ukrytymi zbiornikami wody. Każda dysza wodna wystaje z innej ściany, 6 cali od górnej krawędzi dziury.</p>",
+            "items": {
+                "Pitfall": {
+                    "name": "Dół Pułapka",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota wchodzi na zapadnię</p>\n<hr />\n<p><strong>Efekt</strong> Wyzwalająca istota wpada do wody i otrzymuje obrażenia od upadku, zmniejszone o 5 stóp za wpadnięcie do wody (zazwyczaj @Damage[12[bludgeoning]|options:fall-damage] obrażeń). Stworzenie może @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycić Krawędź}, aby uniknąć upadku. Następnie zapadnia zatrzaskuje się, a zagrożenie rzuca inicjatywą.</p>"
+                }
+            }
+        },
+        "Electric Latch Rune": {
+            "name": "Runa Elektrycznego Zatrzasku",
+            "disable": "<p>@Check[thievery|dc:20|name:Scratch Out the Rune|traits:action:disable-a-device] (ekspert), aby zdrapać runę, nie pozwalając na przepływ elektryczności, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (2. ranga; przeciwdziałanie ST 18), aby przeciwdziałać runie.</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Niewidzialna runa odciśnięta na zamku drzwi uwalnia potężne wyładowanie elektryczne.</p>",
+            "items": {
+                "Electrocution": {
+                    "name": "Porażenie Prądem",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie chwyta zatrzask drzwi bezpośrednio lub za pomocą narzędzia</p>\n<hr />\n<p><strong>Efekt</strong> Pułapka zadaje obrażenia @Damage[3d12[electricity]] wyzwalającej istocie (rzut obronny @Check[reflex|dc:22|basic]).</p>"
+                }
+            }
+        },
+        "Eternal Flame": {
+            "name": "Wieczny Płomień",
+            "disable": "<p>@Check[diplomacy|dc:27|name:Calm the Spirit's Rage] (ekspert), aby tymczasowo uspokoić gniew jednego z trzech duchów, lub @Check[religion|dc:30|name:Exorcise Spirit] (wytrenowanie), aby wyegzorcyzmować jednego z duchów; wymagane są trzy sukcesy, aby wyłączyć nawiedzenie.</p>",
+            "reset": "<p>Płomienie ustają 1 minutę po tym, jak wszystkie żywe istoty opuszczą obszar, ale po 1 godzinie gniew i ból nasilają się, a nawiedzenie jest gotowe do ponownego uruchomienia.</p>",
+            "routine": "<p>(1 akcja) Widmowe płomienie szaleją po nawiedzonym obszarze, zadając obrażenia @Damage[4d6[fire]] każdej żywej istocie na tym obszarze (rzut obronny @Check[will|dc:23|basic]). Nieumarłe istoty na tym obszarze zostają przesiąknięte płomieniami na następną rundę. Zyskują cechę ognia i niewrażliwość na ogień, a wszystkie ich ataki zadają dodatkowe obrażenia @Damage[1d6[fire]]. Nie ma to wpływu na przedmioty znajdujące się w pobliżu.</p>",
+            "stealth": "<p>(ekspert)</p>",
+            "descriptionHazard": "<p>Szalejące widmowe piekło powstaje z powietrza, wzmacniając wszystkie nieumarłe istoty w jego obszarze. To nawiedzenie najczęściej powstaje ze zwęglonych szczątków grupy trzech osób, które spłonęły na śmierć, czy to w strasznym wypadku, czy w celowej egzekucji, a ich niezbadane dusze płoną wściekłością.</p>",
+            "items": {
+                "Searing Agony": {
+                    "name": "Piekąca Agonia",
+                    "description": "<p><strong>Wyzwalacz</strong> Żywa istota zbliża się na odległość mniejszą niż 10 stóp od szczątków ofiary pierwotnego pożaru</p>\n<hr />\n<p><strong>Efekt</strong> Wspomnienia bólu doznanego przez przeszłe ofiary ognia atakują umysł wyzwalającej istoty. Istota musi wykonać rzut obronny @Check[will|dc:25], a następnie nawiedzenie rzuca inicjatywą.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie ma @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}.</p>\n<p><strong>Porażka</strong> Stworzenie ma @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie ma @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 3}, i jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięte} tak długo, jak pozostaje w obszarze nawiedzenia, a następnie przez 3 rundy.</p>"
+                }
+            }
+        },
+        "Fireball Rune": {
+            "name": "Runa Ognistej Kuli",
+            "disable": "<p>@Check[thievery|dc:22|name:Erase the Rune] (ekspert), aby wymazać runę bez uruchamiania czujnika, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (3. ranga; przeciwdziałanie ST 20), aby przeciwdziałać runie.</p>",
+            "stealth": "<p>(ekspert)</p>",
+            "descriptionHazard": "<p>Niewidzialna runa tworzy niewidzialny, sferyczny czujnik magiczny o promieniu 20 stóp.</p>",
+            "items": {
+                "Fireball": {
+                    "name": "Kula Ognia",
+                    "description": "<p><strong>Wyzwalacz</strong> Żywa istota wchodzi w obszar czujnika</p>\n<hr />\n<p><strong>Efekt</strong> Runa detonuje @UUID[Compendium.pf2e.spells-srd.Item.sxQZ6yqTn0czJxVd]{Kulę Ognia} wyśrodkowaną na polu wyzwalającej istoty. Jest to zaklęcie kuli ognia 3. rangi, które zadaje obrażenia @Damage[6d6[fire]] (rzut obronny @Check[reflex|dc:22|basic]).</p>"
+                }
+            }
+        },
+        "Flensing Blades": {
+            "name": "Odzierające Ostrza",
+            "disable": "<p>@Check[thievery|dc:35|name:Adjust Blades|traits:action:disable-a-device] (mistrz), aby precyzyjnie wyregulować ostrza tak, by niszczyły się nawzajem, lub @Check[religion|dc:38|name:Weaken the Haunt] (ekspert), aby osłabić nawiedzenie; do jego wyłączenia wymagane są cztery sukcesy</p>",
+            "reset": "<p>Nawiedzenie przyciąga postrzępione odłamki z powrotem do swojego obszaru w ciągu godziny, po czym może się ponownie uruchomić.</p>",
+            "routine": "<p>(3 akcje) Tornado ostrzy zużywa 3 akcje na ruch, przemieszczając się na odległość do 30 stóp i zadając obrażenia @Damage[(2d10+10)[slashing]]. Każda istota na jego drodze musi wykonać @Check[reflex|dc:33].</p>\n<p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia plus @Damage[1d10[bleed]].</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia i @Damage[1d10[bleed]]. Staje się również @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{Ranny 1} (lub zwiększa swoją wartość Ranny o 1, jeśli jest już ranny).</p>\n<p>Każda udana próba wyłączenia tego zagrożenia zmniejsza ruch nawiedzenia o 30 stóp, a czwarta udana próba wyłącza je całkowicie.</p>",
+            "stealth": "<p>(ekspert)</p>",
+            "descriptionHazard": "<p>Wirujące tornado z widmowo napędzanego szkła i stali tnie na strzępy wszystko, czego dotknie.</p>",
+            "items": {
+                "Whirling Blades": {
+                    "name": "Wirujące Ostrza",
+                    "description": "<p><strong>Wyzwalacz</strong> Trzy lub więcej stworzeń wchodzi na obszar nawiedzenia</p>\n<hr />\n<p><strong>Efekt</strong> Ostre fragmenty podnoszą się z ziemi i zaczynają wirować w szybkich kręgach, zajmując kwadrat o boku 5 stóp. Nawiedzenie rzuca inicjatywą.</p>"
+                }
+            }
+        },
+        "Frozen Moment": {
+            "name": "Zamrożona Chwila",
+            "disable": "<p>@Check[thievery|dc:38|name:Disassemble Spell Components|traits:action:disable-a-device] (legendarny), aby błyskawicznie rozłożyć niezliczone komponenty zaklęcia w jednym mgnieniu oka; lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (9. ranga; przeciwdziałanie ST 36), aby przeciwdziałać pułapce przed jej uruchomieniem lub przeciwdziałać efektowi na jednej istocie po uruchomieniu pułapki.</p>",
+            "stealth": "<p>(mistrz)</p>",
+            "descriptionHazard": "<p>Magia strażnicza próbuje uwięzić intruzów lub niedoszłych złodziei w zakłóconym przepływie czasu.</p>",
+            "items": {
+                "Adrift in Time": {
+                    "name": "Dryfowanie w Czasie",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota dotyka obiektu lub obszaru objętego ochroną.</p>\n<hr />\n<p><strong>Efekt</strong> Wyzwalająca istota i wszystkie istoty w promieniu 30 stóp zostają uwięzione w zakłóconym przepływie czasu (@Check[fortitude|dc:38] neguje). Umysły istot poruszają się tak szybko, że każda runda wydaje się trwać stulecie, ale ich ciała i magiczne energie poruszają się tak wolno, że nie mogą używać żadnych akcji poza Przywołaniem Wiedzy. Dotknięta istota musi wykonać rzut obronny @Check[will|dc:36] przeciwko zaklęciu <em>wypaczenia umysłu</em> natychmiast i ponownie za każdą minutę czasu rzeczywistego, który upływa, gdy istota jest uwięziona w zamrożonej chwili. Efekt ten ma nieograniczony czas trwania, ale można mu przeciwdziałać.</p>"
+                }
+            }
+        },
+        "Ghostly Choir": {
+            "name": "Upiorny Chór",
+            "disable": "<p>@Check[performance|dc:28|name:Sing a Different Tune|traits:haunt] (wytrenowanie), aby zakłócić rezonans pieśni inną melodią lub @Check[religion|dc:28|name:Ritually Silence the Haunt|traits:haunt] (wytrenowanie), aby rytualnie uciszyć duchy.</p>",
+            "stealth": "<p>(ekspert)</p>",
+            "descriptionHazard": "<p>Chór zagubionych dusz unosi się z podłogi, śpiewając niesamowity śpiew, który przeraża słuchaczy i wypełnia ich ciała kakofonią dźwięku.</p>",
+            "items": {
+                "Profane Chant": {
+                    "name": "Pieśń Profanacji",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie porusza się w promieniu 10 stóp od fragmentu podłogi, z którego może powstać chór</p><hr /><p><strong>Efekt</strong> Chór podnosi się, a jego pieśń zadaje @Damage[(4d8+18)[mental]] obrażenia żywym istotom, znajdującym się w promieniu 30 stóp od widmowych postaci dusz. Dotknięte istoty muszą wykonać rzut obronny @Check[will|dc:24|traits:damaging-effect].</p><hr /><p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń i staje się @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia i staje się @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia. Staje się również @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 3} i @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Uciekający} na 1 rundę.</p>"
+                }
+            }
+        },
+        "Grasp Of The Damned": {
+            "name": "Uścisk Potępionych",
+            "disable": "<p>@Check[religion|dc:46|name:Call For Divine Intervention] (master), aby zainspirować bóstwo do interwencji i przeciwdziałania rytuałowi.</p>",
+            "reset": "<p>1 dzień</p>",
+            "stealth": "<p>(mistrz)</p>",
+            "descriptionHazard": "<p>Te zdesperowane duchy są echem ludzi, którzy popełnili wielkie okrucieństwa w imię złego boga. Teraz pozostała im tylko świadomość, że ich dusze zostały potępione i niezachwiana wiara, że mogą poprawić swój los, składając potężne ofiary swoim nikczemnym panom.</p>",
+            "items": {
+                "Mark for Damnation": {
+                    "name": "Znak dla Potępienia",
+                    "description": "<p><strong>Wyzwalacz</strong> Trzy lub więcej czujących istot żywych 13. poziomu lub wyższego wchodzi na obszar nawiedzenia.</p>\n<hr />\n<p><strong>Efekt</strong> Nawiedzenie zadaje obrażenia @Damage[(6d12+35)[void]] każdej istocie na obszarze działania Nawiedzenia, a każda istota musi wykonać rzut obronny @Check[will|dc:40|traits:damaging-effect].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Stworzenie nie otrzymuje żadnych obrażeń i jest Potępione 1.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń i zostaje Potępione 1.</p>\n<p><strong>Porażka</strong> Istota otrzymuje pełne obrażenia, staje się Potępionym 2 i zostaje naznaczona na potępienie.</p>\n<p><strong>Krytyczna Porażka</strong> Istota otrzymuje podwójne obrażenia, staje się Potępionym 3 i zostaje naznaczona na potępienie.</p>\n<p>Jeśli istota naznaczona potępieniem umrze w ciągu następnych 24 godzin, w tym w wyniku obrażeń zadanych przez nawiedzenie, jej dusza zostanie natychmiast przeniesiona na plan złego bóstwa, któremu służyły potępione duchy, gdzie dusza istoty jest przetrzymywana przez jednego z potężnych sług tego bóstwa. Tylko życzenie i podobnie potężne efekty są w stanie odzyskać utraconą duszę bezpośrednio; możliwe jest jednak również odzyskanie duszy poprzez podróż na plan zła i pokonanie porywacza duszy.</p>"
+                }
+            }
+        },
+        "Gravehall Trap": {
+            "name": "Pułapka Grobowej Hali",
+            "disable": "<p>@Check[thievery|dc:24|name:Disrupt Magical Trigger|traits:action:disable-a-device] (ekspert), aby zakłócić magiczny wyzwalacz, zanim zagrożenie wyrzuci inicjatywę, lub @Check[religion|dc:18|name:Overwhelm the Area with Vitality Energy] (wytrenowanie), aby przytłoczyć obszar energią witalną i uniemożliwić zagrożeniu korzystanie z rutyny przez 1 rundę; przy trzecim udanym teście Religii energia nekromantyczna zostaje zakłócona, a zagrożenie zniszczone.</p>",
+            "routine": "<p>(1 akcja) Nieumarłe pięści atakują wszystkie stworzenia w sali, zadając @Damage[4d6[bludgeoning]] obrażeń. Istoty w sali muszą wykonać próbę @Check[reflex|dc:21].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na cel.</p>\n<p><strong>Sukces</strong> Cel otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Cel otrzymuje pełne obrażenia, a jego Szybkość zostaje zmniejszona o 10 stóp (do minimum 5 stóp) na 1 rundę.</p>\n<p><strong>Krytyczna Porażka</strong> Cel otrzymuje podwójne obrażenia i zostaje @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} na 1 rundę.</p>",
+            "descriptionHazard": "<p>Gdy żywa istota przekroczy punkt środkowy tunelu, magia nekromantyczna częściowo ożywia zwłoki zakopane w ścianach i suficie.</p>",
+            "items": {
+                "Lunging Dead": {
+                    "name": "Atakujące Trupy",
+                    "description": "<p><strong>Wyzwalacz</strong> Żywa istota przekracza punkt środkowy tunelu</p>\n<hr />\n<p><strong>Efekt</strong> Umarli wyciągają się ze ścian i sufitu, jęcząc i wypluwając wijące się larwy. Stworzenia w pomieszczeniu muszą wykonać rzut obronny @Check[will|dc:21]. Następnie pułapka rzuca inicjatywą.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na cel.</p>\n<p><strong>Sukces</strong> Cel jest @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony}.</p>\n<p><strong>Porażka</strong> Cel jest @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2}. Nie może zmniejszyć swojego stanu przestraszony poniżej 1, gdy znajduje się w obszarze działania pułapki.</p>\n<p><strong>Krytyczna Porażka</strong> Jako porażka, a cel jest @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} przez 1 rundę.</p>"
+                }
+            }
+        },
+        "Green Slime": {
+            "name": "Zielony Szlam",
+            "disable": "<p>@Check[survival|dc:33|name:Peel the Slime Off the Ceiling] (ekspert), aby ostrożnie zedrzeć śluz z sufitu bez dotykania go</p>",
+            "reset": "<p>1 godzina, gdy szlam ucztuje, a następnie powoli wpełza z powrotem pod sufit.</p>",
+            "stealth": "<p>(ekspert)</p>",
+            "descriptionHazard": "<p>Żrąca zielona powłoka przylega do sufitu powyżej, wypatrując ofiary, która przejdzie pod nią.</p>",
+            "items": {
+                "Dissolving Ambush": {
+                    "name": "Rozpuszczająca Zasadzka",
+                    "description": "<p><strong>Wyzwalacz</strong> Pod szlamem przechadza się jakaś istota.</p>\n<hr />\n<p><strong>Efekt</strong> Zielony szlam opada na stworzenie, próbując rozpuścić je w pożywną papkę. Cel musi wykonać rzut obronny @Check[reflex|dc:28].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel uskakuje z drogi i pozostaje nietknięty.</p>\n<p><strong>Sukces</strong> Niewielka ilość szlamu pryska na cel. Cel zostaje Wysączony 1.</p>\n<p><strong>Porażka</strong> Szlam ląduje na celu. Cel zostaje Wysączony o 1, a wartość tego stanu wzrasta o 1 na koniec jego tury co rundę, dopóki szlam nie zostanie usunięty. Jeśli cel osiągnie wartość Wysączony 4, następnym razem, gdy jego wartość Wysączony wzrośnie, umrze i zapadnie się w papkę składników odżywczych. Śluzu pokrywającego cel nie można już usunąć za pomocą testów Przetrwania, a obrażenia zadane śluzowi są również zadawane celowi (z zastosowaniem niewrażliwości, podatności i odporności celu, a nie zielonego śluzu).</p>\n<p><strong>Krytyczna Porażka</strong> Szlam całkowicie pokrywa cel. Ma to taki sam efekt jak porażka, z tą różnicą, że cel zostaje natychmiast wysączony o 2, po 1 rundzie zostaje wysączony o 4, a po 2 rundach umiera.</p>"
+                }
+            }
+        },
+        "Hallucination Powder Trap": {
+            "name": "Pułapka Halucynogennego Proszku",
+            "disable": "<p>@Check[thievery|dc:26|name:Disable Hammer|traits:action:disable-a-device] (ekspert), aby wyłączyć młotek, który uderza w nasadkę perkusyjną.</p>",
+            "stealth": "<p>(ekspert)</p>",
+            "descriptionHazard": "<p>Rurka z halucynogennym proszkiem uzbrojona w miniaturowy ładunek wybuchowy jest podłączona do klamki lub podobnego zatrzasku.</p>",
+            "items": {
+                "Powder Burst": {
+                    "name": "Wybuch Proszku",
+                    "description": "<p><strong>Wyzwalacz</strong> Zatrzask jest otwarty lub rurka jest pęknięta.</p>\n<hr />\n<p><strong>Efekt</strong> Rura eksploduje, rozpylając halucynogenny proszek w @Template[cone|distance:30]. Każda istota w stożku musi wykonać rzut obronny @Check[will|dc:24] albo zostanie zdezorientowana na 1 rundę i otrzyma karę -2 do testów Percepcji i ataków przeciwko efektom mentalnym przez [[/gmr 1d4 #hours]]{1k4 godziny}. W przypadku krytycznej porażki kara wynosi -4.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.6OpwHz0f55wPawHI]{Efekt: Wybuch proszku}</p>"
+                }
+            }
+        },
+        "Hammer Of Forbiddance": {
+            "name": "Młot Zakazu",
+            "hpDetails": "Twardość złącza: 16, PW złącza: 64 (PU 32)",
+            "disable": "<p>@Check[thievery|dc:28|name:Prevent Hammer from Swinging|traits:action:disable-a-device] (ekspert) raz na samym młocie i raz na jego przegubie, aby uniemożliwić młotowi kołysanie się.</p>",
+            "reset": "<p>Pułapka resetuje się w trakcie rundy i jest gotowa do ponownego uruchomienia 1 rundę później.</p>",
+            "stealth": "<p>(ekspert)</p>",
+            "descriptionHazard": "<p>Ogromny młot przy wejściu do budynku obraca się w dół, próbując zranić istotę wkraczającą na dany obszar, odepchnąć ją i uniemożliwić jej pójście dalej.</p>",
+            "items": {
+                "Forbid Entry": {
+                    "name": "Zakaz Wstępu",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie próbuje wejść przez wejście.</p>\n<hr />\n<p><strong>Efekt</strong> Młot opada w dół, wykonując Atak przeciwko wyzwalającemu stworzeniu.</p>"
+                },
+                "Hammer": {
+                    "name": "Młotek",
+                    "description": "<p>Przy trafieniu cel zostaje odrzucony o 10 stóp do tyłu i musi wykonać @Check[will|dc:30] lub nie może wejść do gmachu żadnym wejściem przez 24 godziny (przy trafieniu krytycznym cel automatycznie oblewa rzut obronny Woli); brak kary za atak wielokrotny.</p>"
+                }
+            }
+        },
+        "Hampering Web": {
+            "name": "Sieć Przeszkód",
+            "disable": "<p>@Check[survival|dc:17|name:Dislodge Web] (wytrenowanie), aby go unieszkodliwić</p>",
+            "stealth": "<p>(ekspert)</p>",
+            "descriptionHazard": "<p>Półprzezroczyste płachty taśmy rozciągają się wzdłuż wejścia, gotowe do chwytania małych owadów lub utrudniania przejścia większym stworzeniom.</p>",
+            "items": {
+                "Ensnare": {
+                    "name": "Usidlenie",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie, które nie jest pająkiem, wchodzi do sieci</p>\n<hr />\n<p><strong>Efekt</strong> Pajęczyna owija się wokół ciała wyzwalającej istoty, przyczepiając się do jej kończyn. Wyzwalająca istota musi wykonać rzut obronny @Check[reflex|dc:20] lub otrzymać karę -10 stóp do wszystkich swoich Szybkości, dopóki nie @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Uwolni się} z sieci (ST 20). W przypadku krytycznej porażki, pajęczyna przylega również do twarzy istoty, sprawiając, że ma @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}, i nie może ona próbować zredukować tego stanu, dopóki nie wydostanie się z sieci.</p>"
+                }
+            }
+        },
+        "Hidden Pit": {
+            "name": "Ukryty Dół",
+            "disable": "@Check[thievery|dc:12|name:Remove the Trapdoor], aby usunąć zapadnię",
+            "reset": "<p>Istoty wciąż mogą wpadać do pułapki, ale właz musi być ręcznie zamontowany, aby pułapka ponownie stała się ukryta.</p>",
+            "stealth": "<p>(lub 0 jeśli właz dołu jest odsłonięty lub zniszczony)</p>",
+            "descriptionHazard": "<p>Zamaskowany drewnianą pokrywą dół, który ma 10 stóp kwadratowych powierzchni i 20 stóp głębokości.</p>",
+            "items": {
+                "Pitfall": {
+                    "name": "Dół Pułapka",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota wchodzi na zapadnię.</p>\n<hr />\n<p><strong>Efekt</strong> Istota, która uruchomiła pułapkę, spada i otrzymuje obrażenia od upadku (zwykle @Damage[10[bludgeoning]|options:fall-damage] obrażeń obuchowych). Ta istota może użyć reakcji @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycenie Krawędzi}, aby uniknąć upadku.</p>"
+                }
+            }
+        },
+        "Insistent Privacy Fence": {
+            "name": "Uporczywa Zasłona",
+            "disable": "<p>@Check[thievery|dc:28|name:Disconnect the coil from the fence|traits:electricity,hazard,trap,mechanical] (ekspert), aby ostrożnie odłączyć cewkę od ogrodzenia lub @Check[crafting|dc:30|name:Jury-rig a grounding device|traits:electricity,hazard,trap,mechanical] (mistrz), aby wykonać uziemienie, które zniweluje wstrząs.</p>",
+            "reset": "<p>Pułapka dezaktywuje się i resetuje po 1 minucie.</p>",
+            "stealth": "<p>(ekspert)</p>",
+            "descriptionHazard": "<p>Odcinek ogrodzenia jest naelektryzowany przez ukrytą cewkę.</p>",
+            "items": {
+                "Shock": {
+                    "name": "Runa Porażenia",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota dotyka ogrodzenia bezpośrednio lub za pomocą narzędzia lub broni.</p>\n<hr />\n<p><strong>Efekt</strong> Ogrodzenie zadaje @Damage[7d12[electricity]] obrażeń aktywującej się istocie (rzut obronny @Check[reflex|dc:26|basic|traits:electricity,mechanical,trap,hazard]).</p>"
+                }
+            }
+        },
+        "Jealous Abjurer": {
+            "name": "Zazdrosny Odrzucacz",
+            "disable": "<p>@Check[arcana|dc:36|name:Convince the Spirit], @Check[nature|dc:36|name:Convince the Spirit], @Check[occultism|dc:36|name:Convince the Spirit] lub @Check[religion|dc:36|name:Convince the Spirit] (mistrz), aby przekonać ducha, że magiczna wiedza celu jest zbyt wielka, by się nią przejmować.</p>",
+            "reset": "<p>1 godzina</p>",
+            "stealth": "<p>(mistrz)</p>",
+            "descriptionHazard": "<p>Duch odziany w szatę unosi się z podłogi, wskazując oskarżycielsko palcem.</p>",
+            "items": {
+                "Rend Magic": {
+                    "name": "Rozdarcie Magii",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota, na którą aktualnie działa korzystne zaklęcie, zbliża się na odległość 30 stóp od rzucającego zaklęcie.</p>\n<hr />\n<p><strong>Efekt</strong> Zazdrosny oprawca, zazdroszcząc innym sławy i umiejętności magicznych, próbuje wywołać katastrofalną porażkę w korzystnym zaklęciu najwyższego poziomu, które aktualnie oddziałuje na jego cel. Próbuje wykonać test przeciwdziałania z modyfikatorem +26. Jeśli test przeciwdziałania powiedzie się, zaklęcie zostanie rozproszone, a istota, na którą oddziaływało, otrzyma @Damage[(4d12+30)[force]] obrażeń, gdy zaklęcie gwałtownie imploduje (@Check[reflex|dc:32|basic] rzut obronny).</p>"
+                }
+            }
+        },
+        "Lava Flume Tube": {
+            "name": "Rura Spływowa Lawy",
+            "hpDetails": "zniszczenie bramki kanału (zapobiega to wyłączeniu tego kanału i resetowaniu pułapki); <strong> Twardość Podłogi</strong> 18; <strong>PW podłogi</strong> 72 (PU 36)",
+            "disable": "<p>@Check[thievery|dc:29|name:Block a Channel|traits:action:disable-a-device] (ekspert), aby zablokować kanał, lub @Check[thievery|dc:31|name:Release Floor Latch|traits:action:disable-a-device] (mistrz), aby zwolnić zatrzask podłogowy i uciec do komnaty poniżej.</p>",
+            "reset": "<p>Pułapka dezaktywuje się i resetuje po 1 godzinie, cofając podłogę, pękając i wyrzucając stwardniałą lawę (i wszystkie uwięzione w niej stworzenia) do komnaty. Stworzenia spadają na wysokość 40 stóp, otrzymując obrażenia od upadku (zazwyczaj @Damage[17[bludgeoning]|options:fall-damage] obrażeń).</p>",
+            "routine": "<p>(4 akcje) Pułapka traci 1 akcję za każdy wyłączony kanał w każdej turze. Podczas każdej akcji inny kanał wypluwa lawę, zadając @Damage[4d6[fire]] obrażeń każdej istocie w promieniu 10 stóp od kanału (@Check[reflex|dc:27|basic] rzut obronny) i zwiększając głębokość lawy w pomieszczeniu o 1 stopę (4 stopy na rundę, jeśli wszystkie kanały są aktywne).</p><p>Istota, która rozpoczyna swoją turę w lawie, otrzymuje @Damage[8d6[fire]] obrażeń i zostaje @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiona} do czasu @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Uwolnienia się} z twardniejącej lawy (ST 27). Stworzenie może się udusić, jeśli zostanie pokryte lawą.</p><p>Lawa z poprzedniej rundy całkowicie twardnieje na początku tury pułapki, skutecznie podnosząc podłogę pomieszczenia. Gdy pomieszczenie wypełni się lawą, pułapka przestaje wykonywać akcje, ale stworzenia w pomieszczeniu pozostają zablokowane, dopóki podłoga się nie otworzy, a pułapka nie zostanie zresetowana.</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Cztery kanały wykute w kamieniu pozwalają lawie wpływać do pomieszczenia o wysokości 15 stóp; podłoga może się wycofać, aby umożliwić stwardniałej lawie wpadnięcie do komory poniżej.</p>",
+            "items": {
+                "Flume Activation": {
+                    "name": "Aktywacja Strumienia",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie próbuje opuścić pomieszczenie.</p>\n<hr />\n<p><strong>Efekt</strong> Wyjścia natychmiast się uszczelniają, a pułapka przerzuca inicjatywę.</p>"
+                }
+            }
+        },
+        "Malevolent Mannequins": {
+            "name": "Złośliwe Manekiny",
+            "disable": "<p>@Check[thievery|dc:37|name:Jam a mannequin's clockwork mechanisms|traits:clockwork,haunt,mechanical,hazard]{Złodziejstwo (mistrz)}, aby zablokować mechanizmy manekina lub @Check[religion|dc:35|name:Exorcise a spirit from a mannequin|traits:clockwork,haunt,mechanical,hazard]{Religia (ekspert)} dwa razy, aby wyegzorcyzmować ducha z manekina.</p>",
+            "reset": "<p>Nawiedzenie dezaktywuje się, gdy nie ma już docelowych stworzeń i resetuje się, zwykle w ciągu 1 rundy, gdy manekiny przesuwają się do swoich pierwotnych pozycji. Jeśli manekin znajduje się w odległości większej niż 150 stóp od swojej pierwotnej pozycji, resetowanie nawiedzenia trwa dłużej, ponieważ manekin cofa się o 150 stóp co rundę.</p>",
+            "routine": "<p>(9 akcji) Każdy z manekinów wykorzystuje trzy akcje straszydła w każdej turze, a straszydło traci trzy akcje w każdej turze za każdego unieruchomionego lub zniszczonego manekina. Każdy manekin wykorzystuje swoją pierwszą akcję do Biegu na odległość do 50 stóp, a pozostałe dwie akcje do wykonania Ataku pięścią. Każdy z nich ma własną karę za wielokrotny atak.</p>",
+            "descriptionHazard": "<p>Zastępy brutalnych duchów opętują trzy manekiny, każdy z nich rzuca się na wszystkie istoty, które ośmielą się podejść w ich pobliże.</p>",
+            "items": {
+                "Awaken": {
+                    "name": "Przebudzenie",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota zbliża się na odległość 30 stóp od manekina</p>\n<hr />\n<p><strong>Efekt</strong> Wszystkie manekiny ruszają w kierunku wyzwalającej istoty, Biegnąc na odległość do 50 stóp, a następnie rzucają inicjatywą.</p>"
+                },
+                "Clockwork Fist": {
+                    "name": "Mechaniczna Pięść"
+                }
+            }
+        },
+        "Perilous Flash Flood": {
+            "name": "Niebezpieczna Powódź Błyskawiczna",
+            "disable": "<p>Wykonaj trzy testy @Check[athletics|dc:35|name:Move Barricade], @Check[crafting|dc:35|name:Construct Barricade] lub @Check[survival|dc:35|name:Construct Barricade], aby przenieść lub zbudować barykady na tyle mocne, by stworzyć schronienie przed powodzią. Chociaż tworzy to bezpieczne miejsce do stania, stworzenia poza zabarykadowanym obszarem mogą nadal być w niebezpieczeństwie, w zależności od natury i źródła powodzi.</p>",
+            "routine": "<p>(1 akcja) Powódź przesuwa się o 60 stóp do przodu, uderzając we wszystkie istoty znajdujące się na jej obszarze. Każda istota musi wykonać rzut obronny @Check[fortitude|dc:30], gdy wody powodziowe uderzają w nią i ciągną ją w dół rzeki. Ilość i rodzaj zadawanych obrażeń zależą od charakteru powodzi, a niektóre jej rodzaje wywołują dodatkowe efekty. Wzburzone wody oznaczają, że istoty znajdujące się w obszarze powodzi muszą wykonać test @Check[athletics|dc:20|name:Swim|traits:action:swim] na Pływanie, aby móc się poruszać, a te, którym nie uda się wykonać testu na Pływanie co rundę, mogą utonąć.</p>\n<hr>\n<p><strong>Krytyczny Sukces</strong> Stworzenie nie otrzymuje żadnych obrażeń.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia i zostaje przesunięte o 10 stóp wraz z wodą.</p>\n<p><strong>Krytyczna Porażka</strong> Istota otrzymuje podwójne obrażenia i jest przemieszczana o 20 stóp wraz z wodą.</p>\n<hr>\n<ul>\n<li><strong>Kwasowy spływ</strong> Ta żrąca powódź rozpuszcza ciało podczas ruchu, zadając @Damage[1d12[bludgeoning],(1d12+8)[acid]]{1k12 obrażeń obuchowych i 1k12+8 obrażeń kwasowych}. Dodatkowo zadaje obrażenia @Damage[2d6[persistent,acid]] istotom, które odniosą krytyczną porażkę przy rzucie obronnym na Wytrwałość.</li>\n<li><strong>Fale uderzeniowe</strong> Ta powódź rwącej wody zadaje obrażenia @Damage[(2d12+10)[bludgeoning]].</li>\n<li><strong>Odrażające śmieci</strong> Ta powódź zebrała zanieczyszczone lub skażone chorobą przedmioty, takie jak ścieki lub gnijące jedzenie. Zadaje obrażenia @Damage[(2d12+8)[bludgeoning]]. Każda istota wystawiona na działanie powodzi musi wykonać rzut obronny @Check[fortitude|dc:29], powodując @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} w przypadku porażki lub @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2} w przypadku krytycznej porażki. Dodatkowo, istoty, które wejdą w kontakt z wodami powodzi są narażone na gorączkę brudu (@Check[fortitude|dc:20]).</li>\n<li><strong>Ostre odłamki</strong> Wody porwały różne przedmioty, niektóre z nich są szczególnie ostre. Powódź zadaje @Damage[1d12[bludgeoning]] obrażeń i @Damage[(1d12+12)[piercing]] obrażeń.</li>\n<li><strong>Lepka maź</strong> Substancja jest wyjątkowo lepka. Zadaje obrażenia @Damage[(2d12+6)[bludgeoning]]. Dodatkowo, każda istota w powodzi musi wykonać rzut obronny @Check[reflex|dc:29] na początku swojej tury w każdej rundzie. W przypadku nieudanego rzutu obronnego, otrzymują karę okolicznościową –10 stóp do wszystkich swoich Szybkości na 1 rundę. W przypadku krytycznej porażki zostają @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomieni} na 1 rundę.</li>\n</ul>",
+            "stealth": "<p>(ekspert)</p>",
+            "descriptionHazard": "<p>Niezależnie od tego, czy jest to woda pędząca ulicami, która po drodze zmiata niebezpieczne śmieci, czy też mniej naturalna substancja uwalniająca się z pojemnika, ta nieustępliwa powódź niszczy wszystko na swojej drodze.</p>",
+            "items": {
+                "Burst Free": {
+                    "name": "Uwolnienie",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota lub efekt przerywa zaporę powodzi.</p>\n<hr />\n<p><strong>Efekt</strong> Zagrożenie rzuca inicjatywę, gdy powódź przybiera na sile.</p>"
+                },
+                "Filth Fever": {
+                    "name": "Gorączka Brudu",
+                    "description": "<p>Stany chorobowe i @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} wynikające z gorączki brudu nie poprawiają się samoistnie, dopóki choroba nie zostanie wyleczona.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:20]</p>\n<p><strong>Etap 1</strong> nosiciel bez złych efektów ([[/gmr 1d4 #hours]]{1k4 godziny})</p>\n<p><strong>Etap 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} (1 dzień)</p>\n<p><strong>Etap 3</strong> mdłości 1 i @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolnienie 1} tak długo, jak pozostaje chory (1 dzień).</p>\n<p><strong>Etap 4</strong> nieprzytomny (1 dzień)</p>\n<p><strong>Etap 5</strong> śmierć</p>"
+                }
+            }
+        },
+        "Pharaoh's Ward": {
+            "name": "Glif Strażniczy Faraona",
+            "disable": "<p>@Check[thievery|dc:27|name:Remove the Lintel] (master), aby mozolnie usunąć kratę bez aktywowania magii, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (4. ranga; przeciwdziałanie ST 25), aby przeciwdziałać runie.</p>",
+            "reset": "<p>Pułapka resetuje się po zamknięciu drzwi.</p>",
+            "stealth": "<p>(ekspert)</p>",
+            "descriptionHazard": "<p>Na progu wejścia została rzucona klątwa.</p>",
+            "items": {
+                "Curse the Intruders": {
+                    "name": "Przekleństwo Intruzów",
+                    "description": "<p><strong>Wyzwalacz</strong> Pieczęć na grobie została złamana od zewnątrz.</p>\n<hr />\n<p><strong>Efekt</strong> Każda żywa istota w promieniu 60 stóp musi wykonać rzut obronny @Check[will|dc:23] lub zostanie poddana klątwie faraona. Przeklęta istota otrzymuje karę -2 do rzutu obronnego na Wytrwałość, a wszelkie otrzymywane przez nią naturalne lub magiczne leczenie zostaje zmniejszone o połowę. Klątwa utrzymuje się do momentu usunięcia jej za pomocą @UUID[Compendium.pf2e.spells-srd.Item.SUKaxVZW2TlM8lu0]{Zmycie Dolegliwości} lub podobnej magii.</p>"
+                }
+            }
+        },
+        "Planar Rift": {
+            "name": "Szczelina Planarna",
+            "disable": "<p>@Check[thievery|dc:33|name:Assemble a Rift Seal|traits:action:disable-a-device] (mistrz), aby złożyć pieczęć szczeliny za pomocą przedmiotów silnie uziemionych do twojej płaszczyzny, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (7. ranga; przeciwdziałanie ST 31), aby przeciwdziałać szczelinie.</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Szczelina próbuje przyciągnąć stworzenia do innego planu (MG wybiera konkretny plan).</p>",
+            "items": {
+                "Into the Great Beyond": {
+                    "name": "W Wielkie Nieznane",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie porusza się w promieniu 10 stóp od szczeliny.</p>\n<hr />\n<p><strong>Efekt</strong> Wyzwalająca istota i wszystkie istoty w promieniu 30 stóp od szczeliny zostają wciągnięte do innej płaszczyzny. Każda istota może wykonać rzut obronny @Check[reflex|dc:33], aby uniknąć tego losu.</p>"
+                }
+            }
+        },
+        "Plummeting Doom": {
+            "name": "Gwałtowna Zagłada",
+            "disable": "<p>@Check[athletics|dc:40|name:Forcefully Push Spirits Back] (wytrenowanie), aby odepchnąć duchy z taką siłą, że obawiają się zrzucenia z klifu, lub @Check[religion|dc:40|name:Seal the Spirits] (ekspert), aby tymczasowo zapieczętować duchy.</p>",
+            "reset": "<p>1 godzina</p>",
+            "stealth": "<p>(mistrz) usłyszeć echo odległego obiektu uderzającego o ziemię</p>",
+            "descriptionHazard": "<p>Cztery mściwe duchy chwytają intruzów i zrzucają ich z krawędzi pobliskiego klifu o wysokości 120 stóp.</p>",
+            "items": {
+                "Call of the Ground": {
+                    "name": "Zew Ziemi",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota zbliża się na odległość mniejszą niż 15 stóp od krawędzi klifu.</p>\n<hr />\n<p><strong>Efekt</strong> Każdy duch próbuje zrzucić z klifu istotę znajdującą się w odległości 60 stóp od krawędzi klifu, wykonując test z modyfikatorem +26 przeciwko ST Wytrwałości celu. Jeśli nawiedzenie się powiedzie, cel zostaje wyrzucony poza krawędź klifu, gdzie spada 120 stóp na ziemię. Dopóki nawiedzenie nie zostanie pokonane, każda istota w promieniu 60 stóp od krawędzi klifu musi wykonać rzut obronny @Check[will|dc:40] za każdym razem, gdy wyda akcję lub reakcję, by powstrzymać upadek, latać, chwycić się krawędzi lub w inny sposób uniknąć upadku; jeśli rzut obronny się nie powiedzie, akcja zostaje przerwana. Nawiedzenie automatycznie próbuje przeciwdziałać zaklęciom spowalniającym upadek lub łagodzącym jego skutki, takim jak <em>Spadające Piórko</em>, z modyfikatorem przeciwdziałania +32.</p>"
+                }
+            }
+        },
+        "Poisoned Dart Gallery": {
+            "name": "Galeria Zatrutych Rzutek",
+            "hpDetails": "aby zniszczyć panel kontrolny i wyłączyć pułapkę",
+            "disable": "<p>@Check[thievery|dc:21|name:Disable Trap (Control Panel)|traits:action:disable-a-device] (ekspert) na panelu sterowania dezaktywuje pułapkę.</p>",
+            "reset": "<p>Pułapka dezaktywuje się i resetuje po 1 minucie.</p>",
+            "routine": "<p>(1 akcja) Pułapka wystrzeliwuje jedną strzałkę w kierunku każdego stworzenia w galerii jako 1 akcję. Ponieważ wystrzeliwuje strzałki nieprzerwanie, pułapka może również używać darmowej akcji Ciągłego Ostrzału (patrz poniżej), aby strzelać strzałkami w każde stworzenie podczas jego tury.</p>",
+            "stealth": "<p>(ekspert) lub @Check[perception|dc:31|traits:action:seek] (mistrz), aby zauważyć panel kontrolny</p>",
+            "descriptionHazard": "<p>Niezliczone otwory do wystrzeliwania zatrutych strzałek wyściełają długi korytarz, na końcu którego znajduje się ukryty panel sterowania.</p>",
+            "items": {
+                "Dart Volley": {
+                    "name": "Salwa Strzałek",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie wchodzi do korytarza lub kończy swoją turę w nim</p>\n<hr />\n<p><strong>Efekt</strong> Pułapka wykonuje Atak strzałką nasączoną trucizną przeciwko wyzwalającemu stworzeniu, a następnie rzuca inicjatywę.</p>"
+                },
+                "Poisoned Dart": {
+                    "name": "Zatruta Strzałka",
+                    "description": "<p>Brak kary za atak wielokrotny</p>"
+                },
+                "Continuous Barrage": {
+                    "name": "Ciągła Salwa",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota znajdująca się w aktywnej galerii kończy akcję</p>\n<hr />\n<p><strong>Efekt</strong> Pułapka wykona Atak zatrutą strzałkę w kierunku aktywującej ją istoty.</p>"
+                },
+                "Flesset Poison": {
+                    "name": "Trucizna Flesset",
+                    "description": "<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:22]</p>\n<p><strong>Maksymalny Czas Trwania</strong> 6 rund</p>\n<p><strong>Etap 1</strong> @Damage[1d6[poison]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} (1 runda)</p>\n<p><strong>Etap 2</strong> @Damage[2d6[poison]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} (1 runda)</p>\n<p><strong>Etap 3</strong> @Damage[3d6[poison]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 3} (1 runda)</p>"
+                }
+            }
+        },
+        "Poisoned Lock": {
+            "name": "Zatruty Zamek",
+            "disable": "<p>@Check[thievery|dc:17|name:Disarm Lock Trap|traits:mechanical,trap] (wytrenowany) na sprężynie mechanizmu</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Sprężynowy, zatruty kolec jest ukryty w pobliżu dziurki od klucza w zamku. Dezaktywacja lub zniszczenie pułapki nie wyłącza ani nie niszczy zamka.</p>",
+            "items": {
+                "Spring": {
+                    "name": "Sprężyna",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie próbuje otworzyć zamek lub odblokować go wytrychem.</p>\n<hr />\n<p><strong>Efekt</strong> Kolec wysuwa się by zaatakować stworzenie wyzwalające pułapkę.</p>"
+                },
+                "Spine": {
+                    "name": "Kolec"
+                },
+                "Cladis Poison": {
+                    "name": "Trucizna Cladis",
+                    "description": "<p><strong>Rzut obronny</strong> @Check[fortitude|dc:19]</p><p><strong>Maksymalny czas trwania</strong> 4 godziny</p>\n<p><strong>Faza 1</strong> @Damage[1d6[poison]] obrażeń oraz @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 1} (1 godzina)</p>\n<p><strong>Faza 2</strong> @Damage[2d6[poison]] obrażeń oraz @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 2} (1 godzina)</p>\n<p><strong>Faza 3</strong> @Damage[3d6[poison]] obrażeń oraz wysączony 2 (1 godzina)</p>"
+                }
+            }
+        },
+        "Poisonous Mold": {
+            "name": "Trująca Pleśń",
+            "disable": "<p>@Check[survival|dc:18] (wytrenowany), aby bezpiecznie usunąć pleśń</p>",
+            "reset": "<p>O ile pleśń nie zostanie całkowicie usunięta (zazwyczaj za pomocą kwasu lub ognia), odrasta w ciągu 2 tygodni.</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Ten groteskowy grzyb uwalnia trujące zarodniki, gdy zbliża się do niego jakaś istota.</p>",
+            "items": {
+                "Feed on Decay": {
+                    "name": "Karmienie Rozkładem",
+                    "description": "<p>Pleśń rozszerza się pod wpływem krwi lub rozkładu. Jeśli w dowolnym momencie istota otrzyma obrażenia od krwawienia, gdy znajduje się w pobliżu pleśni, lub jeśli umierające lub martwe ciało znajduje się w pobliżu pleśni, pleśń rozrasta się do każdego kwadratu sąsiadującego z jej obecną przestrzenią. Może się to zdarzyć tylko raz na dzień.</p>"
+                },
+                "Spore Burst": {
+                    "name": "Wybuch Zarodników",
+                    "description": "<p><strong>Częstotliwość</strong> raz na dzień</p>\n<p><strong>Wyzwalacz</strong> Istota dotyka formy, uderza w nią lub zadaje jej obrażenia</p>\n<hr />\n<p><strong>Efekt</strong> Pleśń eksploduje w wybuchu zarodników i skupisk pleśni, zadając obrażenia @Damage[(2d6+6)[poison]] istotom w promieniu 10 stóp od niej, z rzutem obronnym @Check[fortitude|dc:18|basic].</p>"
+                },
+                "Floating Spores": {
+                    "name": "Unoszące się zarodniki w powietrzu",
+                    "description": "<p>5 stóp. Istota, która wejdzie lub rozpocznie swoją turę w aurze, otrzymuje obrażenia @Damage[2d6[poison]].</p>"
+                }
+            }
+        },
+        "Polymorph Trap": {
+            "name": "Pułapka Polimorficzna",
+            "disable": "<p>@Check[thievery|dc:32|name:Drain Glyph's Power|traits:action:disable-a-device] (mistrz), aby nieszkodliwie wysączyć moc glifu, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (6. ranga; przeciwdziałanie ST 30), aby przeciwdziałać glifowi.</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Druidyczny glif próbuje przekształcić intruza w zwierzę.</p>",
+            "items": {
+                "Cursed Metamorphosis": {
+                    "name": "Przeklęta Metamorfoza",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota porusza się w promieniu 30 stóp od glifu bez wypowiedzenia hasła w języku druidzkim</p>\n<hr />\n<p><strong>Efekt</strong> Stworzenie jest celem @UUID[Compendium.pf2e.spells-srd.Item.dN8QBNuTiaBHCKUe]{Przeklęta Metamorfoza} (rzut obronny @Check[will|dc:32]).</p>"
+                }
+            }
+        },
+        "Quicksand": {
+            "name": "Ruchome Piaski",
+            "disable": "<p>@Check[survival|dc:18|name:Safely Disturb the Surface] (wytrenowany) aby naruszyć powierzchnię</p>",
+            "reset": "<p>Zagrożenie nadal wciąga każdego, kto na nie wejdzie, ale powierzchnia nie staje się ponownie ukryta, dopóki nie ustabilizuje się w ciągu 24 godzin.</p>",
+            "routine": "<p>(1 akcja) W swojej inicjatywie ruchome piaski wciągają każdą znajdującą się w nich istotę. Istota, która była zanurzona do pasa, staje się zanurzona do szyi, a istota, która była zanurzona do szyi, zostaje wciągnięta w głąb i musi wstrzymać oddech, aby uniknąć uduszenia. Istota znajdująca się w ruchomych piaskach może podjąć próbę Pływania @Check[athletics|dc:20|traits:action:swim], aby albo wynurzyć się o jeden stopień, jeśli jest zanurzona po szyję lub głębiej, albo przemieścić się o 5 stóp, jeśli jest zanurzona tylko do pasa. W przypadku krytycznej porażki, istota zostaje wciągnięta o jeden stopień w dół. Stworzenie, które wypłynie z ruchomych piasków, uniknie zagrożenia i jest @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócone} w przestrzeni sąsiadującej z ruchomymi piaskami. Inne istoty mogą mu pomóc, zazwyczaj używając liny lub podobnego sposobu, wykonując test @Check[athletics|dc:20|name:Aid Another Creature in Quicksand], z takimi samymi rezultatami jak w przypadku próby wykonania tego testu przez wciąganą istotę.</p>",
+            "stealth": "<p>(wytrenowanie) (lub -10 i brak minimalnej biegłości, jeśli powierzchnia jest naruszona)</p>",
+            "descriptionHazard": "<p>Obszar o szerokości 15 stóp, złożony z wody i piasku, próbuje wciągnąć stworzenia, które na niego wejdą.</p>",
+            "items": {
+                "Submerge": {
+                    "name": "Zanurzenie",
+                    "description": "<p><strong>Wyzwalacz</strong> Ogromne lub mniejsze stworzenie wchodzi na ruchome piaski</p>\n<hr />\n<p><strong>Efekt</strong> Wyzwalająca istota zapada się w ruchomych piaskach do pasa. Ruchome piaski rzucają inicjatywą, jeśli jeszcze tego nie zrobiły.</p>"
+                }
+            }
+        },
+        "Scythe Blades": {
+            "name": "Ostrza Kosy",
+            "disable": "<p>@Check[thievery|dc:21|name:Disable a Blade] (wytrenowanie), aby wyłączyć każde ostrze.</p>",
+            "reset": "<p>Pułapka resetuje się po 15 minutach</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Dwa ostrza, każde ukryte w szczelinie pod sufitem o długości 15 stóp, są połączone z linką wyzwalającą.</p>",
+            "items": {
+                "Falling Scythes": {
+                    "name": "Spadające Ostrza Kosy",
+                    "description": "<p><strong>Wyzwalacz</strong> Drut wyzwalający został wyciągnięty lub przerwany.</p>\n<hr />\n<p><strong>Efekt</strong> Oba ostrza wychylają się w dół, każde z nich Atakuje wszystkie stworzenia pod rowkami sufitu.</p>"
+                },
+                "Scythe": {
+                    "name": "Kosa",
+                    "description": "<p>Brak kary za atak wielokrotny</p>"
+                }
+            }
+        },
+        "Second Chance": {
+            "name": "Druga Szansa",
+            "disable": "<p>@Check[thievery|dc:46|name:Dismantle Spell|traits:action:disable-a-device] (legendarny), aby rozebrać zaklęcie na części pierwsze, z zamkniętymi oczami, przywołując jednocześnie każde żywe wspomnienie w kolejności, zaczynając od najwcześniejszego wspomnienia</p>",
+            "stealth": "<p>(legendarny)</p>",
+            "descriptionHazard": "<p>Potężna magia związana z przedmiotem lub miejscem próbuje cofnąć wiek stworzenia i jego sojuszników.</p>",
+            "items": {
+                "In the Beginning": {
+                    "name": "Na początku",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie próbuje ukraść przedmiot lub wtargnąć do lokacji. Jeśli do kradzieży lub wtargnięcia ktoś użyje pełnomocnika lub sobowtóra, pułapka bezbłędnie namierzy prawdziwego sprawcę lub sprawców w dowolnej odległości - nawet między płaszczyznami.</p>\n<hr />\n<p><strong>Efekt</strong> Uruchamiająca istota i maksymalnie pięciu współspiskowców natychmiast powraca do stanu niemowlęcia, tracąc wszystkie wspomnienia, zdolności klasowe i inne umiejętności nabyte w trakcie życia (@Check[fortitude|dc:44] neguje). Odwrócenie tego efektu jest prawie niemożliwe i wymaga potężnej magii, takiej jak @UUID[Compendium.pf2e.spells-srd.Item.6dDtGIUerazSHIOu]{Życzenie}.</p>"
+                }
+            }
+        },
+        "Shrieker": {
+            "name": "Wrzaskun",
+            "disable": "<p>@Check[survival|dc:18|name:Disable Air Sac|traits:environmental,fungus] aby ostrożnie podejść i przeciąć worek powietrzny grzyba bez uruchamiania wrzaskuna</p>",
+            "reset": "<p>1 minuta</p>",
+            "descriptionHazard": "<p>Ten fioletowy grzyb ludzkiego wzrostu, wydaje przenikliwy krzyk, gdy jest niepokojony.</p>",
+            "items": {
+                "Shriek": {
+                    "name": "Wrzask",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota lub źródło światła zbliża się na odległość mniejszą niż 10 stóp od wrzaskuna lub wrzaskun otrzymuje obrażenia.</p>\n<hr />\n<p><strong>Efekt</strong> Wrzaskun wydaje ogłuszający pisk, który zadaje @Damage[1d6[sonic]] obrażeń istotom w promieniu @Template[emanation|distance:30]{30 stóp} (@Check[fortitude|dc:16|basic|traits:auditory] rzut obronny; istoty, które otrzymają krytyczną porażkę w rzucie obronnym zostają @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchłe} na 1 minutę).</p>"
+                }
+            }
+        },
+        "Slamming Door": {
+            "name": "Trzaskające Drzwi",
+            "disable": "<p>@Check[thievery|dc:15|name:Disable Floor Panel] (wytrenowanie) na panelach podłogowych przed upadkiem płyty</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Wrażliwe na nacisk panele w podłodze łączą się z kamienną płytą ukrytą w suficie korytarza.</p>",
+            "items": {
+                "Slam Shut": {
+                    "name": "Zatrzaśnięcie",
+                    "description": "<p><strong>Wyzwalacz</strong> Nacisk jest wywierany na dowolną płytkę podłogową.</p>\n<hr />\n<p><strong>Efekt</strong> Drzwi opadają, zamykając korytarz. Kamienna płyta zadaje @Damage[3d8[bludgeoning]] obrażeń każdej osobie znajdującej się pod lub obok płyty, gdy ta spada i wypycha ją z przestrzeni w losowym kierunku. Istota, której powiedzie się rzut obronny @Check[reflex|dc:17|traits:damaging-effect], nie otrzymuje obrażeń i stacza się w losowym kierunku. W przypadku sukcesu krytycznego, może wybrać kierunek.</p>\n<p>Podniesienie przewróconej płyty wymaga udanego testu @Check[athletics|dc:25|name:Lift a Slab Athletics|showDC:all].</p>\n<p>Uderzenie w panele podłogowe uruchamia pułapkę. Płyta używa tego samego rzutu na KP i rzutu obronnego co pułapka, ale ma Twardość 12, PW 48 (PU 24).</p>"
+                }
+            }
+        },
+        "Snowfall": {
+            "name": "Oblodzenie",
+            "disable": "<p>@Check[survival|dc:19|name:Safely Dislodge the Snow] (wytrenowanie), aby bezpiecznie usunąć śnieg lub zadać dowolną ilość obrażeń od ognia, aby zniszczyć zagrożenie bez uruchamiania go</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Luźny śnieg i lód nagromadziły się na wysokiej powierzchni, takiej jak gałąź drzewa lub dach. Jego przyczepność do powierzchni jest słaba i może spaść, jeśli powierzchnia się poruszy.</p>",
+            "items": {
+                "Snowdrop": {
+                    "name": "Śnieżyczka",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota porusza się pod miejscem, w którym spoczywa śnieg.</p>\n<hr />\n<p><strong>Efekt</strong> Lód i śnieg spadają na wyzwalającą istotę, zadając @Damage[(2d6+3)[bludgeoning]] obrażenia (@Check[reflex|dc:18|basic] rzut obronny) i przemaczając jej ubranie. Dopóki nie przebiorą się w nowe ubranie lub nie spędzą co najmniej godziny w obszarze o normalnej lub wyższej temperaturze, traktują zimne otoczenie jako o jeden stopień zimniejsze (na przykład łagodne zimno jako silne zimno).</p>"
+                }
+            }
+        },
+        "Spear Launcher": {
+            "name": "Wyrzutnia Włóczni",
+            "disable": "<p>@Check[thievery|dc:18|name:Disable Thievery] (wytrenowanie) na płytce podłogowej lub gniazdku ściennym</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Gniazdo ścienne ładowane przy użyciu włóczni łączy się z płytką podłogową w jednym kwadracie o boku 5 stóp.</p>",
+            "items": {
+                "0KrOaCLFSEcIdcej": {
+                    "name": "Włócznia",
+                    "description": "<p><strong>Wyzwalacz</strong> Nacisk jest wywierany na płytkę podłogową.</p>\n<hr />\n<p><strong>Efekt</strong> Pułapka wystrzeliwuje włócznię, wykonując Atak przeciwko stworzeniu lub obiektowi na kafelku podłogi.</p>"
+                },
+                "B486xwl3ZYYCqNyw": {
+                    "name": "Włócznia"
+                }
+            }
+        },
+        "Spectral Reflection": {
+            "name": "Odbicie Spektralne",
+            "disable": "<p>@Check[religion|dc:23|name:Exorcise Spirit] (wytrenowanie), aby wyegzorcyzmować ducha, lub @Check[thievery|dc:23|name:Cover the Mirror|traits:action:disable-a-device] (wytrenowanie), aby szybko zakryć lustro.</p>",
+            "reset": "<p>Nawiedzenie powraca do postaci po 1 minucie, manifestując się w dowolnym lustrze w obszarze jego działania (patrz Specjalne poniżej).</p>",
+            "stealth": "<p>(ekspert)</p>",
+            "descriptionHazard": "<p>Odbicie w lustrze subtelnie wykrzywia się i zniekształca, a jego wyraz twarzy nabiera niepokojącego szyderczego charakteru.</p>",
+            "items": {
+                "Spectral Impale": {
+                    "name": "Widmowe Nabicie",
+                    "description": "<p><strong>Wyzwalacz</strong> Żywa istota zbliża się na odległość mniejszą niż 15 stóp od lustra, a lustro zostaje oświetlone słabym lub jaśniejszym światłem.</p>\n<hr />\n<p><strong>Efekt</strong> Cieniste kolce wbijają się w ciało odbitej istoty, gdy ta wykonuje Atak Cienistymi Kolcami.</p>"
+                },
+                "Shadow Barbs": {
+                    "name": "Cieniste kolce"
+                },
+                "Sap Vitality": {
+                    "name": "Sok Witalności",
+                    "description": "<p>Istota trafiona przez kolce cienia odbicia musi wykonać rzut obronny @Check[fortitude|dc:22], gdy nawiedzenie próbuje wciągnąć część jej esencji życiowej do lustra. Cel zostaje @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 1} w przypadku nieudanego rzutu obronnego lub @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 2} w przypadku krytycznej porażki.</p>"
+                },
+                "Special": {
+                    "name": "Specjalne",
+                    "description": "<p>Widmowe odbicia często wypełniają całe budynki, manifestując się w każdym wystarczająco dużym lustrze. Podane przykładowe Punkty Wytrzymałości i Twardość reprezentują typowe lustro wzmocnione przez nawiedzenie; według uznania, nawiedzenie może pojawić się na powierzchniach odbijających, które są trudniejsze do zniszczenia. Pokonanie manifestacji poprzez obrażenia niszczy powierzchnię, uniemożliwiając nawiedzającemu ponowne jej użycie. Jeśli nawiedzenie pojawia się na obszarze z wieloma lustrami, rozważ przyznanie postaciom podwójnych lub nawet potrójnych PD za typowe zwykłe zagrożenie.</p>"
+                }
+            }
+        },
+        "Spinning Blade Pillar": {
+            "name": "Filar z Wirującym Ostrzem",
+            "hpDetails": "Twardość panelu: 5, PW panelu: 20 (PU 10)",
+            "disable": "<p>@Check[thievery|dc:21|name:Disable Pillar|traits:action:disable-a-device] (wytrenowanie) dwa razy na filarze lub @Check[thievery|dc:19|name:Disable Trap (Control Panel)|traits:action:disable-a-device] (ekspert) raz na panelu kontrolnym dezaktywuje całą pułapkę. Złamanie panelu sterowania uniemożliwia komukolwiek wyłączenie pułapki za pomocą panelu sterowania i zapobiega automatycznej dezaktywacji pułapki.</p>",
+            "reset": "<p>Pułapka dezaktywuje się i resetuje po 1 minucie.</p>",
+            "routine": "<p>(3 akcje) Pułapka wykorzystuje swoją pierwszą akcję do wykonania Ataku wirującym ostrzem przeciwko każdej sąsiadującej istocie, drugą akcję do poruszenia się prosto w losowym kierunku (rzuć [[/gmr 1d4 #Direction]], aby określić kierunek), a trzecią do wykonania Ataku wirującym ostrzem przeciwko każdej sąsiadującej istocie. Pułapka ta nie otrzymuje kary za wielokrotny atak.</p>",
+            "stealth": "<p>(wytrenowany) lub @Check[perception|dc:26|traits:action:seek] (ekspert), aby zauważyć panel kontrolny</p>",
+            "descriptionHazard": "<p>Metalowy słup z trzema ostrymi jak brzytwa wirującymi ostrzami jest ukryty w podłodze, połączony z płytkami wyzwalającymi w maksymalnie ośmiu płytkach podłogowych i ukrytym panelem sterowania w odległości 30 stóp.</p>",
+            "items": {
+                "Rising Pillar": {
+                    "name": "Wznoszący się Filar",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie nadepnęło na jedną z płytek podłogowych pułapki</p>\n<hr />\n<p><strong>Efekt</strong> Pułapka wyskakuje w miejscu przecięcia siatki i wykonuje Atak wirującym ostrzem przeciwko jednej sąsiadującej istocie (jeśli istnieje), a następnie rzuca inicjatywą.</p>"
+                },
+                "Speed": {
+                    "name": "Szybkość",
+                    "description": "<p>10 stóp</p>"
+                },
+                "Spinning Blade": {
+                    "name": "Wirujące Ostrze"
+                }
+            }
+        },
+        "Sportlebore": {
+            "name": "Ciemiernik",
+            "disable": "<p>Istota, która zauważy ciemiernika, może automatycznie usunąć go z jedzenia, w którym jest ukryty, w ramach akcji Interakcji.</p>",
+            "stealth": "<p>(ekspert)</p>",
+            "descriptionHazard": "<p>Ciemiernik ukrywa się wśród prowiantu na talerzu z jedzeniem lub w paczce racji żywnościowych na szlaku.</p>",
+            "items": {
+                "Mimic Food": {
+                    "name": "Imitacja Jedzenia",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie zjada pokarm, w którym ukryty jest ciemiernik</p>\n<hr />\n<p><strong>Efekt</strong> Ciemiernik szybko rozmnaża się w żołądku żywiciela, narażając go na zarażenie ciemiernikiem</p>"
+                },
+                "Sportlebore Infestation": {
+                    "name": "Zarażenie Ciemiernikiem",
+                    "description": "<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:22|basic]</p>\n<p><strong>Etap 1</strong> nosiciel bez negatywnych skutków (1 dzień)</p>\n<p><strong>Etap 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 godzina)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2} (1 godzina)</p>\n<p><strong>Etap 4</strong> @Damage[4d6[bludgeoning]] obrażenia (@Check[fortitude|dc:25|basic] rzut obronny), gdy nosiciel boleśnie wymiotuje rojem ciemierników i powraca do etapu 1.</p>"
+                }
+            }
+        },
+        "Steam Vents": {
+            "name": "Otwory Parowe",
+            "disable": "<p>@Check[thievery|dc:22|name:Disconnect the trip wire|traits:mechanical,trap,hazard]{Złodziejstwo (wytrenowanie)}, aby odłączyć przewód lub @Check[crafting|dc:24|name:Reduce the pressure|traits:mechanical,trap,hazard]{Rzemiosło (ekspert)}, aby ostrożnie zmniejszyć ciśnienie i zapobiec wybuchowi.</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Duże rury pod ciśnieniem połączone z przewodem wyzwalającym są ustawione tak, aby wypuszczać podmuch pary na intruzów.</p>",
+            "items": {
+                "Steam Blast": {
+                    "name": "Wybuch Pary",
+                    "description": "<p><strong>Wyzwalacz</strong> Przewód wyzwalający zostaje pociągnięty lub odcięty, zazwyczaj dlatego, że jakaś istota przeszła przez plac z przewodem wyzwalającym</p>\n<hr />\n<p><strong>Efekt</strong> Z rur wydobywa się para, zadając @Damage[3d6[bludgeoning],3d6[fire]]{3k6 obrażeń obuchowych i 3k6 obrażeń od ognia} (@Check[reflex|dc:24|basic|name:Avoid the erupting steam|traits:mechanical,trap,hazard]) wszystkim istotom w promieniu 15 stóp. Stworzenia, które odniosą krytyczną porażkę rzutu obronnego, zostają @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócone}.</p>"
+                }
+            }
+        },
+        "Summoning Rune": {
+            "name": "Runa Przywołująca",
+            "disable": "<p>@Check[acrobatics|dc:15|name:Approach Rune], aby podejść bez uruchamiania pułapki, a następnie @Check[thievery|dc:17|name:Erase Rune|traits:action:disable-a-device] (wytrenowanie), aby usunąć runę, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (1. ranga; przeciwdziałanie ST 15), aby przeciwdziałać runie.</p>",
+            "reset": "<p>Pułapka resetuje się każdego dnia o świcie.</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Chmura niewidzialnych magicznych czujników w promieniu 10 stóp otacza niewidzialną ścianę lub runę podłogową wielkości przywoływanej istoty.</p>",
+            "items": {
+                "Summon Monster": {
+                    "name": "Przywołanie Potwora",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota wchodzi w chmurę magicznych czujników</p>\n<hr />\n<p><strong>Efekt</strong> Ta pułapka przywołuje konkretną istotę 1. poziomu, określoną podczas tworzenia pułapki. Stworzenie rzuca inicjatywę i pozostaje przez [[/br 2d6 #rounds]]{2k6 rund}, po czym zaklęcie kończy się, a stworzenie znika. Istota znika również, jeśli ktoś wyłączy pułapkę przed upływem czasu jej działania. Przywołane stworzenie może użyć 3 akcji w każdej rundzie i może używać reakcji, w przeciwieństwie do większości przywołanych stworzeń.</p>"
+                }
+            }
+        },
+        "Telekinetic Swarm Trap": {
+            "name": "Telekinetyczna Pułapka Roju",
+            "hpDetails": "na chmurę telekinetyczną",
+            "disable": "<p>@Check[thievery|dc:27|name:Take Apart Cloud|traits:action:disable-a-device] (ekspert), aby rozłożyć telekinetyczną chmurę, @Check[thievery|dc:32|name:Disable Telekinetic Decoration|traits:action:disable-a-device] (mistrz), aby wyłączyć każdą telekinetyczną dekorację, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (6. ranga; przeciwdziałanie ST 30), aby przeciwdziałać każdej dekoracji telekinetycznej.</p>",
+            "reset": "<p>Pułapka dezaktywuje się i resetuje po 10 minutach od momentu, gdy nie ma w niej docelowych istot (ponieważ istoty albo oddaliły się zbyt daleko, albo zginęły).</p>",
+            "routine": "<p>(9 akcji) Każda dekoracja wykorzystuje 3 akcje pułapki w każdej turze, a pułapka traci 3 akcje w każdej turze za każdą wyłączoną dekorację. Dekoracja wykorzystuje swoją pierwszą akcję, aby przenieść chmurę przedmiotów na odległość do 200 stóp, drugą akcję, aby wykonać Atak, a trzecią akcję, aby dodać więcej przedmiotów do chmury, zwiększając obrażenia o 1k12 (maksymalnie do 4k12+10). Jeśli chmura dekoracji ma już maksymalne obrażenia, nie robi nic podczas swojej trzeciej akcji.</p>\n<p>Jeśli chmura dekoracji została zniszczona, zamiast tego dekoracja wydaje swoją pierwszą akcję, aby stworzyć nową chmurę obiektów wewnątrz pomieszczenia (używając początkowej wartości obrażeń), a następnie swoją drugą i trzecią akcję, aby chmura poruszyła się i zaatakowała.</p>",
+            "stealth": "<p>(ekspert)</p>",
+            "descriptionHazard": "<p>Trzy niewinne dekoracje nasycone magią telekinetyczną przyciągają przedmioty i fragmenty samego pomieszczenia w wirujące chmury gruzu, które atakują wszystkie stworzenia w pomieszczeniu.</p>",
+            "items": {
+                "Agitate": {
+                    "name": "Pobudzenie",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie pozostaje w pomieszczeniu przez co najmniej 6 sekund.</p>\n<hr />\n<p><strong>Efekt</strong> Każda dekoracja telekinetyczna tworzy chmurę obiektów w pomieszczeniu (w sumie trzy chmury), a pułapka rzuca inicjatywą. Istoty znajdujące się w pomieszczeniu w momencie uruchomienia pułapki stają się jej celem, niezależnie od tego, czy opuszczą pomieszczenie, czy też wejdą do niego inne istoty. Każda dekoracja jest celem innej istoty, jeśli to możliwe. Stworzenie, które oddali się od pułapki o co najmniej 1 milę, przestaje być celem, w którym to momencie dekoracja wyznacza nowy cel.</p>"
+                },
+                "Objects": {
+                    "name": "Przedmioty"
+                }
+            }
+        },
+        "Titanic Flytrap": {
+            "name": "Muchołówka Tytanowa",
+            "disable": "<p>@Check[survival|dc:22|name:Mislead the Flytrap's Senses] (wytrenowanie), aby zmylić zmysł muchołówki dotyczący wagi i nacisku.</p>",
+            "reset": "<p>1 godzina (lub dłużej, po dużym posiłku)</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Na powierzchni muchołówka tytaniczna wydaje się być plamą bardziej pospolitej rośliny muchołówki, ale pod mętnymi wodami kryje znacznie większy zestaw szczęk, osiągający 10 stóp średnicy, wzmocniony zdrewniałymi gałęziami i wyłożony paralitycznymi włoskami.</p>",
+            "items": {
+                "Snap Shut": {
+                    "name": "Zatrzaśnięcie",
+                    "description": "<p><strong>Wyzwalacz</strong> Mała lub średnia istota przemieszcza się na pole, które znajduje się w zasięgu ukrytych szczęk muchołówki.</p>\n<hr />\n<p><strong>Efekt</strong> Szczęki muchołówki zatrzaskują się, wykonując Atak szczękami na wyzwalającą istotę.</p>"
+                },
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Devour": {
+                    "name": "Pożarcie",
+                    "description": "<p>Cel zostaje uwięziony przez szczęki muchołówki, zyskując stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} do momentu [[/act escape dc=21]]{Uwolnienia}. Dodatkowo jest on wystawiony na działanie toksyny muchołówki tytanicznej z setek maleńkich włosków, które pokrywają jego liście. Jeśli Atak szczęk muchołówki zakończył się sukcesem krytycznym, cel otrzymuje karę -2 do rzutów obronnych przeciwko tej truciźnie. Na koniec każdej tury, w której cel pozostaje pochwycony, otrzymuje on obrażenia @Damage[3d6[acid]].</p>"
+                },
+                "Titanic Flytrap Toxin": {
+                    "name": "Toksyna Muchołówki Tytanowej",
+                    "description": "<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:21]</p>\n<p><strong>Maksymalny Czas Trwania</strong> 4 rund</p>\n<p><strong>Etap 1</strong> @Damage[2d6[poison]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 1} (1 runda)</p>\n<p><strong>Etap 2</strong> @Damage[3d6[poison]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 2} (1 runda)</p>\n<p><strong>Etap 3</strong> @Damage[4d6[poison]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} (1 runda)</p>"
+                }
+            }
+        },
+        "Treacherous Scree": {
+            "name": "Zdradzieckie Osypisko",
+            "disable": "<p>@Check[survival|dc:20|name:Navigate Safe Path] (wytrenowanie), aby nawigować bezpieczną ścieżką.</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Podłoże na tym pochyłym terenie na pierwszy rzut oka wydaje się stabilne, ale drobne skały, które je pokrywają, są luźno upakowane i podatne na poślizgnięcia.</p>",
+            "items": {
+                "Rockslide": {
+                    "name": "Osuwisko",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota stąpa po niestabilnym gruncie.</p>\n<hr />\n<p><strong>Efekt</strong> Skały przewracają się i osuwają pod jego stopami. Uruchamiająca się istota musi wykonać rzut obronny @Check[reflex|dc:21|traits:damaging-effect], uderzając o skały, które zadają @Damage[(2d10+13)[bludgeoning]] obrażeń.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Stworzenie nie otrzymuje żadnych obrażeń.</p>\n<p><strong>Sukces</strong> Istota otrzymuje połowę obrażeń i pada na ziemię w swojej przestrzeni.</p>\n<p><strong>Porażka</strong> Istota otrzymuje pełne obrażenia, pada na ziemię w swoim miejscu i spada na dno zbocza.</p>\n<p><strong>Krytyczna Porażka</strong> Jak porażka, ale podwójne obrażenia.</p>"
+                }
+            }
+        },
+        "Vorpal Executioner": {
+            "name": "Migbłystny Egzekutor",
+            "hpDetails": "na złącze",
+            "disable": "<p>@Check[thievery|dc:41|name:Jam Saw Blade|traits:action:disable-a-device] (ekspert) na czterech różnych skrzyżowaniach, aby zablokować wszystkie możliwe ścieżki piły, uniemożliwiając jej przemieszczanie się przez pomieszczenie</p>",
+            "reset": "<p>Pułapka resetuje się w trakcie rundy i może zostać uruchomiona ponownie 1 rundę później.</p>",
+            "stealth": "<p>(ekspert)</p>",
+            "descriptionHazard": "<p>Niezwykle ostre ostrze piły opada i przemieszcza się wzdłuż rowków w skomplikowanej ścieżce przez całe pomieszczenie, próbując zdekapitować każdego w środku.</p>",
+            "items": {
+                "Total Decapitation": {
+                    "name": "Całkowita Dekapitacja",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota próbuje opuścić pomieszczenie.</p>\n<hr />\n<p><strong>Efekt</strong> Ostrze piły porusza się wzdłuż swojej ścieżki, wykonując jeden Atak przeciwko każdej istocie w pomieszczeniu, skręcając się i zmieniając wysokość, aby uzyskać maksymalną szansę na ścięcie celu.</p>"
+                },
+                "Saw Blade": {
+                    "name": "Brzeszczot",
+                    "description": "<p>Brak kary za atak wielokrotny</p>"
+                },
+                "Decapitation": {
+                    "name": "Dekapitacja",
+                    "description": "<p>Przy trafieniu krytycznym cel musi wykonać rzut obronny @Check[fortitude|dc:39|traits:damaging-effect] lub zostanie zdekapitowany, umierając natychmiast, chyba że jest w stanie przeżyć bez głowy.</p>"
+                }
+            }
+        },
+        "Web Lurker Deadfall": {
+            "name": "Zeskok  Pajęczego Skradacza",
+            "disable": "<p>Przetrwanie (wytrenowanie) lub Złodziejstwo (ekspert) ST 20, aby uporządkować pajęczynę.</p>",
+            "stealth": "<p>@Check[stealth|dc:23]</p>",
+            "descriptionHazard": "<p>Pajęczyna wyzwala wiązkę głazów, które spadają na wszystkie cele w obrębie kwadratu o boku 10 stóp.</p>",
+            "items": {
+                "Deadfall": {
+                    "name": "Martwy upadek",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota wkracza na plac z pajęczyną.</p>\n<hr />\n<p><strong>Efekt</strong> Wszystkie istoty w kwadracie 10 stóp od pułapki otrzymują @Damage[2d6[bludgeoning]] obrażeń (@Check[reflex|dc:20|basic] rzut obronny).</p>"
+                }
+            }
+        },
+        "Web Lurker Noose": {
+            "name": "Pętla Pajęczego Skradacza",
+            "disable": "<p>@Check[survival|dc:18|name:Rearrange the Webbing|traits:mechanical,trap] (wytrenowany) lub @Check[thievery|dc:18|name:Rearrange the Webbing|traits:mechanical,trap] (ekspert) aby zmienić układ sieci.</p>",
+            "descriptionHazard": "<p>Dyskretna pajęczyna na wysokości gardła chwyta stworzenie, które na nią wejdzie.</p>",
+            "items": {
+                "Web Noose": {
+                    "name": "Pajęcza Pętla",
+                    "description": "<p><strong>Wyzwalacz</strong> Istota wkracza na pole z pajęczą linką.</p>\n<hr />\n<p><strong>Efekt</strong> Pajęcza pętla wykonuje Atak Pętlą przeciwko aktywującej go istocie.</p>"
+                },
+                "Noose": {
+                    "name": "Pętla",
+                    "description": "<p>Przy udanym Ataku, cel zostaje @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} i odciągnięty od ziemi ([[/act escape dc=22]]).</p>\n<p>Cel otrzymuje @Damage[1d6[bludgeoning]] obrażeń na koniec każdej swojej tury, dopóki jest złapany w sieć.</p>"
+                }
+            }
+        },
+        "Wheel Of Misery": {
+            "name": "Koło Nieszczęść",
+            "disable": "<p>@Check[thievery|dc:26|name:Stop Wheel from Spinning|traits:action:disable-a-device] (ekspert) na kole, aby je zatrzymać, @Check[thievery|dc:22|name:Erase Rune|traits:action:disable-a-device] (mistrz), aby wymazać każdą runę, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (4. ranga; przeciwdziałanie ST 22), aby przeciwdziałać każdej runie.</p>",
+            "reset": "<p>Pułapka dezaktywuje się i resetuje, jeśli minie 1 minuta bez żadnej istoty poruszającej się w zasięgu jej czujnika.</p>",
+            "routine": "<p>(2 akcje) W swojej inicjatywie pułapka wykorzystuje swoją pierwszą akcję do zakręcenia kołem, a następnie zatrzymuje się. Rzuć 1k6, aby określić, który segment znajduje się najwyżej, gdy koło przestaje się obracać. Koło wykorzystuje swoją drugą akcję do replikacji zaklęcia wymienionego dla tego segmentu (3. ranga, ST 24, modyfikator ataku +14). Cel tego zaklęcia jest wyśrodkowany lub w inny sposób obejmuje najbliższą istotę w okolicy. W razie potrzeby zwiększa to zasięg zaklęcia do 100 stóp. Każde zaklęcie rzucone przez tę pułapkę jest zaklęciem tajemnym.</p>\n<p><strong>1</strong> @UUID[Compendium.pf2e.spells-srd.Item.o4lRVTwSxnOOn5vl]</p>\n<p><strong>2</strong> @UUID[Compendium.pf2e.spells-srd.Item.DCQHaLrYXMI37dvW]</p>\n<p><strong>3</strong> @UUID[Compendium.pf2e.spells-srd.Item.9AAkVUCwF6WVNNY2] (linia 100 stóp)</p>\n<p><strong>4</strong> @UUID[Compendium.pf2e.spells-srd.Item.VosLNn2M8S7JH67D]</p>\n<p><strong>5</strong> @UUID[Compendium.pf2e.spells-srd.Item.thAHF1zxNplLCJPO]</p>\n<p><strong>6</strong> @UUID[Compendium.pf2e.spells-srd.Item.J7Y7tl0bbdz7TcCc]</p>",
+            "stealth": "<p>(ekspert) w celu wykrycia magicznego czujnika; zauważenie, że koło ma ST równe 0</p>",
+            "descriptionHazard": "<p>Ozdobne koło osadzone w ścianie - podzielone na sześć segmentów z kolorowymi runami na każdym z nich - jest kontrolowane przez magiczny czujnik, który wykrywa każdą istotę w promieniu 100 stóp przed nim.</p>",
+            "items": {
+                "Wheel Spin": {
+                    "name": "Obracające się koło",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie wchodzi w obszar wykrywania czujnika.</p>\n<hr />\n<p><strong>Efekt</strong> Koło zaczyna się obracać i rzuca na inicjatywę.</p>"
+                }
+            }
+        },
+        "Yellow Mold": {
+            "name": "Żółta Pleśń",
+            "disable": "<p>@Check[survival|dc:26|name:Remove the Mold] (ekspert) aby usunąć pleśń bez wyzwalania zarodników</p>",
+            "stealth": "<p>(wytrenowany)</p>",
+            "descriptionHazard": "<p>Trujące zarodniki pleśni atakują pobliskie stworzenia.</p>",
+            "items": {
+                "Spore Explosion": {
+                    "name": "Eksplozja Zarodników",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie wkracza w przestrzeń pleśni lub uszkadza pleśń. Pleśń nie może użyć tej reakcji, jeśli znajduje się w bezpośrednim świetle słonecznym lub jeśli obrażenia były spowodowane ogniem.</p>\n<hr />\n<p><strong>Efekt</strong> Aktywująca istota i wszystkie istoty w obrębie @Template[emanation|distance:10]{10 stóp} są narażone na zarodniki żółtej pleśni.</p>"
+                },
+                "Yellow Mold Spores": {
+                    "name": "Zarodniki Żółtej Pleśni",
+                    "description": "<p>Stan wysączenia spowodowany przez zarodniki utrzymuje się po zakończeniu działania trucizny.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:26]</p>\n<hr />\n<p><strong>Maksymalny Czas Trwania</strong> 6 rund</p>\n<p><strong>Etap 1</strong> @Damage[1d8[poison]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 1} (1 runda)</p>\n<p><strong>Etap 2</strong> @Damage[2d8[poison]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 2} (1 runda)</p>\n<p><strong>Etap 3</strong> @Damage[3d8[poison]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 3} (1 runda)</p>"
+                }
+            }
+        }
+    }
+}

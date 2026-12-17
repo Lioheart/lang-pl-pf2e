@@ -1,0 +1,578 @@
+{
+    "label": "Bestiariusz – Troubles in Otari",
+    "mapping": {
+        "name": "name",
+        "publicNotes": "system.details.publicNotes",
+        "hpDetails": "system.attributes.hp.details",
+        "languagesDetails": "system.details.languages.details",
+        "disable": "system.details.disable",
+        "reset": "system.details.reset",
+        "routine": "system.details.routine",
+        "stealth": "system.attributes.stealth.details",
+        "descriptionHazard": "system.details.description",
+        "skills": {
+            "path": "system.skills",
+            "converter": "pf2eText"
+        },
+        "items": {
+            "path": "items",
+            "converter": "document",
+            "documentType": "Item",
+            "cardinality": "many",
+            "mapping": {
+                "name": "name",
+                "description": "system.description.value",
+                "duration": "system.duration.value",
+                "target": "system.target.value",
+                "rules": {
+                    "path": "system.rules",
+                    "converter": "pf2eText"
+                }
+            }
+        }
+    },
+    "entries": {
+        "Brimstone Rat": {
+            "name": "Szczur Siarkowy",
+            "skills": {
+                "athletics": {
+                    "special": {
+                        "0": {
+                            "label": "do wspinania lub pływania"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Jaws": {
+                    "name": "Szczęki"
+                }
+            }
+        },
+        "Bugbear Marauder": {
+            "name": "Strachun Grabieżca",
+            "items": {
+                "cKYaNE7yKhd6hlHL": {
+                    "name": "Długi Miecz",
+                    "description": "<p>Miecze długie mogą być jedno- lub obosieczne. Ich ostrza są ciężkie i mają od 3 do 4 stóp długości.</p>"
+                },
+                "wBuoAb6EXYtmwPmo": {
+                    "name": "Długi Miecz"
+                },
+                "Fist": {
+                    "name": "Pięść"
+                },
+                "UMd6rwUlzKFS3lvJ": {
+                    "name": "Oszczep"
+                },
+                "Bushwhack": {
+                    "name": "Atak Znienacka",
+                    "description": "<p>Strachun Grabieżca przemieszcza się na odległość do 10 stóp i próbuje  @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Złapać} stworzenie, które go nie widzi i nie wie, gdzie się znajduje. Jeśli strachunowi się powiedzie, zada tej istocie obrażenia pięścią.</p>"
+                },
+                "Mauler": {
+                    "name": "Miażdżący Cios",
+                    "description": "<p>Strachun Grabieżca zyskuje premię okoliczności +3 do rzutów na obrażenia przeciwko istotom, które są przez niego  @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Schwytane}.</p>"
+                }
+            }
+        },
+        "Collapsing Porch": {
+            "name": "Zapadający się Ganek",
+            "disable": "<p>@Check[crafting|dc:15] (wytrenowany) do wymiany lub przykrycia słabych fragmentów podłogi, lub @Check[survival|dc:15] (wytrenowany) aby z bezpiecznej odległości skruszyć zgniłe deski podłogowe</p>",
+            "reset": "<p>Po zawaleniu się tej części ganku stworzenia mogą nadal wpadać przez otwór, dopóki ganek nie zostanie naprawiony.</p>",
+            "stealth": "<p>(lub 0 po uruchomieniu zagrożenia)</p>",
+            "descriptionHazard": "<p>Fragment spróchniałych desek podłogowych zrzuca istotę z wysokości 6 stóp na nierówne skały i przebijające odłamki drewna.</p>",
+            "items": {
+                "Collapse": {
+                    "name": "Rozpadanie się",
+                    "description": "<p>Jeśli jakaś istota wejdzie na obszar zaznaczony na mapie, spadnie przez podniszczone deski podłogowe na nierówne skały i ostre odłamki drewna, otrzymując @Damage[1d4[piercing],1d6[bludgeoning]]{1k4 obrażenia kłute i 1k6 obrażenia obuchowe}. Stworzenie może użyć reakcji @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Złapania Krawędzi} aby uniknąć upadku i obrażeń.</p>"
+                }
+            }
+        },
+        "Hargrit Leadbuster": {
+            "name": "Hargrit Leadbuster",
+            "skills": {
+                "diplomacy": {
+                    "special": {
+                        "0": {
+                            "label": "przeciwko diabłom"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Divine Prepared Spells": {
+                    "name": "Boskie Przygotowywane Zaklęcia"
+                },
+                "See Invisibility": {
+                    "name": "Widzenie Niewidzialności",
+                    "description": "<p>You can see @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny} creatures and objects. They appear to you as translucent shapes, and they are @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} to you.</p>\n<hr />\n<p><strong>Heightened (5th)</strong> The spell has a duration of 8 hours.</p>"
+                },
+                "Burning Hands": {
+                    "name": "Burning Hands",
+                    "description": "<p>Gouts of flame rush from your hands. You deal 2d6 fire damage to creatures in the area.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                },
+                "Command": {
+                    "name": "Rozkaz",
+                    "description": "<p>You shout a command that's hard to ignore. You can command the target to approach you, run away (as if it had the @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Ucieczka} condition), release what it's holding, drop @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, or stand in place. It can't Delay or take any reactions until it has obeyed your command. The effects depend on the target's Will save.</p>\n<hr /><p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> For the first action on its next turn, the creature must use a single action to do as you command.</p>\n<p><strong>Critical Failure</strong> The target must use all its actions on its next turn to obey your command.</p>\n<hr /><p><strong>Heightened (5th)</strong> You can target up to 10 creatures.</p>"
+                },
+                "Daze": {
+                    "name": "Oszołomienie",
+                    "description": "<p>You cloud the target's mind and daze it with a mental jolt. The jolt deals mental damage equal to your spellcasting ability modifier; the target must attempt a basic Will save. If the target critically fails the save, it is also @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The damage increases by 1d6.</p>",
+                    "duration": "1 runda"
+                },
+                "Heal": {
+                    "name": "Leczenie",
+                    "description": "<p>You channel vitality energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is undead, you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, somatic, verbal)</strong> You disperse vitality energy in a 30-foot emanation. This targets all living and undead creatures in the burst.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                },
+                "Light": {
+                    "name": "Światło",
+                    "description": "<p>The object glows, casting bright light in a 20-foot radius (and dim light for the next 20 feet) like a torch. If you cast this spell again on a second object, the light spell on the first object ends.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{Spell Effect: Light}</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The object sheds bright light in a 60-foot radius (and dim light for the next 60 feet).</p>",
+                    "duration": "aż do następnego razu, gdy będziesz czynić codzienne przygotowania",
+                    "target": "1 przedmiot o Masie 1 lub mniejszej, bez nadzoru albo w posiadaniu twoim lub chętnego sojusznika"
+                },
+                "Message": {
+                    "name": "Wiadomość",
+                    "description": "<p>You mouth words quietly, but instead of coming out of your mouth, they're transferred directly to the ears of the target. While others can't hear your words any better than if you normally mouthed them, the target can hear your words as if they were standing next to you.</p>\n<p>The target can give a brief response as a reaction, or as a free action on their next turn if they wish, but they must be able to see you and be within range to do so. If they respond, their response is delivered directly to your ear, just like the original message.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The spell's range increases to 500 feet.</p>"
+                },
+                "Sigil": {
+                    "name": "Znak",
+                    "description": "<p>You harmlessly place your unique magical sigil, which is about 1 square inch in size, on the targeted creature or object. The mark can be visible or invisible, and you can change it from one state to another by using an Interact action to touch the target. The mark can be scrubbed or scraped off with 5 minutes of work. If it's on a creature, it fades naturally over the course of a week. The time before the mark fades increases depending on your heightened level.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The sigil instead fades after 1 month.</p>\n<p><strong>Heightened (5th)</strong> The sigil instead fades after 1 year.</p>\n<p><strong>Heightened (7th)</strong> The sigil never fades.</p>"
+                },
+                "Half Plate": {
+                    "name": "Zbroja Półpłytowa",
+                    "description": "<p>Zbroja półpłytowa składa się z większości płyt górnej części ciała używanych w pełnej płycie, z lżejszą lub rzadszą stalową płytą chroniącą ramiona i nogi. Zapewnia to część ochrony pełnej zbroi płytowej przy większej elastyczności i szybkości. Pancerz tego typu wyposażony jest w dodatkową warstwę przeszywalnicy i parę rękawic.</p>"
+                },
+                "Religious Symbol of Asmodeus (Wooden)": {
+                    "name": "Symbol Religijny Asmodeusza (Drewniany)",
+                    "description": "<p>Ten kawałek drewna lub srebra jest ozdobiony wizerunkiem reprezentującym bóstwo. Niektórzy boscy zaklinacze, tacy jak klerycy, mogą używać symbolu religijnego swojego bóstwa jako boskiego skupienia, aby używać pewnych zdolności i rzucać niektóre zaklęcia. Aby użyć symbolu religijnego, należy trzymać go w jednej ręce.</p>"
+                },
+                "Area Map": {
+                    "name": "Mapa Okolicy",
+                    "description": "<p>Mapa przedstawia zamek Maunder, obóz drwali, ruchy drwali i plany ataku.</p>\n<hr />\n<p>Mapy są rzadkością. Większość map, które można znaleźć, jest prosta i funkcjonalna. Mapa geodezyjna szczegółowo opisuje pojedynczą lokalizację.</p>\n<p>Jedna z tych map zapewnia premię +1 do testów Przetrwania i dowolnych testów umiejętności Przywołania Wiedzy, pod warunkiem, że testy te są związane z lokalizacją wyszczególnioną na mapie.</p>",
+                    "rules": {
+                        "0": {
+                            "label": "Mapa Obszaru (zmapowany obszar)"
+                        }
+                    }
+                },
+                "Scroll of Magic Weapon (Level 1)": {
+                    "name": "Zwój Magicznej Broni (Ranga 1)",
+                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.TFitdEOpQC4SzKQQ]{Broń Runiczna}</p><hr /><p>Rzucanie zaklęcia ze zwoju, wymaga trzymania zwoju w jednej ręce i aktywowania go za pomocą działania Rzucanie Zaklęcia, używając normalnej liczby akcji dla tego zaklęcia.</p>\n<p>Aby rzucić zaklęcie ze zwoju, musi ono znajdować się na twojej liście zaklęć. Ponieważ to ty rzucasz zaklęcie, użyj swojego rzutu ataku czarem i ST zaklęć. Zaklęcie uzyskuje również odpowiednią cechę dla twojej tradycji (tajemna, boska, okultystyczna lub pierwotna).</p>\n<p>Wszystkie fizyczne składniki materialne i koszty są dostarczane przy tworzeniu zwoju, więc nie musisz ich dostarczać podczas rzucania zaklęcia z zwoju. Musisz zastąpić wszelkie wymagane składniki materialne dla tego zaklęcia składnikiem somatycznym. Jeśli zaklęcie wymaga Punktów Skupienia, musisz je mieć, aby rzucić zaklęcie z zwoju.</p>\n<hr />\n<p><em>Uwaga: Aby stworzyć zwój lub różdżkę określonego zaklęcia, przeciągnij zaklęcie z kompendium lub przeglądarki kompendium do ekwipunku postaci gracza, NPC lub aktora łupu.</em></p>"
+                },
+                "qEbFimPOeE5aFvE7": {
+                    "name": "Sztylet"
+                },
+                "8hva3s7KDSqeUTKh": {
+                    "name": "Sztylet"
+                },
+                "Unburdened Iron": {
+                    "name": "Lekkie Żelazo",
+                    "description": "<p>Hargrit ignoruje zmniejszenie Szybkości wynikające z pancerza i odejmuje 5 stóp od każdej kary do Szybkości (np. wynikającej z zaklęcia).</p>"
+                },
+                "Fiend Lore": {
+                    "name": "Wiedza o Diabłach"
+                }
+            }
+        },
+        "Kobold Trapmaster": {
+            "name": "Kobold Mistrz Pułapek",
+            "publicNotes": "<p>Koboldowi mistrzowie pułapek są mistrzami w tworzeniu i wdrażaniu podstępnych pułapek w legowiskach koboldów i są powszechnie szanowani wśród swojego gatunku.</p>",
+            "items": {
+                "nDnP6GpXjTbXqbXB": {
+                    "name": "Pułapka z Kolcami",
+                    "description": "<p>Ta podstawowa pułapka składa się z ukrytych kolców, które opierają się na pędzie stworzenia, raniąc je lub potencjalnie przebijając, gdy wchodzi ono w pole pułapki, zadając 2k8 obrażeń kłutych. Stworzenie musi wykonać rzut obronny na @Check[reflex|dc:17|basic].</p>"
+                },
+                "QfWg8mYxqbJly84b": {
+                    "name": "Krótki Miecz"
+                },
+                "u4infcHTr2ku9Uxi": {
+                    "name": "Włócznia"
+                },
+                "Hurried Retreat": {
+                    "name": "Pośpieszny Odwrót",
+                    "description": "<p>Jeśli kobold sąsiaduje z co najmniej jednym wrogiem, kobold przemieszcza się na odległość do 30 stóp i zyskuje premię +2 do KP przeciwko reakcjom wywołanym przez ten Bieg. Musi zakończyć ten Bieg w przestrzeni, która nie sąsiaduje z żadnym wrogiem.</p>"
+                },
+                "Quick Trap": {
+                    "name": "Szybka Pułapka",
+                    "description": "<p>Kobold rozstawia jedną pułapkę z kolcami na sąsiednim polu.</p>"
+                },
+                "Sneak Attack": {
+                    "name": "Podstępny Atak",
+                    "description": "<p>Kobold Mistrz Pułapek zadaje dodatkowe 1k6 obrażeń stworzeniom, które posiadają stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
+                },
+                "ccosYJxMalM6rfN8": {
+                    "name": "Pułapka z Kolcami",
+                    "description": "<p>Po uruchomieniu tej pułapki każdy, kto wejdzie na pole, na którym się ona znajduje, otrzymuje @Damage[2d8[piercing]] obrażeń i musi wykonać rzut obronny @Check[reflex|dc:17|basic].</p>"
+                }
+            }
+        },
+        "Kotgar Leadbuster": {
+            "name": "Kotgar Leadbuster",
+            "skills": {
+                "athletics": {
+                    "special": {
+                        "0": {
+                            "label": "do pchania"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Half Plate": {
+                    "name": "Zbroja Półpłytowa",
+                    "description": "<p>Zbroja półpłytowa składa się z większości płyt górnej części ciała używanych w pełnej płycie, z lżejszą lub rzadszą stalową płytą chroniącą ramiona i nogi. Zapewnia to część ochrony pełnej zbroi płytowej przy większej elastyczności i szybkości. Pancerz tego typu wyposażony jest w dodatkową warstwę przeszywalnicy i parę rękawic.</p>"
+                },
+                "aADQJA0W9vAaOmXT": {
+                    "name": "Ciężki Młot"
+                },
+                "gqjrPshyFW4Y4vrS": {
+                    "name": "Oszczep"
+                },
+                "Brutish Shove": {
+                    "name": "Brutalne Pchnięcie",
+                    "description": "<p>Jeśli Kotgar atakował już w tej turze i trzyma dwuręczną broń do walki wręcz, może wykonać Atak swoją dwuręczną bronią do walki wręcz. Jeśli trafi cel o rozmiarze średnim lub mniejszym, może odepchnąć go na 5 stóp lub 10 stóp, jeśli jego uderzenie było trafieniem krytycznym. Kotgar może ruszyć za celem. Niezależnie od tego, czy trafi, czy nie, cel jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do końca swojej tury, chyba że poniesie krytyczną porażkę.</p>"
+                },
+                "Powerful Shove": {
+                    "name": "Potężne Pchnięcie",
+                    "description": "<p>Kiedy Kotgar Popychając stworzenie zmusi ją, aby przestała się poruszać, bo uderzyłaby w jakiś obiekt, otrzymuje wzamian @Damage[4[bludgeoning]] obrażeń.</p>",
+                    "rules": {
+                        "0": {
+                            "text": "<p><strong>{item|name}</strong></p><p>{item|system.description.value}</p>"
+                        }
+                    }
+                },
+                "Unburdened Iron": {
+                    "name": "Lekkie Żelazo",
+                    "description": "<p>Kotgar ignoruje zmniejszenie Szybkości wynikające z pancerza i odejmuje 5 stóp od każdej kary do Szybkości (np. wynikającej z zaklęcia).</p>"
+                }
+            }
+        },
+        "Kurnugian Jackal": {
+            "name": "Szakal Kurnugian",
+            "publicNotes": "<p>W szczególnych koniunkcjach planetarnych Lamashtu obdarzyło szakala na Planie Materialnym nieświętym darem. Kiedy ten szakal urodziło młode, jedno z nich przyszło na świat z trzecim okiem na środku czoła. Jeżeli szczenię przeżyje do wieku dorosłego, zyska ponadprzeciętną inteligencję i zdolności parapsychiczne, stając się pełnoprawnym szakalem kurnugiańskim, nazwanym tak na cześć Otchłani Matki Potworów. Wraz ze wzrostem sprytu pojawia się apetyt na sianie chaosu w imię Lamashtu. Gdy szakal kurnugiański osiągnie szczyt swojej mocy, staje się dwa razy większy od zwykłego szakala i o wiele bardziej przebiegły.</p>\n<p>Szakal kurnugiański lubi przechadzać się po obrzeżach osad, szukając samotnych osobników, na których może zastawiać zasadzki. Gdy zauważy ofiarę, otwiera trzecie oko, by zahipnotyzować i zwabić swój cel. Często szakal kurnugiański prowadzi ofiary na pustynię, a następnie zwalnia swój uścisk, pozostawiając ofiary zagubione bez pamięci, jak się tam dostały. Większość z nich pada ofiarą ekspozycji lub niebezpieczeństw ze strony lokalnych dzikich zwierząt, podczas gdy szakal przygląda się temu z radością. Szakale wydają się czerpać pożywienie z trudnej sytuacji swoich ofiar, ale także ucztują na ich ciele. Jeśli ofiara jest bezpieczna, szakal kurnugiański powtarza ten proces przez kolejne noce.</p>\n<p>Niektóre kurnugiańskie szakale są adoptowane jako obiekty kultu przez kulty Lamashtu, a inne same gromadzą wyznawców. Ich podobieństwo do symbolu religijnego Lamashtu zapewnia im wielką cześć, a czasami twierdzą, że przemawiają bezpośrednio w imieniu Matki Potworów. Kult posiadający kurnugiańskiego szakala często działa odważniej niż ten bez niego.</p>",
+            "items": {
+                "Divine Innate Spells": {
+                    "name": "Boskie Zaklęcia Wrodzone"
+                },
+                "Hideous Laughter": {
+                    "name": "Upiorny Śmiech",
+                    "description": "<p>The target is overtaken with uncontrollable laughter. It must attempt a Will save.</p>\n<hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target is plagued with uncontrollable laughter. It can't use reactions.</p>\n<p><strong>Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} and can't use reactions.</p>\n<p><strong>Critical Failure</strong> The target falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} and can't use actions or reactions for 1 round. It then suffers the failure effects.</p>"
+                },
+                "See Invisibility": {
+                    "name": "Widzenie Niewidzialności",
+                    "description": "<p>You can see @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny} creatures and objects. They appear to you as translucent shapes, and they are @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} to you.</p>\n<hr />\n<p><strong>Heightened (5th)</strong> The spell has a duration of 8 hours.</p>"
+                },
+                "Jaws": {
+                    "name": "Szczęki"
+                },
+                "Inflict Pain": {
+                    "name": "Wywołanie Cierpienia",
+                    "description": "<p>Kiedy cel dotknięty umiejętnością Hipnotyczne Spojrzenie szakala Kurnugian otrzymuje obrażenia, szakal może skupić moc swojego trzeciego oka, aby zintensyfikować ból związany z tymi obrażeniami, zwiększając zadawane obrażenia o [[/r 1d6]]{1k6}.</p>"
+                },
+                "Hypnotic Stare": {
+                    "name": "Hipnotyczne Spojrzenie",
+                    "description": "<p>Szakal Kurnugian otwiera swoje trzecie oko, aby spojrzeć na cel w promieniu 30 stóp, który widzi szakala. Cel ten otrzymuje karę -2 do rzutów obronnych Woli do końca następnej tury szakala Kurnugian. Szakal Kurnugian może utrzymać to spojrzenie tylko na jednym przeciwniku naraz; jeśli szakal użyje go na drugim celu, kończy się ono dla pierwszego celu. Szakal może anulować tę akcję jako darmową akcję i użyć zdolności Usunięcia Wspomnień, jeśli tak zdecyduje.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.qFDiWpzk8cuwQGyH]{Efekt: Hipnotyczne Spojrzenie}</p>"
+                },
+                "Remove Memory": {
+                    "name": "Usunięcie Wspomnień",
+                    "description": "<p>Kurnugian przedwcześnie kończy swoją umiejętność Hipnotycznego Spojrzenia, a tuż przed tym cel musi odnieść sukces w rzucie obronnym @Check[will|dc:24] lub zapomni o jakichkolwiek wrogich działaniach, które szakal Kurnugian wykonał przeciwko niemu.</p>"
+                }
+            }
+        },
+        "Magic Starknives Trap": {
+            "name": "Magiczna Pułapka z Gwiezdnymi Nożami",
+            "disable": "<p>@Check[thievery|dc:21|traits:action:disable-a-device] (ekspert) lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} na dowolnych czterech z sześciu filarów wyłącza całą pułapkę (pułapka jest zaklęciem 2. rangi, a ST do jej rozproszenia wynosi 21). Zniszczenie dowolnych czterech z sześciu filarów również wyłącza pułapkę.</p>",
+            "reset": "<p>Pułapka dezaktywuje się 1 rundę po tym, jak nie ma w niej docelowych stworzeń i resetuje się każdego dnia o zachodzie słońca.</p>",
+            "routine": "<p>(3 akcje) Za każdą ze swoich akcji w swojej turze, rzeźba na innym filarze świeci się i wykonuje magiczny atak dystansowy gwiezdnym nożem przeciwko losowej istocie w zasięgu. Stworzenia mogą być osłonięte przed tym atakiem, np. przez jeden z filarów w pomieszczeniu.</p>",
+            "stealth": "<p>aby dostrzec magiczne energie rozbrzmiewające w filarach</p>",
+            "descriptionHazard": "<p>Symbole gwiezdnych noży na sześciu filarach świecą i wystrzeliwują w powietrze po całym pomieszczeniu.</p>",
+            "items": {
+                "Starknife Attack": {
+                    "name": "Atak Gwiezdnym Nożem",
+                    "description": "<p>Jeśli stworzenie przejdzie przez środkową parę filarów, drzwi prowadzące z pomieszczenia zatrzasną się i zablokują; gdy pułapka jest aktywna, drzwi muszą zostać otwarte udanym testem na @Check[athletics|dc:23|name:Batter Open Door|traits:action:force-open] lub wystarczające obrażenia (Twardość 12; PW 48 [PU 24]). Jedna z rzeźb gwiezdnego noża jarzy się światłem, odłącza się od filaru, a następnie wylatuje na zewnątrz, wykonując magiczny Atak Dystansowy gwiezdnym nożem przeciwko losowej istocie w zasięgu. Pułapka rzuca następnie inicjatywą z modyfikatorem Skradania się +12</p>"
+                },
+                "Magical Starknife": {
+                    "name": "Magiczny Gwiezdny Nóż"
+                }
+            }
+        },
+        "Morgrym Leadbuster": {
+            "name": "Morgrym Leadbuster",
+            "skills": {
+                "diplomacy": {
+                    "special": {
+                        "0": {
+                            "label": "przeciwko demonom"
+                        }
+                    }
+                }
+            },
+            "items": {
+                "Arcane Prepared Spells": {
+                    "name": "Tajemne Przygotowywane Zaklęcia"
+                },
+                "Obscuring Mist": {
+                    "name": "Obscuring Mist",
+                    "description": "<p>You call forth a cloud of mist. All creatures within the mist become @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}, and all creatures outside the mist become Concealed to creatures within it. You can Dismiss the cloud.</p>"
+                },
+                "Command": {
+                    "name": "Rozkaz",
+                    "description": "<p>You shout a command that's hard to ignore. You can command the target to approach you, run away (as if it had the @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Ucieczka} condition), release what it's holding, drop @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, or stand in place. It can't Delay or take any reactions until it has obeyed your command. The effects depend on the target's Will save.</p>\n<hr /><p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> For the first action on its next turn, the creature must use a single action to do as you command.</p>\n<p><strong>Critical Failure</strong> The target must use all its actions on its next turn to obey your command.</p>\n<hr /><p><strong>Heightened (5th)</strong> You can target up to 10 creatures.</p>"
+                },
+                "Daze": {
+                    "name": "Oszołomienie",
+                    "description": "<p>You cloud the target's mind and daze it with a mental jolt. The jolt deals mental damage equal to your spellcasting ability modifier; the target must attempt a basic Will save. If the target critically fails the save, it is also @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The damage increases by 1d6.</p>",
+                    "duration": "1 runda"
+                },
+                "Detect Magic": {
+                    "name": "Wykrycie Magii",
+                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                },
+                "Gust of Wind": {
+                    "name": "Podmuch Wiatru",
+                    "description": "<p>A violent wind issues forth from your palm, blowing from the point where you are when you cast the spell to the line's opposite end. The wind extinguishes small non-magical fires, disperses fog and mist, blows objects of light Bulk or less around, and pushes larger objects. Large or smaller creatures in the area must attempt a Fortitude save. Large or smaller creatures that later move into the gust must attempt the save on entering.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature can't move against the wind.</p>\n<p><strong>Failure</strong> The creature is knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. If it was flying, it suffers the effects of critical failure instead.</p>\n<p><strong>Critical Failure</strong> The creature is pushed 30 feet in the wind's direction, knocked Prone, and takes 2d6 bludgeoning damage.</p>"
+                },
+                "Mage Hand": {
+                    "name": "Magiczna Dłoń",
+                    "description": "<p>You create a single magical hand, either invisible or ghostlike, that grasps the target object and moves it slowly up to 20 feet. Because you're levitating the object, you can move it in any direction. When you Sustain the Spell, you can move the object an additional 20 feet. If the object is in the air when the spell ends, the object falls.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You can target an unattended object with a Bulk of 1 or less.</p>\n<p><strong>Heightened (5th)</strong> The range increases to 60 feet, and you can target an unattended object with a Bulk of 1 or less.</p>\n<p><strong>Heightened (7th)</strong> The range increases to 60 feet, and you can target an unattended object with a Bulk of 2 or less.</p>"
+                },
+                "Magic Missile": {
+                    "name": "Magiczny Pocisk",
+                    "description": "<p>You send a dart of force streaking toward a creature that you can see. It automatically hits and deals 1d4+1 force damage. For each additional action you use when Casting the Spell, increase the number of missiles you shoot by one, to a maximum of three missiles for 3 actions. You choose the target for each missile individually. If you shoot more than one missile at the same target, combine the damage before applying bonuses or penalties to damage, resistances, weaknesses, and so forth.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> You shoot one additional missile with each action you spend.</p>"
+                },
+                "Message": {
+                    "name": "Wiadomość",
+                    "description": "<p>You mouth words quietly, but instead of coming out of your mouth, they're transferred directly to the ears of the target. While others can't hear your words any better than if you normally mouthed them, the target can hear your words as if they were standing next to you.</p>\n<p>The target can give a brief response as a reaction, or as a free action on their next turn if they wish, but they must be able to see you and be within range to do so. If they respond, their response is delivered directly to your ear, just like the original message.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The spell's range increases to 500 feet.</p>"
+                },
+                "Shield": {
+                    "name": "Tarcza",
+                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                },
+                "Spellbook (Advanced Arcanomnemonics)": {
+                    "name": "Księga Zaklęć (Zaawansowana Arkanomnemonika)"
+                },
+                "Material Component Pouch": {
+                    "name": "Torba na Komponenty Materialne",
+                    "description": "<p>Ta sakiewka zawiera materialne komponenty do zaklęć, które ich wymagają. Choć komponenty zużywają się z czasem, możesz uzupełnić zużyte komponenty podczas codziennych przygotowań.</p>"
+                },
+                "Wand of Fear (Level 1)": {
+                    "name": "Różdżka Strachu (Ranga 1)",
+                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.4koZzrnMXhhosn0D]{Strach}</p>\n<hr />\n<p>Pałeczka ta ma około stopy długości i zawiera jedno zaklęcie. Wygląd zazwyczaj odnosi się do zawartego w niej zaklęcia.</p>\n<p><strong>Aktywacja</strong> Rzucanie Zaklęcia</p>\n<p><strong>Częstotliwość</strong> raz na dzień, plus przeładowanie</p>\n<hr />\n<p><strong>Efekt</strong> Rzucasz zaklęcie na wskazanym poziomie.</p>\n<p><strong>Wymagania rzemieślnicze</strong> Możliwość rzucenia zaklęcia o określonej randze</p>"
+                },
+                "QZb6NNceGC3aMTMO": {
+                    "name": "Kostur"
+                },
+                "Necromantic Defense": {
+                    "name": "Nekromantyczna Obrona",
+                    "description": "<p>Jeśli Morgrym jest celem ataku, a nieumarła istota niższego poziomu sąsiaduje z nim, Morgrym i nieumarła istota zamieniają się miejscami, a nieumarła istota staje się celem ataku.</p>"
+                },
+                "Arcane Bond": {
+                    "name": "Tajemna Więź",
+                    "description": "<p>Raz dziennie Morgrym może wyczerpać moc swojego przedmiotu, aby wybrać zaklęcie, które już dziś rzucił i rzucić je ponownie. Przywołanie tego zaklęcia jest natychmiastowe, ale nadal musi wydać akcje, aby je rzucić.</p>"
+                },
+                "Necromancer": {
+                    "name": "Nekromanta",
+                    "description": "<p>Morgrym zajmuje się ponurymi siłami życia i śmierci i skoncentrował swoją magię, aby wesprzeć się w tym przedsięwzięciu. Potrafi rzucać @UUID[Compendium.pf2e.spells-srd.Item.4koZzrnMXhhosn0D]{Strach} jako zaklęcie ze szkoły.</p>"
+                },
+                "Demon Lore": {
+                    "name": "Wiedza o Demonach"
+                }
+            }
+        },
+        "Nightmare Terrain": {
+            "name": "Koszmarny Teren",
+            "disable": "<p>@Check[arcana|dc:22], @Check[nature|dc:22], @Check[occultism|dc:22], lub @Check[religion|dc:22] (przez bohatera z biegłością ekspercką w tej umiejętności) trzy razy, aby tymczasowo zakłócić magię, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (Zaklęcie 3. rangi, ST 25)</p>",
+            "reset": "<p>Straszliwe wizje ustają, gdy wszystkie istoty opuszczą dotknięty obszar, ale zagrożenie jest natychmiast gotowe do zadania swoich wizji następnej istocie, która na niego wejdzie.</p>",
+            "routine": "<p>(1 akcja) Przerażające wizje nawiedzają umysły wszystkich istot, które są w stanie widzieć na danym obszarze. Każda istota musi spróbować wykonać rzut obronny na  @Check[will|dc:24].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie</p>\n<p><strong>Sukces</strong> Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszone 2}.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje @Damage[(2d8+9)[mental]] obrażeń i jest @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszone 3}.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje @Damage[(4d8+18)[mental]] obrażeń i jest @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszone 4}.</p>",
+            "stealth": "<p>@Check[perception|dc:22|traits:action:seek] aby wykryć subtelną magiczną aurę ziemi</p>",
+            "descriptionHazard": "<p>To, co wydaje się niewinnym odcinkiem ziemi, atakuje intruzów straszliwymi iluzjami.</p>",
+            "items": {
+                "Step into Nightmares": {
+                    "name": "Krok do Koszmaru",
+                    "description": "<p>Jeśli istota potrafiąca widzieć przemieści się na odległość 10 stóp do obszaru dotkniętego zagrożeniem, rzuca Ukrycie (+16) dla swojej inicjatywy.</p>"
+                }
+            }
+        },
+        "Omblin Leadbuster": {
+            "name": "Omblin Leadbuster",
+            "items": {
+                "QVjozo4fqxCzzccc": {
+                    "name": "Rapier"
+                },
+                "088hXYj7GIHJtlm7": {
+                    "name": "Ręczna Kusza"
+                },
+                "Sneak Attack": {
+                    "name": "Podstępny Atak",
+                    "description": "<p>Omblin zadaje dodatkowe 1k6 obrażenia istotom posiadającym stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
+                },
+                "Unbalancing Blow": {
+                    "name": "Destabilizujący Cios",
+                    "description": "<p>Kiedy Omblin trafia krytycznie cel i zadaje obrażenia, cel jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} przeciwko jego atakom do końca jego następnej tury.</p>"
+                },
+                "Unburdened Iron": {
+                    "name": "Lekkie Żelazo",
+                    "description": "<p>Omblin ignoruje zmniejszenie Szybkości wynikające z pancerza i odejmuje 5 stóp od każdej kary do Szybkości (np. wynikającej z zaklęcia).</p>"
+                }
+            }
+        },
+        "Orc Commander": {
+            "name": "Ork Dowódca",
+            "items": {
+                "lLR6EoZxZTWifZUj": {
+                    "name": "Ciężki Młot"
+                },
+                "Fist": {
+                    "name": "Pięść"
+                },
+                "uGR730eqkGcdJEfo": {
+                    "name": "Oszczep"
+                },
+                "Battle Cry": {
+                    "name": "Okrzyk Bitewny",
+                    "description": "<p>Rycząc potężnie, dowódca daje sobie i wszystkim orkowym sojusznikom w obszarze @Template[emanation|distance:60]{60 stóp} którzy go słyszą, premię +1 do ataku i rzutów na obrażenia do początku następnej tury dowódcy orków.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.Yqq4AkZ9lrm4CcID]{Efekt: Okrzyk Bitewny}</p>"
+                }
+            }
+        },
+        "Orc Scrapper": {
+            "name": "Ork Złomiarz",
+            "items": {
+                "Breastplate": {
+                    "name": "Napierśnik",
+                    "description": "<p>Choć nazywany napierśnikiem, ten typ zbroi składa się z kilku części zbroi płytowej lub półpłytowej, które chronią tułów, klatkę piersiową, szyję, a czasem biodra i dolne partie nóg. Strategicznie zapewnia część ochrony płyty, jednocześnie pozwalając na większą elastyczność i szybkość.</p>"
+                },
+                "b200ENWSAzXNlSMf": {
+                    "name": "Topór Bojowy"
+                },
+                "Fist": {
+                    "name": "Pięść"
+                },
+                "MKiOmYkknzLyP0Am": {
+                    "name": "Oszczep"
+                }
+            }
+        },
+        "Scalliwing": {
+            "name": "Łuskoskrzydeł",
+            "publicNotes": "<p>Couatle to duże, jaskrawo ubarwione węże z pierzastymi skrzydłami. Te dobroduszne stworzenia wspierają śmiertelników i przeciwstawiają się złoczyńcom, ale zobaczenie jednego z nich stanowi doniosłą okazję - te wspaniałe, choć samotne stworzenia rzadko się pojawiają.</p>\n<p>Łuskoskrzydły, najmniejsi członkowie rodziny couatli, przypominają swoich większych krewnych, ale są mniej więcej wielkości kota domowego, a irytująca, psotna pasja łagodzi ich życzliwą naturę. Podczas gdy większość couatli stara się naprawić krzywdy świata lub poprowadzić cywilizację śmiertelników w kierunku rozwoju społecznego, Łuskoskrzydły działają na bardziej indywidualnym poziomie. Twierdzą, że ich rolą jest nauczanie dobrych czarodziejów magicznych praktyk i rzeczywiście czasami służą - lub \"asystują\", jak szybko się poprawiają - takim czarodziejom jako chowańce.</p>\n<p>Z opalizującymi łuskami i jasnymi piórami, Łuskoskrzydły są niezwykle ładnymi stworzeniami. Wydają się być świadome tego faktu i wykorzystują swój wygląd, by zjednać sobie sympatię innych. To piękno sprawia, że niektóre z nich są nieco zarozumiałe, ale inne Łuskoskrzydły uważają, że ich niewielki rozmiar i stosunkowo słaba obrona stawiają je na łasce okrutnych, większych stworzeń, które chcą je uwięzić jako piękne zwierzęta domowe i trofea. Podczas gdy Łuskoskrzydły mogą radośnie przebywać w jednej rezydencji w nieskończoność z własnej woli, uwięzione Łuskoskrzydły organizują przebiegłe ucieczki, koordynując swoje wysiłki z innymi stworzeniami, aby spowodować spektakularne zniszczenia mienia.</p>\n<p>Łuskoskrzydły mierzą około 2 stóp długości od nosa do ogona, a rozpiętość ich skrzydeł jest mniej więcej taka sama. Ich długość życia jest prawie tak długa jak długość życia człowieka. Podczas gdy Łuskoskrzydły wydają się nieco bardziej powszechne niż ich więksi, samotni krewni, wielu śmiertelników żyje przez całe życie, nigdy nie spotykając Łuskoskrzydła.</p>",
+            "items": {
+                "Divine Innate Spells": {
+                    "name": "Boskie Zaklęcia Wrodzone"
+                },
+                "Invisibility (Self Only)": {
+                    "name": "Niewidzialność (Tylko na siebie)",
+                    "description": "<p>Cloaked in illusion, the target becomes @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}. This makes it @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty} to all creatures, though the creatures can attempt to find the target, making it @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} to them instead. If the target uses a hostile action, the spell ends after that hostile action is completed.</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The spell lasts 1 minute, but it doesn't end if the target uses a hostile action.</p>",
+                    "target": "na siebie"
+                },
+                "Command": {
+                    "name": "Rozkaz",
+                    "description": "<p>You shout a command that's hard to ignore. You can command the target to approach you, run away (as if it had the @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Ucieczka} condition), release what it's holding, drop @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, or stand in place. It can't Delay or take any reactions until it has obeyed your command. The effects depend on the target's Will save.</p>\n<hr /><p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> For the first action on its next turn, the creature must use a single action to do as you command.</p>\n<p><strong>Critical Failure</strong> The target must use all its actions on its next turn to obey your command.</p>\n<hr /><p><strong>Heightened (5th)</strong> You can target up to 10 creatures.</p>"
+                },
+                "Daze": {
+                    "name": "Oszołomienie",
+                    "description": "<p>You cloud the target's mind and daze it with a mental jolt. The jolt deals mental damage equal to your spellcasting ability modifier; the target must attempt a basic Will save. If the target critically fails the save, it is also @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The damage increases by 1d6.</p>",
+                    "duration": "1 runda"
+                },
+                "Guidance": {
+                    "name": "Wskazówki",
+                    "description": "<p>You ask for divine guidance, granting the target a +1 status bonus to one attack roll, Perception check, saving throw, or skill check the target attempts before the duration ends. The target chooses which roll to use the bonus on before rolling. If the target uses the bonus, the spell ends. Either way, the target is then temporarily immune for 1 hour.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3qHKBDF7lrHw8jFK]{Spell Effect: Guidance}</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3LyOkV25p7wA181H]{Effect: Guidance Immunity}</p>"
+                },
+                "vqr8eeUL8wpRxnut": {
+                    "name": "Leczenie",
+                    "description": "<p>You channel vitality energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is undead, you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, somatic, verbal)</strong> You disperse vitality energy in a 30-foot emanation. This targets all living and undead creatures in the burst.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                },
+                "Mage Hand": {
+                    "name": "Magiczna Dłoń",
+                    "description": "<p>You create a single magical hand, either invisible or ghostlike, that grasps the target object and moves it slowly up to 20 feet. Because you're levitating the object, you can move it in any direction. When you Sustain the Spell, you can move the object an additional 20 feet. If the object is in the air when the spell ends, the object falls.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You can target an unattended object with a Bulk of 1 or less.</p>\n<p><strong>Heightened (5th)</strong> The range increases to 60 feet, and you can target an unattended object with a Bulk of 1 or less.</p>\n<p><strong>Heightened (7th)</strong> The range increases to 60 feet, and you can target an unattended object with a Bulk of 2 or less.</p>"
+                },
+                "Message": {
+                    "name": "Wiadomość",
+                    "description": "<p>You mouth words quietly, but instead of coming out of your mouth, they're transferred directly to the ears of the target. While others can't hear your words any better than if you normally mouthed them, the target can hear your words as if they were standing next to you.</p>\n<p>The target can give a brief response as a reaction, or as a free action on their next turn if they wish, but they must be able to see you and be within range to do so. If they respond, their response is delivered directly to your ear, just like the original message.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The spell's range increases to 500 feet.</p>"
+                },
+                "Shield": {
+                    "name": "Tarcza",
+                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                },
+                "Fangs": {
+                    "name": "Kły"
+                },
+                "Wing Flash": {
+                    "name": "Błysk Skrzydeł",
+                    "description": "<p>The scalliwing spreads their iridescent wings and flutters them in a hypnotizing pattern. Each creature within @Template[emanation|distance:30]{30 feet} that can see the scalliwing must attempt a @Check[will|dc:20|options:area-effect,inflicts:off-guard] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} until the start of its next turn.</p>\n<p><strong>Failure</strong> The creature is off-guard until the start of its next turn, and it must spend its first action on its next turn admiring the scalliwing.</p>\n<p><strong>Critical Failure</strong> The creature is off-guard until the start of its next turn. For 1 minute, the creature must spend its first action each turn admiring the scalliwing. This effect ends if the scalliwing attacks or uses another hostile action against the affected creature.</p>"
+                }
+            }
+        },
+        "Stinkweed Shambler": {
+            "name": "Cuchnący Szwędacz",
+            "publicNotes": "<p>Cuchnące Szwędacze to ożywione masy paskudnej roślinności, które wyrastają z nekrotycznej gleby, na którą upadły ghasty, chore zombie lub inne gnijące nieumarłe stworzenia. W miejscu, w którym zniszczono wiele nieumarłych stworzeń, może pojawić się plaga nawet tuzina cuchnących szwędaczy. Tacy \"towarzysze zgnilizny\" dobrze ze sobą współpracują, dzieląc nadprzyrodzoną koordynację. Cuchnące Szwędacze szybko rosną, początkowo pojawiając się jako rosnące, zielone pędy z jasnozielonymi liśćmi, ale wkrótce wyrastając w humanoidalną formę, która może uwolnić się z ziemi i powoli poruszać się samodzielnie. Liście Cuchnącego Szwędacza są źródłem ich nieprzyjemnego zapachu, który jest najbardziej ostry, gdy te liście są zgniecione lub ściśnięte. Cuchnące Szwędacze są pokryte kilkoma małymi, białymi kwiatami, z których każdy ma kształt małej czaszki.</p>\n<p>Cuchnące Szwędacze to paskudne stworzenia, ale ich metody są nieskomplikowane. Lubią chwytać i dręczyć większe stworzenia, takie jak zwierzęta gospodarskie i humanoidy. Wiedząc, że nie są szczególnie silne i że ich zapach może je zdradzić, cuchnące szwędacze lubią zastawiać proste pułapki, takie jak trupie doły lub jamy. Ich perwersyjna zabawa kończy się dopiero wtedy, gdy ich ofiara zginie od licznych obrażeń. Cuchnące Szwędacze nie zjadają swoich ofiar i w rzeczywistości nie mają ust; wszystkie potrzebne im pożywienie czerpią ze światła słonecznego, ale wydają się również czerpać pewną satysfakcję żywieniową z bólu, który wywołują ich tortury.</p>\n<p>Większość cuchnących szwędaczy osiąga wysokość około 3 stóp i waży zaledwie 30 funtów.</p>",
+            "languagesDetails": "(nie mówi w żadnym języku)",
+            "items": {
+                "Vine": {
+                    "name": "Pnącze"
+                },
+                "Seedpod": {
+                    "name": "Strąk"
+                },
+                "Stench": {
+                    "name": "Smród",
+                    "description": "<p>10 stóp. Istota wchodząca w aurę lub rozpoczynająca swoją turę w aurze musi odnieść sukces w rzucie obronnym na @Check[fortitude|dc:14|options:area-effect,inflicts:off-guard,inflicts:slowed] lub będzie @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięta} przez 1 rundę (i @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniona 1} przez 1 rundę w przypadku krytycznej porażki). Istota, której uda się rzut obronny, staje się tymczasowo odporna przez 1 minutę.</p>"
+                },
+                "Stinky Leaves": {
+                    "name": "Cuchnące Liście",
+                    "description": "<p>Cuchnący zapach wydzielany przez cuchnącego szwędacza staje się silniejszy, gdy jego liście zostaną zmiażdżone lub spalone. Kiedy cuchnący szwędacz otrzyma obrażenia obuchowe lub od ognia, ST dla jego umiejętności Smród wzrasta do 18, a premia do Skradania się spada do +4. Oba te efekty utrzymują się przez 1 minutę.</p>"
+                },
+                "Waving Weed": {
+                    "name": "Falujące Zioło",
+                    "description": "<p>Cuchnący Szwędacz porusza się do połowy swojej szybkości. Ten Bieg nie wywołuje reakcji.</p>"
+                },
+                "Woodland Stride": {
+                    "name": "Leśny Bieg",
+                    "description": "<p>Cuchnący Szwędacz ignoruje trudny teren i większy trudny teren z niemagicznych liści.</p>"
+                }
+            }
+        },
+        "Tongues of Flame": {
+            "name": "Języki Ognia",
+            "hpDetails": "aby zniszczyć pojedynczą dyszę; <strong>Drzwi</strong> Twardość 6, <strong>PW</strong>  22 (PU 11) aby wyważyć drzwi i uciec z korytarza",
+            "disable": "<p>@Check[thievery|dc:22|traits:action:disable-a-device] aby wyłączyć pojedynczą dyszę, @Check[thievery|dc:21|traits:action:pick-a-lock] dwa razy, aby odblokować drzwi, lub @Check[thievery|dc:25|traits:action:disable-a-device] aby dezaktywować pułapkę z panelu kontrolnego. Bohater, który nie jest wytrenowany w Złodziejstwie, automatycznie oblewa te testy.</p>",
+            "reset": "<p>Pułapka dezaktywuje się i resetuje po 10 minutach. Po czwartej aktywacji pułapki kończy się paliwo i należy ją zresetować ręcznie.</p>",
+            "routine": "<p>(4 akcje) Pułapka traci 1 akcję w każdej turze za każdą wyłączoną dyszę. Podczas każdej akcji inna dysza wystrzeliwuje strumień płomieni w dół innego korytarza, zadając @Damage[3d6[fire]] obrażeń każdemu stworzeniu w pierwszych 10 stopach korytarza za skrzyżowaniem, z rzutem obronnym (@Check[reflex|dc:22|basic]).</p>\n<p>Istota stojąca na skrzyżowaniu korytarzy może zostać trafiona tylko jednym ognistym strumieniem na rundę, nawet jeśli znajduje się w obszarze działania wielu ognistych strumieni. Istota wykonuje tylko jeden rzut obronny na rundę, ale otrzymuje karę -2 do rzutu obronnego.</p>",
+            "descriptionHazard": "<p>Dysze ukryte w suficie skierowane w stronę wszystkich czterech korytarzy prowadzących do skrzyżowania rozpylają strumienie ognia wzdłuż ich długości, gdy pułapka zostanie uruchomiona.</p>",
+            "items": {
+                "Seal the Doors": {
+                    "name": "Uszczelnianie Drzwi",
+                    "description": "<p>Jeśli istota wejdzie na skrzyżowanie korytarzy, czworo drzwi wychodzących z tego skrzyżowania zamknie się i zablokuje, a pułapka wykona rzut Ukrycia (+13) na swoją inicjatywę.</p>"
+                }
+            }
+        },
+        "Viper Urn": {
+            "name": "Urna ze Żmiją",
+            "disable": "<p>@Check[thievery|dc:15|traits:action:disable-a-device] (wytrenowany) aby ustabilizować urnę, lub @Check[athletics|dc:15] aby ostrożnie opuścić ciężką urnę</p>",
+            "descriptionHazard": "<p>Ceramiczna urna zawierająca zwiniętą w kłębek żmiję pęka po pociągnięciu za linkę.</p>",
+            "items": {
+                "Topple": {
+                    "name": "Przewracanie",
+                    "description": "<p>Gdy ktoś pociągnie za linkę, urna rozbija się o istotę w drzwiach, powodując Atak roztrzaskującej się urny na tę istotę, a następnie uwalnia @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.1uVwkGlqYzyWaDMy]{Żmiję} na pole, na którym znajdowała się pułapka. Żmija atakuje każdą nieroślinną istotę, którą wykryje.</p>"
+                },
+                "Shattering Urn": {
+                    "name": "Roztrzaskująca się Urna"
+                }
+            }
+        },
+        "Web Lurker Noose": {
+            "name": "Pętla Pajęczego Skradacza",
+            "disable": "<p>@Check[survival|dc:18] (wytrenowany) lub @Check[thievery|dc:18|traits:action:disable-a-device] (ekspert) aby zmienić układ pajęczyn</p>",
+            "descriptionHazard": "<p>Dyskretna pajęczyna na wysokości gardła chwyta stworzenie, które na nią wejdzie.</p>",
+            "items": {
+                "Noose": {
+                    "name": "Pętla",
+                    "description": "<p>Cel otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Złapany} i jest oderwany od ziemi ([[/act escape dc=22]]).</p>"
+                },
+                "Web Noose": {
+                    "name": "Pajęcza Pętla",
+                    "description": "<p>Jeśli istota wejdzie na pole z pajęczyną, pętla z pajęczyną wykona Atak pętlą przeciwko tej istocie.</p>"
+                }
+            }
+        }
+    }
+}
