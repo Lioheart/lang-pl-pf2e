@@ -49,6 +49,16 @@ W indeksie znajdziesz również nazwy efektów, bóstw, zdolności z bestiariusz
 | Once / Once per day / Once per hour | Jednorazowo / Raz dziennie / Raz na godzinę | „Once, for 1 minute” oznacza jednorazowe działanie przez 1 minutę. |
 | Fortune / Misfortune | Szczęście / Pech | Przy powtórzeniu rzutu sprawdź, czy gracz przyjmuje drugi wynik, lepszy czy gorszy. |
 
+## Efekty kampanii
+
+| EN | PL | Użycie |
+|---|---|---|
+| Level Bump | Podbicie Poziomu | Nazwa opcji Stowarzyszenia Odkrywców na karcie postaci. |
+| Persona Trait | Cecha Persony | W kampanii „Wezwanie zza Kurtyny” określa, jak inni postrzegają bohatera. |
+| Minor / Major Spirit Power | Pomniejsza / Potężna Moc Ducha | Przy wyborze mocy w kampanii „Pora Duchów” stosuj nazwy z działu „Akcje z Przygód”. |
+| Soul Degradation | Degradacja Duszy | Klątwa związana z rytuałem Transmigracji. Jej przebieg opisuje notatka dla MG. |
+| Resonant Reflection / Fast Healing | Odbicie Rezonansowe / Szybkie Leczenie | Odbicie Życia zapewnia szybkie leczenie. Odbicie Światła pozwala rzucić Świętą Światłość. |
+
 ## Zdolności pochodzenia
 
 | EN | PL | Użycie |
@@ -141,6 +151,7 @@ W indeksie znajdziesz również nazwy efektów, bóstw, zdolności z bestiariusz
 | Hardness / Broken Threshold | Twardość / Próg Uszkodzenia (PU) |
 | Striking / Resilient | Runa Uderzeń / Runa Ochrony |
 | Interact / Concentrate / Manipulate | Interakcja / koncentracja / manipulacja |
+| Envision | wizualizacja |
 | Range Increment | Przyrost zasięgu |
 | Stage / Maximum Duration | Etap / Maksymalny czas trwania |
 
