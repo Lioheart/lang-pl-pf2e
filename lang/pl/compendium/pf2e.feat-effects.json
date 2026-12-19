@@ -50,8 +50,8 @@
             "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feats-srd.Item.aiHbS8FGNYAQBF62]{Przyspieszający Dotyk}</p>\n<p>Zyskujesz premię statusową +10 stóp do Szybkości.</p>"
         },
         "Effect: Accept Echo": {
-            "name": "Efekt: Akceptuj Echo",
-            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.VAcxOCFQLb3Bap7K]{Akceptuj echo}</p>\n<p>Zyskujesz premię statusową +4 do wszystkich rzutów obronnych przeciwko efektom opętania. Zyskujesz biegłość na poziomie wyszkolonym w broni i na poziomie eksperta w umiejętności wybranych dzięki Echu Poległych.</p>\n<p>Na 7. poziomie zostajesz mistrzem wybranej umiejętności, na 13. poziomie ekspertem w wybranej broni, a na 15. poziomie osiągasz legendarną biegłość w wybranej umiejętności.</p>",
+            "name": "Efekt: Przyjęcie Echa",
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.VAcxOCFQLb3Bap7K]{Przyjęcie Echa}</p>\n<p>Zyskujesz premię statusową +4 do wszystkich rzutów obronnych przeciwko efektom opętania. Zyskujesz też Trening w posługiwaniu się bronią wybraną dzięki Echu Poległych i rangę eksperta w wybranej wówczas umiejętności.</p>\n<p>Na 7. poziomie zyskujesz rangę mistrza w wybranej umiejętności, na 13. poziomie rangę eksperta w posługiwaniu się wybraną bronią, a na 15. poziomie rangę legendy w wybranej umiejętności.</p>",
             "rules": {
                 "2": {
                     "label": "PF2E.Weapon.Base.{actor|flags.system.echoWeapon}"
@@ -121,7 +121,7 @@
             "description": "<p>Przyznany przez @UUID[Compendium.pf2e.actionspf2e.Item.Or6RLXeoZkN8CLdi]{Powstrzymanie Amuletem}</p>\n<p>Wybierasz jeden typ obrażeń zadawanych przez atak wyzwalający i zyskujesz odporność na ten typ obrażeń.</p>"
         },
         "Effect: Anadi Venom": {
-            "name": "Efekt: Trucizna Anadi",
+            "name": "Efekt: Jad Anadi",
             "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.8aIe57gXJ94mPpW4]{Jad Anadi}</p>\n<p>Twój Atak kłami zadaje 1k6 obrażeń od trucizny. Na 12. poziomie te obrażenia od trucizny wzrastają do 2k6.</p>"
         },
         "Effect: Ancestral Influence": {
@@ -320,8 +320,8 @@
             "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.classfeatures.Item.Z6E1O8X7CFcyczB1]{Błogosławiona Zwinność}</p>\n<p>Zyskujesz premię statusową +2 do wszystkich obron przeciwko reakcjom wyzwolonym twoim ruchem.</p>"
         },
         "Effect: Blizzard Evasion": {
-            "name": "Efekt: Zamieć Uniku",
-            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.a47Npi5XHXo47y49]{Zamieć Uniku}</p>\n<p>Zyskujesz odporność 10 na obrażenia fizyczne i słabość 10 na obrażenia od mocy. Zyskujesz Szybkość lotu równą 40 stóp.</p>"
+            "name": "Efekt: Przemiana w Zamieć",
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.a47Npi5XHXo47y49]{Przemiana w Zamieć}</p>\n<p>Zyskujesz odporność 10 na obrażenia fizyczne, podatność 10 na obrażenia od mocy i Szybkość latania 40 stóp.</p>"
         },
         "Effect: Bloc Tactics": {
             "name": "Efekt: Taktyka Bloków",
@@ -396,8 +396,8 @@
             "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feats-srd.Item.1gAehVvstGY885kJ]{Szczecina}</p>\n<p>Kulisz się, nastroszając swoje kościane kolce. Zyskujesz premię sytuacyjną +1 do KP do początku swojej następnej tury.</p>\n<hr />\n<p><strong>Specjalne</strong> Jeśli masz reakcję @UUID[Compendium.pf2e.actionspf2e.Item.oAWNluJaMlaGysXA]{Kolce z Zadziorami} lub atak bez broni kolcami, każde z nich zyskuje premię sytuacyjną +1 do rzutów na obrażenia do początku twojej następnej tury.</p>"
         },
         "Effect: Calculate Threats": {
-            "name": "Efekt: Kalkulacja Zagrożeń",
-            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.Fha8jFmfkOPxAsrZ]{Kalkulacja Zagrożeń}</p>\n<p>Zyskujesz premię sytuacyjną +2 do KP i rzutów obronnych na Refleks do początku twojej następnej tury.</p>"
+            "name": "Efekt: Ocena Zagrożeń",
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.Fha8jFmfkOPxAsrZ]{Ocena Zagrożeń}</p>\n<p>Do początku swojej następnej tury zyskujesz premię okolicznościową +2 do KP i rzutów obronnych na Refleks.</p>"
         },
         "Effect: Called Shot": {
             "name": "Efekt: Wezwany Strzał",
@@ -602,16 +602,16 @@
             "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feats-srd.Item.n4yLaSzQlzyNOo6J]{Przytulne Ognisko}</p>\n<p>Otrzymujesz karę statusową –2 do rzutów na atak.</p>"
         },
         "Effect: Crash Against Me": {
-            "name": "Efekt: Zderz się ze mną",
-            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.Cu7P7NB3XH67mi1N]{Zderz się ze mną}</p>\n<p>Masz odporność na wybrany rodzaj obrażeń równą twojemu poziomowi.</p>"
+            "name": "Efekt: Spróbuj Mnie Zranić",
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.Cu7P7NB3XH67mi1N]{Spróbuj Mnie Zranić}</p>\n<p>Masz odporność na wybrany rodzaj obrażeń równą twojemu poziomowi.</p>"
         },
         "Effect: Crash Against Me (Clang)": {
-            "name": "Efekt: Zderz się ze mną (Szczęk)",
-            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.Cu7P7NB3XH67mi1N]{Zderz się ze mną}</p>\n<p>Jesteś Odsłonięty i otrzymujesz karę sytuacyjną –2 do ataków brzęczącą bronią.</p>"
+            "name": "Efekt: Spróbuj Mnie Zranić (Szczęk)",
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.Cu7P7NB3XH67mi1N]{Spróbuj Mnie Zranić}</p>\n<p>Jesteś Odsłonięty i otrzymujesz karę okolicznościową –2 do ataków bronią, która odbiła się ze szczękiem.</p>"
         },
         "Effect: Crash Against Me (Note)": {
-            "name": "Efekt: Zderz się ze mną (Uwaga)",
-            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.Cu7P7NB3XH67mi1N]{Zderz się ze mną} (efekt chwilowy)</p>"
+            "name": "Efekt: Spróbuj Mnie Zranić (Uwaga)",
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.Cu7P7NB3XH67mi1N]{Spróbuj Mnie Zranić} (efekt chwilowy)</p>"
         },
         "Effect: Creature of Myth (Energy Aegis)": {
             "name": "Efekt: Stworzenie z Mitów (Egida Energii)",
@@ -775,8 +775,8 @@
             "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.classfeatures.Item.vrKfwncFKxapUYRp]{Tańczący poprzez Sezony}</p>\n<p>Zyskujesz tyle tymczasowych PW, ile wynosi połowa twojego poziomu.</p>"
         },
         "Effect: Daydream Trance": {
-            "name": "Efekt: Trans Marzeń Sennych",
-            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.5LW1k5DUkzbbYuYL]{Trans Marzeń Sennych}</p>\n<p>Otrzymujesz karę –1 do testów Percepcji i rzutów na inicjatywę oraz premię statusową +1 do rzutów obronnych na Wolę. Przeciwko efektom mentalnym premia ta wzrasta do +2. Jeśli masz legendarną biegłość w Okultyzmie, premia przeciwko efektom mentalnym wzrasta do +3.</p>"
+            "name": "Efekt: Trans na Jawie",
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.5LW1k5DUkzbbYuYL]{Trans na Jawie}</p>\n<p>Otrzymujesz karę –1 do testów Percepcji i rzutów na inicjatywę oraz premię statusową +1 do rzutów obronnych na Wolę. Przeciwko efektom mentalnym premia ta wzrasta do +2. Jeśli masz legendarną biegłość w Okultyzmie, premia przeciwko efektom mentalnym wzrasta do +3.</p>"
         },
         "Effect: Deadly Poison Weapon": {
             "name": "Efekt: Zabójczo Trująca Broń",
@@ -1000,8 +1000,8 @@
             "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feats-srd.Item.R7c4PyTNkZb0yvoT]{Postawa Marszałka Grozy}</p>\n<p>Zyskujesz premię statusową +1 do rzutów na obrażenia. Gdy marszałek lub sojusznik w aurze trafi wroga krytycznie Atakiem, wróg zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}. Jeśli marszałek włada bronią z więcej niż jedną kością obrażeń (zwykle dzięki runie uderzeń), możesz ustalić premię statusową na poziomie równym liczbie kości obrażeń broni zamiast +1.</p>"
         },
         "Effect: Drink from the Chalice": {
-            "name": "Efekt: Pij z Kielicha",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e.actionspf2e.Item.D91jQs0wleU5ml4K]</p>\n<p>Zyskujesz tymczasowe Punkty Wytrzymałości równe poziomowi źródła (minimum 3). Jeśli źródło znajduje się pod wpływem korzyści adepta kielicha, te tymczasowe Punkty Wytrzymałości wzrastają do dwukrotności ich poziomu.</p>"
+            "name": "Efekt: Napij się z Kielicha",
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.D91jQs0wleU5ml4K]{Napij się z Kielicha}</p>\n<p>Zyskujesz tyle tymczasowych PW, ile wynosi poziom właściciela kielicha (minimum 3). Jeśli właściciel korzysta z dobrodziejstwa adepta kielicha, liczba tymczasowych PW wzrasta do dwukrotności jego poziomu.</p>"
         },
         "Effect: Dueling Parry": {
             "name": "Efekt: Pojedynkowe Parowanie",
@@ -1602,8 +1602,8 @@
             "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feats-srd.Item.0i4zOM1p0rFxnc5m]{Archetyp Wróżbity}, @UUID[Compendium.pf2e.feats-srd.Item.JoZRbbexF3epeREe]{Talia Dobroczynnych Duchów}, @UUID[Compendium.pf2e.feats-srd.Item.nqEqvZviKYuGVxLV]{Przywracanie Omenu}</p>\n<p>Dobierz kartę z talii Harrow. Kolor tej karty staje się twoją aktywną wróżbą z talii Harrow.</p>"
         },
         "Effect: Harrow the Fiend": {
-            "name": "Efekt: Wróżenie Diabła",
-            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.EuoCFSHTzi0VOfuf]{Wróżenie Diabła}</p>\n<p>Zyskujesz premię statusową +1 do wszystkich Ataków lub rzutów na atak zaklęciem przeciwko czartom.</p>"
+            "name": "Efekt: Wróżba przeciw Czartom",
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.EuoCFSHTzi0VOfuf]{Wróżba przeciw Czartom}</p>\n<p>Zyskujesz premię statusową +1 do wszystkich Ataków i rzutów na atak zaklęciem przeciwko czartom.</p>"
         },
         "Effect: Harrow-Chosen": {
             "name": "Efekt: Wybraniec Wróżby",
@@ -1710,12 +1710,12 @@
             "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.I6gG9rqTTLkzrhKF]{Polowanie na Władcę Run}</p>\n<p>Wybierz szkołę thassilońskich run. Zyskujesz premię sytuacyjną +2 do testów Percepcji przy Szukaniu stworzenia służącego tym ideałom oraz premię sytuacyjną +2 do testów Zastraszania przy Demoralizowaniu takich stworzeń. Twoje Ataki zadają też tym stworzeniom 1k4 dodatkowych obrażeń precyzyjnych, gdy są Przestraszone.</p>"
         },
         "Effect: Hunt the Razer's Pawn": {
-            "name": "Efekt: Polowanie na pionek Razera",
-            "description": "<p>Zyskujesz premię sytuacyjną +2 do testów Percepcji przy Szukaniu oznaczonego stworzenia lub Wyczuwaniu jego Motywu. To stworzenie otrzymuje karę sytuacyjną –1 do rzutów obronnych przeciwko twoim zaklęciom lub wywołanym przez ciebie efektom. Kara ta wzrasta do –2 przeciwko efektom z cechą święty.</p>"
+            "name": "Efekt: Polowanie na Pionka Treerazera",
+            "description": "<p>Zyskujesz premię okolicznościową +2 do testów Percepcji podczas Szukania oznaczonego stworzenia lub próby Wyczucia Motywu jego działań. Stworzenie otrzymuje karę okolicznościową –1 do rzutów obronnych przeciwko twoim zaklęciom i wywołanym przez ciebie efektom. Przeciwko efektom z cechą święty kara wzrasta do –2.</p>"
         },
         "Effect: Hunt the Razer's Pawn (Ephemeral)": {
-            "name": "Efekt: Polowanie na pionek Razera (Chwilowy)",
-            "description": "<p>Efekt chwilowy dla</p>\n<p>Otrzymujesz karę sytuacyjną –1 do rzutów obronnych przeciwko zaklęciom lub efektom pochodzącym od postaci będącej źródłem. Kara ta wzrasta do –2 przeciwko efektom z cechą święty.</p>"
+            "name": "Efekt: Polowanie na Pionka Treerazera (Chwilowy)",
+            "description": "<p>Efekt chwilowy dla oznaczonego stworzenia</p>\n<p>Otrzymujesz karę okolicznościową –1 do rzutów obronnych przeciwko zaklęciom i efektom postaci, która cię oznaczyła. Przeciwko efektom z cechą święty kara wzrasta do –2.</p>"
         },
         "Effect: Hunter's Aim": {
             "name": "Efekt: Celowanie Myśliwego",
@@ -2118,8 +2118,8 @@
             "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feats-srd.Item.JS24EjgLYcHB9E3T]{Przypływ Nanitów}.</p>\n<p>Zyskujesz premię statusową +2 do testu umiejętności wyzwalającego efekt.</p>"
         },
         "Effect: Naval Training": {
-            "name": "c",
-            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.zuTNF3UEr0ZNleqR]{Trening Marynarski}</p>\n<p>Zyskujesz Szybkość pływania równą 20 stóp.</p>"
+            "name": "Efekt: Trening Marynarski",
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.zuTNF3UEr0ZNleqR]{Trening Marynarski}</p>\n<p>Zyskujesz Szybkość pływania 20 stóp.</p>"
         },
         "Effect: Nothing Personal": {
             "name": "Efekt: To nic osobistego",
@@ -3045,8 +3045,8 @@
             "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feats-srd.Item.drAXPlcNyrIdPm1L]{Atak Ukierunkowany}</p>\n<p>Twój atak przeciwko oznaczonemu celowi zadaje dodatkowe obrażenia precyzyjne równe modyfikatorowi Inteligencji źródła efektu.</p>"
         },
         "Effect: Taunt": {
-            "name": "Efekt: Prowokowanie",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e.actionspf2e.Item.4DYFJ4TUsNkgFBDb]{Prowokowanie}</p>\n<p>Otrzymujesz karę okolicznościową -1 do rzutów ataku i ST, które nie są skierowane przeciwko źródłu. Jeśli wykonasz wrogą akcję, która nie jest skierowana przeciwko źródłu, stajesz się również @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do początku swojej następnej tury.</p>"
+            "name": "Efekt: Prowokacja",
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.4DYFJ4TUsNkgFBDb]{Prowokacja}</p>\n<p>Otrzymujesz karę okolicznościową –1 do rzutów na atak i ST, gdy celem nie jest osoba, która cię sprowokowała. Jeśli podejmiesz wrogą akcję, która nie jest wymierzona w tę osobę, stajesz się też @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do początku swojej następnej tury.</p>"
         },
         "Effect: Terrain Attunement (Aquatic)": {
             "name": "Efekt: Dostosowanie do Terenu (Wodny)",
@@ -3153,8 +3153,8 @@
             "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feats-srd.Item.KANcYBVhzcpSat9s]{Trans Szybkości}</p>\n<p>Jeśli w dowolnym momencie masz stan Przeklęty 2, premia statusowa wzrasta do +10 stóp. Jeśli masz stan Przeklęty 3, premia statusowa wzrasta zamiast tego do +15 stóp. Jeśli w dowolnym momencie działania efektu masz stan Przeklęty 4, premia statusowa wzrasta do +20 stóp.</p>"
         },
         "Effect: Treat Wounds Immunity": {
-            "name": "Efekt: Odporność na Leczenie Ran",
-            "description": "<p>Przyznawany, gdy ktoś użyje @UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{Leczenie Ran} na tobie, czyniąc cię tymczasowo odpornym na Leczenie Ran na czas jego trwania.</p>"
+            "name": "Efekt: Niewrażliwość na Leczenie Ran",
+            "description": "<p>Gdy ktoś stosuje na tobie @UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{Leczenie Ran}, na czas trwania tego efektu zyskujesz tymczasową niewrażliwość na kolejne próby Leczenia Ran.</p>"
         },
         "Effect: Tributary Circulation": {
             "name": "Efekt: Cyrkulacja Dopływu",
@@ -3338,8 +3338,8 @@
             "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feats-srd.Item.SheifYobjKqyK3Fv]{Majstrowanie}</p>\n<p>Ktoś majstrował przy twojej broni! Otrzymujesz karę sytuacyjną –2 do rzutów na atak i obrażenia tą bronią. Efekt kończy się na początku następnej tury wynalazcy lub gdy użyjesz akcji @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interakcja}, by go usunąć.</p>"
         },
         "Effect: Weaponsight": {
-            "name": "Efekt: Celownik",
-            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.nYR1q5D1jLiJj4JM]{Celownik}</p>\n<p>Nie można cię flankować.</p>"
+            "name": "Efekt: Oczami Broni",
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.nYR1q5D1jLiJj4JM]{Oczami Broni}</p>\n<p>Nie można cię flankować.</p>"
         },
         "Effect: Web": {
             "name": "Efekt: Pajęczyna",
