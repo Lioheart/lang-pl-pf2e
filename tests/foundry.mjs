@@ -225,7 +225,7 @@ if (FOUNDRY_APP && BABELE_MODULE) test("Babele 2.9.1 i Foundry 14, odwrócenie r
     assert.deepEqual(item.system, translated);
 });
 
-test("Katalog dodatków rejestruje się tylko raz i tylko dla PF2e", async () => {
+test("Główny moduł rejestruje wyłącznie kompendia systemu PF2e", async () => {
     const registered = [];
     const engine = {
         register: setup => registered.push(setup),
@@ -237,9 +237,39 @@ test("Katalog dodatków rejestruje się tylko raz i tylko dla PF2e", async () =>
     game.system.id = "other";
     await run("babele.init", engine);
     assert.deepEqual(registered, [
-        { module: MODULE_ID, lang: "pl", dirs: ["lang/pl/compendium", "addons/pl/compendium"] },
+        { module: MODULE_ID, lang: "pl", dirs: ["lang/pl/compendium"] },
         { module: MODULE_ID, lang: "pl", dirs: ["lang/pl/compendium"] }
     ]);
+});
+
+test("Przełącznik szuka katalogów dodatków wyłącznie w aktywnym module z włączonym tłumaczeniem", async () => {
+    const addon = "lang-pl-addons-pf2e";
+    const item = documentStub({
+        _stats: { compendiumSource: "Compendium.example.equipment.Item.A" },
+        system: { description: { value: "Własny opis" } }
+    });
+    const fetched = [];
+    globalThis.fetch = async path => {
+        fetched.push(path);
+        return { ok: true, json: () => ({ mapping: {}, entries: { A: { description: "Original" } } }) };
+    };
+    game.babele = {
+        mappedCompendiumFor: () => null,
+        rollbackDocument: (_type, data) => ({ system: { description: { value: data.flags.babele.originalPayload.description } } })
+    };
+    await changeTranslation(item);
+    game.modules.set(addon, { active: true });
+    game.settings.settings = new Map([[`${addon}.enableAddonTranslations`, {}]]);
+    game.settings.get = () => false;
+    await changeTranslation(item);
+    assert.deepEqual(fetched, []);
+    assert.deepEqual(item.updates, []);
+    game.settings.get = () => true;
+    await changeTranslation(item);
+    assert.deepEqual(fetched, [`modules/${addon}/translation_addons/en/compendium/example.equipment.json`]);
+    assert.equal(item.system.description.value, "Original");
+    await changeTranslation(item);
+    assert.equal(item.system.description.value, "Własny opis");
 });
 
 test("Konwerter Babele zachowuje mechanikę, indeksy reguł i oryginalny dokument", () => {

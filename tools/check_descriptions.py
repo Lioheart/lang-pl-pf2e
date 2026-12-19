@@ -86,7 +86,9 @@ def review(path, root=ROOT, comparison=None):
             groups[folder, pack][key] = int(record["Znaki opisu EN z HTML"])
     errors = []
     for (folder, pack), entries in groups.items():
-        en, pl = [read(root / folder / code / "compendium" / f"{pack}.json")["entries"] for code in ("en", "pl")]
+        # Starsze kolejki TSV obejmują również osobny moduł dodatków.
+        base = root / "lang" if folder == "lang" else root.parent / "lang-pl-addons-pf2e/translation_addons"
+        en, pl = [read(base / code / "compendium" / f"{pack}.json")["entries"] for code in ("en", "pl")]
         for key, size in entries.items():
             counts[folder] += 1
             original = en.get(key, {}).get("description")

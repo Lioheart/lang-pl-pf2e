@@ -87,6 +87,20 @@ W indeksie znajdziesz również nazwy efektów, bóstw, zdolności z bestiariusz
 | Rune / Invocation | Runa / Przywołanie |
 | Necromancer / Runesmith | Nekromanta / Kowal Run |
 
+## Akcje z przygód
+
+| EN | PL | Kontekst |
+|---|---|---|
+| Edge Point | punkt przewagi (PP) | Przygotowanie do infiltracji |
+| Awareness Point | punkt czujności (PC) | Ryzyko wykrycia drużyny |
+| Influence Point | punkt wpływu | Polowanie z Ekujae. W tym kontekście skrót IP dotyczy wpływu. |
+| Support Point | punkt poparcia | Gildie w Kovlarze |
+| Victory Point | punkt zwycięstwa (PZ) | Postępy w wyzwaniu |
+| Research Point | punkt badań (PB) | Badania we Śnie |
+| Exploration Point | punkt eksploracji | Wędrówka i poszukiwania |
+| Trick / signature trick | numer / popisowy numer | Występy cyrkowe |
+| organized workers / organized specialists | zorganizowani robotnicy / zorganizowani specjaliści | Prace w Cytadeli Altaerein |
+
 ## Ekwipunek i aktywacja
 
 | EN | PL |

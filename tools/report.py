@@ -73,8 +73,39 @@ def summary(c):
             f'{c["description_same"]} / {c["description"]} | {c["prose"]} | {c["same"]} / {c["all"]}')
 
 
+# Wpisy potwierdzone po porównaniu całego pliku z EN. Sama różnica tekstów
+# ani pusta kolejka automatyczna nie oznacza zakończenia redakcji.
+REVIEWED = {
+    "pl.json", "action-pl.json", "kingmaker-pl.json", "re-pl.json",
+    "pf2e._packs-folders.json", "pf2e.actionspf2e.json", "pf2e.adventure-specific-actions.json",
+}
+
+
+def progress(entries, version):
+    packs = [stem + ".json" for stem, _, _ in entries]
+    folders = ["pf2e._packs-folders.json"]
+    unknown = REVIEWED.difference(packs, folders, UI_FILES.values())
+    if unknown:
+        raise ValueError(f"Brak plików po redakcji w aktualnym wydaniu: {sorted(unknown)}")
+    lines = [f"# Postęp tłumaczenia PF2e {version}", "",
+             "Zaznaczone pliki przetłumaczono i sprawdzono w całości. Pozostałe zawierają już polskie teksty "
+             "i czekają na pełną korektę z oryginałem. [Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.", ""]
+    for title, files, directory in [
+        ("Interfejs", list(UI_FILES.values()), "lang/pl"),
+        ("Foldery kompendiów", folders, "lang/pl/compendium"),
+        ("Kompendia systemu", packs, "lang/pl/compendium"),
+    ]:
+        lines.extend([f"## {title} ({len(REVIEWED.intersection(files))} z {len(files)})", ""])
+        for name in files:
+            mark = "x" if name in REVIEWED else " "
+            lines.append(f"- [{mark}] [`{name}`]({directory}/{name})")
+        lines.append("")
+    return "\n".join(lines)
+
+
 def render(review=None):
-    versions = read(ROOT / "addons/sources.json")
+    manifest = read(ROOT / "module.json")
+    version = next(s["compatibility"]["verified"] for s in manifest["relationships"]["systems"] if s["id"] == "pf2e")
     groups = {}
     glossary = {}
     interface = {}
@@ -87,7 +118,7 @@ def render(review=None):
     ui = sum(interface.values(), Counter())
     report = [
         "# Stan polskiego tłumaczenia", "",
-        f'Foundry {versions["foundry"]} · PF2e {versions["pf2e"]} · liczba dodatków {len(versions["modules"])}', "",
+        f'Foundry {manifest["compatibility"]["verified"]} · PF2e {version} · [Postęp tłumaczenia](POSTEP.md)', "",
         f'Interfejs systemu zawiera **{ui["all"]}** pól tekstowych. '
         f'W **{ui["all"] - ui["same"]}** polska wartość różni się od angielskiej. '
         f'W **{ui["same"]}** jest identyczna.', "",
@@ -109,26 +140,26 @@ def render(review=None):
         "Pomija mapowania Babele oraz osobny plik folderów systemu. "
         "Wiersz z 0 / 0 oznacza brak takiego pola, np. aktorzy mają notatki zamiast głównego opisu.", "",
         "W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. "
-        "W [wykazie dodatków](addons/README.md) znajdują się wersje, źródła i uzasadnienia zmian.", "",
+        "Tłumaczenia dodatków znajdują się w [osobnym repozytorium](https://github.com/Lioheart/lang-pl-addons-pf2e).", "",
     ]
-    for folder, title in [("lang", "System"), ("addons", "Dodatki")]:
-        entries = list(documents(ROOT / folder, groups, review))
-        total = sum((counts for _, _, counts in entries), Counter())
-        report.extend([
-            f"## {title} ({len(entries)} kompendiów)", "",
-            "| Plik | Dokumenty | Nazwy EN = PL | Opisy EN = PL | Opisy do przeglądu | Wszystkie pola EN = PL |",
-            "|---|---:|---:|---:|---:|---:|",
-            f"| **Razem** | {summary(total)} |"
-        ])
-        for stem, label, count in entries:
-            report.append(f"| [`{stem}`]({folder}/pl/compendium/{stem}.json) | {summary(count)} |")
-        report.append("")
+    entries = list(documents(ROOT / "lang", groups, review))
+    total = sum((counts for _, _, counts in entries), Counter())
+    report.extend([
+        f"## System ({len(entries)} kompendiów)", "",
+        "| Plik | Dokumenty | Nazwy EN = PL | Opisy EN = PL | Opisy do przeglądu | Wszystkie pola EN = PL |",
+        "|---|---:|---:|---:|---:|---:|",
+        f"| **Razem** | {summary(total)} |"
+    ])
+    for stem, label, count in entries:
+        report.append(f"| [`{stem}`](lang/pl/compendium/{stem}.json) | {summary(count)} |")
+    report.append("")
     for group in GLOSSARY_PACKS:
         label, pairs = groups[group]
         glossary[label] = dict(sorted(pairs.items(), key=lambda pair: pair[0].casefold()))
     print(f"Glosariusz zawiera {sum(map(len, glossary.values()))} haseł w {len(glossary)} działach.")
     return {"glossary.json": json.dumps(glossary, indent=2, ensure_ascii=False) + "\n",
-            "RAPORT.md": "\n".join(report)}
+            "RAPORT.md": "\n".join(report),
+            "POSTEP.md": progress(entries, version)}
 
 
 def main():
@@ -153,7 +184,7 @@ def main():
             writer.writerow(["Katalog", "Kompendium", "Klucz Babele", "Nazwa EN", "Nazwa PL",
                              "Znaki opisu EN z HTML", "Identyczne pole EN i PL"])
             for row in review:
-                # Nazwy dodatków mogą zaczynać się od znaku formuły arkusza.
+                # Nazwy dokumentów mogą zaczynać się od znaku formuły arkusza.
                 writer.writerow("'" + cell if isinstance(cell, str) and cell.lstrip().startswith(("=", "+", "-", "@"))
                                 else cell for cell in row)
         print(f"Lista do przeglądu – {len(review)} opisów w {path}")

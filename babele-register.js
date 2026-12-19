@@ -53,9 +53,6 @@ pf2eText.extract = (value, _source, _pack, { field }) => {
 
 Hooks.once("babele.init", (babele) => {
     if (game.system.id !== "pf2e") return;
-    const dirs = ["lang/pl/compendium"];
-    // The standalone module owns its setting for opting out of add-on translations.
-    if (!game.modules.get("lang-pl-addons-pf2e")?.active) dirs.push("addons/pl/compendium");
-    babele.register({ module: MODULE_ID, lang: "pl", dirs });
+    babele.register({ module: MODULE_ID, lang: "pl", dirs: ["lang/pl/compendium"] });
     babele.registerConverters({ pf2eText });
 });

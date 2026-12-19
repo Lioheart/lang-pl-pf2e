@@ -1,6 +1,6 @@
 # Stan polskiego tłumaczenia
 
-Foundry 14.371 · PF2e 8.7.2 · liczba dodatków 23
+Foundry 14.371 · PF2e 8.7.2 · [Postęp tłumaczenia](POSTEP.md)
 
 Interfejs systemu zawiera **12406** pól tekstowych. W **11807** polska wartość różni się od angielskiej. W **599** jest identyczna.
 
@@ -19,19 +19,19 @@ Pusta kolejka oznacza, że nie znaleziono opisów z niezmienioną prozą. Test n
 
 Nazwy i opisy obejmują tylko dokumenty główne. Ostatnia kolumna uwzględnia również elementy osadzone, notatki, reguły, strony dzienników, wyniki tabel i nazwy folderów. Pomija mapowania Babele oraz osobny plik folderów systemu. Wiersz z 0 / 0 oznacza brak takiego pola, np. aktorzy mają notatki zamiast głównego opisu.
 
-W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. W [wykazie dodatków](addons/README.md) znajdują się wersje, źródła i uzasadnienia zmian.
+W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. Tłumaczenia dodatków znajdują się w [osobnym repozytorium](https://github.com/Lioheart/lang-pl-addons-pf2e).
 
 ## System (100 kompendiów)
 
 | Plik | Dokumenty | Nazwy EN = PL | Opisy EN = PL | Opisy do przeglądu | Wszystkie pola EN = PL |
 |---|---:|---:|---:|---:|---:|
-| **Razem** | 30413 | 6771 / 30413 | 19 / 21926 | 0 | 58605 / 199230 |
+| **Razem** | 30413 | 6771 / 30413 | 19 / 21926 | 0 | 58587 / 199230 |
 | [`pf2e.abomination-vaults-bestiary`](lang/pl/compendium/pf2e.abomination-vaults-bestiary.json) | 112 | 41 / 112 | 0 / 0 | 0 | 387 / 2576 |
 | [`pf2e.action-macros`](lang/pl/compendium/pf2e.action-macros.json) | 71 | 0 / 71 | 0 / 0 | 0 | 0 / 72 |
 | [`pf2e.actionspf2e`](lang/pl/compendium/pf2e.actionspf2e.json) | 592 | 0 / 592 | 0 / 592 | 0 | 35 / 1416 |
-| [`pf2e.adventure-specific-actions`](lang/pl/compendium/pf2e.adventure-specific-actions.json) | 208 | 0 / 208 | 0 / 208 | 0 | 2 / 426 |
+| [`pf2e.adventure-specific-actions`](lang/pl/compendium/pf2e.adventure-specific-actions.json) | 208 | 0 / 208 | 0 / 208 | 0 | 0 / 426 |
 | [`pf2e.age-of-ashes-bestiary`](lang/pl/compendium/pf2e.age-of-ashes-bestiary.json) | 130 | 127 / 130 | 0 / 0 | 0 | 1424 / 2935 |
-| [`pf2e.agents-of-edgewatch-bestiary`](lang/pl/compendium/pf2e.agents-of-edgewatch-bestiary.json) | 184 | 181 / 184 | 0 / 0 | 0 | 1865 / 3808 |
+| [`pf2e.agents-of-edgewatch-bestiary`](lang/pl/compendium/pf2e.agents-of-edgewatch-bestiary.json) | 184 | 181 / 184 | 0 / 0 | 0 | 1863 / 3808 |
 | [`pf2e.ancestries`](lang/pl/compendium/pf2e.ancestries.json) | 54 | 33 / 54 | 0 / 54 | 0 | 33 / 109 |
 | [`pf2e.ancestryfeatures`](lang/pl/compendium/pf2e.ancestryfeatures.json) | 56 | 0 / 56 | 0 / 56 | 0 | 22 / 154 |
 | [`pf2e.backgrounds`](lang/pl/compendium/pf2e.backgrounds.json) | 547 | 2 / 547 | 0 / 547 | 0 | 19 / 1581 |
@@ -55,7 +55,7 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 | [`pf2e.dawn-of-the-frogs`](lang/pl/compendium/pf2e.dawn-of-the-frogs.json) | 18 | 17 / 18 | 0 / 0 | 0 | 74 / 187 |
 | [`pf2e.deities`](lang/pl/compendium/pf2e.deities.json) | 483 | 387 / 483 | 0 / 483 | 0 | 387 / 1002 |
 | [`pf2e.equipment-effects`](lang/pl/compendium/pf2e.equipment-effects.json) | 773 | 0 / 773 | 0 / 773 | 0 | 14 / 1590 |
-| [`pf2e.equipment-srd`](lang/pl/compendium/pf2e.equipment-srd.json) | 6005 | 68 / 6005 | 15 / 5806 | 0 | 187 / 12061 |
+| [`pf2e.equipment-srd`](lang/pl/compendium/pf2e.equipment-srd.json) | 6005 | 68 / 6005 | 15 / 5806 | 0 | 173 / 12061 |
 | [`pf2e.extinction-curse-bestiary`](lang/pl/compendium/pf2e.extinction-curse-bestiary.json) | 162 | 160 / 162 | 0 / 0 | 0 | 1600 / 3433 |
 | [`pf2e.fall-of-plaguestone-bestiary`](lang/pl/compendium/pf2e.fall-of-plaguestone-bestiary.json) | 24 | 21 / 24 | 0 / 0 | 0 | 116 / 240 |
 | [`pf2e.familiar-abilities`](lang/pl/compendium/pf2e.familiar-abilities.json) | 117 | 0 / 117 | 0 / 117 | 0 | 0 / 238 |
@@ -126,87 +126,3 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 | [`pf2e.vehicles`](lang/pl/compendium/pf2e.vehicles.json) | 100 | 6 / 100 | 0 / 69 | 0 | 147 / 935 |
 | [`pf2e.war-of-immortals-bestiary`](lang/pl/compendium/pf2e.war-of-immortals-bestiary.json) | 16 | 15 / 16 | 0 / 0 | 0 | 189 / 368 |
 | [`pf2e.wardens-of-wildwood-bestiary`](lang/pl/compendium/pf2e.wardens-of-wildwood-bestiary.json) | 90 | 86 / 90 | 0 / 0 | 0 | 671 / 1377 |
-
-## Dodatki (78 kompendiów)
-
-| Plik | Dokumenty | Nazwy EN = PL | Opisy EN = PL | Opisy do przeglądu | Wszystkie pola EN = PL |
-|---|---:|---:|---:|---:|---:|
-| **Razem** | 3445 | 153 / 3445 | 14 / 2754 | 0 | 575 / 8293 |
-| [`kctg-2e.kctg-2e-armaments`](addons/pl/compendium/kctg-2e.kctg-2e-armaments.json) | 109 | 1 / 109 | 0 / 109 | 0 | 1 / 224 |
-| [`kctg-2e.kctg-2e`](addons/pl/compendium/kctg-2e.kctg-2e.json) | 1067 | 53 / 1067 | 2 / 1067 | 0 | 55 / 2166 |
-| [`pf2e-alchemist-remaster-ducttape.alchemist-duct-tape-items`](addons/pl/compendium/pf2e-alchemist-remaster-ducttape.alchemist-duct-tape-items.json) | 9 | 0 / 9 | 0 / 6 | 0 | 0 / 22 |
-| [`pf2e-alchemist-remaster-ducttape.alchemist-duct-tape-journal`](addons/pl/compendium/pf2e-alchemist-remaster-ducttape.alchemist-duct-tape-journal.json) | 1 | 1 / 1 | 0 / 0 | 0 | 3 / 22 |
-| [`pf2e-alchemist-remaster-ducttape.alchemist-duct-tape-macros`](addons/pl/compendium/pf2e-alchemist-remaster-ducttape.alchemist-duct-tape-macros.json) | 9 | 0 / 9 | 0 / 0 | 0 | 0 / 11 |
-| [`pf2e-animal-companions.AC-Advanced-Maneuvers`](addons/pl/compendium/pf2e-animal-companions.AC-Advanced-Maneuvers.json) | 107 | 0 / 107 | 0 / 107 | 0 | 3 / 223 |
-| [`pf2e-animal-companions.AC-Ancestries-and-Class`](addons/pl/compendium/pf2e-animal-companions.AC-Ancestries-and-Class.json) | 111 | 11 / 111 | 0 / 111 | 0 | 23 / 258 |
-| [`pf2e-animal-companions.AC-Construct-Breakthroughs`](addons/pl/compendium/pf2e-animal-companions.AC-Construct-Breakthroughs.json) | 18 | 0 / 18 | 0 / 18 | 0 | 0 / 37 |
-| [`pf2e-animal-companions.AC-Construct-Companions`](addons/pl/compendium/pf2e-animal-companions.AC-Construct-Companions.json) | 7 | 0 / 7 | 0 / 6 | 0 | 0 / 16 |
-| [`pf2e-animal-companions.AC-Eidolons`](addons/pl/compendium/pf2e-animal-companions.AC-Eidolons.json) | 15 | 0 / 15 | 0 / 15 | 0 | 0 / 31 |
-| [`pf2e-animal-companions.AC-Evolution-Feats`](addons/pl/compendium/pf2e-animal-companions.AC-Evolution-Feats.json) | 34 | 0 / 34 | 0 / 34 | 0 | 0 / 77 |
-| [`pf2e-animal-companions.AC-Feats`](addons/pl/compendium/pf2e-animal-companions.AC-Feats.json) | 30 | 0 / 30 | 0 / 30 | 0 | 4 / 75 |
-| [`pf2e-animal-companions.AC-Features`](addons/pl/compendium/pf2e-animal-companions.AC-Features.json) | 136 | 1 / 136 | 0 / 113 | 0 | 12 / 291 |
-| [`pf2e-animal-companions.AC-Followers`](addons/pl/compendium/pf2e-animal-companions.AC-Followers.json) | 10 | 2 / 10 | 0 / 10 | 0 | 54 / 81 |
-| [`pf2e-animal-companions.AC-Support`](addons/pl/compendium/pf2e-animal-companions.AC-Support.json) | 107 | 0 / 107 | 0 / 107 | 0 | 0 / 215 |
-| [`pf2e-animal-companions.AC-effects`](addons/pl/compendium/pf2e-animal-companions.AC-effects.json) | 94 | 0 / 94 | 0 / 94 | 0 | 49 / 265 |
-| [`pf2e-animist.effects`](addons/pl/compendium/pf2e-animist.effects.json) | 10 | 0 / 10 | 0 / 1 | 0 | 0 / 26 |
-| [`pf2e-automations.actions`](addons/pl/compendium/pf2e-automations.actions.json) | 1 | 0 / 1 | 0 / 1 | 0 | 0 / 3 |
-| [`pf2e-automations.effects`](addons/pl/compendium/pf2e-automations.effects.json) | 182 | 0 / 182 | 11 / 94 | 0 | 11 / 308 |
-| [`pf2e-automations.equipment`](addons/pl/compendium/pf2e-automations.equipment.json) | 5 | 0 / 5 | 0 / 3 | 0 | 0 / 9 |
-| [`pf2e-bestiary-tracking.pf2e-bestiary-tracking-macros`](addons/pl/compendium/pf2e-bestiary-tracking.pf2e-bestiary-tracking-macros.json) | 7 | 0 / 7 | 0 / 0 | 0 | 0 / 8 |
-| [`pf2e-flatcheck-helper.Effects`](addons/pl/compendium/pf2e-flatcheck-helper.Effects.json) | 3 | 0 / 3 | 0 / 0 | 0 | 0 / 4 |
-| [`pf2e-initiative-effect.initiative-effect`](addons/pl/compendium/pf2e-initiative-effect.initiative-effect.json) | 2 | 0 / 2 | 0 / 2 | 0 | 0 / 5 |
-| [`pf2e-item-activations.item-activations-effects`](addons/pl/compendium/pf2e-item-activations.item-activations-effects.json) | 9 | 0 / 9 | 0 / 9 | 0 | 1 / 25 |
-| [`pf2e-item-activations.item-activations`](addons/pl/compendium/pf2e-item-activations.item-activations.json) | 27 | 0 / 27 | 0 / 27 | 0 | 0 / 60 |
-| [`pf2e-jb2a-macros.Macros`](addons/pl/compendium/pf2e-jb2a-macros.Macros.json) | 63 | 0 / 63 | 0 / 0 | 0 | 0 / 64 |
-| [`pf2e-jb2a-macros.pf2e-actions`](addons/pl/compendium/pf2e-jb2a-macros.pf2e-actions.json) | 10 | 0 / 10 | 0 / 6 | 0 | 0 / 17 |
-| [`pf2e-jb2a-macros.pf2e-actors`](addons/pl/compendium/pf2e-jb2a-macros.pf2e-actors.json) | 1 | 0 / 1 | 0 / 0 | 0 | 0 / 3 |
-| [`pf2e-kineticists-companion.actors`](addons/pl/compendium/pf2e-kineticists-companion.actors.json) | 2 | 0 / 2 | 0 / 0 | 0 | 0 / 8 |
-| [`pf2e-kineticists-companion.items`](addons/pl/compendium/pf2e-kineticists-companion.items.json) | 17 | 0 / 17 | 0 / 17 | 0 | 0 / 51 |
-| [`pf2e-kingmaker-tools.kingmaker-tools-camping-effects`](addons/pl/compendium/pf2e-kingmaker-tools.kingmaker-tools-camping-effects.json) | 23 | 0 / 23 | 0 / 18 | 0 | 0 / 46 |
-| [`pf2e-kingmaker-tools.kingmaker-tools-journals`](addons/pl/compendium/pf2e-kingmaker-tools.kingmaker-tools-journals.json) | 7 | 0 / 7 | 0 / 0 | 0 | 61 / 136 |
-| [`pf2e-kingmaker-tools.kingmaker-tools-macros`](addons/pl/compendium/pf2e-kingmaker-tools.kingmaker-tools-macros.json) | 19 | 0 / 19 | 0 / 0 | 0 | 0 / 20 |
-| [`pf2e-kingmaker-tools.kingmaker-tools-meal-effects`](addons/pl/compendium/pf2e-kingmaker-tools.kingmaker-tools-meal-effects.json) | 167 | 2 / 167 | 0 / 167 | 0 | 2 / 485 |
-| [`pf2e-kingmaker-tools.kingmaker-tools-random-encounters`](addons/pl/compendium/pf2e-kingmaker-tools.kingmaker-tools-random-encounters.json) | 20 | 0 / 20 | 0 / 0 | 0 | 0 / 177 |
-| [`pf2e-kingmaker-tools.kingmaker-tools-rolltables`](addons/pl/compendium/pf2e-kingmaker-tools.kingmaker-tools-rolltables.json) | 3 | 0 / 3 | 0 / 0 | 0 | 44 / 60 |
-| [`pf2e-kingmaker-tools.kingmaker-tools-structures`](addons/pl/compendium/pf2e-kingmaker-tools.kingmaker-tools-structures.json) | 101 | 4 / 101 | 0 / 0 | 0 | 8 / 405 |
-| [`pf2e-kingmaker-tools.kingmaker-tools-weather-effects`](addons/pl/compendium/pf2e-kingmaker-tools.kingmaker-tools-weather-effects.json) | 4 | 0 / 4 | 0 / 4 | 0 | 0 / 13 |
-| [`pf2e-macros.effects`](addons/pl/compendium/pf2e-macros.effects.json) | 11 | 0 / 11 | 0 / 8 | 0 | 0 / 20 |
-| [`pf2e-macros.macros`](addons/pl/compendium/pf2e-macros.macros.json) | 44 | 0 / 44 | 0 / 0 | 0 | 0 / 45 |
-| [`pf2e-playtest-data.rr-playtest-actions`](addons/pl/compendium/pf2e-playtest-data.rr-playtest-actions.json) | 11 | 0 / 11 | 0 / 11 | 0 | 2 / 29 |
-| [`pf2e-playtest-data.rr-playtest-class-feats`](addons/pl/compendium/pf2e-playtest-data.rr-playtest-class-feats.json) | 91 | 0 / 91 | 0 / 91 | 0 | 13 / 246 |
-| [`pf2e-playtest-data.rr-playtest-class-features`](addons/pl/compendium/pf2e-playtest-data.rr-playtest-class-features.json) | 38 | 0 / 38 | 0 / 38 | 0 | 12 / 92 |
-| [`pf2e-playtest-data.rr-playtest-classes`](addons/pl/compendium/pf2e-playtest-data.rr-playtest-classes.json) | 2 | 0 / 2 | 0 / 2 | 0 | 0 / 5 |
-| [`pf2e-playtest-data.rr-playtest-effects`](addons/pl/compendium/pf2e-playtest-data.rr-playtest-effects.json) | 18 | 0 / 18 | 0 / 18 | 0 | 7 / 44 |
-| [`pf2e-playtest-data.rr-playtest-journals`](addons/pl/compendium/pf2e-playtest-data.rr-playtest-journals.json) | 1 | 0 / 1 | 0 / 0 | 0 | 2 / 6 |
-| [`pf2e-ranged-combat.effects`](addons/pl/compendium/pf2e-ranged-combat.effects.json) | 14 | 0 / 14 | 0 / 14 | 0 | 0 / 62 |
-| [`pf2e-ranged-combat.feats`](addons/pl/compendium/pf2e-ranged-combat.feats.json) | 2 | 0 / 2 | 0 / 2 | 0 | 15 / 20 |
-| [`pf2e-ranged-combat.macros`](addons/pl/compendium/pf2e-ranged-combat.macros.json) | 15 | 0 / 15 | 0 / 0 | 0 | 0 / 20 |
-| [`pf2e-reaction.reaction-effects`](addons/pl/compendium/pf2e-reaction.reaction-effects.json) | 4 | 0 / 4 | 0 / 3 | 0 | 0 / 8 |
-| [`pf2e-relics.relic-effects`](addons/pl/compendium/pf2e-relics.relic-effects.json) | 30 | 0 / 30 | 0 / 27 | 0 | 0 / 71 |
-| [`pf2e-relics.relic-examples`](addons/pl/compendium/pf2e-relics.relic-examples.json) | 4 | 0 / 4 | 0 / 4 | 0 | 2 / 13 |
-| [`pf2e-relics.relic-gifts`](addons/pl/compendium/pf2e-relics.relic-gifts.json) | 124 | 1 / 124 | 0 / 124 | 0 | 2 / 344 |
-| [`pf2e-relics.relic-journals`](addons/pl/compendium/pf2e-relics.relic-journals.json) | 4 | 0 / 4 | 0 / 0 | 0 | 1 / 35 |
-| [`pf2e-relics.relic-macros`](addons/pl/compendium/pf2e-relics.relic-macros.json) | 1 | 0 / 1 | 0 / 0 | 0 | 0 / 2 |
-| [`pf2e-specific-familiars.specific-familiars-abilities`](addons/pl/compendium/pf2e-specific-familiars.specific-familiars-abilities.json) | 37 | 0 / 37 | 0 / 37 | 0 | 0 / 86 |
-| [`pf2e-specific-familiars.specific-familiars-actions`](addons/pl/compendium/pf2e-specific-familiars.specific-familiars-actions.json) | 27 | 0 / 27 | 0 / 27 | 0 | 0 / 58 |
-| [`pf2e-specific-familiars.specific-familiars-effects`](addons/pl/compendium/pf2e-specific-familiars.specific-familiars-effects.json) | 24 | 0 / 24 | 0 / 24 | 0 | 0 / 65 |
-| [`pf2e-specific-familiars.specific-familiars-equipments`](addons/pl/compendium/pf2e-specific-familiars.specific-familiars-equipments.json) | 7 | 0 / 7 | 0 / 7 | 0 | 0 / 15 |
-| [`pf2e-specific-familiars.specific-familiars-feats`](addons/pl/compendium/pf2e-specific-familiars.specific-familiars-feats.json) | 1 | 0 / 1 | 0 / 1 | 0 | 0 / 3 |
-| [`pf2e-specific-familiars.specific-familiars`](addons/pl/compendium/pf2e-specific-familiars.specific-familiars.json) | 51 | 6 / 51 | 0 / 51 | 0 | 6 / 110 |
-| [`pf2e-summons-assistant.pf2e-summons-assistant-actors`](addons/pl/compendium/pf2e-summons-assistant.pf2e-summons-assistant-actors.json) | 79 | 0 / 79 | 0 / 0 | 0 | 103 / 526 |
-| [`pf2e-summons-assistant.pf2e-summons-assistant-items`](addons/pl/compendium/pf2e-summons-assistant.pf2e-summons-assistant-items.json) | 29 | 0 / 29 | 1 / 29 | 0 | 1 / 75 |
-| [`pf2e-summons-assistant.summons-assistant-macros`](addons/pl/compendium/pf2e-summons-assistant.summons-assistant-macros.json) | 3 | 0 / 3 | 0 / 0 | 0 | 0 / 4 |
-| [`pf2e-summons-helper.summons-actors`](addons/pl/compendium/pf2e-summons-helper.summons-actors.json) | 1 | 0 / 1 | 0 / 0 | 0 | 0 / 3 |
-| [`pf2e-summons-helper.summons-effect`](addons/pl/compendium/pf2e-summons-helper.summons-effect.json) | 1 | 0 / 1 | 0 / 0 | 0 | 0 / 2 |
-| [`pf2e-summons-helper.summons-macros`](addons/pl/compendium/pf2e-summons-helper.summons-macros.json) | 1 | 0 / 1 | 0 / 0 | 0 | 0 / 2 |
-| [`pf2e-thaum-vuln.mysurvives-thaumaturge-macros`](addons/pl/compendium/pf2e-thaum-vuln.mysurvives-thaumaturge-macros.json) | 13 | 0 / 13 | 0 / 0 | 0 | 0 / 14 |
-| [`pf2e-thaum-vuln.thaumaturge-effects`](addons/pl/compendium/pf2e-thaum-vuln.thaumaturge-effects.json) | 40 | 0 / 40 | 0 / 28 | 0 | 3 / 101 |
-| [`pf2e-trigger-trove.auxiliary-items`](addons/pl/compendium/pf2e-trigger-trove.auxiliary-items.json) | 10 | 0 / 10 | 0 / 10 | 0 | 4 / 25 |
-| [`pf2e-trigger-trove.trigger-macros`](addons/pl/compendium/pf2e-trigger-trove.trigger-macros.json) | 1 | 0 / 1 | 0 / 0 | 0 | 0 / 2 |
-| [`xdy-pf2e-workbench.asymonous-benefactor-macros-internal`](addons/pl/compendium/xdy-pf2e-workbench.asymonous-benefactor-macros-internal.json) | 63 | 63 / 63 | 0 / 0 | 0 | 63 / 64 |
-| [`xdy-pf2e-workbench.asymonous-benefactor-macros`](addons/pl/compendium/xdy-pf2e-workbench.asymonous-benefactor-macros.json) | 63 | 0 / 63 | 0 / 0 | 0 | 0 / 64 |
-| [`xdy-pf2e-workbench.xdy-customizable-macros`](addons/pl/compendium/xdy-pf2e-workbench.xdy-customizable-macros.json) | 5 | 5 / 5 | 0 / 0 | 0 | 5 / 6 |
-| [`xdy-pf2e-workbench.xdy-internal-tables`](addons/pl/compendium/xdy-pf2e-workbench.xdy-internal-tables.json) | 1 | 1 / 1 | 0 / 1 | 0 | 1 / 3 |
-| [`xdy-pf2e-workbench.xdy-internal-utility-macros`](addons/pl/compendium/xdy-pf2e-workbench.xdy-internal-utility-macros.json) | 2 | 2 / 2 | 0 / 0 | 0 | 2 / 3 |
-| [`xdy-pf2e-workbench.xdy-pf2e-workbench-items`](addons/pl/compendium/xdy-pf2e-workbench.xdy-pf2e-workbench-items.json) | 21 | 0 / 21 | 0 / 21 | 0 | 0 / 48 |
-| [`xdy-pf2e-workbench.xdy-pf2e-workbench-macros`](addons/pl/compendium/xdy-pf2e-workbench.xdy-pf2e-workbench-macros.json) | 4 | 0 / 4 | 0 / 0 | 0 | 0 / 5 |

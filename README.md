@@ -2,7 +2,7 @@
 
 Moduł `lang-pl-pf2e` do Foundry VTT 14.371. Źródłem obecnego wydania jest [PF2e 8.7.2](https://github.com/foundryvtt/pf2e/releases/tag/pf2e-8.7.2). Moduł korzysta z [Babele 2.9.1](https://foundryvtt.com/packages/babele) oraz wymaganej przez Babele biblioteki [libWrapper](https://foundryvtt.com/packages/lib-wrapper).
 
-[Glosariusz](GLOSARIUSZ.md) · [Indeks EN → PL](glossary.json) · [Raport językowy](RAPORT.md) · [Zgodność dodatków](addons/README.md)
+[Glosariusz](GLOSARIUSZ.md) · [Indeks EN → PL](glossary.json) · [Raport językowy](RAPORT.md) · [Postęp tłumaczenia](POSTEP.md) · [Dodatki](https://github.com/Lioheart/lang-pl-addons-pf2e)
 
 ## Instalacja
 
@@ -10,7 +10,7 @@ Moduł `lang-pl-pf2e` do Foundry VTT 14.371. Źródłem obecnego wydania jest [P
 2. Umieść pliki modułu z wydania na GitHubie w katalogu `Data/modules/lang-pl-pf2e`. Manifest powinien znajdować się pod ścieżką `Data/modules/lang-pl-pf2e/module.json`.
 3. Uruchom Foundry z PF2e. Włącz libWrapper, Babele i polskie tłumaczenie. Ustaw język polski i przeładuj świat. Do tłumaczenia samego Foundry można dodatkowo użyć PolishCore.
 
-Paczka zawiera katalogi dla 23 zgodnych dodatków. Gdy w świecie działa osobny moduł `lang-pl-addons-pf2e`, to on dostarcza tłumaczenia dodatków. Aby użyć wersji z tej paczki, wyłącz osobny moduł. Nie musisz instalować wszystkich dodatków. Trzy dawne kompendia własne z makrami, efektami i pozycjami zostały pominięte.
+Polskie tłumaczenie systemu działa samodzielnie z Babele. Do tłumaczenia interfejsu i kompendiów dodatkowych modułów włącz osobno [lang-pl-addons-pf2e](https://github.com/Lioheart/lang-pl-addons-pf2e).
 
 ## Działanie w grze
 
@@ -21,15 +21,15 @@ Paczka zawiera katalogi dla 23 zgodnych dodatków. Gdy w świecie działa osobny
 - **Drużyna i pauza** korzystają z grafiki oryginalnego tłumaczenia. Podmiana ikony obejmuje tylko domyślny obraz PF2e. Przy uruchomieniu świata zapisuje ją aktywny MG. W ustawieniach można pozostawić obsługę grafiki pauzy modułowi Workbench lub Sundry.
 - **Czcionka** nagłówków korzystających ze zmiennej `--serif-condensed` to oryginalny Girassol Regular. Modesto Condensed pozostaje czcionką zapasową.
 
-Zadanie starego `module-translate.js` wykonują wpisy `languages` w [module.json](module.json). Foundry 14 dobiera pliki na podstawie systemu i aktywnych modułów. Dla Animist, Award XP oraz Wayfinder są pary EN/PL. Dla Kingmaker, Harrow i Tokens Characters zachowano starsze polskie teksty warunkowe bez aktualnych plików EN. Nie są objęte porównaniem językowym. Dawny wpis Starfinder Field Test nie miał w źródłach pliku PL.
+Wpisy `languages` w [module.json](module.json) wczytują cztery słowniki systemowe. Warunkowe słowniki dodatkowych modułów obsługuje manifest `lang-pl-addons-pf2e`.
 
 ## Skąd pochodzi przekład
 
 Porównano [starsze tłumaczenie 0.8.2.0](https://gitlab.com/bartlomiejbielecki/pf2e-polskie-tlumaczenie/-/tree/39cced7b043d9b4b60325a381c421d794e826f0e), [projekt Transifex](https://app.transifex.com/foundry_pl/pf2e-pl/content/) oraz [stary moduł dodatków](https://github.com/Lioheart/lang-pl-addons-pf2e). Eksport Transifex obejmował 185 zasobów w dwóch językach. Przy pierwszym przeniesieniu sprawdzano najpierw parę EN/PL z Transifex, następnie GitLab. Zmienione teksty porównywano z nowym źródłem. Dalsze aktualizacje w pierwszej kolejności zachowują ręczne poprawki z tego repozytorium.
 
-Źródła i przekłady znajdują się w `lang/en` i `lang/pl`, zgodnie z układem [projektu lang-pl-dnd5](https://github.com/Lioheart/lang-pl-dnd5). Tak jak w [starszym module z GitLaba](https://gitlab.com/bartlomiejbielecki/pf2e-polskie-tlumaczenie/-/blob/main/module.json) każdy z czterech słowników PF2e ma osobny wpis w [module.json](module.json). Kompendia systemu są w `lang/{en,pl}/compendium`, a kompendia dodatków w `addons/{en,pl}/compendium`.
+Źródła i przekłady znajdują się w `lang/en` i `lang/pl`, zgodnie z układem [projektu lang-pl-dnd5](https://github.com/Lioheart/lang-pl-dnd5). Tak jak w [starszym module z GitLaba](https://gitlab.com/bartlomiejbielecki/pf2e-polskie-tlumaczenie/-/blob/main/module.json) każdy z czterech słowników PF2e ma osobny wpis w [module.json](module.json). Kompendia systemu są w `lang/{en,pl}/compendium`.
 
-W wydaniu dla PF2e 8.7.2 uzupełniono 9544 główne opisy systemu i 524 opisy dodatków z kolejki wygenerowanej przez `tools/report.py`. Zakres obejmuje pole `entries → klucz dokumentu → description`. W innych polach, m.in. notatkach aktorów, stronach dzienników i opisach osadzonych przedmiotów, nadal mogą występować teksty angielskie. [Raport](RAPORT.md) podaje liczby dla poszczególnych kompendiów.
+W wydaniu dla PF2e 8.7.2 uzupełniono 9544 główne opisy systemu z kolejki wygenerowanej przez `tools/report.py`. Zakres obejmuje pole `entries → klucz dokumentu → description`. W innych polach, m.in. notatkach aktorów, stronach dzienników i opisach osadzonych przedmiotów, nadal mogą występować teksty angielskie. [Raport](RAPORT.md) podaje liczby dla poszczególnych kompendiów.
 
 **Status redakcyjny.** Przy tłumaczeniu wykorzystano glosariusz, powtarzające się fragmenty wcześniejszego przekładu i lokalny model [OPUS-MT EN–PL z projektu Tatoeba Translation Challenge](https://github.com/Helsinki-NLP/Tatoeba-Challenge/tree/master/models/eng-pol) zespołu Helsinki-NLP (opus-2021-02-19, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Wagi modelu nie wchodzą w skład modułu. Całą kolejkę sprawdzono automatycznie. Korekta językowa objęła część tekstów. Przed publikacją wskazana jest dalsza redakcja zwłaszcza opisów ekwipunku, zaklęć i atutów. Do porównania z oryginałem służą katalogi EN oraz przycisk PL / EN na przedmiotach.
 
@@ -39,34 +39,38 @@ Dwa niejasne sformułowania w źródle rozstrzygnięto redakcyjnie. W opisie **W
 
 W [kompendium bóstw](lang/pl/compendium/pf2e.deities.json) wielokropek w opisie Zibika oznacza urwane zdanie w wydaniu angielskim. Wpis *Shoanti Animism* ma puste pola edyktów i anatemy. We wpisach *Neshen* i *Yig* pola tytułu oraz obszarów zainteresowania powtarzają tę samą treść. Zachowano dane z wydania PF2e bez dopisywania brakujących zasad. W opisie Zogmugot ogólniej oddano wzmiankę o ryzyku utonięcia.
 
-W dodatkach skorygowano omyłki w opisach *Unicorn*, *Sharpshooter* i *Effect: Iridescent Salamander Support Benefit*. W 15 opisach wyposażenia skrócono część techniczną, zachowując reguły gry. Dotyczy to wpisów *Blunderbuss*, *Boarding Pike*, *Boarding Poleaxe*, *Buccaneer Musket*, *Carronade*, *Dragon Pistol*, *Grappling Hook*, *Grenado*, *Halberd*, *Hand Mortar*, *Powder Keg*, *Sawback Cutlass*, *Sea Service Pistol*, *Throwing Knives* i *Ratter's Poison*. Pliki źródłowe EN pozostały bez zmian.
+[Lista plików](POSTEP.md) rozróżnia pełną redakcję z oryginałem i wstępne tłumaczenie. Po sprawdzeniu kolejnego pliku dopisz jego nazwę do `REVIEWED` w [tools/report.py](tools/report.py) i uruchom `python3 tools/report.py`. Przy zmianie wydania ponownie sprawdź wpisy, których źródła się zmieniły.
+
+### Akcje z przygód
+
+W [akcjach z przygód](lang/pl/compendium/pf2e.adventure-specific-actions.json) przyjęto dwie poprawki redakcyjne. W *Recruit Wildlife* sukces odsyła do krytycznego sukcesu, bo tylko tam opisano wspomniany atak wilkoworów. W *Loot the Vaults* podpis „Pas Długiego Życia” odpowiada przedmiotowi wskazanemu przez UUID.
+
+Zachowano rozbieżności wydania 8.7.2 tam, gdzie zmiana mogłaby wpłynąć na zasady. W *Glimpses to Beyond* zmysł jest precyzyjny, a ustalenie położenia Niewykrytej istoty nadal wymaga Szukania. W *Post Snipers* występują dwie nazwy oddziału, Strażnicy i Łowcy Narlmarchy. W *Shortcut Through the Wastes* opis mówi o poziomach 7–8, a nagłówki tabeli podają 1–2 i 3–4.
 
 ## Aktualizacja tłumaczenia
 
-Wymagany jest Python 3.10 lub nowszy. Sam eksport systemu, kontrola danych, glosariusz i budowa paczki działają z biblioteką standardową. Odczyt kompendiów dodatków wymaga `plyvel` i LevelDB. Eksport z Transifex wymaga pozostałych pakietów z [requirements.txt](requirements.txt).
+Wymagany jest Python 3.10 lub nowszy. Eksport systemu, kontrola danych i aktualizacja glosariusza korzystają z biblioteki standardowej. Tylko eksport z Transifex wymaga pakietów z [requirements.txt](requirements.txt).
 
 ```bash
 python3 -m pip install -r requirements.txt
 python3 tools/update.py --output .cache/nowe
 ```
 
-[Skrypt aktualizacji](tools/update.py) pobiera stabilne wydanie z tagiem `pf2e-X.Y.Z`, sprawdza listę dodatków, przygotowuje nowe EN i PL, a następnie porównuje pary plików. Używa nowego katalogu roboczego i nie nadpisuje istniejącego wyniku. Przy zmianie zgodności dodatków audyt wskazuje wpisy do sprawdzenia w [modules.json](addons/modules.json). Po weryfikacji wyników przenieś razem sprawdzone katalogi językowe i indeks dodatków, zaktualizuj wersje w manifeście i ponownie wygeneruj raport.
+[Skrypt aktualizacji](tools/update.py) pobiera stabilne wydanie z tagiem `pf2e-X.Y.Z`, przygotowuje nowe EN i PL, a następnie porównuje pary plików. Używa nowego katalogu roboczego i nie nadpisuje istniejącego wyniku. Po weryfikacji przenieś razem sprawdzone katalogi językowe, zaktualizuj wersje w manifeście i ponownie wygeneruj raport.
 
 ```bash
-# Tylko system, z wybranym wydaniem
-python3 tools/update.py --system-only --tag pf2e-8.7.2 --output .cache/system-8.7.2
+# Wybrane wydanie systemu
+python3 tools/update.py --tag pf2e-8.7.2 --output .cache/system-8.7.2
 
-# Pełny przebieg offline z archiwami dostępnymi lokalnie
-python3 tools/update.py --release .cache/pf2e-8.7.2 --archives .cache/archiwa-dodatkow --output .cache/offline
+# Przebieg offline z wydaniem dostępnym lokalnie
+python3 tools/update.py --release .cache/pf2e-8.7.2 --output .cache/offline
 
 # Poszczególne etapy
 python3 pf2e.py --save-release .cache --output .cache/eksport/en
-python3 pf2e_addons.py --audit
-python3 pf2e_addons.py --target .cache/dodatki
 python3 tools/localize.py migrate --source .cache/eksport/en --target .cache/eksport/pl --old lang
 ```
 
-Skrypt [pf2e.py](pf2e.py) pomija wydania SF2e, testowe, robocze i te bez `json-assets.zip`. Bez `--output` zapisuje bezpośrednio do `lang/en`. W trybie offline `--release` skryptu aktualizacji oznacza katalog z `system.json` i `json-assets.zip`. Opcja `--archives` wskazuje katalog plików `<id-dodatku>.zip`. Szczegóły działania eksportera dodatków opisuje [osobna instrukcja](addons/README.md).
+Skrypt [pf2e.py](pf2e.py) pomija wydania SF2e, testowe, robocze i te bez `json-assets.zip`. Bez `--output` zapisuje bezpośrednio do `lang/en`. W trybie offline `--release` skryptu aktualizacji oznacza katalog z `system.json` i `json-assets.zip`.
 
 ### Opcjonalny import z Transifex
 
@@ -110,7 +114,6 @@ W tłumaczeniu poprawiono m.in. uszkodzone znaczniki HTML w opisie Tropienia. Dl
 ```bash
 python3 -m unittest discover -s tests
 python3 tools/localize.py check --report /tmp/pf2e-przeglad.tsv
-python3 tools/localize.py check --source addons/en --target addons/pl
 python3 tools/report.py --queue
 python3 tools/report.py --check
 ```
@@ -125,7 +128,7 @@ python3 tools/check_descriptions.py dist/opisy-przed-edycja.tsv --comparison dis
 
 Przed rozpoczęciem nowej partii przekładu zachowaj kopię tego wykazu. Po edycji uruchom np. `python3 tools/check_descriptions.py dist/opisy-przed-edycja.tsv`, podając ścieżkę do zachowanej kopii. Skrypt sprawdza każdą wskazaną pozycję, także po jej zniknięciu z bieżącej kolejki. Porównuje kolejność znaczników i poleceń, glify akcji, liczby w prozie, zapisy kości i znaki modyfikatorów. Sygnalizuje też podejrzane zamiany stóp na metry. Rozbieżność może wynikać z poprawnej zmiany zapisu, np. liczebnika słownego na cyfry. Wynik wymaga wtedy porównania obu wersji.
 
-Kontrola porównuje strukturę, typy, mapowania, składnię odsyłaczy, parametry rzutów i równowagę znaczników HTML. Pliki z powtórzonymi kluczami są odrzucane. Skrypt budujący sprawdza sumy kontrolne angielskich katalogów dodatków, pliki manifestu i integralność wynikowego ZIP. Archiwum zawiera tylko pliki modułu i informacje licencyjne.
+Kontrola porównuje strukturę, typy, mapowania, składnię odsyłaczy, parametry rzutów i równowagę znaczników HTML. Pliki z powtórzonymi kluczami są odrzucane.
 
 Testy JavaScript można uruchomić przez `node tests/foundry.mjs`. Integracja z bibliotekami Foundry i Babele wymaga lokalnej instalacji oraz Node.js obsługującego moduły ES, np. Node.js 22. Wskaż katalog aplikacji zawierający `common/`, katalog Babele i katalog z `system.json` oraz rozpakowanym `packs/` z tego samego wydania. Bez tych ścieżek odpowiednie testy integracyjne są pomijane.
 
@@ -136,13 +139,13 @@ export PF2E_JSON=/ścieżka/do/rozpakowanego/wydania
 node tests/foundry.mjs
 
 # Opcjonalnie dołącz dokumenty z tych samych archiwów dodatków co eksport
-python3 tests/addon_documents.py .cache/archiwa-dodatkow > .cache/dokumenty.jsonl
+python3 ../lang-pl-addons-pf2e/tests/addon_documents.py .cache/archiwa-dodatkow > .cache/dokumenty.jsonl
 export ADDON_DOCUMENTS=.cache/dokumenty.jsonl
 node tests/catalogs.mjs
 ```
 
-Test katalogów przepuszcza dokumenty systemu i opcjonalnie dodatków przez rzeczywisty mechanizm mapowania Babele. Dla PF2e 8.7.2 i zestawu z [sources.json](addons/sources.json) sprawdzono 33 858 dokumentów ze 178 kompendiów. Testy nie otwierają świata. Przed publikacją warto jeszcze sprawdzić w testowym świecie karty aktora, przełącznik języka, czat, przeglądarkę zaklęć, pauzę i ikonę drużyny.
+Test katalogów przepuszcza dokumenty systemu i opcjonalnie dodatków przez rzeczywisty mechanizm mapowania Babele. Dla PF2e 8.7.2 i zestawu z repozytorium `../lang-pl-addons-pf2e` sprawdzono 33 858 dokumentów ze 178 kompendiów. Testy nie otwierają świata. Przed publikacją warto jeszcze sprawdzić w testowym świecie karty aktora, przełącznik języka, czat, przeglądarkę zaklęć, pauzę i ikonę drużyny.
 
 ## Źródła i licencje
 
-Autorzy wcześniejszego przekładu są wymienieni w [manifeście](module.json). Z projektu zachowano [licencję kodu](LICENSE), czcionkę [Girassol](licenses/Girassol-OFL.txt) i grafiki. Tekstom PF2e towarzyszą dołączone do systemu [ORC License](licenses/ORCLicense.md) oraz [Open Game License](licenses/OpenGameLicense.md). Źródła dodatków znajdują się w [wykazie dostawców](addons/modules.json).
+Autorzy wcześniejszego przekładu są wymienieni w [manifeście](module.json). Z projektu zachowano [licencję kodu](LICENSE), czcionkę [Girassol](licenses/Girassol-OFL.txt) i grafiki. Tekstom PF2e towarzyszą dołączone do systemu [ORC License](licenses/ORCLicense.md) oraz [Open Game License](licenses/OpenGameLicense.md).

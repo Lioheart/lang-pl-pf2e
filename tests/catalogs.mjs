@@ -28,7 +28,7 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
     const inputs = manifest.packs.map(meta => ({ id: "pf2e." + meta.name, meta, root: "lang" }));
     if (ADDON_DOCUMENTS) {
         const raw = await readFile(ADDON_DOCUMENTS, "utf8");
-        for (const line of raw.trim().split("\n")) inputs.push({ ...JSON.parse(line), root: "addons" });
+        for (const line of raw.trim().split("\n")) inputs.push({ ...JSON.parse(line), root: "../lang-pl-addons-pf2e/translation_addons" });
     }
     game.packs = new Map(inputs.map(({ id, meta }) => [id, { documentName: meta.type }]));
     const groups = new Map();

@@ -1,6 +1,5 @@
 """Sprawdź katalogi i zbuduj instalacyjny ZIP bez narzędzi, kluczy API oraz archiwów źródłowych."""
 
-import hashlib
 import tempfile
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
@@ -18,18 +17,6 @@ def inventory(root):
     if manifest["id"] != "lang-pl-pf2e" or manifest.get("packs"):
         raise ValueError("Nieprawidłowy moduł językowy")
     check_manifest(manifest)
-    sources = read(root / "addons/sources.json")
-    systems = manifest["relationships"]["systems"]
-    system = next(entry for entry in systems if entry["id"] == "pf2e")
-    if (system["compatibility"]["verified"] != sources["pf2e"] or
-            manifest["compatibility"]["verified"] != sources["foundry"]):
-        raise ValueError("Manifest i wykaz kompendiów wskazują różne wersje")
-    if read(root / "addons/modules.json")["active"].keys() != sources["modules"].keys():
-        raise ValueError("Źródła nie odpowiadają aktywnym dodatkom")
-    en = root / "addons/en/compendium"
-    checksums = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in en.glob("*.json")}
-    if not checksums or checksums != sources["files"]:
-        raise ValueError("Niezgodne sumy kontrolne kompendiów dodatków")
     names = {
         Path("module.json"), Path("LICENSE"), Path("Girassol-Regular.ttf"), Path("babele-register.js"),
         *(Path("lang/en", name) for name in UI_FILES),
@@ -37,16 +24,13 @@ def inventory(root):
         Path("static/cover.webp"), Path("static/pathfinder_icon.svg"), Path("licenses/Girassol-OFL.txt"),
         Path("licenses/ORCLicense.md"), Path("licenses/OpenGameLicense.md")
     }
-    for pattern in ("scripts/*.js", "styles/*.css", "lang/en/modules/*.json",
-                    "lang/en/compendium/*.json", "lang/pl/compendium/*.json",
-                    "addons/en/compendium/*.json", "addons/pl/compendium/*.json"):
+    for pattern in ("scripts/*.js", "styles/*.css", "lang/en/compendium/*.json", "lang/pl/compendium/*.json"):
         names.update(path.relative_to(root) for path in root.glob(pattern))
     for language in manifest["languages"]:
         path = Path(language["path"])
         if language["lang"] != "pl" or language["system"] != "pf2e":
             raise ValueError(f"Niewłaściwe warunki języka w {path}")
-        module = language.get("module")
-        if module and path != Path("lang/pl/modules", f"{module}.json"):
+        if language.get("module") or path.parent != Path("lang/pl"):
             raise ValueError(f"Nieoczekiwana ścieżka {path}")
         names.add(path)
         read(root / path)
@@ -62,9 +46,8 @@ def inventory(root):
 
 def build(root=ROOT):
     files = inventory(root)
-    for directory in (root / "lang", root / "addons"):
-        if check(directory / "en", directory / "pl"):
-            raise ValueError("Wykryto błędy przekładu")
+    if check(root / "lang/en", root / "lang/pl"):
+        raise ValueError("Wykryto błędy przekładu")
     output = root / "dist/lang-pl-pf2e.zip"
     output.parent.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(dir=output.parent) as temp:

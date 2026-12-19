@@ -32,10 +32,9 @@ class ManifestTest(unittest.TestCase):
     def test_module_languages(self):
         manifest = read(ROOT / "module.json")
         actual = [lang["path"] for lang in manifest["languages"]]
-        expected = [file.relative_to(ROOT).as_posix() for file in (ROOT / "lang/pl/modules").glob("*.json")]
-        self.assertEqual(actual[:4], ["lang/pl/pl.json", "lang/pl/action-pl.json",
-                                      "lang/pl/re-pl.json", "lang/pl/kingmaker-pl.json"])
-        self.assertCountEqual(actual[4:], expected)
+        self.assertEqual(actual, ["lang/pl/pl.json", "lang/pl/action-pl.json",
+                                  "lang/pl/re-pl.json", "lang/pl/kingmaker-pl.json"])
+        self.assertFalse(any("module" in lang for lang in manifest["languages"]))
         paths = {path.as_posix() for path in inventory(ROOT)}
         for prefix in ("", "action-", "re-", "kingmaker-"):
             for locale in ("en", "pl"):
@@ -48,7 +47,7 @@ class ManifestTest(unittest.TestCase):
 
     def test_essential_descriptions(self):
         for pack in ("classes", "ancestries", "ancestryfeatures", "heritages", "backgrounds",
-                     "actionspf2e", "conditionitems", "familiar-abilities"):
+                     "actionspf2e", "adventure-specific-actions", "conditionitems", "familiar-abilities"):
             with self.subTest(pack=pack):
                 en, pl = [read(ROOT / "lang" / locale / "compendium" / f"pf2e.{pack}.json")["entries"]
                           for locale in ("en", "pl")]

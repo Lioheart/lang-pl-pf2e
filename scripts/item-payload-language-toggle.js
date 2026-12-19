@@ -21,11 +21,10 @@ async function catalogFor(pack, language) {
     if (pack.startsWith("pf2e.")) {
         return loadJSON(`modules/${MODULE_ID}/lang/${language}/compendium/${pack}.json`);
     }
-    if (game.modules.get(ADDON_ID)?.active) {
-        const catalog = await loadJSON(`modules/${ADDON_ID}/translation_addons/${language}/compendium/${pack}.json`);
-        if (catalog) return catalog;
-    }
-    return loadJSON(`modules/${MODULE_ID}/addons/${language}/compendium/${pack}.json`);
+    if (!game.modules.get(ADDON_ID)?.active) return null;
+    const setting = "enableAddonTranslations";
+    if (game.settings.settings?.has(`${ADDON_ID}.${setting}`) && !game.settings.get(ADDON_ID, setting)) return null;
+    return loadJSON(`modules/${ADDON_ID}/translation_addons/${language}/compendium/${pack}.json`);
 }
 
 function findEntry(catalog, item, source) {

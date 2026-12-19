@@ -1,8 +1,26 @@
 import unittest
 from tools.check_descriptions import decode, issues, spreadsheet_cell
+from tools.interface import check_text
+from tools.localize import ROOT, leaves, read
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_adventure_actions(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.adventure-specific-actions.json")
+            for locale in ("en", "pl")
+        ]
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        for key, entry in source["entries"].items():
+            with self.subTest(action=key):
+                pl = translated["entries"][key]
+                for field, value in entry.items():
+                    check_text((key, field), value, pl[field])
+                    self.assertNotEqual(value, pl[field], field)
+                    if field in {"description", "gmNote"}:
+                        self.assertEqual(list(issues(value, pl[field])), [], field)
+
     def test_foundry_data_and_localized_dice(self):
         en = "<p>Deal 2d6 damage to @UUID[x]{the target}. Gain +1.</p>"
         pl = "<p>Zadaj 2k6 obrażeń @UUID[x]{celowi}. Zyskujesz +1.</p>"
