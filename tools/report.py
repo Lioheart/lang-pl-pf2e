@@ -82,6 +82,7 @@ REVIEWED = {
     "pl.json", "action-pl.json", "kingmaker-pl.json", "re-pl.json",
     "pf2e._packs-folders.json", "pf2e.action-macros.json", "pf2e.actionspf2e.json",
     "pf2e.adventure-specific-actions.json", "pf2e.ancestries.json",
+    "pf2e.ancestryfeatures.json",
 }
 
 

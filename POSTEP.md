@@ -13,13 +13,13 @@ Zaznaczone pliki przetłumaczono i sprawdzono w całości. Pozostałe zawierają
 
 - [x] [`pf2e._packs-folders.json`](lang/pl/compendium/pf2e._packs-folders.json)
 
-## Kompendia systemu (4 z 100)
+## Kompendia systemu (5 z 100)
 
 - [x] [`pf2e.action-macros.json`](lang/pl/compendium/pf2e.action-macros.json)
 - [x] [`pf2e.actionspf2e.json`](lang/pl/compendium/pf2e.actionspf2e.json)
 - [x] [`pf2e.adventure-specific-actions.json`](lang/pl/compendium/pf2e.adventure-specific-actions.json)
 - [x] [`pf2e.ancestries.json`](lang/pl/compendium/pf2e.ancestries.json)
-- [ ] [`pf2e.ancestryfeatures.json`](lang/pl/compendium/pf2e.ancestryfeatures.json)
+- [x] [`pf2e.ancestryfeatures.json`](lang/pl/compendium/pf2e.ancestryfeatures.json)
 - [ ] [`pf2e.backgrounds.json`](lang/pl/compendium/pf2e.backgrounds.json)
 - [ ] [`pf2e.boons-and-curses.json`](lang/pl/compendium/pf2e.boons-and-curses.json)
 - [ ] [`pf2e.campaign-effects.json`](lang/pl/compendium/pf2e.campaign-effects.json)

@@ -30,6 +30,18 @@ W indeksie znajdziesz również nazwy efektów, bóstw, zdolności z bestiariusz
 | Minion | Sługus | Cecha m.in. chowańców i przywołanych stworzeń. |
 | Game Master / Non-Player Character | Mistrz Gry / Bohater Niezależny | Skróty MG i BN. |
 
+## Zdolności pochodzenia
+
+| EN | PL | Użycie |
+|---|---|---|
+| Ancestry Feature / Ancestry Feat | Zdolność Pochodzenia / Atut Pochodzenia | W kompendiach występują jako dwa odrębne rodzaje wpisów. |
+| Unarmed Attack / Brawling | Atak bez broni / Bijatyka | Np. „Zyskujesz atak bez broni (kły)”. Bijatyka to grupa broni. |
+| Agile / Finesse / Unarmed | Zwinny / Finezyjny / Bez Broni | W opisie ataku wymieniaj tylko cechy podane w oryginale. |
+| Low-Light Vision / Darkvision / Greater Darkvision | Widzenie w Słabym Świetle / Widzenie w Ciemności / Większe Widzenie w Ciemności | Niektóre rodzaje magicznej ciemności blokują zwykłe Widzenie w Ciemności. |
+| Mount | Wierzchowiec | Zdolność centaura. Akcja jeźdźca nosi nazwę „Dosiadanie Wierzchowca”. |
+| Hydration / Rehydration / Dehydrated | Potrzeba Nawodnienia / Nawodnienie / Odwodnienie | Odpowiednio zdolność pochodzenia, atut i efekt. |
+| Head Gem | Klejnot na Czole | Ta sama nazwa zdolności sarangay i przedmiotu w ekwipunku. |
+
 ## Testy i efekty
 
 | EN | PL |
