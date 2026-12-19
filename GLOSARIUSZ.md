@@ -39,6 +39,16 @@ W indeksie znajdziesz również nazwy efektów, bóstw, zdolności z bestiariusz
 | Fleshwarp Lore / Fleshwarping Lore | Wiedza o Wypaczonych / Wiedza o Wypaczaniu Ciał | Pierwsza dziedzina dotyczy istot, druga procesu przemiany. |
 | Skill feat / General feat | Atut umiejętności / Atut ogólny | Nazwę przyznanego atutu sprawdź w dziale „Atuty”. |
 
+## Boskie wstawiennictwa
+
+| EN | PL | Użycie |
+|---|---|---|
+| Divine Intercessions | Boskie Wstawiennictwa | Nazwa kompendium w interfejsie i działu w indeksie. |
+| Deity Boon / Deity Curse | Boska Łaska / Boska Klątwa | W nazwie wpisu podaj bóstwo i stopień, np. „Desna – Pomniejsza Łaska”. |
+| Minor / Moderate / Major | Pomniejsza / Umiarkowana / Potężna | Te same trzy stopnie stosujemy do łask i klątw. |
+| Once / Once per day / Once per hour | Jednorazowo / Raz dziennie / Raz na godzinę | „Once, for 1 minute” oznacza jednorazowe działanie przez 1 minutę. |
+| Fortune / Misfortune | Szczęście / Pech | Przy powtórzeniu rzutu sprawdź, czy gracz przyjmuje drugi wynik, lepszy czy gorszy. |
+
 ## Zdolności pochodzenia
 
 | EN | PL | Użycie |

@@ -15,7 +15,7 @@ GLOSSARY_PACKS = (
     "conditionitems", "classes", "ancestries", "heritages", "backgrounds",
     "ancestryfeatures", "classfeatures", "actionspf2e", "action-macros", "familiar-abilities",
     "feats-srd", "spells-srd", "equipment-srd",
-    "feat-effects", "spell-effects", "equipment-effects", "bestiary-effects", "deities",
+    "feat-effects", "spell-effects", "equipment-effects", "bestiary-effects", "deities", "boons-and-curses",
     "bestiary-family-ability-glossary", "adventure-specific-actions",
     "pathfinder-society-boons", "campaign-effects", "vehicles",
 )
@@ -82,7 +82,7 @@ REVIEWED = {
     "pl.json", "action-pl.json", "kingmaker-pl.json", "re-pl.json",
     "pf2e._packs-folders.json", "pf2e.action-macros.json", "pf2e.actionspf2e.json",
     "pf2e.adventure-specific-actions.json", "pf2e.ancestries.json",
-    "pf2e.ancestryfeatures.json", "pf2e.backgrounds.json",
+    "pf2e.ancestryfeatures.json", "pf2e.backgrounds.json", "pf2e.boons-and-curses.json",
 }
 
 
