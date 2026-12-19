@@ -13,7 +13,7 @@ else:
 # Osobne działy zachowują różne znaczenia tego samego angielskiego hasła.
 GLOSSARY_PACKS = (
     "conditionitems", "classes", "ancestries", "heritages", "backgrounds",
-    "ancestryfeatures", "classfeatures", "actionspf2e", "familiar-abilities",
+    "ancestryfeatures", "classfeatures", "actionspf2e", "action-macros", "familiar-abilities",
     "feats-srd", "spells-srd", "equipment-srd",
     "feat-effects", "spell-effects", "equipment-effects", "bestiary-effects", "deities",
     "bestiary-family-ability-glossary", "adventure-specific-actions",
@@ -55,6 +55,9 @@ def documents(root, glossary, review):
                 review.append((root.name, path.stem, key, entry["name"], localized["name"],
                                len(entry["description"]), "tak" if entry["description"] == localized["description"] else "nie"))
         count["docs"] = len(en["entries"])
+        # W eksporcie PF2e publicNotes jest polem BN. Obejmuje także zbiory
+        # takie jak Monster Core, które nie mają „bestiary” w nazwie.
+        count["npc_pack"] = "publicNotes" in en.get("mapping", {})
         label = pl.get("label", path.stem)
         if root.name == "lang" and path.stem.removeprefix("pf2e.") in GLOSSARY_PACKS:
             pairs = {}
@@ -77,12 +80,17 @@ def summary(c):
 # ani pusta kolejka automatyczna nie oznacza zakończenia redakcji.
 REVIEWED = {
     "pl.json", "action-pl.json", "kingmaker-pl.json", "re-pl.json",
-    "pf2e._packs-folders.json", "pf2e.actionspf2e.json", "pf2e.adventure-specific-actions.json",
+    "pf2e._packs-folders.json", "pf2e.action-macros.json", "pf2e.actionspf2e.json",
+    "pf2e.adventure-specific-actions.json", "pf2e.ancestries.json",
 }
 
 
 def progress(entries, version):
-    packs = [stem + ".json" for stem, _, _ in entries]
+    bestiaries = [stem + ".json" for stem, _, counts in entries if counts["npc_pack"]]
+    packs = [stem + ".json" for stem, _, counts in entries if not counts["npc_pack"]]
+    # Słowniki i efekty bestiariuszy zostaw tuż przed samymi bestiariuszami.
+    packs.sort(key=lambda name: name.startswith("pf2e.bestiary-"))
+    packs.extend(bestiaries)
     folders = ["pf2e._packs-folders.json"]
     unknown = REVIEWED.difference(packs, folders, UI_FILES.values())
     if unknown:
@@ -97,6 +105,8 @@ def progress(entries, version):
     ]:
         lines.extend([f"## {title} ({len(REVIEWED.intersection(files))} z {len(files)})", ""])
         for name in files:
+            if bestiaries and name == bestiaries[0]:
+                lines.extend(["", f"### Bestiariusze i zbiory BN ({len(bestiaries)})", ""])
             mark = "x" if name in REVIEWED else " "
             lines.append(f"- [{mark}] [`{name}`]({directory}/{name})")
         lines.append("")
