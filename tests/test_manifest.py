@@ -33,7 +33,13 @@ class ManifestTest(unittest.TestCase):
         manifest = read(ROOT / "module.json")
         actual = [lang["path"] for lang in manifest["languages"]]
         expected = [file.relative_to(ROOT).as_posix() for file in (ROOT / "lang/pl/modules").glob("*.json")]
-        self.assertCountEqual(actual, ["lang/pl/pl.json", *expected])
+        self.assertEqual(actual[:4], ["lang/pl/pl.json", "lang/pl/action-pl.json",
+                                      "lang/pl/re-pl.json", "lang/pl/kingmaker-pl.json"])
+        self.assertCountEqual(actual[4:], expected)
+        paths = {path.as_posix() for path in inventory(ROOT)}
+        for prefix in ("", "action-", "re-", "kingmaker-"):
+            for locale in ("en", "pl"):
+                self.assertIn(f"lang/{locale}/{prefix}{locale}.json", paths)
 
     def test_prose_without_translated_link_labels(self):
         self.assertTrue(unchanged_prose("<p>Test @UUID[abc]{Example}</p>", "Test @UUID[abc]{Przykład}"))

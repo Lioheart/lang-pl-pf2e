@@ -23,9 +23,11 @@ W indeksie znajdziesz również nazwy efektów, bóstw, zdolności z bestiariusz
 | Hit Points / Temporary HP | Punkty Wytrzymałości / tymczasowe PW | Wartość i koszt zapisuj np. „5 PW”. |
 | Hero Points / Focus Points | Punkty Bohaterstwa / Punkty Skupienia | Oddzielne zasoby. |
 | Stamina Points | Punkty Staminy | Skrót PS. |
+| Resolve Points | Punkty Determinacji | W wariancie Staminy można wydać punkt na akcję „Złap Oddech”. |
 | Armor Class / Class DC | Klasa Pancerza / Klasowe ST | Skróty KP i ST. |
 | Bulk / Speed | Masa / Szybkość | Np. „Szybkość pływania 15 stóp”. |
 | Familiar / Animal Companion | Chowaniec / Zwierzęcy Towarzysz | Oddzielne rodzaje towarzyszy. |
+| Minion | Sługus | Cecha m.in. chowańców i przywołanych stworzeń. |
 | Game Master / Non-Player Character | Mistrz Gry / Bohater Niezależny | Skróty MG i BN. |
 
 ## Testy i efekty
@@ -43,6 +45,7 @@ W indeksie znajdziesz również nazwy efektów, bóstw, zdolności z bestiariusz
 | Untrained / Trained / Expert / Master / Legendary | Bez treningu / Trening / Ekspert / Mistrz / Legenda |
 | Critical Success / Success / Failure / Critical Failure | Krytyczny Sukces / Sukces / Porażka / Krytyczna Porażka |
 | Bonus / Penalty | Premia / Kara |
+| Multiple Attack Penalty (MAP) | Kara za Wielokrotny Atak (KWA) |
 | Circumstance / Status / Item bonus | Premia okolicznościowa / statusowa / z przedmiotu |
 | Resistance / Weakness / Immunity | Odporność / Podatność / Niewrażliwość |
 | Persistent Damage | Trwałe Obrażenia |
@@ -51,8 +54,11 @@ W indeksie znajdziesz również nazwy efektów, bóstw, zdolności z bestiariusz
 | Force / Spirit / Void / Vitality | Od mocy / duchowe / od pustki / od witalności |
 | Temporary Immunity | Tymczasowa niewrażliwość |
 | Off-Guard (dawniej Flat-Footed) | Odsłonięty |
+| Flanking | Flankowanie |
 | Hidden / Undetected / Unnoticed | Ukryty / Niewykryty / Niezauważony |
 | Concealed / Invisible | Przysłonięty / Niewidzialny |
+| Dazzled / Blinded | Zamroczony / Oślepiony |
+| Deafened / Stunned / Stupefied | Ogłuchły / Ogłuszony / Ogłupiony |
 | Frightened / Fleeing | Przestraszony / Ucieczka |
 | Dying / Wounded / Doomed / Drained | Umierający / Ranny / Potępiony / Wysączony |
 | Prone / Grabbed / Restrained | Przewrócony / Pochwycony / Obezwładniony |
@@ -72,6 +78,8 @@ W indeksie znajdziesz również nazwy efektów, bóstw, zdolności z bestiariusz
 | Spell / Cantrip / Focus Spell | Zaklęcie / Sztuczka / Zaklęcie Skupienia |
 | Cast a Spell / Sustain / Refocus | Rzuć Zaklęcie / Podtrzymanie / Ponowne Skupienie |
 | Spell Rank / Spell DC | Ranga Zaklęcia / ST zaklęć |
+| Spell Slot / Spell Repertoire | Komórka zaklęcia / Repertuar zaklęć |
+| Spellcasting Entry | Sekcja rzucania zaklęć |
 | Heightened / Counteract | Wzmocnienie / Przeciwdziałanie |
 | Emanation / Burst / Cone | Emanacja / wybuch / stożek |
 | Spell Effect / Effect | Efekt Zaklęcia / Efekt |

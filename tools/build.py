@@ -6,15 +6,18 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 if __package__:
-    from .localize import ROOT, check, read
+    from .interface import check_manifest
+    from .localize import ROOT, UI_FILES, check, read
 else:
-    from localize import ROOT, check, read
+    from interface import check_manifest
+    from localize import ROOT, UI_FILES, check, read
 
 
 def inventory(root):
     manifest = read(root / "module.json")
     if manifest["id"] != "lang-pl-pf2e" or manifest.get("packs"):
         raise ValueError("Nieprawidłowy moduł językowy")
+    check_manifest(manifest)
     sources = read(root / "addons/sources.json")
     systems = manifest["relationships"]["systems"]
     system = next(entry for entry in systems if entry["id"] == "pf2e")
@@ -29,7 +32,8 @@ def inventory(root):
         raise ValueError("Niezgodne sumy kontrolne kompendiów dodatków")
     names = {
         Path("module.json"), Path("LICENSE"), Path("Girassol-Regular.ttf"), Path("babele-register.js"),
-        Path("lang/en/en.json"), Path("lang/en/item-mapping.json"), Path("static/party.png"),
+        *(Path("lang/en", name) for name in UI_FILES),
+        Path("lang/en/item-mapping.json"), Path("static/party.png"),
         Path("static/cover.webp"), Path("static/pathfinder_icon.svg"), Path("licenses/Girassol-OFL.txt"),
         Path("licenses/ORCLicense.md"), Path("licenses/OpenGameLicense.md")
     }
@@ -42,8 +46,7 @@ def inventory(root):
         if language["lang"] != "pl" or language["system"] != "pf2e":
             raise ValueError(f"Niewłaściwe warunki języka w {path}")
         module = language.get("module")
-        expected = Path("lang/pl/modules", f"{module}.json") if module else Path("lang/pl/pl.json")
-        if path != expected:
+        if module and path != Path("lang/pl/modules", f"{module}.json"):
             raise ValueError(f"Nieoczekiwana ścieżka {path}")
         names.add(path)
         read(root / path)

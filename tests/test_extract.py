@@ -118,7 +118,8 @@ class OfflineExport(unittest.TestCase):
     def test_manifest_controls_files_and_names(self):
         manifest = {
             "id": "pf2e", "version": "8.7.2",
-            "languages": [{"lang": "en", "path": "lang/en.json"}, {"lang": "en", "path": "lang/re-en.json"}],
+            "languages": [{"lang": "en", "path": f"lang/{name}"} for name in
+                          ("en.json", "action-en.json", "re-en.json", "kingmaker-en.json")],
             "packs": [{"name": "spells-srd", "label": "Spells", "path": "packs/spells", "type": "Item"}],
             "packFolders": [{"name": "Main", "folders": [{"name": "Child"}]}],
         }
@@ -127,16 +128,21 @@ class OfflineExport(unittest.TestCase):
             out = path / "en"
             with zipfile.ZipFile(path / "assets.zip", "w") as archive:
                 archive.writestr("lang/en.json", '{"PF2E":{"Background":"Background","N":{"one":"a","other":"b"}}}')
-                archive.writestr("lang/re-en.json", '{"PF2E":{"Background":{"Favored":"X"}},"PF2E.Kingmaker":{"Y":"Z"}}')
+                archive.writestr("lang/action-en.json", '{"PF2E":{"Actions":{"A":"Action"}}}')
+                archive.writestr("lang/re-en.json", '{"PF2E":{"Background":{"Favored":"X"}}}')
+                archive.writestr("lang/kingmaker-en.json", '{"PF2E.Kingmaker":{"Y":"Z"}}')
                 archive.writestr("lang/sf2e-overrides-en.json", '{"PF2E":{"N":null}}')
                 archive.writestr("packs/spells.json", '[{"name":"Test","_stats":{"systemVersion":"8.7.2"}}]')
                 archive.writestr("packs/spells_folders.json", '[{"name":"Folder"}]')
                 archive.writestr("../module.json", "must not be extracted")
             self.assertEqual(pf2e.export(path / "assets.zip", manifest, out), 1)
             language = json.loads((out / "en.json").read_bytes())["PF2E"]
-            self.assertEqual(language["N"], {"one": "a", "other": "b", "few": "b", "many": "b"})
-            self.assertEqual(language["Background"], {"Favored": "X"})
-            self.assertEqual(language["Kingmaker"], {"Y": "Z"})
+            self.assertEqual(language, {"Background": "Background", "N": {"one": "a", "other": "b"}})
+            with zipfile.ZipFile(path / "assets.zip") as archive:
+                for entry in manifest["languages"]:
+                    name = entry["path"]
+                    self.assertEqual((out / Path(name).name).read_bytes(), archive.read(name))
+            self.assertFalse((out / "sf2e-overrides-en.json").exists())
             pack = json.loads((out / "compendium/pf2e.spells-srd.json").read_bytes())
             self.assertEqual(pack["folders"], {"Folder": "Folder"})
             folders = json.loads((out / "compendium/pf2e._packs-folders.json").read_bytes())

@@ -1,0 +1,445 @@
+{
+    "PF2E.Kingmaker": {
+        "Abilities": {
+            "culture": "Kultura",
+            "economy": "Gospodarka",
+            "loyalty": "Lojalność",
+            "stability": "Stabilność"
+        },
+        "AbilityScores": "Wartości atrybutów",
+        "Army": {
+            "Adjustment": "Korekta",
+            "Alliance": {
+                "Enemy": "Wróg",
+                "Kingdom": "Królestwo",
+                "Info": "O przynależności armii decyduje to, czy jej właścicielem jest gracz.",
+                "Linked": "Tokeny tej armii są powiązane z aktorem. Zmiany powinny się prawidłowo zapisywać.",
+                "LinkError": "Nie można powiązać tej armii z poziomu tokenu. Otwórz jej kartę w katalogu aktorów, włącz powiązanie, a następnie przeciągnij na scenę nowy token.",
+                "UnlinkedError": "Aby armie królestwa działały prawidłowo, ich tokeny muszą być powiązane z danymi aktora. Kliknij tutaj, aby włączyć powiązanie."
+            },
+            "Ammunition": "Amunicja",
+            "Armor": "Pancerz",
+            "BasicWarActions": "Podstawowe Akcje Wojenne",
+            "Condition": {
+                "concealed": {
+                    "name": "Przysłonięty"
+                }
+            },
+            "Description": "Opis",
+            "Error": {
+                "InvalidTacticType": "Taktyka „{name}” jest niedostępna dla armii typu „{type}”."
+            },
+            "Gear": {
+                "GearInfo": "Pokaż informacje o sprzęcie",
+                "ItemLevel": "Przedmiot {level}",
+                "Label": "Sprzęt",
+                "LevelLabel": "Poziom {level}",
+                "AdditionalWeapon": {
+                    "Name": "Dodatkowa Broń",
+                    "Description": "Większość armii ma tylko broń do walki wręcz albo tylko broń dystansową. Ten zakup zapewnia armii również broń drugiego rodzaju. Armia zyskuje odpowiednio Atak wręcz lub Atak dystansowy z podstawowym modyfikatorem dla swojego poziomu."
+                },
+                "MagicWeapons": {
+                    "Name": "Magiczna Broń ({type})",
+                    "Description": "Broń armii staje się magiczna. Jeśli armia ma zarówno broń do walki wręcz, jak i broń dystansową, przy zakupie wybierz, który rodzaj broni zyska magiczne właściwości. Możesz dokonać tego zakupu dwukrotnie, raz dla broni do walki wręcz i raz dla broni dystansowej. Jeśli kupujesz potężniejszą wersję, zastępuje ona poprzednią. Od jej ceny w PZ odejmij koszt zastępowanej broni w PZ.",
+                    "rank1": {
+                        "Name": "Magiczna Broń",
+                        "Description": "Gdy armia używa tej broni, jej modyfikator Ataku wzrasta o 1."
+                    },
+                    "rank2": {
+                        "Name": "Większa Magiczna Broń",
+                        "Description": "Gdy armia używa tej broni, jej modyfikator Ataku wzrasta o 2."
+                    },
+                    "rank3": {
+                        "Name": "Potężniejsza Magiczna Broń",
+                        "Description": "Gdy armia używa tej broni, jej modyfikator Ataku wzrasta o 3."
+                    }
+                },
+                "Potions": {
+                    "Name": "Mikstury Uzdrawiające",
+                    "Description": "Armia może zużyć jedną dawkę mikstur uzdrawiających w ramach dowolnej akcji z cechą Manewr. Te same zasady dotyczą alchemicznych eliksirów uzdrawiających. Po zużyciu dawki armia odzyskuje 1 PW. Armia może mieć jednocześnie do 3 dawek mikstur uzdrawiających. Po zakończeniu starcia wojennego zapas amunicji do Ataków dystansowych odnawia się automatycznie, ale kolejne dawki mikstur trzeba kupić."
+                },
+                "Armor": {
+                    "Name": "Magiczny Pancerz",
+                    "Description": "Zaklęcia nałożone na pancerz zapewniają żołnierzom lepszą ochronę.",
+                    "rank1": {
+                        "Name": "Magiczny Pancerz",
+                        "Description": "Pancerz ten zwiększa KP armii o 1."
+                    },
+                    "rank2": {
+                        "Name": "Większy Magiczny Pancerz",
+                        "Description": "Pancerz ten zwiększa KP armii o 2."
+                    },
+                    "rank3": {
+                        "Name": "Potężniejszy Magiczny Pancerz",
+                        "Description": "Pancerz ten zwiększa KP armii o 3."
+                    }
+                }
+            },
+            "Label": "Armia",
+            "NamePlaceholder": "Nazwa armii",
+            "Potency": "Moc",
+            "Potions": {
+                "FullHP": "Armia ma już maksymalną liczbę PW.",
+                "Label": "Mikstury",
+                "OutOfPotions": "Skończyły się mikstury.",
+                "UsePotion": "Użyj mikstury (+1 PW)",
+                "UsedPotionHeader": "Zużyto miksturę",
+                "UsedPotionContent": "Armia zyskała +1 PW. Mikstury można użyć w ramach akcji z cechą Manewr."
+            },
+            "RecruitmentDC": "ST Rekrutacji",
+            "RoutedDescription": "Liczba PW armii spadła poniżej Progu Rozgromienia!",
+            "RoutThreshold": "Próg Rozgromienia",
+            "Save": {
+                "maneuver": "Manewr",
+                "morale": "Morale"
+            },
+            "Scouting": "Rozpoznanie",
+            "SendToChat": "Wyślij na czat",
+            "Stats": "Statystyki",
+            "Strikes": {
+                "CurrentAmmo": "Pozostałe strzały: {current} / {max}<br/>Amunicja odnawia się po zakończeniu starcia wojennego.",
+                "None": "Ta armia nie ma broni. Dodaj ją w sekcji sprzętu.",
+                "Label": "Ataki",
+                "OutOfAmmo": "Armia wyczerpała zapas amunicji na to starcie wojenne.",
+                "RestoreAmmunition": "Uzupełnij amunicję",
+                "proficiency": "Biegłość",
+                "melee": "Wręcz",
+                "ranged": "Dystansowa"
+            },
+            "Tactics": "Taktyki",
+            "TacticsFree": "Taktyki (Darmowe)",
+            "Toggles": {
+                "LiveOffTheLand": "Na heksie bez osady",
+                "KeepUpThePressure": "Atak na ten sam cel"
+            },
+            "TacticalWarActions": "Taktyczne Akcje Wojenne"
+        },
+        "Confirm": "Potwierdź",
+        "Consumption": {
+            "Base": "Wartość podstawowa",
+            "Label": "Zużycie",
+            "Reduction": "Redukcja"
+        },
+        "Event": {
+            "Details": "Szczegóły trwającego wydarzenia",
+            "Random": "Losowe wydarzenie"
+        },
+        "GrantedBy": "Źródłem tej cechy jest „{granter}”. Nie można jej usunąć.",
+        "KingdomBuilder": {
+            "ActivationMessage": "Rozpocząć tworzenie królestwa? Najpierw upewnij się, że gracze są gotowi.",
+            "Aspiration": "Aspiracja",
+            "AssignBoostsHeader": "Przydziel zwiększenia atrybutów",
+            "Boost": "Zwiększenie",
+            "BoostsLabel": "Zwiększenia atrybutów",
+            "Builder": "Kreator",
+            "CancelCreation": "Anuluj tworzenie",
+            "Complete": "Gotowe",
+            "Feat": "Atut Królestwa",
+            "FinalizeHeader": "Zakończ tworzenie Królestwa",
+            "Flaw": "Wada",
+            "FlawLabel": "Wada atrybutu",
+            "Free": "Dowolne",
+            "Skills": "Umiejętności Królestwa",
+            "ManualToggle": "Ustaw modyfikatory ręcznie",
+            "Missing": {
+                "Charter": "Aby przydzielić zwiększenia atrybutów, najpierw wybierz Kartę Praw.",
+                "Heartland": "Aby przydzielić zwiększenia atrybutów, najpierw wybierz Rdzenne Ziemie.",
+                "Government": "Aby przydzielić zwiększenia atrybutów, najpierw wybierz ustrój."
+            },
+            "None": "Brak",
+            "NotSelected": "Nie wybrano",
+            "SaveAndContinue": "Zapisz i kontynuuj",
+            "Tabs": {
+                "Charter": "Karta Praw",
+                "Heartland": "Rdzenne Ziemie",
+                "Government": "Ustrój",
+                "AbilityScores": "Wartości atrybutów"
+            },
+            "Title": "Rozpocznij tworzenie królestwa"
+        },
+        "Kingdom": {
+            "Activities": "Aktywności Królestwa",
+            "ArmyConsumption": "Zużycie przez armię",
+            "Aspiration": {
+                "fame": "Sława",
+                "infamy": "Niesława"
+            },
+            "BuildHeader": "Tworzenie Królestwa",
+            "BuildElement": {
+                "Charter": "Karta Praw",
+                "Heartland": "Rdzenne Ziemie",
+                "Government": "Ustrój"
+            },
+            "Capital": "Stolica",
+            "CapitalPlaceholder": "Nazwa miasta",
+            "CollectDialog": {
+                "Title": "Zbierz zasoby",
+                "Header": "Utrzymanie – zbieranie zasobów",
+                "Description": "Rzucić kośćmi zasobów ({dice}) i dodatkowo pozyskać poniższe towary?",
+                "Disclaimer": "Nowe Punkty Zasobów zastąpią dotychczasowe. Przed zebraniem zasobów należy zamienić dotychczasowe punkty na Punkty Doświadczenia. Nadmiar towarów przepadnie. Zasoby może zebrać tylko Mistrz Gry.",
+                "NewResourcePoints": "Nowe Punkty Zasobów"
+            },
+            "Commodity": {
+                "food": "Żywność",
+                "lumber": "Drewno",
+                "luxuries": "Towary luksusowe",
+                "ore": "Ruda",
+                "stone": "Kamień"
+            },
+            "ControlDC": "ST Kontroli",
+            "Invested": "Zaangażowanie",
+            "InvestedBonus": "Premia statusowa do atrybutu „{ability}”",
+            "ImportDialog": {
+                "Title": "Importuj aktywności",
+                "Content": "Aktywności do dodania: {added}. Aktywności do aktualizacji: {updated}. Kontynuować?"
+            },
+            "FeatSlot": {
+                "Features": "Cechy Królestwa",
+                "Feats": "Atuty Królestwa",
+                "Bonus": "Dodatkowe Atuty"
+            },
+            "Leaders": "Przywódcy",
+            "LeaderMissing": "Brak (przeciągnij tu nowego aktora)",
+            "LeadershipRole": {
+                "ruler": "Władca",
+                "counselor": "Doradca",
+                "general": "Generał",
+                "emissary": "Wysłannik",
+                "magister": "Magister",
+                "treasurer": "Skarbnik",
+                "viceroy": "Namiestnik",
+                "warden": "Strażnik"
+            },
+            "NamePlaceholder": "Nazwa Królestwa",
+            "NationType": {
+                "territory": "Terytorium",
+                "province": "Prowincja",
+                "state": "Państwo",
+                "country": "Kraj",
+                "dominion": "Dominium"
+            },
+            "Phases": {
+                "commerce": {
+                    "Header": "Faza handlu",
+                    "Description": "W tej fazie królestwo uzyskuje dochody lub zawiera umowy handlowe.",
+                    "Step1": "<strong>Zbieranie Podatków.</strong> Możesz podjąć tę aktywność raz na turę królestwa. Jeśli rezygnujesz z próby zebrania podatków, możesz zamiast tego wykonać Płaski Test o ST 11. W razie sukcesu zmniejsz Niepokój o 1.",
+                    "Step2": "<strong>Zatwierdzanie wydatków.</strong> Możesz przeznaczyć fundusze na próbę Poprawy Komfortu Życia lub spróbować wypłacić środki w ramach aktywności „Skorzystaj ze Skarbca”.",
+                    "Step3": "<strong>Wykorzystanie towarów.</strong> Jeśli królestwo ma zapasy towarów, możesz podjąć próbę Handlu Towarami, aby zwiększyć liczbę PZ dostępnych w tej turze.",
+                    "Step4": "<strong>Zarządzanie umowami handlowymi.</strong> Jeśli królestwo zawarło umowy handlowe, możesz podjąć aktywność „Zarządzaj Umowami Handlowymi”."
+                },
+                "leadership": {
+                    "Header": "Faza aktywności – aktywności przywódcze",
+                    "Description": "Jeśli w stolicy królestwa znajduje się zamek, pałac lub ratusz, każdy bohater gracza pełniący funkcję przywódcy może podjąć do trzech aktywności przywódczych. Jeśli stolica nie ma żadnej z tych budowli, każdy taki bohater może na tym etapie podjąć najwyżej dwie aktywności przywódcze. O ile opis aktywności nie stanowi inaczej, dany przywódca może podjąć tę samą aktywność przywódczą tylko raz na turę królestwa."
+                },
+                "region": {
+                    "Header": "Faza aktywności – aktywności regionalne",
+                    "Description": "Bohaterowie graczy pełniący funkcje przywódcze mogą podjąć łącznie do trzech aktywności regionalnych."
+                },
+                "civic": {
+                    "Header": "Faza aktywności – aktywności osadnicze",
+                    "Description": "Drużyna może podjąć po jednej aktywności osadniczej na każdą osadę w królestwie."
+                },
+                "army": {
+                    "Header": "Aktywności armii",
+                    "Description": "Po zakończeniu etapu aktywności osadniczych w turze królestwa bohaterowie graczy mogą przejść do etapu aktywności armii. Każda armia utrzymywana obecnie przez królestwo może wówczas podjąć jedną aktywność armii."
+                }
+            },
+            "Resources": {
+                "Collect": "Zbierz",
+                "Dice": "Kości Zasobów",
+                "Header": "Zasoby i towary",
+                "Points": "Punkty Zasobów",
+                "RP": "PZ"
+            },
+            "Ruin": {
+                "corruption": "Korupcja",
+                "crime": "Przestępczość",
+                "decay": "Rozpad",
+                "strife": "Niesnaski"
+            },
+            "Size": "Rozmiar",
+            "Storage": "Magazyn",
+            "Tabs": {
+                "Main": "Przegląd",
+                "Activities": "Aktywności",
+                "World": "Świat",
+                "Features": "Cechy",
+                "Ongoing": "Trwające"
+            },
+            "Unrest": "Niepokój",
+            "VacancyPenalty": {
+                "ruler": "-1 do wszystkich testów (kara kumuluje się z innymi karami za nieobsadzone stanowiska). Na początku tury królestwa Niepokój wzrasta o 1k4. ST Kontroli wzrasta o 2.",
+                "counselor": "-1 do wszystkich testów opartych na Kulturze",
+                "general": "-4 do testów aktywności związanych z Wojskowością",
+                "emissary": "-1 do wszystkich testów opartych na Lojalności",
+                "magister": "-4 do testów aktywności związanych z Wojskowością",
+                "treasurer": "-1 do wszystkich testów opartych na Gospodarce",
+                "viceroy": "-1 do testów opartych na Stabilności",
+                "warden": "-4 do testów aktywności regionalnych"
+            },
+            "Vacant": "Nieobsadzone stanowisko",
+            "VacantRole": "Wakat ({role})"
+        },
+        "Feature": {
+            "Categories": {
+                "army-tactic": "Taktyka wojskowa",
+                "army-war-action": "Akcja wojenna armii",
+                "kingdom-activity": "Aktywność Królestwa",
+                "kingdom-feat": "Atut Królestwa",
+                "kingdom-feature": "Cecha Królestwa"
+            },
+            "Tactic": "Taktyka"
+        },
+        "Penalty": "Kara",
+        "Settlement": {
+            "Blocks": "Kwartały zabudowy",
+            "Details": "Szczegóły osady",
+            "Header": "Osady Królestwa",
+            "Label": "Osada",
+            "LevelRange": "Zakres poziomów",
+            "Name": "Nazwa osady",
+            "Overcrowded": "Przeludnienie",
+            "Population": "Ludność",
+            "Type": {
+                "village": "Wioska",
+                "town": "Miasteczko",
+                "city": "Miasto",
+                "metropolis": "Metropolia"
+            },
+            "TypeLabel": "Typ"
+        },
+        "Skills": {
+            "agriculture": "Rolnictwo",
+            "arts": "Sztuka",
+            "boating": "Żegluga",
+            "defense": "Obrona",
+            "engineering": "Inżynieria",
+            "exploration": "Eksploracja",
+            "folklore": "Folklor",
+            "industry": "Przemysł",
+            "intrigue": "Intrygi",
+            "magic": "Magia",
+            "politics": "Polityka",
+            "scholarship": "Nauka",
+            "statecraft": "Rządzenie",
+            "trade": "Handel",
+            "warfare": "Wojskowość",
+            "wilderness": "Przyrodnictwo"
+        },
+        "WorkSites": {
+            "food": {
+                "Name": "Grunty rolne",
+                "Description": "Grunty rolne zmniejszają Zużycie w fazie utrzymania. Żywność trzeba pozyskać w fazie aktywności regionalnych, korzystając z jednej z aktywności „Żniwa”, „Wędkarstwo” lub „Gromadzenie Żywego Inwentarza”. Grunty rolne powstają w ramach aktywności „Utworzenie Gruntów Rolnych”."
+            },
+            "lumber": {
+                "Name": "Obozy drwali",
+                "Description": "Obozy drwali zwiększają ilość drewna pozyskiwanego w fazie utrzymania. Powstają w ramach aktywności „Utworzenie Miejsca Pracy”."
+            },
+            "luxuries": {
+                "Name": "Kopalnie klejnotów",
+                "Description": "Bardzo rzadki rodzaj miejsca pracy. W fazie utrzymania dostarcza towarów luksusowych."
+            },
+            "ore": {
+                "Name": "Kopalnie",
+                "Description": "Kopalnie zwiększają ilość rudy pozyskiwanej w fazie utrzymania. Powstają w ramach aktywności „Utworzenie Miejsca Pracy”."
+            },
+            "stone": {
+                "Name": "Kamieniołomy",
+                "Description": "Kamieniołomy zwiększają ilość kamienia pozyskiwanego w fazie utrzymania. Powstają w ramach aktywności „Utworzenie Miejsca Pracy”."
+            },
+            "Label": "Miejsca pracy",
+            "Resource": "Jeśli miejsce pracy powstało przy wyjątkowo obfitym lub dochodowym źródle surowca, zaznacz je tutaj zamiast w zwykłej rubryce. Takie miejsce pracy dostarcza dwa razy tyle surowca co zwykle."
+        },
+        "Charter": {
+            "conquest": {
+                "Name": "Podbój",
+                "Description": "Wasi patroni podbili te ziemie, a ich dawnych władców rozgromili lub nawet zabili. Na mocy tej Karty Praw obejmujecie we władanie część podbitego terytorium lub ziemie porzucone przez pokonanego wroga. Macie je utrzymać i zaprowadzić tam pokój w imieniu swojego patrona. Mieszkańcy są wam wyjątkowo oddani i popierają wasze rządy, choć po części ze strachu. Ciągłe zagrożenie wojną hamuje jednak rozwój sztuki i nie pozwala ludziom odetchnąć. Jeśli wybierzecie tę kartę, otrzymacie zadanie utworzenia królestwa, które przeciwstawi się Pitaxowi."
+            },
+            "expansion": {
+                "Name": "Ekspansja",
+                "Description": "Patron powierza wam ziemie sąsiadujące z zasiedlonymi już terenami. Oczekuje, że wasze państwo pozostanie silnym sojusznikiem. Wydatna pomoc ze strony kraju patrona wzmacnia społeczność waszego królestwa. Zależność od sojusznika sprawia jednak, że jego niepowodzenia mogą zagrozić waszemu bezpieczeństwu. Jeśli wybierzecie tę kartę, pani Jamandi będzie oczekiwać, że utrzymacie ścisły sojusz z Restovem."
+            },
+            "exploration": {
+                "Name": "Eksploracja",
+                "Description": "Patron chce, abyście zbadali dzikie tereny na pograniczu jego włości, usunęli z nich zagrożenia i sprowadzili osadników. Dzięki tej karcie otrzymacie pierwsze budowle lub materiały do ich wzniesienia, ale w zamian zaciągniecie dług."
+            },
+            "grant": {
+                "Name": "Dotacja",
+                "Description": "Patron zapewnia wam znaczne fundusze i inne zasoby, pozostawiając wam swobodę wyboru kierunku rozwoju królestwa. Wymaga jednak, byście zatrudnili wielu jego poddanych i sojuszników. Waszemu państwu nie zabraknie pieniędzy ani zapasów, ale lojalność części mieszkańców będzie podzielona między wasze królestwo a kraj patrona."
+            },
+            "open": {
+                "Name": "Otwarta",
+                "Description": "Jeśli jako niezależni pionierzy wolicie na własną rękę zdobywać ziemie dla siebie, możecie wybrać otwartą Kartę Praw. Nie nakłada ona żadnych ograniczeń i nie zapewnia bezpośredniego wsparcia. Pani Jamandi podziwia waszą odwagę i pewność siebie, lecz ostrzega, że założenie królestwa to nie lada wyzwanie. Otwarta karta zapewnia jedno zwiększenie dowolnego atrybutu. Nowe państwo nie otrzymuje na starcie żadnej wady atrybutu."
+            }
+        },
+        "Heartland": {
+            "forestOrSwamp": {
+                "Name": "Las lub bagno",
+                "Description": "Zakładacie państwo wśród lasów lub bagien. W tych stronach nie brakuje bogactw naturalnych ani cudów przyrody, które pobudzają wyobraźnię mieszkańców i podnoszą ich na duchu."
+            },
+            "hillOrPlain": {
+                "Name": "Wzgórze lub równina",
+                "Description": "Zakładacie państwo na terenach, po których łatwo się podróżuje. Wpływa to na usposobienie mieszkańców, którzy cieszą się, że wasz wybór nieco ułatwia im życie."
+            },
+            "lakeOrRiver": {
+                "Name": "Jezioro lub rzeka",
+                "Description": "Zakładając państwo nad jeziorem lub rzeką, od razu zyskujecie dogodny szlak handlowy. Jeszcze zanim powstanie droga, kupcy i podróżni mogą bez większego trudu dotrzeć do waszej osady łodzią."
+            },
+            "mountainOrRuins": {
+                "Name": "Góry lub ruiny",
+                "Description": "Zakładacie państwo w górach lub na terenach, gdzie zachowały się okazałe ruiny. Wykorzystujecie ukształtowanie terenu lub pozostałości dawnych budowli, by wzmocnić obronę. Mieszkańcy zazwyczaj cieszą się dobrym zdrowiem i są wytrzymali, choć bywają też nieznośnie uparci."
+            }
+        },
+        "Government": {
+            "despotism": {
+                "Name": "Despotyzm",
+                "Description": "W waszym państwie rządy absolutne sprawuje jedna osoba, która zdobyła lub odziedziczyła władzę. Władca królestwa otacza się doradcami i pomocnikami, ale zatrzymuje ich przy sobie tylko dopóty, dopóki spełniają każdą jego zachciankę."
+            },
+            "feudalism": {
+                "Name": "Feudalizm",
+                "Description": "Waszym państwem rządzi dynastia królewska, choć duża część rzeczywistej władzy spoczywa w rękach wasali zarządzających poszczególnymi lennami."
+            },
+            "oligarchy": {
+                "Name": "Oligarchia",
+                "Description": "Waszym państwem rządzi rada wpływowych przywódców, którzy podejmują decyzje za wszystkich pozostałych obywateli."
+            },
+            "republic": {
+                "Name": "Republika",
+                "Description": "Państwem kierują obywatele wybrani przez swoich rodaków. Przedstawiciele ci zbierają się na obradach parlamentu, by decydować o losach kraju."
+            },
+            "thaumocracy": {
+                "Name": "Taumokracja",
+                "Description": "Waszym państwem rządzą najbieglejsi w sztuce magii. Wykorzystują swoją wiedzę i moc, by znaleźć najlepszy sposób sprawowania władzy. Rodzaj magii, którą władają, może wpływać na charakter ustroju, a nawet na jego nazwę. Na przykład taumokracja, w której rządzą osoby posługujące się magią boską, byłaby teokracją. Poniższe zasady pozostają takie same bez względu na to, czy władcy korzystają z magii tajemnej, boskiej, okultystycznej, pierwotnej, czy łączą kilka tych tradycji."
+            },
+            "yeomanry": {
+                "Name": "Samorząd wolnych gospodarzy",
+                "Description": "W waszym państwie władza jest zdecentralizowana. Sprawami publicznymi zajmują się miejscowi przywódcy i obywatele. Gdy dana kwestia dotyczy kilku miejscowości, ich mieszkańcy w razie potrzeby wysyłają do siebie przedstawicieli."
+            }
+        },
+        "SIDEBAR": {
+            "CreateKingdom": "Utwórz Królestwo",
+            "OpenSheet": "Otwórz kartę Królestwa"
+        },
+        "Trait": {
+            "army": "Armia",
+            "cavalry": "Kawaleria",
+            "civic": "Osadniczy",
+            "commerce": "Handel",
+            "infantry": "Piechota",
+            "kingdom": "Królestwo",
+            "leadership": "Przywództwo",
+            "maneuver": "Manewr",
+            "morale": "Morale",
+            "region": "Region",
+            "siege": "Oblężenie",
+            "skirmisher": "Harcownik",
+            "upkeep": "Utrzymanie"
+        },
+        "TraitDescription": {
+            "cavalry": "Kawaleria składa się z jednostek walczących na wierzchowcach.",
+            "infantry": "Piechota składa się z żołnierzy lub stworzeń poruszających się pieszo.",
+            "siege": "Wojska oblężnicze specjalizują się w użyciu machin oblężniczych. Walka bezpośrednia ma dla nich drugorzędne znaczenie.",
+            "skirmisher": "Oddziały harcowników składają się z niewielu jednostek o dużej mobilności."
+        }
+    }
+}

@@ -1,0 +1,1235 @@
+{
+    "PF2E": {
+        "Action": {
+            "ApplyEffect": "Zastosuj efekt",
+            "ExpandDescription": "Rozwiń opis",
+            "Range": {
+                "IncrementN": "Przyrost zasięgu: {n} stóp",
+                "MaxN": "Zasięg: {n} stóp"
+            },
+            "Use": "Użyj"
+        },
+        "Actions": {
+            "AccessInfosphere": {
+                "Description": "<p>Próbujesz połączyć się z lokalną siecią zwaną infosferą, aby znaleźć informacje na wybrany temat. Poszukiwania zwykle zajmują 10 minut i dają wyniki podobne do Przywołania Wiedzy na ten temat. Według uznania MG zgłębienie obszerniejszego zagadnienia może zająć kilka godzin, a znalezienie jednowyrazowej odpowiedzi wśród powszechnie dostępnych danych miejscowej infosfery może zająć zaledwie minutę. Przy dłuższych poszukiwaniach na większą skalę skorzystaj z podsystemu badań. MG ustala ST w zależności od badanego tematu. Może też uwzględnić jakość lokalnej infosfery, zakres dostępnych w niej informacji na dany temat oraz ich uporządkowanie.</p><p><strong>Krytyczny Sukces</strong> Znajdujesz poszukiwane informacje. Jeśli na ten temat można było Przywołać Wiedzę, poszukiwania zajmują ci tylko 1 minutę.<br><strong>Sukces</strong> Znajdujesz poszukiwane informacje.<br><strong>Krytyczna Porażka</strong> Błędne dane lub internetowi żartownisie wprowadzają cię w błąd. MG przekazuje ci fałszywe informacje na badany temat lub decyduje, że nie dowiadujesz się niczego, jak przy porażce.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Błędne dane lub internetowi żartownisie wprowadzają cię w błąd. MG przekazuje ci fałszywe informacje na badany temat lub decyduje, że nie dowiadujesz się niczego, jak przy porażce.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Znajdujesz poszukiwane informacje. Jeśli na ten temat można było Przywołać Wiedzę, poszukiwania zajmują ci tylko 1 minutę.",
+                    "success": "<strong>Sukces</strong> Znajdujesz poszukiwane informacje."
+                },
+                "Title": "Dostęp do Infosfery"
+            },
+            "AdministerFirstAid": {
+                "Description": "<p><strong>Wymagania</strong> Masz na sobie lub trzymasz w dłoni @UUID[Compendium.pf2e.equipment-srd.Item.s1vB3HdXjMigYAnY]{Torbę Uzdrowiciela}.</p><hr /><p>Udzielasz pierwszej pomocy sąsiadującej istocie, która @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{umiera} lub @UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{krwawi}. Jeśli istota jednocześnie umiera i krwawi, przed rzutem zdecyduj, czym się zajmiesz. Możesz ponownie udzielić Pierwszej Pomocy, aby spróbować usunąć drugi efekt.</p><ul><li><strong>Stabilizacja</strong> Wykonaj test [[/act administer-first-aid variant=stabilize]]{Medycyny}, by pomóc istocie, która ma 0 Punktów Wytrzymałości i stan Umierający. ST wynosi 5 + ST testu stabilizacji tej istoty (zwykle 15 + wartość jej stanu Umierający).</li><li><strong>Tamowanie krwawienia</strong> Wykonaj test [[/act administer-first-aid variant=stop-bleeding]]{Medycyny}, by pomóc istocie, która otrzymuje trwałe obrażenia od krwawienia. ST zwykle odpowiada ST efektu, który wywołał krwawienie.</li></ul><hr /><p><strong>Sukces</strong> Przy stabilizacji cel traci stan Umierający, ale pozostaje @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}. Przy tamowaniu krwawienia cel wykonuje wspomagany test zakończenia trwałych obrażeń z obniżonym ST za szczególnie skuteczną pomoc.</p>\n<p><strong>Krytyczna Porażka</strong> Przy stabilizacji wartość stanu Umierający u celu wzrasta o 1. Przy tamowaniu krwawienia cel natychmiast otrzymuje obrażenia równe swoim trwałym obrażeniom od krwawienia.</p>",
+                "Stabilize": {
+                    "Description": "<p>Wykonaj test [[/act administer-first-aid variant=stabilize]]{Medycyny}, by pomóc istocie, która ma 0 Punktów Wytrzymałości i stan Umierający. ST wynosi 5 + ST testu stabilizacji tej istoty (zwykle 15 + wartość jej stanu Umierający).</p><p><strong>Sukces</strong> Cel traci stan Umierający, ale pozostaje @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}.<br><strong>Krytyczna Porażka</strong> Wartość stanu Umierający u celu wzrasta o 1.</p>",
+                    "DifficultyClass": {
+                        "Label": "ST Pierwszej Pomocy"
+                    },
+                    "Notes": {
+                        "criticalFailure": "<strong>Krytyczna Porażka</strong> Wartość stanu Umierający u celu wzrasta o 1.",
+                        "success": "<strong>Sukces</strong> Cel traci stan Umierający, ale pozostaje Nieprzytomny."
+                    },
+                    "Title": "Stabilizacja"
+                },
+                "StopBleeding": {
+                    "Description": "<p>Wykonaj test [[/act administer-first-aid variant=stop-bleeding]]{Medycyny}, by pomóc istocie, która otrzymuje trwałe obrażenia od krwawienia. ST zwykle odpowiada ST efektu, który wywołał krwawienie.</p><p><strong>Sukces</strong> Cel wykonuje wspomagany test zakończenia trwałych obrażeń z obniżonym ST za szczególnie skuteczną pomoc.<br><strong>Krytyczna Porażka</strong> Cel natychmiast otrzymuje obrażenia równe swoim trwałym obrażeniom od krwawienia.</p>",
+                    "Notes": {
+                        "criticalFailure": "<strong>Krytyczna Porażka</strong> Cel natychmiast otrzymuje obrażenia równe swoim trwałym obrażeniom od krwawienia.",
+                        "success": "<strong>Sukces</strong> Cel wykonuje wspomagany test zakończenia trwałych obrażeń z obniżonym ST za szczególnie skuteczną pomoc."
+                    },
+                    "Title": "Tamowanie krwawienia"
+                },
+                "Title": "Pierwsza Pomoc",
+                "Warning": {
+                    "TargetNotDying": "Wybrana istota nie umiera.",
+                    "UnknownVariant": "Nieznany wariant Pierwszej Pomocy „{variant}”. Dostępne warianty: {variants}."
+                }
+            },
+            "AffixATalisman": {
+                "Description": "<p><strong>Wymagania</strong> Musisz użyć @UUID[Compendium.pf2e.equipment-srd.Item.vLGDUFrg4yGzpTQX]{Zestawu Naprawczego}.</p><hr /><p>Kładziesz przedmiot na stabilnej powierzchni i przez 10 minut mocujesz do niego talizman, posługując się Zestawem Naprawczym obiema rękami. Możesz też użyć tej aktywności, by zdjąć talizman. Przymocowanie do przedmiotu więcej niż jednego talizmanu dezaktywuje je wszystkie. Aby znów z nich korzystać, trzeba je zdjąć i przymocować ponownie.</p>",
+                "Title": "Przymocowanie Talizmanu"
+            },
+            "Aid": {
+                "Description": "<p><strong>Wyzwalacz</strong> Sojusznik ma wykonać akcję wymagającą testu umiejętności lub rzutu na atak.</p>\n<p><strong>Wymagania</strong> Sojusznik chce przyjąć twoją pomoc, a ty masz już wszystko przygotowane, by jej udzielić (patrz poniżej).</p>\n<hr />\n<p>Próbujesz pomóc sojusznikowi w wykonaniu zadania. Aby skorzystać z tej reakcji, musisz najpierw przygotować się do pomocy. Zwykle wymaga to poświęcenia akcji w swojej turze. Wyjaśnij MG, jak dokładnie zamierzasz pomóc. MG rozstrzyga, czy możesz udzielić sojusznikowi Wsparcia.</p>\n<p>Kiedy korzystasz z reakcji Wsparcie, wykonaj wskazany przez MG test umiejętności lub rzut na atak. Zwykle ST wynosi 15, ale MG może zmienić tę wartość, jeśli zadanie jest szczególnie trudne lub łatwe. W zależności od sytuacji MG może nadać odpowiednie cechy akcji przygotowawczej lub reakcji Wsparcie, a nawet zezwolić na udzielenie Wsparcia przy testach innych niż testy umiejętności i rzuty na atak.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Sojusznik otrzymuje premię okolicznościową +2 do testu, który wyzwolił reakcję. Jeśli w teście Wsparcia twoja ranga biegłości to Mistrz, premia wynosi +3. Przy randze Legenda wynosi +4.</p>\n<p><strong>Sukces</strong> Sojusznik otrzymuje premię okolicznościową +1 do testu, który wyzwolił reakcję.</p>\n<p><strong>Krytyczna Porażka</strong> Sojusznik otrzymuje karę okolicznościową -1 do testu, który wyzwolił reakcję.</p>\n<p>@UUID[Compendium.pf2e.other-effects.Item.AHMUpMbaVkZ5A1KX]{Efekt: Wsparcie}</p>",
+                "Notes": {
+                    "criticalFailure": "Sojusznik otrzymuje karę okolicznościową -1 do testu, który wyzwolił reakcję.",
+                    "criticalSuccess": "Sojusznik otrzymuje premię okolicznościową +2 do testu, który wyzwolił reakcję. Jeśli w teście Wsparcia twoja ranga biegłości to Mistrz, premia wynosi +3. Przy randze Legenda wynosi +4.",
+                    "success": "Sojusznik otrzymuje premię okolicznościową +1 do testu, który wyzwolił reakcję."
+                },
+                "Title": "Wsparcie",
+                "Warning": {
+                    "NoStatistic": "Wsparcie może korzystać z różnych statystyk. Wskaż, której chcesz użyć."
+                }
+            },
+            "ArcaneSlam": {
+                "Modifier": {
+                    "SizeDifference": "Różnica rozmiarów"
+                },
+                "Notes": {
+                    "NoTarget": "<strong>Różnica rozmiarów</strong> Jeśli cel jest od ciebie większy o jedną kategorię rozmiaru, otrzymujesz karę okolicznościową -2 do testu. Jeśli jest jeszcze większy, kara wynosi -4. Jeśli cel jest od ciebie mniejszy o jedną kategorię rozmiaru, otrzymujesz premię okolicznościową +2 do testu. Jeśli jest jeszcze mniejszy, premia wynosi +4.",
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Istota wyrywa się z twojego uścisku. Nie jest już przez ciebie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycona} ani @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniona}.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Ciskasz wrogiem o ziemię, a magiczna energia go przytłacza. Wróg zostaje @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Na 1 rundę staje się też @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony}. Otrzymuje obrażenia w wysokości [[/r 2d6 + @abilities.str.mod # Damage: Arcane Slam]]{2k6 + twój modyfikator Siły}. Nie jest już przez ciebie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} ani @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}.",
+                    "failure": "<strong>Porażka</strong> Nie udaje ci się cisnąć istotą o ziemię, ale nadal ją trzymasz.",
+                    "success": "<strong>Sukces</strong> Ciskasz wrogiem o ziemię. Wróg zostaje @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} i otrzymuje obrażenia równe [[/r @abilities.str.mod # Damage: Arcane Slam]]{twojemu modyfikatorowi Siły}. Nie jest już przez ciebie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} ani @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}."
+                },
+                "Title": "Tajemne Uderzenie"
+            },
+            "AreaFire": {
+                "Description": "Trafiasz każdą istotę na wyznaczonym obszarze. Zasięg stożka lub linii jest równy przyrostowi zasięgu broni, a wybuch ma podany promień. Środek wybuchu możesz umieścić w dowolnym miejscu w obrębie pierwszego przyrostu zasięgu. Każda istota na tym obszarze musi wykonać podstawowy rzut obronny na Refleks przeciwko twojemu klasowemu ST powiększonemu o wartość Śledzenia broni. Zadane obrażenia są obszarowe. W razie krytycznej porażki istota podlega również efektom trafienia krytycznego tą bronią, w tym efektowi jej specjalizacji krytycznej. Zużycie amunicji przy Ostrzale Obszarowym jest równe wartości podanej w opisie broni.",
+                "Title": "Ostrzał Obszarowy"
+            },
+            "ArrestAFall": {
+                "Description": "<p><strong>Wyzwalacz</strong> Spadasz.</p>\n<p><strong>Wymagania</strong> Masz Szybkość latania.</p>\n<hr />\n<p>Wykonaj test Akrobatyki lub rzut obronny na Refleks, aby spowolnić upadek. Zwykle ST wynosi 15. Turbulencje lub inne okoliczności mogą zwiększyć tę wartość.</p>\n<hr />\n<p><strong>Sukces</strong> Nie otrzymujesz obrażeń od upadku.</p>",
+                "Notes": {
+                    "success": "<strong>Sukces</strong> Nie otrzymujesz obrażeń od upadku."
+                },
+                "Title": "Zatrzymanie upadku"
+            },
+            "AutoFire": {
+                "Description": "Bez wykonywania rzutu na atak trafiasz każdą istotę w stożku o zasięgu równym połowie przyrostu zasięgu broni. Wszystkie istoty na tym obszarze otrzymują obrażenia równe obrażeniom broni (podstawowy rzut obronny na Refleks przeciwko twojemu klasowemu ST powiększonemu o wartość Śledzenia broni). Zadane obrażenia są obszarowe. W razie krytycznej porażki istota podlega również efektom trafienia krytycznego tą bronią, w tym efektowi jej specjalizacji krytycznej. Zużycie amunicji przy Ostrzale Automatycznym to liczba celów na tym obszarze × 2.",
+                "Title": "Ostrzał Automatyczny"
+            },
+            "AvertGaze": {
+                "Description": "<p>Odwracasz wzrok od źródła zagrożenia, na przykład by uniknąć spojrzenia meduzy. Otrzymujesz premię okolicznościową +2 do rzutów obronnych przeciwko zdolnościom wizualnym wymagającym spojrzenia na istotę lub obiekt, takim jak petryfikujące spojrzenie meduzy. Odwracasz wzrok do początku swojej następnej tury.</p>",
+                "Title": "Odwróć Wzrok"
+            },
+            "AvoidNotice": {
+                "Description": "<p>Wykonaj test [[/act avoid-notice]]{Ukrycia}, by uniknąć wykrycia podczas podróży z połową Szybkości. Jeśli na początku starcia korzystasz z Unikania Wykrycia, zwykle wykonujesz test Ukrycia zamiast testu Percepcji. Wynik tego testu wyznacza twoją inicjatywę i rozstrzyga, czy wrogowie cię zauważą. Porównaj go z ich ST Percepcji, jak przy @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradaniu się}, niezależnie od wyników ich testów inicjatywy.</p>",
+                "Notes": {
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Zarówno w trakcie ruchu, jak i po jego zakończeniu pozostajesz dla tej istoty @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty}.<br/>Szczegóły znajdziesz w opisie akcji @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradanie się}.",
+                    "success": "<strong>Sukces</strong> Zarówno w trakcie ruchu, jak i po jego zakończeniu pozostajesz dla tej istoty @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty}.<br/>Szczegóły znajdziesz w opisie akcji @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradanie się}."
+                },
+                "Title": "Unikanie Wykrycia"
+            },
+            "Balance": {
+                "Description": "<p><strong>Wymagania</strong> Znajdujesz się na polu, na którym jest wąska powierzchnia, nierówne podłoże lub podobna przeszkoda.</p><hr /><p>Poruszasz się po wąskiej powierzchni lub nierównym podłożu. Wykonaj test [[/act balance]]{Akrobatyki} przeciwko ST Balansowania na tym terenie. Na wąskiej powierzchni lub nierównym podłożu jesteś @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p><hr /><p><strong>Krytyczny Sukces</strong> Pokonujesz dystans nie większy niż twoja Szybkość.</p>\n<p><strong>Sukces</strong> Pokonujesz dystans nie większy niż twoja Szybkość, traktując podłoże jako trudny teren (każde 5 stóp kosztuje 10 stóp ruchu).</p>\n<p><strong>Porażka</strong> Aby zachować równowagę, musisz pozostać w miejscu, tracąc akcję. W przeciwnym razie upadasz i twoja tura się kończy.</p>\n<p><strong>Krytyczna Porażka</strong> Upadasz i twoja tura się kończy.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Upadasz i twoja tura się kończy.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Pokonujesz dystans nie większy niż twoja Szybkość.",
+                    "failure": "<strong>Porażka</strong> Aby zachować równowagę, musisz pozostać w miejscu, tracąc akcję. W przeciwnym razie upadasz i twoja tura się kończy.",
+                    "success": "<strong>Sukces</strong> Pokonujesz dystans nie większy niż twoja Szybkość, traktując podłoże jako trudny teren (każde 5 stóp kosztuje 10 stóp ruchu)."
+                },
+                "SampleTasks": {
+                    "Untrained": "splątane korzenie, nierówny bruk",
+                    "Trained": "drewniana belka",
+                    "Expert": "gruba warstwa sypkiego żwiru",
+                    "Master": "napięta lina, gładka tafla lodu",
+                    "Legendary": "ostrze brzytwy, fragmenty podłogi spadające w przepaść"
+                },
+                "Title": "Balansowanie"
+            },
+            "BonMot": {
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Twoja drwina wypada fatalnie. Otrzymujesz karę, która w razie twojego sukcesu dotknęłaby przeciwnika. Kara znika po 1 minucie lub gdy kolejna twoja Drwina zakończy się sukcesem. @UUID[Compendium.pf2e.feat-effects.Item.GoSls6SKCFmSoDxT]{Efekt: Drwina}",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Cel jest rozproszony i przez 1 minutę otrzymuje karę statusową -3 do Percepcji i rzutów obronnych na Wolę. Może zakończyć ten efekt wcześniej, odpowiadając ripostą na twoją Drwinę. Może w tym celu wykonać pojedynczą akcję z cechą koncentracja albo odpowiednią akcję umiejętności. MG decyduje, które akcje umiejętności się do tego nadają, ale każda z nich musi kosztować co najmniej 1 akcję. Zwykle riposta wymaga akcji umiejętności opartej na Charyzmie i mającej cechę językową. @UUID[Compendium.pf2e.feat-effects.Item.GoSls6SKCFmSoDxT]{Efekt: Drwina}",
+                    "success": "<strong>Sukces</strong> Cel jest rozproszony i przez 1 minutę otrzymuje karę statusową -2 do Percepcji i rzutów obronnych na Wolę. Może zakończyć ten efekt wcześniej, odpowiadając ripostą na twoją Drwinę. Może w tym celu wykonać pojedynczą akcję z cechą koncentracja albo odpowiednią akcję umiejętności. MG decyduje, które akcje umiejętności się do tego nadają, ale każda z nich musi kosztować co najmniej 1 akcję. Zwykle riposta wymaga akcji umiejętności opartej na Charyzmie i mającej cechę językową. @UUID[Compendium.pf2e.feat-effects.Item.GoSls6SKCFmSoDxT]{Efekt: Drwina}"
+                },
+                "Title": "Drwina"
+            },
+            "Burrow": {
+                "Description": "<p><strong>Wymagania</strong> Masz Szybkość przekopywania.</p>\n<hr />\n<p>Przekopujesz się przez ziemię, piasek lub podobny sypki materiał na odległość nie większą niż twoja Szybkość przekopywania. Nie możesz przekopywać się przez skały ani inne substancje gęstsze od ziemi, chyba że pozwala ci na to jakaś zdolność.</p>",
+                "Title": "Przekopywanie"
+            },
+            "Climb": {
+                "Description": "<p><strong>Wymagania</strong> Masz obie ręce wolne.</p><hr /><p>Wykonaj test [[/act climb]]{Atletyki}, aby przemieścić się maksymalnie o 5 stóp w górę, w dół lub w poprzek zbocza. Podczas wspinania jesteś @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}, chyba że masz Szybkość wspinania. MG ustala ST na podstawie ukształtowania zbocza i warunków otoczenia. Jeśli wspinaczka jest wyjątkowo łatwa, możesz automatycznie odnieść krytyczny sukces. Jeśli twoja Szybkość na lądzie wynosi co najmniej 40 stóp, zwiększ maksymalny dystans o 5 stóp za każde 20 stóp Szybkości powyżej 20 stóp.</p><hr /><p><strong>Krytyczny Sukces</strong> Poruszasz się po zboczu, a maksymalny dystans wzrasta o 5 stóp.</p>\n<p><strong>Sukces</strong> Poruszasz się po zboczu.</p>\n<p><strong>Krytyczna Porażka</strong> Spadasz. Jeśli wspinaczkę zaczynasz na stabilnym podłożu, upadasz na nie i zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>",
+                "Modifier": {
+                    "ClimbSpeed": "Szybkość wspinania"
+                },
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Spadasz. Jeśli wspinaczkę zaczynasz na stabilnym podłożu, upadasz na nie i zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Poruszasz się po zboczu, a maksymalny dystans wzrasta o 5 stóp.",
+                    "success": "<strong>Sukces</strong> Poruszasz się po zboczu."
+                },
+                "SampleTasks": {
+                    "Untrained": "drabina, strome zbocze, drzewo z nisko rosnącymi gałęziami",
+                    "Trained": "olinowanie, lina, typowe drzewo",
+                    "Expert": "ściana z niewielkimi chwytami i stopniami",
+                    "Master": "sufit z chwytami i stopniami, ściana skalna",
+                    "Legendary": "gładka powierzchnia"
+                },
+                "Title": "Wspinanie"
+            },
+            "Coerce": {
+                "Description": "<p>Jawnymi lub zawoalowanymi groźbami próbujesz zmusić istotę do spełnienia twojej woli. Musisz z nią rozmawiać przez co najmniej 1 minutę. Na koniec wykonaj test [[/act coerce]]{Zastraszania} przeciwko ST Woli celu. MG może zmodyfikować ST zależnie od okoliczności.</p><hr /><p><strong>Krytyczny Sukces</strong> Cel przekazuje ci poszukiwane informacje lub zgadza się wykonywać twoje polecenia, o ile jest mało prawdopodobne, że wyrządzą mu one krzywdę. Pozostaje posłuszny przez czas określony przez MG, najwyżej przez 1 dzień. Potem staje się Nieprzyjazny, jeśli dotąd nie był Nieprzyjazny ani Wrogi. Zbyt się jednak ciebie boi, by się zemścić, przynajmniej w najbliższym czasie.</p>\n<p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale gdy cel stanie się Nieprzyjazny, może wystąpić przeciwko tobie, na przykład donosząc na ciebie władzom lub pomagając twoim wrogom.</p>\n<p><strong>Porażka</strong> Cel nie wykonuje twoich poleceń i staje się Nieprzyjazny, jeśli dotąd nie był Nieprzyjazny ani Wrogi.</p>\n<p><strong>Krytyczna Porażka</strong> Cel odmawia posłuszeństwa, staje się Wrogi, o ile jeszcze taki nie był, i zyskuje tymczasową niewrażliwość na twoje próby Przymuszenia na co najmniej 1 tydzień.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Cel odmawia posłuszeństwa, staje się Wrogi, o ile jeszcze taki nie był, i zyskuje tymczasową niewrażliwość na twoje próby Przymuszenia na co najmniej 1 tydzień.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Cel przekazuje ci poszukiwane informacje lub zgadza się wykonywać twoje polecenia, o ile jest mało prawdopodobne, że wyrządzą mu one krzywdę. Pozostaje posłuszny przez czas określony przez MG, najwyżej przez 1 dzień. Potem staje się Nieprzyjazny, jeśli dotąd nie był Nieprzyjazny ani Wrogi. Zbyt się jednak ciebie boi, by się zemścić, przynajmniej w najbliższym czasie.",
+                    "failure": "<strong>Porażka</strong> Cel nie wykonuje twoich poleceń i staje się Nieprzyjazny, jeśli dotąd nie był Nieprzyjazny ani Wrogi.",
+                    "success": "<strong>Sukces</strong> Jak przy krytycznym sukcesie, ale gdy cel stanie się Nieprzyjazny, może wystąpić przeciwko tobie, na przykład donosząc na ciebie władzom lub pomagając twoim wrogom."
+                },
+                "Title": "Przymuszenie"
+            },
+            "CommandAnAnimal": {
+                "Description": "<p>Wydajesz zwierzęciu polecenie. Wykonaj test [[/act command-an-animal]]{Natury} przeciwko jego ST Woli. MG może zmodyfikować ST, jeśli zwierzę jest do ciebie dobrze nastawione, polecenie jest zgodne z jego skłonnościami lub oferujesz mu smakołyk.</p>\n<p>Jeśli zwierzę jest wobec ciebie Wrogie lub Nieprzyjazne, automatycznie ponosisz porażkę. Jeśli jest Pomocne, popraw wynik o jeden stopień. Atuty takie jak @UUID[Compendium.pf2e.feats-srd.Item.Rq5wkA8DtsmbzoGV]{Jeździec} mogą ułatwić Rozkazywanie Zwierzęciu.</p>\n<p>Większość zwierząt zna podstawowe akcje @UUID[Compendium.pf2e.actionspf2e.Item.HYNhdaPtF1QmQbR3]{Upadanie}, @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Skok}, @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukanie}, @UUID[Compendium.pf2e.actionspf2e.Item.OdIUybJ3ddfL7wzj]{Wstawanie}, @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Bieg} i @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Atak}. Jeśli zwierzę zna jakąś aktywność, na przykład koń zna Galop, możesz nakazać mu ją wykonać. Musisz jednak poświęcić na Rozkazywanie Zwierzęciu tyle akcji, ile kosztuje ta aktywność. Możesz też poświęcić kilka akcji na Rozkazywanie Zwierzęciu, aby w swojej następnej turze wykonało tyle samo akcji podstawowych. Na przykład za 3 akcje możesz nakazać mu trzykrotny Bieg albo dwa Biegi i Atak.</p><hr /><p><strong>Sukces</strong> Zwierzę wykonuje twoje polecenie w swojej następnej turze.</p>\n<p><strong>Porażka</strong> Zwierzę waha się lub stawia opór i nic nie robi.</p>\n<p><strong>Krytyczna Porażka</strong> Zwierzę jest nieposłuszne lub źle rozumie polecenie i wykonuje inną akcję wybraną przez MG.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Zwierzę jest nieposłuszne lub źle rozumie polecenie i wykonuje inną akcję wybraną przez MG.",
+                    "failure": "<strong>Porażka</strong> Zwierzę waha się lub stawia opór i nic nie robi.",
+                    "success": "<strong>Sukces</strong> Zwierzę wykonuje twoje polecenie w swojej następnej turze."
+                },
+                "Title": "Rozkazywanie Zwierzęciu"
+            },
+            "ConcealAnObject": {
+                "Description": "<p>Ukrywasz przy sobie niewielki przedmiot, na przykład broń o lekkiej Masie. Kiedy próbujesz przenieść go obok kogoś, kto mógłby go zauważyć, MG wykonuje za ciebie test [[/act conceal-an-object]]{Ukrycia} i porównuje wynik ze ST Percepcji tego biernego obserwatora. MG stosuje ten sam wynik dla danego przedmiotu bez względu na to, ilu biernych obserwatorów spróbujesz minąć. Jeśli istota przeszukuje cię, by znaleźć przedmiot, może wykonać test Percepcji przeciwko twojemu ST Ukrycia. W razie sukcesu znajduje przedmiot.</p>\n<p>Możesz też ukryć przedmiot gdzie indziej, na przykład w zaroślach lub w skrytce w meblu. Aby ustalić, czy postacie korzystające na tym obszarze z akcji Szukanie znajdą przedmiot, porównaj wyniki ich testów Percepcji z twoim ST Ukrycia.</p><hr /><p><strong>Sukces</strong> Przedmiot pozostaje niewykryty.</p>\n<p><strong>Porażka</strong> Szukający znajduje przedmiot.</p>",
+                "Notes": {
+                    "failure": "<strong>Porażka</strong> Szukający znajduje przedmiot.",
+                    "success": "<strong>Sukces</strong> Przedmiot pozostaje niewykryty."
+                },
+                "Title": "Ukrycie przedmiotu"
+            },
+            "CoverTracks": {
+                "Description": "<p>Zacierasz ślady, poruszając się najwyżej z połową szybkości podróży zgodnie z zasadami @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.DUOb8QrlC5t0adkL]{Szybkości podróży}. Zacieranie Śladów nie wymaga testu Przetrwania. Jeśli jednak twoje ST Przetrwania jest wyższe od zwykłego ST @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Tropienia}, każdy, kto cię tropi, musi zdać test Przetrwania przeciwko twojemu ST Przetrwania.</p>\n<p>Niekiedy możesz Zacierać Ślady podczas starcia. Wówczas Zacieranie Śladów jest pojedynczą akcją i traci cechę eksploracja.</p>",
+                "Title": "Zacieranie Śladów"
+            },
+            "Craft": {
+                "Details": {
+                    "DaysForNoCost": "Dni do wyeliminowania dodatkowych kosztów:",
+                    "Discount": "Obniżka kosztu za dzień:",
+                    "LostMaterials": "Tracisz materiały o wartości {cost}",
+                    "PayFull": "Zapłać pełną kwotę ({cost}) i wytwórz przedmiot",
+                    "PayMaterials": "Zapłać za materiały ({cost}) i wytwórz przedmiot",
+                    "ReceiveItem": "Odbierz przedmiot"
+                },
+                "Error": {
+                    "ItemReferenceMismatch": "Do Wytwarzania można wybrać tylko fizyczne przedmioty z kompendium lub z katalogu przedmiotów tego świata."
+                },
+                "Information": {
+                    "LoseMaterials": "{actorName} traci materiały o wartości {cost}.",
+                    "PayAndReceive": "{actorName} płaci {cost} za wytworzenie i otrzymuje {quantity} × {itemName}.",
+                    "ReceiveItem": "{actorName} otrzymuje {quantity} × {itemName}."
+                },
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Nie udaje ci się ukończyć przedmiotu. Niszczysz 10% dostarczonych surowców, ale możesz odzyskać resztę. Kolejną próbę musisz zacząć od początku.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Próba się udaje. Każdy dodatkowy dzień Wytwarzania obniża koszt materiałów potrzebnych do ukończenia przedmiotu. Wysokość obniżki zależy od twojego poziomu + 1 oraz rangi biegłości w Rzemiośle.",
+                    "failure": "<strong>Porażka</strong> Nie udaje ci się ukończyć przedmiotu. Możesz odzyskać pełną wartość dostarczonych surowców. Kolejną próbę musisz zacząć od początku.",
+                    "success": "<strong>Sukces</strong> Próba się udaje. Każdy dodatkowy dzień Wytwarzania obniża koszt materiałów potrzebnych do ukończenia przedmiotu. Wysokość obniżki zależy od twojego poziomu i rangi biegłości."
+                },
+                "SelectItemDialog": {
+                    "CancelButtonLabel": "Anuluj",
+                    "CraftButtonLabel": "Wytwórz",
+                    "DropItemZoneLabel": "Przeciągnij tu przedmiot…",
+                    "Title": "Wybierz przedmiot do wytworzenia"
+                },
+                "SelectSpellDialog": {
+                    "CraftButtonLabel": "Wytwórz",
+                    "Title": "Wybierz zaklęcie"
+                },
+                "Title": "Wytwarzanie",
+                "Warning": {
+                    "CantAddItem": "Nie udało się dodać przedmiotów.",
+                    "InsufficientCoins": "Niewystarczająca liczba monet",
+                    "MissingItem": "Nie można wytworzyć nieznanego przedmiotu o identyfikatorze {uuid}.",
+                    "NotPhysicalItem": "„{item}” nie jest przedmiotem fizycznym."
+                }
+            },
+            "Crawl": {
+                "Description": "<p><strong>Wymagania</strong> Jesteś Przewrócony, a twoja Szybkość wynosi co najmniej 10 stóp.</p>\n<hr />\n<p>Czołgasz się o 5 stóp i pozostajesz @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>",
+                "Title": "Czołganie się"
+            },
+            "CreateADiversion": {
+                "Description": "<p>Za pomocą [[/act create-a-diversion variant=gesture]]{gestu}, [[/act create-a-diversion variant=trick]]{sztuczki} lub [[/act create-a-diversion variant=distracting-words]]{rozpraszających słów} odwracasz uwagę istot. Jeśli używasz gestu lub sztuczki, akcja zyskuje cechę manipulacja. Jeśli używasz rozpraszających słów, zyskuje cechy słuchową i językową.</p>\n<p>Wykonaj jeden test Oszustwa i porównaj jego wynik ze ST Percepcji każdej istoty, której uwagę próbujesz odwrócić. Niezależnie od wyniku przez 1 minutę istoty te otrzymują premię okolicznościową +4 do ST Percepcji przeciwko twoim próbom Dywersji.</p><hr /><p><strong>Sukces</strong> Stajesz się @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} dla każdej istoty, której ST Percepcji nie przekracza twojego wyniku. Stan ten pozwala ci oddalić się za pomocą @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradania się}. Pozostajesz Ukryty do końca swojej tury lub do chwili, gdy zrobisz coś innego niż Krok albo użycie umiejętności Ukrycie do Ukrywania lub Skradania się. Jeśli wykonasz Atak przeciwko istocie, pozostaje ona @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięta} wobec tego ataku, po czym stajesz się Obserwowany. Jeśli zrobisz cokolwiek innego, stajesz się Obserwowany tuż przed podjęciem działania, chyba że MG zdecyduje inaczej.</p>\n<p><strong>Porażka</strong> Nie udaje ci się odwrócić uwagi istot, których ST Percepcji przekracza twój wynik. Istoty te wiedzą, że próbujesz je oszukać.</p>",
+                "DistractingWords": {
+                    "Title": "Rozpraszające Słowa"
+                },
+                "Gesture": {
+                    "Title": "Gest"
+                },
+                "Notes": {
+                    "failure": "<strong>Porażka</strong> Nie udaje ci się odwrócić uwagi istot, których ST Percepcji przekracza twój wynik. Istoty te wiedzą, że próbujesz je oszukać.",
+                    "success": "<strong>Sukces</strong> Stajesz się @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} dla każdej istoty, której ST Percepcji nie przekracza twojego wyniku. Stan ten pozwala ci oddalić się za pomocą @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradania się}. Pozostajesz Ukryty do końca swojej tury lub do chwili, gdy zrobisz coś innego niż @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Krok} albo użycie umiejętności Ukrycie do @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrywania} lub Skradania się. Jeśli wykonasz @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Atak} przeciwko istocie, pozostaje ona @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięta} wobec tego ataku, po czym stajesz się @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{Obserwowany}. Jeśli zrobisz cokolwiek innego, stajesz się Obserwowany tuż przed podjęciem działania, chyba że MG zdecyduje inaczej."
+                },
+                "Title": "Dywersja",
+                "Trick": {
+                    "Title": "Sztuczka"
+                },
+                "Warning": {
+                    "UnknownVariant": "Nieznany wariant Dywersji „{variant}”. Dostępne warianty: {variants}."
+                }
+            },
+            "CreateForgery": {
+                "Description": "<p><strong>Wymagania</strong> Masz odpowiednie materiały piśmiennicze do podrobienia dokumentu.</p><hr /><p>Podrabiasz dokument. Zwykle zajmuje to dzień lub tydzień. MG wykonuje za ciebie tajny test [[/act create-forgery]]{Społeczeństwa} o ST 20. Jeśli musisz podrobić charakter pisma konkretnej osoby, potrzebujesz próbki jej pisma. W przeciwnym razie wystarczy, że zdarzyło ci się widzieć podobny dokument. Otrzymujesz wtedy premię okolicznościową do testu. MG ustala jej wysokość (maksymalnie +4).</p><hr /><p><strong>Sukces</strong> Dokument jest tak dobrze podrobiony, że bierni obserwatorzy nie wykryją fałszerstwa (patrz jednak „Badanie fałszerstw”).</p>\n<p><strong>Porażka</strong> Dokument nosi wyraźne ślady fałszerstwa, które mogą dostrzec nawet bierni obserwatorzy. Za każdym razem, gdy taki obserwator widzi dokument, MG porównuje wynik twojego testu z wyższym z dwóch ST obserwatora – Percepcji lub Społeczeństwa. Jeśli wynik nie przekracza tego ST, obserwator rozpoznaje fałszerstwo.</p><hr /><h2>Badanie fałszerstw</h2><p>Istota wyczulona na fałszerstwa może dokładnie zbadać dokument, nawet jeśli przy pobieżnych oględzinach uznała go za autentyczny. Stosuje różne metody analizy i wykonuje tajny test Percepcji lub Społeczeństwa przeciwko ST Społeczeństwa fałszerza. Do tego ST dolicz wszelkie premie uzyskane podczas podrabiania dokumentu. W razie sukcesu osoba badająca rozpoznaje fałszerstwo. W razie porażki uznaje dokument za autentyczny i może ponowić próbę dopiero wtedy, gdy pojawi się nowy powód do podejrzeń. Jeśli bohater gracza bada autentyczny dokument, MG może mimo to udać, że wykonuje tajny test, zanim potwierdzi autentyczność dokumentu.</p>",
+                "ForgedDocument": {
+                    "Description": "<p>Istota wyczulona na fałszerstwa może dokładnie zbadać dokument, nawet jeśli przy pobieżnych oględzinach uznała go za autentyczny. Stosuje różne metody analizy i wykonuje jeden z tajnych testów – @Check[perception|dc:{societyDC}|traits:secret] lub @Check[society|dc:{societyDC}|traits:secret]. Do ST dolicz wszelkie premie uzyskane podczas podrabiania dokumentu. W razie sukcesu osoba badająca rozpoznaje fałszerstwo. W razie porażki uznaje dokument za autentyczny i może ponowić próbę dopiero wtedy, gdy pojawi się nowy powód do podejrzeń. Jeśli bohater gracza bada autentyczny dokument, MG może mimo to udać, że wykonuje tajny test, zanim potwierdzi autentyczność dokumentu.</p>",
+                    "FailureGmNote": "<p>Dokument nosi wyraźne ślady fałszerstwa. MG porównuje wynik testu ({total}) z wyższym z dwóch ST każdego biernego obserwatora – Percepcji lub Społeczeństwa – i stosuje opisany poniżej efekt sukcesu lub porażki. Bez względu na liczbę biernych obserwatorów MG stosuje wobec nich ten sam wynik testu.</p>\n<p>{success}</p>\n<p>{failure}</p>",
+                    "Name": "Sfałszowany Dokument",
+                    "SuccessGmNote": "<p>Dokument jest tak dobrze podrobiony, że bierni obserwatorzy nie wykryją fałszerstwa. Aby je rozpoznać, trzeba dokładnie zbadać dokument i wykonać @Check[perception|dc:{societyDC}|showDC:gm] lub @Check[society|dc:{societyDC}|showDC:gm] przeciwko twojemu ST Społeczeństwa.</p>"
+                },
+                "ForgedDocumentCreatedNotification": "Dodano sfałszowany dokument do ekwipunku postaci {name}.",
+                "Notes": {
+                    "criticalFailure": "<strong>Porażka</strong> Obserwator wie, że dokument jest sfałszowany.",
+                    "criticalSuccess": "<strong>Sukces</strong> Obserwator nie wykrywa fałszerstwa.",
+                    "failure": "<strong>Porażka</strong> Obserwator wie, że dokument jest sfałszowany.",
+                    "success": "<strong>Sukces</strong> Obserwator nie wykrywa fałszerstwa."
+                },
+                "Title": "Fałszerstwo",
+                "UnspecificHandwriting": "Bez naśladowania konkretnego charakteru pisma"
+            },
+            "DecipherWriting": {
+                "Description": "<p>Próbujesz odczytać zawiły tekst lub zrozumieć opracowanie na mało znany temat. Zwykle zajmuje to 1 minutę na stronę, ale może potrwać dłużej. Na przykład złamanie szyfru zazwyczaj wymaga godziny pracy nad każdą stroną. Musisz umieć czytać w języku tekstu, choć MG może pozwolić ci na próbę rozszyfrowania pisma w nieznanym języku za pomocą [[/act decipher-writing statistic=society]]{Społeczeństwa}.</p>\n<p>MG ustala ST na podstawie stanu lub złożoności dokumentu. Może poprosić o jeden test dla krótkiego tekstu lub o osobny test dla każdej części dłuższego tekstu.</p><hr /><p><strong>Krytyczny Sukces</strong> Rozumiesz prawdziwe znaczenie tekstu.</p>\n<p><strong>Sukces</strong> Rozumiesz prawdziwy sens tekstu. Jeśli dokument był zaszyfrowany, rozumiesz jego ogólną treść, choć niekoniecznie potrafisz go odczytać słowo w słowo.</p>\n<p><strong>Porażka</strong> Nie rozumiesz tekstu i otrzymujesz karę okolicznościową -2 do kolejnych testów jego rozszyfrowania.</p>\n<p><strong>Krytyczna Porażka</strong> Wydaje ci się, że rozumiesz tekst na tej stronie, ale w rzeczywistości błędnie odczytujesz jego sens.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Wydaje ci się, że rozumiesz tekst na tej stronie, ale w rzeczywistości błędnie odczytujesz jego sens.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Rozumiesz prawdziwe znaczenie tekstu.",
+                    "failure": "<strong>Porażka</strong> Nie rozumiesz tekstu i otrzymujesz karę okolicznościową -2 do kolejnych testów jego rozszyfrowania.",
+                    "success": "<strong>Sukces</strong> Rozumiesz prawdziwy sens tekstu. Jeśli dokument był zaszyfrowany, rozumiesz jego ogólną treść, choć niekoniecznie potrafisz go odczytać słowo w słowo."
+                },
+                "SampleTasks": {
+                    "Trained": "traktat filozoficzny dla początkujących",
+                    "Expert": "złożony kod, na przykład szyfr",
+                    "Master": "kod szefa siatki szpiegowskiej lub notatki z zaawansowanych badań",
+                    "Legendary": "ezoteryczny tekst o sferach, w którym pradawny niebianin posługuje się metaforami"
+                },
+                "Title": "Rozszyfrowanie pisma",
+                "Warning": {
+                    "NoSkill": "Nie wybrano umiejętności do Rozszyfrowania pisma. Do tekstów o magii lub nauce zwykle stosuje się Arkana, do ezoterycznych pism o tajemnicach i filozofii – Okultyzm, do świętych ksiąg – Religię, a do zaszyfrowanych wiadomości lub archaicznych dokumentów – Społeczeństwo."
+                }
+            },
+            "Delay": {
+                "Description": "<p><strong>Wyzwalacz</strong> Rozpoczyna się twoja tura.</p>\n<hr />\n<p>Czekasz na odpowiednią chwilę do działania. Wstrzymujesz resztę swojej tury i wypadasz z kolejności inicjatywy. Możesz do niej wrócić w ramach darmowej akcji wyzwalanej przez koniec tury dowolnej innej istoty. Zajmujesz wtedy na stałe nowe miejsce w kolejności inicjatywy. Do chwili powrotu nie możesz korzystać z reakcji. Jeśli przez całą rundę nie wrócisz do kolejności inicjatywy, tracisz akcje z opóźnionej tury. Twoja inicjatywa się nie zmienia, a następna tura przypada w pierwotnym miejscu kolejności inicjatywy.</p>\n<p>W chwili użycia Opóźnienia akcji natychmiast otrzymujesz wszelkie @UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{Trwałe Obrażenia} i podlegasz innym negatywnym efektom, które zwykle występują na początku lub na końcu twojej tury. Kończą się też wszystkie korzystne efekty, które wygasłyby w dowolnym momencie tej tury. MG może zdecydować, że kończą się również inne efekty. Opóźnienie akcji nie pozwala uniknąć negatywnych konsekwencji przypadających na twoją turę ani przedłużyć korzystnych efektów, które by w niej wygasły.</p>",
+                "Title": "Opóźnienie akcji"
+            },
+            "Demoralize": {
+                "Description": "<p>Nagłym okrzykiem, celną drwiną lub ciętą uwagą możesz zachwiać determinacją wroga. Wybierz istotę w promieniu 30 stóp, o której obecności wiesz. Wykonaj test [[/act demoralize]]{Zastraszania} przeciwko ST Woli celu. Jeśli cel nie rozumie języka, którym mówisz, lub nie używasz żadnego języka, otrzymujesz karę okolicznościową -4 do testu. Niezależnie od wyniku cel zyskuje na 10 minut tymczasową niewrażliwość na twoje próby Demoralizacji.</p><hr /><p><strong>Krytyczny Sukces</strong> Cel otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2}.</p>\n<p><strong>Sukces</strong> Cel otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}.</p>",
+                "Notes": {
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Cel otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2}.",
+                    "success": "<strong>Sukces</strong> Cel otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}."
+                },
+                "Title": "Demoralizacja",
+                "Unintelligible": "Niezrozumiałe"
+            },
+            "DisableDevice": {
+                "Description": "<p>Ta akcja pozwala rozbroić pułapkę lub unieszkodliwić inne skomplikowane urządzenie. Zależnie od budowy i złożoności mechanizmu często wymaga to kilku sukcesów. W Unieszkodliwieniu Urządzenia pomaga @UUID[Compendium.pf2e.equipment-srd.Item.zvLyCVD8g2PdHJAc]{Zestaw Narzędzi Złodzieja}. MG może uznać, że jest on niezbędny. Niektóre urządzenia wymagają też wyższej rangi biegłości w Złodziejstwie.</p>\n<p>Wynik testu [[/act disable-device]]{Złodziejstwa} określa twoje postępy.</p>\n<hr>\n<p><strong>Krytyczny Sukces</strong> Unieszkodliwiasz urządzenie. Jeśli wymaga to kilku sukcesów, zdobywasz dwa. Nie zostawiasz śladów ingerencji i możesz później ponownie uzbroić urządzenie, o ile jego konstrukcja na to pozwala.</p>\n<p><strong>Sukces</strong> Unieszkodliwiasz urządzenie. Jeśli wymaga to kilku sukcesów, zdobywasz jeden.</p>\n<p><strong>Krytyczna Porażka</strong> Uruchamiasz urządzenie.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Uruchamiasz urządzenie.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Unieszkodliwiasz urządzenie. Jeśli wymaga to kilku sukcesów, zdobywasz dwa. Nie zostawiasz śladów ingerencji i możesz później ponownie uzbroić urządzenie, o ile jego konstrukcja na to pozwala.",
+                    "success": "<strong>Sukces</strong> Unieszkodliwiasz urządzenie. Jeśli wymaga to kilku sukcesów, zdobywasz jeden."
+                },
+                "Title": "Unieszkodliwienie Urządzenia"
+            },
+            "Disarm": {
+                "Description": "<p><strong>Wymagania</strong> Masz co najmniej jedną wolną rękę. Cel może być od ciebie większy najwyżej o jedną kategorię rozmiaru.</p><hr /><p>Próbujesz wytrącić istocie przedmiot z ręki. Wykonaj test [[/act disarm]]{Atletyki} przeciwko ST Refleksu celu.</p><hr /><p><strong>Krytyczny Sukces</strong> Wytrącasz celowi przedmiot. Spada on na ziemię w przestrzeni zajmowanej przez cel.</p>\n<p><strong>Sukces</strong> Osłabiasz chwyt celu na przedmiocie. Kolejne próby wytrącenia tego przedmiotu za pomocą Rozbrojenia zyskują premię okolicznościową +2. Cel otrzymuje karę okolicznościową -2 do ataków tym przedmiotem oraz innych testów wymagających pewnego chwytu. Może zakończyć efekt, wykonując Interakcję, by poprawić chwyt. W przeciwnym razie efekt utrzymuje się tak długo, jak długo cel trzyma przedmiot.</p>\n<p>@UUID[Compendium.pf2e.other-effects.Item.PuDS0DEq0CnaSIFV]{Efekt: Rozbrojenie (Sukces)}</p>\n<p><strong>Krytyczna Porażka</strong> Tracisz równowagę i stajesz się @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do początku swojej następnej tury.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Tracisz równowagę i stajesz się @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do początku swojej następnej tury.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Wytrącasz celowi przedmiot. Spada on na ziemię w przestrzeni zajmowanej przez cel.",
+                    "success": "<strong>Sukces</strong> Osłabiasz chwyt celu na przedmiocie. Kolejne próby wytrącenia tego przedmiotu za pomocą Rozbrojenia zyskują premię okolicznościową +2. Cel otrzymuje karę okolicznościową -2 do ataków tym przedmiotem oraz innych testów wymagających pewnego chwytu. Może zakończyć efekt, wykonując Interakcję, by poprawić chwyt. W przeciwnym razie efekt utrzymuje się tak długo, jak długo cel trzyma przedmiot.<br>@UUID[Compendium.pf2e.other-effects.Item.PuDS0DEq0CnaSIFV]{Efekt: Rozbrojenie (Sukces)}"
+                },
+                "Title": "Rozbrojenie"
+            },
+            "Dismiss": {
+                "Description": "<p>Kończysz efekt, którego opis zezwala na Odwołanie. O ile opis nie stanowi inaczej, Odwołanie kończy cały efekt.</p>",
+                "Title": "Odwołanie"
+            },
+            "Drive": {
+                "Description": "<p><strong>Wymagania</strong> Sterujesz pojazdem.</p>\n<p>Prowadzisz pojazd, aby go przemieścić. Przed rozpoczęciem Prowadzenia zdecyduj, ile akcji na nie poświęcisz. Od tej liczby zależy efekt. Nie możesz przejeżdżać przez przestrzeń zajętą przez istoty, nawet jeśli są twoimi sojusznikami.</p>\n<p><span class=\"action-glyph\">1</span> Wykonaj test Pilotażu. W razie sukcesu pojazd może pokonać dystans nie większy niż jego Szybkość i normalnie skręcać. W razie porażki pokonuje w linii prostej dystans równy swojej Szybkości. W razie krytycznej porażki pokonuje w linii prostej dystans równy swojej Szybkości i wymyka się spod kontroli.</p>\n<p><span class=\"action-glyph\">2</span> (akcja brawurowa) Pojazd porusza się w linii prostej, utrzymując obecny kurs. Może pokonać dystans do dwukrotności swojej Szybkości.</p>\n<p><span class=\"action-glyph\">3</span> (akcja brawurowa) Otrzymujesz karę -5 do testu Pilotażu wykonanego w celu utrzymania kontroli nad pojazdem. Pojazd porusza się w linii prostej, utrzymując obecny kurs. Może pokonać dystans do trzykrotności swojej Szybkości.</p>",
+                "Drive1": {
+                    "Description": "<p>Wykonaj test Pilotażu. W razie sukcesu pojazd może pokonać dystans nie większy niż jego Szybkość i normalnie skręcać. W razie porażki pokonuje w linii prostej dystans równy swojej Szybkości. W razie krytycznej porażki pokonuje w linii prostej dystans równy swojej Szybkości i wymyka się spod kontroli.</p>",
+                    "Notes": {
+                        "criticalFailure": "<strong>Krytyczna Porażka</strong> Pojazd pokonuje w linii prostej dystans równy swojej Szybkości i wymyka się spod kontroli.",
+                        "failure": "<strong>Porażka</strong> Pojazd pokonuje w linii prostej dystans równy swojej Szybkości.",
+                        "success": "<strong>Sukces</strong> Pojazd może pokonać dystans nie większy niż jego Szybkość i normalnie skręcać."
+                    },
+                    "Title": "Prowadzenie 1"
+                },
+                "Drive2": {
+                    "Description": "<p>(akcja brawurowa) Pojazd porusza się w linii prostej, utrzymując obecny kurs. Może pokonać dystans do dwukrotności swojej Szybkości.</p>",
+                    "Notes": {
+                        "failure": "<strong>Porażka</strong> Pojazd pokonuje w linii prostej dystans równy swojej Szybkości i wymyka się spod kontroli. Porusza się zgodnie z ostatnim kursem, choć według uznania MG może od niego zboczyć nawet o 45 stopni.",
+                        "success": "<strong>Sukces</strong> Pojazd porusza się w linii prostej, utrzymując obecny kurs. Może pokonać dystans do dwukrotności swojej Szybkości."
+                    },
+                    "Title": "Prowadzenie 2"
+                },
+                "Drive3": {
+                    "Description": "<p>(akcja brawurowa) Otrzymujesz karę -5 do testu Pilotażu wykonanego w celu utrzymania kontroli nad pojazdem. Pojazd porusza się w linii prostej, utrzymując obecny kurs. Może pokonać dystans do trzykrotności swojej Szybkości.</p>",
+                    "Notes": {
+                        "failure": "<strong>Porażka</strong> Pojazd pokonuje w linii prostej dystans równy swojej Szybkości i wymyka się spod kontroli. Porusza się zgodnie z ostatnim kursem, choć według uznania MG może od niego zboczyć nawet o 45 stopni.",
+                        "success": "<strong>Sukces</strong> Pojazd porusza się w linii prostej, utrzymując obecny kurs. Może pokonać dystans do trzykrotności swojej Szybkości."
+                    },
+                    "Title": "Prowadzenie 3"
+                },
+                "Title": "Prowadzenie"
+            },
+            "DropProne": {
+                "Description": "<p>Padasz na ziemię i zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>",
+                "Title": "Upadanie"
+            },
+            "EarnIncome": {
+                "Description": "<p>Wykorzystujesz jedną ze swoich umiejętności, by zarabiać pieniądze w czasie przestoju. MG wyznacza poziom zadania odpowiadający najlepiej płatnej dostępnej pracy. Możesz poszukać zadań o niższym poziomie, a MG decyduje, czy je znajdziesz. Czasem możesz też spróbować znaleźć lepszą pracę, niż początkowo oferowano. Wymaga to jednak czasu oraz użycia Dyplomacji do Zbierania informacji, przeprowadzenia badań lub nawiązania kontaktów towarzyskich.</p>\n<p>Kiedy podejmujesz pracę, MG w tajemnicy ustala ST twojego testu umiejętności. Po pierwszym dniu pracy wykonaj rzut, aby ustalić wysokość zarobków. Odczytaj kwotę z tabeli zarobków na podstawie wyniku testu, poziomu zadania i swojej rangi biegłości.</p>\n<p>W kolejnych dniach możesz kontynuować pracę bez ponawiania rzutu. Aż do ukończenia zadania za każdy dzień otrzymujesz taką samą kwotę jak za pierwszy. MG określa, jak długo możesz pracować nad zadaniem. Większość zadań zajmuje tydzień lub dwa, choć niektóre mogą potrwać miesiące, a nawet lata.</p><hr /><p><strong>Krytyczny Sukces</strong> Wykonujesz znakomitą pracę. Otrzymujesz kwotę podaną dla poziomu zadania + 1 i swojej rangi biegłości.</p>\n<p><strong>Sukces</strong> Wykonujesz solidną pracę. Otrzymujesz kwotę podaną dla poziomu zadania i swojej rangi biegłości.</p>\n<p><strong>Porażka</strong> Pracujesz niedbale i otrzymujesz za swój czas jedynie minimalną zapłatę. Odczytaj kwotę z kolumny „Porażka” dla poziomu zadania. MG prawdopodobnie skróci czas, przez jaki możesz kontynuować pracę.</p>\n<p><strong>Krytyczna Porażka</strong> Nie otrzymujesz zapłaty i od razu tracisz pracę. Nie możesz kontynuować zadania. Cierpi na tym twoja reputacja, co może ci w przyszłości utrudnić znalezienie dobrze płatnej pracy w tej społeczności.</p>",
+                "ShortDescription": "Wykorzystujesz jedną ze swoich umiejętności, by zarabiać pieniądze w czasie przestoju. MG wyznacza poziom zadania odpowiadający najlepiej płatnej dostępnej pracy. Możesz poszukać zadań o niższym poziomie, a MG decyduje, czy je znajdziesz.",
+                "Result": {
+                    "DaysSpent": {
+                        "Label": "Dni spędzone na zarabianiu",
+                        "one": "1 dzień",
+                        "other": "{days} dni"
+                    },
+                    "IncomeEarned": "Zarobki",
+                    "PerDay": "{income} dziennie",
+                    "TaskLevel": "Poziom zadania",
+                    "Title": "Wynik Zarabiania"
+                },
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Nie otrzymujesz zapłaty i od razu tracisz pracę. Nie możesz kontynuować zadania. Cierpi na tym twoja reputacja, co może ci w przyszłości utrudnić znalezienie dobrze płatnej pracy w tej społeczności.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Wykonujesz znakomitą pracę. Otrzymujesz kwotę podaną dla poziomu zadania + 1 i swojej rangi biegłości.",
+                    "failure": "<strong>Porażka</strong> Pracujesz niedbale i otrzymujesz za swój czas jedynie minimalną zapłatę. Odczytaj kwotę z kolumny „Porażka” dla poziomu zadania. MG prawdopodobnie skróci czas, przez jaki możesz kontynuować pracę.",
+                    "success": "<strong>Sukces</strong> Wykonujesz solidną pracę. Otrzymujesz kwotę podaną dla poziomu zadania i swojej rangi biegłości."
+                },
+                "SampleTasks": {
+                    "Caption": "Przykłady pokazują, jak wykorzystać Wiedzę o Alkoholach do pracy w barze lub Wiedzę o Prawie do pracy w zawodzie prawnika.",
+                    "Trained": "praca za barem, analiza przepisów",
+                    "Expert": "dobór napojów do karty, prowadzenie drobnych spraw sądowych",
+                    "Master": "zarządzanie dużym browarem, prowadzenie ważnych spraw sądowych",
+                    "Legendary": "zarządzanie międzynarodową siecią browarów, występowanie przed sądami Piekła"
+                },
+                "Submit": "Rzuć",
+                "Title": "Zarabianie"
+            },
+            "EncouragingWords": {
+                "BadArgs": "Wybierz dokładnie jednego bohatera gracza lub bohatera niezależnego, aby wykonać tę akcję.",
+                "Content": "Wybierz ST testu. Jeśli wybierzesz wartość wyższą, niż dopuszcza twoja ranga biegłości, ST i liczba odzyskiwanych Punktów Staminy zostaną obniżone do najwyższych dostępnych ci wartości.",
+                "CritFailure": "Krytyczna Porażka",
+                "CritSuccess": "Krytyczny Sukces",
+                "DC": {
+                    "Expert": "Ekspert – ST 20, +5 Punktów Staminy",
+                    "Label": "ST Dyplomacji",
+                    "Legendary": "Legenda – ST 40, +25 Punktów Staminy",
+                    "Master": "Mistrz – ST 30, +15 Punktów Staminy",
+                    "Mod": "Modyfikator ST",
+                    "Trained": "Trening – ST 15"
+                },
+                "Damage": "Obrażenia",
+                "Description": "<p><strong>Warunki wstępne</strong> Trening w Dyplomacji.</p>\n<p><strong>Wymagania</strong> Wybrany sojusznik stracił Punkty Staminy w ciągu ostatniej rundy.</p>\n<hr />\n<p>Krótką przemową dodajesz otuchy sojusznikowi w promieniu 30 stóp i pomagasz mu odzyskać siły. Wykonaj test Dyplomacji. Zwykle ST wynosi 15, ale MG może zmienić tę wartość zależnie od okoliczności. Jako ekspert w Dyplomacji możesz wybrać ST 20, aby zwiększyć liczbę odzyskanych Punktów Staminy o 5. Jako mistrz możesz wybrać ST 30, aby zwiększyć ją o 15, a jako legenda – ST 40, by zwiększyć ją o 25. Niezależnie od wyniku sojusznik zyskuje tymczasową niewrażliwość na Słowa Otuchy do chwili, gdy wykona akcję @UUID[Compendium.pf2e.actionspf2e.Item.qc0VsZ0UesnurUUB]{Złap Oddech} lub uda się na spoczynek na koniec dnia.</p>",
+                "Failure": "Porażka",
+                "NotTrained": "{name} nie ma treningu w Dyplomacji i nie potrafi użyć Słów Otuchy.",
+                "Recovery": "Odzyskiwanie Punktów Staminy",
+                "Success": "Sukces",
+                "Title": "Słowa Otuchy"
+            },
+            "EndCover": {
+                "TowerShield": {
+                    "Description": "{actor} przestaje korzystać z osłony, którą zapewnia {weapon}.",
+                    "Title": "Wyjdź zza osłony"
+                },
+                "ShortTitle": "Wyjdź zza osłony",
+                "Title": "Wyjdź zza osłony"
+            },
+            "Escape": {
+                "Description": "<p>Próbujesz się uwolnić ze stanu @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}, @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}. Wybierz jedną istotę, obiekt, efekt zaklęcia, zagrożenie lub inną przeszkodę, która nakłada na ciebie któryś z tych stanów. Wykonaj test z użyciem [[/act escape statistic=unarmed]]{modyfikatora ataku bez broni} przeciwko ST danego efektu. Zazwyczaj jest to ST Atletyki istoty, która cię pochwyciła, ST Złodziejstwa istoty, która cię związała, ST zaklęcia w przypadku jego efektu albo ST Uwolnienia podane w opisie obiektu, zagrożenia lub innej przeszkody. Zamiast korzystać z modyfikatora ataku, możesz wykonać test [[/act escape statistic=acrobatics]]{Akrobatyki} lub [[/act escape statistic=athletics]]{Atletyki}. Akcja nadal ma cechę atak.</p><hr /><p><strong>Krytyczny Sukces</strong> Uwalniasz się i usuwasz nałożone przez wybrany cel stany Pochwycony, Unieruchomiony i Obezwładniony. Następnie możesz wykonać Bieg na odległość do 5 stóp.</p>\n<p><strong>Sukces</strong> Uwalniasz się i usuwasz nałożone przez wybrany cel stany Pochwycony, Unieruchomiony i Obezwładniony.</p>\n<p><strong>Krytyczna Porażka</strong> Nie udaje ci się uwolnić. Kolejną próbę Uwolnienia możesz podjąć dopiero w swojej następnej turze.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Nie udaje ci się uwolnić. Kolejną próbę Uwolnienia możesz podjąć dopiero w swojej następnej turze.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Uwalniasz się i usuwasz nałożone przez wybrany cel stany Pochwycony, Unieruchomiony i Obezwładniony. Następnie możesz wykonać Bieg na odległość do 5 stóp.",
+                    "success": "<strong>Sukces</strong> Uwalniasz się i usuwasz nałożone przez wybrany cel stany Pochwycony, Unieruchomiony i Obezwładniony."
+                },
+                "Title": "Uwolnienie"
+            },
+            "Feint": {
+                "Description": "<p><strong>Wymagania</strong> Znajdujesz się w zasięgu ataku wręcz istoty, którą próbujesz zwieść Fintą.</p><hr /><p>Zwodniczym ruchem sprawiasz, że przeciwnik nie jest przygotowany na prawdziwy atak. Wykonaj test [[/act feint]]{Oszustwa} przeciwko ST Percepcji celu.</p><hr /><p><strong>Krytyczny Sukces</strong> Całkowicie wytrącasz przeciwnika z równowagi. Do końca twojej następnej tury cel jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec twoich ataków wręcz.</p>\n<p><strong>Sukces</strong> Przeciwnik daje się zwieść, ale tylko na chwilę. Cel jest Odsłonięty wobec twojego następnego ataku wręcz, jeśli wykonasz go przed końcem bieżącej tury.</p>\n<p><strong>Krytyczna Porażka</strong> Finta obraca się przeciwko tobie. Do końca swojej następnej tury jesteś Odsłonięty wobec ataków wręcz celu.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Finta obraca się przeciwko tobie. Do końca swojej następnej tury jesteś @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec ataków wręcz celu.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Całkowicie wytrącasz przeciwnika z równowagi. Do końca twojej następnej tury cel jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec twoich ataków wręcz.",
+                    "success": "<strong>Sukces</strong> Przeciwnik daje się zwieść, ale tylko na chwilę. Cel jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec twojego następnego ataku wręcz, jeśli wykonasz go przed końcem bieżącej tury."
+                },
+                "Title": "Finta"
+            },
+            "Fly": {
+                "Description": "<p><strong>Wymagania</strong> Masz Szybkość latania.</p>\n<hr />\n<p>Pokonujesz w powietrzu dystans nie większy niż twoja Szybkość latania. Przy wznoszeniu się pionowo lub po skosie stosuj zasady ruchu w trudnym terenie. Lecąc pionowo w dół, możesz pokonać 10 stóp za każde 5 stóp ruchu. Jeśli dolecisz do ziemi, nie otrzymujesz obrażeń od upadku. Możesz też użyć akcji Latania, by zawisnąć w miejscu (przemieszczenie o 0 stóp). Jeśli na koniec swojej tury wciąż jesteś w powietrzu, a w tej rundzie nie korzystasz z akcji Latania, spadasz.</p>",
+                "Title": "Latanie"
+            },
+            "ForceOpen": {
+                "Description": "<p>Siłą własnego ciała, za pomocą dźwigni lub innego narzędzia próbujesz sforsować drzwi, okno, pojemnik lub ciężką bramę. Przy odpowiednio wysokim wyniku możesz nawet przebić się przez ścianę. Jeśli próbujesz coś podważyć bez łomu, otrzymujesz karę z przedmiotu -2 do testu [[/act force-open]]{Atletyki} na Siłowe Otwarcie.</p><hr /><p><strong>Krytyczny Sukces</strong> Otwierasz drzwi, okno, pojemnik lub bramę i możesz przy tym uniknąć uszkodzeń.</p>\n<p><strong>Sukces</strong> Siłą otwierasz drzwi, okno, pojemnik lub bramę. Otwarty obiekt zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{Popsuty}. Jeśli jest wyjątkowo solidny, MG może uznać, że obiekt otrzymuje obrażenia, ale nie zyskuje tego stanu.</p>\n<p><strong>Krytyczna Porażka</strong> W wyniku twojej próby drzwi, okno, pojemnik lub brama się zacinają. Kolejne próby Siłowego Otwarcia podlegają karze okolicznościowej -2.</p>",
+                "NoCrowbarPenalty": "Brak łomu",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> W wyniku twojej próby drzwi, okno, pojemnik lub brama się zacinają. Kolejne próby Siłowego Otwarcia podlegają karze okolicznościowej -2.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Otwierasz drzwi, okno, pojemnik lub bramę i możesz przy tym uniknąć uszkodzeń.",
+                    "success": "<strong>Sukces</strong> Siłą otwierasz drzwi, okno, pojemnik lub bramę. Otwarty obiekt zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{Popsuty}. Jeśli jest wyjątkowo solidny, MG może uznać, że obiekt otrzymuje obrażenia, ale nie zyskuje tego stanu."
+                },
+                "SampleTasks": {
+                    "Untrained": "tkanina, cienkie szkło",
+                    "Trained": "lód, wytrzymałe szkło",
+                    "Expert": "liche drewniane drzwi, drewniana krata opuszczana",
+                    "Master": "solidne drewniane drzwi, żelazna krata opuszczana, metalowy pręt",
+                    "Legendary": "kamienne lub żelazne drzwi"
+                },
+                "Title": "Siłowe Otwarcie"
+            },
+            "GatherInformation": {
+                "Description": "<p>Rozpytujesz na miejscowych targowiskach, w tawernach i innych miejscach spotkań o konkretną osobę lub sprawę. MG ustala ST testu [[/act gather-information]]{Dyplomacji} oraz czas poszukiwań (zwykle 2 godziny, czasem dłużej). Określa też, co możesz zyskać, wydając pieniądze na łapówki, trunki lub podarunki.</p>\n<p><strong>Sukces</strong> Zdobywasz informacje o danej osobie lub sprawie. MG określa szczegóły.</p>\n<p><strong>Krytyczna Porażka</strong> Zdobywasz fałszywe informacje o danej osobie lub sprawie.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Zdobywasz fałszywe informacje o danej osobie lub sprawie.",
+                    "success": "<strong>Sukces</strong> Zdobywasz informacje o danej osobie lub sprawie. MG określa szczegóły."
+                },
+                "SampleTasks": {
+                    "Untrained": "temat, o którym mówi całe miasto",
+                    "Trained": "powszechna plotka",
+                    "Expert": "mało znana plotka, słabo strzeżona tajemnica",
+                    "Master": "pilnie strzeżone informacje lub wiedza tajemna",
+                    "Legendary": "informacje znane jedynie garstce wtajemniczonych lub wyłącznie niezwykłym istotom"
+                },
+                "Title": "Zbieranie informacji"
+            },
+            "GrabAnEdge": {
+                "Description": "<p><strong>Wyzwalacz</strong> Spadasz z krawędzi lub uchwytu albo mijasz je w trakcie spadania.</p>\n<p><strong>Wymagania</strong> Nie masz rąk związanych za plecami ani nie jesteś w inny sposób @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}.</p>\n<hr />\n<p>Gdy spadasz z krawędzi lub innego punktu zaczepienia albo mijasz go w trakcie spadania, możesz spróbować się go chwycić i powstrzymać upadek. Musisz zdać test Akrobatyki albo rzut obronny na Refleks, wedle własnego wyboru. Zazwyczaj obowiązuje ST Wspinania. Jeśli chwycisz się krawędzi lub uchwytu, możesz następnie @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{wspiąć się} za pomocą Atletyki.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Chwytasz się krawędzi lub uchwytu, nawet jeśli nie masz wolnej ręki. Zwykle wykorzystujesz do tego trzymany przedmiot, na przykład zaczepiasz toporem bojowym o półkę skalną. Nadal otrzymujesz obrażenia za przebytą już odległość, jednak traktujesz upadek tak, jakby był o 30 stóp krótszy.</p>\n<p><strong>Sukces</strong> Jeśli masz co najmniej jedną wolną rękę, chwytasz się krawędzi lub uchwytu i powstrzymujesz upadek. Nadal otrzymujesz obrażenia za przebytą już odległość, jednak traktujesz upadek tak, jakby był o 20 stóp krótszy. Jeśli nie masz wolnej ręki, spadasz dalej jak przy porażce.</p>\n<p><strong>Krytyczna Porażka</strong> Spadasz dalej. Jeśli do chwili użycia tej reakcji masz już za sobą co najmniej 20 stóp swobodnego spadania, wskutek uderzenia otrzymujesz @Damage[10[bludgeoning]|options:fall-damage] obrażeń za każde 20 stóp upadku.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Spadasz dalej. Jeśli do chwili użycia tej reakcji masz już za sobą co najmniej 20 stóp swobodnego spadania, wskutek uderzenia otrzymujesz @Damage[10[bludgeoning]|options:fall-damage] obrażeń za każde 20 stóp upadku.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Chwytasz się krawędzi lub uchwytu, nawet jeśli nie masz wolnej ręki. Zwykle wykorzystujesz do tego trzymany przedmiot, na przykład zaczepiasz toporem bojowym o półkę skalną. Nadal otrzymujesz obrażenia za przebytą już odległość, jednak traktujesz upadek tak, jakby był o 30 stóp krótszy.",
+                    "success": "<strong>Sukces</strong> Jeśli masz co najmniej jedną wolną rękę, chwytasz się krawędzi lub uchwytu i powstrzymujesz upadek. Nadal otrzymujesz obrażenia za przebytą już odległość, jednak traktujesz upadek tak, jakby był o 20 stóp krótszy. Jeśli nie masz wolnej ręki, spadasz dalej jak przy porażce."
+                },
+                "Title": "Chwycenie Krawędzi"
+            },
+            "Grapple": {
+                "Description": "<p><strong>Wymagania</strong> Masz co najmniej jedną wolną rękę, a cel może być od ciebie większy najwyżej o jedną kategorię rozmiaru.</p><hr /><p>Próbujesz pochwycić wolną ręką istotę lub obiekt. Wykonaj test [[/act grapple]]{Atletyki} przeciwko ST Wytrwałości celu. Jeżeli cel jest już przez ciebie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, możesz użyć Chwytania nawet bez wolnej ręki.</p><hr /><p><strong>Krytyczny Sukces</strong> Cel jest Obezwładniony do końca twojej następnej tury, chyba że się poruszysz lub cel się Uwolni.</p>\n<p><strong>Sukces</strong> Cel jest Pochwycony do końca twojej następnej tury, chyba że się poruszysz lub cel się Uwolni.</p>\n<p><strong>Porażka</strong> Nie udaje ci się pochwycić celu. Jeśli w wyniku twojego Chwytania cel był już Pochwycony lub Obezwładniony, traci te stany.</p>\n<p><strong>Krytyczna Porażka</strong> Jeśli cel był już przez ciebie Pochwycony lub Obezwładniony, wyrywa się. Może cię pochwycić jak przy udanym Chwytaniu albo powalić cię na ziemię, nadając ci stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Jeśli cel był już przez ciebie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, wyrywa się. Może cię pochwycić jak przy udanym Chwytaniu albo powalić cię na ziemię, nadając ci stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Cel jest @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony} do końca twojej następnej tury, chyba że się poruszysz lub cel się @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Uwolni}.",
+                    "failure": "<strong>Porażka</strong> Nie udaje ci się pochwycić celu. Jeśli w wyniku twojego Chwytania cel był już @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, traci te stany.",
+                    "success": "<strong>Sukces</strong> Cel jest @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} do końca twojej następnej tury, chyba że się poruszysz lub cel się @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Uwolni}."
+                },
+                "Title": "Chwytanie"
+            },
+            "Hack": {
+                "Description": "<p>Próbujesz uzyskać dostęp do działającego, zabezpieczonego systemu, przejąć nad nim kontrolę lub wprowadzić w nim zmiany. Zwykle chodzi o lokalny system komputerowy, z którym łączysz się bezpośrednio lub pośrednio za pomocą zestawu narzędzi hakerskich. Wykonaj test Komputerów, aby sprawdzić, czy uzyskasz dostęp do wybranego systemu. W przypadku komputerów z ulepszonymi systemami może to wymagać kilku sukcesów.</p><p><strong>Krytyczny Sukces</strong> Uzyskujesz dostęp do systemu. Jeśli wymaga to kilku sukcesów, zdobywasz dwa. Nie pozostawiasz śladów ingerencji.<br><strong>Sukces</strong> Uzyskujesz dostęp do systemu. Jeśli wymaga to kilku sukcesów, zdobywasz jeden.<br><strong>Porażka</strong> Nie uzyskujesz dostępu do systemu. Jeśli wymaga to kilku sukcesów, nie zdobywasz żadnego. W niektórych systemach porażka może uruchomić zabezpieczenia.<br><strong>Krytyczna Porażka</strong> Uruchamiasz specjalne protokoły bezpieczeństwa wbudowane w system lub całkowicie blokujesz sobie do niego dostęp. W razie blokady przez najbliższą godzinę nie możesz ponownie wykonać testu dostępu do tego systemu.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Uruchamiasz specjalne protokoły bezpieczeństwa wbudowane w system lub całkowicie blokujesz sobie do niego dostęp. W razie blokady przez najbliższą godzinę nie możesz ponownie wykonać testu dostępu do tego systemu.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Uzyskujesz dostęp do systemu. Jeśli wymaga to kilku sukcesów, zdobywasz dwa. Nie pozostawiasz śladów ingerencji.",
+                    "failure": "<strong>Porażka</strong> Nie uzyskujesz dostępu do systemu. Jeśli wymaga to kilku sukcesów, nie zdobywasz żadnego. W niektórych systemach porażka może uruchomić zabezpieczenia.",
+                    "success": "<strong>Sukces</strong> Uzyskujesz dostęp do systemu. Jeśli wymaga to kilku sukcesów, zdobywasz jeden."
+                },
+                "Title": "Hakowanie"
+            },
+            "Hide": {
+                "Description": "<p>Kulisz się za standardową lub większą osłoną albo lepiej wykorzystujesz to, co cię przysłania, aby stać się @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} zamiast @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{Obserwowany}. MG wykonuje za ciebie tajny test [[/act hide]]{Ukrycia}. Porównuje wynik ze ST Percepcji każdej obserwującej cię istoty, przed którą chroni cię standardowa lub większa osłona albo dla której jesteś @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}. Standardowa osłona zapewnia ci premię okolicznościową +2 do testu, a większa osłona +4.</p><hr /><p><strong>Sukces</strong> Jeśli istota mogła cię widzieć, stajesz się dla niej @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} zamiast Obserwowany. Jeśli już wcześniej byłeś dla niej Ukryty lub @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty}, zachowujesz ten stan.</p>\n<p>Jeśli po udanym ukryciu się przed istotą tracisz chroniącą cię przed nią standardową lub większą osłonę albo przestajesz być dla niej Przysłonięty, ponownie stajesz się Obserwowany. Przestajesz być Ukryty, jeśli zrobisz cokolwiek poza Ukrywaniem, @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradaniem się} lub @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Krokiem}. Jeśli wykonujesz Atak przeciwko istocie, pozostaje ona Odsłonięta wobec tego ataku, po czym stajesz się Obserwowany. Jeśli zrobisz cokolwiek innego, stajesz się Obserwowany tuż przed podjęciem działania, chyba że MG zdecyduje inaczej. MG może pozwolić ci na niezauważone wykonanie szczególnie dyskretnej akcji, być może pod warunkiem wykonania kolejnego testu Ukrycia.</p>\n<p>Jeśli istota użyje akcji @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukanie} i w rezultacie staniesz się dla niej Obserwowany, musisz znów skutecznie się Ukryć, by odzyskać wobec niej stan Ukryty.</p>",
+                "Notes": {
+                    "success": "<strong>Sukces</strong> Jeśli istota mogła cię widzieć, stajesz się dla niej @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} zamiast Obserwowany. Jeśli już wcześniej byłeś dla niej Ukryty lub @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty}, zachowujesz ten stan."
+                },
+                "Title": "Ukrywanie"
+            },
+            "HighJump": {
+                "Description": "<p>Wykonaj Bieg, a następnie test [[/act high-jump]]{Atletyki} o ST 30, aby skoczyć pionowo w górę. Jeśli podczas Biegu pokonasz mniej niż 10 stóp, automatycznie ponosisz porażkę. MG może podwyższyć lub obniżyć ST w zależności od okoliczności.</p><hr /><p><strong>Krytyczny Sukces</strong> Wykonujesz @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Skok} do 8 stóp wzwyż i do 10 stóp w dal.</p>\n<p><strong>Sukces</strong> Wykonujesz Skok do 5 stóp wzwyż i do 5 stóp w dal.</p>\n<p><strong>Porażka</strong> Wykonujesz zwykły Skok.</p>\n<p><strong>Krytyczna Porażka</strong> Upadasz na zajmowanym polu i zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Upadasz na zajmowanym polu i zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Wykonujesz @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Skok} do 8 stóp wzwyż i do 10 stóp w dal.",
+                    "failure": "<strong>Porażka</strong> Wykonujesz zwykły @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Skok}.",
+                    "success": "<strong>Sukces</strong> Wykonujesz @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Skok} do 5 stóp wzwyż i do 5 stóp w dal."
+                },
+                "Title": "Skok wzwyż"
+            },
+            "IdentifyAlchemy": {
+                "Description": "<p><strong>Wymagania</strong> Trzymasz w dłoni lub nosisz przy sobie @UUID[Compendium.pf2e.equipment-srd.Item.4ftXXUCBHcf4b0MH]{Zestaw Narzędzi Alchemika}.</p>\n<hr />\n<p>Możesz ustalić właściwości przedmiotu alchemicznego, badając go przez 10 minut za pomocą Zestawu Narzędzi Alchemika. Jeśli cokolwiek przerwie ci pracę, musisz zacząć od nowa.</p>\n<hr />\n<p><strong>Sukces</strong> Rozpoznajesz przedmiot i poznajesz sposób jego aktywacji.</p>\n<p><strong>Porażka</strong> Nie udaje ci się zidentyfikować przedmiotu, ale możesz spróbować ponownie.</p>\n<p><strong>Krytyczna Porażka</strong> Bierzesz ten przedmiot za inny, wybrany przez MG.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Bierzesz ten przedmiot za inny, wybrany przez MG.",
+                    "failure": "<strong>Porażka</strong> Nie udaje ci się zidentyfikować przedmiotu, ale możesz spróbować ponownie.",
+                    "success": "<strong>Sukces</strong> Rozpoznajesz przedmiot i poznajesz sposób jego aktywacji."
+                },
+                "Title": "Identyfikacja Alchemii"
+            },
+            "IdentifyMagic": {
+                "Description": "<p>Gdy odkryjesz, że przedmiot, miejsce lub trwający efekt ma magiczną naturę, możesz poświęcić 10 minut na próbę ustalenia szczegółów działania tej magii. Jeśli coś ci przerwie, musisz zacząć od nowa. ST testu ustala MG. Identyfikacja przeklętej magii lub odkrycie tajników wiedzy ezoterycznej zwykle wymagają pokonania wyższego ST, a czasem sama ta aktywność nie wystarczy. Wzmocnienie zaklęcia nie zwiększa ST jego identyfikacji.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Poznajesz wszystkie właściwości magii, w tym jej działanie, nazwę (w przypadku efektu), wszystkie sposoby aktywacji (w przypadku przedmiotu lub miejsca) oraz to, czy jest przeklęta.</p>\n<p><strong>Sukces</strong> W przypadku przedmiotu lub miejsca zyskujesz ogólne pojęcie o jego działaniu i poznajesz wszystkie sposoby aktywacji. W przypadku trwającego efektu, na przykład zaklęcia o określonym czasie trwania, poznajesz nazwę i działanie efektu. Nie możesz ponowić próby, by uzyskać krytyczny sukces.</p>\n<p><strong>Porażka</strong> Nie udaje ci się zidentyfikować magii. Przez 1 dzień nie możesz ponowić próby.</p>\n<p><strong>Krytyczna Porażka</strong> Bierzesz tę magię za inną, wybraną przez MG.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Bierzesz tę magię za inną, wybraną przez MG.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Poznajesz wszystkie właściwości magii, w tym jej działanie, nazwę (w przypadku efektu), wszystkie sposoby aktywacji (w przypadku przedmiotu lub miejsca) oraz to, czy jest przeklęta.",
+                    "failure": "<strong>Porażka</strong> Nie udaje ci się zidentyfikować magii. Przez 1 dzień nie możesz ponowić próby.",
+                    "success": "<strong>Sukces</strong> W przypadku przedmiotu lub miejsca zyskujesz ogólne pojęcie o jego działaniu i poznajesz wszystkie sposoby aktywacji. W przypadku trwającego efektu, na przykład zaklęcia o określonym czasie trwania, poznajesz nazwę i działanie efektu. Nie możesz ponowić próby, by uzyskać krytyczny sukces."
+                },
+                "Title": "Identyfikacja Magii",
+                "Warning": {
+                    "NoStatistic": "Identyfikacja Magii może korzystać z różnych statystyk. Wskaż, której chcesz użyć."
+                }
+            },
+            "Impersonate": {
+                "Description": "<p>Przygotowujesz przebranie, aby podać się za kogoś lub coś innego. Wiarygodne przebranie wymaga 10 minut i @UUID[Compendium.pf2e.equipment-srd.Item.Jvp0x2Sc82WVpExT]{Zestawu Przebrań}. Jeśli nie naśladujesz konkretnej osoby, MG może uznać, że wystarczy prostsze przebranie, które przygotujesz szybciej.</p>\n<p>Zwykle istota może przejrzeć twój podstęp tylko wtedy, gdy w ramach akcji @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukanie} wykona test Percepcji przeciwko twojemu ST Oszustwa. Jeśli w przebraniu wchodzisz z kimś w bezpośrednią interakcję, MG zamiast tego wykonuje za ciebie tajny test [[/act impersonate]]{Oszustwa} przeciwko ST Percepcji tej istoty.</p>\n<p>Jeśli udajesz konkretną osobę, MG może przyznać istotom, z którymi wchodzisz w interakcję, premię okolicznościową zależną od tego, jak dobrze znają tę osobę. Może też wykonać tajny test Oszustwa, nawet jeśli nie wchodzisz z nikim w bezpośrednią interakcję.</p><hr /><p><strong>Sukces</strong> Istota bierze cię za osobę, którą udajesz. Jeśli zmienisz zachowanie, konieczny może być kolejny test.</p>\n<p><strong>Porażka</strong> Istota zauważa, że podajesz się za kogoś innego.</p>\n<p><strong>Krytyczna Porażka</strong> Istota zauważa, że podajesz się za kogoś innego. Rozpoznaje cię, jeśli rozpoznałaby cię bez przebrania.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Istota zauważa, że podajesz się za kogoś innego. Rozpoznaje cię, jeśli rozpoznałaby cię bez przebrania.",
+                    "failure": "<strong>Porażka</strong> Istota zauważa, że podajesz się za kogoś innego.",
+                    "success": "<strong>Sukces</strong> Istota bierze cię za osobę, którą udajesz. Jeśli zmienisz zachowanie, konieczny może być kolejny test."
+                },
+                "Title": "Naśladowanie"
+            },
+            "Interact": {
+                "Description": "<p>Jedną lub obiema rękami oddziałujesz na przedmiot lub otoczenie. Możesz wziąć przedmiot, którego nikt nie pilnuje, wyjąć schowany przedmiot, dobyć broni, zamienić trzymany przedmiot na inny, otworzyć drzwi lub osiągnąć podobny efekt. W rzadkich przypadkach o powodzeniu Interakcji rozstrzyga test umiejętności.</p>",
+                "Draw": {
+                    "Title": "Dobywanie"
+                },
+                "Draw1H": {
+                    "Description": "{actor} dobywa broni ({weapon}).",
+                    "Title": "Dobądź (1R)"
+                },
+                "Draw2H": {
+                    "Description": "{actor} dobywa broni ({weapon}).",
+                    "Title": "Dobądź (2R)"
+                },
+                "ExchangeItems": {
+                    "Description": "{actor} i {other} wymieniają się przedmiotami.",
+                    "Title": "Wymiana Przedmiotów"
+                },
+                "GiveItem": {
+                    "AnItem": "przedmiot",
+                    "Description": "{actor} przekazuje {item} postaci {other}.",
+                    "Title": "Przekazanie Przedmiotu"
+                },
+                "Grip": {
+                    "Description": "{actor} chwyta broń ({weapon}) oburącz.",
+                    "Title": "Zmień chwyt (2R)"
+                },
+                "Modular": {
+                    "Description": "{actor} zmienia konfigurację broni ({weapon}) na „{modularConfig}”.",
+                    "Title": "Modularny"
+                },
+                "Parenthetical": "Interakcja {purpose}",
+                "PickUp1H": {
+                    "Description": "{actor} podnosi z ziemi broń ({weapon}).",
+                    "Title": "Podnieś (1R)"
+                },
+                "PickUp2H": {
+                    "Description": "{actor} podnosi z ziemi broń ({weapon}).",
+                    "Title": "Podnieś (2R)"
+                },
+                "Reload": {
+                    "Description": "{actor} ładuje broń ({weapon}) amunicją „{ammo}”.",
+                    "Title": "Przeładowanie"
+                },
+                "Retrieve1H": {
+                    "Description": "{actor} wyjmuje schowaną broń ({weapon}).",
+                    "Title": "Wyjmij broń (1R)"
+                },
+                "Retrieve2H": {
+                    "Description": "{actor} wyjmuje schowaną broń ({weapon}).",
+                    "Title": "Wyjmij broń (2R)"
+                },
+                "Sheathe": {
+                    "Description": "{actor} chowa broń ({weapon}).",
+                    "Title": "Schowaj broń"
+                },
+                "Boost": {
+                    "Description": "{actor} wzmacnia broń ({weapon}).",
+                    "Title": "Wzmocnienie"
+                },
+                "Title": "Interakcja"
+            },
+            "Leap": {
+                "Description": "<p>Wykonujesz krótki skok w poziomie lub w pionie. Aby skoczyć dalej, musisz skorzystać z Atletyki i wykonać @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{Skok wzwyż} lub @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{Skok w dal}.</p><ul><li><strong>W poziomie</strong> Jeśli twoja Szybkość wynosi co najmniej 15 stóp, możesz skoczyć do 10 stóp w dal. Jeśli wynosi co najmniej 30 stóp, możesz skoczyć do 15 stóp w dal. Lądujesz na polu, na którym kończy się Skok. Zwykle możesz więc przeskoczyć rozpadlinę szeroką na 5 stóp, a nawet na 10 stóp, jeśli twoja Szybkość wynosi co najmniej 30 stóp. Przy Szybkości poniżej 15 stóp nie możesz wykonać Skoku w poziomie.</li><li><strong>W pionie</strong> Wskakujesz na wyżej położoną powierzchnię, pokonując do 3 stóp w pionie i do 5 stóp w poziomie.</li></ul>",
+                "Title": "Skok"
+            },
+            "LearnASpell": {
+                "Description": "<p><strong>Wymagania</strong> Masz zdolność klasową pozwalającą rzucać zaklęcia, a zaklęcie, którego chcesz się nauczyć, znajduje się na liście zaklęć twojej tradycji magicznej.</p><hr /><p>Nowe zaklęcie ze swojej tradycji możesz poznać od kogoś, kto je zna, lub z magicznego tekstu, na przykład księgi zaklęć albo zwoju. Jeśli potrafisz rzucać zaklęcia kilku tradycji, możesz nauczyć się zaklęcia z dowolnej z nich. Musisz jednak użyć odpowiedniej umiejętności. Na przykład kapłan z wieloklasowym archetypem barda nie może za pomocą Religii dodać zaklęcia okultystycznego do swojego repertuaru zaklęć barda.</p>\n<p>Aby nauczyć się zaklęcia, wykonaj poniższe czynności.</p><ul><li>Poświęć 1 godzinę na każdą rangę zaklęcia. Przez cały ten czas musisz rozmawiać z osobą znającą zaklęcie lub mieć przy sobie magiczny tekst.</li><li>Przygotuj materiały o wartości podanej w tabeli „Nauka Zaklęcia”.</li><li>Wykonaj test umiejętności odpowiadającej twojej tradycji. ST ustala MG i często jest ono zbliżone do wartości z tabeli „Nauka Zaklęcia”. Zaklęcia niepospolite i rzadkie mają wyższe ST. Pełne wytyczne dla MG znajdują się na stronie 52 podręcznika GM Core.</li></ul><hr /><p><strong>Krytyczny Sukces</strong> Zużywasz połowę materiałów i uczysz się zaklęcia.</p>\n<p><strong>Sukces</strong> Zużywasz materiały i uczysz się zaklęcia.</p>\n<p><strong>Porażka</strong> Nie udaje ci się nauczyć zaklęcia, ale po zdobyciu poziomu możesz ponowić próbę. Nie zużywasz materiałów.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale zużywasz połowę materiałów.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Nie udaje ci się nauczyć zaklęcia, ale po zdobyciu poziomu możesz ponowić próbę. Zużywasz połowę materiałów.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Zużywasz połowę materiałów i uczysz się zaklęcia.",
+                    "failure": "<strong>Porażka</strong> Nie udaje ci się nauczyć zaklęcia, ale po zdobyciu poziomu możesz ponowić próbę. Nie zużywasz materiałów.",
+                    "success": "<strong>Sukces</strong> Zużywasz materiały i uczysz się zaklęcia."
+                },
+                "Title": "Nauka Zaklęcia",
+                "Warning": {
+                    "NoSkill": "Nie wybrano umiejętności do Nauki Zaklęcia. Tradycji tajemnej odpowiadają Arkana, pierwotnej – Natura, okultystycznej – Okultyzm, a boskiej – Religia."
+                }
+            },
+            "Lie": {
+                "Description": "<p>Próbujesz kogoś oszukać, mówiąc nieprawdę. Zajmuje to co najmniej 1 rundę, a w przypadku złożonego kłamstwa dłużej. Wykonaj jeden test [[/act lie]]{Oszustwa} i porównaj jego wynik ze ST Percepcji każdej istoty, którą próbujesz oszukać. MG może przyznać tym istotom premię okolicznościową zależnie od sytuacji i rodzaju kłamstwa. W zawiłe lub nieprawdopodobne historie znacznie trudniej uwierzyć niż w proste, wiarygodne kłamstwa. Niektóre są tak absurdalne, że nie uwierzy w nie nikt.</p>\n<p>MG może pozwolić istocie, która początkowo ci uwierzyła, wykonać później test Percepcji w ramach akcji @UUID[Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw]{Wyczucie Motywu} przeciwko twojemu ST Oszustwa, aby odkryła kłamstwo. Zwykle zdarza się to, gdy istota zbierze wystarczająco dużo dowodów podważających twoje słowa.</p><hr /><p><strong>Sukces</strong> Cel wierzy w twoje kłamstwo.</p>\n<p><strong>Porażka</strong> Cel nie wierzy w twoje kłamstwo i do końca rozmowy zyskuje premię okolicznościową +4 przeciwko twoim kolejnym próbom Kłamstwa. W przyszłości może też traktować cię bardziej podejrzliwie.</p>",
+                "Notes": {
+                    "failure": "<strong>Porażka</strong> Cel nie wierzy w twoje kłamstwo i do końca rozmowy zyskuje premię okolicznościową +4 przeciwko twoim kolejnym próbom Kłamstwa. W przyszłości może też traktować cię bardziej podejrzliwie.",
+                    "success": "<strong>Sukces</strong> Cel wierzy w twoje kłamstwo."
+                },
+                "Title": "Kłamstwo"
+            },
+            "LongJump": {
+                "Description": "<p>Wykonaj Bieg, a następnie test [[/act long-jump]]{Atletyki} o ST 15, aby skoczyć w dal w kierunku Biegu. Jeśli podczas Biegu pokonasz mniej niż 10 stóp, automatycznie ponosisz porażkę. MG może podwyższyć lub obniżyć ST w zależności od okoliczności.</p><hr /><p><strong>Sukces</strong> Wykonujesz @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Skok} na odległość w stopach nie większą niż wynik testu zaokrąglony w dół do wielokrotności 5 stóp. Nie możesz skoczyć dalej, niż pozwala twoja Szybkość na lądzie.</p>\n<p><strong>Porażka</strong> Wykonujesz zwykły Skok w poziomie.</p>\n<p><strong>Krytyczna Porażka</strong> Wykonujesz zwykły Skok w poziomie, po czym upadasz i zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Wykonujesz zwykły @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Skok} w poziomie, po czym upadasz i zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.",
+                    "failure": "<strong>Porażka</strong> Wykonujesz zwykły @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Skok} w poziomie.",
+                    "success": "<strong>Sukces</strong> Wykonujesz @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Skok} na odległość w stopach nie większą niż wynik testu zaokrąglony w dół do wielokrotności 5 stóp. Nie możesz skoczyć dalej, niż pozwala twoja Szybkość na lądzie."
+                },
+                "Title": "Skok w dal"
+            },
+            "LowerShield": {
+                "Content": "{actor} opuszcza tarczę ({shield}).",
+                "ShortTitle": "Opuść",
+                "Title": "Opuść tarczę"
+            },
+            "MakeAnImpression": {
+                "Description": "<p>Przez co najmniej 1 minutę rozmawiasz z kimś, ujmując go osobistym urokiem, pochlebstwami i gestami dobrej woli. Próbujesz wywrzeć na rozmówcy dobre wrażenie, by na pewien czas zyskać jego przychylność. Na koniec rozmowy wykonaj test [[/act make-an-impression]]{Dyplomacji} przeciwko ST Woli jednego celu. Możesz zamiast tego wybrać do pięciu celów, przyjmując karę -2 do testu. MG może przyznać inne premie lub kary zależnie od sytuacji. O ile MG nie zdecyduje inaczej, efekt utrzymuje się tylko do końca bieżącej interakcji.</p><hr /><p><strong>Krytyczny Sukces</strong> Nastawienie celu do ciebie poprawia się o dwa stopnie.</p>\n<p><strong>Sukces</strong> Nastawienie celu do ciebie poprawia się o jeden stopień.</p>\n<p><strong>Krytyczna Porażka</strong> Nastawienie celu do ciebie pogarsza się o jeden stopień.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Nastawienie celu do ciebie pogarsza się o jeden stopień.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Nastawienie celu do ciebie poprawia się o dwa stopnie.",
+                    "success": "<strong>Sukces</strong> Nastawienie celu do ciebie poprawia się o jeden stopień."
+                },
+                "Title": "Wywarcie wrażenia"
+            },
+            "ManeuverInFlight": {
+                "Description": "<p><strong>Wymagania</strong> Masz Szybkość latania.</p><hr /><p>Próbujesz wykonać trudny manewr podczas lotu. Wykonaj test [[/act maneuver-in-flight]]{Akrobatyki}. MG określa, które manewry są możliwe. Rzadko pozwalają one pokonać dystans większy niż twoja Szybkość latania.</p><hr /><p><strong>Sukces</strong> Manewr się udaje.</p>\n<p><strong>Porażka</strong> Manewr się nie udaje. MG decyduje, czy po prostu nie możesz się przemieścić, czy też wystąpi inny niekorzystny efekt. Powinien on odpowiadać rodzajowi manewru. Na przykład przy próbie lotu pod silny wiatr może cię znieść z kursu.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale konsekwencje są poważniejsze.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Jak przy porażce, ale konsekwencje są poważniejsze.",
+                    "failure": "<strong>Porażka</strong> Manewr się nie udaje. MG decyduje, czy po prostu nie możesz się przemieścić, czy też wystąpi inny niekorzystny efekt. Powinien on odpowiadać rodzajowi manewru. Na przykład przy próbie lotu pod silny wiatr może cię znieść z kursu.",
+                    "success": "<strong>Sukces</strong> Manewr się udaje."
+                },
+                "SampleTasks": {
+                    "Trained": "strome wznoszenie się lub opadanie",
+                    "Expert": "lot pod wiatr, zawiśnięcie w powietrzu",
+                    "Master": "zwrot w przeciwnym kierunku",
+                    "Legendary": "lot wśród wichury"
+                },
+                "Title": "Manewr w locie"
+            },
+            "Mount": {
+                "Description": "<p><strong>Wymagania</strong> Sąsiadujesz z istotą, która jest od ciebie większa o co najmniej jedną kategorię rozmiaru i zgadza się być twoim wierzchowcem.</p>\n<hr />\n<p>Dosiadasz istoty i jedziesz na niej. Jeśli już dosiadasz wierzchowca, możesz zamiast tego użyć tej akcji, by z niego zsiąść i zająć sąsiednie pole.</p>",
+                "Title": "Dosiadanie Wierzchowca"
+            },
+            "Navigate": {
+                "Description": "<p>Planujesz krótką podróż. Tej umiejętności używa się najczęściej w podróży mechem, pojazdem lub statkiem kosmicznym, ale możesz też za jej pomocą wyznaczyć najlepszą trasę pieszej wędrówki. Możesz ustalić ogólny kierunek podróży po planetoidzie lub poprowadzić statek kosmiczny w obrębie jednego układu planetarnego. Podczas krótkiej podróży zwykle wykonujesz test Pilotażu tylko raz dziennie, choć niektóre warunki lub ich zmiany mogą wymagać częstszych testów. MG ustala ST i czas trwania tej aktywności (zwykle około minuty). W nietypowych lub nieznanych ci miejscach Nawigacja może wymagać określonej minimalnej rangi biegłości.</p><p><strong>Krytyczny Sukces</strong> Doskonale orientujesz się w swoim położeniu. Jeśli w danym miejscu można wyróżnić strony świata, potrafisz je dokładnie wyznaczyć.<br><strong>Sukces</strong> Orientujesz się w swoim położeniu na tyle, by nie zabłądzić na dobre. Jeśli w danym miejscu można wyróżnić strony świata, potrafisz je w przybliżeniu wyznaczyć.</p>",
+                "Notes": {
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Doskonale orientujesz się w swoim położeniu. Jeśli w danym miejscu można wyróżnić strony świata, potrafisz je dokładnie wyznaczyć.",
+                    "success": "<strong>Sukces</strong> Orientujesz się w swoim położeniu na tyle, by nie zabłądzić na dobre. Jeśli w danym miejscu można wyróżnić strony świata, potrafisz je w przybliżeniu wyznaczyć."
+                },
+                "Title": "Nawigacja"
+            },
+            "OperateDevice": {
+                "Description": "<p>Wykonujesz prostą czynność za pomocą urządzenia cyfrowego, na przykład obsługujesz podstawowy program lub grasz w grę wideo. Możesz też skorzystać z tej akcji, gdy urządzenie reaguje na ruchy użytkownika, na przykład śledzi je w przestrzeni 3D lub wymaga określonych gestów do uruchomienia funkcji. MG ustala ST zależnie od wykonywanej czynności.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Nie udaje ci się uruchomić gry albo popełniasz błąd, który uniemożliwia ci dostęp do programu przez najbliższy dzień. Możesz na przykład zapomnieć hasła i zablokować sobie dostęp.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Świetnie sobie radzisz i odkrywasz sekrety programu lub jego zaawansowane funkcje. Jeśli grasz w grę, zwyciężasz w rekordowo krótkim czasie w porównaniu ze średnim czasem jej ukończenia.",
+                    "failure": "<strong>Porażka</strong> Nie rozumiesz, jak działa program lub gra. Przez najbliższy dzień otrzymujesz karę okolicznościową -2 do kolejnych prób skorzystania z programu lub zagrania w grę.",
+                    "success": "<strong>Sukces</strong> Udaje ci się obsłużyć urządzenie zgodnie z potrzebami i skorzystać z jego podstawowych funkcji. Uzyskujesz z programu ogólne informacje."
+                },
+                "Title": "Obsługa urządzenia"
+            },
+            "PalmAnObject": {
+                "Description": "<p>Próbujesz niepostrzeżenie podnieść niewielki przedmiot, którego nikt nie pilnuje. Wykonaj jeden test [[/act palm-an-object]]{Złodziejstwa} i porównaj wynik ze ST Percepcji każdej istoty, która cię teraz obserwuje. Zwykle możesz Ukryć w Dłoni tylko przedmiot o znikomej Masie, choć MG może zdecydować inaczej w zależności od sytuacji.</p><hr /><p><strong>Sukces</strong> Istota nie zauważa, że ukrywasz przedmiot w dłoni.</p>\n<p><strong>Porażka</strong> Istota zauważa, że ukrywasz przedmiot w dłoni.</p>",
+                "Notes": {
+                    "failure": "<strong>Porażka</strong> Istota zauważa, że ukrywasz przedmiot w dłoni. MG określa jej reakcję.",
+                    "success": "<strong>Sukces</strong> Istota nie zauważa, że ukrywasz przedmiot w dłoni."
+                },
+                "Title": "Ukrycie w Dłoni"
+            },
+            "Parry": {
+                "ShortTitle": "Parowanie",
+                "Content": "{actor} rozpoczyna parowanie.",
+                "Title": "Parowanie"
+            },
+            "Perform": {
+                "Description": "<p>Skorzystaj z akcji Występowanie, gdy chcesz krótko wystąpić przed publicznością, na przykład zaśpiewać jedną piosenkę, zatańczyć lub opowiedzieć kilka żartów. Ta akcja przydaje się szczególnie wtedy, gdy chcesz szybko pokazać, co potrafisz, lub zrobić na kimś wrażenie. Sam występ rzadko przynosi bezpośredni skutek, ale może wpłynąć na ST późniejszych testów Dyplomacji wobec widzów, a nawet zmienić ich nastawienie, jeśli MG uzna to za stosowne.</p><hr /><p><strong>Krytyczny Sukces</strong> Twój występ robi na widzach takie wrażenie, że prawdopodobnie będą opowiadać innym o twoim talencie.</p>\n<p><strong>Sukces</strong> Pokazujesz, co potrafisz, a widzowie doceniają twój kunszt.</p>\n<p><strong>Porażka</strong> Twój występ nie robi wrażenia.</p>\n<p><strong>Krytyczna Porażka</strong> Pokazujesz jedynie swój brak umiejętności.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Pokazujesz jedynie swój brak umiejętności.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Twój występ robi na widzach takie wrażenie, że prawdopodobnie będą opowiadać innym o twoim talencie.",
+                    "failure": "<strong>Porażka</strong> Twój występ nie robi wrażenia.",
+                    "success": "<strong>Sukces</strong> Pokazujesz, co potrafisz, a widzowie doceniają twój kunszt."
+                },
+                "SampleTasks": {
+                    "Untrained": "publiczność złożona z prostych ludzi",
+                    "Trained": "publiczność złożona z rzemieślników",
+                    "Expert": "publiczność złożona z kupców lub drobnej szlachty",
+                    "Master": "publiczność złożona z arystokracji lub dalszych krewnych monarchy",
+                    "Legendary": "publiczność złożona z najważniejszych członków rodziny królewskiej lub istot z innego świata"
+                },
+                "Acting": {
+                    "Title": "Aktorstwo"
+                },
+                "Comedy": {
+                    "Title": "Komedia"
+                },
+                "Dance": {
+                    "Title": "Taniec"
+                },
+                "Keyboards": {
+                    "Title": "Gra na instrumencie klawiszowym"
+                },
+                "Oratory": {
+                    "Title": "Krasomówstwo"
+                },
+                "Percussion": {
+                    "Title": "Gra na instrumencie perkusyjnym"
+                },
+                "Singing": {
+                    "Title": "Śpiew"
+                },
+                "Strings": {
+                    "Title": "Gra na instrumencie strunowym"
+                },
+                "Winds": {
+                    "Title": "Gra na instrumencie dętym"
+                },
+                "Title": "Występowanie",
+                "Warning": {
+                    "UnknownVariant": "Nieznany wariant Występowania „{variant}”. Użyj jednego z identyfikatorów: acting, comedy, dance, keyboards, oratory, percussion, singing, strings lub winds."
+                }
+            },
+            "PickALock": {
+                "Description": "<p><strong>Wymagania</strong> Trzymasz w dłoni lub nosisz przy sobie @UUID[Compendium.pf2e.equipment-srd.Item.zvLyCVD8g2PdHJAc]{Zestaw Narzędzi Złodzieja}.</p><hr /><p>Otwieranie zamka bez klucza przypomina @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Unieszkodliwienie Urządzenia}, ale ST testu zależy od złożoności i konstrukcji zamka. Otwarcie lepszego zamka może wymagać kilku sukcesów. Jeśli nie masz odpowiednich narzędzi, MG może pozwolić ci na użycie prowizorycznych wytrychów. Traktuj je jak zestaw narzędzi marnej jakości.</p><hr /><p><strong>Krytyczny Sukces</strong> Otwierasz zamek. Jeśli wymaga to kilku sukcesów, zdobywasz dwa. Nie pozostawiasz śladów ingerencji.</p>\n<p><strong>Sukces</strong> Otwierasz zamek. Jeśli wymaga to kilku sukcesów, zdobywasz jeden. Pozostawiasz uszkodzenia, po których przy dokładnych oględzinach można rozpoznać użycie wytrychów.</p>\n<p><strong>Krytyczna Porażka</strong> Psujesz zestaw narzędzi i pozostawiasz wyraźne ślady uszkodzeń. Aby przywrócić zestaw do użytku, musisz go @UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{Naprawić} za pomocą Rzemiosła lub zamontować @UUID[Compendium.pf2e.equipment-srd.Item.Sw7MBLASN3xK4Y44]{Zastępcze Wytrychy}. Kosztują one 3 ss lub 3 sz w przypadku @UUID[Compendium.pf2e.equipment-srd.Item.BznmPaRjI4Orb0IH]{Zestawu Narzędzi Złodzieja (Infiltrator)}.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Psujesz zestaw narzędzi i pozostawiasz wyraźne ślady uszkodzeń. Aby przywrócić zestaw do użytku, musisz go @UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{Naprawić} za pomocą Rzemiosła lub zamontować @UUID[Compendium.pf2e.equipment-srd.Item.Sw7MBLASN3xK4Y44]{Zastępcze Wytrychy}.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Otwierasz zamek. Jeśli wymaga to kilku sukcesów, zdobywasz dwa. Nie pozostawiasz śladów ingerencji.",
+                    "success": "<strong>Sukces</strong> Otwierasz zamek. Jeśli wymaga to kilku sukcesów, zdobywasz jeden. Pozostawiasz uszkodzenia, po których przy dokładnych oględzinach można rozpoznać użycie wytrychów."
+                },
+                "Title": "Otwieranie Zamków"
+            },
+            "PlotCourse": {
+                "Description": "<p>Przygotowujesz się do dłuższej podróży międzygwiezdnej. Prawdopodobnie skorzystasz z silnika dryfowego statku kosmicznego lub podobnego napędu nadświetlnego. Wykonaj test Pilotażu, aby ustalić, czy uda ci się wytyczyć odpowiednią trasę do celu. MG określa czas trwania tej aktywności i ST testu.</p><p><strong>Krytyczny Sukces</strong> Docierasz do celu w połowie przewidywanego czasu, jednak podróż trwa co najmniej 1 dzień.<br><strong>Sukces</strong> Wytyczasz trasę, dzięki której docierasz do celu na czas.<br><strong>Porażka</strong> Z powodu kilku błędów w planie podróży docierasz do celu z opóźnieniem.<br><strong>Krytyczna Porażka</strong> Trafiasz do nieznanego układu gwiezdnego i musisz wyznaczyć nowy kurs do celu. Ponieważ nie znasz miejsca, z którego wyruszasz, ST będzie prawdopodobnie wyższe.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Trafiasz do nieznanego układu gwiezdnego i musisz wyznaczyć nowy kurs do celu. Ponieważ nie znasz miejsca, z którego wyruszasz, ST będzie prawdopodobnie wyższe.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Docierasz do celu w połowie przewidywanego czasu, jednak podróż trwa co najmniej 1 dzień.",
+                    "failure": "<strong>Porażka</strong> Z powodu kilku błędów w planie podróży docierasz do celu z opóźnieniem.",
+                    "success": "<strong>Sukces</strong> Wytyczasz trasę, dzięki której docierasz do celu na czas."
+                },
+                "Title": "Wyznaczenie kursu"
+            },
+            "PointOut": {
+                "Description": "<p><strong>Wymagania</strong> Wiesz, gdzie znajduje się istota, która pozostaje Niewykryta dla co najmniej jednego z twoich sojuszników.</p>\n<hr />\n<p>Wskazujesz jednemu lub kilku sojusznikom istotę, którą widzisz. Gestem pokazujesz kierunek, a słowami określasz odległość. Dla twoich sojuszników istota staje się @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryta} zamiast @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryta}. Dotyczy to tylko tych sojuszników, którzy cię widzą i znajdują się w miejscu, z którego mogliby wykryć cel. Sojusznicy, którzy cię nie słyszą lub nie rozumieją, muszą zdać test @Check[perception|defense:stealth]{Percepcji} przeciwko ST Ukrycia istoty. W przeciwnym razie źle odczytują twoje wskazówki i sądzą, że cel znajduje się gdzie indziej.</p>",
+                "Title": "Wskaż Palcem"
+            },
+            "RaiseAShield": {
+                "BadArgs": "Wybierz dokładnie jednego bohatera gracza lub bohatera niezależnego, aby wykonać tę akcję.",
+                "Content": "{actor} podnosi tarczę ({shield}).",
+                "Description": "<p><strong>Wymagania</strong> Dzierżysz tarczę.</p>\n<hr />\n<p>Ustawiasz tarczę tak, by się nią osłonić. Po Podniesieniu Tarczy otrzymujesz premię okolicznościową do KP podaną w jej opisie. Tarcza pozostaje podniesiona do początku twojej następnej tury.</p>",
+                "LowerTitle": "Opuść tarczę",
+                "NoShieldEquipped": "{actor} musi mieć założoną tarczę.",
+                "ReactionTitle": "Tarcza Reaktywna",
+                "ShieldIsBroken": "Tarcza postaci {actor} ({shield}) ma stan Popsuty.",
+                "ShieldIsDestroyed": "Tarcza postaci {actor} ({shield}) została zniszczona.",
+                "ShortTitle": "Podnieś",
+                "SingleActionTitle": "Podniesienie Tarczy",
+                "Title": "Podniesienie Tarczy"
+            },
+            "Ready": {
+                "Description": "<p>Przygotowujesz się do wykonania akcji poza swoją turą. Wybierz dostępną ci pojedynczą akcję lub darmową akcję i określ jej wyzwalacz. Na tym kończy się twoja tura. Jeśli przed początkiem twojej następnej tury nastąpi wskazane zdarzenie, możesz wykonać wybraną akcję w ramach reakcji, o ile nadal spełniasz jej wymagania. Nie możesz przygotować darmowej akcji, która ma już wyzwalacz.</p>\n<p>Jeśli podlegasz karze za wielokrotny atak i przygotowujesz akcję ataku, do przygotowanego ataku stosujesz karę za wielokrotny atak w wysokości obowiązującej w chwili użycia Przygotowania Akcji. To jeden z nielicznych przypadków, w których kara za wielokrotny atak obowiązuje poza twoją turą.</p>",
+                "Title": "Przygotowanie Akcji"
+            },
+            "RecallKnowledge": {
+                "Description": "<p>Wykonujesz test umiejętności, by przypomnieć sobie coś na związany z nią temat. Zaproponuj umiejętność i zadaj MG jedno pytanie. MG ustala ST. Być może trzeba będzie wspólnie z MG doprecyzować pytanie lub zawęzić wybór umiejętności. Jeśli dostępne możliwości ci nie odpowiadają, możesz zrezygnować z Przywołania Wiedzy, zanim poświęcisz na nie akcję.</p>\n<p><strong>Krytyczny Sukces</strong> Pamięć cię nie zawodzi. MG odpowiada na twoje pytanie zgodnie z prawdą. Ponadto przekazuje ci dodatkowe informacje, wyjaśnia kontekst lub odpowiada na jedno pytanie uzupełniające.</p>\n<p><strong>Sukces</strong> Pamięć cię nie zawodzi. MG odpowiada na twoje pytanie zgodnie z prawdą.</p>\n<p><strong>Krytyczna Porażka</strong> Pamięć cię zawodzi. MG udziela ci fałszywej odpowiedzi lub decyduje, że nie dowiadujesz się niczego, jak przy porażce.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Pamięć cię zawodzi. MG udziela ci fałszywej odpowiedzi lub decyduje, że nie dowiadujesz się niczego, jak przy porażce.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Pamięć cię nie zawodzi. MG odpowiada na twoje pytanie zgodnie z prawdą. Ponadto przekazuje ci dodatkowe informacje, wyjaśnia kontekst lub odpowiada na jedno pytanie uzupełniające.",
+                    "success": "<strong>Sukces</strong> Pamięć cię nie zawodzi. MG odpowiada na twoje pytanie zgodnie z prawdą."
+                },
+                "SampleTasks": {
+                    "Caption": "Poniższe przykłady dotyczą Społeczeństwa lub Religii.",
+                    "Untrained": "imię władcy, głowy państwa, wpływowego szlachcica lub ważnego bóstwa",
+                    "Trained": "kolejność dziedziczenia w znaczącym rodzie szlacheckim, podstawowe zasady wiary w ważne bóstwo",
+                    "Expert": "genealogia drobnego szlachcica, nauki starożytnego kapłana",
+                    "Master": "hierarchia na dworze arystokracji dżinów, najważniejsze świątynie bóstwa w innych sferach",
+                    "Legendary": "istnienie dawno zaginionego dziedzica rodu szlacheckiego, tajne doktryny religii"
+                },
+                "Title": "Przywołanie Wiedzy",
+                "Warning": {
+                    "NoSkill": "Do Przywołania Wiedzy można użyć różnych umiejętności. Wskaż, której chcesz użyć."
+                }
+            },
+            "Release": {
+                "Description": "<p>Puszczasz coś, co trzymasz w jednej lub obu rękach. Możesz upuścić przedmiot, zdjąć jedną dłoń z broni i nadal trzymać ją drugą ręką, puścić linę, na której wisi żyrandol, lub zrobić coś podobnego. Choć Upuszczenie ma cechę manipulacja, nie wyzwala reakcji, które normalnie wyzwalałyby akcje z tą cechą, takich jak Reaktywne Uderzenie.</p>\n<p>Jeśli chcesz się przygotować do Upuszczenia czegoś poza swoją turą, skorzystaj z aktywności @UUID[Compendium.pf2e.actionspf2e.Item.dLgAMt3TbkmLkUqE]{Przygotowanie Akcji}.</p>",
+                "Drop": {
+                    "Description": "{actor} upuszcza na ziemię broń ({weapon}).",
+                    "Title": "Upuść"
+                },
+                "Grip": {
+                    "Description": "{actor} zdejmuje jedną dłoń z broni ({weapon}).",
+                    "Title": "Zmień chwyt (1R)"
+                },
+                "Title": "Upuszczenie"
+            },
+            "Repair": {
+                "Chat": {
+                    "ItemDamaged": "Przedmiot „{itemName}” otrzymuje {damageDealt} obrażeń. Pozostałe PW: {afterDamageHitPoints} z {maximumHitPoints}.",
+                    "ItemRepaired": "Przedmiot „{itemName}” odzyskuje dzięki naprawie {repairedDamage} PW. Obecne PW: {afterRepairHitPoints} z {maximumHitPoints}."
+                },
+                "Error": {
+                    "ItemReferenceMismatch": "Do Naprawy można wybrać tylko fizyczne przedmioty z ekwipunku aktora."
+                },
+                "Labels": {
+                    "DamageMitigatedByHardness": "Dzięki Twardości przedmiot nie otrzymał obrażeń mimo krytycznej porażki przy Naprawie.",
+                    "DealItemDamage": "Zadaj przedmiotowi {value} obrażeń",
+                    "Hardness": "Twardość",
+                    "ItemLevelRepairDC": "ST Naprawy przedmiotu na poziomie {level}",
+                    "RestoreItemHitPoints": "Przywróć przedmiotowi {value} PW",
+                    "RollItemDamage": "Rzuć na obrażenia ({value})"
+                },
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Zadajesz przedmiotowi 2k6 obrażeń. Zmniejsz je o Twardość przedmiotu.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Przywracasz przedmiotowi 10 PW i dodatkowe 10 PW za każdą rangę biegłości w Rzemiośle. Łącznie przywracasz 20 PW przy randze Trening, 30 PW przy randze Ekspert, 40 PW przy randze Mistrz lub 50 PW przy randze Legenda.",
+                    "success": "<strong>Sukces</strong> Przywracasz przedmiotowi 5 PW i dodatkowe 5 PW za każdą rangę biegłości w Rzemiośle. Łącznie przywracasz 10 PW przy randze Trening, 15 PW przy randze Ekspert, 20 PW przy randze Mistrz lub 25 PW przy randze Legenda."
+                },
+                "SelectItemDialog": {
+                    "CancelButtonLabel": "Anuluj",
+                    "DropItemZoneLabel": "Przeciągnij tu przedmiot…",
+                    "RepairButtonLabel": "Napraw",
+                    "Title": "Wybierz przedmiot do naprawy"
+                },
+                "Title": "Naprawa",
+                "Warning": {
+                    "NotPhysicalItem": "„{item}” nie jest przedmiotem fizycznym."
+                }
+            },
+            "Reposition": {
+                "Description": "<p><strong>Wymagania</strong> Masz co najmniej jedną wolną rękę lub cel jest przez ciebie Pochwycony albo Obezwładniony. Cel może być od ciebie większy najwyżej o jedną kategorię rozmiaru.</p><hr /><p>Siłą przemieszczasz istotę lub obiekt. Wykonaj test [[/act reposition]]{Atletyki} przeciwko ST Wytrwałości celu.</p><hr /><p><strong>Krytyczny Sukces</strong> Przemieszczasz istotę o maksymalnie 10 stóp. Musi ona przez cały czas pozostawać w twoim zasięgu. Nie możesz wepchnąć jej w przeszkodę ani przemieścić przez przeszkodę.</p>\n<p><strong>Sukces</strong> Przemieszczasz cel o maksymalnie 5 stóp. Musi on przez cały czas pozostawać w twoim zasięgu. Nie możesz wepchnąć go w przeszkodę ani przemieścić przez przeszkodę.</p>\n<p><strong>Krytyczna Porażka</strong> Cel może przesunąć cię o maksymalnie 5 stóp, jak przy udanym Przemieszczeniu.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Cel może przesunąć cię o maksymalnie 5 stóp, jak przy udanym Przemieszczeniu.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Przemieszczasz istotę o maksymalnie 10 stóp. Musi ona przez cały czas pozostawać w twoim zasięgu. Nie możesz wepchnąć jej w przeszkodę ani przemieścić przez przeszkodę.",
+                    "success": "<strong>Sukces</strong> Przemieszczasz cel o maksymalnie 5 stóp. Musi on przez cały czas pozostawać w twoim zasięgu. Nie możesz wepchnąć go w przeszkodę ani przemieścić przez przeszkodę."
+                },
+                "Title": "Przemieszczenie"
+            },
+            "Request": {
+                "Description": "<p>Możesz zwrócić się z prośbą do istoty, która jest wobec ciebie Przyjazna lub Pomocna. Sformułuj prośbę tak, by cel mógł ją przyjąć przy swoim obecnym nastawieniu do ciebie. MG ustala ST testu [[/act request]]{Dyplomacji} w zależności od tego, jak trudno spełnić prośbę. Niektóre prośby są tak odrażające lub niewykonalne, że nie zgodziłby się na nie nawet Pomocny BN.</p><hr /><p><strong>Krytyczny Sukces</strong> Cel zgadza się spełnić twoją prośbę bez zastrzeżeń.</p>\n<p><strong>Sukces</strong> Cel zgadza się spełnić twoją prośbę, ale może postawić dodatkowe warunki lub zażądać zmiany jej treści.</p>\n<p><strong>Porażka</strong> Cel odmawia spełnienia prośby, ale może zaproponować mniej radykalne rozwiązanie.</p>\n<p><strong>Krytyczna Porażka</strong> Cel odmawia, a zuchwałość twojej prośby pogarsza jego nastawienie do ciebie o jeden stopień.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Cel odmawia, a zuchwałość twojej prośby pogarsza jego nastawienie do ciebie o jeden stopień.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Cel zgadza się spełnić twoją prośbę bez zastrzeżeń.",
+                    "failure": "<strong>Porażka</strong> Cel odmawia spełnienia prośby, ale może zaproponować mniej radykalne rozwiązanie.",
+                    "success": "<strong>Sukces</strong> Cel zgadza się spełnić twoją prośbę, ale może postawić dodatkowe warunki lub zażądać zmiany jej treści."
+                },
+                "Title": "Prośba"
+            },
+            "RunOver": {
+                "Description": "<p><strong>Wymagania</strong> Sterujesz pojazdem.</p>\n<p>(akcja brawurowa) Próbujesz przejechać pojazdem po istotach na swojej drodze. Możesz też staranować jedną większą istotę lub obiekt. Jeśli utrzymasz kontrolę nad pojazdem, przemieść go w linii prostej zgodnie z obecnym kursem na odległość do dwukrotności jego Szybkości. Próbujesz przejechać po wszystkich istotach na drodze, które są od pojazdu mniejsze o co najmniej dwie kategorie rozmiaru. Możesz też spróbować staranować jedną istotę lub obiekt na swojej drodze. Taranowany cel może być o jedną kategorię mniejszy od pojazdu, tej samej wielkości lub większy.</p>\n<p>Każda istota na drodze pojazdu, w tym taranowany cel, otrzymuje obrażenia od zderzenia podane w opisie pojazdu (podstawowy rzut obronny na Refleks przeciwko ST zderzenia pojazdu). Jeśli taranujesz inny pojazd, jego pilot może zamiast rzutu obronnego wykonać test Pilotażu z takim samym skutkiem. Jeśli taranowany cel otrzyma obrażenia, zarówno ty, jak i twój pojazd otrzymujecie obrażenia od zderzenia bez rzutu obronnego, a twój ruch się kończy.</p>",
+                "Notes": {
+                    "failure": "<strong>Porażka</strong> Pojazd pokonuje w linii prostej dystans równy swojej Szybkości i wymyka się spod kontroli. Porusza się zgodnie z ostatnim kursem, choć według uznania MG może od niego zboczyć nawet o 45 stopni."
+                },
+                "Title": "Przejeżdżanie"
+            },
+            "Seek": {
+                "Description": "<p>Przeszukujesz okolicę, wypatrując śladów obecności istot lub obiektów, w tym ukrytych drzwi i zagrożeń. Wybierz obszar do przeszukania. MG ustala, jak duży obszar możesz przeszukać za pomocą jednej akcji Szukania. Prawie nigdy nie przekracza on 30 stóp w żadnym wymiarze. MG może nałożyć karę za przeszukiwanie odległego miejsca lub zmienić liczbę akcji potrzebnych do przeszukania wyjątkowo zagraconego obszaru.</p>\n<p>MG wykonuje za ciebie jeden tajny test [[/act seek]]{Percepcji}. Porównuje wynik ze ST Ukrycia każdej @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykrytej} lub @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukrytej} istoty na tym obszarze albo ze ST wykrycia każdego obiektu. To ostatnie ST ustala MG lub osoba korzystająca z @UUID[Compendium.pf2e.actionspf2e.Item.qVNVSmsgpKFGk9hV]{Ukrycia przedmiotu}. Wykryta istota może pozostać Ukryta, zamiast stać się @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{Obserwowana}, jeśli korzystasz z nieprecyzyjnego zmysłu lub jakiś efekt, na przykład @UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]{Niewidzialność}, uniemożliwia jej obserwację.</p><hr /><p><strong>Krytyczny Sukces</strong> Każda Niewykryta lub Ukryta istota, wobec której odnosisz krytyczny sukces, staje się dla ciebie Obserwowana. Poznajesz położenie wszystkich obiektów na przeszukiwanym obszarze, wobec których odnosisz krytyczny sukces.</p>\n<p><strong>Sukces</strong> Każda Niewykryta istota, wobec której odnosisz sukces, staje się dla ciebie Ukryta, a każda Ukryta istota, wobec której odnosisz sukces, staje się dla ciebie Obserwowana. W przypadku obiektu poznajesz jego położenie lub otrzymujesz wskazówkę, gdzie go szukać. Decyduje o tym MG.</p>",
+                "Notes": {
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Każda @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryta} lub @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryta} istota, wobec której odnosisz krytyczny sukces, staje się dla ciebie @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{Obserwowana}. Poznajesz położenie wszystkich obiektów na przeszukiwanym obszarze, wobec których odnosisz krytyczny sukces.",
+                    "success": "<strong>Sukces</strong> Każda @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryta} istota, wobec której odnosisz sukces, staje się dla ciebie @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryta}, a każda Ukryta istota, wobec której odnosisz sukces, staje się dla ciebie @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{Obserwowana}. W przypadku obiektu poznajesz jego położenie lub otrzymujesz wskazówkę, gdzie go szukać. Decyduje o tym MG."
+                },
+                "Title": "Szukanie"
+            },
+            "SenseDirection": {
+                "Description": "<p>Gwiazdy, położenie słońca, ukształtowanie terenu, roślinność i zachowanie zwierząt pomagają ci zachować orientację w dziczy. Zwykle wykonujesz test [[/act sense-direction]]{Przetrwania} tylko raz dziennie, choć niektóre warunki lub ich zmiany mogą wymagać częstszych testów. MG ustala ST i czas trwania tej aktywności (zwykle około minuty). W nietypowych lub nieznanych ci miejscach Wyczucie kierunku może wymagać określonej minimalnej rangi biegłości. Bez @UUID[Compendium.pf2e.equipment-srd.Item.wob6DB1FFdWs0mbp]{kompasu} otrzymujesz karę z przedmiotu -2 do testów Wyczucia kierunku.</p><hr /><p><strong>Krytyczny Sukces</strong> Doskonale orientujesz się w swoim położeniu. Jeśli w danym miejscu można wyróżnić strony świata, potrafisz je dokładnie wyznaczyć.</p>\n<p><strong>Sukces</strong> Orientujesz się w swoim położeniu na tyle, by nie zabłądzić na dobre. Jeśli w danym miejscu można wyróżnić strony świata, potrafisz je w przybliżeniu wyznaczyć.</p>",
+                "Modifier": {
+                    "NoCompass": "Brak kompasu"
+                },
+                "Notes": {
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Doskonale orientujesz się w swoim położeniu. Jeśli w danym miejscu można wyróżnić strony świata, potrafisz je dokładnie wyznaczyć.",
+                    "success": "<strong>Sukces</strong> Orientujesz się w swoim położeniu na tyle, by nie zabłądzić na dobre. Jeśli w danym miejscu można wyróżnić strony świata, potrafisz je w przybliżeniu wyznaczyć."
+                },
+                "SampleTasks": {
+                    "Untrained": "wyznaczenie strony świata na podstawie położenia słońca",
+                    "Trained": "odnalezienie zarośniętej ścieżki w lesie",
+                    "Expert": "znalezienie drogi w labiryncie z żywopłotu",
+                    "Master": "znalezienie drogi w wyjątkowo zawiłym labiryncie lub na pustyni niemal pozbawionej punktów orientacyjnych",
+                    "Legendary": "znalezienie drogi w nieustannie zmieniającej się krainie snów"
+                },
+                "Title": "Wyczucie kierunku"
+            },
+            "SenseMotive": {
+                "Description": "<p>Próbujesz ustalić, czy istota zachowuje się nietypowo. Wybierz jedną istotę i przyjrzyj się jej gestom. Wypatruj oznak zdenerwowania i innych sygnałów, że może próbować kogoś oszukać. MG wykonuje za ciebie jeden tajny test [[/act sense-motive]]{Percepcji} i porównuje wynik ze ST Oszustwa tej istoty, ST zaklęcia wpływającego na jej umysł lub innym ST, które uzna za odpowiednie. Zwykle możesz ponowić próbę Wyczucia Motywu tej samej istoty dopiero po istotnej zmianie sytuacji.</p><hr /><p><strong>Krytyczny Sukces</strong> Rozpoznajesz prawdziwe zamiary istoty i zyskujesz dobre rozeznanie w działającej na nią magii mentalnej.</p>\n<p><strong>Sukces</strong> Potrafisz stwierdzić, czy istota zachowuje się normalnie, ale nie poznajesz jej dokładnych zamiarów ani magii, która może na nią wpływać.</p>\n<p><strong>Porażka</strong> Jeśli istota próbuje cię oszukać, wierzysz w to, co chce ci wmówić. W przeciwnym razie sądzisz, że zachowuje się normalnie.</p>\n<p><strong>Krytyczna Porażka</strong> Błędnie odczytujesz zamiary istoty.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Błędnie odczytujesz zamiary istoty.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Rozpoznajesz prawdziwe zamiary istoty i zyskujesz dobre rozeznanie w działającej na nią magii mentalnej.",
+                    "failure": "<strong>Porażka</strong> Jeśli istota próbuje cię oszukać, wierzysz w to, co chce ci wmówić. W przeciwnym razie sądzisz, że zachowuje się normalnie.",
+                    "success": "<strong>Sukces</strong> Potrafisz stwierdzić, czy istota zachowuje się normalnie, ale nie poznajesz jej dokładnych zamiarów ani magii, która może na nią wpływać."
+                },
+                "Title": "Wyczucie Motywu"
+            },
+            "ShieldBlock": {
+                "SelectAShield": "Wybierz tarczę"
+            },
+            "Shove": {
+                "Description": "<p><strong>Wymagania</strong> Masz co najmniej jedną wolną rękę. Cel może być od ciebie większy najwyżej o jedną kategorię rozmiaru.</p><hr /><p>Odpychasz od siebie istotę. Wykonaj test [[/act shove]]{Atletyki} przeciwko ST Wytrwałości celu.</p><hr /><p><strong>Krytyczny Sukces</strong> Odpychasz cel od siebie o maksymalnie 10 stóp. Możesz wykonać za nim Bieg, ale musisz pokonać tę samą odległość w tym samym kierunku.</p>\n<p><strong>Sukces</strong> Odpychasz cel od siebie o 5 stóp. Możesz wykonać za nim Bieg, ale musisz pokonać tę samą odległość w tym samym kierunku.</p>\n<p><strong>Krytyczna Porażka</strong> Tracisz równowagę, upadasz i zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Tracisz równowagę, upadasz i zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Odpychasz cel od siebie o maksymalnie 10 stóp. Możesz wykonać za nim Bieg, ale musisz pokonać tę samą odległość w tym samym kierunku.",
+                    "success": "<strong>Sukces</strong> Odpychasz cel od siebie o 5 stóp. Możesz wykonać za nim Bieg, ale musisz pokonać tę samą odległość w tym samym kierunku."
+                },
+                "Title": "Pchnięcie"
+            },
+            "Sneak": {
+                "Description": "<p>Próbujesz przemieścić się w inne miejsce tak, by stać się lub pozostać Niewykrytym. Wykonaj Bieg na odległość do połowy swojej Szybkości. Jeśli dysponujesz odpowiednim rodzajem ruchu, możesz zamiast Biegu użyć Skradania się podczas Przekopywania, Wspinania, Latania lub Pływania. Musisz wówczas poruszać się z połową odpowiedniej Szybkości.</p>\n<p>Na koniec ruchu MG wykonuje za ciebie tajny test w ramach akcji [[/act sneak]] i porównuje wynik ze ST Percepcji każdej istoty, dla której na początku ruchu byłeś @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} lub @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty}. Jeśli przez cały Bieg chroni cię przed daną istotą standardowa lub większa osłona, otrzymujesz premię okolicznościową +2 do testu Ukrycia za standardową osłonę lub +4 za większą. Ponieważ się poruszasz, nie korzystasz ze zwiększenia premii wynikającego ze Znalezienia Osłony. Jeśli na koniec ruchu nie jesteś dla danej istoty @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} i nie chroni cię przed nią standardowa ani większa osłona, nie wykonujesz przeciwko niej testu. Automatycznie stajesz się dla niej Obserwowany.</p>\n<hr />\n<p><strong>Sukces</strong> Zarówno w trakcie ruchu, jak i po jego zakończeniu pozostajesz dla tej istoty Niewykryty.</p>\n<p>Stajesz się Obserwowany, gdy tylko zrobisz coś innego niż Ukrywanie, Skradanie się lub Krok. Jeśli wykonujesz Atak przeciwko istocie, pozostaje ona @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięta} wobec tego ataku, po czym stajesz się Obserwowany. Jeśli zrobisz cokolwiek innego, stajesz się Obserwowany tuż przed podjęciem działania, chyba że MG zdecyduje inaczej. MG może pozwolić ci na niezauważone wykonanie szczególnie dyskretnej akcji, być może pod warunkiem wykonania kolejnego testu Ukrycia. Jeśli się odezwiesz lub celowo narobisz hałasu, stajesz się Ukryty zamiast Niewykryty.</p>\n<p>Jeśli istota użyje akcji @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukanie} i w rezultacie staniesz się dla niej Ukryty, musisz użyć Skradania się, by znów stać się dla niej Niewykryty.</p>\n<p><strong>Porażka</strong> Dźwięk lub inny ślad zdradza twoje położenie, choć istota nadal cię nie widzi. Zarówno w trakcie ruchu, jak i po jego zakończeniu pozostajesz dla niej Ukryty.</p>\n<p><strong>Krytyczna Porażka</strong> Istota cię zauważa! Jesteś dla niej Obserwowany przez cały ruch i po jego zakończeniu. Jeśli jesteś @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny} i przed rozpoczęciem ruchu byłeś dla tej istoty Ukryty, pozostajesz dla niej Ukryty przez cały ruch i po jego zakończeniu.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Istota cię zauważa! Jesteś dla niej Obserwowany przez cały ruch i po jego zakończeniu. Jeśli jesteś Niewidzialny i przed rozpoczęciem ruchu byłeś dla tej istoty Ukryty, pozostajesz dla niej Ukryty przez cały ruch i po jego zakończeniu.",
+                    "failure": "<strong>Porażka</strong> Dźwięk lub inny ślad zdradza twoje położenie, choć istota nadal cię nie widzi. Zarówno w trakcie ruchu, jak i po jego zakończeniu pozostajesz dla niej Ukryty.",
+                    "success": "<strong>Sukces</strong> Zarówno w trakcie ruchu, jak i po jego zakończeniu pozostajesz dla tej istoty Niewykryty."
+                },
+                "Title": "Skradanie się"
+            },
+            "Squeeze": {
+                "Description": "<p>Wyginasz ciało, aby [[/act squeeze]]{przecisnąć się} przez przejście tak wąskie, że ledwie się w nim mieścisz. Ta akcja służy do pokonywania wyjątkowo ciasnych przejść. Wiele innych wąskich przejść to po prostu trudny teren, przez który możesz przejść szybciej i bez testu.</p><hr /><p><strong>Krytyczny Sukces</strong> Przeciskasz się w tempie 1 minuty na każde 10 stóp.</p>\n<p><strong>Sukces</strong> Przeciskasz się w tempie 1 minuty na każde 5 stóp.</p>\n<p><strong>Krytyczna Porażka</strong> Utykasz w ciasnym przejściu. Możesz poświęcić 1 minutę na ponowny test Akrobatyki o tym samym ST. Każdy wynik poza krytyczną porażką pozwala ci się oswobodzić.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Utykasz w ciasnym przejściu. Możesz poświęcić 1 minutę na ponowny test Akrobatyki o tym samym ST. Każdy wynik poza krytyczną porażką pozwala ci się oswobodzić.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Przeciskasz się w tempie 1 minuty na każde 10 stóp.",
+                    "success": "<strong>Sukces</strong> Przeciskasz się w tempie 1 minuty na każde 5 stóp."
+                },
+                "SampleTasks": {
+                    "Trained": "przejście, w którym ledwie mieszczą się twoje barki",
+                    "Master": "przejście, przez które ledwie przechodzi twoja głowa"
+                },
+                "Title": "Przeciskanie się"
+            },
+            "Stand": {
+                "Description": "<p>Wstajesz z ziemi i nie jesteś już @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>",
+                "Title": "Wstawanie"
+            },
+            "Steal": {
+                "Description": "<p>Próbujesz niepostrzeżenie zabrać innej istocie niewielki przedmiot. Zwykle możesz ukraść tylko przedmiot o znikomej Masie i musisz mieć wolną rękę. Jeśli istota, która ma przy sobie przedmiot, walczy lub ma się na baczności, automatycznie ponosisz porażkę.</p>\n<p>Wykonaj test [[/act steal]]{Złodziejstwa}, aby sprawdzić, czy Kradzież się uda. Zwykle obowiązuje ST Percepcji istoty noszącej przedmiot. Najłatwiej ukraść coś, co ktoś nosi przy sobie, ale czego nie pilnuje zbyt uważnie, na przykład luźno przytroczoną sakiewkę z monetami lub coś z jej wnętrza. MG może zwiększyć ST, jeśli przedmiot jest zabezpieczony lub z innych powodów trudno go ukraść. Dotyczy to choćby drobiazgu w dużym plecaku lub arkusza pergaminu wśród innych dokumentów. Jeśli przedmiot znajduje się w kieszeni, ktoś trzyma go w dłoni lub jest on podobnie chroniony, ST zwykle wzrasta o 5.</p>\n<p>Może się zdarzyć, że wynik testu Złodziejstwa trzeba będzie porównać również ze ST Percepcji innych obserwatorów. MG może nałożyć karę okolicznościową na ST obserwatorów, których uwaga jest rozproszona.</p><hr /><p><strong>Sukces</strong> Kradniesz przedmiot, a jego posiadacz tego nie zauważa. W przypadku innego obserwatora sukces oznacza, że nie dostrzega on kradzieży ani jej próby.</p>\n<p><strong>Porażka</strong> Posiadacz zauważa próbę kradzieży, zanim zdążysz zabrać przedmiot. W przypadku innego obserwatora porażka oznacza, że widzi on kradzież lub jej próbę. MG określa reakcję każdej istoty, która cię przyłapie.</p>",
+                "Notes": {
+                    "failure": "<strong>Porażka</strong> Posiadacz zauważa próbę kradzieży, zanim zdążysz zabrać przedmiot. W przypadku innego obserwatora porażka oznacza, że widzi on kradzież lub jej próbę. MG określa reakcję każdej istoty, która cię przyłapie.",
+                    "success": "<strong>Sukces</strong> Kradniesz przedmiot, a jego posiadacz tego nie zauważa. W przypadku innego obserwatora sukces oznacza, że nie dostrzega on kradzieży ani jej próby."
+                },
+                "Pocketed": "Przedmiot w kieszeni lub zabezpieczony",
+                "Title": "Kradzież"
+            },
+            "SteelYourResolve": {
+                "BadArgs": "Wybierz dokładnie jednego bohatera gracza lub bohatera niezależnego, aby wykonać tę akcję.",
+                "Content": "Wydać Punkt Determinacji, aby odzyskać Punkty Staminy?",
+                "NoStamina": "{name} potrzebuje snu! Nie ma już Punktów Determinacji.",
+                "RecoverStamina": "{name} ma {ratio} PS i wydaje Punkt Determinacji, aby odzyskać połowę maksymalnej liczby Punktów Staminy.",
+                "StaminaNotEnabled": "Wariant zasad z Punktami Staminy jest wyłączony.",
+                "Title": "Podtrzymuj Swoją Determinację"
+            },
+            "Step": {
+                "Description": "<p><strong>Wymagania</strong> Twoja Szybkość wynosi co najmniej 10 stóp.</p>\n<hr />\n<p>Ostrożnie przemieszczasz się o 5 stóp. Krok nie wyzwala reakcji takich jak @UUID[Compendium.pf2e.actionspf2e.Item.KAVf7AmRnbCAHrkT]{Reaktywne Uderzenie}, które normalnie mogłaby wyzwolić akcja ruchu, opuszczenie pola lub wejście na nie.</p>\n<p>Nie możesz wykonać Kroku na pole trudnego terenu. Do Kroku możesz wykorzystać wyłącznie Szybkość na lądzie.</p>",
+                "Title": "Krok"
+            },
+            "Stop": {
+                "Description": "<p><strong>Wymagania</strong> Sterujesz pojazdem w ruchu.</p>\n<p>Zatrzymujesz pojazd.</p>",
+                "Title": "Zatrzymanie"
+            },
+            "Stride": {
+                "Description": "<p>Pokonujesz dystans nie większy niż twoja Szybkość.</p>",
+                "Title": "Bieg"
+            },
+            "Strike": {
+                "Description": "<p>Wybierz jedną istotę jako cel Ataku. Użyj dzierżonej broni albo wykonaj atak bez broni. Przy ataku wręcz cel musi znajdować się w twoim zasięgu walki wręcz, a przy ataku dystansowym – w zasięgu ataku dystansowego. Wykonaj rzut na atak z modyfikatorem używanej broni lub ataku bez broni. Porównaj wynik z KP celu, aby ustalić efekt.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Wykonaj rzut na obrażenia właściwy dla użytej broni lub ataku bez broni. Zadajesz podwójne obrażenia.</p>\n<p><strong>Sukces</strong> Wykonaj rzut na obrażenia właściwy dla użytej broni lub ataku bez broni. Zadajesz obrażenia równe wynikowi rzutu.</p>",
+                "Notes": {
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Wykonaj rzut na obrażenia właściwy dla użytej broni lub ataku bez broni. Zadajesz podwójne obrażenia.",
+                    "success": "<strong>Sukces</strong> Wykonaj rzut na obrażenia właściwy dla użytej broni lub ataku bez broni. Zadajesz obrażenia równe wynikowi rzutu."
+                },
+                "Title": "Atak"
+            },
+            "Stunt": {
+                "BackOff": {
+                    "Notes": {
+                        "success": "<strong>Sukces</strong> Cofnij się o połowę Szybkości."
+                    },
+                    "Title": "Wycofanie"
+                },
+                "BarrelRoll": {
+                    "Notes": {
+                        "success": "<strong>Sukces</strong> Przemieść się o połowę Szybkości, aby zyskać premię statusową +2 do KP."
+                    },
+                    "Title": "Beczka"
+                },
+                "Description": "<p>Podczas Prowadzenia pojazdu wykonujesz akrobację. Na krótko zwiększasz możliwości pojazdu, ale ryzykujesz utratę kontroli. Wykonaj akcję Prowadzenia i wybierz akrobację. Do wszystkich testów Pilotażu w ramach Akrobacji zastosuj podaną karę. Dotyczy to także testów wymaganych przy wykonywaniu brawurowych akcji. Jeśli zarówno Prowadzenie, jak i Akrobacja mają cechę brawurowy, musisz dwukrotnie wykonać test Pilotażu, aby utrzymać kontrolę nad pojazdem.</p>\n<table class=\"pf2e\"><caption>Akrobacje</caption><thead><tr><th>Akrobacja</th><th>Kara</th><th>Korzyść</th></tr></thead><tbody><tr><td>Wycofanie</td><td>–1</td><td>Cofnij się o połowę Szybkości.</td></tr><tr><td>Unik</td><td>–1</td><td>Przemieść się o połowę Szybkości, aby zyskać premię statusową +1 do KP.</td></tr><tr><td>Zwrot z dopalaniem</td><td>–1</td><td>Przemieść się o połowę Szybkości, a następnie obróć się w dowolnym kierunku.</td></tr><tr><td>Beczka</td><td>–2</td><td>Przemieść się o połowę Szybkości, aby zyskać premię statusową +2 do KP.</td></tr><tr><td>Przelot</td><td>–2</td><td>Przeleć przez pole wroga, pokonując dystans równy połowie Szybkości.</td></tr><tr><td>Poślizg</td><td>–2</td><td>Przemieść się w bok o połowę Szybkości bez obracania pojazdu.</td></tr><tr><td>Obrót w miejscu</td><td>–2</td><td>Obróć się, a następnie przemieść się o pełną Szybkość.</td></tr></tbody></table>",
+                "Drift": {
+                    "Notes": {
+                        "success": "<strong>Sukces</strong> Przemieść się w bok o połowę Szybkości bez obracania pojazdu."
+                    },
+                    "Title": "Poślizg"
+                },
+                "Evade": {
+                    "Notes": {
+                        "success": "<strong>Sukces</strong> Przemieść się o połowę Szybkości, aby zyskać premię statusową +1 do KP."
+                    },
+                    "Title": "Unik"
+                },
+                "FlipAndBurn": {
+                    "Notes": {
+                        "success": "<strong>Sukces</strong> Przemieść się o połowę Szybkości, a następnie obróć się w dowolnym kierunku."
+                    },
+                    "Title": "Zwrot z dopalaniem"
+                },
+                "Flyby": {
+                    "Notes": {
+                        "success": "<strong>Sukces</strong> Przeleć przez pole wroga, pokonując dystans równy połowie Szybkości."
+                    },
+                    "Title": "Przelot"
+                },
+                "Modifiers": {
+                    "RecklessPiloting": "Brawurowy pilotaż"
+                },
+                "Notes": {
+                    "failure": "<strong>Porażka</strong> Pojazd pokonuje w linii prostej dystans równy swojej Szybkości i wymyka się spod kontroli. Porusza się zgodnie z ostatnim kursem, choć według uznania MG może od niego zboczyć nawet o 45 stopni."
+                },
+                "Title": "Akrobacja",
+                "TurnInPlace": {
+                    "Notes": {
+                        "success": "<strong>Sukces</strong> Obróć się, a następnie przemieść się o pełną Szybkość."
+                    },
+                    "Title": "Obrót w miejscu"
+                }
+            },
+            "Subsist": {
+                "AfterExplorationPenalty": "Po Eksploracji",
+                "Description": "<p>Próbujesz zapewnić sobie, a być może także innym, wyżywienie i schronienie na określonym poziomie. W osadzie zwykle korzystasz w tym celu z umiejętności [[/act subsist statistic=society]]{Społeczeństwo}, a w dziczy z umiejętności [[/act subsist statistic=survival]]{Przetrwanie}. MG ustala ST w zależności od miejsca, w którym próbujesz się utrzymać. W wyjątkowo nietypowym otoczeniu Przeżycie może wymagać określonej minimalnej rangi biegłości. Przeżycie jest jedną z niewielu aktywności przestoju, które można podjąć po eksploracji trwającej do 8 godzin. Otrzymujesz wtedy karę -5.</p><hr /><p><strong>Krytyczny Sukces</strong> Możesz zapewnić podstawowe utrzymanie sobie i jednej dodatkowej istocie albo zdobyć dla siebie lepsze pożywienie i schronienie, zapewniając sobie wygodne warunki życia.</p>\n<p><strong>Sukces</strong> Znajdujesz dość pożywienia, by się utrzymać, oraz schronienie zapewniające podstawową ochronę przed pogodą.</p>\n<p><strong>Porażka</strong> Brakuje ci pożywienia i ochrony przed niepogodą. Pozostajesz @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony}, dopóki nie zdobędziesz dość jedzenia i odpowiedniego schronienia.</p>\n<p><strong>Krytyczna Porażka</strong> Ściągasz na siebie kłopoty, zjadasz coś szkodliwego lub w inny sposób pogarszasz swoją sytuację. Przez 1 tydzień otrzymujesz karę okolicznościową -2 do testów Przeżycia. Nie znajdujesz nic do jedzenia. Jeśli nie masz zapasów, kolejne porażki grożą śmiercią z głodu lub pragnienia.</p>\n<p>@UUID[Compendium.pf2e.other-effects.Item.wHWWHkjDXmJl4Ia6]{Efekt: Niekorzystna Sytuacja}</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Ściągasz na siebie kłopoty, zjadasz coś szkodliwego lub w inny sposób pogarszasz swoją sytuację. Przez 1 tydzień otrzymujesz karę okolicznościową -2 do testów Przeżycia. Nie znajdujesz nic do jedzenia. Jeśli nie masz zapasów, kolejne porażki grożą śmiercią z głodu lub pragnienia. @UUID[Compendium.pf2e.other-effects.Item.wHWWHkjDXmJl4Ia6]{Efekt: Niekorzystna Sytuacja}",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Możesz zapewnić podstawowe utrzymanie sobie i jednej dodatkowej istocie albo zdobyć dla siebie lepsze pożywienie i schronienie, zapewniając sobie wygodne warunki życia.",
+                    "failure": "<strong>Porażka</strong> Brakuje ci pożywienia i ochrony przed niepogodą. Pozostajesz @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony}, dopóki nie zdobędziesz dość jedzenia i odpowiedniego schronienia.",
+                    "success": "<strong>Sukces</strong> Znajdujesz dość pożywienia, by się utrzymać, oraz schronienie zapewniające podstawową ochronę przed pogodą."
+                },
+                "SampleTasks": {
+                    "Untrained": "bujny las przy dobrej pogodzie lub duże miasto obfitujące w zasoby",
+                    "Trained": "zwykłe zbocze wzgórza lub wioska",
+                    "Expert": "typowe góry lub osada niechętna obcym",
+                    "Master": "typowa pustynia lub oblężone miasto",
+                    "Legendary": "jałowe pustkowia lub miasto nieumarłych"
+                },
+                "Title": "Przeżycie",
+                "Warning": {
+                    "NoSkill": "Nie wybrano umiejętności do Przeżycia. W osadzie zwykle korzystasz ze Społeczeństwa, a w dziczy z Przetrwania."
+                }
+            },
+            "Sustain": {
+                "Description": "<p>Wybierz jeden ze swoich efektów, którego czas trwania zależy od Podtrzymania lub którego opis przewiduje specjalną korzyść za Podtrzymanie. Większość takich efektów pochodzi z zaklęć lub aktywacji magicznych przedmiotów. Jeśli czas trwania efektu zależy od Podtrzymania, przedłużasz go do końca swojej następnej tury. Kolejne Podtrzymania w tej samej turze nie przedłużają go na dalsze tury. Jeśli opis zdolności pozwala ją podtrzymywać, ale nie określa, jak długo, możesz to robić przez maksymalnie 10 minut.</p>\n<p>Opis efektu może przewidywać dodatkową korzyść za Podtrzymanie, nawet jeśli czas trwania efektu od niego nie zależy. Jeśli efekt zapewnia taką korzyść i ma podtrzymywany czas trwania, akcja Podtrzymania zarówno przedłuża efekt, jak i zapewnia tę korzyść.</p>\n<p>Jeśli twoja akcja Podtrzymania zostanie zakłócona, zdolność się kończy.</p>",
+                "Title": "Podtrzymanie"
+            },
+            "Swim": {
+                "Description": "<p>Wykonaj test [[/act swim]]{Atletyki}, aby przepłynąć do 10 stóp. MG ustala ST w zależności od tego, jak wzburzona lub niebezpieczna jest woda. W spokojnej wodzie zazwyczaj automatycznie odnosisz krytyczny sukces. Jeśli twoja Szybkość na lądzie wynosi co najmniej 40 stóp, zwiększ maksymalny dystans o 5 stóp za każde 20 stóp Szybkości powyżej 20 stóp.</p>\n<p>Jeśli kończysz turę w wodzie, a żadna twoja akcja Pływania w tej turze nie zakończyła się sukcesem, opadasz o 10 stóp w głąb wody lub znosi cię prąd. Decyduje o tym MG. Zasada ta nie obowiązuje, jeśli twoją ostatnią akcją w turze było wejście do wody.</p><hr /><p><strong>Krytyczny Sukces</strong> Płyniesz, a maksymalny dystans wzrasta o 5 stóp.</p>\n<p><strong>Sukces</strong> Płyniesz.</p>\n<p><strong>Krytyczna Porażka</strong> Nie posuwasz się naprzód. Jeśli wstrzymujesz oddech, powietrza wystarczy ci o 1 rundę krócej.</p>",
+                "Modifier": {
+                    "SwimSpeed": "Szybkość pływania"
+                },
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Nie posuwasz się naprzód. Jeśli wstrzymujesz oddech, powietrza wystarczy ci o 1 rundę krócej.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Płyniesz, a maksymalny dystans wzrasta o 5 stóp.",
+                    "success": "<strong>Sukces</strong> Płyniesz."
+                },
+                "SampleTasks": {
+                    "Untrained": "jezioro lub inny zbiornik wody stojącej",
+                    "Trained": "woda płynąca, na przykład rzeka",
+                    "Expert": "rwąca rzeka",
+                    "Master": "wzburzone morze",
+                    "Legendary": "wir wodny, wodospad"
+                },
+                "Title": "Pływanie"
+            },
+            "TakeControl": {
+                "Description": "<p><strong>Wymagania</strong> Znajdujesz się w pojeździe, tuż przy jego sterach.</p>\n<p>Chwytasz za lejce, kierownicę lub inny mechanizm sterujący. Wykonaj test Pilotażu. W razie sukcesu zostajesz pilotem pojazdu lub odzyskujesz nad nim kontrolę, jeśli wcześniej się spod niej wymknął. W niektórych pojazdach mechanizm sterowania jest tak skomplikowany, że Przejęcie Kontroli staje się aktywnością wymagającą kilku akcji.</p>",
+                "Notes": {
+                    "success": "<strong>Sukces</strong> Zostajesz pilotem pojazdu lub odzyskujesz nad nim kontrolę, jeśli wcześniej się spod niej wymknął."
+                },
+                "Title": "Przejęcie Kontroli"
+            },
+            "TakeCover": {
+                "Description": "<p><strong>Wymagania</strong> Korzystasz z osłony, znajdujesz się w pobliżu czegoś, co może posłużyć za osłonę, lub jesteś @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>\n<hr />\n<p>Przyciskasz się do ściany lub kucasz za przeszkodą, by lepiej wykorzystać osłonę. Jeśli normalnie przysługiwałaby ci standardowa osłona, zamiast niej zyskujesz większą osłonę. Zapewnia ona premię okolicznościową +4 do KP, do rzutów obronnych na Refleks przeciwko efektom obszarowym oraz do testów Ukrycia przy @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrywaniu}, @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradaniu się} i innych próbach uniknięcia wykrycia. W pozostałych przypadkach zyskujesz korzyści ze standardowej osłony (premię okolicznościową +2). Efekt trwa, dopóki nie opuścisz zajmowanego pola, nie użyjesz akcji ataku, nie staniesz się @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} lub nie zakończysz efektu w ramach darmowej akcji.</p>",
+                "TowerShield": {
+                    "Description": "{actor} kryje się za tarczą ({shield})."
+                },
+                "ShortTitle": "Znalezienie Osłony",
+                "Title": "Znalezienie Osłony"
+            },
+            "Tamper": {
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Majstrowanie przynosi fatalny skutek. Twoje narzędzia lub sprzęt wywołują niewielką eksplozję. Otrzymujesz [[/r (@actor.level)[fire] #Tamper Backfire]]{obrażenia od ognia równe twojemu poziomowi}.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Majstrowanie okazuje się wyjątkowo skuteczne. Jeśli celem była broń, wróg otrzymuje karę okolicznościową -2 do rzutów na atak i rzutów na obrażenia tą bronią. Jeśli celem był pancerz, krępuje on ruchy wroga. Wróg staje się Odsłonięty i otrzymuje karę -10 stóp do wszystkich swoich Szybkości. W obu przypadkach efekt trwa, dopóki wróg nie usunie go za pomocą Interakcji. @UUID[Compendium.pf2e.feat-effects.Item.rzcpTJU9MvW1x1gz]{Efekt: Manipulacja w Pancerzu (Krytyczny Sukces)} @UUID[Compendium.pf2e.feat-effects.Item.o7qm13OmaYOMwgib]{Efekt: Manipulacja w Broni (Krytyczny Sukces)}",
+                    "success": "<strong>Sukces</strong> Majstrowanie działa tylko przez chwilę. Efekt jest taki jak przy krytycznym sukcesie, lecz kończy się na początku twojej następnej tury, nawet jeśli wróg nie użyje Interakcji, by go usunąć. @UUID[Compendium.pf2e.feat-effects.Item.IfRkgjyh0JzGalIy]{Efekt: Manipulacja w Pancerzu (Sukces)} @UUID[Compendium.pf2e.feat-effects.Item.4QWayYR3JSL9bk2T]{Efekt: Manipulacja w Broni (Sukces)}"
+                },
+                "Title": "Majstrowanie"
+            },
+            "Track": {
+                "Description": "<p>Podążasz tropem, poruszając się najwyżej z połową szybkości podróży zgodnie z zasadami @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.DUOb8QrlC5t0adkL]{Szybkości podróży}. Po udanym teście Tropienia możesz przez maksymalnie 1 godzinę podążać śladami z połową swojej Szybkości bez wykonywania dodatkowych testów.</p>\n<p>Niekiedy możesz Tropić podczas starcia. Wówczas Tropienie jest pojedynczą akcją i traci cechę eksploracja. W napiętej sytuacji mogą być jednak potrzebne częstsze testy. MG ustala, jak często musisz je wykonywać.</p>\n<p>Wykonaj test [[/act track]]{Przetrwania} na początku Tropienia, następnie co godzinę i za każdym razem, gdy trop istotnie się zmieni. MG ustala ST tych testów w zależności od świeżości śladów, pogody i rodzaju podłoża.</p><hr /><p><strong>Sukces</strong> Odnajdujesz trop lub nadal podążasz dotychczasowym tropem.</p>\n<p><strong>Porażka</strong> Gubisz trop, ale po 1 godzinie możesz ponowić próbę.</p>\n<p><strong>Krytyczna Porażka</strong> Gubisz trop i przez 24 godziny nie możesz ponowić próby.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Gubisz trop i przez 24 godziny nie możesz ponowić próby.",
+                    "failure": "<strong>Porażka</strong> Gubisz trop, ale po 1 godzinie możesz ponowić próbę.",
+                    "success": "<strong>Sukces</strong> Odnajdujesz trop lub nadal podążasz dotychczasowym tropem."
+                },
+                "SampleTasks": {
+                    "Untrained": "ślady przemarszu dużej armii wzdłuż drogi",
+                    "Trained": "stosunkowo świeże ślady niedźwiedzia szalejącego po równinach",
+                    "Expert": "trop zwinnej pantery w dżungli, ślady zatarte przez deszcz",
+                    "Master": "ślady przysypane śniegiem, trop myszy lub mniejszej istoty, ślady na podłożu, na którym nie zostają odciski, na przykład na nagiej skale",
+                    "Legendary": "stare ślady na smaganych wiatrem piaskach pustyni, ślady zatarte przez silną zamieć lub huragan"
+                },
+                "Title": "Tropienie"
+            },
+            "TreatDisease": {
+                "Description": "<p><strong>Wymagania</strong> Masz na sobie lub trzymasz w dłoni @UUID[Compendium.pf2e.equipment-srd.Item.s1vB3HdXjMigYAnY]{Torbę Uzdrowiciela}.</p><hr /><p>Przez co najmniej 8 godzin opiekujesz się chorą istotą. Wykonaj test [[/act treat-disease]]{Medycyny} przeciwko ST choroby. Możesz ponowić próbę leczenia dopiero po następnym rzucie obronnym tej istoty przeciwko chorobie.</p><hr /><p><strong>Krytyczny Sukces</strong> Istota otrzymuje premię okolicznościową +4 do następnego rzutu obronnego przeciwko chorobie.</p>\n<p><strong>Sukces</strong> Istota otrzymuje premię okolicznościową +2 do następnego rzutu obronnego przeciwko chorobie.</p>\n<p><strong>Krytyczna Porażka</strong> Wskutek twoich działań istota otrzymuje karę okolicznościową -2 do następnego rzutu obronnego przeciwko chorobie.</p>\n<p>@UUID[Compendium.pf2e.other-effects.Item.TGGdM7XnjQkkijK7]{Efekt: Leczenie Choroby}</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Wskutek twoich działań istota otrzymuje karę okolicznościową -2 do następnego rzutu obronnego przeciwko chorobie.<br/>@UUID[Compendium.pf2e.other-effects.Item.TGGdM7XnjQkkijK7]{Efekt: Leczenie Choroby}",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Istota otrzymuje premię okolicznościową +4 do następnego rzutu obronnego przeciwko chorobie.<br/>@UUID[Compendium.pf2e.other-effects.Item.TGGdM7XnjQkkijK7]{Efekt: Leczenie Choroby}",
+                    "success": "<strong>Sukces</strong> Istota otrzymuje premię okolicznościową +2 do następnego rzutu obronnego przeciwko chorobie.<br/>@UUID[Compendium.pf2e.other-effects.Item.TGGdM7XnjQkkijK7]{Efekt: Leczenie Choroby}"
+                },
+                "Title": "Leczenie choroby"
+            },
+            "TreatPoison": {
+                "Description": "<p><strong>Wymagania</strong> Masz na sobie lub trzymasz w dłoni @UUID[Compendium.pf2e.equipment-srd.Item.s1vB3HdXjMigYAnY]{Torbę Uzdrowiciela}.</p><hr /><p>Próbujesz powstrzymać rozprzestrzenianie się trucizny w organizmie pacjenta. Wykonaj test [[/act treat-poison]]{Medycyny} przeciwko ST trucizny. Możesz ponowić próbę leczenia tej istoty dopiero po jej następnym rzucie obronnym przeciwko tej truciźnie.</p><hr /><p><strong>Krytyczny Sukces</strong> Istota otrzymuje premię okolicznościową +4 do następnego rzutu obronnego przeciwko truciźnie.</p>\n<p><strong>Sukces</strong> Istota otrzymuje premię okolicznościową +2 do następnego rzutu obronnego przeciwko truciźnie.</p>\n<p><strong>Krytyczna Porażka</strong> Wskutek twoich działań istota otrzymuje karę okolicznościową -2 do następnego rzutu obronnego przeciwko truciźnie.</p>\n<p>@UUID[Compendium.pf2e.other-effects.Item.1FrAlPeNseApVrX3]{Efekt: Leczenie Trucizny}</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Wskutek twoich działań istota otrzymuje karę okolicznościową -2 do następnego rzutu obronnego przeciwko truciźnie.<br/>@UUID[Compendium.pf2e.other-effects.Item.1FrAlPeNseApVrX3]{Efekt: Leczenie Trucizny}",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Istota otrzymuje premię okolicznościową +4 do następnego rzutu obronnego przeciwko truciźnie.<br/>@UUID[Compendium.pf2e.other-effects.Item.1FrAlPeNseApVrX3]{Efekt: Leczenie Trucizny}",
+                    "success": "<strong>Sukces</strong> Istota otrzymuje premię okolicznościową +2 do następnego rzutu obronnego przeciwko truciźnie.<br/>@UUID[Compendium.pf2e.other-effects.Item.1FrAlPeNseApVrX3]{Efekt: Leczenie Trucizny}"
+                },
+                "Title": "Leczenie trucizny"
+            },
+            "TreatWounds": {
+                "Content": "Wybierz ST testu. Jeśli wybierzesz wartość wyższą, niż dopuszcza twoja ranga biegłości, ST i liczba odzyskiwanych Punktów Wytrzymałości zostaną obniżone do najwyższych dostępnych ci wartości.",
+                "DC": {
+                    "Expert": "Ekspert – ST 20, +10 PW",
+                    "Legendary": "Legenda – ST 40, +50 PW",
+                    "Master": "Mistrz – ST 30, +30 PW",
+                    "Mod": "Modyfikator ST",
+                    "Trained": "Trening – ST 15"
+                },
+                "Description": "<p><strong>Wymagania</strong> Masz na sobie lub trzymasz w dłoni @UUID[Compendium.pf2e.equipment-srd.Item.s1vB3HdXjMigYAnY]{Torbę Uzdrowiciela}.</p>\n<hr />\n<p>Przez 10 minut opatrujesz jedną ranną, żywą istotę. Możesz opatrzyć siebie. Cel zyskuje na 1 godzinę tymczasową @UUID[Compendium.pf2e.feat-effects.Item.Lb4q2bBAgxamtix5]{niewrażliwość} na akcję Leczenie Ran. Czas opatrywania wlicza się do tej godziny, więc tego samego pacjenta można opatrywać co godzinę, a nie co 70 minut.</p>\n<p>Zwykle ST testu Medycyny wynosi 15, ale MG może zmienić tę wartość zależnie od okoliczności, na przykład gdy opatrujesz pacjenta pod gołym niebem podczas burzy lub leczysz magicznie przeklęte rany. Jako ekspert w Medycynie możesz wybrać ST 20, aby zwiększyć liczbę odzyskanych PW o 10. Jako mistrz możesz wybrać ST 30, by zwiększyć ją o 30, a jako legenda – ST 40, by zwiększyć ją o 50. Obrażenia w przypadku krytycznej porażki pozostają takie same.</p>\n<p>Po udanym teście możesz kontynuować opatrywanie, aby zwiększyć skuteczność leczenia. Jeśli poświęcisz na to łącznie 1 godzinę, podwój liczbę PW odzyskanych dzięki Leczeniu Ran.</p>\n<p>Wynik testu Medycyny określa, ile PW odzyskuje cel.</p>",
+                "Error": "{name} nie ma treningu w umiejętności „{skill}”.",
+                "Feats": {
+                    "MortalHealing": "Medycyna Śmiertelników",
+                    "RiskySurgery": "Ryzykowny Zabieg"
+                },
+                "Label": "Leczenie Ran",
+                "Rolls": {
+                    "RiskySurgery": "Rzut na obrażenia – Ryzykowny Zabieg",
+                    "TreatWounds": "Rzut na leczenie – Leczenie Ran",
+                    "TreatWoundsCriticalFailure": "Rzut na obrażenia – Leczenie Ran"
+                },
+                "SkillSelect": "Umiejętność używana do Leczenia Ran"
+            },
+            "Trip": {
+                "Description": "<p><strong>Wymagania</strong> Masz co najmniej jedną wolną rękę. Cel może być od ciebie większy najwyżej o jedną kategorię rozmiaru.</p><hr /><p>Próbujesz powalić istotę na ziemię. Wykonaj test [[/act trip]]{Atletyki} przeciwko ST Refleksu celu.</p><hr /><p><strong>Krytyczny Sukces</strong> Cel upada, zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} i otrzymuje @Damage[1d6[bludgeoning]] obrażeń.</p>\n<p><strong>Sukces</strong> Cel upada i zyskuje stan Przewrócony.</p>\n<p><strong>Krytyczna Porażka</strong> Tracisz równowagę, upadasz i zyskujesz stan Przewrócony.</p>",
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Tracisz równowagę, upadasz i zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Cel upada, zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} i otrzymuje @Damage[1d6[bludgeoning]] obrażeń.",
+                    "success": "<strong>Sukces</strong> Cel upada i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}."
+                },
+                "Title": "Przewracanie"
+            },
+            "TumbleThrough": {
+                "Description": "<p>Wykonaj Bieg na odległość nie większą niż twoja Szybkość. Podczas tego ruchu możesz spróbować przejść przez przestrzeń zajmowaną przez jednego wroga. Gdy tylko spróbujesz w nią wejść, wykonaj test [[/act tumble-through]]{Akrobatyki} przeciwko ST Refleksu wroga. Jeśli warunki na to pozwalają, podczas Przedzierania się możesz zamiast Biegu użyć Wspinania, Latania, Pływania lub innej akcji.</p>\n<p><strong>Sukces</strong> Przemieszczasz się przez przestrzeń wroga, traktując zajmowane przez niego pola jako trudny teren (każde 5 stóp kosztuje 10 stóp ruchu). Jeśli twoja Szybkość nie wystarcza do pokonania całej tej przestrzeni, zastosuj efekt porażki.</p>\n<p><strong>Porażka</strong> Twój ruch się kończy. Wyzwalasz reakcje tak samo jak przy opuszczeniu pola, na którym rozpoczynasz ruch.</p>",
+                "Notes": {
+                    "failure": "<strong>Porażka</strong> Twój ruch się kończy. Wyzwalasz reakcje tak samo jak przy opuszczeniu pola, na którym rozpoczynasz ruch.",
+                    "success": "<strong>Sukces</strong> Przemieszczasz się przez przestrzeń wroga, traktując zajmowane przez niego pola jako trudny teren (każde 5 stóp kosztuje 10 stóp ruchu). Jeśli twoja Szybkość nie wystarcza do pokonania całej tej przestrzeni, zastosuj efekt porażki."
+                },
+                "Title": "Przedzieranie się"
+            },
+            "WhirlingThrow": {
+                "Notes": {
+                    "criticalFailure": "<strong>Krytyczna Porażka</strong> Nie udaje ci się rzucić istotą. Nie jest już przez ciebie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycona} ani @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniona}.",
+                    "criticalSuccess": "<strong>Krytyczny Sukces</strong> Rzucasz istotą na odległość do [[/r 10+(5*@actor.abilities.str.mod)]] stóp i zadajesz jej @Damage[((floor((10+(5*@actor.abilities.str.mod))/10))d6 + @actor.abilities.str.mod)[bludgeoning]] obrażeń. Po wylądowaniu istota zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.",
+                    "failure": "<strong>Porażka</strong> Nie udaje ci się rzucić istotą.",
+                    "success": "<strong>Sukces</strong> Rzucasz istotą na odległość do [[/r 10+(5*@actor.abilities.str.mod)]] stóp i zadajesz jej @Damage[((floor((10+(5*@actor.abilities.str.mod))/10))d6 + @actor.abilities.str.mod)[bludgeoning]] obrażeń."
+                },
+                "Title": "Wirujący Rzut"
+            }
+        },
+        "ActionsCheck": {
+            "acrobatics": "Test Akrobatyki",
+            "arcana": "Test Arkanów",
+            "athletics": "Test Atletyki",
+            "computers": "Test Komputerów",
+            "crafting": "Test Rzemiosła",
+            "deception": "Test Oszustwa",
+            "diplomacy": "Test Dyplomacji",
+            "fortitude": "Rzut obronny na Wytrwałość",
+            "intimidation": "Test Zastraszania",
+            "medicine": "Test Medycyny",
+            "nature": "Test Natury",
+            "occultism": "Test Okultyzmu",
+            "perception": "Test Percepcji",
+            "performance": "Test Występów",
+            "piloting": "Test Pilotażu",
+            "reflex": "Rzut obronny na Refleks",
+            "religion": "Test Religii",
+            "society": "Test Społeczeństwa",
+            "spell": "Atak zaklęciem ({type})",
+            "stealth": "Test Ukrycia",
+            "survival": "Test Przetrwania",
+            "thievery": "Test Złodziejstwa",
+            "unarmed": "Rzut na atak bez broni",
+            "will": "Rzut obronny na Wolę",
+            "x-attack-roll": "Rzut na atak ({type})",
+            "x": "Test – {type}"
+        },
+        "ActionsSampleTasks": {
+            "Title": "Przykładowe zadania – {action}"
+        },
+        "ActionsWarning": {
+            "NoActor": "Przed rzutem wybierz co najmniej jeden token lub przypisz sobie domyślną postać.",
+            "NoStatistic": "Aktor {name} ({id}) nie ma statystyki „{statistic}”.",
+            "Variants": {
+                "None": "Akcja „{action}” nie ma wariantów. Nie można użyć wariantu „{variant}”.",
+                "Multiple": "Akcja „{action}” ma kilka wariantów. Wybierz jeden z nich.",
+                "Nonexistent": "Wariant „{variant}” nie istnieje dla akcji „{action}”."
+            }
+        }
+    }
+}

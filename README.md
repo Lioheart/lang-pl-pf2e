@@ -4,10 +4,10 @@ Moduł `lang-pl-pf2e` do Foundry VTT 14.371. Źródłem obecnego wydania jest [P
 
 [Glosariusz](GLOSARIUSZ.md) · [Indeks EN → PL](glossary.json) · [Raport językowy](RAPORT.md) · [Zgodność dodatków](addons/README.md)
 
-## Instalacja z ZIP
+## Instalacja
 
 1. Zatrzymaj Foundry. Jeśli masz już katalog `Data/modules/lang-pl-pf2e`, przenieś go w całości do kopii zapasowej poza `Data/modules`. Starszy moduł ma ten sam identyfikator i może zawierać własne kompendia.
-2. Rozpakuj `dist/lang-pl-pf2e.zip` bezpośrednio w **Data/modules**. Po rozpakowaniu manifest ma być pod ścieżką `Data/modules/lang-pl-pf2e/module.json`.
+2. Umieść pliki modułu z wydania na GitHubie w katalogu `Data/modules/lang-pl-pf2e`. Manifest powinien znajdować się pod ścieżką `Data/modules/lang-pl-pf2e/module.json`.
 3. Uruchom Foundry z PF2e. Włącz libWrapper, Babele i polskie tłumaczenie. Ustaw język polski i przeładuj świat. Do tłumaczenia samego Foundry można dodatkowo użyć PolishCore.
 
 Paczka zawiera katalogi dla 23 zgodnych dodatków. Gdy w świecie działa osobny moduł `lang-pl-addons-pf2e`, to on dostarcza tłumaczenia dodatków. Aby użyć wersji z tej paczki, wyłącz osobny moduł. Nie musisz instalować wszystkich dodatków. Trzy dawne kompendia własne z makrami, efektami i pozycjami zostały pominięte.
@@ -27,7 +27,7 @@ Zadanie starego `module-translate.js` wykonują wpisy `languages` w [module.json
 
 Porównano [starsze tłumaczenie 0.8.2.0](https://gitlab.com/bartlomiejbielecki/pf2e-polskie-tlumaczenie/-/tree/39cced7b043d9b4b60325a381c421d794e826f0e), [projekt Transifex](https://app.transifex.com/foundry_pl/pf2e-pl/content/) oraz [stary moduł dodatków](https://github.com/Lioheart/lang-pl-addons-pf2e). Eksport Transifex obejmował 185 zasobów w dwóch językach. Przy pierwszym przeniesieniu sprawdzano najpierw parę EN/PL z Transifex, następnie GitLab. Zmienione teksty porównywano z nowym źródłem. Dalsze aktualizacje w pierwszej kolejności zachowują ręczne poprawki z tego repozytorium.
 
-Układ `lang/en/en.json`, `lang/pl/pl.json` oraz `lang/{en,pl}/compendium` odpowiada [projektowi lang-pl-dnd5](https://github.com/Lioheart/lang-pl-dnd5). Plik interfejsu łączy cztery angielskie słowniki systemowe w kolejności z manifestu. Katalogi źródłowe obejmują również mapę pól przedmiotu dla przycisku języka oraz nazwy folderów. `addons/{en,pl}/compendium` zawiera oddzielne kompendia dodatków.
+Źródła i przekłady znajdują się w `lang/en` i `lang/pl`, zgodnie z układem [projektu lang-pl-dnd5](https://github.com/Lioheart/lang-pl-dnd5). Tak jak w [starszym module z GitLaba](https://gitlab.com/bartlomiejbielecki/pf2e-polskie-tlumaczenie/-/blob/main/module.json) każdy z czterech słowników PF2e ma osobny wpis w [module.json](module.json). Kompendia systemu są w `lang/{en,pl}/compendium`, a kompendia dodatków w `addons/{en,pl}/compendium`.
 
 W wydaniu dla PF2e 8.7.2 uzupełniono 9544 główne opisy systemu i 524 opisy dodatków z kolejki wygenerowanej przez `tools/report.py`. Zakres obejmuje pole `entries → klucz dokumentu → description`. W innych polach, m.in. notatkach aktorów, stronach dzienników i opisach osadzonych przedmiotów, nadal mogą występować teksty angielskie. [Raport](RAPORT.md) podaje liczby dla poszczególnych kompendiów.
 
@@ -81,13 +81,38 @@ Migracja wymaga sparowanych katalogów `en` i `pl`. Najpierw porównuje klucz i 
 
 ## Kontrola i wydanie
 
+### Cztery pliki interfejsu
+
+Poprawki zapisuj w odpowiednim polskim pliku. Zachowuj układ kluczy z jego angielskiego odpowiednika, w tym dosłowny klucz `PF2E.Kingmaker`. Foundry ładuje wszystkie cztery słowniki w podanej kolejności, także bez dodatku przygody Kingmaker.
+
+| Zawartość | Źródło z PF2e | Tłumaczenie |
+|---|---|---|
+| Interfejs główny | [en.json](lang/en/en.json) | [pl.json](lang/pl/pl.json) |
+| Akcje | [action-en.json](lang/en/action-en.json) | [action-pl.json](lang/pl/action-pl.json) |
+| Elementy reguł | [re-en.json](lang/en/re-en.json) | [re-pl.json](lang/pl/re-pl.json) |
+| Kingmaker | [kingmaker-en.json](lang/en/kingmaker-en.json) | [kingmaker-pl.json](lang/pl/kingmaker-pl.json) |
+
+W pliku głównym `PF2E.Background` jest etykietą „Przeszłość”. W słowniku reguł pod tym samym kluczem znajdują się teksty zdolności. Obie definicje pozostają w swoich plikach. W trakcie ładowania Foundry używa późniejszej definicji, tak jak w oryginalnym systemie.
+
+```bash
+python3 tools/interface.py
+python3 tools/interface.py --release .cache/tlumaczenie/release/pf2e-8.7.2
+```
+
+Skrypt [interface.py](tools/interface.py) sprawdza pary EN/PL oraz kolejność plików w manifeście. Z opcją `--release` dodatkowo porównuje każdy plik EN bajt po bajcie z oryginałem. Wskaż katalog zawierający `system.json` i `json-assets.zip` z tego samego wydania.
+
+Kontrola obejmuje też liczby w tekście i podpisach łączy, oznaczenia kości, znaki modyfikatorów, glify akcji, kolejność poleceń Foundry i domknięcie znaczników HTML. Polskie zdania mogą zmieniać kolejność zmiennych takich jak `{actor}` i `{item}`. Podpis łącza musi pozostać przy właściwym poleceniu.
+
+W tłumaczeniu poprawiono m.in. uszkodzone znaczniki HTML w opisie Tropienia. Dla `Retrieve2H` użyto oznaczenia „2R” zgodnego z wariantem dwuręcznym. Angielska etykieta powtarza „1H” z wariantu jednoręcznego. Oryginały w `en/` zachowują pisownię z wydania.
+
+### Kontrola katalogów
+
 ```bash
 python3 -m unittest discover -s tests
 python3 tools/localize.py check --report /tmp/pf2e-przeglad.tsv
 python3 tools/localize.py check --source addons/en --target addons/pl
 python3 tools/report.py --queue
 python3 tools/report.py --check
-python3 tools/build.py
 ```
 
 Opcja `--queue` dopisuje w katalogu `dist` osobny wykaz `opisy-do-przegladu.tsv`. Zawiera po jednym wierszu na główny opis z niezmienioną prozą. Klucz Babele i nazwa kompendium pozwalają odszukać dokument w JSON.

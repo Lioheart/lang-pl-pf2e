@@ -2,7 +2,14 @@
 
 Foundry 14.371 · PF2e 8.7.2 · liczba dodatków 23
 
-Interfejs systemu zawiera **12407** pól tekstowych. W **11821** polska wartość różni się od angielskiej. W **586** jest identyczna.
+Interfejs systemu zawiera **12406** pól tekstowych. W **11807** polska wartość różni się od angielskiej. W **599** jest identyczna.
+
+| Źródło | Tłumaczenie | Wpisy | EN = PL |
+|---|---|---:|---:|
+| [`en.json`](lang/en/en.json) | [`pl.json`](lang/pl/pl.json) | 5908 | 372 |
+| [`action-en.json`](lang/en/action-en.json) | [`action-pl.json`](lang/pl/action-pl.json) | 685 | 0 |
+| [`re-en.json`](lang/en/re-en.json) | [`re-pl.json`](lang/pl/re-pl.json) | 5526 | 223 |
+| [`kingmaker-en.json`](lang/en/kingmaker-en.json) | [`kingmaker-pl.json`](lang/pl/kingmaker-pl.json) | 287 | 4 |
 
 Licznik przed ukośnikiem oznacza teksty identyczne z EN. Mianownik obejmuje wszystkie niepuste teksty danego typu. Równość może oznaczać brak przekładu, nazwę własną, wspólny termin, liczbę lub kod. Różnica nie przesądza o jakości ani kompletności przekładu.
 
@@ -18,7 +25,7 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 
 | Plik | Dokumenty | Nazwy EN = PL | Opisy EN = PL | Opisy do przeglądu | Wszystkie pola EN = PL |
 |---|---:|---:|---:|---:|---:|
-| **Razem** | 30413 | 6771 / 30413 | 19 / 21926 | 0 | 58611 / 199230 |
+| **Razem** | 30413 | 6771 / 30413 | 19 / 21926 | 0 | 58605 / 199230 |
 | [`pf2e.abomination-vaults-bestiary`](lang/pl/compendium/pf2e.abomination-vaults-bestiary.json) | 112 | 41 / 112 | 0 / 0 | 0 | 387 / 2576 |
 | [`pf2e.action-macros`](lang/pl/compendium/pf2e.action-macros.json) | 71 | 0 / 71 | 0 / 0 | 0 | 0 / 72 |
 | [`pf2e.actionspf2e`](lang/pl/compendium/pf2e.actionspf2e.json) | 592 | 0 / 592 | 0 / 592 | 0 | 35 / 1416 |
@@ -48,11 +55,11 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 | [`pf2e.dawn-of-the-frogs`](lang/pl/compendium/pf2e.dawn-of-the-frogs.json) | 18 | 17 / 18 | 0 / 0 | 0 | 74 / 187 |
 | [`pf2e.deities`](lang/pl/compendium/pf2e.deities.json) | 483 | 387 / 483 | 0 / 483 | 0 | 387 / 1002 |
 | [`pf2e.equipment-effects`](lang/pl/compendium/pf2e.equipment-effects.json) | 773 | 0 / 773 | 0 / 773 | 0 | 14 / 1590 |
-| [`pf2e.equipment-srd`](lang/pl/compendium/pf2e.equipment-srd.json) | 6005 | 68 / 6005 | 15 / 5806 | 0 | 188 / 12061 |
+| [`pf2e.equipment-srd`](lang/pl/compendium/pf2e.equipment-srd.json) | 6005 | 68 / 6005 | 15 / 5806 | 0 | 187 / 12061 |
 | [`pf2e.extinction-curse-bestiary`](lang/pl/compendium/pf2e.extinction-curse-bestiary.json) | 162 | 160 / 162 | 0 / 0 | 0 | 1600 / 3433 |
 | [`pf2e.fall-of-plaguestone-bestiary`](lang/pl/compendium/pf2e.fall-of-plaguestone-bestiary.json) | 24 | 21 / 24 | 0 / 0 | 0 | 116 / 240 |
 | [`pf2e.familiar-abilities`](lang/pl/compendium/pf2e.familiar-abilities.json) | 117 | 0 / 117 | 0 / 117 | 0 | 0 / 238 |
-| [`pf2e.feat-effects`](lang/pl/compendium/pf2e.feat-effects.json) | 878 | 0 / 878 | 0 / 876 | 0 | 29 / 1878 |
+| [`pf2e.feat-effects`](lang/pl/compendium/pf2e.feat-effects.json) | 878 | 0 / 878 | 0 / 876 | 0 | 28 / 1878 |
 | [`pf2e.feats-srd`](lang/pl/compendium/pf2e.feats-srd.json) | 6486 | 10 / 6486 | 0 / 6486 | 0 | 200 / 18494 |
 | [`pf2e.feybound-bestiary`](lang/pl/compendium/pf2e.feybound-bestiary.json) | 87 | 74 / 87 | 0 / 0 | 0 | 769 / 1538 |
 | [`pf2e.fists-of-the-ruby-phoenix-bestiary`](lang/pl/compendium/pf2e.fists-of-the-ruby-phoenix-bestiary.json) | 138 | 135 / 138 | 0 / 0 | 0 | 1700 / 3378 |
@@ -83,7 +90,7 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 | [`pf2e.pathfinder-monster-core-2`](lang/pl/compendium/pf2e.pathfinder-monster-core-2.json) | 446 | 340 / 446 | 0 / 0 | 0 | 3476 / 7392 |
 | [`pf2e.pathfinder-monster-core`](lang/pl/compendium/pf2e.pathfinder-monster-core.json) | 492 | 103 / 492 | 0 / 0 | 0 | 369 / 7755 |
 | [`pf2e.pathfinder-npc-core`](lang/pl/compendium/pf2e.pathfinder-npc-core.json) | 271 | 36 / 271 | 0 / 0 | 0 | 444 / 4236 |
-| [`pf2e.pathfinder-society-boons`](lang/pl/compendium/pf2e.pathfinder-society-boons.json) | 157 | 0 / 157 | 0 / 157 | 0 | 47 / 364 |
+| [`pf2e.pathfinder-society-boons`](lang/pl/compendium/pf2e.pathfinder-society-boons.json) | 157 | 0 / 157 | 0 / 157 | 0 | 43 / 364 |
 | [`pf2e.pf2e-macros`](lang/pl/compendium/pf2e.pf2e-macros.json) | 10 | 0 / 10 | 0 / 0 | 0 | 0 / 11 |
 | [`pf2e.pfs-introductions-bestiary`](lang/pl/compendium/pf2e.pfs-introductions-bestiary.json) | 13 | 12 / 13 | 0 / 0 | 0 | 65 / 128 |
 | [`pf2e.pfs-season-1-bestiary`](lang/pl/compendium/pf2e.pfs-season-1-bestiary.json) | 331 | 314 / 331 | 0 / 0 | 0 | 1985 / 4349 |

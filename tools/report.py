@@ -6,9 +6,9 @@ import json
 from collections import Counter
 
 if __package__:
-    from .localize import ROOT, leaves, read, unchanged_prose
+    from .localize import ROOT, UI_FILES, leaves, read, unchanged_prose
 else:
-    from localize import ROOT, leaves, read, unchanged_prose
+    from localize import ROOT, UI_FILES, leaves, read, unchanged_prose
 
 # Osobne działy zachowują różne znaczenia tego samego angielskiego hasła.
 GLOSSARY_PACKS = (
@@ -74,19 +74,27 @@ def summary(c):
 
 
 def render(review=None):
-    en, pl = [read(ROOT / "lang" / code / f"{code}.json") for code in ("en", "pl")]
     versions = read(ROOT / "addons/sources.json")
-    ui = stats(en, pl)
     groups = {}
     glossary = {}
-    for key, title in [("Skill", "Umiejętności"), ("SpecificLore", "Dziedziny wiedzy")]:
-        glossary[title] = {value: pl["PF2E"][key][k] for k, value in en["PF2E"][key].items()}
+    interface = {}
+    for source, target in UI_FILES.items():
+        en, pl = read(ROOT / "lang/en" / source), read(ROOT / "lang/pl" / target)
+        interface[source] = stats(en, pl)
+        for key, title in [("Skill", "Umiejętności"), ("SpecificLore", "Dziedziny wiedzy")]:
+            if key in en.get("PF2E", {}):
+                glossary[title] = {value: pl["PF2E"][key][k] for k, value in en["PF2E"][key].items()}
+    ui = sum(interface.values(), Counter())
     report = [
         "# Stan polskiego tłumaczenia", "",
         f'Foundry {versions["foundry"]} · PF2e {versions["pf2e"]} · liczba dodatków {len(versions["modules"])}', "",
         f'Interfejs systemu zawiera **{ui["all"]}** pól tekstowych. '
         f'W **{ui["all"] - ui["same"]}** polska wartość różni się od angielskiej. '
         f'W **{ui["same"]}** jest identyczna.', "",
+        "| Źródło | Tłumaczenie | Wpisy | EN = PL |",
+        "|---|---|---:|---:|",
+        *(f"| [`{name}`](lang/en/{name}) | [`{UI_FILES[name]}`](lang/pl/{UI_FILES[name]}) "
+          f"| {counts['all']} | {counts['same']} |" for name, counts in interface.items()), "",
         "Licznik przed ukośnikiem oznacza teksty identyczne z EN. Mianownik obejmuje wszystkie niepuste teksty danego typu. "
         "Równość może oznaczać brak przekładu, nazwę własną, wspólny termin, liczbę lub kod. "
         "Różnica nie przesądza o jakości ani kompletności przekładu.", "",

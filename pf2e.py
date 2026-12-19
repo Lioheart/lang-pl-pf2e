@@ -23,6 +23,13 @@ from urllib.request import Request, urlopen
 RELEASES = "https://api.github.com/repos/foundryvtt/pf2e/releases"
 STABLE_TAG = re.compile(r"pf2e-\d+\.\d+\.\d+")
 DEFAULT_OUTPUT = Path(__file__).resolve().parent / "lang" / "en"
+# Kolejność jak w system.json. Nazwy plików są też używane przy migracji i kontroli.
+UI_FILES = {
+    "en.json": "pl.json",
+    "action-en.json": "action-pl.json",
+    "re-en.json": "re-pl.json",
+    "kingmaker-en.json": "kingmaker-pl.json",
+}
 
 
 def _request(url: str):
@@ -80,43 +87,18 @@ def get_manifest(release: dict, save_to: Path | None = None) -> dict:
     return manifest
 
 
-def _merge_language(target: dict, source: dict) -> None:
-    # Foundry rozwija klucze z kropką, m.in. PF2E.Kingmaker.
-    for key, value in source.items():
-        dest = target
-        *parents, field = key.split(".")
-        for parent in parents:
-            if not isinstance(dest.get(parent), dict):
-                dest[parent] = {}
-            dest = dest[parent]
-        if isinstance(value, dict):
-            # re-en.json zastępuje napis PF2E.Background z en.json słownikiem.
-            if not isinstance(dest.get(field), dict):
-                dest[field] = {}
-            _merge_language(dest[field], value)
-        else:
-            dest[field] = value
-
-
-def _add_plural_forms(data: dict) -> None:
-    if "one" in data and "other" in data:
-        for form in ("few", "many"):
-            data.setdefault(form, data["other"])
-    for value in data.values():
-        if isinstance(value, dict):
-            _add_plural_forms(value)
-
-
-def build_language(archive: zipfile.ZipFile, manifest: dict) -> dict:
-    """Scal języki w kolejności z manifestu. Archiwum zawiera też pliki SF2e."""
-    language = {}
-    for entry in manifest["languages"]:
-        if entry["lang"] == "en":
-            _merge_language(language, json.loads(archive.read(entry["path"])))
-    if not language:
-        raise ValueError("Manifest nie zawiera angielskiego interfejsu PF2e")
-    _add_plural_forms(language)
-    return language
+def language_sources(archive: zipfile.ZipFile, manifest: dict) -> dict[str, bytes]:
+    """Zachowaj każdy oryginał z wydania, łącznie z kluczami zawierającymi kropki."""
+    paths = [entry["path"] for entry in manifest["languages"] if entry["lang"] == "en"]
+    if manifest["id"] != "pf2e" or paths != [f"lang/{name}" for name in UI_FILES]:
+        raise ValueError(f"Nieoczekiwany zestaw lub kolejność słowników PF2e: {paths}")
+    result = {}
+    for name, path in zip(UI_FILES, paths):
+        raw = archive.read(path)
+        if not isinstance(json.loads(raw), dict):
+            raise ValueError(f"{path}: oczekiwano słownika")
+        result[name] = raw
+    return result
 
 
 # PF2e 8.7.2 używa tych wartości w getActionGlyph, SpellPF2e.isMelee i .range.
@@ -485,7 +467,8 @@ def export(archive_path: Path, manifest: dict, output: Path) -> int:
         compendium = staging / "compendium"
         compendium.mkdir()
         with zipfile.ZipFile(archive_path) as archive:
-            _write(staging / "en.json", build_language(archive, manifest), indent=2)
+            for name, raw in language_sources(archive, manifest).items():
+                (staging / name).write_bytes(raw)
             # Przełącznik języka potrzebuje pełnej mapy także dla przedmiotów
             # bez UUID, których nie da się powiązać z jednym kompendium.
             _write(staging / "item-mapping.json", ITEM_MAPPING, indent=2)

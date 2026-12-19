@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 if __package__ in (None, ""):
     sys.path.insert(0, str(ROOT))
-from pf2e import _merge_language
+from pf2e import UI_FILES
 
 # Argumenty wzbogaconego tekstu zawierają zagnieżdżone nawiasy (np. @Damage).
 # Etykieta po zamknięciu nawiasu jest tłumaczalna, parametr {name} nie jest.
@@ -25,7 +25,6 @@ TOKEN = re.compile(
 TAG = re.compile(r"</?([A-Za-z][\w-]*)\b[^>]*>")
 LINK_LABEL = re.compile(r"(?<=\])\{[^{}\n]+\}")
 ACTIVE = re.compile(r"<(?:script|iframe|object|embed)\b|\bon\w+\s*=|javascript\s*:", re.I)
-UI_PREFIXES = ("", "action-", "re-", "kingmaker-")
 
 
 def unique_pairs(items):
@@ -69,15 +68,11 @@ def transform(obj, translate, path=()):
 
 
 def load_old(root, lang, rel):
-    if rel.name != "en.json" or rel.parent != Path("."):
-        path = root / lang / rel
-        return read(path, strict=False) if path.is_file() else {}
-    result = {}
-    for prefix in UI_PREFIXES:
-        path = root / lang / f"{prefix}{lang}.json"
-        if path.is_file():
-            _merge_language(result, read(path, strict=False))
-    return result
+    path = root / lang / (target_name(rel) if lang == "pl" else rel)
+    if str(rel) in UI_FILES and not (root / "en" / rel).is_file():
+        # Zgodność z wydaniem, które trzymało wszystkie napisy razem.
+        path = root / lang / f"{lang}.json"
+    return read(path, strict=False) if path.is_file() else {}
 
 
 def tokens(value):
@@ -175,6 +170,9 @@ def restore(en, pl):
 
 
 def canonical(path):
+    # Tylko przy wyszukiwaniu starych tłumaczeń. W pliku zachowujemy PF2E.Kingmaker.
+    if path[0].startswith(("PF2E.", "SF2E.")):
+        return (*path[0].split("."), *path[1:])
     # Dawny ekstraktor nazywał elementy aktora np. „strike-melee->Jaws”.
     if len(path) >= 4 and path[0] == "entries":
         if path[2] == "items":
@@ -184,7 +182,7 @@ def canonical(path):
     return path
 
 
-def legacy_index(source, target):
+def legacy_index(source, target, *, keep_identical=False):
     """Każdy przekład musi być sparowany z ówczesnym angielskim źródłem."""
     targets = dict(leaves(target))
     pairs = defaultdict(list)
@@ -194,7 +192,7 @@ def legacy_index(source, target):
             continue
         # Nazwa folderu może celowo brzmieć identycznie w obydwu językach.
         # Wtedy kolejne źródło nie może zastąpić wersji z pierwszego katalogu.
-        if pl.strip() and (pl != en or path[0] == "folders"):
+        if pl.strip() and (keep_identical or pl != en or path[0] == "folders"):
             pairs[canonical(path)].append((en, pl))
     return pairs
 
@@ -210,15 +208,16 @@ def field_group(path):
 
 
 def sources(source):
-    if (source / "en.json").is_file():
-        yield Path("en.json")
+    for name in UI_FILES:
+        if (source / name).is_file():
+            yield Path(name)
     for folder in ("compendium", "modules"):
         for path in sorted((source / folder).glob("*.json")):
             yield path.relative_to(source)
 
 
 def target_name(rel):
-    return Path("pl.json") if rel == Path("en.json") else rel
+    return Path(UI_FILES.get(str(rel), rel))
 
 
 def migrate(source, target, old, log=None):
@@ -242,7 +241,10 @@ def migrate(source, target, old, log=None):
                         memory[field_group(path), normalize(en)].add(pl)
     for rel in files:
         current = read(source / rel)
-        indices = [legacy_index(load_old(o, "en", rel), load_old(o, "pl", rel)) for o in old]
+        # Zachowaj sprawdzone nazwy własne i kody z bieżącego interfejsu,
+        # nawet jeżeli w innym kontekście istnieje polska wersja danego słowa.
+        indices = [legacy_index(load_old(o, "en", rel), load_old(o, "pl", rel),
+                                keep_identical=str(rel) in UI_FILES and o.resolve() == ROOT / "lang") for o in old]
 
         def translate(path, en):
             if path[0] == "mapping" or not en.strip():
@@ -302,6 +304,13 @@ def check(source, target, log=None):
     errors = 0
     if not files:
         raise ValueError("Brak plików do sprawdzenia")
+    if (source / "item-mapping.json").is_file() or source.resolve() == ROOT / "lang/en":
+        missing = [name for name in UI_FILES if Path(name) not in files]
+        if missing:
+            raise ValueError(f"Brak słowników EN: {missing}")
+    for en_name, pl_name in UI_FILES.items():
+        if (source / en_name).is_file() != (target / pl_name).is_file():
+            raise ValueError(f"Niekompletna para interfejsu: {en_name} i {pl_name}")
     extra = {p.relative_to(target) for p in (target / "compendium").glob("*.json")} - set(files)
     if extra:
         raise ValueError(f"Nieaktualne pliki PL: {sorted(map(str, extra))}")

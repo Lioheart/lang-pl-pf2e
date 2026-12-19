@@ -259,3 +259,40 @@ test("Konwerter Babele zachowuje mechanikę, indeksy reguł i oryginalny dokumen
     assert.equal(convert("system.attributes", translation), undefined);
     assert.equal(convert("system.rules", JSON.parse('{"__proto__":{"label":"A"}}')), undefined);
 });
+
+test("Foundry ładuje cztery polskie słowniki bez włączonych dodatków", {
+    skip: !process.env.FOUNDRY_APP
+}, async () => {
+    const app = path => pathToFileURL(resolve(process.env.FOUNDRY_APP, path)).href;
+    const { default: Localization } = await import(app("client/helpers/localization.mjs"));
+    foundry.utils = await import(app("common/utils/helpers.mjs"));
+    globalThis.CONFIG = { supportedLanguages: { pl: "Polski", en: "English" }, debug: {} };
+    globalThis.CONST = { CORE_SUPPORTED_LANGUAGES: [], vtt: "Foundry" };
+    document.documentElement.setAttribute = () => {};
+    const manifest = JSON.parse(await readFile(new URL("../module.json", import.meta.url), "utf8"));
+    game.modules.set(MODULE_ID, { ...manifest, active: true });
+    game.system.languages = [];
+    game.i18n = new Localization("pl");
+    const fetched = [];
+    globalThis.fetch = async path => {
+        fetched.push(path);
+        return new Response(await readFile(new URL("../" + path, import.meta.url)));
+    };
+    await game.i18n.setLanguage("pl");
+    assert.deepEqual(fetched, [
+        "lang/pl/pl.json", "lang/pl/action-pl.json", "lang/pl/re-pl.json", "lang/pl/kingmaker-pl.json"
+    ]);
+    assert.equal(game.i18n.localize("COMBAT.Begin"), "Rozpocznij starcie");
+    assert.equal(game.i18n.localize("PF2E.Actions.AdministerFirstAid.Title"), "Pierwsza Pomoc");
+    assert.equal(game.i18n.localize("PF2E.AmmunitionNotes.AntlerArrow.Title"), "Strzała z Porożem");
+    assert.equal(game.i18n.localize("PF2E.Kingmaker.Abilities.culture"), "Kultura");
+    assert.ok(game.i18n.has("PF2E.Background.Favored", false));
+    for (const path of fetched) {
+        const source = JSON.parse(await readFile(new URL("../" + path, import.meta.url), "utf8"));
+        for (const [key, value] of Object.entries(foundry.utils.flattenObject(source))) {
+            // W tej samej kolejności co w systemie re-pl.json zastępuje napis obiektem.
+            if (path === "lang/pl/pl.json" && key === "PF2E.Background") continue;
+            assert.equal(game.i18n.localize(key), value, `${path} – ${key}`);
+        }
+    }
+});

@@ -50,13 +50,24 @@ class LocalizationTest(unittest.TestCase):
     def test_old_module_and_language_files(self):
         write(self.old / "en/action-en.json", {"PF2E.Actions": {"Jump": "Jump"}})
         write(self.old / "pl/action-pl.json", {"PF2E.Actions": {"Jump": "Skok"}})
-        write(self.en / "en.json", {"PF2E": {"Actions": {"Jump": "Jump"}}})
+        write(self.old / "en/en.json", {"PF2E": {"Background": "Background"}})
+        write(self.old / "pl/pl.json", {"PF2E": {"Background": "Przeszłość"}})
+        write(self.en / "en.json", {"PF2E": {"Background": "Background"}})
+        write(self.en / "action-en.json", {"PF2E": {"Actions": {"Jump": "Jump"}}})
+        for name, key in [("re", "PF2E"), ("kingmaker", "PF2E.Kingmaker")]:
+            content = {key: {"Background": {"Favored": "Favored"}}}
+            write(self.old / f"en/{name}-en.json", content)
+            write(self.en / f"{name}-en.json", content)
+            write(self.old / f"pl/{name}-pl.json", {key: {"Background": {"Favored": name}}})
         write(self.en / "item-mapping.json", {"name": "name"})
         write(self.old / "en/modules/demo.json", {"X": "Test"})
         write(self.old / "pl/modules/demo.json", {"X": "Próba"})
         write(self.en / "modules/demo.json", {"X": "Test"})
         self.migrate()
-        self.assertEqual(read(self.pl / "pl.json")["PF2E"]["Actions"]["Jump"], "Skok")
+        self.assertEqual(read(self.pl / "pl.json"), {"PF2E": {"Background": "Przeszłość"}})
+        self.assertEqual(read(self.pl / "action-pl.json")["PF2E"]["Actions"]["Jump"], "Skok")
+        self.assertEqual(read(self.pl / "re-pl.json")["PF2E"]["Background"]["Favored"], "re")
+        self.assertEqual(read(self.pl / "kingmaker-pl.json")["PF2E.Kingmaker"]["Background"]["Favored"], "kingmaker")
         self.assertEqual(read(self.pl / "modules/demo.json")["X"], "Próba")
         self.assertFalse((self.pl / "item-mapping.json").exists())
         with contextlib.redirect_stdout(io.StringIO()):
@@ -64,6 +75,16 @@ class LocalizationTest(unittest.TestCase):
         write(self.pl / self.pack, {})
         with self.assertRaises(ValueError):
             check(self.en, self.pl)
+
+    def test_from_combined_language_to_original_files(self):
+        write(self.old / "en/en.json", {"PF2E": {"Kingmaker": {"Army": "Army"}, "Actions": {"Jump": "Jump"}}})
+        write(self.old / "pl/pl.json", {"PF2E": {"Kingmaker": {"Army": "Armia"}, "Actions": {"Jump": "Skok"}}})
+        write(self.en / "kingmaker-en.json", {"PF2E.Kingmaker": {"Army": "Army"}})
+        write(self.en / "action-en.json", {"PF2E": {"Actions": {"Jump": "Jump"}}})
+        self.migrate()
+        self.assertEqual(read(self.pl / "kingmaker-pl.json"), {"PF2E.Kingmaker": {"Army": "Armia"}})
+        self.assertEqual(read(self.pl / "action-pl.json"), {"PF2E": {"Actions": {"Jump": "Skok"}}})
+        self.assertFalse((self.pl / "pl.json").exists())
 
     def test_newest_matching_translation_wins(self):
         second = self.root / "older"
