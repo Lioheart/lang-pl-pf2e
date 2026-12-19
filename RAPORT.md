@@ -25,7 +25,7 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 
 | Plik | Dokumenty | Nazwy EN = PL | Opisy EN = PL | Opisy do przeglądu | Wszystkie pola EN = PL |
 |---|---:|---:|---:|---:|---:|
-| **Razem** | 30413 | 6771 / 30413 | 19 / 21926 | 0 | 58568 / 199230 |
+| **Razem** | 30413 | 6771 / 30413 | 19 / 21926 | 0 | 58565 / 199230 |
 | [`pf2e.abomination-vaults-bestiary`](lang/pl/compendium/pf2e.abomination-vaults-bestiary.json) | 112 | 41 / 112 | 0 / 0 | 0 | 387 / 2576 |
 | [`pf2e.action-macros`](lang/pl/compendium/pf2e.action-macros.json) | 71 | 0 / 71 | 0 / 0 | 0 | 0 / 72 |
 | [`pf2e.actionspf2e`](lang/pl/compendium/pf2e.actionspf2e.json) | 592 | 0 / 592 | 0 / 592 | 0 | 35 / 1416 |
@@ -70,7 +70,7 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 | [`pf2e.heritages`](lang/pl/compendium/pf2e.heritages.json) | 357 | 17 / 357 | 0 / 357 | 0 | 244 / 1120 |
 | [`pf2e.howl-of-the-wild-bestiary`](lang/pl/compendium/pf2e.howl-of-the-wild-bestiary.json) | 76 | 15 / 76 | 0 / 0 | 0 | 636 / 1101 |
 | [`pf2e.iconics`](lang/pl/compendium/pf2e.iconics.json) | 90 | 6 / 90 | 0 / 0 | 0 | 285 / 2070 |
-| [`pf2e.journals`](lang/pl/compendium/pf2e.journals.json) | 7 | 0 / 7 | 0 / 0 | 0 | 100 / 1082 |
+| [`pf2e.journals`](lang/pl/compendium/pf2e.journals.json) | 7 | 0 / 7 | 0 / 0 | 0 | 97 / 1082 |
 | [`pf2e.kingmaker-bestiary`](lang/pl/compendium/pf2e.kingmaker-bestiary.json) | 254 | 73 / 254 | 0 / 22 | 0 | 1021 / 5815 |
 | [`pf2e.kingmaker-features`](lang/pl/compendium/pf2e.kingmaker-features.json) | 132 | 0 / 132 | 0 / 132 | 0 | 0 / 294 |
 | [`pf2e.lost-omens-bestiary`](lang/pl/compendium/pf2e.lost-omens-bestiary.json) | 410 | 380 / 410 | 0 / 0 | 0 | 5345 / 10327 |

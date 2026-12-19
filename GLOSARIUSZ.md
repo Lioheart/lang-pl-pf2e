@@ -30,6 +30,19 @@ W indeksie znajdziesz również nazwy efektów, bóstw, zdolności z bestiariusz
 | Minion | Sługus | Cecha m.in. chowańców i przywołanych stworzeń. |
 | Game Master / Non-Player Character | Mistrz Gry / Bohater Niezależny | Skróty MG i BN. |
 
+## Klasy postaci
+
+| EN | PL | Użycie |
+|---|---|---|
+| Sorcerer / Wizard / Witch | Czarownik / Czarodziej / Wiedźma | Czarownik dziedziczy magię, Czarodziej ją studiuje, a Wiedźma korzysta z mocy patrona. |
+| Apparition / Eidolon | Projekcja / Eidolon | Animista dostraja się do projekcji. Przywoływacz przywołuje eidolona. |
+| Divine Spark / Ikon | Boska Iskra / Ikona | U Herosa boska iskra może przechodzić z jednej ikony do drugiej. |
+| Mystery / Oracular Curse | Tajemnica / Klątwa Wyroczni | Wyrocznia czerpie moc z wybranej tajemnicy. |
+| Panache / Finisher | Polot / Cios Kończący | Terminy związane ze stylem walki Zawadiaki. |
+| Implement / Esoteric Lore | Utensylium / Wiedza Ezoteryczna | Pierwsze jest przedmiotem Taumaturga, drugie jego specjalizacją Wiedzy. |
+
+Wstęp opisu klasy występuje na karcie klasy oraz na powiązanej stronie dziennika „Klasy”. Przy korekcie sprawdź oba miejsca. Zachowaj identyfikator strony i formatowanie odsyłacza.
+
 ## Przeszłość postaci
 
 | EN | PL | Użycie |
