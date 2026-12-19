@@ -25,7 +25,7 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 
 | Plik | Dokumenty | Nazwy EN = PL | Opisy EN = PL | Opisy do przeglądu | Wszystkie pola EN = PL |
 |---|---:|---:|---:|---:|---:|
-| **Razem** | 30413 | 6771 / 30413 | 19 / 21926 | 0 | 58585 / 199230 |
+| **Razem** | 30413 | 6771 / 30413 | 19 / 21926 | 0 | 58570 / 199230 |
 | [`pf2e.abomination-vaults-bestiary`](lang/pl/compendium/pf2e.abomination-vaults-bestiary.json) | 112 | 41 / 112 | 0 / 0 | 0 | 387 / 2576 |
 | [`pf2e.action-macros`](lang/pl/compendium/pf2e.action-macros.json) | 71 | 0 / 71 | 0 / 0 | 0 | 0 / 72 |
 | [`pf2e.actionspf2e`](lang/pl/compendium/pf2e.actionspf2e.json) | 592 | 0 / 592 | 0 / 592 | 0 | 35 / 1416 |
@@ -34,7 +34,7 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 | [`pf2e.agents-of-edgewatch-bestiary`](lang/pl/compendium/pf2e.agents-of-edgewatch-bestiary.json) | 184 | 181 / 184 | 0 / 0 | 0 | 1863 / 3808 |
 | [`pf2e.ancestries`](lang/pl/compendium/pf2e.ancestries.json) | 54 | 33 / 54 | 0 / 54 | 0 | 33 / 109 |
 | [`pf2e.ancestryfeatures`](lang/pl/compendium/pf2e.ancestryfeatures.json) | 56 | 0 / 56 | 0 / 56 | 0 | 21 / 154 |
-| [`pf2e.backgrounds`](lang/pl/compendium/pf2e.backgrounds.json) | 547 | 2 / 547 | 0 / 547 | 0 | 19 / 1581 |
+| [`pf2e.backgrounds`](lang/pl/compendium/pf2e.backgrounds.json) | 547 | 2 / 547 | 0 / 547 | 0 | 4 / 1581 |
 | [`pf2e.bastion-of-blasphemies-bestiary`](lang/pl/compendium/pf2e.bastion-of-blasphemies-bestiary.json) | 90 | 90 / 90 | 0 / 0 | 0 | 691 / 1312 |
 | [`pf2e.battlecry-bestiary`](lang/pl/compendium/pf2e.battlecry-bestiary.json) | 55 | 0 / 55 | 0 / 0 | 0 | 37 / 909 |
 | [`pf2e.bestiary-ability-glossary-srd`](lang/pl/compendium/pf2e.bestiary-ability-glossary-srd.json) | 55 | 1 / 55 | 3 / 11 | 0 | 4 / 67 |

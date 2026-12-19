@@ -82,7 +82,7 @@ REVIEWED = {
     "pl.json", "action-pl.json", "kingmaker-pl.json", "re-pl.json",
     "pf2e._packs-folders.json", "pf2e.action-macros.json", "pf2e.actionspf2e.json",
     "pf2e.adventure-specific-actions.json", "pf2e.ancestries.json",
-    "pf2e.ancestryfeatures.json",
+    "pf2e.ancestryfeatures.json", "pf2e.backgrounds.json",
 }
 
 
@@ -126,6 +126,15 @@ def render(review=None):
         for key, title in [("Skill", "Umiejętności"), ("SpecificLore", "Dziedziny wiedzy")]:
             if key in en.get("PF2E", {}):
                 glossary[title] = {value: pl["PF2E"][key][k] for k, value in en["PF2E"][key].items()}
+    # Część dziedzin Wiedzy występuje tylko w przeszłościach postaci.
+    lore = glossary["Dziedziny wiedzy"]
+    backgrounds = "compendium/pf2e.backgrounds.json"
+    en = read(ROOT / "lang/en" / backgrounds)["entries"]
+    pl = read(ROOT / "lang/pl" / backgrounds)["entries"]
+    for key, entry in en.items():
+        for name, translated in zip(entry.get("trainedLore", []), pl[key].get("trainedLore", []), strict=True):
+            if lore.setdefault(name, translated) != translated:
+                raise ValueError(f"{backgrounds} – różne przekłady dziedziny Wiedzy {name!r} we wpisie {key!r}")
     ui = sum(interface.values(), Counter())
     report = [
         "# Stan polskiego tłumaczenia", "",

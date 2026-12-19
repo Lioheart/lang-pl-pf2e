@@ -30,6 +30,15 @@ W indeksie znajdziesz również nazwy efektów, bóstw, zdolności z bestiariusz
 | Minion | Sługus | Cecha m.in. chowańców i przywołanych stworzeń. |
 | Game Master / Non-Player Character | Mistrz Gry / Bohater Niezależny | Skróty MG i BN. |
 
+## Przeszłość postaci
+
+| EN | PL | Użycie |
+|---|---|---|
+| Free attribute boost | Dowolne zwiększenie atrybutu | Jeśli opis podaje, kto wybiera atrybut, zachowaj tę informację. Czasem wyboru dokonuje MG. |
+| Trained in Medicine and Herbology Lore | Trening w Medycynie i w Wiedzy o Zielarstwie | Na karcie postaci nazwa dziedziny występuje w mianowniku, np. „Wiedza o Zielarstwie”. |
+| Fleshwarp Lore / Fleshwarping Lore | Wiedza o Wypaczonych / Wiedza o Wypaczaniu Ciał | Pierwsza dziedzina dotyczy istot, druga procesu przemiany. |
+| Skill feat / General feat | Atut umiejętności / Atut ogólny | Nazwę przyznanego atutu sprawdź w dziale „Atuty”. |
+
 ## Zdolności pochodzenia
 
 | EN | PL | Użycie |
