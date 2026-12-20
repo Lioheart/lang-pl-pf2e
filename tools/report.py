@@ -17,7 +17,7 @@ GLOSSARY_PACKS = (
     "feats-srd", "spells-srd", "equipment-srd",
     "feat-effects", "spell-effects", "equipment-effects", "bestiary-effects", "deities", "boons-and-curses",
     "bestiary-family-ability-glossary", "adventure-specific-actions",
-    "pathfinder-society-boons", "campaign-effects", "vehicles",
+    "pathfinder-society-boons", "campaign-effects", "vehicles", "hazards",
 )
 
 
@@ -29,8 +29,8 @@ def stats(en, pl, queue=None):
             continue
         counts["all"] += 1
         counts["same"] += value == polish[key]
-        if len(key) == 3 and key[0] == "entries" and key[-1] in ("name", "description"):
-            field = key[-1]
+        if len(key) == 3 and key[0] == "entries" and key[-1] in ("name", "description", "descriptionHazard"):
+            field = "description" if key[-1] == "descriptionHazard" else key[-1]
             counts[field] += 1
             counts[field + "_same"] += value == polish[key]
             if field == "description" and unchanged_prose(value, polish[key]):
@@ -52,8 +52,9 @@ def documents(root, glossary, review):
             for key in pending:
                 entry = en["entries"][key]
                 localized = pl["entries"][key]
+                field = "descriptionHazard" if "descriptionHazard" in entry else "description"
                 review.append((root.name, path.stem, key, entry["name"], localized["name"],
-                               len(entry["description"]), "tak" if entry["description"] == localized["description"] else "nie"))
+                               len(entry[field]), "tak" if entry[field] == localized[field] else "nie"))
         count["docs"] = len(en["entries"])
         # W eksporcie PF2e publicNotes jest polem BN. Obejmuje także zbiory
         # takie jak Monster Core, które nie mają „bestiary” w nazwie.
@@ -87,6 +88,7 @@ REVIEWED = {
     "pf2e.conditionitems.json", "pf2e.criticaldeck.json", "pf2e.deities.json",
     "pf2e.equipment-effects.json", "pf2e.equipment-srd.json",
     "pf2e.familiar-abilities.json", "pf2e.feat-effects.json", "pf2e.feats-srd.json",
+    "pf2e.hazards.json",
 }
 
 # Porównano wszystkie pola z EN, ale korekta językowa objęła część opisów.
@@ -167,10 +169,11 @@ def render(review=None):
         "Pusta kolejka oznacza, że nie znaleziono opisów z niezmienioną prozą. "
         "Test nie wykrywa wszystkich pojedynczych zwrotów angielskich, błędów znaczeniowych ani usterek stylistycznych. "
         "Szczegóły metody przekładu i ograniczenia opisuje [README](README.md).", "",
-        "Nazwy i opisy obejmują tylko dokumenty główne. Ostatnia kolumna uwzględnia również elementy osadzone, "
+        "Nazwy i opisy obejmują tylko dokumenty główne. Raport zlicza opisy z pól `description` i `descriptionHazard`, "
+        "również dla zagrożeń w bestiariuszach. Ostatnia kolumna uwzględnia również elementy osadzone, "
         "notatki, reguły, strony dzienników, wyniki tabel i nazwy folderów. "
         "Pomija mapowania Babele oraz osobny plik folderów systemu. "
-        "Wiersz z 0 / 0 oznacza brak takiego pola, np. aktorzy mają notatki zamiast głównego opisu.", "",
+        "Wartość 0 / 0 oznacza brak takiego pola, np. bohaterowie niezależni mają notatki zamiast głównego opisu.", "",
         "W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. "
         "Tłumaczenia dodatków znajdują się w [osobnym repozytorium](https://github.com/Lioheart/lang-pl-addons-pf2e).", "",
     ]

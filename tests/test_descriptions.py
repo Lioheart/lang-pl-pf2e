@@ -3,10 +3,43 @@ import unittest
 from tools.check_descriptions import decode, issues, spreadsheet_cell
 from tools.interface import check_text
 from tools.localize import ROLL_LABEL, ROOT, TOKEN, UI_FILES, leaves, read, square_brackets
-from tools.report import REVIEWED
+from tools.report import REVIEWED, stats
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_hazards(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.hazards.json")
+            for locale in ("en", "pl")
+        ]
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        glossary = read(ROOT / "glossary.json")
+        names = glossary["Zagrożenia i pułapki"]
+        condition = re.compile(r"@UUID\[Compendium\.pf2e\.conditionitems\.Item\.\w+\]\{([^}]+)\}")
+        for key, entry in source["entries"].items():
+            localized = translated["entries"][key]
+            self.assertEqual(localized["name"], names[entry["name"]])
+            fields = dict(leaves(localized))
+            for path, text in leaves(entry):
+                with self.subTest(hazard=key, field=path):
+                    label = fields[path]
+                    check_text((key, *path), text, label)
+                    self.assertEqual(list(issues(text, label)), [])
+                    for en, pl in zip(condition.findall(text), condition.findall(label), strict=True):
+                        name = re.sub(r" \d+$", "", en)
+                        self.assertEqual(pl, glossary["Stany"][name] + en[len(name):])
+
+    def test_hazard_description_queue(self):
+        source = {"entries": {"Trap": {
+            "descriptionHazard": "<p>A trapdoor covers the pit.</p>",
+            "items": {"Blade": {"description": "<p>A blade falls.</p>"}},
+        }}}
+        pending = []
+        counts = stats(source, source, pending)
+        self.assertEqual(counts["description"], 1)
+        self.assertEqual(pending, ["Trap"])
+
     def test_feats(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.feats-srd.json")

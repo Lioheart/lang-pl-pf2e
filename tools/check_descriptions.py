@@ -91,8 +91,10 @@ def review(path, root=ROOT, comparison=None):
         en, pl = [read(base / code / "compendium" / f"{pack}.json")["entries"] for code in ("en", "pl")]
         for key, size in entries.items():
             counts[folder] += 1
-            original = en.get(key, {}).get("description")
-            localized = pl.get(key, {}).get("description")
+            entry = en.get(key, {})
+            field = "descriptionHazard" if "descriptionHazard" in entry else "description"
+            original = entry.get(field)
+            localized = pl.get(key, {}).get(field)
             if not isinstance(original, str) or not isinstance(localized, str):
                 errors.append((folder, pack, key, "brak opisu"))
                 continue

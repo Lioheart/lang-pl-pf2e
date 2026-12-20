@@ -295,6 +295,21 @@ W polu `prerequisites` zachowaj kolejność wymagań. W polu `selfEffect` użyj 
 | Spiritsense | Wyczuwanie duchów | Zmysł nieprecyzyjny uzyskiwany m.in. dzięki Wzrokowi Dusz. |
 | Counteract / Counteract Check | Przeciwdziałanie / Test przeciwdziałania | Tej samej terminologii używaj w podpisach rzutów po `#`. |
 
+## Zagrożenia i pułapki
+
+| EN | PL | Użycie |
+|---|---|---|
+| Hazard / Trap / Haunt | Zagrożenie / Pułapka / Nawiedzenie | „Zagrożenie” obejmuje też zjawiska środowiskowe, np. Ruchome Piaski. |
+| Simple / Complex Hazard | Zagrożenie proste / złożone | Przy zagrożeniu złożonym sprawdź liczbę akcji w rutynie i warunki rzutu na inicjatywę. |
+| Stealth / Disable | Ukrycie / Unieszkodliwienie | Stopień biegłości w nawiasie dotyczy wskazanego testu. Zachowaj osobne wymagania dla każdej metody. |
+| Trigger / Effect | Wyzwalacz / Efekt | Wyzwalacz określa, co uruchamia reakcję. Efekt opisuje jej przebieg. |
+| Routine / Reset | Rutyna / Przywrócenie | Rutyna określa działania w turze zagrożenia. Przywrócenie opisuje, kiedy i jak może się ono ponownie uaktywnić. |
+| Hardness / Hit Points / Broken Threshold | Twardość / Punkty Wytrzymałości (PW) / Próg Uszkodzenia (PU) | Jeśli element pułapki ma własne parametry, podaj, czego dotyczą, np. „Panel sterowania ma Twardość 5 i 20 PW (PU 10)”. |
+| Trapdoor / Trip wire / Control panel | Zapadnia / Linka wyzwalająca / Panel sterowania | Przy kilku elementach zaznacz, czy test unieszkodliwia całą pułapkę, czy jeden element. |
+| Grab an Edge / Escape / Force Open | Chwycenie Krawędzi / Uwolnienie / Siłowe Otwarcie | W opisach odmieniaj nazwy akcji, np. „może spróbować Chwycić Krawędź”. |
+
+Nazwy zagrożeń znajdziesz w dziale „Zagrożenia i pułapki” w [indeksie EN → PL](glossary.json). W polu `descriptionHazard` jest opis zagrożenia, a w `items` znajdują się m.in. ataki, reakcje i etapy działania trucizn.
+
 ## Zasady redakcyjne
 
 - W nazwie wpisu stosuj formę z indeksu. W zdaniu odmieniaj ją naturalnie, np. „próba Przywołania Wiedzy”. Przy zmianie nazwy sprawdź też podpisy łączy i pola efektów.

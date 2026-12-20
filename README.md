@@ -60,6 +60,12 @@ W wydaniu 8.7.2 kilka rozbieżności wymaga decyzji MG.
 
 W PF2e 8.7.2 [Chowaniec Nieustającej Niedoli](lang/pl/compendium/pf2e.familiar-abilities.json) przedłuża o 1 rundę jeden wybrany negatywny stan. Każde wystąpienie stanu można przedłużyć tylko raz. W [opisie patrona Niechęć](lang/pl/compendium/pf2e.classfeatures.json) efekt obejmuje wszystkie negatywne stany i nie podano ograniczenia liczby użyć. Zachowano obie wersje zgodnie z ich angielskimi źródłami.
 
+### Zagrożenia i pułapki
+
+W [kompendium zagrożeń](lang/pl/compendium/pf2e.hazards.json) sprawdzono 53 zagrożenia i 80 osadzonych wpisów. W **Wyrzutni Włóczni** akcja i atak mają tę samą nazwę, dlatego Babele rozróżnia je po identyfikatorach. W **Uścisku Potępionych** nawet przy krytycznym sukcesie stworzenie zyskuje stan Potępiony 1, zgodnie ze źródłem PF2e 8.7.2.
+
+[Raport](RAPORT.md) i kolejka `--queue` uwzględniają także opisy zagrożeń z pola `descriptionHazard` w bestiariuszach i zbiorach BN. Wcześniejsza kolejka 9544 opisów obejmowała wyłącznie pole `description`. [Glosariusz](GLOSARIUSZ.md#zagrożenia-i-pułapki) objaśnia nazwy pól i elementów pułapek.
+
 ### Atuty
 
 W [kompendium atutów](lang/pl/compendium/pf2e.feats-srd.json) porównano z angielskim źródłem 6486 wpisów i 372 foldery. Przegląd objął nazwy, opisy, wymagania, etykiety reguł i nazwy efektów nakładanych na postać. Wszystkie wpisy sprawdzono automatycznie. Ręczna redakcja objęła nazwy oraz wybrane opisy, w tym atuty archetypów, biegłości i czarowania. [Glosariusz](GLOSARIUSZ.md#atuty) zawiera zasady doboru terminów.
