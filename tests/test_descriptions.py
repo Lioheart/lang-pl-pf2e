@@ -7,6 +7,41 @@ from tools.report import REVIEWED, stats
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_iconics(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.iconics.json")
+            for locale in ("en", "pl")
+        ]
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        glossary = read(ROOT / "glossary.json")
+        stories = {}
+        for key, entry in source["entries"].items():
+            with self.subTest(actor=key):
+                local = translated["entries"][key]
+                self.assertEqual(local["tokenName"], entry["tokenName"])
+                self.assertEqual(local["name"], entry["name"].replace(" (Level ", " (poziom "))
+                if "backstory" in entry:
+                    story = stories.setdefault(entry["backstory"], local["backstory"])
+                    self.assertEqual(local["backstory"], story)
+                fields = dict(leaves(local))
+                for path, text in leaves(entry):
+                    label = fields[path]
+                    check_text((key, *path), text, label)
+                    if text.startswith("PF2E."):
+                        self.assertEqual(label, text)
+                    elif path[-1] in ("backstory", "description") or "rules" in path:
+                        self.assertEqual(list(issues(text, label)), [])
+                        # Poza poleceniami są też np. warunki wyboru celu w zaklęciu Tłuszcz.
+                        self.assertEqual(re.findall(r"\[[^\[\]]*\]", TOKEN.sub("", text)),
+                                         re.findall(r"\[[^\[\]]*\]", TOKEN.sub("", label)))
+                    elif path[-1] == "selfEffect":
+                        self.assertEqual(label, glossary["Efekty Atutów"][text])
+                    elif path[-1] == "ancestryName":
+                        self.assertEqual(label, glossary["Pochodzenia"][text])
+                    elif path[-1] == "name" and text in glossary["Dziedziny wiedzy"]:
+                        self.assertEqual(label, glossary["Dziedziny wiedzy"][text])
+
     def test_heritages(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.heritages.json")

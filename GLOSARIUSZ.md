@@ -33,6 +33,19 @@ W indeksie znajdziesz również nazwy efektów, bóstw, zdolności z bestiariusz
 | Minion | Sługus | Cecha m.in. chowańców i przywołanych stworzeń. |
 | Game Master / Non-Player Character | Mistrz Gry / Bohater Niezależny | Skróty MG i BN. |
 
+## Postacie ikoniczne
+
+Na [kartach postaci](lang/pl/compendium/pf2e.iconics.json) poziom podajemy po imieniu, np. „Amiri (poziom 3)”. Nazwa żetonu zawiera samo imię. Whirp to imię konstrukta Drovena.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Fray Lore | Wiedza o krainie Fray | Na karcie Grimmyra chodzi o krainę między Wszechświatem a Planem Eterycznym. |
+| Witch Cult Lore | Wiedza o Kulcie Wiedźm | Specjalizacja Feiyi. |
+| Hills Lore / River Lore | Wiedza o Wzgórzach / Wiedza o Rzekach | Specjalizacje Seoni i Samo. |
+| Scribing / Scribing Lore | Wiedza o Skrybach | Oba warianty występują na kartach Kyry i Samo. |
+| Construct Companion | Towarzysz Konstrukt | Rozróżniaj go od zwierzęcego towarzysza i chowańca. |
+| Scroll of Invisibility (Rank 2) | Zwój z zaklęciem „Niewidzialność” (2. ranga) | Nazwę zaklęcia na zwoju lub różdżce sprawdź w dziale „Zaklęcia”. |
+
 ## Zdolności chowańca
 
 | EN | PL | Użycie |

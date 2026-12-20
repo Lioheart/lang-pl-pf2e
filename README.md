@@ -66,6 +66,12 @@ W [kompendium dziedzictw](lang/pl/compendium/pf2e.heritages.json) sprawdzono 357
 
 W wydaniu 8.7.2 u **Owocowego Leszego** liczba kości leczenia w formule rośnie wraz z poziomem. Tekst po formule również wymienia dodatkowe 1k8 PW za każde 2 poziomy powyżej 1. W przekładzie zachowano oba zapisy źródłowe.
 
+### Postacie ikoniczne
+
+[Kompendium postaci ikonicznych](lang/pl/compendium/pf2e.iconics.json) zawiera 90 kart i 1000 osadzonych wpisów. Historie postaci znajdują się w 60 polach `backstory`, a 603 opisy na kartach w polach `items`. W [raporcie](RAPORT.md) uwzględnia je kolumna „Wszystkie pola EN = PL”. Pozostałe przedmioty na kartach korzystają z przekładów kompendiów źródłowych.
+
+Opisy na kartach zachowują zasady z odpowiedniej wersji postaci. Na przykład na 1. i 3. poziomie Szał Amiri nakłada karę –1 do KP. Na 5. i 7. poziomie opis Szału pomija tę karę i inaczej określa, kiedy można ponownie zyskać tymczasowe PW.
+
 ### Zagrożenia i pułapki
 
 W [kompendium zagrożeń](lang/pl/compendium/pf2e.hazards.json) sprawdzono 53 zagrożenia i 80 osadzonych wpisów. W **Wyrzutni Włóczni** akcja i atak mają tę samą nazwę, dlatego Babele rozróżnia je po identyfikatorach. W **Uścisku Potępionych** nawet przy krytycznym sukcesie stworzenie zyskuje stan Potępiony 1, zgodnie ze źródłem PF2e 8.7.2.
