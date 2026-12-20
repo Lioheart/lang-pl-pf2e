@@ -6,6 +6,44 @@ from tools.localize import ROOT, leaves, read
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_equipment(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.equipment-srd.json")
+            for locale in ("en", "pl")
+        ]
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        items = read(ROOT / "glossary.json")["Ekwipunek"]
+        embedded = re.compile(r"<p>@Embed\[Compendium\.pf2e\.classfeatures\.Item\.\w+ inline\]</p>")
+        for key, entry in source["entries"].items():
+            with self.subTest(item=key):
+                localized = translated["entries"][key]
+                self.assertEqual(localized["name"], items[entry["name"]])
+                fields = dict(leaves(localized))
+                for path, text in leaves(entry):
+                    label = fields[path]
+                    check_text((key, *path), text, label)
+                    if path == ("description",) and embedded.fullmatch(text):
+                        # Tekst wstawia Foundry z przetłumaczonej zdolności klasowej.
+                        self.assertEqual(label, text)
+                    elif path[0] in ("description", "gmNote"):
+                        self.assertNotEqual(text, label)
+                        self.assertEqual(list(issues(text, label)), [])
+                    elif path[0] == "rules" and text == label:
+                        self.assertRegex(text, r"^<b>@Localize\[[\w.]+\]</b> @Localize\[[\w.]+\]$")
+
+    def test_equipment_weapon_groups(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.equipment-srd.json")["entries"]["Grievous"]
+            for locale in ("en", "pl")
+        ]
+        interface = read(ROOT / "lang/pl/pl.json")["PF2E"]
+        headings = re.compile(r"<strong>([^<]+)</strong>")
+        groups = headings.findall(source["description"])
+        self.assertTrue(groups)
+        self.assertEqual(headings.findall(translated["description"]),
+                         [interface["WeaponGroup" + group] for group in groups])
+
     def test_equipment_effects(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.equipment-effects.json")
@@ -33,6 +71,11 @@ class DescriptionTests(unittest.TestCase):
                                                 "<strong>Skeptical</strong> +2 item bonus to saves against magic")
                             self.assertIn("+3 do rzutów na atak wręcz", label)
                             self.assertIn("<strong>Sceptyczny</strong> Zyskujesz premię z przedmiotu +2", label)
+                        # W 8.7.2 opis efektu podaje 10, ale przedmiot i reguła
+                        # ActiveEffectLike dodają do system.attributes.reach.base 15 stóp.
+                        if key == "Effect: Bendy-Arm Mutagen (Major)":
+                            text = text.replace("increase your reach by 10 feet", "increase your reach by 15 feet")
+                            self.assertIn("zasięg wręcz zwiększa się o 15 stóp", label)
                         self.assertEqual(list(issues(text, label)), [])
                         header = text.partition("</p>")[0]
                         title = label.partition("</p>")[0]

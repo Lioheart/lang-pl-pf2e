@@ -26,6 +26,7 @@ W indeksie znajdziesz również nazwy efektów, bóstw, zdolności z bestiariusz
 | Resolve Points | Punkty Determinacji | W wariancie Staminy można wydać punkt na akcję „Złap Oddech”. |
 | Armor Class / Class DC | Klasa Pancerza / Klasowe ST | Skróty KP i ST. |
 | Bulk / Speed | Masa / Szybkość | Np. „Szybkość pływania 15 stóp”. |
+| Tiny / Small / Medium / Large / Huge / Gargantuan | Malutki / Mały / Średni / Duży / Wielki / Ogromny | Rozróżnienie dwóch największych kategorii ma znaczenie m.in. przy Tratowaniu i ustalaniu, kogo utrzyma lodowa kra. |
 | Familiar / Animal Companion | Chowaniec / Zwierzęcy Towarzysz | Oddzielne rodzaje towarzyszy. |
 | Minion | Sługus | Cecha m.in. chowańców i przywołanych stworzeń. |
 | Game Master / Non-Player Character | Mistrz Gry / Bohater Niezależny | Skróty MG i BN. |
@@ -217,9 +218,22 @@ Wstęp opisu klasy występuje na karcie klasy oraz na powiązanej stronie dzienn
 | Hardness / Broken Threshold | Twardość / Próg Uszkodzenia (PU) |
 | Striking / Resilient | Runa Uderzeń / Runa Ochrony |
 | Interact / Concentrate / Manipulate | Interakcja / koncentracja / manipulacja |
-| Envision | wizualizacja |
+| Envision / Command | wizualizacja / rozkaz |
 | Range Increment | Przyrost zasięgu |
 | Stage / Maximum Duration | Etap / Maksymalny czas trwania |
+| Invest an Item / Invested / Apex | Dostrojenie Przedmiotu / Dostrojony / Elitarny |
+| Light Bulk / Negligible Bulk | Lekka Masa / Znikoma Masa |
+| Spellcasting focus / Focus Point | Lokus / Punkt Skupienia |
+| Spellheart / Grimoire | Zaklęciordzeń / Grymuar |
+| Aeon stone / Resonant power | Kamień Eonów / Moc rezonansowa |
+| Forming the Bond / Advancing the Bond | Nawiązanie więzi / Pogłębianie więzi |
+| Minor Gifts / Major Gifts / Grand Gift | Mniejsze dary / Większe dary / Wielki dar |
+| Harrow Court / Epitome | Dwór Harrow / Ucieleśnienie |
+| Recovery Point | Punkt Ocalenia |
+
+Przy dostrojeniu sprawdź, kto nosi przedmiot i kto korzysta z jego mocy. Do podków dostraja się zwierzę, a do pary opasek dwie różne osoby. Schowany Kamień Eonów pozostaje dostrojony, choć jego działanie jest wstrzymane.
+
+Zachowaj rodzaj premii podany dla konkretnego wariantu przedmiotu. Zwykłe Żwawe Podkowy dają premię okolicznościową +2 do testów Atletyki przy skokach, a większe dają premię z przedmiotu +3.
 
 ## Efekty ekwipunku
 

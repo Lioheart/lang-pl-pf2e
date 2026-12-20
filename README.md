@@ -39,7 +39,15 @@ Dwa niejasne sformułowania w źródle rozstrzygnięto redakcyjnie. W opisie **W
 
 W [kompendium bóstw](lang/pl/compendium/pf2e.deities.json) wielokropek w opisie Zibika oznacza urwane zdanie w wydaniu angielskim. Wpis *Shoanti Animism* ma puste pola edyktów i anatemy. We wpisach *Neshen* i *Yig* pola tytułu oraz obszarów zainteresowania powtarzają tę samą treść. Zachowano dane z wydania PF2e bez dopisywania brakujących zasad. W opisie Zogmugot ogólniej oddano wzmiankę o ryzyku utonięcia.
 
-[Lista plików](POSTEP.md) rozróżnia pełną redakcję z oryginałem i wstępne tłumaczenie. Po sprawdzeniu kolejnego pliku dopisz jego nazwę do `REVIEWED` w [tools/report.py](tools/report.py) i uruchom `python3 tools/report.py`. Przy zmianie wydania ponownie sprawdź wpisy, których źródła się zmieniły.
+[Lista plików](POSTEP.md) rozróżnia wstępne tłumaczenie, częściową korektę i pełną redakcję z oryginałem. Po zakończeniu redakcji pliku dopisz jego nazwę do `REVIEWED` w [tools/report.py](tools/report.py), usuń ją z `PARTIAL_REVIEW`, jeśli tam występuje, i uruchom `python3 tools/report.py`. Przy zmianie wydania ponownie sprawdź wpisy, których źródła się zmieniły.
+
+### Ekwipunek
+
+W [ekwipunku](lang/pl/compendium/pf2e.equipment-srd.json) sprawdzono automatycznie wszystkie 6005 wpisów względem wydania 8.7.2. Korekta językowa objęła m.in. notatki dla MG, opisy aktywacji, warianty przedmiotów i podpisy odsyłaczy. W 15 opisach jedyną treścią jest polecenie `@Embed`. Foundry wstawia tam tekst z kompendium zdolności klasowych.
+
+W [efektach ekwipunku](lang/pl/compendium/pf2e.equipment-effects.json) potężniejszy Mutagen Giętkich Ramion zwiększa zasięg wręcz o 15 stóp, zgodnie z opisem przedmiotu i regułą PF2e. Angielski opis efektu podaje 10 stóp. W miksturze zionięcia młodego srebrnego smoka przyjęto zimno zgodnie z formułą `4d6[cold]`, choć zdanie w źródle mówi o ogniu.
+
+Dwie rozbieżności pozostawiono do rozstrzygnięcia przez MG. Większy Płaszcz Monolitu podaje Szybkość latania 50 stóp w statystykach i 40 stóp w opisie wirnika. W Pakcie Udręczonego Niszczyciela dwa ostatnie wyniki testu mają nagłówek „Porażka”.
 
 ### Akcje z przygód
 

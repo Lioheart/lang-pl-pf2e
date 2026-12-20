@@ -88,6 +88,10 @@ REVIEWED = {
     "pf2e.equipment-effects.json",
 }
 
+# Porównano wszystkie pola z EN, ale korekta językowa objęła część opisów.
+# Po zakończeniu redakcji przenieś plik do REVIEWED.
+PARTIAL_REVIEW = {"pf2e.equipment-srd.json"}
+
 
 def progress(entries, version):
     bestiaries = [stem + ".json" for stem, _, counts in entries if counts["npc_pack"]]
@@ -96,23 +100,27 @@ def progress(entries, version):
     packs.sort(key=lambda name: name.startswith("pf2e.bestiary-"))
     packs.extend(bestiaries)
     folders = ["pf2e._packs-folders.json"]
-    unknown = REVIEWED.difference(packs, folders, UI_FILES.values())
+    unknown = (REVIEWED | PARTIAL_REVIEW).difference(packs, folders, UI_FILES.values())
     if unknown:
         raise ValueError(f"Brak plików po redakcji w aktualnym wydaniu: {sorted(unknown)}")
     lines = [f"# Postęp tłumaczenia PF2e {version}", "",
-             "Zaznaczone pliki przetłumaczono i sprawdzono w całości. Pozostałe zawierają już polskie teksty "
-             "i czekają na pełną korektę z oryginałem. [Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.", ""]
+             "Zaznaczone pliki przeszły pełną redakcję z oryginałem. Przy plikach po częściowej korekcie "
+             "podano zakres sprawdzenia. Pozostałe zawierają już polskie teksty i czekają na redakcję. "
+             "[Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.", ""]
     for title, files, directory in [
         ("Interfejs", list(UI_FILES.values()), "lang/pl"),
         ("Foldery kompendiów", folders, "lang/pl/compendium"),
         ("Kompendia systemu", packs, "lang/pl/compendium"),
     ]:
-        lines.extend([f"## {title} ({len(REVIEWED.intersection(files))} z {len(files)})", ""])
+        partial = len(PARTIAL_REVIEW.intersection(files))
+        note = f", {partial} po częściowej korekcie" if partial else ""
+        lines.extend([f"## {title} ({len(REVIEWED.intersection(files))} z {len(files)}{note})", ""])
         for name in files:
             if bestiaries and name == bestiaries[0]:
                 lines.extend(["", f"### Bestiariusze i zbiory BN ({len(bestiaries)})", ""])
             mark = "x" if name in REVIEWED else " "
-            lines.append(f"- [{mark}] [`{name}`]({directory}/{name})")
+            status = " — przetłumaczono, sprawdzono technicznie cały plik i zredagowano część opisów" if name in PARTIAL_REVIEW else ""
+            lines.append(f"- [{mark}] [`{name}`]({directory}/{name}){status}")
         lines.append("")
     return "\n".join(lines)
 
