@@ -13,7 +13,7 @@ Zaznaczone pliki przetłumaczono i sprawdzono w całości. Pozostałe zawierają
 
 - [x] [`pf2e._packs-folders.json`](lang/pl/compendium/pf2e._packs-folders.json)
 
-## Kompendia systemu (10 z 100)
+## Kompendia systemu (11 z 100)
 
 - [x] [`pf2e.action-macros.json`](lang/pl/compendium/pf2e.action-macros.json)
 - [x] [`pf2e.actionspf2e.json`](lang/pl/compendium/pf2e.actionspf2e.json)
@@ -25,7 +25,7 @@ Zaznaczone pliki przetłumaczono i sprawdzono w całości. Pozostałe zawierają
 - [x] [`pf2e.campaign-effects.json`](lang/pl/compendium/pf2e.campaign-effects.json)
 - [x] [`pf2e.classes.json`](lang/pl/compendium/pf2e.classes.json)
 - [x] [`pf2e.classfeatures.json`](lang/pl/compendium/pf2e.classfeatures.json)
-- [ ] [`pf2e.conditionitems.json`](lang/pl/compendium/pf2e.conditionitems.json)
+- [x] [`pf2e.conditionitems.json`](lang/pl/compendium/pf2e.conditionitems.json)
 - [ ] [`pf2e.criticaldeck.json`](lang/pl/compendium/pf2e.criticaldeck.json)
 - [ ] [`pf2e.deities.json`](lang/pl/compendium/pf2e.deities.json)
 - [ ] [`pf2e.equipment-effects.json`](lang/pl/compendium/pf2e.equipment-effects.json)

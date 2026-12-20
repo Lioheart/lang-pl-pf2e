@@ -132,6 +132,19 @@ Wstęp opisu klasy występuje na karcie klasy oraz na powiązanej stronie dzienn
 | Dying / Wounded / Doomed / Drained | Umierający / Ranny / Potępiony / Wysączony |
 | Prone / Grabbed / Restrained | Przewrócony / Pochwycony / Obezwładniony |
 
+## Stany
+
+| EN | PL | Użycie |
+|---|---|---|
+| Observed / Concealed | Obserwowany / Przysłonięty | Oba stany mogą występować jednocześnie. Przysłonięcie utrudnia obranie postaci za cel. |
+| Hidden / Undetected | Ukryty / Niewykryty | W pierwszym przypadku obserwator zna zajmowane pole. W drugim musi je odgadnąć, a MG wykonuje płaski test i rzut na atak w tajemnicy. |
+| Unnoticed | Niezauważony | Obserwator nie wie nawet o obecności postaci. Jest ona dla niego również Niewykryta. |
+| Friendly / Helpful | Przyjazny / Pomocny | Przyjazne stworzenie prawdopodobnie spełni prostą, bezpieczną i niedrogą Prośbę. Pomocne spełni rozsądną Prośbę, o ile nie ucierpią na tym jego cele ani warunki życia. |
+| Recovery check | Test stabilizacji | Test wykonywany na początku tury postaci ze stanem Umierający. |
+| Doomed / Wounded | Potępiony / Ranny | Potępiony obniża próg śmierci. Wartość stanu Ranny dodaje się do wartości stanu Umierający w chwili jego otrzymania. |
+| Stunned / Slowed | Ogłuszony / Spowolniony | Przy zbiegu obu stanów akcje utracone z powodu ogłuszenia wliczają się do akcji traconych wskutek spowolnienia. |
+| Sickened | Mdłości | Opis pochodzi z klucza `PF2E.condition.sickened.rules` w `pl.json`. W kompendium wpis zawiera tylko nazwę. |
+
 ## Akcje i magia
 
 | EN | PL |

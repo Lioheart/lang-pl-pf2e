@@ -7190,7 +7190,7 @@
         "condition": {
             "blinded": {
                 "name": "Oślepiony",
-                "rules": "<p>Nie widzisz. Zwykły teren jest dla ciebie trudnym terenem. Nie możesz niczego wykryć za pomocą wzroku. Automatycznie ponosisz krytyczną porażkę w testach Percepcji wymagających wzroku. Jeśli wzrok jest twoim jedynym precyzyjnym zmysłem, otrzymujesz karę statusową –4 do testów Percepcji. Jesteś niewrażliwy na efekty wizualne. Stan Oślepiony zastępuje stan Zamroczony.</p>",
+                "rules": "<p>Nie widzisz i nie możesz niczego wykryć za pomocą wzroku. Zwykły teren traktujesz jak trudny. W testach Percepcji wymagających wzroku automatycznie ponosisz krytyczną porażkę. Jeśli wzrok jest twoim jedynym precyzyjnym zmysłem, otrzymujesz karę statusową –4 do wszystkich testów Percepcji. Jesteś niewrażliwy na efekty wizualne. Stan Oślepiony ma pierwszeństwo przed stanem Zamroczony.</p>",
                 "summary": "Nie widzisz."
             },
             "broken": {
@@ -7210,8 +7210,8 @@
             },
             "confused": {
                 "name": "Zdezorientowany",
-                "note": "Za każdym razem, gdy otrzymujesz obrażenia od ataku lub zaklęcia, możesz wykonać @Check[flat|dc:11|name:Confused|showDC:all], by otrząsnąć się z dezorientacji i zakończyć ten stan.",
-                "rules": "<p>Tracisz rozeznanie i atakujesz na oślep. Jesteś Odsłonięty i nikogo nie uważasz za sojusznika, choć inni nadal mogą uważać cię za swojego. Nie możesz korzystać z Opóźnienia akcji, Przygotowania Akcji ani reakcji.</p><p>Wszystkie akcje poświęcasz na Ataki lub rzucanie ofensywnych sztuczek. MG może jednak polecić ci wykonanie innych akcji umożliwiających atak, na przykład dobycie broni lub podejście do celu. MG losuje twoje cele. Gdy nie masz innego możliwego celu, atakujesz siebie. Automatycznie trafiasz, lecz nie jest to trafienie krytyczne. Jeśli nie możesz atakować ani rzucać zaklęć, bełkoczesz bez ładu i składu, marnując akcje.</p>\n<p>Za każdym razem, gdy otrzymujesz obrażenia od ataku lub zaklęcia, możesz wykonać @Check[flat|dc:11|name:Confusion Recovery|showDC:all], by otrząsnąć się z dezorientacji i zakończyć ten stan.</p>",
+                "note": "Za każdym razem, gdy otrzymujesz obrażenia od ataku lub zaklęcia, możesz wykonać @Check[flat|dc:11|name:Confused|showDC:all]. Sukces pozwala ci odzyskać panowanie nad sobą i kończy ten stan.",
+                "rules": "<p>Tracisz rozeznanie i atakujesz na oślep. Jesteś Odsłonięty. Nikogo nie uważasz za sojusznika, choć inni nadal mogą uważać cię za swojego. Nie możesz korzystać z Opóźnienia akcji, Przygotowania Akcji ani reakcji.</p>\n<p>Wszystkie akcje poświęcasz na Ataki lub rzucanie ofensywnych sztuczek. MG może jednak polecić ci wykonanie innych akcji, które ułatwią ci atak, na przykład dobycie broni lub podejście na tyle blisko, by cel znalazł się w twoim zasięgu. MG wybiera twoje cele losowo. Jeśli nie ma innego możliwego celu, atakujesz siebie. Automatycznie trafiasz, ale trafienie nie jest krytyczne. Jeśli nie możesz ani atakować, ani rzucać zaklęć, bełkoczesz bez ładu i składu, marnując wszystkie akcje.</p>\n<p>Za każdym razem, gdy otrzymujesz obrażenia od ataku lub zaklęcia, możesz wykonać @Check[flat|dc:11|name:Confusion Recovery|showDC:all]. Sukces pozwala ci odzyskać panowanie nad sobą i kończy ten stan.</p>",
                 "summary": "Atakujesz bez zastanowienia."
             },
             "controlled": {
@@ -7230,13 +7230,13 @@
             },
             "deafened": {
                 "name": "Ogłuchły",
-                "note": "Gdy wykonujesz akcję z cechą słuchową, musisz pomyślnie przejść @Check[flat|dc:5|name:Deafened|showDC:all]. W razie porażki tracisz akcję.",
-                "rules": "<p>Nie słyszysz. Automatycznie ponosisz krytyczną porażkę w testach Percepcji wymagających słuchu. Otrzymujesz karę statusową –2 do testów Percepcji na inicjatywę i do testów, które oprócz słuchu wykorzystują też inne zmysły. Gdy wykonujesz akcję z cechą słuchową, musisz pomyślnie przejść @Check[flat|dc:5|name:Deafened|showDC:all]. W razie porażki tracisz akcję. Test wykonaj po wydaniu akcji, lecz przed rozpatrzeniem jej efektów. Jesteś niewrażliwy na efekty słuchowe.</p>",
+                "note": "Jeśli akcja ma cechę „słuchowy”, wykonaj @Check[flat|dc:5|name:Deafened|showDC:all]. W razie porażki tracisz akcję.",
+                "rules": "<p>Nie słyszysz. W testach Percepcji wymagających słuchu automatycznie ponosisz krytyczną porażkę. Otrzymujesz karę statusową –2 do testów Percepcji na inicjatywę oraz do testów, w których oprócz słuchu wykorzystujesz także inne zmysły. Jeśli akcja ma cechę „słuchowy”, wykonaj @Check[flat|dc:5|name:Deafened|showDC:all] po wydaniu akcji, ale przed rozpatrzeniem jej efektów. W razie porażki tracisz akcję. Dopóki masz stan Ogłuchły, jesteś niewrażliwy na efekty słuchowe.</p>",
                 "summary": "Nie słyszysz."
             },
             "doomed": {
                 "name": "Potępiony",
-                "rules": "<p>Życie z ciebie uchodzi i śmierć jest coraz bliżej. Niektóre potężne zaklęcia i złe stworzenia mogą nadać ci stan Potępiony. Ten stan zawsze ma wartość. Zmniejsz o nią wartość stanu Umierający, przy której umierasz. Na przykład ze stanem Potępiony 1 umierasz po osiągnięciu stanu Umierający 3 zamiast Umierający 4. Jeśli maksymalna wartość stanu Umierający spadnie do 0, natychmiast umierasz. Śmierć usuwa stan Potępiony.</p>\n<p>Po każdym pełnym nocnym odpoczynku zmniejsz wartość stanu Potępiony o 1.</p>",
+                "rules": "<p>Życie z ciebie uchodzi i śmierć jest coraz bliżej. Niektóre potężne zaklęcia i złe stworzenia mogą nadać ci stan Potępiony. Stan Potępiony zawsze ma określoną wartość. O tę wartość obniż próg śmierci, czyli wartość stanu Umierający, przy której umierasz. Na przykład jeśli masz stan Potępiony 1, umierasz już przy stanie Umierający 3 zamiast Umierający 4. Jeśli próg spadnie do 0, natychmiast umierasz. W chwili śmierci tracisz stan Potępiony.</p>\n<p>Po każdym pełnym nocnym odpoczynku zmniejsz wartość stanu Potępiony o 1.</p>",
                 "summary": "Twoja dusza jest zagrożona. Jesteś bliżej śmierci."
             },
             "drained": {
@@ -7246,7 +7246,7 @@
             },
             "dying": {
                 "name": "Umierający",
-                "rules": "<p>Wykrwawiasz się lub z innego powodu jesteś na skraju śmierci. Masz także stan Nieprzytomny. Stan Umierający zawsze ma wartość. Gdy osiągnie ona 4, umierasz. Na początku każdej swojej tury wykonujesz test stabilizacji, który określa, czy twój stan się poprawi, czy pogorszy. Otrzymanie obrażeń zwiększa wartość stanu Umierający o 1. Jeśli obrażenia wynikają z trafienia krytycznego lub krytycznej porażki w twoim rzucie obronnym, zwiększ ją o 2.</p>\n<p>Jeśli po udanym teście stabilizacji tracisz stan Umierający, ale nadal masz 0 PW, pozostajesz Nieprzytomny. Możesz jednak odzyskać przytomność w sposób opisany przy tym stanie. Gdy masz co najmniej 1 PW, automatycznie tracisz stan Umierający i odzyskujesz przytomność. Za każdym razem, gdy tracisz stan Umierający, otrzymujesz stan Ranny 1. Jeśli masz już stan Ranny, zwiększ jego wartość o 1.</p>",
+                "rules": "<p>Wykrwawiasz się lub z innego powodu jesteś na skraju śmierci. Dopóki masz stan Umierający, jesteś też Nieprzytomny. Stan Umierający zawsze ma określoną wartość. Gdy osiągnie ona 4, umierasz. Na początku każdej swojej tury musisz wykonać test stabilizacji, który rozstrzyga, czy twój stan się poprawi, czy pogorszy. Za każdym razem, gdy otrzymujesz obrażenia, zwiększ wartość stanu Umierający o 1. Jeśli obrażenia wynikają z trafienia krytycznego wroga lub z twojej krytycznej porażki w rzucie obronnym, zamiast tego zwiększ ją o 2.</p>\n<p>Jeśli po udanym teście stabilizacji tracisz stan Umierający, ale nadal masz 0 PW, pozostajesz Nieprzytomny. Możesz się ocknąć na zasadach opisanych przy stanie Nieprzytomny. Gdy masz co najmniej 1 PW, automatycznie tracisz stan Umierający i odzyskujesz przytomność. Za każdym razem, gdy tracisz stan Umierający, otrzymujesz stan Ranny 1. Jeśli masz już stan Ranny, zamiast tego zwiększ jego wartość o 1.</p>",
                 "summary": "Jesteś coraz bliżej śmierci."
             },
             "encumbered": {
@@ -7296,8 +7296,8 @@
             },
             "grabbed": {
                 "name": "Pochwycony",
-                "note": "Jeśli próbujesz wykonać akcję manipulacji, gdy jesteś Pochwycony, musisz pomyślnie przejść @Check[flat|dc:5|name:Grabbed|showDC:all]. W razie porażki tracisz akcję.",
-                "rules": "<p>Trzyma cię inne stworzenie, przez co masz stany Odsłonięty i Unieruchomiony. Jeśli próbujesz wykonać akcję manipulacji, gdy jesteś Pochwycony, musisz pomyślnie przejść @Check[flat|dc:5|name:Grabbed|showDC:all]. W razie porażki tracisz akcję. Test wykonaj po wydaniu akcji, ale przed rozpatrzeniem jej efektów.</p>",
+                "note": "Jeśli jesteś Pochwycony, przy każdej próbie użycia akcji z cechą „manipulacja” wykonaj @Check[flat|dc:5|name:Grabbed|showDC:all]. W razie porażki tracisz akcję.",
+                "rules": "<p>Inne stworzenie przytrzymuje cię w miejscu, przez co jesteś Odsłonięty i Unieruchomiony. Jeśli akcja ma cechę „manipulacja”, wykonaj @Check[flat|dc:5|name:Grabbed|showDC:all] po wydaniu akcji, ale przed rozpatrzeniem jej efektów. W razie porażki tracisz akcję.</p>",
                 "summary": "Istota, przedmiot lub magia przytrzymuje cię w miejscu."
             },
             "group": {
@@ -7368,14 +7368,14 @@
             },
             "restrained": {
                 "name": "Obezwładniony",
-                "note": "Nie możesz wykonywać akcji ataku ani manipulacji. Wyjątkiem są próby Uwolnienia i Siłowego Otwarcia więzów.",
-                "rules": "<p>Więzy niemal całkowicie krępują twoje ruchy lub przygważdża cię inne stworzenie. Masz stany Odsłonięty i Unieruchomiony. Nie możesz wykonywać akcji z cechą ataku ani manipulacji. Wyjątkiem są próby Uwolnienia i Siłowego Otwarcia więzów. Stan Obezwładniony zastępuje stan Pochwycony.</p>",
+                "note": "Nie możesz wykonywać akcji z cechą „atak” ani „manipulacja”. Możesz jednak skorzystać z Uwolnienia lub użyć akcji Siłowe Otwarcie do zerwania więzów.",
+                "rules": "<p>Więzy niemal całkowicie krępują twoje ruchy lub przygważdża cię inne stworzenie. Jesteś Odsłonięty i Unieruchomiony. Nie możesz wykonywać akcji z cechą „atak” ani „manipulacja”. Możesz jednak skorzystać z Uwolnienia lub użyć akcji Siłowe Otwarcie do zerwania więzów. Stan Obezwładniony ma pierwszeństwo przed stanem Pochwycony.</p>",
                 "summary": "Krępują cię więzy lub przygważdża cię inne stworzenie."
             },
             "sickened": {
                 "name": "Mdłości",
-                "note": "Gdy masz Mdłości, nie możesz dobrowolnie niczego spożywać, w tym eliksirów i mikstur.",
-                "rules": "<p>Jest ci niedobrze. Stan Mdłości zawsze ma wartość. Otrzymujesz równą jej karę statusową do wszystkich testów i ST. Gdy masz Mdłości, nie możesz dobrowolnie niczego spożywać, w tym eliksirów i mikstur.</p>\n<p>Możesz poświęcić jedną akcję na próbę zwymiotowania, aby poczuć się lepiej. Natychmiast wykonaj rzut obronny na Wytrwałość przeciwko ST efektu, który wywołał Mdłości. Przy sukcesie zmniejsz wartość stanu Mdłości o 1, a przy krytycznym sukcesie o 2.</p>",
+                "note": "Dopóki masz Mdłości, nie możesz z własnej woli niczego spożywać. Dotyczy to również eliksirów i mikstur.",
+                "rules": "<p>Jest ci niedobrze. Stan Mdłości zawsze ma określoną wartość. Do wszystkich testów i ST otrzymujesz karę statusową równą wartości tego stanu. Dopóki masz Mdłości, nie możesz z własnej woli niczego spożywać. Dotyczy to również eliksirów i mikstur.</p>\n<p>Aby pozbyć się Mdłości, możesz poświęcić jedną akcję na wywołanie odruchu wymiotnego. Wykonaj wtedy natychmiast rzut obronny na Wytrwałość przeciwko ST efektu, który wywołał Mdłości. W razie sukcesu zmniejsz wartość stanu Mdłości o 1, a w razie krytycznego sukcesu o 2.</p>",
                 "summary": "Jest ci niedobrze."
             },
             "slowed": {
@@ -7390,8 +7390,8 @@
             },
             "stupefied": {
                 "name": "Ogłupiony",
-                "note": "Gdy masz stan Ogłupiony i próbujesz @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Rzucić Zaklęcie}, musisz pomyślnie przejść @Check[flat|dc:resolve(5+@actor.conditions.stupefied.value)|name:Stupefied|showDC:all]. W razie porażki rzucanie zaklęcia zostaje przerwane.",
-                "rules": "<p>Twoje myśli i instynkty są przytłumione. Stan Ogłupiony zawsze ma wartość. Otrzymujesz równą jej karę statusową do testów i ST opartych na Inteligencji, Mądrości i Charyzmie. Obejmuje to rzuty obronne na Wolę, rzuty na atak zaklęciem, ST zaklęć i testy umiejętności korzystające z modyfikatorów tych atrybutów. Za każdym razem, gdy próbujesz Rzucić Zaklęcie, wykonaj płaski test o ST równym 5 + wartość stanu Ogłupiony. W razie porażki rzucanie zaklęcia zostaje przerwane.</p>",
+                "note": "Gdy masz stan Ogłupiony, przy każdej próbie użycia aktywności @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Rzuć Zaklęcie} wykonaj @Check[flat|dc:resolve(5+@actor.conditions.stupefied.value)|name:Stupefied|showDC:all]. W razie porażki rzucanie zaklęcia zostaje przerwane.",
+                "rules": "<p>Trudno ci jasno myśleć, a instynkt cię zawodzi. Stan Ogłupiony zawsze ma określoną wartość. Do wszystkich rzutów i ST opartych na Inteligencji, Mądrości lub Charyzmie otrzymujesz karę statusową równą wartości tego stanu. Kara dotyczy między innymi rzutów obronnych na Wolę, rzutów na atak zaklęciem, ST zaklęć i testów umiejętności, w których korzystasz z modyfikatorów tych atrybutów. Przy każdej próbie użycia aktywności Rzuć Zaklęcie wykonaj płaski test. ST tego testu wynosi 5 + wartość stanu Ogłupiony. W razie porażki rzucanie zaklęcia zostaje przerwane.</p>",
                 "summary": "Nie możesz w pełni korzystać ze swoich zdolności umysłowych i masz problemy z rzucaniem zaklęć."
             },
             "suppressed": {
