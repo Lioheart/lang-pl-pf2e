@@ -67,6 +67,19 @@ Wstęp opisu klasy występuje na karcie klasy oraz na powiązanej stronie dzienn
 | Fleshwarp Lore / Fleshwarping Lore | Wiedza o Wypaczonych / Wiedza o Wypaczaniu Ciał | Pierwsza dziedzina dotyczy istot, druga procesu przemiany. |
 | Skill feat / General feat | Atut umiejętności / Atut ogólny | Nazwę przyznanego atutu sprawdź w dziale „Atuty”. |
 
+## Bóstwa
+
+| EN | PL | Użycie |
+|---|---|---|
+| Title / Areas of Concern | Tytuł / Obszary zainteresowania | Przydomek odmieniaj w opisie, np. „Desna, Pieśń Sfer” oraz „wyznawcy Pieśni Sfer”. |
+| Edicts | Edykty | Wskazówki dla wyznawcy zapisuj w drugiej osobie, np. „chroń słabych i niewinnych”. |
+| Anathema | Anatema | Wymień czyny zakazane, np. „atak bez powodu”. Zachowaj warunki i wyjątki, zwłaszcza gdy zakaz dotyczy zaniechania. |
+| Pantheon Members / Covenant Members | Członkowie panteonu / Członkowie przymierza | Imiona sprawdzaj w dziale „Bóstwa” indeksu. Do przymierza mogą należeć też duchy i całe plany. |
+| Religious Symbol / Divine Symbol | Symbol religijny / Boski symbol | Zachowaj określenie użyte w danym wpisie. |
+| Sacred Animal / Sacred Colors | Święte zwierzę / Święte kolory | Dopasuj liczbę nagłówka do listy, np. „Święte zwierzęta” przy koniu i kruku Charona. |
+| Empyreal Lord / Psychopomp Usher | Władca empirejski / Przewodnik psychopompów | W narracji odmieniaj odpowiednio do postaci, np. „przewodniczka psychopompów”. |
+| Isis / Nephthys / Osiris | Izyda / Neftyda / Ozyrys | Te same formy stosuj w nazwach bóstw, opisach i wykazach członków panteonów. |
+
 ## Boskie wstawiennictwa
 
 | EN | PL | Użycie |

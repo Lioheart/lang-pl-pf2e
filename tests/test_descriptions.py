@@ -6,6 +6,35 @@ from tools.localize import ROOT, leaves, read
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_deities(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.deities.json")
+            for locale in ("en", "pl")
+        ]
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        glossary = read(ROOT / "glossary.json")["Bóstwa"]
+        headings = {
+            "title": "Tytuł", "areas of concern": "Obszary zainteresowania",
+            "edicts": "Edykty", "anathema": "Anatema",
+            "edicts (redeemer)": "Edykty (Odkupiciel)", "anathema (redeemer)": "Anatema (Odkupiciel)",
+            "edicts (nightwarden)": "Edykty (Strażnik Nocy)", "anathema (nightwarden)": "Anatema (Strażnik Nocy)",
+            "pantheon members": "Członkowie panteonu", "covenant members": "Członkowie przymierza",
+        }
+        # Kolejność i liczba pól zależą od wpisu. Niektóre mają sam nagłówek.
+        paragraph = re.compile(r"<p>(?:<strong>(.*?)</strong>)?(.*?)</p>", re.S)
+        for key, entry in source["entries"].items():
+            with self.subTest(deity=key):
+                localized = translated["entries"][key]
+                self.assertEqual(localized["name"], glossary[entry["name"]])
+                en, pl = entry["description"], localized["description"]
+                self.assertEqual(list(issues(en, pl)), [])
+                for (title, text), (label, body) in zip(paragraph.findall(en), paragraph.findall(pl), strict=True):
+                    if title.lower() in headings:
+                        self.assertEqual(label, headings[title.lower()])
+                    self.assertEqual(bool(text.strip()), bool(body.strip()), title)
+                    check_text((key, title), text, body)
+
     def test_critical_deck(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.criticaldeck.json")["entries"]
