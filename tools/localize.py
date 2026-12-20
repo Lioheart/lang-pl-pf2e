@@ -24,6 +24,12 @@ TOKEN = re.compile(
 )
 TAG = re.compile(r"</?([A-Za-z][\w-]*)\b[^>]*>")
 LINK_LABEL = re.compile(r"(?<=\])\{[^{}\n]+\}")
+# Podpis rzutu zaczyna się po #. Fragmenty adresów @UUID i argumenty
+# innych poleceń, nawet jeśli zawierają #, pozostają częścią kodu.
+ROLL_LABEL = re.compile(
+    r"\[\[/(?:r|roll|gmr|gmroll|br|blindroll|sr|selfroll|pr|publicroll)\s+"
+    r"[^#\r\n]+#(?P<label>[^\[\]{}<>@#\r\n]+)\]\]"
+)
 ACTIVE = re.compile(r"<(?:script|iframe|object|embed)\b|\bon\w+\s*=|javascript\s*:", re.I)
 
 
@@ -75,8 +81,22 @@ def load_old(root, lang, rel):
     return read(path, strict=False) if path.is_file() else {}
 
 
+def command_key(token):
+    """Porównaj kod rzutu dosłownie, a w jego podpisie zachowaj liczby."""
+    if "#" in token and (roll := ROLL_LABEL.fullmatch(token)):
+        label = roll["label"]
+        if label.strip():
+            return token[:roll.start("label")], tuple(re.findall(r"\d+", label))
+    return token
+
+
 def tokens(value):
-    return Counter(TOKEN.findall(value))
+    return Counter(map(command_key, TOKEN.findall(value)))
+
+
+def square_brackets(value):
+    """Zachowaj też nawiasy poza poleceniami, np. [PU 10]."""
+    return re.findall(r"[\[\]]", value)
 
 
 def balanced(value):
@@ -100,6 +120,8 @@ def problem(en, pl):
         return None
     if tokens(en) != tokens(pl):
         return "inne parametry lub odsyłacze"
+    if "#" in en and "[[" in en and square_brackets(en) != square_brackets(pl):
+        return "inne nawiasy kwadratowe w tekście z rzutem"
     if ACTIVE.search(pl) and not ACTIVE.search(en):
         return "aktywny HTML"
     if "<" in pl and not balanced(pl) and balanced(en):
@@ -158,7 +180,9 @@ def restore(en, pl):
     if old and len(old) == len(new) and all(matching_code(a, b) for a, b in zip(old, new)):
         # Nie przestawiaj już poprawnych linków po zmianie kolejności w przekładzie.
         if tokens(en) != tokens(pl) and all(a == b or a not in new for a, b in zip(old, new)):
-            replacements = iter(new)
+            # Naprawa innego odsyłacza nie powinna cofać przekładu podpisu rzutu.
+            replacements = iter(a if command_key(a) == command_key(b) else b
+                                for a, b in zip(old, new))
             pl = TOKEN.sub(lambda _: next(replacements), pl)
     # Naprawiono m.in. skopiowane znaczniki zamykające zamiast otwierających.
     if not balanced(pl) and balanced(en):

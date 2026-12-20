@@ -7,9 +7,9 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 if __package__:
-    from .localize import LINK_LABEL, ROOT, TAG, TOKEN, problem, read, unchanged_prose
+    from .localize import LINK_LABEL, ROOT, TAG, TOKEN, command_key, problem, read, unchanged_prose
 else:
-    from localize import LINK_LABEL, ROOT, TAG, TOKEN, problem, read, unchanged_prose
+    from localize import LINK_LABEL, ROOT, TAG, TOKEN, command_key, problem, read, unchanged_prose
 
 
 def plain(value):
@@ -45,7 +45,7 @@ def issues(source, translation):
         yield "tekst bez zmian"
     if [m[0] for m in TAG.finditer(source)] != [m[0] for m in TAG.finditer(translation)]:
         yield "inne znaczniki HTML lub ich kolejność"
-    if TOKEN.findall(source) != TOKEN.findall(translation):
+    if list(map(command_key, TOKEN.findall(source))) != list(map(command_key, TOKEN.findall(translation))):
         yield "inne polecenia Foundry lub ich kolejność"
     if GLYPH.findall(source) != GLYPH.findall(translation):
         yield "inne glify akcji"

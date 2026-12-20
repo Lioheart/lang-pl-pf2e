@@ -86,7 +86,7 @@ REVIEWED = {
     "pf2e.campaign-effects.json", "pf2e.classes.json", "pf2e.classfeatures.json",
     "pf2e.conditionitems.json", "pf2e.criticaldeck.json", "pf2e.deities.json",
     "pf2e.equipment-effects.json", "pf2e.equipment-srd.json",
-    "pf2e.familiar-abilities.json",
+    "pf2e.familiar-abilities.json", "pf2e.feat-effects.json",
 }
 
 # Porównano wszystkie pola z EN, ale korekta językowa objęła część opisów.

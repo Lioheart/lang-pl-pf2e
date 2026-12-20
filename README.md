@@ -60,6 +60,18 @@ W wydaniu 8.7.2 kilka rozbieżności wymaga decyzji MG.
 
 W PF2e 8.7.2 [Chowaniec Nieustającej Niedoli](lang/pl/compendium/pf2e.familiar-abilities.json) przedłuża o 1 rundę jeden wybrany negatywny stan. Każde wystąpienie stanu można przedłużyć tylko raz. W [opisie patrona Niechęć](lang/pl/compendium/pf2e.classfeatures.json) efekt obejmuje wszystkie negatywne stany i nie podano ograniczenia liczby użyć. Zachowano obie wersje zgodnie z ich angielskimi źródłami.
 
+### Efekty atutów
+
+W [kompendium efektów atutów](lang/pl/compendium/pf2e.feat-effects.json) sprawdzono 878 wpisów. W wydaniu 8.7.2 dwa z nich, **Złoża Minerałów** i **Postura Tytana**, nie mają pola opisu. Odsyłacze w **Szybkim Wsparciu** i **Postawie Podsycanego Płomienia** prowadzą do samych efektów. Zachowano oryginalne identyfikatory.
+
+Opis **Szaleńczej Postaci** rozróżnia postać z ognia i lodowy wariant Kitsune Zamarzniętego Wiatru zgodnie z atutem. Angielski opis efektu podaje Szybkość lądową 30 stóp i 2k8 obrażeń kłutych od szczęk. Reguła `BattleForm` ustawia 40 stóp i 4k8+7. Polski tekst zachowuje wartości z opisu. Tłumaczenie nie zmienia automatyzacji.
+
+Inne rozbieżności w wydaniu 8.7.2 dotyczą następujących efektów.
+
+- **Wzmocnienie Skrzydeł** daje w efekcie Szybkość latania 30 stóp. Atut podaje 25 stóp.
+- **Młodzieńczy Lot** w opisie efektu uzależnia Szybkość latania od Szybkości lądowej i przewiduje premię +10 stóp. Atut podaje 25 stóp.
+- **Żywa Fortyfikacja** w efekcie daje +1 do KP do początku następnej tury. Akcja daje +1 lub +2 do końca pierwszej tury.
+
 ### Akcje z przygód
 
 W [akcjach z przygód](lang/pl/compendium/pf2e.adventure-specific-actions.json) przyjęto dwie poprawki redakcyjne. W *Recruit Wildlife* sukces odsyła do krytycznego sukcesu, bo tylko tam opisano wspomniany atak wilkoworów. W *Loot the Vaults* podpis „Pas Długiego Życia” odpowiada przedmiotowi wskazanemu przez UUID.

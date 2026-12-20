@@ -57,7 +57,7 @@
                 "Title": "Zamrażająca Amunicja"
             },
             "GlueBullet": {
-                "Text": "Po trafieniu cel otrzymuje karę okolicznościową -10 stóp do wszystkich swoich Szybkości na [[/r 2d4 #rounds]]{2k4 rundy}. Przy trafieniu krytycznym zostaje też @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony}. @UUID[Compendium.pf2e.equipment-effects.Item.dBjXvsLFezo2fGRa]{Efekt: Lepki Pocisk}",
+                "Text": "Po trafieniu cel otrzymuje karę okolicznościową -10 stóp do wszystkich swoich Szybkości na [[/r 2d4 #rundy]]{2k4 rundy}. Przy trafieniu krytycznym zostaje też @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony}. @UUID[Compendium.pf2e.equipment-effects.Item.dBjXvsLFezo2fGRa]{Efekt: Lepki Pocisk}",
                 "Title": "Lepki Pocisk"
             },
             "GravebaneAmmunition": {
@@ -2657,7 +2657,7 @@
                 }
             },
             "Pyrkaion": {
-                "AuraOfSophistryNote": "<p>Stajesz się @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} i zyskujesz podatność 4 na obrażenia mentalne przez [[/gmr 1d4 #rounds]]{1k4 rundy}.</p><p>@UUID[Compendium.pf2e.bestiary-effects.Item.Rr4stNn2zqzspjQu]</p>"
+                "AuraOfSophistryNote": "<p>Stajesz się @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} i zyskujesz podatność 4 na obrażenia mentalne przez [[/gmr 1d4 #rundy]]{1k4 rundy}.</p><p>@UUID[Compendium.pf2e.bestiary-effects.Item.Rr4stNn2zqzspjQu]</p>"
             },
             "QuantiumGolem": {
                 "Type": {
@@ -3092,7 +3092,7 @@
                     "Aloof": "Zdystansowana głowa rzuca zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.aIHY2DArKFweIrpf]{Rozkaz} 5. rangi (@Check[will|dc:42]).",
                     "Ambitious": "Ambitna głowa uzurpuje sobie wyższą pozycję w boskiej hierarchii. Na 1 minutę zyskuje 100 tymczasowych PW. Przez 1 minutę ma również podatność 20 na obrażenia duchowe i nie może ponownie użyć akcji Zajęcie Pozycji.",
                     "Assertive": "Wielka Powódź wykonuje akcję Pływania, a następnie Atak wręcz.",
-                    "Capricious": "Kapryśna głowa przeciwdziała każdemu oddziałującemu na nią efektowi mentalnemu. Efekt przeciwdziałania ma 10. rangę i modyfikator [[/r 1d20+32 #Counteract]]{+32}.",
+                    "Capricious": "Kapryśna głowa przeciwdziała każdemu oddziałującemu na nią efektowi mentalnemu. Efekt przeciwdziałania ma 10. rangę i modyfikator [[/r 1d20+32 #Przeciwdziałanie]]{+32}.",
                     "NoHeadSelected": "Przy każdym pojawieniu się Wielkiej Powodzi na początku walki jedna z głów przejmuje dowodzenie. MG wybiera ją podczas rzutu na inicjatywę. Każda głowa zapewnia inną akcję, z której Wielka Powódź może skorzystać w swojej pierwszej turze każdej rundy (zobacz Skoordynowane Akcje).",
                     "PeoplePleaser": "Głowy naradzają się i na głos uzgadniają, którą istotę obrać za cel. Dopóki ponownie nie użyją akcji Osiągnięcie Porozumienia, ich Ataki zadają tej istocie dodatkowe 20 obrażeń precyzyjnych.",
                     "Perfectionist": "Głowa perfekcjonistka krytykuje istotę w zasięgu swojej aury. Istota wykonuje rzut obronny @Check[will|dc:42]. Jeśli nie odniesie sukcesu, otrzymuje @Damage[9d6[persistent,mental]].",
@@ -4699,7 +4699,7 @@
                     "HalveAuraToggle": "Egida Niewinnych — Zmniejszenie promienia aury o połowę"
                 },
                 "CelestialArmaments": {
-                    "Note": "Gdy trafisz krytycznie tą bronią, cel wykonuje @Check[fortitude|against:class-spell]. Jeśli rzut się nie powiedzie, cel zostaje @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} na [[/r 1d4 #rounds]]{1k4 rundy}."
+                    "Note": "Gdy trafisz krytycznie tą bronią, cel wykonuje @Check[fortitude|against:class-spell]. Jeśli rzut się nie powiedzie, cel zostaje @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} na [[/r 1d4 #rundy]]{1k4 rundy}."
                 },
                 "CelestialRebirth": {
                     "SpellDescriptionAlteration": "Kiedy rzucasz zaklęcie z cechą leczenia i nie jesteś jego celem, odzyskujesz @Damage[(@item.rank)d6[healing]] PW."
@@ -5052,7 +5052,7 @@
                         "Description": "Twój eidolon zionie niszczycielską energią, zadając @Damage[((ceil(@actor.level/2))d6)[@actor.flags.system.breathweapon.breathDamage]|options:area-damage] obrażeń wszystkim stworzeniom na obszarze @Template[line|distance:60]. Każde z nich wykonuje podstawowy rzut obronny na Refleks przeciwko twojemu ST zaklęć."
                     }
                 },
-                "Cooldown": "Następnie twój eidolon nie może ponownie użyć Zionięcia przez [[/r 1d4 #rounds]]{1k4 rundy}.",
+                "Cooldown": "Następnie twój eidolon nie może ponownie użyć Zionięcia przez [[/r 1d4 #rundy]]{1k4 rundy}.",
                 "Scaling": "Na 3. poziomie, a następnie co 2 poziomy, obrażenia wzrastają o 1k6."
             },
             "BrokenChain": {
@@ -5188,7 +5188,7 @@
                     "Description": "Oprócz zwykłych efektów zaklęcie zapewnia tymczasowe PW w liczbie równej połowie twojego poziomu. Nie możesz rzucić tego zaklęcia na siebie."
                 },
                 "StarshotArrow": {
-                    "Note": "Po trafieniu cel otrzymuje karę okolicznościową –10 stóp do wszystkich Szybkości na [[/r 2d4 #Starshot Arrow Duration]]{2k4 rundy}. Przy trafieniu krytycznym zostaje na ten czas unieruchomiony. Może się wyplątać, poświęcając akcję Interakcji. @UUID[Compendium.pf2e.feat-effects.Item.DlCxZAOFmppft3Lh]{Efekt: Gwiezdna Strzała}"
+                    "Note": "Po trafieniu cel otrzymuje karę okolicznościową –10 stóp do wszystkich Szybkości na [[/r 2d4 #Czas działania Gwiezdnej Strzały]]{2k4 rundy}. Przy trafieniu krytycznym zostaje na ten czas unieruchomiony. Może się wyplątać, poświęcając akcję Interakcji. @UUID[Compendium.pf2e.feat-effects.Item.DlCxZAOFmppft3Lh]{Efekt: Gwiezdna Strzała}"
                 }
             },
             "Champion": {
@@ -5714,7 +5714,7 @@
             },
             "CorrosiveBody": {
                 "Note": "Gdy po raz pierwszy w danej rundzie zadasz w ten sposób istocie obrażenia od kwasu, zyskujesz tymczasowe PW. @UUID[Compendium.pf2e.spell-effects.Item.IUxQCyO3EXSkId5F]{Efekt Zaklęcia: Korozyjne Ciało (tymczasowe PW)}",
-                "Note9th": "Gdy po raz pierwszy w danej rundzie zadasz w ten sposób istocie obrażenia od kwasu, zyskujesz [[/r 5d6 #Temporary Hit Points]]{5k6 tymczasowych PW}."
+                "Note9th": "Gdy po raz pierwszy w danej rundzie zadasz w ten sposób istocie obrażenia od kwasu, zyskujesz [[/r 5d6 #Tymczasowe PW]]{5k6 tymczasowych PW}."
             },
             "Cover": {
                 "Greater": "Większa",
@@ -5874,26 +5874,26 @@
             "Dragonblood": {
                 "BreathOfTheDragon": {
                     "Cone": {
-                        "Fortitude": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[cone|distance:15], zadając @Damage[ceil(@actor.level/2)d4[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[fortitude|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Recharge this ability]]{1k4 rundy}.",
-                        "Reflex": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[cone|distance:15], zadając @Damage[ceil(@actor.level/2)d4[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[reflex|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Recharge this ability]]{1k4 rundy}.",
-                        "Will": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[cone|distance:15], zadając @Damage[ceil(@actor.level/2)d4[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[will|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Recharge this ability]]{1k4 rundy}."
+                        "Fortitude": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[cone|distance:15], zadając @Damage[ceil(@actor.level/2)d4[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[fortitude|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Odnowienie zdolności]]{1k4 rundy}.",
+                        "Reflex": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[cone|distance:15], zadając @Damage[ceil(@actor.level/2)d4[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[reflex|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Odnowienie zdolności]]{1k4 rundy}.",
+                        "Will": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[cone|distance:15], zadając @Damage[ceil(@actor.level/2)d4[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[will|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Odnowienie zdolności]]{1k4 rundy}."
                     },
                     "Line": {
-                        "Fortitude": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[line|distance:30], zadając @Damage[ceil(@actor.level/2)d4[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[fortitude|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Recharge this ability]]{1k4 rundy}.",
-                        "Reflex": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[line|distance:30], zadając @Damage[ceil(@actor.level/2)d4[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[reflex|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Recharge this ability]]{1k4 rundy}.",
-                        "Will": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[line|distance:30], zadając @Damage[ceil(@actor.level/2)d4[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[will|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Recharge this ability]]{1k4 rundy}."
+                        "Fortitude": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[line|distance:30], zadając @Damage[ceil(@actor.level/2)d4[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[fortitude|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Odnowienie zdolności]]{1k4 rundy}.",
+                        "Reflex": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[line|distance:30], zadając @Damage[ceil(@actor.level/2)d4[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[reflex|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Odnowienie zdolności]]{1k4 rundy}.",
+                        "Will": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[line|distance:30], zadając @Damage[ceil(@actor.level/2)d4[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[will|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Odnowienie zdolności]]{1k4 rundy}."
                     }
                 },
                 "FormidableBreath": {
                     "Cone": {
-                        "Fortitude": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[cone|distance:30], zadając @Damage[ceil(@actor.level/2)d6[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[fortitude|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Recharge this ability]]{1k4 rundy}.",
-                        "Reflex": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[cone|distance:30], zadając @Damage[ceil(@actor.level/2)d6[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[reflex|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Recharge this ability]]{1k4 rundy}.",
-                        "Will": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[cone|distance:30], zadając @Damage[ceil(@actor.level/2)d6[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[will|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Recharge this ability]]{1k4 rundy}."
+                        "Fortitude": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[cone|distance:30], zadając @Damage[ceil(@actor.level/2)d6[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[fortitude|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Odnowienie zdolności]]{1k4 rundy}.",
+                        "Reflex": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[cone|distance:30], zadając @Damage[ceil(@actor.level/2)d6[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[reflex|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Odnowienie zdolności]]{1k4 rundy}.",
+                        "Will": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[cone|distance:30], zadając @Damage[ceil(@actor.level/2)d6[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[will|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Odnowienie zdolności]]{1k4 rundy}."
                     },
                     "Line": {
-                        "Fortitude": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[line|distance:60], zadając @Damage[ceil(@actor.level/2)d6[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[fortitude|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Recharge this ability]]{1k4 rundy}.",
-                        "Reflex": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[line|distance:60], zadając @Damage[ceil(@actor.level/2)d6[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[reflex|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Recharge this ability]]{1k4 rundy}.",
-                        "Will": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[line|distance:60], zadając @Damage[ceil(@actor.level/2)d6[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[will|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Recharge this ability]]{1k4 rundy}."
+                        "Fortitude": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[line|distance:60], zadając @Damage[ceil(@actor.level/2)d6[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[fortitude|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Odnowienie zdolności]]{1k4 rundy}.",
+                        "Reflex": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[line|distance:60], zadając @Damage[ceil(@actor.level/2)d6[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[reflex|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Odnowienie zdolności]]{1k4 rundy}.",
+                        "Will": "Dzięki cechom odziedziczonym po smoczym przodku możesz zionąć strumieniem energii na obszarze @Template[line|distance:60], zadając @Damage[ceil(@actor.level/2)d6[@actor.flags.system.dragonblood.damageType]|options:area-damage] obrażeń. Każda istota na tym obszarze musi wykonać @Check[will|against:class-spell|basic]. Nie możesz ponownie użyć tej zdolności przez [[/r 1d4 #Odnowienie zdolności]]{1k4 rundy}."
                     }
                 },
                 "HeartOfEarth": {
@@ -5911,7 +5911,7 @@
             "Dragonet": {
                 "DragonetBreath": {
                     "Description": {
-                        "Base": "Rozwijasz swoje magiczne zionięcie. Używasz Zionięcia Smoczątka właściwego dla twojego dziedzictwa. Zionięcie zyskuje cechy wymienione w nawiasie. Jego ST to twoje klasowe ST lub ST zaklęć, zależnie od tego, które jest wyższe. Po użyciu Zionięcia Smoczątka musisz odczekać [[/r 1d4 #Recharge Dragonet Breath]]{1k4 rundy}, zanim użyjesz go ponownie.",
+                        "Base": "Rozwijasz swoje magiczne zionięcie. Używasz Zionięcia Smoczątka właściwego dla twojego dziedzictwa. Zionięcie zyskuje cechy wymienione w nawiasie. Jego ST to twoje klasowe ST lub ST zaklęć, zależnie od tego, które jest wyższe. Po użyciu Zionięcia Smoczątka musisz odczekać [[/r 1d4 #Odnowienie Zionięcia Smoczątka]]{1k4 rundy}, zanim użyjesz go ponownie.",
                         "FeyDragonet": "**Wróżkowe Smoczątko** (tajemny, trucizna) Zioniesz gazem wywołującym euforię na obszarze @Template[type:cone|distance:15]. Każda istota na tym obszarze wykonuje @Check[fortitude|against:class-spell|options:area-effect,inflicts:stupefied|traits:arcane,poison]. Jeśli rzut się nie powiedzie, otrzymuje na 1 rundę stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}.",
                         "HomingDrake": "**Namierzające Smoczydło** (kwas) Wypluwasz żrącą ślinę na obszarze @Template[type:line|distance:30], zadając @Damage[(ceil(@actor.level/2))d4[acid]|options:area-damage] obrażeń. Istoty na tym obszarze wykonują @Check[reflex|against:class-spell|basic|options:area-effect,damage:material:silver|traits:acid]. Na 3. poziomie i co 2 kolejne poziomy obrażenia wzrastają o 1k4.",
                         "HouseDrake": "**Udomowione Smoczydło** (tajemny, mentalny) Zioniesz srebrzystą mgłą na obszarze @Template[type:cone|distance:15], zadając @Damage[(ceil(@actor.level/2))d4[mental]|options:area-damage] obrażeń. Istoty na tym obszarze wykonują @Check[will|against:class-spell|options:area-effect|traits:arcane,mental]. Na potrzeby podatności mgłę traktuje się jak srebro. Na 3. poziomie i co 2 kolejne poziomy obrażenia wzrastają o 1k4.",
@@ -5930,14 +5930,14 @@
             "DragonForm": {
                 "DragonBreath": {
                     "cone": {
-                        "fortitude": "Zioniesz śmiercionośną magiczną energią na obszarze @Template[type:cone|distance:30]. Każda istota na tym obszarze otrzymuje @Damage[10d6|options:area-damage] obrażeń i wykonuje @Check[fortitude|basic|options:area-effect] przeciwko twojemu ST zaklęć. Po użyciu Smoczego Zionięcia musisz odczekać [[/r 1d4 #Recharge Dragon Breath]]{1k4 rundy}, zanim użyjesz go ponownie.",
-                        "reflex": "Zioniesz śmiercionośną magiczną energią na obszarze @Template[type:cone|distance:30]. Każda istota na tym obszarze otrzymuje @Damage[10d6|options:area-damage] obrażeń i wykonuje @Check[reflex|basic|options:area-effect] przeciwko twojemu ST zaklęć. Po użyciu Smoczego Zionięcia musisz odczekać [[/r 1d4 #Recharge Dragon Breath]]{1k4 rundy}, zanim użyjesz go ponownie.",
-                        "will": "Zioniesz śmiercionośną magiczną energią na obszarze @Template[type:cone|distance:30]. Każda istota na tym obszarze otrzymuje @Damage[10d6|options:area-damage] obrażeń i wykonuje @Check[will|basic|options:area-effect] przeciwko twojemu ST zaklęć. Po użyciu Smoczego Zionięcia musisz odczekać [[/r 1d4 #Recharge Dragon Breath]]{1k4 rundy}, zanim użyjesz go ponownie."
+                        "fortitude": "Zioniesz śmiercionośną magiczną energią na obszarze @Template[type:cone|distance:30]. Każda istota na tym obszarze otrzymuje @Damage[10d6|options:area-damage] obrażeń i wykonuje @Check[fortitude|basic|options:area-effect] przeciwko twojemu ST zaklęć. Po użyciu Smoczego Zionięcia musisz odczekać [[/r 1d4 #Odnowienie Smoczego Zionięcia]]{1k4 rundy}, zanim użyjesz go ponownie.",
+                        "reflex": "Zioniesz śmiercionośną magiczną energią na obszarze @Template[type:cone|distance:30]. Każda istota na tym obszarze otrzymuje @Damage[10d6|options:area-damage] obrażeń i wykonuje @Check[reflex|basic|options:area-effect] przeciwko twojemu ST zaklęć. Po użyciu Smoczego Zionięcia musisz odczekać [[/r 1d4 #Odnowienie Smoczego Zionięcia]]{1k4 rundy}, zanim użyjesz go ponownie.",
+                        "will": "Zioniesz śmiercionośną magiczną energią na obszarze @Template[type:cone|distance:30]. Każda istota na tym obszarze otrzymuje @Damage[10d6|options:area-damage] obrażeń i wykonuje @Check[will|basic|options:area-effect] przeciwko twojemu ST zaklęć. Po użyciu Smoczego Zionięcia musisz odczekać [[/r 1d4 #Odnowienie Smoczego Zionięcia]]{1k4 rundy}, zanim użyjesz go ponownie."
                     },
                     "line": {
-                        "fortitude": "Zioniesz śmiercionośną magiczną energią na obszarze @Template[type:line|distance:100]. Każda istota na tym obszarze otrzymuje @Damage[10d6|options:area-damage] obrażeń i wykonuje @Check[fortitude|basic|options:area-effect] przeciwko twojemu ST zaklęć. Po użyciu Smoczego Zionięcia musisz odczekać [[/r 1d4 #Recharge Dragon Breath]]{1k4 rundy}, zanim użyjesz go ponownie.",
-                        "reflex": "Zioniesz śmiercionośną magiczną energią na obszarze @Template[type:line|distance:100]. Każda istota na tym obszarze otrzymuje @Damage[10d6|options:area-damage] obrażeń i wykonuje @Check[reflex|basic|options:area-effect] przeciwko twojemu ST zaklęć. Po użyciu Smoczego Zionięcia musisz odczekać [[/r 1d4 #Recharge Dragon Breath]]{1k4 rundy}, zanim użyjesz go ponownie.",
-                        "will": "Zioniesz śmiercionośną magiczną energią na obszarze @Template[type:line|distance:100]. Każda istota na tym obszarze otrzymuje @Damage[10d6|options:area-damage] obrażeń i wykonuje @Check[will|basic|options:area-effect] przeciwko twojemu ST zaklęć. Po użyciu Smoczego Zionięcia musisz odczekać [[/r 1d4 #Recharge Dragon Breath]]{1k4 rundy}, zanim użyjesz go ponownie."
+                        "fortitude": "Zioniesz śmiercionośną magiczną energią na obszarze @Template[type:line|distance:100]. Każda istota na tym obszarze otrzymuje @Damage[10d6|options:area-damage] obrażeń i wykonuje @Check[fortitude|basic|options:area-effect] przeciwko twojemu ST zaklęć. Po użyciu Smoczego Zionięcia musisz odczekać [[/r 1d4 #Odnowienie Smoczego Zionięcia]]{1k4 rundy}, zanim użyjesz go ponownie.",
+                        "reflex": "Zioniesz śmiercionośną magiczną energią na obszarze @Template[type:line|distance:100]. Każda istota na tym obszarze otrzymuje @Damage[10d6|options:area-damage] obrażeń i wykonuje @Check[reflex|basic|options:area-effect] przeciwko twojemu ST zaklęć. Po użyciu Smoczego Zionięcia musisz odczekać [[/r 1d4 #Odnowienie Smoczego Zionięcia]]{1k4 rundy}, zanim użyjesz go ponownie.",
+                        "will": "Zioniesz śmiercionośną magiczną energią na obszarze @Template[type:line|distance:100]. Każda istota na tym obszarze otrzymuje @Damage[10d6|options:area-damage] obrażeń i wykonuje @Check[will|basic|options:area-effect] przeciwko twojemu ST zaklęć. Po użyciu Smoczego Zionięcia musisz odczekać [[/r 1d4 #Odnowienie Smoczego Zionięcia]]{1k4 rundy}, zanim użyjesz go ponownie."
                     }
                 }
             },
@@ -6245,7 +6245,7 @@
                     "Note": {
                         "Acid": "Po trafieniu cel ma @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}.",
                         "Cold": "Przy trafieniu cel otrzymuje na 1 minutę karę statusową –10 stóp do wszystkich Szybkości (@UUID[Compendium.pf2e.equipment-effects.Item.s79LDAwEZex6sy14]{Efekt: Smoczydłowy Sztucer (Zimno)}).",
-                        "Electricity": "Po trafieniu cel zostaje @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} i @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} na [[/r 1d4 #rounds]]{1k4 rundy}.",
+                        "Electricity": "Po trafieniu cel zostaje @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} i @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} na [[/r 1d4 #rundy]]{1k4 rundy}.",
                         "Fire": "Przy trafieniu cel zostaje odepchnięty na odległość 10 stóp od ciebie, a jeśli znajduje się na ziemi, @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewraca się}.",
                         "Poison": "Po trafieniu cel otrzymuje na 1 minutę stany @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} i @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1}."
                     }
@@ -7407,7 +7407,7 @@
                     "Vitriol": "Witriol (Kwas)"
                 },
                 "Overdrive": {
-                    "CriticalFailure": "Ups! Coś wybucha. Otrzymujesz @Damage[(ceil(@actor.level / 2))[@actor.flags.system.inventor.explode]|immutable|name:PF2E.SpecificRule.Inventor.Innovation.MalfunctionDamage] obrażeń. Przez [[/r 1d4 #Recharge Overdrive]]{1k4 rundy} twoje urządzenia wracają do stanu wyjściowego i nie możesz ponownie użyć Podkręcenia.",
+                    "CriticalFailure": "Ups! Coś wybucha. Otrzymujesz @Damage[(ceil(@actor.level / 2))[@actor.flags.system.inventor.explode]|immutable|name:PF2E.SpecificRule.Inventor.Innovation.MalfunctionDamage] obrażeń. Przez [[/r 1d4 #Odnowienie Podkręcenia]]{1k4 rundy} twoje urządzenia wracają do stanu wyjściowego i nie możesz ponownie użyć Podkręcenia.",
                     "CriticalSuccess": "Twoje urządzenia osiągają niezwykłą wydajność zwaną krytycznym @UUID[Compendium.pf2e.feat-effects.Item.1XlJ9xLzL19GHoOL]{Podkręceniem}, co znacznie wzmacnia twoje ataki.",
                     "Failure": "Twoje urządzenia niepokojąco wyją i zaczynają dymić. Twoje Ataki zadają 1 dodatkowy punkt obrażeń od ognia. @UUID[Compendium.pf2e.feat-effects.Item.1XlJ9xLzL19GHoOL]{Podkręcenie}",
                     "FireDamage": "Podkręcenie: Obrażenia od ognia",
@@ -9006,7 +9006,7 @@
                 "Note": "Atakujący otrzymuje @Damage[3d6[fire]] obrażeń."
             },
             "SpellEffectGluttonsJaw": {
-                "Text": "Jeśli trafisz szczękami i zadasz obrażenia, zyskujesz [[/r (ceil(@item.level/2))d6 #Temporary Hit Points]] tymczasowych PW."
+                "Text": "Jeśli trafisz szczękami i zadasz obrażenia, zyskujesz [[/r (ceil(@item.level/2))d6 #Tymczasowe PW]] tymczasowych PW."
             },
             "SpellEffectKgalaserkesAxes": {
                 "ToggleLabel": "Topory Kgalaserke — Obrażenia zadane przez cel"
@@ -9078,9 +9078,9 @@
                     "Success": "Trafione odbicie zostaje zniszczone."
                 },
                 "Images": {
-                    "One": "Gdy pozostaje jedno odbicie, szansa na trafienie celu wynosi 1 na 2 (wynik 1–3 na [[/r 1d6 #Mirror Image]]).",
-                    "Three": "Gdy pozostają wszystkie trzy odbicia, szansa na trafienie celu wynosi 1 na 4 (wynik 1 na [[/r 1d4 #Mirror Image]]).",
-                    "Two": "Gdy pozostają dwa odbicia, szansa na trafienie celu wynosi 1 na 3 (wynik 1–2 na [[/r 1d6 #Mirror Image]])."
+                    "One": "Gdy pozostaje jedno odbicie, szansa na trafienie celu wynosi 1 na 2 (wynik 1–3 na [[/r 1d6 #Lustrzane Odbicie]]).",
+                    "Three": "Gdy pozostają wszystkie trzy odbicia, szansa na trafienie celu wynosi 1 na 4 (wynik 1 na [[/r 1d4 #Lustrzane Odbicie]]).",
+                    "Two": "Gdy pozostają dwa odbicia, szansa na trafienie celu wynosi 1 na 3 (wynik 1–2 na [[/r 1d6 #Lustrzane Odbicie]])."
                 },
                 "Title": "Lustrzane Odbicie"
             },
@@ -9564,12 +9564,12 @@
                         "DragonBreath": {
                             "Description": {
                                 "Cone": {
-                                    "Base": "Twój eidolon zionie niszczycielską energią, która zadaje @Damage[(ceil(@actor.level / 2))d6[untyped]|options:area-damage] obrażeń wszystkim stworzeniom na obszarze @Template[type:cone|distance:30] (rzut obronny na @Check[reflex|basic|options:area-effect] przeciwko twojemu ST zaklęć). Eidolon nie może ponownie użyć Smoczego Zionięcia przez kolejne [[/r 1d4 #Recharge Dragon Breath]]{1k4 rundy}. Na 3. poziomie i co 2 poziomy później obrażenia zwiększają się o 1k6.",
-                                    "Double": "Twój eidolon zionie niszczycielską energią, która zadaje @Damage[(ceil(@actor.level / 2)*2)d6[untyped]|options:area-damage] obrażeń wszystkim stworzeniom na obszarze @Template[type:cone|distance:60] (rzut obronny na @Check[reflex|basic|options:area-effect] przeciwko twojemu ST zaklęć). Eidolon nie może ponownie użyć Smoczego Zionięcia przez kolejne [[/r 1d4 #Recharge Dragon Breath]]{1k4 rundy}. Na 3. poziomie i co 2 poziomy później obrażenia zwiększają się o 1k6."
+                                    "Base": "Twój eidolon zionie niszczycielską energią, która zadaje @Damage[(ceil(@actor.level / 2))d6[untyped]|options:area-damage] obrażeń wszystkim stworzeniom na obszarze @Template[type:cone|distance:30] (rzut obronny na @Check[reflex|basic|options:area-effect] przeciwko twojemu ST zaklęć). Eidolon nie może ponownie użyć Smoczego Zionięcia przez kolejne [[/r 1d4 #Odnowienie Smoczego Zionięcia]]{1k4 rundy}. Na 3. poziomie i co 2 poziomy później obrażenia zwiększają się o 1k6.",
+                                    "Double": "Twój eidolon zionie niszczycielską energią, która zadaje @Damage[(ceil(@actor.level / 2)*2)d6[untyped]|options:area-damage] obrażeń wszystkim stworzeniom na obszarze @Template[type:cone|distance:60] (rzut obronny na @Check[reflex|basic|options:area-effect] przeciwko twojemu ST zaklęć). Eidolon nie może ponownie użyć Smoczego Zionięcia przez kolejne [[/r 1d4 #Odnowienie Smoczego Zionięcia]]{1k4 rundy}. Na 3. poziomie i co 2 poziomy później obrażenia zwiększają się o 1k6."
                                 },
                                 "Line": {
-                                    "Base": "Twój eidolon zionie niszczycielską energią, która zadaje @Damage[(ceil(@actor.level / 2))d6[untyped]|options:area-damage] obrażeń wszystkim stworzeniom na obszarze @Template[type:line|distance:60] (rzut obronny na @Check[reflex|basic|options:area-effect] przeciwko twojemu ST zaklęć). Eidolon nie może ponownie użyć Smoczego Zionięcia przez kolejne [[/r 1d4 #Recharge Dragon Breath]]{1k4 rundy}. Na 3. poziomie i co 2 poziomy później obrażenia zwiększają się o 1k6.",
-                                    "Double": "Twój eidolon zionie niszczycielską energią, która zadaje @Damage[(ceil(@actor.level / 2)*2)d6[untyped]|options:area-damage] obrażeń wszystkim stworzeniom na obszarze @Template[type:line|distance:120] (rzut obronny na @Check[reflex|basic|options:area-effect] przeciwko twojemu ST zaklęć). Eidolon nie może ponownie użyć Smoczego Zionięcia przez kolejne [[/r 1d4 #Recharge Dragon Breath]]{1k4 rundy}. Na 3. poziomie i co 2 poziomy później obrażenia zwiększają się o 1k6."
+                                    "Base": "Twój eidolon zionie niszczycielską energią, która zadaje @Damage[(ceil(@actor.level / 2))d6[untyped]|options:area-damage] obrażeń wszystkim stworzeniom na obszarze @Template[type:line|distance:60] (rzut obronny na @Check[reflex|basic|options:area-effect] przeciwko twojemu ST zaklęć). Eidolon nie może ponownie użyć Smoczego Zionięcia przez kolejne [[/r 1d4 #Odnowienie Smoczego Zionięcia]]{1k4 rundy}. Na 3. poziomie i co 2 poziomy później obrażenia zwiększają się o 1k6.",
+                                    "Double": "Twój eidolon zionie niszczycielską energią, która zadaje @Damage[(ceil(@actor.level / 2)*2)d6[untyped]|options:area-damage] obrażeń wszystkim stworzeniom na obszarze @Template[type:line|distance:120] (rzut obronny na @Check[reflex|basic|options:area-effect] przeciwko twojemu ST zaklęć). Eidolon nie może ponownie użyć Smoczego Zionięcia przez kolejne [[/r 1d4 #Odnowienie Smoczego Zionięcia]]{1k4 rundy}. Na 3. poziomie i co 2 poziomy później obrażenia zwiększają się o 1k6."
                                 }
                             },
                             "Label": "Smocze Zionięcie"

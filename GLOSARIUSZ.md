@@ -268,6 +268,18 @@ Zachowaj rodzaj premii podany dla konkretnego wariantu przedmiotu. Zwykłe Żwaw
 
 W wierszu „Źródło efektu” stosuj nazwę przedmiotu z indeksu wraz z oznaczeniem wariantu. W opisie przedmiotu podpis odsyłacza do efektu powinien odpowiadać nazwie z działu „Efekty Ekwipunku”. W polach `badges` zachowaj kolejność etykiet, a w `rules` indeksy reguł.
 
+## Efekty atutów
+
+| EN | PL | Użycie |
+|---|---|---|
+| Granted by | Źródło efektu | Sprawdź nazwę atutu, akcji lub zdolności wskazanej przez UUID. |
+| Ephemeral Effect | Efekt chwilowy | Działa podczas rozstrzygania konkretnego rzutu lub zdarzenia. |
+| Stance | Postawa | W nazwie wystarczy jedna „Postawa”, np. *Stance: Cobra Stance* to „Postawa Kobry”. |
+| Mild / Moderate / Severe Backlash | Łagodna / Umiarkowana / Silna reakcja zwrotna | W etykietach wpisz sam przymiotnik w rodzaju żeńskim. |
+| Minor / Moderate / Major / Extreme Curse | Drobna / Umiarkowana / Poważna / Ekstremalna klątwa | Stopnie dawnych klątw wyroczni. Zachowaj kolejność w `badges`. |
+| Spiritsense | Wyczuwanie duchów | Zmysł nieprecyzyjny uzyskiwany m.in. dzięki Wzrokowi Dusz. |
+| Counteract / Counteract Check | Przeciwdziałanie / Test przeciwdziałania | Tej samej terminologii używaj w podpisach rzutów po `#`. |
+
 ## Zasady redakcyjne
 
 - W nazwie wpisu stosuj formę z indeksu. W zdaniu odmieniaj ją naturalnie, np. „próba Przywołania Wiedzy”. Przy zmianie nazwy sprawdź też podpisy łączy i pola efektów.
@@ -275,4 +287,5 @@ W wierszu „Źródło efektu” stosuj nazwę przedmiotu z indeksu wraz z oznac
 - Zachowaj wartość stanu, np. „Przestraszony 2”. Rozróżniaj poziom postaci i rangę zaklęcia. „Sukces poprawia się o jeden stopień” oznacza zmianę wyniku, a nie dodanie premii do rzutu.
 - W zwykłym tekście stosuj polskie jednostki i zapis „1k6”. W kodzie rzutu zachowaj angielskie litery, parametry i wartości. Odległość w stopach pozostaje punktem odniesienia dla siatki. Karty zaklęć pokazują również przelicznik gry 5 stóp ≈ 1,5 m.
 - W `@UUID[…]{Podpis}` tłumacz podpis, zachowując identyfikator. Zachowuj też parametry takie jak `{actor}`, `@Check[…]`, `@Damage[…]`, `@Localize[…]`, `@Embed[…]` i `[[/act …]]`.
+- Zachowuj wszystkie nawiasy kwadratowe dokładnie jak w oryginale. W poleceniu rzutu tłumacz cały podpis po `#`, nawet jeśli składa się z kilku słów. Zachowaj polecenie, formułę, znak `#` i liczby. Przykładowo `[[/r 1d20+28 #Counteract]]` → `[[/r 1d20+28 #Przeciwdziałanie]]`, a `[[/r 1d20+17 #Counteract Check]]` → `[[/r 1d20+17 #Test przeciwdziałania]]`. W odsyłaczu `@UUID[…#…]` część po `#` jest elementem adresu i zostaje bez zmian.
 - Nie zmieniaj kluczy Babele, identyfikatorów, formuł, predykatów ani nazw plików. Po edycji uruchom `python3 tools/localize.py check` i `python3 tools/report.py`. Indeks odtwarza się z katalogów EN i PL.

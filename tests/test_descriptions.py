@@ -2,10 +2,40 @@ import re
 import unittest
 from tools.check_descriptions import decode, issues, spreadsheet_cell
 from tools.interface import check_text
-from tools.localize import ROOT, leaves, read
+from tools.localize import ROLL_LABEL, ROOT, TOKEN, UI_FILES, leaves, read, square_brackets
+from tools.report import REVIEWED
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_feat_effects(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.feat-effects.json")
+            for locale in ("en", "pl")
+        ]
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        glossary = read(ROOT / "glossary.json")
+        effects = glossary["Efekty Atutów"]
+        feats = set(glossary["Atuty"].values())
+        feat_link = re.compile(r"@UUID\[Compendium\.pf2e\.feats-srd\.Item\.\w+\]\{([^}]+)\}")
+        for key, entry in source["entries"].items():
+            with self.subTest(effect=key):
+                localized = translated["entries"][key]
+                self.assertEqual(localized["name"], effects[entry["name"]])
+                fields = dict(leaves(localized))
+                for path, text in leaves(entry):
+                    label = fields[path]
+                    check_text((key, *path), text, label)
+                    if text == label:
+                        # Klucze lokalizacji Foundry oraz wspólna dla obu języków ranga.
+                        self.assertRegex(text, r"^(?:PF2E\.Weapon\.Base\.|TYPES\.Item\.|@Localize\[|Adept$)")
+                    if path == ("description",):
+                        self.assertEqual(list(issues(text, label)), [])
+                        if text.startswith("<p>Granted by "):
+                            self.assertTrue(label.startswith("<p>Źródło efektu: "))
+                        for caption in feat_link.findall(label):
+                            self.assertIn(caption, feats)
+
     def test_familiar_abilities(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.familiar-abilities.json")
@@ -244,6 +274,48 @@ class DescriptionTests(unittest.TestCase):
         pl = "<p>@UUID[y]{Sojusznik} trafia w @UUID[x]{cel}.</p>"
         self.assertTrue(any("kolejność" in reason for reason in issues(en, pl)))
         self.assertIn("tekst bez zmian", list(issues(en, en.replace("Target", "Cel"))))
+
+    def test_roll_labels(self):
+        for source, translated in [
+            ("[[/r 1d20+28 #Counteract]]", "[[/r 1d20+28 #Przeciwdziałanie]]"),
+            ("[[/r {1d20+9}#Counteract Check]]", "[[/r {1d20+9}#Test przeciwdziałania]]"),
+            ("[[/gmr 1d4 #Recharge Breath Weapon]]", "[[/gmr 1d4 #Odnowienie zionięcia]]"),
+            ("[[/br 1d6 #Stage 2]]{days}", "[[/br 1d6 #Etap 2]]{dni}"),
+        ]:
+            with self.subTest(roll=source):
+                check_text(("roll",), source, translated)
+                self.assertEqual(list(issues(source, translated)), [])
+        roll = "[[/r 1d20+28 #Counteract]]"
+        for altered in ["[[/r 1d20+29 #Przeciwdziałanie]]", "[[/r 1d20+28 #]]",
+                        "[[/r 1d20+28 #Przeciwdziałanie]", "[[/br 1d20+28 #Przeciwdziałanie]]",
+                        "[[/r 1d20+28 #Etap 2]]", "[[/r 1d20+28]]",
+                        "[[/r 1d20+28 #Przeciwdziałanie]]]"]:
+            with self.subTest(altered=altered):
+                self.assertTrue(list(issues(roll, altered)))
+                with self.assertRaises(ValueError):
+                    check_text(("roll",), roll, altered)
+
+    def test_reviewed_brackets_and_roll_labels(self):
+        ui_sources = {target: source for source, target in UI_FILES.items()}
+
+        def labels(text):
+            return [match["label"].strip() for token in TOKEN.findall(text)
+                    if (match := ROLL_LABEL.fullmatch(token))]
+
+        for name in sorted(REVIEWED):
+            folder = "" if name in ui_sources else "compendium"
+            source = read(ROOT / "lang/en" / folder / ui_sources.get(name, name))
+            translated = dict(leaves(read(ROOT / "lang/pl" / folder / name)))
+            for path, text in leaves(source):
+                label = translated[path]
+                if "[" not in text and "[" not in label and "]" not in text and "]" not in label:
+                    continue
+                with self.subTest(file=name, field=path):
+                    self.assertEqual(square_brackets(text), square_brackets(label))
+                    if "#" in text and "[[" in text:
+                        check_text(path, text, label)
+                        for en, pl in zip(labels(text), labels(label), strict=True):
+                            self.assertNotEqual(en, pl)
 
     def test_action_glyph_and_dice_with_identical_numbers(self):
         en = '<p>Activate <span class="action-glyph">r</span> for 2d6 damage.</p>'

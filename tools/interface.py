@@ -6,10 +6,10 @@ from zipfile import ZipFile
 
 if __package__:
     from .check_descriptions import GLYPH, dice, modifiers, numbers, plain
-    from .localize import LINK_LABEL, ROOT, TOKEN, UI_FILES, balanced, compare, leaves, read
+    from .localize import LINK_LABEL, ROOT, TOKEN, UI_FILES, balanced, command_key, compare, leaves, read, square_brackets
 else:
     from check_descriptions import GLYPH, dice, modifiers, numbers, plain
-    from localize import LINK_LABEL, ROOT, TOKEN, UI_FILES, balanced, compare, leaves, read
+    from localize import LINK_LABEL, ROOT, TOKEN, UI_FILES, balanced, command_key, compare, leaves, read, square_brackets
 
 from pf2e import language_sources
 
@@ -21,11 +21,13 @@ def check_text(path, source, translation):
             # Zmienne, np. {grade} i {base}, mogą zmienić kolejność w zdaniu.
             if not token[0].startswith("{"):
                 label = LINK_LABEL.match(value, token.end())
-                yield token[0], numbers(label[0]) if label else None
+                yield command_key(token[0]), numbers(label[0]) if label else None
 
     key = ".".join(path)
     if not balanced(translation):
         raise ValueError(f"{key} – niedomknięty HTML")
+    if square_brackets(source) != square_brackets(translation):
+        raise ValueError(f"{key} – zmienione nawiasy kwadratowe")
     if list(commands(source)) != list(commands(translation)):
         raise ValueError(f"{key} – zmieniona kolejność poleceń, podpisy lub ich wartości")
     if GLYPH.findall(source) != GLYPH.findall(translation):

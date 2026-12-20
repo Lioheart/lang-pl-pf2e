@@ -147,6 +147,15 @@ class LocalizationTest(unittest.TestCase):
         self.assertEqual(restore(a + b, b + a), b + a)
         self.assertIsNone(restore(a, b))
 
+    def test_roll_label_during_link_restoration(self):
+        link = "@UUID[Compendium.pf2e.actionspf2e.Item.wt6jdjjje16Nx34f]"
+        source = "[[/r 1d20+17 #Counteract Check]] " + link
+        translated = "[[/r 1d20+17 #Test przeciwdziałania]] " + link
+        self.assertIsNone(problem(source, translated))
+        self.assertEqual(restore(source, translated.replace(".Item.", ".")), translated)
+        self.assertTrue(problem("@UUID[JournalEntry.id#rules]", "@UUID[JournalEntry.id#zasady]"))
+        self.assertTrue(problem("[[/act grapple #Test]]", "[[/act grapple #Próba]]"))
+
     def test_duplicate_keys_and_invalid_structure(self):
         path = self.root / "bad.json"
         path.write_text('{"X": "a", "X": "b"}', encoding="utf-8")
