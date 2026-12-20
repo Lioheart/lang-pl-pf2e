@@ -72,6 +72,17 @@ W wydaniu 8.7.2 u **Owocowego Leszego** liczba kości leczenia w formule rośnie
 
 Opisy na kartach zachowują zasady z odpowiedniej wersji postaci. Na przykład na 1. i 3. poziomie Szał Amiri nakłada karę –1 do KP. Na 5. i 7. poziomie opis Szału pomija tę karę i inaczej określa, kiedy można ponownie zyskać tymczasowe PW.
 
+### Dzienniki
+
+W [siedmiu dziennikach](lang/pl/compendium/pf2e.journals.json) PF2e 8.7.2 jest łącznie 539 stron, z czego 535 zawiera pole `text`. Cztery strony mają tylko tytuł. W [raporcie](RAPORT.md) teksty stron wliczają się do kolumny „Wszystkie pola EN = PL”. [Glosariusz](GLOSARIUSZ.md#dzienniki) opisuje zasady zapisu tytułów, odsyłaczy i rzutów.
+
+W źródle występuje kilka rozbieżności istotnych przy grze.
+
+- **Poszukiwacz Niebios Jalmeri** ma do wyboru dwa atuty, ale oba odsyłacze wskazują Zaklęcia Qi. Zachowano oba identyfikatory.
+- W opisie **Gwiezdnego Wartownika** dwa różne zaklęcia mają ten sam podpis. Drugi podpis poprawiono na „Atak Lśniących Gwiazd” zgodnie z identyfikatorem zaklęcia.
+- Niektóre nagłówki klas różnią się od zdolności osadzonych przez `@Embed`. U **Przywoływacza** pod „Bliźniaczymi Niszczycielami” jest Wspólny Refleks, a u **Wiedźmy** pod „Wolą Ucznia” jest Specjalizacja w Broni. U **Wynalazcy** i **Taumaturga** pod „Determinacją” jest Dwojaka Wola. Zachowano polecenia z wydania systemu.
+- W **Automatycznym Zwiększaniu Premii** tabela na 17. poziomie podaje dwie umiejętności z premią +1, a opis wyboru na 20. poziomie mówi o trzech. W **Efektach Pogodowych** przedziały temperatur częściowo na siebie zachodzą. W obu miejscach zachowano wartości źródłowe.
+
 ### Zagrożenia i pułapki
 
 W [kompendium zagrożeń](lang/pl/compendium/pf2e.hazards.json) sprawdzono 53 zagrożenia i 80 osadzonych wpisów. W **Wyrzutni Włóczni** akcja i atak mają tę samą nazwę, dlatego Babele rozróżnia je po identyfikatorach. W **Uścisku Potępionych** nawet przy krytycznym sukcesie stworzenie zyskuje stan Potępiony 1, zgodnie ze źródłem PF2e 8.7.2.

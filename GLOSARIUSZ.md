@@ -46,6 +46,20 @@ Na [kartach postaci](lang/pl/compendium/pf2e.iconics.json) poziom podajemy po im
 | Construct Companion | Towarzysz Konstrukt | Rozróżniaj go od zwierzęcego towarzysza i chowańca. |
 | Scroll of Invisibility (Rank 2) | Zwój z zaklęciem „Niewidzialność” (2. ranga) | Nazwę zaklęcia na zwoju lub różdżce sprawdź w dziale „Zaklęcia”. |
 
+## Dzienniki
+
+| EN | PL | Użycie |
+|---|---|---|
+| Ancestry / Versatile Heritage | Pochodzenie / Dziedzictwo wszechstronne | W indeksie i tytule strony stosuj nazwę z kompendium pochodzeń. |
+| Archetype / Class Archetype | Archetyp / Archetyp klasowy | Strona opisuje np. Gwiezdnego Wartownika. Odpowiadający jej atut to „Archetyp Gwiezdnego Wartownika”. |
+| Additional Feats | Dodatkowe Atuty | Przy odsyłaczach zachowaj poziom, od którego można wybrać atut. |
+| GM Screen / Player Screen | Ekran Mistrza Gry / Ekran Gracza | W spisie treści podpisy odsyłaczy odpowiadają tytułom stron. |
+| Precise / Imprecise / Vague Sense | Zmysł precyzyjny / nieprecyzyjny / niepewny | Zmysł nieprecyzyjny pozwala ustalić położenie stworzenia, a niepewny pozwala jedynie wykryć jego obecność. |
+| Hero Point Deck | Talia Punktów Bohaterstwa | „Zagraj” opisuje moment użycia karty. Zachowaj osobny akapit z efektem karty. |
+| Remaster Changes | Zmiany w Remasterze | W tabelach rozróżniaj dawne i nowe nazwy. W kolumnie z odsyłaczem sprawdź nazwę w kompendium docelowym. |
+
+W [dziennikach](lang/pl/compendium/pf2e.journals.json) klucze w `entries` i `pages` pozostają angielskie. Tłumacz wartości `name` i istniejące pola `text`. W opisie Wampira zapis `[[/r 1d6 #rounds]]{1d6 rounds}` przyjmuje postać `[[/r 1d6 #rundy]]{1k6 rund}`. Wewnątrz formuły zachowaj `1d6`.
+
 ## Zdolności chowańca
 
 | EN | PL | Użycie |

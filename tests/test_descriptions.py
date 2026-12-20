@@ -7,6 +7,31 @@ from tools.report import REVIEWED, stats
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_journals(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.journals.json")
+            for locale in ("en", "pl")
+        ]
+        glossary = read(ROOT / "glossary.json")
+        titles = {"Ancestries": glossary["Pochodzenia"], "Classes": glossary["Klasy"]}
+        fields = dict(leaves(translated))
+        self.assertEqual(list(dict(leaves(source))), list(fields))
+        for path, text in leaves(source):
+            with self.subTest(path=path):
+                local = fields[path]
+                check_text(path, text, local)
+                self.assertTrue(local.strip())
+                if path[-1] == "text":
+                    self.assertEqual(list(issues(text, local)), [])
+                    self.assertEqual(re.findall(r"\[[^\[\]]*\]", TOKEN.sub("", text)),
+                                     re.findall(r"\[[^\[\]]*\]", TOKEN.sub("", local)))
+                elif len(path) == 5 and path[-1] == "name" and text in titles.get(path[1], {}):
+                    self.assertEqual(local, titles[path[1]][text])
+        archetypes = translated["entries"]["Archetypes"]["pages"]
+        self.assertIn("[[/r 1d6 #rundy]]{1k6 rund}", archetypes["Vampire"]["text"])
+        self.assertIn("{" + glossary["Zaklęcia"]["Shining Starlight Attack"] + "}",
+                      archetypes["Starlit Sentinel"]["text"])
+
     def test_iconics(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.iconics.json")
