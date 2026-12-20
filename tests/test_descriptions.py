@@ -1,3 +1,4 @@
+import re
 import unittest
 from tools.check_descriptions import decode, issues, spreadsheet_cell
 from tools.interface import check_text
@@ -5,6 +6,41 @@ from tools.localize import ROOT, leaves, read
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_critical_deck(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.criticaldeck.json")["entries"]
+            for locale in ("en", "pl")
+        ]
+        tables = read(ROOT / "lang/pl/compendium/pf2e.rollable-tables.json")["entries"]
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        categories = {
+            "Melee": "Atak wręcz", "Ranged": "Atak dystansowy", "Unarmed": "Atak bez broni",
+            "Spell": "Zaklęcie", "Bludgeoning": "Obuchowe", "Piercing": "Kłute",
+            "Slashing": "Cięte", "Bomb or Spell": "Bomba lub zaklęcie",
+        }
+        variant = re.compile(
+            r"<h1>(.*?)</h1>\s*<blockquote>(.*?)</blockquote>\s*<p><code>(.*?)</code></p>", re.S
+        )
+        for key, entry in source.items():
+            with self.subTest(card=key):
+                table, number = key.rsplit(" #", 1)
+                result = tables[table]["results"][f"{number}-{number}"]
+                card = translated[key]
+                page = card["pages"][key]
+                self.assertEqual(card["name"], page["name"])
+                self.assertEqual(card["name"], result["name"])
+                check_text((key, "name"), entry["name"], card["name"])
+                en, pl = entry["pages"][key]["text"], page["text"]
+                self.assertEqual(list(issues(en, pl)), [])
+                originals, localized = variant.findall(en), variant.findall(pl)
+                self.assertEqual(len(originals), 4)
+                # Liczby i polecenia muszą zostać w odpowiednim wariancie karty.
+                for (title, text, label), (name, body, category) in zip(originals, localized, strict=True):
+                    self.assertEqual(category, categories[label])
+                    self.assertNotEqual(title, name)
+                    check_text((key, label), text, body)
+                    self.assertEqual(list(issues(text, body)), [], label)
+
     def test_adventure_actions(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.adventure-specific-actions.json")

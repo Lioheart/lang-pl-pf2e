@@ -145,6 +145,18 @@ Wstęp opisu klasy występuje na karcie klasy oraz na powiązanej stronie dzienn
 | Stunned / Slowed | Ogłuszony / Spowolniony | Przy zbiegu obu stanów akcje utracone z powodu ogłuszenia wliczają się do akcji traconych wskutek spowolnienia. |
 | Sickened | Mdłości | Opis pochodzi z klucza `PF2E.condition.sickened.rules` w `pl.json`. W kompendium wpis zawiera tylko nazwę. |
 
+## Karty trafień krytycznych i krytycznych pudeł
+
+| EN | PL | Użycie |
+|---|---|---|
+| Critical Hit Deck | Talia Trafień Krytycznych | Nazwa wpisu, strony i wyniku losowania zawiera ten sam numer karty. |
+| Critical Fumble Deck | Talia Krytycznych Pudeł | W kontekście kart ataku używamy „krytycznego pudła”. Ogólny stopień wyniku testu to „krytyczna porażka”. |
+| Melee / Ranged / Unarmed / Spell | Atak wręcz / Atak dystansowy / Atak bez broni / Zaklęcie | Cztery warianty na karcie krytycznego pudła. |
+| Bludgeoning / Piercing / Slashing / Bomb or Spell | Obuchowe / Kłute / Cięte / Bomba lub zaklęcie | Cztery warianty na karcie trafienia krytycznego. |
+| Crit Effect | Efekt Krytyczny | Wyróżniona etykieta efektu na karcie. |
+| Normal / Double / Triple damage | Zwykłe / podwójne / potrójne obrażenia | Mnożnik sprawdzaj osobno dla każdego wariantu karty. |
+| Until healed | Do czasu wyleczenia | Tego sformułowania używamy, gdy opis nie wymaga konkretnej metody leczenia. |
+
 ## Akcje i magia
 
 | EN | PL |
