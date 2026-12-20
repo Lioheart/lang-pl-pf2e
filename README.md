@@ -60,6 +60,12 @@ W wydaniu 8.7.2 kilka rozbieżności wymaga decyzji MG.
 
 W PF2e 8.7.2 [Chowaniec Nieustającej Niedoli](lang/pl/compendium/pf2e.familiar-abilities.json) przedłuża o 1 rundę jeden wybrany negatywny stan. Każde wystąpienie stanu można przedłużyć tylko raz. W [opisie patrona Niechęć](lang/pl/compendium/pf2e.classfeatures.json) efekt obejmuje wszystkie negatywne stany i nie podano ograniczenia liczby użyć. Zachowano obie wersje zgodnie z ich angielskimi źródłami.
 
+### Dziedzictwa
+
+W [kompendium dziedzictw](lang/pl/compendium/pf2e.heritages.json) sprawdzono 357 opisów, 55 folderów oraz 11 tekstów i etykiet reguł. W 339 wpisach nazwa pochodzenia odpowiada [kompendium pochodzeń](lang/pl/compendium/pf2e.ancestries.json). Pozostałe 18 to dziedzictwa wszechstronne. [Glosariusz](GLOSARIUSZ.md#dziedzictwa) wyjaśnia m.in. oba warianty Pływającego Zwierzęcia.
+
+W wydaniu 8.7.2 u **Owocowego Leszego** liczba kości leczenia w formule rośnie wraz z poziomem. Tekst po formule również wymienia dodatkowe 1k8 PW za każde 2 poziomy powyżej 1. W przekładzie zachowano oba zapisy źródłowe.
+
 ### Zagrożenia i pułapki
 
 W [kompendium zagrożeń](lang/pl/compendium/pf2e.hazards.json) sprawdzono 53 zagrożenia i 80 osadzonych wpisów. W **Wyrzutni Włóczni** akcja i atak mają tę samą nazwę, dlatego Babele rozróżnia je po identyfikatorach. W **Uścisku Potępionych** nawet przy krytycznym sukcesie stworzenie zyskuje stan Potępiony 1, zgodnie ze źródłem PF2e 8.7.2.

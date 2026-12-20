@@ -114,6 +114,21 @@ Wstęp opisu klasy występuje na karcie klasy oraz na powiązanej stronie dzienn
 | Soul Degradation | Degradacja Duszy | Klątwa związana z rytuałem Transmigracji. Jej przebieg opisuje notatka dla MG. |
 | Resonant Reflection / Fast Healing | Odbicie Rezonansowe / Szybkie Leczenie | Odbicie Życia zapewnia szybkie leczenie. Odbicie Światła pozwala rzucić Świętą Światłość. |
 
+## Dziedzictwa
+
+| EN | PL | Użycie |
+|---|---|---|
+| Heritage / Versatile Heritage | Dziedzictwo / Dziedzictwo wszechstronne | Nazwę dziedzictwa sprawdź w dziale „Dziedzictwa”, a wartość `ancestryName` w dziale „Pochodzenia”. Dziedzictwa wszechstronne nie mają tego pola. |
+| Ancestry Feat | Atut pochodzenia | Zachowaj wszystkie dostępne grupy atutów. Ardande może też wybrać atuty dżinokrewnych. |
+| Lineage Feat | Atut rodowy | Atut z cechą „rodowy” wybiera się na 1. poziomie. W opisie Fadrima wybór takiego atutu może zmienić wrodzone zaklęcie. |
+| Attribute Boost / Attribute Flaw | Zwiększenie atrybutu / wada | U Kobolda Naznaczonego przez Kaiju wada obniża Inteligencję. Zwiększenia dotyczą Siły i Charyzmy. |
+| Humanoid Form / Yaoguai Form | Postać humanoidalna / postać yaoguai | Każda postać ma osobne korzyści. |
+| Scent / Imprecise Sense | Węch / zmysł nieprecyzyjny | Jeśli wiatr wieje od źródła zapachu w stronę postaci, MG zwykle podwaja zasięg. Przy przeciwnym wietrze zmniejsza go o połowę. |
+| Aquatic / Water-dwelling | Wodne / żyjące w wodzie (oddycha powietrzem) | W dziedzictwie Pływające Zwierzę tylko pierwszy wariant nadaje cechę „wodny”. Drugi pozwala wstrzymać oddech na 10 minut. |
+| Void Healing | Leczenie pustką | U dhampira efekty pustki leczą, a obrażenia od witalności szkodzą. |
+
+Przy zmianie nazwy dziedzictwa sprawdź podpisy odsyłaczy, etykiety reguł i wymagania atutów. Przykładowo „Centaur – Początkujący Mówca” to dziedzictwo, a „Początkujący Mówca” to odrębny atut.
+
 ## Zdolności pochodzenia
 
 | EN | PL | Użycie |

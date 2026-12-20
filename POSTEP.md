@@ -13,7 +13,7 @@ Zaznaczone pliki przeszły pełną redakcję z oryginałem. Pozostałe zawieraj�
 
 - [x] [`pf2e._packs-folders.json`](lang/pl/compendium/pf2e._packs-folders.json)
 
-## Kompendia systemu (19 z 100)
+## Kompendia systemu (20 z 100)
 
 - [x] [`pf2e.action-macros.json`](lang/pl/compendium/pf2e.action-macros.json)
 - [x] [`pf2e.actionspf2e.json`](lang/pl/compendium/pf2e.actionspf2e.json)
@@ -34,7 +34,7 @@ Zaznaczone pliki przeszły pełną redakcję z oryginałem. Pozostałe zawieraj�
 - [x] [`pf2e.feat-effects.json`](lang/pl/compendium/pf2e.feat-effects.json)
 - [x] [`pf2e.feats-srd.json`](lang/pl/compendium/pf2e.feats-srd.json)
 - [x] [`pf2e.hazards.json`](lang/pl/compendium/pf2e.hazards.json)
-- [ ] [`pf2e.heritages.json`](lang/pl/compendium/pf2e.heritages.json)
+- [x] [`pf2e.heritages.json`](lang/pl/compendium/pf2e.heritages.json)
 - [ ] [`pf2e.iconics.json`](lang/pl/compendium/pf2e.iconics.json)
 - [ ] [`pf2e.journals.json`](lang/pl/compendium/pf2e.journals.json)
 - [ ] [`pf2e.kingmaker-features.json`](lang/pl/compendium/pf2e.kingmaker-features.json)

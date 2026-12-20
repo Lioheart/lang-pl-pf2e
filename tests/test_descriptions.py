@@ -7,6 +7,50 @@ from tools.report import REVIEWED, stats
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_heritages(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.heritages.json")
+            for locale in ("en", "pl")
+        ]
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        glossary = read(ROOT / "glossary.json")
+        ancestries = glossary["Pochodzenia"]
+        for key, name in source["folders"].items():
+            if name in ancestries:
+                self.assertEqual(translated["folders"][key], ancestries[name])
+        for key, entry in source["entries"].items():
+            with self.subTest(heritage=key):
+                local = translated["entries"][key]
+                self.assertEqual(local["name"], glossary["Dziedzictwa"][entry["name"]])
+                if "ancestryName" in entry:
+                    self.assertEqual(local["ancestryName"], ancestries[entry["ancestryName"]])
+                fields = dict(leaves(local))
+                for path, text in leaves(entry):
+                    label = fields[path]
+                    check_text((key, *path), text, label)
+                    if path[0] in ("description", "rules"):
+                        self.assertEqual(list(issues(text, label)), [])
+                    if path[-1] == "label" and text.startswith(entry["name"] + " ("):
+                        self.assertTrue(label.startswith(local["name"] + " ("))
+
+    def test_heritage_references(self):
+        path = ROOT / "lang/pl/compendium"
+        names = read(ROOT / "glossary.json")["Dziedzictwa"]
+        feats = read(path / "pf2e.feats-srd.json")["entries"]
+        for feat, heritage in [("Iruxi Glide", "Cloudleaper Lizardfolk"),
+                               ("Kaiju's Footfalls", "Mightyfall Kobold"),
+                               ("Phantom Charm", "Ghost Bull Minotaur")]:
+            self.assertIn(names[heritage], feats[feat]["prerequisites"][0]["value"])
+        rules = read(ROOT / "lang/pl/re-pl.json")["PF2E"]["SpecificRule"]
+        breath = rules["Dragonet"]["DragonetBreath"]["Description"]
+        variants = {key.replace(" ", ""): name for key, name in names.items()}
+        for variant in breath.keys() - {"Base"}:
+            with self.subTest(variant=variant):
+                name = variants[variant]
+                self.assertIn(f"**{name}**", breath[variant])
+                self.assertIn(f"<strong>{name}</strong>", feats["Dragonet Breath"]["description"])
+
     def test_hazards(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.hazards.json")
