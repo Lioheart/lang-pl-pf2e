@@ -83,7 +83,7 @@ REVIEWED = {
     "pf2e._packs-folders.json", "pf2e.action-macros.json", "pf2e.actionspf2e.json",
     "pf2e.adventure-specific-actions.json", "pf2e.ancestries.json",
     "pf2e.ancestryfeatures.json", "pf2e.backgrounds.json", "pf2e.boons-and-curses.json",
-    "pf2e.campaign-effects.json", "pf2e.classes.json",
+    "pf2e.campaign-effects.json", "pf2e.classes.json", "pf2e.classfeatures.json",
 }
 
 

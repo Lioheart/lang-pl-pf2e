@@ -43,6 +43,21 @@ W indeksie znajdziesz również nazwy efektów, bóstw, zdolności z bestiariusz
 
 Wstęp opisu klasy występuje na karcie klasy oraz na powiązanej stronie dziennika „Klasy”. Przy korekcie sprawdź oba miejsca. Zachowaj identyfikator strony i formatowanie odsyłacza.
 
+## Zdolności klasowe
+
+| EN | PL | Użycie |
+|---|---|---|
+| Research Field / Field Discovery | Pole Badań / Odkrycie Badawcze | Alchemik wybiera pole badań na 1. poziomie. Nazwy specjalizacji to Bombardier, Chirurg, Mutagenista i Toksykolog. |
+| Versatile Vial / Field Vials | Uniwersalna Fiolka / Fiolki Polowe | Pierwszy termin oznacza przedmiot. Drugi opisuje szczególne zastosowanie fiolek w danym polu badań. |
+| Quick Alchemy / Double Brew | Szybka Alchemia / Podwójne Warzenie | W zdaniu np. „za pomocą Szybkiej Alchemii”. |
+| Cloistered Cleric / Warpriest | Kapłan Klasztorny / Kapłan Bitewny | Na liście doktryn wystarczy krótki podpis. Pełny tytuł karty zawiera też numer doktryny. |
+| Flurry / Outwit / Precision | Nawałnica Ataków / Przechytrzenie / Precyzja | Warianty Przewagi Myśliwego. Te same nazwy występują w opisie Mistrzowskiego Łowcy. |
+| Gate Junction / Gate’s Threshold | Węzeł Bramy / Próg Bramy | Kinetyk może na kolejnym progu poszerzyć portal lub rozwidlić ścieżkę. |
+| Overdrive / Breakthrough Innovation | Podkręcenie / Przełomowa Innowacja | Nazwy modyfikacji Wynalazcy powtarzają się w zbiorczym opisie i na osobnych kartach. |
+| Psi Cantrip / Amp | Sztuczka Psioniczna / Amplifikacja | Psionik wydaje Punkt Skupienia na amplifikację. Wzmocnienie zaklęcia podnosi jego rangę. |
+| Revelation Spells / Link Spells | Zaklęcia Ujawnienia / Zaklęcia Więzi | Zaklęcia skupienia odpowiednio Wyroczni i Przywoływacza. |
+| Initiate Benefit / Adept Benefit / Paragon Benefit | Korzyść Nowicjusza / Korzyść Adepta / Korzyść Wzorca | Trzy stopnie korzyści z utensylium Taumaturga. |
+
 ## Przeszłość postaci
 
 | EN | PL | Użycie |

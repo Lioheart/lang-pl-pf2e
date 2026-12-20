@@ -25,7 +25,7 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 
 | Plik | Dokumenty | Nazwy EN = PL | Opisy EN = PL | Opisy do przeglądu | Wszystkie pola EN = PL |
 |---|---:|---:|---:|---:|---:|
-| **Razem** | 30413 | 6771 / 30413 | 19 / 21926 | 0 | 58565 / 199230 |
+| **Razem** | 30413 | 6771 / 30413 | 19 / 21926 | 0 | 58564 / 199230 |
 | [`pf2e.abomination-vaults-bestiary`](lang/pl/compendium/pf2e.abomination-vaults-bestiary.json) | 112 | 41 / 112 | 0 / 0 | 0 | 387 / 2576 |
 | [`pf2e.action-macros`](lang/pl/compendium/pf2e.action-macros.json) | 71 | 0 / 71 | 0 / 0 | 0 | 0 / 72 |
 | [`pf2e.actionspf2e`](lang/pl/compendium/pf2e.actionspf2e.json) | 592 | 0 / 592 | 0 / 592 | 0 | 35 / 1416 |
@@ -46,7 +46,7 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 | [`pf2e.boons-and-curses`](lang/pl/compendium/pf2e.boons-and-curses.json) | 247 | 0 / 247 | 0 / 247 | 0 | 0 / 495 |
 | [`pf2e.campaign-effects`](lang/pl/compendium/pf2e.campaign-effects.json) | 76 | 0 / 76 | 0 / 76 | 0 | 4 / 180 |
 | [`pf2e.classes`](lang/pl/compendium/pf2e.classes.json) | 29 | 3 / 29 | 0 / 29 | 0 | 3 / 63 |
-| [`pf2e.classfeatures`](lang/pl/compendium/pf2e.classfeatures.json) | 882 | 9 / 882 | 1 / 882 | 0 | 35 / 1804 |
+| [`pf2e.classfeatures`](lang/pl/compendium/pf2e.classfeatures.json) | 882 | 9 / 882 | 1 / 882 | 0 | 34 / 1804 |
 | [`pf2e.claws-of-the-tyrant-bestiary`](lang/pl/compendium/pf2e.claws-of-the-tyrant-bestiary.json) | 42 | 40 / 42 | 0 / 0 | 0 | 306 / 587 |
 | [`pf2e.conditionitems`](lang/pl/compendium/pf2e.conditionitems.json) | 43 | 0 / 43 | 0 / 42 | 0 | 0 / 86 |
 | [`pf2e.criticaldeck`](lang/pl/compendium/pf2e.criticaldeck.json) | 106 | 0 / 106 | 0 / 0 | 0 | 0 / 319 |
