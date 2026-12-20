@@ -221,6 +221,22 @@ Wstęp opisu klasy występuje na karcie klasy oraz na powiązanej stronie dzienn
 | Range Increment | Przyrost zasięgu |
 | Stage / Maximum Duration | Etap / Maksymalny czas trwania |
 
+## Efekty ekwipunku
+
+| EN | PL |
+|---|---|
+| Aura / Effect / Ephemeral Effect | Aura / Efekt / Efekt chwilowy |
+| Granted by | Źródło efektu |
+| Benefit / Drawback | Korzyść / Wada |
+| Temporary Hit Points / Fast Healing | Tymczasowe PW / Szybkie leczenie |
+| +1 item bonus / –1 status penalty | Premia z przedmiotu +1 / kara statusowa –1 |
+| Climb / Fly / Swim / Burrow Speed | Szybkość wspinania / latania / pływania / przekopywania |
+| Minor / Lesser / Moderate / Greater / Major / True | Pomniejszy / Mniejszy / Średni / Większy / Potężniejszy / Prawdziwy |
+| Corrosive / Flaming / Frost / Shock | Runa Korozji / Runa Płomienia / Runa Mrozu / Runa Porażenia |
+| Animal Blind / Arcane Standard / Resonating Fork | Czatownia Myśliwska / Tajemny Sztandar / Kamerton Rezonansowy |
+
+W wierszu „Źródło efektu” stosuj nazwę przedmiotu z indeksu wraz z oznaczeniem wariantu. W opisie przedmiotu podpis odsyłacza do efektu powinien odpowiadać nazwie z działu „Efekty Ekwipunku”. W polach `badges` zachowaj kolejność etykiet, a w `rules` indeksy reguł.
+
 ## Zasady redakcyjne
 
 - W nazwie wpisu stosuj formę z indeksu. W zdaniu odmieniaj ją naturalnie, np. „próba Przywołania Wiedzy”. Przy zmianie nazwy sprawdź też podpisy łączy i pola efektów.

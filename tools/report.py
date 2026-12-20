@@ -85,6 +85,7 @@ REVIEWED = {
     "pf2e.ancestryfeatures.json", "pf2e.backgrounds.json", "pf2e.boons-and-curses.json",
     "pf2e.campaign-effects.json", "pf2e.classes.json", "pf2e.classfeatures.json",
     "pf2e.conditionitems.json", "pf2e.criticaldeck.json", "pf2e.deities.json",
+    "pf2e.equipment-effects.json",
 }
 
 

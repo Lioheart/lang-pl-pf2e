@@ -6,6 +6,56 @@ from tools.localize import ROOT, leaves, read
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_equipment_effects(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.equipment-effects.json")
+            for locale in ("en", "pl")
+        ]
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        glossary = read(ROOT / "glossary.json")
+        effects = glossary["Efekty Ekwipunku"]
+        items = glossary["Ekwipunek"]
+        item_link = re.compile(r"@UUID\[Compendium\.pf2e\.equipment-srd\.Item\.[^\]]+\]\{([^}]+)\}")
+        for key, entry in source["entries"].items():
+            with self.subTest(effect=key):
+                localized = translated["entries"][key]
+                self.assertEqual(localized["name"], effects[entry["name"]])
+                fields = dict(leaves(localized))
+                for path, text in leaves(entry):
+                    label = fields[path]
+                    self.assertNotEqual(text, label, path)
+                    if path == ("description",):
+                        # W 8.7.2 opis efektu powtarza premię do ataku. Przedmiot i reguła
+                        # fury-cocktail-moderate-skeptic dają +2 do obrony przed magią.
+                        if key == "Effect: Fury Cocktail (Moderate)":
+                            text = text.replace("<strong>Skeptical</strong> +3 item bonus to saves against magic",
+                                                "<strong>Skeptical</strong> +2 item bonus to saves against magic")
+                            self.assertIn("+3 do rzutów na atak wręcz", label)
+                            self.assertIn("<strong>Sceptyczny</strong> Zyskujesz premię z przedmiotu +2", label)
+                        self.assertEqual(list(issues(text, label)), [])
+                        header = text.partition("</p>")[0]
+                        title = label.partition("</p>")[0]
+                        self.assertEqual(header.startswith("<p>Granted by "), title.startswith("<p>Źródło efektu: "))
+                        if header.startswith("<p>Granted by "):
+                            for name, caption in zip(item_link.findall(header), item_link.findall(title), strict=True):
+                                if name in items:
+                                    self.assertEqual(caption, items[name])
+                    check_text((key, *path), text, label)
+
+    def test_equipment_links_to_effects(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.equipment-srd.json")["entries"]
+            for locale in ("en", "pl")
+        ]
+        effects = read(ROOT / "glossary.json")["Efekty Ekwipunku"]
+        link = re.compile(r"@UUID\[(Compendium\.pf2e\.equipment-effects\.Item\.[^\]]+)\](?:\{([^}]+)\})?")
+        for key, entry in source.items():
+            original = link.findall(entry.get("description", ""))
+            localized = link.findall(translated[key].get("description", ""))
+            expected = [(uid, effects[name] if name else "") for uid, name in original]
+            self.assertEqual(expected, localized, key)
+
     def test_deities(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.deities.json")
