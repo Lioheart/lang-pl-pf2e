@@ -7,6 +7,37 @@ from tools.report import REVIEWED
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_feats(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.feats-srd.json")
+            for locale in ("en", "pl")
+        ]
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        glossary = read(ROOT / "glossary.json")
+        feats = glossary["Atuty"]
+        groups = ("Efekty Atutów", "Efekty Ekwipunku", "Efekty Zaklęć")
+        effects = {name for group in groups for name in glossary[group].values()}
+        technical = ("PF2E.", "<em>@Localize[", "{item|name}", '<span class="action-glyph">')
+        for key, entry in source["entries"].items():
+            with self.subTest(feat=key):
+                localized = translated["entries"][key]
+                self.assertEqual(localized["name"], feats[entry["name"]])
+                fields = dict(leaves(localized))
+                for path, text in leaves(entry):
+                    label = fields[path]
+                    check_text((key, *path), text, label)
+                    if path == ("description",):
+                        self.assertEqual(list(issues(text, label)), [])
+                        self.assertNotIn("</strong> You ", label)
+                    elif path == ("selfEffect",):
+                        self.assertIn(label, effects)
+                    elif path[0] == "prerequisites" and text in feats:
+                        self.assertEqual(label, feats[text])
+                    elif path[0] == "rules" and text == label:
+                        # Wspólne klucze lokalizacji i tytuły z nazwą dokumentu.
+                        self.assertTrue(text.startswith(technical), text)
+
     def test_feat_effects(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.feat-effects.json")

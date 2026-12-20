@@ -268,6 +268,21 @@ Zachowaj rodzaj premii podany dla konkretnego wariantu przedmiotu. Zwykłe Żwaw
 
 W wierszu „Źródło efektu” stosuj nazwę przedmiotu z indeksu wraz z oznaczeniem wariantu. W opisie przedmiotu podpis odsyłacza do efektu powinien odpowiadać nazwie z działu „Efekty Ekwipunku”. W polach `badges` zachowaj kolejność etykiet, a w `rules` indeksy reguł.
 
+## Atuty
+
+| EN | PL | Użycie |
+|---|---|---|
+| Ancestry Feat / Class Feat / General Feat | Atut pochodzenia / atut klasowy / atut ogólny | W folderach stosujemy liczbę mnogą, np. „Atuty Ogólne”. |
+| Dedication | Archetyp | W nazwie atutu np. *Wizard Dedication* to „Archetyp Czarodzieja”. W wymaganiach użyj tej samej nazwy. |
+| Basic / Expert / Master Spellcasting | Podstawowe / Eksperckie / Mistrzowskie Czarowanie | Nazwę klasy dodaj w dopełniaczu, np. „Eksperckie Czarowanie Czarodzieja”. |
+| Additional Lore | Dodatkowa Wiedza | W opisie odróżnij trening w danej specjalizacji od otrzymania atutu, który zwiększa biegłość na kolejnych poziomach. |
+| Weapon Familiarity / Weapon Proficiency | Znajomość Broni / Biegłość w Broni | Przy znajomości broni sprawdź, które rodzaje broni żołnierskiej traktuje się jak prostą, a które zaawansowane jak żołnierską. |
+| Sneak Attack / Surprise Attack | Podstępny Atak / Atak z Zaskoczenia | To dwie różne zdolności łotra. Zachowaj liczbę kości w wymaganiach, np. „Podstępny Atak 2k6”. |
+| Mythic Point / Mythic Proficiency | Punkt Mityczny / mityczna biegłość | Przy wydawaniu punktu sprawdź, których rzutów lub ST dotyczy biegłość. |
+| Difficult Terrain / Greater Difficult Terrain | Trudny teren / bardzo trudny teren | Zgodnie z nazwami w interfejsie systemu. |
+
+W polu `prerequisites` zachowaj kolejność wymagań. W polu `selfEffect` użyj nazwy efektu wskazanego przez UUID w danych systemu. Część atutów odwołuje się do efektów ekwipunku lub zaklęć. W zdaniu odmieniaj podpis odsyłacza, np. „w ramach Przywołania Wiedzy”.
+
 ## Efekty atutów
 
 | EN | PL | Użycie |

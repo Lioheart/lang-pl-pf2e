@@ -60,6 +60,12 @@ W wydaniu 8.7.2 kilka rozbieżności wymaga decyzji MG.
 
 W PF2e 8.7.2 [Chowaniec Nieustającej Niedoli](lang/pl/compendium/pf2e.familiar-abilities.json) przedłuża o 1 rundę jeden wybrany negatywny stan. Każde wystąpienie stanu można przedłużyć tylko raz. W [opisie patrona Niechęć](lang/pl/compendium/pf2e.classfeatures.json) efekt obejmuje wszystkie negatywne stany i nie podano ograniczenia liczby użyć. Zachowano obie wersje zgodnie z ich angielskimi źródłami.
 
+### Atuty
+
+W [kompendium atutów](lang/pl/compendium/pf2e.feats-srd.json) porównano z angielskim źródłem 6486 wpisów i 372 foldery. Przegląd objął nazwy, opisy, wymagania, etykiety reguł i nazwy efektów nakładanych na postać. Wszystkie wpisy sprawdzono automatycznie. Ręczna redakcja objęła nazwy oraz wybrane opisy, w tym atuty archetypów, biegłości i czarowania. [Glosariusz](GLOSARIUSZ.md#atuty) zawiera zasady doboru terminów.
+
+W `rules` pozostają klucze lokalizacji PF2e oraz wyrażenia pobierające nazwę przedmiotu. W komendach rzutów tłumaczeniu podlega podpis po `#`. W odsyłaczach do stron dziennika znak `#` wraz z dalszą częścią adresu wskazuje konkretny fragment strony.
+
 ### Efekty atutów
 
 W [kompendium efektów atutów](lang/pl/compendium/pf2e.feat-effects.json) sprawdzono 878 wpisów. W wydaniu 8.7.2 dwa z nich, **Złoża Minerałów** i **Postura Tytana**, nie mają pola opisu. Odsyłacze w **Szybkim Wsparciu** i **Postawie Podsycanego Płomienia** prowadzą do samych efektów. Zachowano oryginalne identyfikatory.
