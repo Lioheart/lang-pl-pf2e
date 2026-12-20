@@ -6,6 +6,44 @@ from tools.localize import ROOT, leaves, read
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_familiar_abilities(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.familiar-abilities.json")
+            for locale in ("en", "pl")
+        ]
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        glossary = read(ROOT / "glossary.json")
+        abilities = glossary["Zdolności Chowańca"]
+        effects = glossary["Efekty Atutów"]
+        links = re.compile(r"@UUID\[Compendium\.pf2e\.(familiar-abilities|feat-effects)\.Item\.\w+\]\{([^}]+)\}")
+        for key, entry in source["entries"].items():
+            with self.subTest(ability=key):
+                localized = translated["entries"][key]
+                self.assertEqual(localized["name"], abilities[entry["name"]])
+                for field in ("name", "description"):
+                    check_text((key, field), entry[field], localized[field])
+                text, label = entry["description"], localized["description"]
+                self.assertNotEqual(text, label)
+                self.assertEqual(list(issues(text, label)), [])
+                for (pack, name), (_, caption) in zip(links.findall(text), links.findall(label), strict=True):
+                    titles = effects if pack == "feat-effects" else abilities
+                    self.assertEqual(caption, titles[name])
+
+    def test_familiar_patron_titles(self):
+        # Nazwy zgadzają się z kartą chowańca. W 8.7.2 same opisy
+        # mogą być inne, np. u patrona The Resentment.
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.classfeatures.json")["entries"]
+            for locale in ("en", "pl")
+        ]
+        abilities = read(ROOT / "glossary.json")["Zdolności Chowańca"]
+        headings = re.compile(r"<strong>(Familiar of [^<]+)</strong>")
+        for key, entry in source.items():
+            for name in headings.findall(entry.get("description", "")):
+                with self.subTest(patron=key):
+                    self.assertIn(f"<strong>{abilities[name]}</strong>", translated[key]["description"])
+
     def test_equipment(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.equipment-srd.json")
@@ -31,6 +69,21 @@ class DescriptionTests(unittest.TestCase):
                         self.assertEqual(list(issues(text, label)), [])
                     elif path[0] == "rules" and text == label:
                         self.assertRegex(text, r"^<b>@Localize\[[\w.]+\]</b> @Localize\[[\w.]+\]$")
+
+    def test_equipment_base_names(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / f"{locale}.json")["PF2E"]
+            for locale in ("en", "pl")
+        ]
+        items = read(ROOT / "glossary.json")["Ekwipunek"]
+        for kind in ("Weapon", "Armor", "Shield", "Ammo"):
+            en, pl = [(ui if kind == "Weapon" else ui["Item"])[kind]["Base"]
+                      for ui in (source, translated)]
+            for key, name in en.items():
+                # Część nazw w menu dotyczy kategorii bez własnej karty przedmiotu.
+                if name in items:
+                    with self.subTest(kind=kind, item=key):
+                        self.assertEqual(pl[key], items[name])
 
     def test_equipment_weapon_groups(self):
         source, translated = [

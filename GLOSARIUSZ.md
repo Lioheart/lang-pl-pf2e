@@ -28,8 +28,21 @@ W indeksie znajdziesz również nazwy efektów, bóstw, zdolności z bestiariusz
 | Bulk / Speed | Masa / Szybkość | Np. „Szybkość pływania 15 stóp”. |
 | Tiny / Small / Medium / Large / Huge / Gargantuan | Malutki / Mały / Średni / Duży / Wielki / Ogromny | Rozróżnienie dwóch największych kategorii ma znaczenie m.in. przy Tratowaniu i ustalaniu, kogo utrzyma lodowa kra. |
 | Familiar / Animal Companion | Chowaniec / Zwierzęcy Towarzysz | Oddzielne rodzaje towarzyszy. |
+| Familiar Ability / Master Ability | Zdolność chowańca / Zdolność mistrza | Mistrz to postać, z którą związany jest chowaniec. Zwróć uwagę, kto wykonuje akcję i czyj poziom określa jej efekt. |
+| Specific Familiar | Szczególny chowaniec | Np. mówiąca głowa lub shikigami. |
 | Minion | Sługus | Cecha m.in. chowańców i przywołanych stworzeń. |
 | Game Master / Non-Player Character | Mistrz Gry / Bohater Niezależny | Skróty MG i BN. |
+
+## Zdolności chowańca
+
+| EN | PL | Użycie |
+|---|---|---|
+| Familiar Focus / Focused Rejuvenation | Skupienie Chowańca / Odnowa przez Skupienie | Pierwsza zdolność przywraca mistrzowi Punkt Skupienia. Druga leczy chowańca podczas Ponownego Skupienia. |
+| Manual Dexterity / Valet | Zdolności Manualne / Służący | Przy podawaniu przedmiotów rozróżniaj przedmiot noszony przy sobie, trzymany w dłoni i schowany w bagażu. |
+| Spell Delivery / Spellcasting | Przekazywanie Zaklęć / Rzucanie Zaklęć | W pierwszym przypadku zaklęcie rzuca mistrz i przekazuje jego moc chowańcowi. W drugim rzuca je chowaniec. |
+| Tough / Resistance | Twardy / Odporność | Twardy zwiększa liczbę PW. Odporność dotyczy dwóch wybranych rodzajów obrażeń. |
+
+Nazwę zdolności patrona wiedźmy sprawdź w dziale „Zdolności Chowańca” i w opisie patrona w „Zdolnościach Klasowych”. Przy tłumaczeniu porównaj obie wersje zasad. W wydaniu 8.7.2 różnią się m.in. dla Chowańca Nieustającej Niedoli.
 
 ## Klasy postaci
 
@@ -118,6 +131,7 @@ Wstęp opisu klasy występuje na karcie klasy oraz na powiązanej stronie dzienn
 | EN | PL |
 |---|---|
 | Check / Flat Check | Test / Płaski Test |
+| Secret Check | Ukryty test |
 | Difficulty Class (DC) | Stopień Trudności (ST) |
 | Saving Throw | Rzut obronny |
 | Fortitude / Reflex / Will | Wytrwałość / Refleks / Wola |
@@ -217,6 +231,9 @@ Wstęp opisu klasy występuje na karcie klasy oraz na powiązanej stronie dzienn
 | Requirements / Craft Requirements | Wymagania / Wymagania przy wytwarzaniu |
 | Hardness / Broken Threshold | Twardość / Próg Uszkodzenia (PU) |
 | Striking / Resilient | Runa Uderzeń / Runa Ochrony |
+| Earthbinding / Giant-Killing | Runa Wiązania Ziemią / Runa Pogromcy Olbrzymów |
+| Alchemist’s Fire / Alchemist’s Flamethrower | Ogień Alchemiczny / Miotacz Ognia Alchemika |
+| Slide Pistol / Rounds (Slide Pistol) | Pistolet Harmonijkowy / Pociski (Pistolet Harmonijkowy) |
 | Interact / Concentrate / Manipulate | Interakcja / koncentracja / manipulacja |
 | Envision / Command | wizualizacja / rozkaz |
 | Range Increment | Przyrost zasięgu |

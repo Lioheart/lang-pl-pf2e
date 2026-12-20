@@ -43,11 +43,22 @@ W [kompendium bóstw](lang/pl/compendium/pf2e.deities.json) wielokropek w opisie
 
 ### Ekwipunek
 
-W [ekwipunku](lang/pl/compendium/pf2e.equipment-srd.json) sprawdzono automatycznie wszystkie 6005 wpisów względem wydania 8.7.2. Korekta językowa objęła m.in. notatki dla MG, opisy aktywacji, warianty przedmiotów i podpisy odsyłaczy. W 15 opisach jedyną treścią jest polecenie `@Embed`. Foundry wstawia tam tekst z kompendium zdolności klasowych.
+Wszystkie 6005 wpisów [ekwipunku](lang/pl/compendium/pf2e.equipment-srd.json) przeszło korektę językową i kontrolę techniczną względem wydania 8.7.2. Sprawdzono nazwy i warianty przedmiotów, opisy, notatki dla MG, etykiety reguł i podpisy odsyłaczy. W 15 opisach jedyną treścią jest polecenie `@Embed`. Foundry wstawia tam tekst z kompendium zdolności klasowych.
 
 W [efektach ekwipunku](lang/pl/compendium/pf2e.equipment-effects.json) potężniejszy Mutagen Giętkich Ramion zwiększa zasięg wręcz o 15 stóp, zgodnie z opisem przedmiotu i regułą PF2e. Angielski opis efektu podaje 10 stóp. W miksturze zionięcia młodego srebrnego smoka przyjęto zimno zgodnie z formułą `4d6[cold]`, choć zdanie w źródle mówi o ogniu.
 
-Dwie rozbieżności pozostawiono do rozstrzygnięcia przez MG. Większy Płaszcz Monolitu podaje Szybkość latania 50 stóp w statystykach i 40 stóp w opisie wirnika. W Pakcie Udręczonego Niszczyciela dwa ostatnie wyniki testu mają nagłówek „Porażka”.
+W wydaniu 8.7.2 kilka rozbieżności wymaga decyzji MG.
+
+- **Płaszcz Monolitu (Większy)** ma Szybkość latania 50 stóp w statystykach i 40 stóp w opisie wirnika.
+- **Pakt Udręczonego Niszczyciela** ma dwa ostatnie wyniki testu oznaczone jako „Porażka”.
+- **Berło Zakłóceń Międzywymiarowych** przy jednej lub dwóch połączonych częściach może wyświetlać niższy modyfikator od użytego w formule rzutu. Przykładowo podpis `+30` towarzyszy rzutowi `1d20+32`. Zachowano oryginalne formuły i podpisy.
+- **Przewody Śluzowe (Jaskiniowa Zaraza)** opisują wydzielinę zarówno jako czarną, lepką maź, jak i zielonkawy olej.
+- **Rylec Zwiastuna Słońca** wykonano według opisu z ostrogi boskiego koguta. Wymagania przy wytwarzaniu wymieniają pióra.
+- **Bicz z Pnącza** zadaje według opisu obrażenia obuchowe lub cięte, a w przykładzie również kłute. Modyfikator ataku wynosi +22 plus premia broni. W przykładzie podano łącznie +24, choć broń ma premię +1.
+
+### Zdolności chowańca
+
+W PF2e 8.7.2 [Chowaniec Nieustającej Niedoli](lang/pl/compendium/pf2e.familiar-abilities.json) przedłuża o 1 rundę jeden wybrany negatywny stan. Każde wystąpienie stanu można przedłużyć tylko raz. W [opisie patrona Niechęć](lang/pl/compendium/pf2e.classfeatures.json) efekt obejmuje wszystkie negatywne stany i nie podano ograniczenia liczby użyć. Zachowano obie wersje zgodnie z ich angielskimi źródłami.
 
 ### Akcje z przygód
 

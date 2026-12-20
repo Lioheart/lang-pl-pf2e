@@ -85,12 +85,13 @@ REVIEWED = {
     "pf2e.ancestryfeatures.json", "pf2e.backgrounds.json", "pf2e.boons-and-curses.json",
     "pf2e.campaign-effects.json", "pf2e.classes.json", "pf2e.classfeatures.json",
     "pf2e.conditionitems.json", "pf2e.criticaldeck.json", "pf2e.deities.json",
-    "pf2e.equipment-effects.json",
+    "pf2e.equipment-effects.json", "pf2e.equipment-srd.json",
+    "pf2e.familiar-abilities.json",
 }
 
 # Porównano wszystkie pola z EN, ale korekta językowa objęła część opisów.
 # Po zakończeniu redakcji przenieś plik do REVIEWED.
-PARTIAL_REVIEW = {"pf2e.equipment-srd.json"}
+PARTIAL_REVIEW: set[str] = set()
 
 
 def progress(entries, version):
@@ -104,8 +105,8 @@ def progress(entries, version):
     if unknown:
         raise ValueError(f"Brak plików po redakcji w aktualnym wydaniu: {sorted(unknown)}")
     lines = [f"# Postęp tłumaczenia PF2e {version}", "",
-             "Zaznaczone pliki przeszły pełną redakcję z oryginałem. Przy plikach po częściowej korekcie "
-             "podano zakres sprawdzenia. Pozostałe zawierają już polskie teksty i czekają na redakcję. "
+             "Zaznaczone pliki przeszły pełną redakcję z oryginałem. "
+             "Pozostałe zawierają już polskie teksty i czekają na zakończenie redakcji. "
              "[Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.", ""]
     for title, files, directory in [
         ("Interfejs", list(UI_FILES.values()), "lang/pl"),

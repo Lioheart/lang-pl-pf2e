@@ -1,6 +1,6 @@
 # Postęp tłumaczenia PF2e 8.7.2
 
-Zaznaczone pliki przeszły pełną redakcję z oryginałem. Przy plikach po częściowej korekcie podano zakres sprawdzenia. Pozostałe zawierają już polskie teksty i czekają na redakcję. [Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.
+Zaznaczone pliki przeszły pełną redakcję z oryginałem. Pozostałe zawierają już polskie teksty i czekają na zakończenie redakcji. [Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.
 
 ## Interfejs (4 z 4)
 
@@ -13,7 +13,7 @@ Zaznaczone pliki przeszły pełną redakcję z oryginałem. Przy plikach po czę
 
 - [x] [`pf2e._packs-folders.json`](lang/pl/compendium/pf2e._packs-folders.json)
 
-## Kompendia systemu (14 z 100, 1 po częściowej korekcie)
+## Kompendia systemu (16 z 100)
 
 - [x] [`pf2e.action-macros.json`](lang/pl/compendium/pf2e.action-macros.json)
 - [x] [`pf2e.actionspf2e.json`](lang/pl/compendium/pf2e.actionspf2e.json)
@@ -29,8 +29,8 @@ Zaznaczone pliki przeszły pełną redakcję z oryginałem. Przy plikach po czę
 - [x] [`pf2e.criticaldeck.json`](lang/pl/compendium/pf2e.criticaldeck.json)
 - [x] [`pf2e.deities.json`](lang/pl/compendium/pf2e.deities.json)
 - [x] [`pf2e.equipment-effects.json`](lang/pl/compendium/pf2e.equipment-effects.json)
-- [ ] [`pf2e.equipment-srd.json`](lang/pl/compendium/pf2e.equipment-srd.json) — przetłumaczono, sprawdzono technicznie cały plik i zredagowano część opisów
-- [ ] [`pf2e.familiar-abilities.json`](lang/pl/compendium/pf2e.familiar-abilities.json)
+- [x] [`pf2e.equipment-srd.json`](lang/pl/compendium/pf2e.equipment-srd.json)
+- [x] [`pf2e.familiar-abilities.json`](lang/pl/compendium/pf2e.familiar-abilities.json)
 - [ ] [`pf2e.feat-effects.json`](lang/pl/compendium/pf2e.feat-effects.json)
 - [ ] [`pf2e.feats-srd.json`](lang/pl/compendium/pf2e.feats-srd.json)
 - [ ] [`pf2e.hazards.json`](lang/pl/compendium/pf2e.hazards.json)
