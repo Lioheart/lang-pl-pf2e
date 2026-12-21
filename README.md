@@ -95,6 +95,12 @@ W wydaniu PF2e 8.7.2 trzy opisy zwykłego sukcesu odsyłają omyłkowo do tego s
 
 W opisie taktyki **Skrwawiona, lecz Niezłomna** użyto nazwy „Manewr” zgodnej z kartą armii i regułą `maneuver-check`. W taktyce **Strzelec Wyborowy** modyfikator –2 nazwano karą statusową zgodnie z wartością w regule i dalszą częścią opisu. W atucie **Wolność i Sprawiedliwość** zachowano podane w opisie ograniczenie premii do testów opartych na Lojalności. Sama reguła systemu wymienia tylko dwie aktywności. Tłumaczenie pozostawia mechanikę systemu bez zmian.
 
+### Inne efekty
+
+W [kompendium innych efektów](lang/pl/compendium/pf2e.other-effects.json) sprawdzono 53 wpisy. Podpisy odsyłaczy odpowiadają polskim nazwom akcji, stanów, kart i sekcji dziennika. [Glosariusz](GLOSARIUSZ.md#inne-efekty) wyjaśnia m.in., czyj poziom określa liczbę tymczasowych PW z karty „Złap Oddech”.
+
+W PF2e 8.7.2 „Złamana noga” na [karcie nr 41 Talii Trafień Krytycznych](lang/pl/compendium/pf2e.criticaldeck.json) nakłada karę okolicznościową –15 stóp do Szybkości lądowej. Opis powiązanego efektu i jego reguła w systemie określają tę karę jako statusową. W obu miejscach zachowano typ kary podany w oryginale.
+
 ### Zagrożenia i pułapki
 
 W [kompendium zagrożeń](lang/pl/compendium/pf2e.hazards.json) sprawdzono 53 zagrożenia i 80 osadzonych wpisów. W **Wyrzutni Włóczni** akcja i atak mają tę samą nazwę, dlatego Babele rozróżnia je po identyfikatorach. W **Uścisku Potępionych** nawet przy krytycznym sukcesie stworzenie zyskuje stan Potępiony 1, zgodnie ze źródłem PF2e 8.7.2.

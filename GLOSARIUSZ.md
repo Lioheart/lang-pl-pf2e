@@ -244,6 +244,18 @@ Przy zmianie nazwy dziedzictwa sprawdź podpisy odsyłaczy, etykiety reguł i wy
 | Normal / Double / Triple damage | Zwykłe / podwójne / potrójne obrażenia | Mnożnik sprawdzaj osobno dla każdego wariantu karty. |
 | Until healed | Do czasu wyleczenia | Tego sformułowania używamy, gdy opis nie wymaga konkretnej metody leczenia. |
 
+## Inne efekty
+
+Nazwy wszystkich 53 efektów zawiera dział „Inne Efekty” w [glosariuszu EN → PL](glossary.json). W odsyłaczach do Talii Punktów Bohaterstwa stosuj tytuł karty. Nazwa powiązanego efektu ma dodatkowo przedrostek „Efekt: ”.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Aid | Wsparcie | Sojusznik wykonuje test Wsparcia. Od jego wyniku zależy premia do testu postaci, której pomaga. |
+| Catch your Breath | Złap Oddech | Liczba tymczasowych PW zależy od poziomu postaci, która zagrała kartę. Otrzymać je może również sojusznik. |
+| Daring Attempt / Strike True | Śmiała Próba / Celny Cios | Nazwy efektów odpowiadają tytułom kart z Talii Punktów Bohaterstwa. |
+| Range increment | Przyrost zasięgu | Niemożliwy Strzał podwaja przyrost zasięgu broni lub ataku bez broni. W walce w wodzie przyrost zasięgu zmniejsza się o połowę, jeśli atakujący lub cel jest pod wodą. |
+| Overcompensate | Za duża poprawka | W etykiecie reguły osłony użyj tytułu wariantu ataku dystansowego z karty nr 6 Talii Krytycznych Pudeł. |
+
 ## Akcje i magia
 
 | EN | PL |

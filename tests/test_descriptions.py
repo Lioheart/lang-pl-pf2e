@@ -7,6 +7,55 @@ from tools.report import REVIEWED, stats
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_other_effects(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.other-effects.json")
+            for locale in ("en", "pl")
+        ]
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        glossary = read(ROOT / "glossary.json")
+        packs = ROOT / "lang/pl/compendium"
+        cards = read(packs / "pf2e.criticaldeck.json")["entries"]
+        journals = read(packs / "pf2e.journals.json")["entries"]
+        heroes = journals["Hero Point Deck"]["pages"]
+        battles = journals["GM Screen"]["pages"]["Special Battles"]["text"]
+        headings = {
+            "aquatic-combat": "Walka w wodzie",
+            "mounted-combat": "Walka na wierzchowcu",
+            "drowning-and-suffocating": "Tonięcie i duszenie się",
+        }
+        targets = {
+            "actionspf2e": glossary["Akcje"],
+            "conditionitems": glossary["Stany"],
+            "other-effects": glossary[translated["label"]],
+            "criticaldeck": {key: card["name"] for key, card in cards.items()},
+            "journals": {key: page["name"] for key, page in heroes.items()},
+        }
+        link = re.compile(r"@UUID\[Compendium\.pf2e\.([\w-]+)\.([^\]]+)\]\{([^}]+)\}")
+        for key, entry in source["entries"].items():
+            local = translated["entries"][key]
+            fields = dict(leaves(local))
+            for path, text in leaves(entry):
+                with self.subTest(effect=key, field=path):
+                    check_text((key, *path), text, fields[path])
+                    self.assertEqual(list(issues(text, fields[path])), [])
+            with self.subTest(effect=key):
+                self.assertEqual(local["name"], targets["other-effects"][entry["name"]])
+                en, pl = entry["description"], local["description"]
+                for (pack, address, title), (_, _, caption) in zip(link.findall(en), link.findall(pl), strict=True):
+                    if pack == "journals" and "#" in address:
+                        self.assertEqual(caption, headings[address.rsplit("#", 1)[1]])
+                        self.assertIn(caption, re.findall(r"<h[23]>(.*?)</h[23]>", battles))
+                    else:
+                        self.assertEqual(caption, targets[pack][title])
+                    if pack == "journals" and title in heroes:
+                        self.assertEqual(local["name"], "Efekt: " + caption)
+                    if title == "Critical Fumble Deck #6":
+                        card = cards[title]["pages"][title]["text"]
+                        ranged = re.findall(r"<h1>(.*?)</h1>", card)[1]
+                        self.assertIn(f"„{ranged}”", local["rules"]["1"]["label"])
+
     def test_kingmaker_features(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.kingmaker-features.json")
