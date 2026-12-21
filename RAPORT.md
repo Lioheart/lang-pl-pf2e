@@ -25,7 +25,7 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 
 | Plik | Dokumenty | Nazwy EN = PL | Opisy EN = PL | Opisy do przeglądu | Wszystkie pola EN = PL |
 |---|---:|---:|---:|---:|---:|
-| **Razem** | 30413 | 6760 / 30413 | 1077 / 23180 | 1071 | 58100 / 199230 |
+| **Razem** | 30413 | 6750 / 30413 | 1077 / 23180 | 1071 | 57768 / 199230 |
 | [`pf2e.abomination-vaults-bestiary`](lang/pl/compendium/pf2e.abomination-vaults-bestiary.json) | 112 | 41 / 112 | 0 / 15 | 0 | 387 / 2576 |
 | [`pf2e.action-macros`](lang/pl/compendium/pf2e.action-macros.json) | 71 | 0 / 71 | 0 / 0 | 0 | 0 / 72 |
 | [`pf2e.actionspf2e`](lang/pl/compendium/pf2e.actionspf2e.json) | 592 | 0 / 592 | 0 / 592 | 0 | 35 / 1416 |
@@ -82,7 +82,7 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 | [`pf2e.one-shot-bestiary`](lang/pl/compendium/pf2e.one-shot-bestiary.json) | 36 | 28 / 36 | 5 / 8 | 5 | 205 / 554 |
 | [`pf2e.other-effects`](lang/pl/compendium/pf2e.other-effects.json) | 53 | 0 / 53 | 0 / 53 | 0 | 0 / 108 |
 | [`pf2e.outlaws-of-alkenstar-bestiary`](lang/pl/compendium/pf2e.outlaws-of-alkenstar-bestiary.json) | 98 | 96 / 98 | 16 / 16 | 16 | 779 / 1545 |
-| [`pf2e.paizo-pregens`](lang/pl/compendium/pf2e.paizo-pregens.json) | 61 | 46 / 61 | 0 / 0 | 0 | 420 / 2626 |
+| [`pf2e.paizo-pregens`](lang/pl/compendium/pf2e.paizo-pregens.json) | 61 | 36 / 61 | 0 / 0 | 0 | 88 / 2626 |
 | [`pf2e.pathfinder-bestiary-2`](lang/pl/compendium/pf2e.pathfinder-bestiary-2.json) | 151 | 81 / 151 | 0 / 0 | 0 | 1177 / 2914 |
 | [`pf2e.pathfinder-bestiary-3`](lang/pl/compendium/pf2e.pathfinder-bestiary-3.json) | 157 | 126 / 157 | 0 / 0 | 0 | 1423 / 2835 |
 | [`pf2e.pathfinder-bestiary`](lang/pl/compendium/pf2e.pathfinder-bestiary.json) | 165 | 93 / 165 | 0 / 0 | 0 | 1636 / 4698 |

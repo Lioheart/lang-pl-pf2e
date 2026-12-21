@@ -72,6 +72,12 @@ W wydaniu 8.7.2 u **Owocowego Leszego** liczba kości leczenia w formule rośnie
 
 Opisy na kartach zachowują zasady z odpowiedniej wersji postaci. Na przykład na 1. i 3. poziomie Szał Amiri nakłada karę –1 do KP. Na 5. i 7. poziomie opis Szału pomija tę karę i inaczej określa, kiedy można ponownie zyskać tymczasowe PW.
 
+### Gotowe postacie do przygód
+
+W [kompendium Paizo](lang/pl/compendium/pf2e.paizo-pregens.json) jest 59 kart postaci i 2 karty chowańców w 13 folderach. Przekład obejmuje 1253 wpisy osadzone na kartach, w tym 989 opisów. W [raporcie](RAPORT.md) opisy te wliczają się do ostatniej kolumny. Historie i notatki zachowano w oryginalnych polach `backstory`, `appearance` i `campaignNotes`. W tekstach Grimmnir, Izni, Quizrel i Rhina angielski eksport zawiera łącznie 12 znaczników `</span>` bez znacznika otwierającego. W polskich akapitach je pominięto.
+
+Niektóre karty w PF2e 8.7.2 korzystają ze starszych zasad. Na przykład Tytaniczny Zapaśnik na karcie Bookera Kaara wymienia cztery manewry. [Współczesny atut](lang/pl/compendium/pf2e.feats-srd.json) pozwala również Przemieścić przeciwnika. W tłumaczeniu każdej karty zachowano jej własną wersję zasad. [Glosariusz](GLOSARIUSZ.md#gotowe-postacie-do-przygód) wyjaśnia też różnice w nazwach pochodzeń i zaklęć.
+
 ### Dzienniki
 
 W [siedmiu dziennikach](lang/pl/compendium/pf2e.journals.json) PF2e 8.7.2 jest łącznie 539 stron, z czego 535 zawiera pole `text`. Cztery strony mają tylko tytuł. W [raporcie](RAPORT.md) teksty stron wliczają się do kolumny „Wszystkie pola EN = PL”. [Glosariusz](GLOSARIUSZ.md#dzienniki) opisuje zasady zapisu tytułów, odsyłaczy i rzutów.

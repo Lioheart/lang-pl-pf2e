@@ -46,6 +46,20 @@ Na [kartach postaci](lang/pl/compendium/pf2e.iconics.json) poziom podajemy po im
 | Construct Companion | Towarzysz Konstrukt | Rozróżniaj go od zwierzęcego towarzysza i chowańca. |
 | Scroll of Invisibility (Rank 2) | Zwój z zaklęciem „Niewidzialność” (2. ranga) | Nazwę zaklęcia na zwoju lub różdżce sprawdź w dziale „Zaklęcia”. |
 
+## Gotowe postacie do przygód
+
+Nazwy 61 kart z [kompendium Paizo](lang/pl/compendium/pf2e.paizo-pregens.json) znajdziesz w dziale „Gotowe Postacie do Przygód” w [indeksie EN → PL](glossary.json). Nazwa żetonu pomija dopisek o zestawie lub poziomie. Tytuły przygód w polu `folders` to polskie przekłady przyjęte w module.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Beginner Box | Zestaw Nowicjusza | Na karcie „Amiri (Zestaw Nowicjusza)”, na żetonie „Amiri”. Skrót ZN występuje w nazwach dziedzictw. |
+| A Fistful of Flowers / A Few Flowers More | Garść kwiatów / O kilka kwiatów więcej | W obu przygodach lesze noszą te same imiona. Karty z drugiej przygody mają dopisek „(poziom 4)”. |
+| Bottlespeaker / Fluff Fang / Reaching Rings / Popcorn | Głos Butelek / Puchowy Kieł / Rosnące Kręgi / Popcorn | Imiona leszych obowiązują też na żetonach. |
+| Twinsprout / Flappy | Bliźniaczy Pęd / Trzepotka | Imiona chowańców. |
+| Magic Aura / Obscuring Mist | Magiczna Aura / Spowijająca Mgła | Na kartach ze starszymi zaklęciami zachowaj ich nazwy. Podpis odsyłacza może wskazywać współczesny odpowiednik. |
+| Grippli / Snaptongue Grippli | Grippli / Grippli o Strzelającym Języku | Na karcie Muruwy występuje dawna nazwa pochodzenia. Odsyłacz prowadzi do strony „Tripkee”. |
+| Effect: Paizo Adjustment | Efekt: Korekta według karty Paizo | Opis wskazuje, co system dostosowuje do drukowanej karty danej postaci. |
+
 ## Dzienniki
 
 | EN | PL | Użycie |

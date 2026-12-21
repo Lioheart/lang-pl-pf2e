@@ -7,6 +7,51 @@ from tools.report import REVIEWED, stats
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_paizo_pregens(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.paizo-pregens.json")
+            for locale in ("en", "pl")
+        ]
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        glossary = read(ROOT / "glossary.json")
+        names = glossary[translated["label"]]
+        for folder, title in source["folders"].items():
+            self.assertNotEqual(translated["folders"][folder], title)
+
+        descriptions = {}
+        for key, entry in source["entries"].items():
+            local = translated["entries"][key]
+            with self.subTest(actor=key):
+                self.assertEqual(local["name"], names[entry["name"]])
+                if key.endswith(" (Beginner Box)"):
+                    self.assertEqual(local["name"], f'{local["tokenName"]} ({translated["folders"]["Beginner Box"]})')
+                if key.endswith(" (Level 4)"):
+                    self.assertEqual(local["tokenName"], names[entry["tokenName"]])
+                    self.assertEqual(local["name"], f'{local["tokenName"]} (poziom 4)')
+            fields = dict(leaves(local))
+            for path, text in leaves(entry):
+                label = fields[path]
+                with self.subTest(actor=key, field=path):
+                    check_text((key, *path), text, label)
+                    if text.startswith("PF2E.") or text.startswith("<p>@Localize["):
+                        self.assertEqual(label, text)
+                    elif path[-1] in ("appearance", "backstory", "campaignNotes", "description") or "rules" in path:
+                        # W tych czterech biografiach PF2e 8.7.2 zamyka nieotwarte znaczniki span.
+                        if path == ("appearance",) and key in {"Grimmnir", "Izni", "Quizrel", "Rhin"}:
+                            text = text.replace("</span>", "")
+                        self.assertEqual(list(issues(text, label)), [])
+                        self.assertEqual(re.findall(r"\[[^\[\]]*\]", TOKEN.sub("", text)),
+                                         re.findall(r"\[[^\[\]]*\]", TOKEN.sub("", label)))
+                        if path[-1] == "description":
+                            self.assertEqual(descriptions.setdefault(text, label), label)
+                    elif path[-1] == "selfEffect":
+                        self.assertEqual(label, glossary["Efekty Atutów"][text])
+                    elif path[-1] == "ancestryName":
+                        self.assertEqual(label, glossary["Pochodzenia"].get(text, text))
+                    elif path[-1] == "name" and text in glossary["Dziedziny wiedzy"]:
+                        self.assertEqual(label, glossary["Dziedziny wiedzy"][text])
+
     def test_other_effects(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.other-effects.json")
