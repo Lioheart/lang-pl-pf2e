@@ -162,6 +162,24 @@ Wstęp opisu klasy występuje na karcie klasy oraz na powiązanej stronie dzienn
 | Once / Once per day / Once per hour | Jednorazowo / Raz dziennie / Raz na godzinę | „Once, for 1 minute” oznacza jednorazowe działanie przez 1 minutę. |
 | Fortune / Misfortune | Szczęście / Pech | Przy powtórzeniu rzutu sprawdź, czy gracz przyjmuje drugi wynik, lepszy czy gorszy. |
 
+## Bonusy Stowarzyszenia Odkrywców
+
+Nazwy [bonusów](lang/pl/compendium/pf2e.pathfinder-society-boons.json) znajdziesz w [indeksie EN → PL](glossary.json). Nazwy frakcji pochodzą z `PF2E.PFS.Factions` w [interfejsie](lang/pl/pl.json). Odmieniaj je w wymaganiach, np. „Reputacja na poziomie «sympatia» u Łowców Horyzontu”.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Pathfinder Society / Pathfinder | Stowarzyszenie Odkrywców / Odkrywca | Agent Stowarzyszenia to Odkrywca. Zachowuj nazwę gry Pathfinder. |
+| Boon / bonus | Bonus / premia | Bonus mentora może zwiększyć premię z Podbicia Poziomu. Łaski bóstw opisuje dział „Boskie wstawiennictwa”. |
+| Reputation / Fame / Achievement Points | Reputacja / Sława / Punkty Osiągnięć | Zachowuj walutę kosztu. Skrót AcP oznacza Punkty Osiągnięć. |
+| Liked / Admired / Revered | sympatia / podziw / cześć | Poziomy Reputacji. U Ochronnego Mentora odpowiadają wartościom 1, 2 i 3. |
+| Envoy's Alliance / Grand Archive / Horizon Hunters | Przymierze Wysłanników / Wielkie Archiwum / Łowcy Horyzontu | Np. Czempion Wielkiego Archiwum. |
+| Radiant Oath / Verdant Wheel / Vigilant Seal | Świetlista Przysięga / Zielony Krąg / Czujna Pieczęć | Np. Ekwipunek Czujnej Pieczęci. |
+| Chronicle Sheet / Treasure Bundle | Karta Kroniki / pakiet skarbów | Zachowuj puste pola □ do zaznaczania wykorzystanych opcji. |
+| Wayfinder / invested | Kompas Wayfinder / dostrojony | Przy ulepszeniach sprawdzaj, do którego kompasu postać musi być dostrojona. |
+| World Traveler / World Traveller | Światowy Podróżnik / Obieżyświat | Pierwszy kosztuje 20 AcP i dotyczy całego regionu. Drugi kosztuje 8 punktów Sławy i pozwala korzystać z dwóch kopii bonusu Region Rodzinny. |
+
+Oznaczenia kategorii w nawiasach kwadratowych pozostają w zapisie źródłowym. W zdaniach `[Slotless]` oznacza bonus niezajmujący miejsca, `[Limited Use]` ograniczoną liczbę użyć, a `[Faction]` bonus frakcji. Podpisy odsyłaczy i pola `selfEffect` sprawdzaj w [efektach kampanii](lang/pl/compendium/pf2e.campaign-effects.json).
+
 ## Efekty kampanii
 
 | EN | PL | Użycie |

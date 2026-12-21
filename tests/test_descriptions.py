@@ -7,6 +7,84 @@ from tools.report import REVIEWED, stats
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_pathfinder_society_boons(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.pathfinder-society-boons.json")
+            for locale in ("en", "pl")
+        ]
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        glossary = read(ROOT / "glossary.json")
+        ui = read(ROOT / "lang/pl/pl.json")["PF2E"]
+        self.assertEqual(translated["label"], ui["FeatPFSBoonHeader"])
+        boons = translated["entries"]
+        descriptions = {}
+        for key, entry in source["entries"].items():
+            local = boons[key]
+            with self.subTest(boon=key):
+                self.assertEqual(local["name"], glossary[translated["label"]][entry["name"]])
+                fields = dict(leaves(local))
+                for path, text in leaves(entry):
+                    check_text((key, *path), text, fields[path])
+                    self.assertNotEqual(text, fields[path])
+                en, pl = entry["description"], local["description"]
+                self.assertEqual(list(issues(en, pl)), [])
+                self.assertEqual(re.findall(r"\[[^\[\]]*\]", TOKEN.sub("", en)),
+                                 re.findall(r"\[[^\[\]]*\]", TOKEN.sub("", pl)))
+                self.assertEqual(en.count("□"), pl.count("□"))
+                self.assertEqual(descriptions.setdefault(en, pl), pl)
+                if "selfEffect" in entry:
+                    self.assertEqual(local["selfEffect"], glossary["Efekty Kampanii"][entry["selfEffect"]])
+                for req, label in zip(entry.get("prerequisites", []), local.get("prerequisites", []), strict=True):
+                    self.assertEqual(re.findall(r"\d+", req["value"]), re.findall(r"\d+", label["value"]))
+                    for op, word in ((" OR ", " lub "), (" AND ", " i ")):
+                        if op in req["value"]:
+                            self.assertIn(word, label["value"])
+        self.assertEqual(boons["Wayfinder"]["name"], glossary["Ekwipunek"]["Wayfinder"])
+        self.assertIn(glossary["Atuty"]["Leshy Familiar"], boons["Leshy Companion"]["description"])
+        backgrounds = read(ROOT / "lang/pl/compendium/pf2e.backgrounds.json")["entries"]
+        regions = {name for item in backgrounds.values()
+                   for name in re.findall(r"Region – ([^<]+)</p>", item["description"])}
+        self.assertTrue(regions)
+        for name in regions:
+            self.assertIn(name, boons["World Traveler"]["description"])
+
+    def test_pathfinder_society_links(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.pathfinder-society-boons.json")
+            for locale in ("en", "pl")
+        ]
+        glossary = read(ROOT / "glossary.json")
+        pages = read(ROOT / "lang/pl/compendium/pf2e.journals.json")["entries"]["Archetypes"]["pages"]
+        targets = {
+            "actionspf2e": glossary["Akcje"], "backgrounds": glossary["Przeszłość"],
+            "campaign-effects": glossary["Efekty Kampanii"], "conditionitems": glossary["Stany"],
+            "equipment-srd": glossary["Ekwipunek"], "feats-srd": glossary["Atuty"],
+            "journals": {key: page["name"] for key, page in pages.items()},
+            "pathfinder-society-boons": glossary[translated["label"]], "spells-srd": glossary["Zaklęcia"],
+        }
+        # Niektóre podpisy w źródle opisują użycie akcji lub wariant przedmiotu.
+        aliases = {"Aids": "Aid", "Make a Request": "Request", "Request Assistance": "Request",
+                   "Deadly Poison Weapons": "Deadly Poison Weapon", "Wayfinders": "Wayfinder",
+                   "Standard Wayfinder": "Wayfinder"}
+        variants = {
+            "Kompas": {"Kompasu"}, "Ukryty": {"ukryte"}, "Wsparcie": {"Wsparcia"},
+            "Kompas Wayfinder": {"Kompasu Wayfinder", "Kompasy Wayfinder", "standardowy Kompas Wayfinder"},
+            "Tropienie": {"Tropienia"}, "Ukrywanie": {"Ukrywania"}, "Zarabianie": {"Zarabiania"},
+            "Skradanie się": {"Skradania się"}, "Wyczucie kierunku": {"Wyczucia kierunku"},
+        }
+        link = re.compile(r"@UUID\[Compendium\.pf2e\.([\w-]+)\.([^\]]+)\]\{([^}]+)\}")
+        for key, entry in source["entries"].items():
+            local = translated["entries"][key]
+            for original, label in zip(link.findall(entry["description"]), link.findall(local["description"]), strict=True):
+                pack, address, title = original
+                with self.subTest(boon=key, target=title):
+                    self.assertEqual(label[:2], (pack, address))
+                    target = targets[pack][aliases.get(title, title)]
+                    self.assertIn(label[2], {target} | variants.get(target, set()))
+                    if pack == "campaign-effects":
+                        self.assertEqual(target, "Efekt: " + local["name"].split(" - ")[-1])
+
     def test_paizo_pregens(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.paizo-pregens.json")

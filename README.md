@@ -78,6 +78,17 @@ W [kompendium Paizo](lang/pl/compendium/pf2e.paizo-pregens.json) jest 59 kart po
 
 Niektóre karty w PF2e 8.7.2 korzystają ze starszych zasad. Na przykład Tytaniczny Zapaśnik na karcie Bookera Kaara wymienia cztery manewry. [Współczesny atut](lang/pl/compendium/pf2e.feats-srd.json) pozwala również Przemieścić przeciwnika. W tłumaczeniu każdej karty zachowano jej własną wersję zasad. [Glosariusz](GLOSARIUSZ.md#gotowe-postacie-do-przygód) wyjaśnia też różnice w nazwach pochodzeń i zaklęć.
 
+### Bonusy Stowarzyszenia Odkrywców
+
+W [kompendium bonusów](lang/pl/compendium/pf2e.pathfinder-society-boons.json) sprawdzono 157 nazw i opisów, 47 wymagań, 2 nazwy efektów nakładanych na postać i 100 odsyłaczy. [Glosariusz](GLOSARIUSZ.md#bonusy-stowarzyszenia-odkrywców) wyjaśnia nazwy frakcji, poziomy Reputacji i różnicę między Światowym Podróżnikiem a Obieżyświatem.
+
+W PF2e 8.7.2 kilka zapisów wymaga uwagi.
+
+- W wymaganiu **Niezłomnego Kompasu Wayfinder** widnieje „Vigilant Sea”. Zgodnie z jego opisem użyto nazwy frakcji Czujna Pieczęć. W **Towarzyszu Leszym** przy Przekwalifikowaniu wskazano atut Chowaniec Leszy wymieniony na początku opisu.
+- Angielskie opisy **Usunięcia Stanu Odkrywcy** i **Skruszonego Odkrywcy** mają zamienione śródtytuły. Polskie śródtytuły odpowiadają nazwom i działaniu bonusów.
+- **Ofiara Krwi** i **Wpływ Fey** mają w źródle ten sam akapit o obrzędach w Bhopanie. Zachowano obie wersje z właściwymi kategoriami i dodatkowym odsyłaczem do atutu we Wpływie Fey.
+- Wszystkie trzy warianty **Iskry Życia** opisują Wskrzeszenie Umarłych jako rytuał. **Plan Wskrzeszenia** odróżnia zaklęcie Wskrzeszenie Umarłych od rytuału Wskrzeszenie. Każdy bonus zachowuje brzmienie swoich zasad.
+
 ### Dzienniki
 
 W [siedmiu dziennikach](lang/pl/compendium/pf2e.journals.json) PF2e 8.7.2 jest łącznie 539 stron, z czego 535 zawiera pole `text`. Cztery strony mają tylko tytuł. W [raporcie](RAPORT.md) teksty stron wliczają się do kolumny „Wszystkie pola EN = PL”. [Glosariusz](GLOSARIUSZ.md#dzienniki) opisuje zasady zapisu tytułów, odsyłaczy i rzutów.
