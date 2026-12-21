@@ -38,6 +38,8 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
         const catalog = await read(new URL(`../${root}/pl/compendium/${id}.json`, import.meta.url));
         const docs = embedded ?? await read(resolve(PF2E_JSON, meta.path + ".json"));
         const pack = new MappedCompendium({ ...meta, id }, catalog, { documentMappings, language: "pl" });
+        const glossaryUI = id === "pf2e.bestiary-ability-glossary-srd"
+            ? await read(new URL("../lang/pl/pl.json", import.meta.url)) : null;
         assert.equal(docs.length, Object.keys(catalog.entries).length, id);
         for (const doc of docs) {
             const entry = catalog.entries[doc._id] ?? catalog.entries[doc.name];
@@ -57,6 +59,14 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
             check("command", actual.command, doc.command);
             for (const [field, path] of Object.entries(catalog.mapping ?? {})) {
                 if (typeof path === "string") check(field, helpers.getProperty(actual, path), entry[field]);
+            }
+            if (glossaryUI) {
+                // Opisy z samym @Localize pochodzą z systemu i nie mają pola w katalogu Babele.
+                const text = actual.system.description.value;
+                assert.equal(text, entry.description ?? doc.system.description.value, doc.name);
+                for (const [, key] of text.matchAll(/@Localize\[([^\]]+)\]/g)) {
+                    assert.ok(helpers.getProperty(glossaryUI, key)?.trim(), doc.name + " – " + key);
+                }
             }
             if (id === "pf2e.spells-srd") {
                 for (const field of ["heightening", "spellVariants"]) {

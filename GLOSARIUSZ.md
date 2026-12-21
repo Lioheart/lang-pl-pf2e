@@ -469,6 +469,22 @@ W [kompendium pojazdów](lang/pl/compendium/pf2e.vehicles.json) nazwa na karcie 
 | Weapon Mount / Space | Stanowisko na Broń / Wymiary | Stanowisko może być puste. Wymiary podawaj w kolejności długość, szerokość, wysokość. |
 | Swallow / Portable | Połknięcie / Przenośny | Pierwsza zdolność dotyczy paszczy jaskiniowego pełzacza, druga przenoszenia welocypedu. |
 
+## Zdolności z bestiariusza
+
+[Słownik zdolności](lang/pl/compendium/pf2e.bestiary-ability-glossary-srd.json) podaje nazwy używane na kartach stworzeń. Opisy wywoływane przez `@Localize[PF2E.NPC.Abilities.Glossary.…]` znajdują się w [słowniku interfejsu](lang/pl/pl.json).
+
+| EN | PL | Użycie |
+|---|---|---|
+| All-Around Vision | Widzenie Dookólne | Stworzenie widzi we wszystkich kierunkach i nie można go flankować. |
+| Lifesense / Thoughtsense / Tremorsense / Wavesense | Wyczucie Życia / Wyczucie Myśli / Wyczucie Drgań / Wyczucie Fal | Wyczucie Drgań wymaga wspólnego podłoża, a Wyczucie Fal ruchu w tej samej cieczy. |
+| Scent | Zmysł Węchu | W zdaniu także „węch”. Zwykle jest niepewny. W statystykach konkretnego stworzenia może być nieprecyzyjny. |
+| Grab / Push / Knockdown | Złapanie / Popchnięcie / Powalenie | Te zdolności pozwalają użyć odpowiednio Chwytania, Pchnięcia lub Przewracania. Warianty z „Improved” są Ulepszone. |
+| Constrict / Greater Constrict | Zaciskanie / Większe Zaciskanie | W obu przypadkach wykonuje się podstawowy rzut obronny na Wytrwałość. Druga zdolność może też spowodować utratę przytomności. |
+| Engulf / Swallow Whole / Rupture | Pochłanianie / Połknięcie w Całości / Rozerwanie | Rozerwanie to próg obrażeń kłutych lub ciętych zadanych jednym atakiem albo zaklęciem. |
+| Catch Rock / Throw Rock | Złapanie Kamienia / Rzut Kamieniem | Pierwsza zdolność jest reakcją, druga pozwala wykonać Atak dystansowy. |
+| Form Up / Change Formation | Ustawienie w Szyku / Zmiana Formacji | Pierwsza akcja zmienia rozmieszczenie pól oddziału. Druga pozwala przyjąć określoną formację, np. klin. |
+| Attack of Opportunity / Reactive Strike | Atak Okazyjny / Reaktywne Uderzenie | Starsza i nowsza wersja mają osobne wpisy w kompendium. |
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |

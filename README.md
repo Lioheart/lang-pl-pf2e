@@ -132,6 +132,14 @@ W [kompendium pojazdów](lang/pl/compendium/pf2e.vehicles.json) sprawdzono 100 p
 - W zapisie Szybkości **Smoka Oblężniczego** odczytano `40 fly 120 feet` jako 40 stóp na lądzie i 120 stóp w locie. Przy **Welocypedzie** zasady wiosłowania opisano po polsku przed oryginalnym dopiskiem `[as rowed]`.
 - **Obrona Pryzmatyczna** Złotego Mostu Vonthosa przyznaje odporność 20 na wybrany rodzaj obrażeń. Ostatnie zdanie oryginału nazywa ten sam efekt niewrażliwością. W przekładzie zachowano odporność 20 do następnej aktywacji.
 
+### Zdolności z bestiariusza
+
+[Słownik zdolności](lang/pl/compendium/pf2e.bestiary-ability-glossary-srd.json) zawiera 55 nazw i 11 pól opisu. W PF2e 8.7.2 pełny tekst 43 zdolności pochodzi z [pl.json](lang/pl/pl.json) przez `@Localize`. Osiem kolejnych łączy taki odsyłacz z parametrami w kompendium. Trzy mają własne opisy, a premia statusowa +1 do rzutów obronnych przeciwko magii ma tylko nazwę i regułę mechaniczną.
+
+W **Połknięciu w Całości** i **Tratowaniu** zachowano oryginalne pola `[Listed Size]`, `[Size]` i `[Listed Strike]`. Polskie objaśnienia poprzedzają nawiasy. W **Pochłanianiu** polski tekst zachowuje zamknięcie akapitu, którego brakuje w EN przed odsyłaczem do efektu.
+
+W angielskim interfejsie etykieta `AttackEffectGreaterConstrict` brzmi „Improved Constrict”. System przypisuje ją do zdolności `greater-constrict`, więc karta ataku i [glosariusz](GLOSARIUSZ.md#zdolności-z-bestiariusza) używają tej samej nazwy „Większe Zaciskanie”.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

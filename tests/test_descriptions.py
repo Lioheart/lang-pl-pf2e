@@ -1,12 +1,52 @@
 import re
 import unittest
-from tools.check_descriptions import decode, issues, spreadsheet_cell
+from tools.check_descriptions import decode, issues, plain, spreadsheet_cell
 from tools.interface import check_text
 from tools.localize import ROLL_LABEL, ROOT, TOKEN, UI_FILES, leaves, read, square_brackets
 from tools.report import REVIEWED, stats
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_bestiary_abilities(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.bestiary-ability-glossary-srd.json")
+            for locale in ("en", "pl")
+        ]
+        ui = read(ROOT / "lang/pl/pl.json")["PF2E"]
+        glossary = read(ROOT / "glossary.json")
+        names = glossary[translated["label"]]
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        self.assertEqual(len(names), len(source["entries"]))
+        for key, entry in source["entries"].items():
+            with self.subTest(ability=key):
+                local = translated["entries"][key]
+                self.assertEqual(local["name"], names[entry["name"]])
+                for group in ("Akcje", "Atuty", "Zdolności Klasowe", "Zdolności Chowańca", "Zaklęcia"):
+                    if key in glossary[group]:
+                        self.assertEqual(names[key], glossary[group][key])
+                suffix = re.sub(r"[ -]", "", key)
+                for labels, code in ((ui["Actor"]["Creature"]["Sense"]["Type"], suffix),
+                                     (ui, "AttackEffect" + suffix)):
+                    if code in labels:
+                        self.assertEqual(names[key], labels[code])
+                for field, text in entry.items():
+                    value = local[field]
+                    check_text((key, field), text, value)
+                    self.assertEqual(TOKEN.findall(text), TOKEN.findall(value))
+                    self.assertEqual(re.findall(r"\[[^\[\]]*\]", TOKEN.sub("", text)),
+                                     re.findall(r"\[[^\[\]]*\]", TOKEN.sub("", value)))
+                    if text == value and field == "name":
+                        self.assertEqual(text, "Aura")
+                    elif text == value:
+                        self.assertNotRegex(plain(text), r"\w")
+                    else:
+                        self.assertEqual(list(issues(text, value)), [])
+        feats = read(ROOT / "lang/pl/compendium/pf2e.feats-srd.json")["entries"]
+        self.assertEqual(translated["entries"]["Nimble Dodge"], feats["Nimble Dodge"])
+        for key in ("Engulf", "Swallow Whole"):
+            self.assertIn("Rozerwanie [0]", translated["entries"][key]["description"])
+
     def test_vehicles(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.vehicles.json")
@@ -149,12 +189,11 @@ class DescriptionTests(unittest.TestCase):
             for locale in ("en", "pl")
         ]
         glossary = read(ROOT / "glossary.json")
-        ui = read(ROOT / "lang/pl/pl.json")["PF2E"]
         targets = {
             "spells-srd": glossary["Zaklęcia"], "spell-effects": glossary["Efekty Zaklęć"],
             "equipment-srd": glossary["Ekwipunek"], "conditionitems": glossary["Stany"],
             "actionspf2e": glossary["Akcje"], "feats-srd": glossary["Atuty"],
-            "bestiary-ability-glossary-srd": {"Grab": ui["AttackEffectGrab"], "Push": ui["AttackEffectPush"]},
+            "bestiary-ability-glossary-srd": glossary["Bestiariusz – Słownik Zdolności"],
         }
         link = re.compile(r"@UUID\[Compendium\.pf2e\.([\w-]+)\.Item\.(\w+)\]\{([^}]+)\}")
         for key, entry in source.items():

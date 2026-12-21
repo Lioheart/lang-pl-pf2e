@@ -15,7 +15,8 @@ GLOSSARY_PACKS = (
     "conditionitems", "classes", "ancestries", "heritages", "backgrounds",
     "ancestryfeatures", "classfeatures", "actionspf2e", "action-macros", "familiar-abilities",
     "feats-srd", "spells-srd", "equipment-srd",
-    "feat-effects", "spell-effects", "equipment-effects", "bestiary-effects", "deities", "boons-and-curses",
+    "feat-effects", "spell-effects", "equipment-effects", "bestiary-ability-glossary-srd",
+    "bestiary-effects", "deities", "boons-and-curses",
     "bestiary-family-ability-glossary", "adventure-specific-actions",
     "pathfinder-society-boons", "campaign-effects", "vehicles", "hazards", "kingmaker-features",
     "other-effects", "paizo-pregens", "pf2e-macros", "rollable-tables",
@@ -93,6 +94,7 @@ REVIEWED = {
     "pf2e.kingmaker-features.json", "pf2e.other-effects.json", "pf2e.paizo-pregens.json",
     "pf2e.pathfinder-society-boons.json", "pf2e.pf2e-macros.json", "pf2e.rollable-tables.json",
     "pf2e.spell-effects.json", "pf2e.spells-srd.json", "pf2e.vehicles.json",
+    "pf2e.bestiary-ability-glossary-srd.json",
 }
 
 # Porównano wszystkie pola z EN, ale korekta językowa objęła część opisów.
