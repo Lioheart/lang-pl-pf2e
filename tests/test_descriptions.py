@@ -124,6 +124,72 @@ class DescriptionTests(unittest.TestCase):
                     for code in re.findall(r"@Localize\[([^\]]+)\]", value):
                         self.assertTrue(ui[tuple(code.split("."))].strip(), code)
 
+    def test_abomination_vaults(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.abomination-vaults-bestiary.json")
+            for locale in ("en", "pl")
+        ]
+        glossary = read(ROOT / "glossary.json")
+        names = glossary[translated["label"]]
+        ui = dict(leaves(read(ROOT / "lang/pl/pl.json")))
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        self.assertEqual(len(names), len(set(names.values())))
+        for key, entry in source["entries"].items():
+            with self.subTest(actor=key):
+                local = translated["entries"][key]
+                self.assertEqual(local["name"], names[entry["name"]])
+                fields = dict(leaves(local))
+                for path, text in leaves(entry):
+                    value = fields[path]
+                    check_text((key, *path), text, value)
+                    if path[-1] == "selfEffect":
+                        self.assertEqual(value, glossary["Efekty Bestiariusza"][text])
+                    for code in re.findall(r"@Localize\[([^\]]+)\]", text):
+                        self.assertTrue(ui[tuple(code.split("."))].strip(), code)
+                    # Imiona, nazwy własne i tytuł zawierający sam kod mogą zostać bez zmian.
+                    if path[-1] == "title" and text.startswith("@Localize["):
+                        self.assertEqual(text, value)
+                    elif path[-1] not in {"name", "tokenName"}:
+                        self.assertNotEqual(text, value, path)
+                        self.assertEqual(list(issues(text, value)), [], path)
+                    self.assertEqual(re.findall(r"\[[^\[\]]*\]", TOKEN.sub("", text)),
+                                     re.findall(r"\[[^\[\]]*\]", TOKEN.sub("", value)))
+
+    def test_repeated_bestiary_descriptions(self):
+        # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.
+        root = ROOT / "lang"
+        pack = "pf2e.abomination-vaults-bestiary.json"
+
+        def descriptions(name):
+            source = read(root / "en/compendium" / name)
+            if "publicNotes" not in source.get("mapping", {}):
+                return
+            translated = read(root / "pl/compendium" / name)["entries"]
+            for key, entry in source["entries"].items():
+                local = translated[key]
+                for field in ("publicNotes", "privateNotes", "blurb", "descriptionHazard"):
+                    if field in entry:
+                        yield key, field, entry[field], local[field]
+                for item, card in entry.get("items", {}).items():
+                    if "description" in card:
+                        yield key, "description", card["description"], local["items"][item]["description"]
+
+        memory = {}
+        for key, field, text, value in descriptions(pack):
+            self.assertEqual(memory.setdefault((field, text), value), value, key)
+        for path in (root / "en/compendium").glob("pf2e.*.json"):
+            if path.name == pack:
+                continue
+            for key, field, text, value in descriptions(path.name):
+                if (field, text) not in memory:
+                    continue
+                expected = memory[field, text]
+                if key == "Evangelist" and field == "description":
+                    # W Kryptach Abominacji tę zdolność ma Cratonys.
+                    expected = expected.replace("twarzy ewangelistki", "twarzy ewangelisty")
+                self.assertEqual(value, expected, (path.name, key, field))
+
     def test_vehicles(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.vehicles.json")

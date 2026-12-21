@@ -514,6 +514,24 @@ W [słowniku zdolności rodowych](lang/pl/compendium/pf2e.bestiary-family-abilit
 | Soul Cage | Klatka Dusz / Klatka Duszy Lisza | W opisach zdolności lisza podpis zależy od przedmiotu wskazanego przez UUID. |
 | Omen Dragon / Fortune Dragon | Smok Omenów / Smok Fortuny | Wyzwanie Losu należy do smoka omenów. Używa go w ramach Instynktownego Wyzwania. |
 
+## Krypty Abominacji
+
+[Indeks EN → PL](glossary.json) zawiera nazwy wszystkich 112 wpisów z [bestiariusza przygody](lang/pl/compendium/pf2e.abomination-vaults-bestiary.json). W polu `tokenName` zachowaj krótszą nazwę z oryginału. Przykładowo **Widmo z Komnaty Trucizn** ma na mapie podpis **Widmo**.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Abomination Vaults / Gauntlight | Krypty Abominacji / Gauntlight | Nazwa kampanii występuje też w przeszłościach postaci i rytuale Przebudzenie Portalu. Nazwę latarni zachowaj jak w ekwipunku. |
+| Roseguard / Fulcrum Lattice | Różana Gwardia / Kratownica Fulcrum | W nazwach soczewek stosuj formy z kompendium ekwipunku, np. Hebanowa Soczewka Fulcrum. |
+| Dread Wisp / Flickerwisp / Witchfire | Ognik Grozy / Migotliwy Ognik / Wiedźmi Ognik | Odróżniaj nazwę istoty od jej zdolności Witchflame, czyli Płomienia Wiedźmy. |
+| Site Bound / Rejuvenation | Więź z Miejscem / Odrodzenie | W polach duchów zachowaj numer obszaru i indywidualny warunek uwolnienia ducha. |
+| Morlock Scavenger / Morlock Engineer | Morlok Zbieracz / Morlok Inżynier | W opisach używaj małych liter, np. „morlok inżynier”. |
+| Necrotic Decay / Wicked Bite | Nekrotyczny Rozkład / Okrutne Ugryzienie | Zasięg rozkładu, ST i liczba przycisków rzutu przy ugryzieniu zależą od konkretnego urdefhana. |
+| Claw / Tentacle Transfer | Pazur lub Szczypce / Przekazanie do Macek | Chuul przenosi ofiarę ze szczypiec do macek. U krabów również używaj nazwy Szczypce. |
+| Shock / Shock rune | Wstrząs Elektryczny / Runa Porażenia | Pierwsza nazwa oznacza atak ognika lub wyładowanie pułapki. Druga dotyczy runy broni. |
+| Divine Innate Spells / Arcane Prepared Spells | Boskie Zaklęcia Wrodzone / Tajemne Zaklęcia Przygotowane | Na kartach podawaj najpierw tradycję. Zapisuj ograniczenia przy nazwie zaklęcia, np. „Niewidzialność (do woli) (tylko na siebie)”. |
+
+Przy przenoszeniu tłumaczenia do innego bestiariusza porównaj cały angielski opis wraz z poleceniami Foundry. Sama nazwa zdolności nie rozstrzyga o jej działaniu. Zachowaj liczby i etykiety obszarów z mapy. W podpisach rzutów tłumacz także wielowyrazowe etykiety, np. `[[/gmr 1d4 #Recharge Poisoned Breath]]{1d4 rounds}` na `[[/gmr 1d4 #Odnowienie Zatrutego Zionięcia]]{1k4 rund}`.
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |

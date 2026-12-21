@@ -156,6 +156,18 @@ W [słowniku zdolności rodowych](lang/pl/compendium/pf2e.bestiary-family-abilit
 - W **Instynktownym Wyzwaniu** angielski opis wymienia smoka fortuny. Zdolność należy do smoka omenów i odwołuje się do jego reakcji **Wyzwanie Losu**. Polski opis wskazuje smoka omenów.
 - W atucie [Zwierzę Domowe](lang/pl/compendium/pf2e.feats-srd.json) opcja **Kopacz** (Burrower) ma w źródle UUID `ICnpftxZEilrYjn0`. Prowadzi on do **Klątwy Zwierzołaka**. Zachowano identyfikator z PF2e i podpis odpowiadający zdolności zwierzęcia.
 
+### Krypty Abominacji
+
+[Bestiariusz przygody](lang/pl/compendium/pf2e.abomination-vaults-bestiary.json) zawiera 97 postaci i stworzeń oraz 15 zagrożeń. Sprawdzono cztery foldery, 1210 osadzonych wpisów, 830 opisów na ich kartach, 879 odsyłaczy i 53 podpisy rzutów. [Glosariusz](GLOSARIUSZ.md#krypty-abominacji) wyjaśnia nazwy stworzeń, zdolności i miejsc. Pełne nazwy i skrócone podpisy żetonów mogą się różnić.
+
+Przy redakcji przeniesiono poprawki identycznych angielskich tekstów do 65 pozostałych bestiariuszy i zbiorów BN. W [wykazie postępu](POSTEP.md) zaznaczenie oznacza sprawdzenie całego pliku. Test powtórzeń porównuje opisy w innych bestiariuszach z opisami z tej przygody.
+
+W źródle PF2e 8.7.2 są trzy szczegóły istotne przy prowadzeniu przygody.
+
+- **Pułapka z Oszałamiającym Gazem** ma w ostatnim wyniku rzutu nagłówek „Critical Effect”. Treść odwołuje się do porażki i podwaja obrażenia, dlatego w przekładzie widnieje „Krytyczna Porażka”.
+- **Wybuch Mocy** w Wybuchowej Zapadce opisuje uniknięcie obrażeń przy sukcesie. Przycisk rzutu na Wytrwałość o ST 29 ma w systemie parametr `basic`. Zachowano opis i parametr z oryginału.
+- W jednym z wariantów **Halucynacji** powtarza się akapit o krytycznym sukcesie. Oba akapity pozostały na karcie.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

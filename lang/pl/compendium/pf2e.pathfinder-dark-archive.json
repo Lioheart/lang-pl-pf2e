@@ -138,11 +138,11 @@
                 },
                 "Darkness": {
                     "name": "Ciemność",
-                    "description": "<p>Tworzysz zasłonę ciemności, która uniemożliwia przenikanie światła lub jego emitowanie w obrębie obszaru. Światło nie wnika do obszaru zaklęcia, a wszelkie niemagiczne źródła światła, takie jak pochodnie czy latarnie, nie emitują światła, będąc wewnątrz obszaru, nawet jeśli ich zasięg światła wykraczałby poza ciemność. Zaklęcie to tłumi również magiczne światło o randze równej lub niższej niż ranga twojego zaklęcia ciemności. Światło nie może przenikać, więc istoty w obszarze nie widzą na zewnątrz. Od zewnątrz obszar wydaje się być kulą czystej ciemności.</p>\n<hr />\n<p><strong>Wzmocnienie (4. Ranga)</strong> Nawet istoty z widzeniem w ciemności (ale nie z większym widzeniem w ciemności) ledwo widzą przez tę magiczną zasłonę. Traktują cele dostrzeżone przez ciemność jako @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięte}.</p>"
+                    "description": "<p>Tworzysz zasłonę ciemności, przez którą nie przenika światło. Do obszaru nie dociera światło z zewnątrz, a niemagiczne źródła światła w jego obrębie, takie jak pochodnie czy latarnie, nie dają światła, nawet gdyby jego zasięg wykraczał poza obszar ciemności. Zaklęcie tłumi również magiczne światło o randze równej randze twojego zaklęcia Ciemność lub niższej. Ponieważ światło nie przenika przez zasłonę, stworzenia wewnątrz nie widzą, co się dzieje na zewnątrz. Z zewnątrz widać kulę nieprzeniknionego mroku.</p>\n<hr />\n<p><strong>Wzmocnienie (4. ranga)</strong> Nawet stworzenia z Widzeniem w Ciemności ledwie widzą przez ten mrok. Traktują cele widziane przez ciemność tak, jakby miały stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}. Ograniczenie to nie dotyczy stworzeń z Większym Widzeniem w Ciemności.</p>"
                 },
                 "Daze": {
                     "name": "Oszołomienie",
-                    "description": "<p>You cloud the target's mind and daze it with a mental jolt. The jolt deals mental damage equal to your spellcasting ability modifier; the target must attempt a basic Will save. If the target critically fails the save, it is also @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The damage increases by 1d6.</p>",
+                    "description": "<p>Mącisz umysł celu i oszałamiasz go psychicznym wstrząsem. Wstrząs zadaje obrażenia mentalne równe modyfikatorowi twojego atrybutu rzucania zaklęć. Cel musi wykonać podstawowy rzut obronny na Wolę. Przy krytycznej porażce zyskuje też stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 1}.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Obrażenia wzrastają o 1k6.</p>",
                     "duration": "1 runda"
                 },
                 "Phase Bolt": {
@@ -386,7 +386,7 @@
             "hpDetails": "crystal vitality link",
             "items": {
                 "Primal Prepared Spells": {
-                    "name": "Pierwotne Przygotowywane Zaklęcia"
+                    "name": "Pierwotne Zaklęcia Przygotowane"
                 },
                 "Ceremonial Robes": {
                     "name": "Ceremonialne Szaty"
@@ -422,15 +422,15 @@
                 },
                 "Light Vulnerability": {
                     "name": "Podatność na Światło",
-                    "description": "<p>Obiekt rzucający magiczne światło (np. z zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.WBmvzNDfpwka3qT4]{Światło}) jest traktowany jako magiczny, gdy jest używany do atakowania cienia.</p>"
+                    "description": "<p>Przedmiot emitujący magiczne światło (np. za sprawą zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.WBmvzNDfpwka3qT4]{Światło}) uznaje się za magiczny, gdy służy do atakowania cienia.</p>"
                 },
                 "Crystal Siphon": {
                     "name": "Crystal Siphon",
                     "description": "<p><strong>Requirements</strong> The shadow and the target are both within 40 feet of the crystal that spawned the shadow, and the crystal isn't covered or obstructed</p>\n<hr />\n<p><strong>Effect</strong> Shadows in the shape of tendrils curl around the target, drawing out a portion of the target's vitality and siphoning it into the crystal. The target takes @Damage[4d6[void]] damage (@Check[fortitude|dc:21|basic]). On a failure, they are also @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1}. This enfeebled condition is cumulative with other enfeebled conditions from quartz-spawned shadows, to a maximum of enfeebled 4. If Crystal Siphon increases the creature's enfeebled value to 3 or more, the target's shadow is pulled entirely into the shadow's crystal.</p>\n<p>While the target's shadow is trapped, they feel an @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny} tether linking them to the crystal, and they become @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} whenever they are more than 40 feet away from it. The enfeebled condition from Crystal Siphon can't be reduced until the crystal is broken; if the crystal is broken, the effect immediately ends.</p>"
                 },
                 "Slink in Shadows": {
-                    "name": "Przemykając w cieniu",
-                    "description": "<p>The shadow can [[/act hide]] or end its [[/act sneak]] in a creature's or object's shadow.</p>"
+                    "name": "Przemykanie w Cieniach",
+                    "description": "<p>Cień może wykonać akcję [[/act hide]] lub zakończyć akcję [[/act sneak]] w cieniu stworzenia lub przedmiotu.</p>"
                 }
             }
         },
@@ -556,7 +556,7 @@
             "disable": "<p>@Check[diplomacy|dc:32|name:Calm the Pool] (master) to quell the fear and calm the pool or @Check[intimidation|dc:35|name:Scare the Pool] to give the pool something worse to fear; three successes required.</p>",
             "reset": "<p>The trap resets once there are no moving creatures in it.</p>",
             "routine": "<p>(3 actions) Water from the chalice increases the depth of the water by 10 feet for each action. Each time this happens, creatures in the pool are pushed 10 feet down and take @Damage[1d6[bludgeoning]] damage. As the pool has no bottom, creatures in it can fall down indefinitely; they must @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Pływanie} up to avoid drowning, but the water is especially choppy, so the Athletics DC is @Check[athletics|dc:25|traits:action:swim]. The pool never overflows. Each successful check to Disable reduces the pool's actions by 1, and once the pool is completely Disabled, the water becomes still and the Athletics DC to Swim becomes @Check[athletics|dc:10|traits:action:swim].</p>",
-            "stealth": "<p>(wytrenowany)</p>",
+            "stealth": "<p>(trening)</p>",
             "descriptionHazard": "<p>The pool sucks in creatures that fall into it, making them sink into its endless depths.</p>",
             "items": {
                 "Downpour": {

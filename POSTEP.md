@@ -1,6 +1,6 @@
 # Postęp tłumaczenia PF2e 8.7.2
 
-Zaznaczone pliki przeszły pełną redakcję z oryginałem. Pozostałe zawierają już polskie teksty i czekają na zakończenie redakcji. [Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.
+Zaznaczone pliki (**40 z 105**) przeszły pełną redakcję z oryginałem. Pozostałe zawierają już polskie teksty i czekają na zakończenie redakcji. [Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.
 
 ## Interfejs (4 z 4)
 
@@ -13,7 +13,7 @@ Zaznaczone pliki przeszły pełną redakcję z oryginałem. Pozostałe zawieraj�
 
 - [x] [`pf2e._packs-folders.json`](lang/pl/compendium/pf2e._packs-folders.json)
 
-## Kompendia systemu (34 z 100)
+## Kompendia systemu (35 z 100)
 
 - [x] [`pf2e.action-macros.json`](lang/pl/compendium/pf2e.action-macros.json)
 - [x] [`pf2e.actionspf2e.json`](lang/pl/compendium/pf2e.actionspf2e.json)
@@ -50,9 +50,11 @@ Zaznaczone pliki przeszły pełną redakcję z oryginałem. Pozostałe zawieraj�
 - [x] [`pf2e.bestiary-effects.json`](lang/pl/compendium/pf2e.bestiary-effects.json)
 - [x] [`pf2e.bestiary-family-ability-glossary.json`](lang/pl/compendium/pf2e.bestiary-family-ability-glossary.json)
 
-### Bestiariusze i zbiory BN (66)
+### Bestiariusze i zbiory BN (1 z 66)
 
-- [ ] [`pf2e.abomination-vaults-bestiary.json`](lang/pl/compendium/pf2e.abomination-vaults-bestiary.json)
+W plikach czekających na redakcję ujednolicono już część powtarzających się nazw i opisów.
+
+- [x] [`pf2e.abomination-vaults-bestiary.json`](lang/pl/compendium/pf2e.abomination-vaults-bestiary.json)
 - [ ] [`pf2e.age-of-ashes-bestiary.json`](lang/pl/compendium/pf2e.age-of-ashes-bestiary.json)
 - [ ] [`pf2e.agents-of-edgewatch-bestiary.json`](lang/pl/compendium/pf2e.agents-of-edgewatch-bestiary.json)
 - [ ] [`pf2e.bastion-of-blasphemies-bestiary.json`](lang/pl/compendium/pf2e.bastion-of-blasphemies-bestiary.json)

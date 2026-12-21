@@ -46,7 +46,7 @@
             "publicNotes": "<p>In their relentless pursuit of more magical might, some liches use their rotting forms to hold magical secrets, hiding precious tomes in their ribcage, inscribing formulas on their withered flesh, even replacing some bones with powerful magical items. The process is painstaking, as the <em>soul cage</em> tries to repair any damage caused by such alterations.</p><hr /><p>A desire to live eternally motivates a spellcaster to become a lich, and necromantic knowledge makes the desire real. The typical lich takes the most direct path, keeping their undead form fairly close to their appearance in life. But undeath can also bring greater freedom for those with a less conventional view of what they can become. The horde lich and runecarved lich reshape themselves entirely.</p>",
             "blurb": "Variant runecarved lich",
             "hpDetails": "leczenie pustką",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko witalności",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko witalności",
             "skills": {
                 "crafting": {
                     "note": "can craft magic items"
@@ -79,14 +79,14 @@
                     "description": "<p>Stored Items Brumesgarth can store items inside his body, as detailed below. Brumesgarth can Interact to remove or store an item. If Brumesgarth's body is destroyed, any stored items appear among his bones.</p><ul><li><p>Arm Wands (extradimensional) Brumesgarth can store up to two wands in the radius and ulna of one of his arms. These wands can be used as if wielded, and they can't be disarmed. If an arm wand is overcharged, Brumesgarth takes @Damage[20[untyped]] damage if the wand is broken or @Damage[40[untyped]] damage if it's destroyed.</p></li><li><p>Spell Tome Brumesgarth has a carefully crafted tome, filled with magical power, placed inside his ribcage. This tome can hold up to three spells stolen by the Spellstealing Counter ability.</p></li><li><p>Stored Weapon (extradimensional) Brumesgarth can store a single one-haded weapon of 1 Bulk or less, linked to special runes carved into the bones of one of his arms. Brumesgarth has the flail listed in his items. A weapon Brumesgarth wields deals additional damage equal to half the number of dice from his Hand strike.</p></li></ul>"
                 },
                 "+1 Status to All Saves vs. Vitality": {
-                    "name": "+1 Statusu do wszystkich Rzutów Obronnych przeciwko Witalności"
+                    "name": "Premia statusowa +1 do wszystkich rzutów obronnych przeciwko witalności"
                 },
                 "Frightful Presence": {
                     "name": "Przerażająca Obecność",
                     "description": "<p>60 feet. @Check[will|dc:38|options:area-effect,inflicts:frightened]</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
                 },
                 "Rejuvenation": {
-                    "name": "Przywracanie",
+                    "name": "Odrodzenie",
                     "description": "<p>When Brumesgarth is destroyed, his soul immediately transfers to his <em>@UUID[Compendium.pf2e.equipment-srd.Item.NEbr7nKuiluJgBHT]{Soul Cage}</em>. Brumesgarth can be permanently destroyed only if his <em>soul cage</em> is found and destroyed.</p>"
                 },
                 "Spellstealing Counter": {
@@ -133,7 +133,7 @@
             "publicNotes": "<p>Ancient beyond imagining, norns are powerful fey women who hold in their hands the physical manifestation of fate and destiny in the form of golden thread. They watch over all life, intervening with reluctance when called upon—or with a vengeance when the strands of fate are twisted and abused by lesser beings. They cut imposing figures, standing 14 feet tall and weighing 800 pounds.</p>\n<p>Norns' relationship with the Eldest of the First World is complex. Many among norns serve Magdh the Three, the triune Eldest who some norns believe to be the first norn triumvirate bound together into one entity, as Magdh has three bodies: a Maiden, a Mother, and a Matriarch. Magdh claims to be watching the threads of fate for some ominous prophesied cataclysm, and in addition to assisting in her divinations, Magdh expects the norns who serve her to follow her cryptic commands to help nudge the future away from the brink. However, norns are powerful beings in their own right, themselves capable of granting divine power, and many balk at serving the enigmatic demigod. These norns find the other Eldest even more alien and challenging to interact with, for they believe that while the Eldest wield great power, even these powerful beings should not be granted leave to meddle with fate as much as they desire.</p>\n<p>While even the weakest of the Eldest could destroy an unaffiliated norn with ease, they tend to obey the proclamations and judgments of norns when they are spoken. These norns, for their part, use their perceived neutrality judiciously. They know better than to issue too many demands to the Eldest, lest the capricious demigods grow frustrated. And so the balance of power remains tenuous between unaffiliated norns and the Eldest, as it has for eons. Norns know that it's merely a matter of time before the Eldest lose their respect for this tradition and start acting entirely as they please, despite norns' best efforts to rein in their most disruptive actions.</p><h2>Followers of Fate</h2><p>In the mortal Universe, some mortals worship norns as deities, while others, especially witches and bards, admire them as patrons or muses. Those who uphold norns as deities are known as Followers of Fate. Norns neither discourage this veneration nor go out of their way to support such worship. Clerics who venerate norns might worship a specific norn or norn triumvirate, or all norns as a whole, but they gain the same benefits regardless of their choice. The religious symbol of Followers of Fate is a pair of shears cutting a golden thread, and their areas of concern are destiny, fate, and the aging process.</p>",
             "blurb": "Variant norn",
             "hpDetails": "leczenie pustką",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "sensesDetails": "wykrycie magii",
             "languagesDetails": "prawdomówność",
             "items": {
@@ -164,7 +164,7 @@
                 },
                 "Detect Magic (Constant)": {
                     "name": "Wykrycie Magii (Stałe)",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Hand of Fate": {
                     "name": "Hand of Fate"
@@ -330,7 +330,7 @@
                     "description": "<p>Arsiella draws a weapon, then Strikes with that weapon.</p>"
                 },
                 "Skirmish Strike": {
-                    "name": "Potyczka",
+                    "name": "Atak w Ruchu",
                     "description": "<p>Arsiella either Steps and then Strikes, or Strikes and then Steps.</p>"
                 },
                 "Iomedae Lore": {
@@ -340,7 +340,7 @@
         },
         "Decrepit Bridge": {
             "name": "Decrepit Bridge",
-            "stealth": "<p>(wytrenowany)</p>",
+            "stealth": "<p>(trening)</p>",
             "descriptionHazard": "<p>The 30-foot-long, 10-foot-wide bridge groans under the weight of those who cross it.</p>",
             "items": {
                 "Perilous Sway": {
@@ -532,7 +532,7 @@
             "disable": "<p>@Check[diplomacy|dc:22] (untrained) to @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Prośba} that the spirits leave or @Check[religion|dc:20] (trained) to exorcise the spirits. All creatures and objects within the fog are @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}, and all creatures and objects outside the fog are concealed to creatures within it.</p>",
             "reset": "<p>The haunt falls silent for 24 hours once all frightened creatures die or reduce their frightened condition's value to 0. During this time, a creature that isn't frightened can exorcise the spirits with a @Check[religion|dc:20] check, permanently destroying the haunt.</p>",
             "routine": "<p>(1 action; auditory, emotion, fear, mental) The haunt attempts an Intimidation check with a [[/gmr 1d20+12 #Intimidation]]{+12} modifier against the Will DC of each @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony} creature as it fills their minds with haunting whispers.</p><hr><p><strong>Critical Success</strong> The creature takes @Damage[4d6[mental]] damage and its frightened condition increases by 1, to a maximum of @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 3}.</p><p><strong>Success</strong> The creature takes @Damage[2d6[mental]] damage.</p><p><strong>Failure</strong> The creature is unaffected.</p><p><strong>Critical Failure</strong> The creature's frightened condition is reduced by 1.</p>",
-            "stealth": "<p>(wytrenowany)</p>",
+            "stealth": "<p>(trening)</p>",
             "descriptionHazard": "<p>An eerie fog fills a lonely stretch of forest.</p>",
             "items": {
                 "Despairing Whispers": {
@@ -561,7 +561,7 @@
             "disable": "<p>@Check[diplomacy|dc:20] (untrained) to @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Prośba} that the spirits leave or @Check[religion|dc:18] (trained) to exorcise the spirits</p>",
             "reset": "<p>The haunt falls silent for 24 hours once all frightened creatures die or reduce their frightened condition's value to 0. During this time, a creature that isn't frightened can exorcise the spirits with a @Check[religion|dc:18] check, permanently destroying the haunt.</p>",
             "routine": "<p>(1 action; auditory, emotion, fear, mental) The haunt attempts an Intimidation check with a [[/gmr 1d20+11 #Intimidation]]{+11} modifier against the Will DC of each @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony} creature as it bombards them with the voices of their dead loved ones.</p><hr><p><strong>Critical Success</strong> The creature takes @Damage[2d4[mental]] damage and its frightened condition increases by 1, to a maximum of @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 3}.</p><p><strong>Success</strong> The creature takes @Damage[1d4[mental]] damage.</p><p><strong>Failure</strong> The creature is unaffected.</p><p><strong>Critical Failure</strong> The creature's frightened condition is reduced by 1.</p>",
-            "stealth": "<p>(wytrenowany)</p>",
+            "stealth": "<p>(trening)</p>",
             "descriptionHazard": "<p>The spirits of community members linger on after their tragic deaths.</p>",
             "items": {
                 "Manifest": {
@@ -656,7 +656,7 @@
                     "description": "<p><strong>Requirement</strong> A @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}, @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}, @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}, or willing creature is within the vampire's reach.</p><hr /><p><strong>Effect</strong> The vampire sinks its fangs into that creature to drink its blood. This requires an @Check[athletics|defense:fortitude] check against the victim's Fortitude DC if the victim is grabbed and is automatic for any of the other conditions.</p>\n<p>The victim is @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 2} and the vampire regains @Damage[36[healing]] HP, gaining any excess HP as temporary Hit Points. Drinking Blood from a creature that's already drained doesn't restore any HP to the vampire but increases the victim's drained value by 1, killing the victim when it reaches drained 5. A vampire can also consume blood that's been emptied into a vessel for sustenance, but it gains no HP from doing so.</p>\n<p>A victim's drained condition decreases by 1 per week. A blood transfusion, which requires a @Check[medicine|dc:20|name:Blood Transfusion] check and sufficient blood or a blood donor, reduces the drain by 1 after 10 minutes.</p>"
                 },
                 "Poison Weapon": {
-                    "name": "Trująca Broń",
+                    "name": "Zatruwanie Broni",
                     "description": "<p>Lady Siccale applies poison to a dagger. If she has a free hand, she can Interact to draw a poison as part of the action. If her next attack with that weapon hits and deals damage, it applies the effect of the poison. If she critically fails the attack roll, the poison is wasted.</p>"
                 },
                 "Turn to Mist": {
@@ -839,7 +839,7 @@
                     "description": "<p>Omelia designates a single creature she can see and hear, or one she's Tracking, as her prey. She gains a +2 circumstance bonus to Perception checks to @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukanie} the prey and to Survival checks to @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Tropienie} the prey. The first time Omelia hits her designated prey in a round, she deals an additional 1d8 precision damage. These effects last until she uses Hunt Prey again.</p>"
                 },
                 "Swift Leap": {
-                    "name": "Błyskawiczny Skok"
+                    "name": "Szybki Skok"
                 },
                 "Gravelands Lore": {
                     "name": "Gravelands Lore"
@@ -920,7 +920,7 @@
             "name": "Priest of Iomedae",
             "items": {
                 "Divine Prepared Spells": {
-                    "name": "Boskie Przygotowywane Zaklęcia"
+                    "name": "Boskie Zaklęcia Przygotowane"
                 },
                 "Divine Focus Spells": {
                     "name": "Boskie Zaklęcia Skupienia"
@@ -931,11 +931,11 @@
                 },
                 "Enlarge": {
                     "name": "Powiększenie",
-                    "description": "<p>Bolstered by magical power, the target grows to size Large. Its equipment grows with it but returns to natural size if removed. The creature is @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1}. Its reach increases by 5 feet (or by 10 feet if it started out Tiny), and it gains a +2 status bonus to melee damage. This spell has no effect on a Large or larger creature.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.sPCWrhUHqlbGhYSD]{Spell Effect: Enlarge}</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The creature instead grows to size Huge. The status bonus to melee damage is +4 and the creature's reach increases by 10 feet (or 15 feet if the creature started out Tiny). The spell has no effect on a Huge or larger creature.</p>\n<p><strong>Heightened (6th)</strong> Choose either the 2nd-rank or 4th-rank version of this spell and apply its effects to up to 10 willing creatures.</p>"
+                    "description": "<p>Za sprawą magii cel rośnie do rozmiaru Dużego. Jego ekwipunek rośnie wraz z nim, ale po zdjęciu wraca do zwykłych rozmiarów. Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1}. Jego zasięg wzrasta o 5 stóp (lub o 10 stóp, jeśli początkowo był Malutki). Zyskuje też premię statusową +2 do obrażeń w walce wręcz. Zaklęcie nie działa na stworzenia Duże ani większe.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.sPCWrhUHqlbGhYSD]{Efekt Zaklęcia: Powiększenie}</p>\n<hr />\n<p><strong>Wzmocnienie (4. ranga)</strong> Cel rośnie do rozmiaru Wielkiego. Premia statusowa do obrażeń w walce wręcz wynosi +4, a zasięg celu wzrasta o 10 stóp (lub o 15 stóp, jeśli początkowo był Malutki). Zaklęcie nie działa na stworzenia Wielkie ani większe.</p>\n<p><strong>Wzmocnienie (6. ranga)</strong> Wybierz wersję zaklęcia 2. albo 4. rangi. Możesz objąć jej działaniem do 10 stworzeń, które się na to zgadzają.</p>"
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Religious Symbol of Iomedae": {
                     "name": "Symbol Religijny Iomedae"
@@ -1080,14 +1080,14 @@
                     "selfEffect": "Effect: Iron Command (Extra Damage)"
                 },
                 "Rejuvenation": {
-                    "name": "Przywracanie"
+                    "name": "Odrodzenie"
                 },
                 "Sacrilegious Aura": {
                     "name": "Aura Świętokradztwa",
                     "description": "<p>30 stóp.</p>\n<p>Kiedy istota w aurze używa zaklęcia lub zdolności z cechą witalności, grobowy rycerz automatycznie podejmuje próbę przeciwdziałania temu efektowi, z modyfikatorem [[/r 1d20+31 #Counteract]]{+31}.</p>"
                 },
                 "Devastating Blast": {
-                    "name": "Niszczycielski Podmuch",
+                    "name": "Niszczycielski Wybuch",
                     "description": "<p>Seldeg Bheldis unleashes a @Template[cone|distance:30] of energy. Creatures in the area take @Damage[11d12[fire]|options:area-damage] damage with a @Check[reflex|dc:39|basic|options:area-effect].</p>\n<p>Seldeg can use this ability once every [[/gmr 1d4 #Recharge Devastating Blast]] rounds.</p>"
                 },
                 "Graveknight's Curse": {
@@ -1095,11 +1095,11 @@
                     "description": "<p>This curse affects anyone who wears a graveknight's armor for at least 1 hour</p>\n<p><strong>Saving Throw</strong> @Check[will|dc:39] save</p>\n<p><strong>Onset</strong> 1 hour</p>\n<p><strong>Stage 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Doomed 1} and can't remove armor (1 day)</p>\n<p><strong>Stage 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Doomed 2}, –10-foot status penalty to Speeds, and can't remove armor (1 day)</p>\n<p><strong>Stage 3</strong> dies and transforms into the Seldeg.</p>"
                 },
                 "Phantom Mount": {
-                    "name": "Fantomowy Wierzchowiec",
+                    "name": "Widmowy Wierzchowiec",
                     "description": "<p><strong>HP</strong> 155; <strong>AC</strong> 42, <strong>Fort</strong> +32, <strong>Ref</strong> +28, <strong>Will</strong> +29</p><hr /><p>Seldeg summons a supernatural mount, as @UUID[Compendium.pf2e.spells-srd.Item.WPKJOhEihhcIm2uQ]{Cudowny Wierzchowiec} (rank 10). Unlike <em>marvelous mount</em>, the steed's AC and saving throw bonuses are all 4 lower than the graveknight's, and the steed has one-third the Seldeg's Hit Points (rounded down).</p>\n<p>If the steed is destroyed, Seldeg must wait 1 hour before using this ability again.</p>"
                 },
                 "Ruinous Weapons": {
-                    "name": "Niszczycielski Oręż",
+                    "name": "Zgubna Broń",
                     "description": "<p>Any weapon or unarmed attack Seldeg uses gains the effects of the <em>+1 greater striking</em> and <em>greater flaming runes</em>.</p>"
                 },
                 "Swap Fates": {
@@ -1131,7 +1131,7 @@
                     "description": "<p>An infected creature can't heal damage it takes from this disease until the disease is cured</p>\n<p><strong>Saving Throw</strong> @Check[fortitude|dc:20]</p>\n<p><strong>Stage 1</strong> carrier with no ill effect (1 day)</p>\n<p><strong>Stage 2</strong> @Damage[1d6[void]] damage and the target requires twice as much food for a creature of their size to avoid starvation (1 day)</p>\n<p><strong>Stage 3</strong> @Damage[1d6[void]] damage and the target requires three times as much food for a creature of their size to avoid starvation (1 day)</p>\n<p><strong>Stage 4</strong> @Damage[1d6[void]] damage and the target takes @Damage[1[void]] damage each hour until it eats a full meal (1 day)</p>\n<p><strong>Stage 5</strong> dead, rising as a skeleton immediately after it devours the flesh off its own bones.</p>"
                 },
                 "Swarming Bites": {
-                    "name": "Ukąszenie Roju",
+                    "name": "Ukąszenia Roju",
                     "description": "<p>Each enemy in the swarm's space takes @Damage[3d4[piercing]|options:area-damage] damage (@Check[fortitude|dc:18|basic|options:area-effect] save). A creature that fails this save is exposed to ravenous sickness.</p>"
                 }
             }

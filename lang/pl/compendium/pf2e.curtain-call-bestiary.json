@@ -221,11 +221,11 @@
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Sigil": {
                     "name": "Znak",
-                    "description": "<p>You harmlessly place your unique magical sigil, which is about 1 square inch in size, on the targeted creature or object. The mark can be visible or invisible, and you can change it from one state to another by using an Interact action to touch the target. The mark can be scrubbed or scraped off with 5 minutes of work. If it's on a creature, it fades naturally over the course of a week. The time before the mark fades increases depending on your heightened level.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The sigil instead fades after 1 month.</p>\n<p><strong>Heightened (5th)</strong> The sigil instead fades after 1 year.</p>\n<p><strong>Heightened (7th)</strong> The sigil never fades.</p>"
+                    "description": "<p>Na wybranym stworzeniu lub przedmiocie umieszczasz swój niepowtarzalny magiczny znak o powierzchni około 1 cala kwadratowego. Nie wyrządza to żadnej szkody. Znak może być widoczny lub niewidoczny. Możesz go ukryć lub uwidocznić, dotykając celu w ramach akcji Interakcja. Znak można zmyć lub zeskrobać w ciągu 5 minut. Na stworzeniu znak samoistnie zanika w ciągu tygodnia. Im wyższa ranga wzmocnionego zaklęcia, tym dłużej utrzymuje się znak.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Znak znika po 1 miesiącu.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Znak znika po 1 roku.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Znak nigdy nie zanika.</p>"
                 },
                 "LbIKhUB2xxUDWG7f": {
                     "name": "Siekiera"
@@ -393,7 +393,7 @@
             "disable": "<p>@Check[thievery|dc:31] (expert) to remove the small runes carved on the pole that focus the magic, or @Check[occultism|dc:28] (trained) to recognize the occult illusions woven into the trap and disable the underlying magic</p>",
             "reset": "<p>A cruel welcome trap resets at midnight.</p>",
             "routine": "<p>(1 action; illusion, mental, occult, visual) The cruel welcome's head lifts, and it gazes at the closest PC within 20 feet; if there are no PCs in range, the trap does nothing, its turn ends, and it deactivates until midnight. The target must attempt a @Check[will|dc:26|traits:illusion,mental,occult,visual] save.</p><hr><p><strong>Critical Success</strong> The PC is unaffected. For the next 24 hours, the PC gains a +4 circumstance bonus to all saving throws against cruel welcome traps.</p><p><strong>Success</strong> The PC recognizes the face of the tormented figure on the pole as that of a loved one, and the anguish of the sight results in @Damage[4d10[mental]] damage. For the next 24 hours, the PC gains a +4 circumstance bonus to all saving throws against cruel welcome traps.</p><p><strong>Failure</strong> As success, but @Damage[(4d10+22)[mental]] damage.</p><p><strong>Critical Failure</strong> As failure, but @Damage[(8d10+44)[mental]] damage, and the PC becomes @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} for 24 hours.</p>",
-            "stealth": "<p>(wytrenowany)</p>",
+            "stealth": "<p>(trening)</p>",
             "descriptionHazard": "<p>A loved one, tied to a post with thick ropes, suddenly lurches to life and begins to shriek in anguish as soon as one of the PCs comes within 20 feet.</p>",
             "items": {
                 "Become Cruel": {
@@ -407,7 +407,7 @@
             "blurb": "Male human priest of Norgorber",
             "items": {
                 "Divine Prepared Spells": {
-                    "name": "Boskie Przygotowywane Zaklęcia"
+                    "name": "Boskie Zaklęcia Przygotowane"
                 },
                 "Cleric Domain Spells": {
                     "name": "Zaklęcia Domenowe Kapłana"
@@ -582,7 +582,7 @@
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Prestidigitation": {
                     "name": "Kuglarstwo",
@@ -802,7 +802,7 @@
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Prestidigitation": {
                     "name": "Kuglarstwo",
@@ -1023,7 +1023,7 @@
             "name": "Grandmama",
             "publicNotes": "<p>The loquacious proteans known as imenteshes serve as missionaries, spies, and heralds of chaos to further the protean goal of reality's dissolution. Imenteshes are cunning, curiously diplomatic, and profoundly whimsical. They travel beyond the Maelstrom for their work, frequently adopting extravagant personal attire and decorations that often border upon the garish, all to curry favor with less chaotic beings.</p>",
             "blurb": "Variant elite imentesh",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "sensesDetails": "wyczucie entropii (nieprecyzyjne) 60 stóp",
             "languagesDetails": "języki",
             "items": {
@@ -1252,7 +1252,7 @@
             "name": "Izhkarial",
             "publicNotes": "<p>Brine dragons are usually blue-green in color, with shiny scales, crests that help them glide through the water, and sweeping neck frills. They care little for either good or evil. As they are both opinionated and willing to impose their sense of order on others, many brine dragons eventually seek to rule over a meticulously crafted community. These communities are orderly and well-planned, with rigid standards of courtesy and unchanging laws set down by the dragon themself. A settlement seeded by a brine dragon can be made of members of almost any ancestry, but the most common inhabitants are humans, merfolk, tengus, or sahuagin.</p>\n<p>Depending on the dragon's personality, their community members might view their brine dragon ruler as anything from a benevolent force of order to a fearful tyrant. Regardless, the typical brine dragon has little patience for kindness or philanthropy, and the strength and health of their settlement as a whole are of greater concern than individuals' well-being. A notable exception to this dispassion rises when an outside force encroaches on their lands. In these cases, the brine dragon is quick to step in and aid in the defense of their community.</p>\n<p>Although brine dragons enjoy cultivating settlements, they rarely make their lairs within the city limits, instead preferring to dwell in sea caves or cliffside grottoes overlooking the coastline. Here they can retreat for privacy as needed, or can accumulate and display their gathered wealth in a place where they feel safe spreading out their treasures. Brine dragon hoards often consist of a mix of offerings and taxes paid by those they rule over and strange discoveries salvaged from sunken ships.</p>",
             "blurb": "Variant brine dragon",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "items": {
                 "Primal Innate Spells": {
                     "name": "Pierwotne Zaklęcia Wrodzone"
@@ -1337,10 +1337,10 @@
                 },
                 "Outcast's Curse": {
                     "name": "Klątwa Wygnańca",
-                    "description": "<p>You afflict the target with a curse that makes its presence abrasive and off-putting. The target must attempt a Will save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> For 10 minutes, the target must roll twice and use the worse result whenever attempting a Deception, Diplomacy, Intimidation, or Performance check, and creatures they encounter have an initial attitude toward them of one step worse (for instance, @UUID[Compendium.pf2e.conditionitems.Item.I1ffBVISxLr2gC4u]{Nieprzyjazny} instead of @UUID[Compendium.pf2e.conditionitems.Item.fuG8dgthlDWfWjIA]{Obojętny}).</p>\n<p><strong>Failure</strong> As success, but the effect is permanent.</p>\n<p><strong>Critical Failure</strong> As failure, and creatures that the target encounters have an initial attitude toward them of two steps worse.</p>"
+                    "description": "<p>Nakładasz na cel klątwę, przez którą sama jego obecność drażni i odpycha innych. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na cel.</p>\n<p><strong>Sukces</strong> Przez 10 minut przy każdym teście Oszustwa, Dyplomacji, Zastraszania lub Występów cel musi rzucić dwukrotnie i przyjąć gorszy wynik. Początkowe nastawienie napotykanych stworzeń do celu jest o jeden stopień gorsze (np. @UUID[Compendium.pf2e.conditionitems.Item.I1ffBVISxLr2gC4u]{Nieprzyjazny} zamiast @UUID[Compendium.pf2e.conditionitems.Item.fuG8dgthlDWfWjIA]{Obojętny}).</p>\n<p><strong>Porażka</strong> Jak przy sukcesie, ale efekt jest trwały.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale początkowe nastawienie napotykanych stworzeń do celu jest o dwa stopnie gorsze.</p>"
                 },
                 "Mind Reading (At Will)": {
-                    "name": "Czytanie Umysłu (Do woli)"
+                    "name": "Czytanie Umysłu (do woli)"
                 },
                 "Speak with Animals (Spiders Only, Constant)": {
                     "name": "Speak with Animals (Spiders Only, Constant)"
@@ -1386,7 +1386,7 @@
                     "description": "<p><strong>Requirements</strong> The jorogumo is in humanoid form</p>\n<hr />\n<p><strong>Effect</strong> Eight large spider legs sprout from the jorogumo's back, granting them a 40-foot climb Speed and allowing them to use the Darting Legs reaction.</p>"
                 },
                 "Web Trap": {
-                    "name": "Pułapka z pajęczyny",
+                    "name": "Pułapka z Pajęczyny",
                     "description": "<p>A creature hit by the jorogumo's web attack is @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} and stuck to the nearest surface, preventing the creature from moving.</p>\n<p>The DC to [[/act escape dc=37]] or [[/act force-open dc=37]] the web trap is 37.</p>"
                 }
             }
@@ -1398,7 +1398,7 @@
             "sensesDetails": "poison sense (precise) 30 feet",
             "items": {
                 "Divine Prepared Spells": {
-                    "name": "Boskie Przygotowywane Zaklęcia"
+                    "name": "Boskie Zaklęcia Przygotowane"
                 },
                 "Occult Innate Spells": {
                     "name": "Okultystyczne Zaklęcia Wrodzone"
@@ -1420,7 +1420,7 @@
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Planar Keys": {
                     "name": "Planar Keys",
@@ -1454,7 +1454,7 @@
             "sensesDetails": "poison sense (precise) 30 feet",
             "items": {
                 "Divine Prepared Spells": {
-                    "name": "Boskie Przygotowywane Zaklęcia"
+                    "name": "Boskie Zaklęcia Przygotowane"
                 },
                 "Occult Innate Spells": {
                     "name": "Okultystyczne Zaklęcia Wrodzone"
@@ -1476,7 +1476,7 @@
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Planar Keys": {
                     "name": "Planar Keys",
@@ -1510,7 +1510,7 @@
             "sensesDetails": "poison sense (precise) 30 feet",
             "items": {
                 "Divine Prepared Spells": {
-                    "name": "Boskie Przygotowywane Zaklęcia"
+                    "name": "Boskie Zaklęcia Przygotowane"
                 },
                 "Occult Innate Spells": {
                     "name": "Okultystyczne Zaklęcia Wrodzone"
@@ -1532,7 +1532,7 @@
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Planar Keys": {
                     "name": "Planar Keys",
@@ -1563,7 +1563,7 @@
             "name": "Kimingio",
             "publicNotes": "<p>Najbardziej charakterystyczni rakshasowie, raja-krodhowie, to łowcy śmiertelników o tygrysich głowach. Są oni wcieleniem wszelkiej złośliwości, której ludzie starają się zaprzeczyć w sobie i zamiast tego błędnie przypisują ją śmiertelnym drapieżnikom z dziczy. Ich moc i umiejętności wzbudzają strach, ale także respekt, a niektórzy ludzie traktują takiego rakshasę jako strażnika, którego należy traktować z najwyższą ostrożnością.</p>\n<p>Pomimo swojej natury jako brutalnych mięsożerców, rajowie są niezwykle elokwentni i filozoficzni, gdy mają na to ochotę. Jest to po prostu kolejna forma kamuflażu, która pozwala im wtopić się w miasta, podobnie jak ich paski pozwalają im zniknąć w dżungli, i często zwodzi uczonych i intelektualistów w fałszywe poczucie bezpieczeństwa. Chociaż w naturze raja-krodha nie leży bycie społecznym intrygantem lub przebiegłym planistą, sprawia im przyjemność, gdy inni łudzą się, że tak jest.</p>\n<hr />\n<p>Rakszasowie to pierwotne, boskie istoty, które służą jako wcielenia wszystkiego, co jest złe w stworzeniu, zrodzone w momencie, gdy koncepcje dobra i zła zostały po raz pierwszy poczęte. Ich boskim celem jest dawanie przykładu profanacji - mordując własnych krewnych, jedząc mięso istot rozumnych i dokonując tysięcy innych okrucieństw, definiują te czyny jako nieprzyzwoite i tabu, aby śmiertelnicy wiedzieli, że są to zbrodnie w oczach świętych. Jest to rola, którą muszą odgrywać, w taki sam sposób, w jaki sztuka teatralna musi mieć aktora, który służy jako czarny charakter, rola, która potępia wszystkich rakszasów od momentu ich powstania.</p>\n<p>Większość rakshasów cieszy się swoją rolą, w taki sam sposób, w jaki aktor cieszy się z mistrzowskiego występu, jednak w ich istnieniu jest element tragedii. Ich przeznaczeniem jest służyć wyłącznie jako wrogowie innych, korumpować niegodnych i upadać na drodze bohatera, nigdy nie mogąc wytyczyć własnej ścieżki. Są skazani na dokonywanie najbardziej haniebnych czynów, nawet jeśli drażni to ich wrażliwość i sumienie. Postępowanie w inny sposób jest sprzeczne z ich naturą i przeznaczeniem: największym grzechem, jaki może popełnić rakshasa.</p>",
             "blurb": "Male variant raja-krodha",
-            "allSavesBonus": "+2 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +2 do wszystkich rzutów obronnych przeciwko magii",
             "items": {
                 "Divine Innate Spells": {
                     "name": "Boskie Zaklęcia Wrodzone"
@@ -1573,7 +1573,7 @@
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Silver Key Set With Black Rubies": {
                     "name": "Silver Key Set With Black Rubies",
@@ -1589,7 +1589,7 @@
                     "name": "Krótki Miecz"
                 },
                 "+2 Status to All Saves vs. Magic": {
-                    "name": "+2 Statusu do wszystkich Rzutów Obronnych przeciwko Magii"
+                    "name": "Premia statusowa +2 do wszystkich rzutów obronnych przeciwko magii"
                 },
                 "Knowledge of Delusion": {
                     "name": "Znajomość Ułudy",
@@ -1624,7 +1624,7 @@
             "name": "Living Nightmare",
             "publicNotes": "<p>An animate dream coalesces from centuries of stray fragments of reverie and dream left behind as slumbering minds drift through the Dimension of Dreams. In most cases, these fragments simply disperse on their own, but when dreamers flee from nightmares back to the waking world, these fragments can take on a supernatural life of their own. They have little reasoning and intent except to seek similar fragments, absorb them, and grow. When enough of them gather together, they merge into a horrific form as an animate dream.</p>\n<p>Individually, animate dreams can hold a wide range of appearances, but most take on rudimentary shapes akin to the living forms of the minds that spawned them. Animate dreams that rise from slumbering humanoids, the most commonly encountered, thus appear humanoid, but with distorted, nightmarish shapes that incorporate additional twisted limbs and frightening features. In these forms, animate dreams find their way out of the Dreamlands and into the waking world, only to discover they have no way of returning and suffer a relentless hunger that only new nightmares can sate.</p>\n<p>An animate dream thrives on the terror fueled by nightmares and fear and uses its supernatural abilities to invoke such feelings in the minds of its victims, cursing its prey by creating a permanent link to that individual's dreams. Thereafter, the victim is subjected to all manner of reoccurring nightmares. As the nightmares continue, the victim finds it more and more difficult to remain awake. In the end, the victim plunges into an accursed slumber from which it cannot return. These victims provide the animate dream with the purest form of fear and are its preferred sustenance.</p>\n<p>An animate dream can subsist on the ambient fear generated by regular nightmares, but these lesser fears aren't as satisfying, often driving the animate dream to seek out new victims. Left without a source of fear, an animate dream won't starve to death, but it will grow increasingly violent and desperate. Famished animate dreams are the ones most often encountered, as they have been forced to abandon subtlety to pursue more blatant methods of harvesting fear. Yet such animate dreams also tend to be the least powerful of their kind. Those who have grown metaphysically fat on fear have generally done so by adopting a specific nightmare theme, such as being buried alive, being swept away by ocean waves, or being consumed by wild beasts. Such animate dreams often have similarly themed innate spells to augment their powers.</p>",
             "blurb": "Variant animate dream",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "languagesDetails": "telepatia 100 stóp",
             "items": {
                 "Occult Innate Spells": {
@@ -1695,7 +1695,7 @@
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Faith Tattoo (True)": {
                     "name": "Tatuaż Wiary (Prawdziwy)",
@@ -1756,7 +1756,7 @@
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Faith Tattoo (True)": {
                     "name": "Tatuaż Wiary (Prawdziwy)",
@@ -1817,7 +1817,7 @@
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Faith Tattoo (True)": {
                     "name": "Tatuaż Wiary (Prawdziwy)",
@@ -1878,7 +1878,7 @@
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Faith Tattoo (True)": {
                     "name": "Tatuaż Wiary (Prawdziwy)",
@@ -1999,7 +1999,7 @@
                 },
                 "Makeshift Weapon": {
                     "name": "Makeshift Weapon",
-                    "description": "<p>Brak kary za atak wielokrotny</p>"
+                    "description": "<p>Bez kary za wielokrotny atak.</p>"
                 },
                 "Puppet Attack": {
                     "name": "Puppet Attack",
@@ -2063,7 +2063,7 @@
                     "name": "Pazur"
                 },
                 "Self-Loathing": {
-                    "name": "Samoudręczenie",
+                    "name": "Odraza do Siebie",
                     "description": "<p>If a silent stalker sees their own reflection or any object important to them in life, they must attempt a @Check[will|dc:40] save.</p><hr /><p><strong>Critical Success</strong> The pale stranger is unaffected and can no longer be affected by that reflection or object in this way.</p>\n<p><strong>Success</strong> The silent stalker is distracted by self-loathing and is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 round.</p>\n<p><strong>Failure</strong> The silent stalker becomes @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Zafascynowany} by the source of their self-loathing and does everything they can to destroy it until the end of their next turn.</p>\n<p><strong>Critical Failure</strong> The silent stalker becomes @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} as long as the source of their self-loathing is apparent, until they're attacked, or until they see their murderer.</p>"
                 },
                 "Sense Murderer": {
@@ -2102,7 +2102,7 @@
                 },
                 "Detect Magic (Constant)": {
                     "name": "Wykrycie Magii (Stałe)",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Jaws": {
                     "name": "Szczęki"
@@ -2128,7 +2128,7 @@
             "name": "Operatic Emissary",
             "publicNotes": "<p>Tabelie są elitarnymi posłańcami niebiańskich królestw, służącymi bóstwom i niebiańskim armiom poprzez dostarczanie wiadomości, przeprowadzanie zwiadu i zapewnianie wsparcia tym, którzy potrzebują pomocy. Czuwają nad planarnymi podróżnikami i biorą pod swoje skrzydła potężnych śmiertelników, by być dla nich mentorami. Tabelie noszą zwoje zawierające ważne wiadomości i inne niebiańskie sekrety. Większość stworzeń, nawet tych złych, szanuje siłę tabel i pozwala im podróżować bez przeszkód.</p>\n<p>Tabelie mogą formować się spontanicznie z dusz wyjątkowych śmiertelników, ale czasami są również tworzone z takich dusz celowo przez bóstwa lub półbogów. W tych ostatnich przypadkach, tabelie często posiadają cechy fizyczne, które oznaczają ich bliskie powiązanie z danym bóstwem. Na przykład tabellia stworzona przez Sarenrae może mieć włosy z ognia, podczas gdy ta stworzona przez Toraga może wyglądać bardziej krasnoludzko, a ta stworzona przez Desnę może mieć skrzydła motyla zamiast pierzastych skrzydeł. Nie jest niczym niezwykłym, że tabellie stworzone przez bóstwa podzielają filozofie i zainteresowania swoich twórców.</p>\n<hr />\n<p>Niebiańskie zastępy aniołów są posłańcami i wojownikami, podzielonymi na chóry w oparciu o ich zdolności i cele. Anioły były jednymi z pierwszych stworzeń bogów i wiele z nich nadal pomaga swoim sprawiedliwym stwórcom w całym kosmosie. Większość współczesnych aniołów nie jest jednak bezpośrednim wytworem boskości, lecz składa się ze wzniesionych śmiertelnych dusz pochodzących z planów niebiańskich.</p>\n<p>Większość niezrzeszonych aniołów żyje w Nirwanie, płaszczyźnie cnoty i oświecenia. Anioły powiązane z bóstwami zamieszkują domeny tych bóstw lub inne obszary, w których bóg ma wpływ. Niezależnie od miejsca zamieszkania lub służby, anioły pozostają życzliwymi posłańcami posiadającymi magiczne aury, aby pomagać swoim sojusznikom.</p>",
             "blurb": "Elite tabellia angel",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "languagesDetails": "Prawdomówność",
             "items": {
                 "Divine Innate Spells": {
@@ -2235,7 +2235,7 @@
                 },
                 "Wall of Thorns": {
                     "name": "Ściana Cierni",
-                    "description": "<p>Over the course of a minute, you cause a thick wall of thorny brambles to grow from the ground. You create a 5-foot-thick wall of brambles and thorns in a straight line up to 60 feet long and 10 feet high. You must create the wall in an unbroken open space so its edges don't pass through any creatures or objects, or the spell is lost. The wall stands vertically. If you wish, the wall can be of a shorter length or height. Everything on each side of the wall has cover from creatures on the opposite side, and the wall's spaces are difficult terrain. For every move action a creature uses to enter at least one of the wall's spaces, that creature takes 3d4 piercing damage.</p>\n<p>Each 10-foot-by-10-foot section of the wall has AC 10, Hardness 10, and 20 Hit Points. It's immune to critical hits and precision damage. A destroyed section can be moved through freely.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The Hit Points of each section of the wall increase by 5, and the piercing damage increases by 1d4.</p>"
+                    "description": "<p>Sprawiasz, że w ciągu minuty z ziemi wyrasta gęsta ściana ciernistych krzewów. Biegnie w linii prostej i ma 5 stóp grubości, do 60 stóp długości oraz 10 stóp wysokości. Musisz ją utworzyć w nieprzerwanej wolnej przestrzeni, tak aby jej krawędzie nie przecinały żadnych stworzeń ani przedmiotów. W przeciwnym razie zaklęcie przepada. Ściana stoi pionowo. Jeśli chcesz, może być krótsza lub niższa. Wszystko po obu stronach ściany ma osłonę przed stworzeniami po przeciwnej stronie. Pola zajęte przez ścianę stanowią trudny teren. Za każdą akcję ruchu, w ramach której stworzenie wchodzi na co najmniej jedno z tych pól, otrzymuje ono 3k4 obrażeń kłutych.</p>\n<p>Każdy odcinek o wymiarach 10 × 10 stóp ma KP 10, Twardość 10 i 20 PW oraz niewrażliwość na trafienia krytyczne i obrażenia precyzyjne. Przez zniszczony odcinek można swobodnie przechodzić.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Liczba PW każdego odcinka ściany wzrasta o 5, a obrażenia kłute o 1k4.</p>"
                 },
                 "Humanoid Form": {
                     "name": "Humanoidalna Postać",
@@ -2243,7 +2243,7 @@
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Prestidigitation": {
                     "name": "Kuglarstwo",
@@ -2251,7 +2251,7 @@
                 },
                 "Sigil": {
                     "name": "Znak",
-                    "description": "<p>You harmlessly place your unique magical sigil, which is about 1 square inch in size, on the targeted creature or object. The mark can be visible or invisible, and you can change it from one state to another by using an Interact action to touch the target. The mark can be scrubbed or scraped off with 5 minutes of work. If it's on a creature, it fades naturally over the course of a week. The time before the mark fades increases depending on your heightened level.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The sigil instead fades after 1 month.</p>\n<p><strong>Heightened (5th)</strong> The sigil instead fades after 1 year.</p>\n<p><strong>Heightened (7th)</strong> The sigil never fades.</p>"
+                    "description": "<p>Na wybranym stworzeniu lub przedmiocie umieszczasz swój niepowtarzalny magiczny znak o powierzchni około 1 cala kwadratowego. Nie wyrządza to żadnej szkody. Znak może być widoczny lub niewidoczny. Możesz go ukryć lub uwidocznić, dotykając celu w ramach akcji Interakcja. Znak można zmyć lub zeskrobać w ciągu 5 minut. Na stworzeniu znak samoistnie zanika w ciągu tygodnia. Im wyższa ranga wzmocnionego zaklęcia, tym dłużej utrzymuje się znak.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Znak znika po 1 miesiącu.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Znak znika po 1 roku.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Znak nigdy nie zanika.</p>"
                 },
                 "Planar Keys": {
                     "name": "Planar Keys",
@@ -2581,7 +2581,7 @@
             "publicNotes": "<p>The monstrous, bloated spiders from the windswept realm of Leng build eerie, dangerous lairs with the aid of magically compelled slaves. Leng spiders have anywhere from five to 13 legs, but never an even number.</p>",
             "blurb": "Variant elite Leng spider",
             "hpDetails": "(szybkie leczenie 10)",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "sensesDetails": "wykrycie magii, większe wyczucie sieci",
             "languagesDetails": "języki",
             "skills": {
@@ -2611,7 +2611,7 @@
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Web War Flail": {
                     "name": "Web War Flail"
@@ -2811,10 +2811,10 @@
                 },
                 "Outcast's Curse": {
                     "name": "Klątwa Wygnańca",
-                    "description": "<p>You afflict the target with a curse that makes its presence abrasive and off-putting. The target must attempt a Will save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> For 10 minutes, the target must roll twice and use the worse result whenever attempting a Deception, Diplomacy, Intimidation, or Performance check, and creatures they encounter have an initial attitude toward them of one step worse (for instance, @UUID[Compendium.pf2e.conditionitems.Item.I1ffBVISxLr2gC4u]{Nieprzyjazny} instead of @UUID[Compendium.pf2e.conditionitems.Item.fuG8dgthlDWfWjIA]{Obojętny}).</p>\n<p><strong>Failure</strong> As success, but the effect is permanent.</p>\n<p><strong>Critical Failure</strong> As failure, and creatures that the target encounters have an initial attitude toward them of two steps worse.</p>"
+                    "description": "<p>Nakładasz na cel klątwę, przez którą sama jego obecność drażni i odpycha innych. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na cel.</p>\n<p><strong>Sukces</strong> Przez 10 minut przy każdym teście Oszustwa, Dyplomacji, Zastraszania lub Występów cel musi rzucić dwukrotnie i przyjąć gorszy wynik. Początkowe nastawienie napotykanych stworzeń do celu jest o jeden stopień gorsze (np. @UUID[Compendium.pf2e.conditionitems.Item.I1ffBVISxLr2gC4u]{Nieprzyjazny} zamiast @UUID[Compendium.pf2e.conditionitems.Item.fuG8dgthlDWfWjIA]{Obojętny}).</p>\n<p><strong>Porażka</strong> Jak przy sukcesie, ale efekt jest trwały.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale początkowe nastawienie napotykanych stworzeń do celu jest o dwa stopnie gorsze.</p>"
                 },
                 "Mind Reading (At Will)": {
-                    "name": "Czytanie Umysłu (Do woli)"
+                    "name": "Czytanie Umysłu (do woli)"
                 },
                 "Speak with Animals (Constant, Spiders Only)": {
                     "name": "Speak with Animals (Constant, Spiders Only)"
@@ -2857,7 +2857,7 @@
                     "description": "<p><strong>Requirements</strong> The jorogumo is in humanoid form</p>\n<hr />\n<p><strong>Effect</strong> Eight large spider legs sprout from the jorogumo's back, granting them a 40-foot climb Speed and allowing them to use the Darting Legs reaction.</p>"
                 },
                 "Web Trap": {
-                    "name": "Pułapka z pajęczyny",
+                    "name": "Pułapka z Pajęczyny",
                     "description": "<p>A creature hit by the jorogumo's web attack is @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} and stuck to the nearest surface, preventing the creature from moving.</p>\n<p>The DC to [[/act escape dc=34]] or [[/act force-open dc=34]] the web trap is 34.</p>"
                 },
                 "Whispered Revelation": {
@@ -2970,7 +2970,7 @@
             },
             "items": {
                 "Occult Prepared Spells": {
-                    "name": "Okultystyczne Przygotowywane Zaklęcia"
+                    "name": "Okultystyczne Zaklęcia Przygotowane"
                 },
                 "Witch Hexes": {
                     "name": "Witch Hexes"

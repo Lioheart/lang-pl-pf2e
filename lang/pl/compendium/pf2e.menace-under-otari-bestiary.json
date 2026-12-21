@@ -68,7 +68,7 @@
                     "description": "<p>Gdy istota, którą bazyliszek widzi w promieniu 30 stóp, rozpoczyna swoją turę, bazyliszek może użyć swojej reakcji, aby spojrzeć na tę istotę.</p>\n<p>Stworzenie musi wykonać rzut obronny na @Check[fortitude|dc:20|options:inflicts:slowed]. Jeśli się nie powiedzie, wówczas staje się @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} przez 1 minutę, gdy jego ciało powoli sztywnieje.</p>"
                 },
                 "Petrifying Gaze": {
-                    "name": "Petryfikujące Wejrzenie",
+                    "name": "Petryfikujące Spojrzenie",
                     "description": "<p>Bazyliszek wpatruje się w istotę, którą widzi w promieniu 30 stóp. Jeśli istota widzi bazyliszka, musi wykonać rzut obronny na @Check[fortitude|dc:22|options:inflicts:slowed,inflicts:petrified]. Jeśli mu się nie powiedzie, a nie uzyskał jeszcze stanu spowolnienia z Petryfikującego Spojrzenia lub tej zdolności, staje się @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1}. Jeśli istocie nie uda się wykonać tego rzutu obronnego, gdy jest już spowolniona przez tę zdolność lub Petryfikującego Spojrzenia, istota zostaje na stałe zmieniona w Kamień.</p>\n<p>Skamieniała w ten sposób istota pokryta świeżą krwią bazyliszka zostaje natychmiast przywrócona do ciała. Pojedynczy bazyliszek zawiera wystarczającą ilość krwi, aby pokryć w ten sposób do 2 stworzeń.</p>"
                 }
             }
@@ -331,27 +331,27 @@
                 },
                 "Command": {
                     "name": "Rozkaz",
-                    "description": "<p>You shout a command that's hard to ignore. You can command the target to approach you, run away (as if it had the @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Ucieczka} condition), release what it's holding, drop @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, or stand in place. It can't Delay or take any reactions until it has obeyed your command. The effects depend on the target's Will save.</p>\n<hr /><p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> For the first action on its next turn, the creature must use a single action to do as you command.</p>\n<p><strong>Critical Failure</strong> The target must use all its actions on its next turn to obey your command.</p>\n<hr /><p><strong>Heightened (5th)</strong> You can target up to 10 creatures.</p>"
+                    "description": "<p>Wykrzykujesz rozkaz, któremu trudno się oprzeć. Możesz nakazać celowi, by się do ciebie zbliżył, uciekł (jak przy stanie @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Ucieczka}), wypuścił to, co trzyma, padł na ziemię (stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}) albo stał w miejscu. Dopóki cel nie wykona rozkazu, nie może Opóźnić akcji ani używać reakcji. Efekt zależy od wyniku rzutu obronnego celu na Wolę.</p>\n<hr /><p><strong>Sukces</strong> Zaklęcie nie działa na stworzenie.</p>\n<p><strong>Porażka</strong> W swojej następnej turze stworzenie musi poświęcić pierwszą akcję na wykonanie twojego rozkazu.</p>\n<p><strong>Krytyczna Porażka</strong> W swojej następnej turze cel musi poświęcić wszystkie akcje na wykonanie twojego rozkazu.</p>\n<hr /><p><strong>Wzmocnienie (5. ranga)</strong> Możesz obrać za cel do 10 stworzeń.</p>"
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, który wykrywa obecność magii. Dowiadujesz się jedynie, czy jest ona obecna. Możesz zignorować znaną ci magię, np. magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników.</p>\n<p>Magię iluzji wykrywasz tylko wtedy, gdy poziom jej efektu jest niższy od rangi twojego Wykrycia Magii. Przedmioty, które mają aurę iluzji, ale których wygląd nie wprowadza w błąd (np. mikstura niewidzialności), zazwyczaj wykrywasz normalnie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz szkołę magii, do której należy efekt o najwyższym poziomie wykryty w zasięgu zaklęcia. Jeśli kilka efektów jest równie silnych, MG wybiera ten, którego szkołę poznajesz.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz przybliżone położenie źródła magii o najwyższym poziomie. Podobnie jak w przypadku zmysłu nieprecyzyjnego możesz jedynie wskazać sześcian o boku 5 stóp, w którym znajduje się źródło. Jeśli jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Guidance": {
                     "name": "Wskazówki",
-                    "description": "<p>You ask for divine guidance, granting the target a +1 status bonus to one attack roll, Perception check, saving throw, or skill check the target attempts before the duration ends. The target chooses which roll to use the bonus on before rolling. If the target uses the bonus, the spell ends. Either way, the target is then temporarily immune for 1 hour.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3qHKBDF7lrHw8jFK]{Spell Effect: Guidance}</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3LyOkV25p7wA181H]{Effect: Guidance Immunity}</p>"
+                    "description": "<p>Prosisz bóstwo o wskazówki. Cel zyskuje premię statusową +1 do jednego rzutu na atak, testu Percepcji, rzutu obronnego lub testu umiejętności wykonywanego w czasie działania zaklęcia. Przed rzutem cel decyduje, czy skorzystać z premii. Jeśli z niej skorzysta, zaklęcie się kończy. Niezależnie od tego, czy cel wykorzysta premię, po zakończeniu zaklęcia staje się na nie tymczasowo niewrażliwy na 1 godzinę.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3qHKBDF7lrHw8jFK]{Efekt Zaklęcia: Wskazówki}</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3LyOkV25p7wA181H]{Efekt: Niewrażliwość na Wskazówki}</p>"
                 },
                 "cHbUgNqDHYssIZFt": {
                     "name": "Leczenie",
-                    "description": "<p>You channel vitality energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is undead, you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, somatic, verbal)</strong> You disperse vitality energy in a 30-foot emanation. This targets all living and undead creatures in the burst.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                    "description": "<p>Kierujesz energią witalności, by leczyć żywych lub ranić nieumarłych. Jeśli celem jest żywe stworzenie, które się na to zgadza, przywracasz mu 1k8 PW. Jeśli celem jest nieumarły, zadajesz mu tyle samo obrażeń od witalności. Może on wykonać podstawowy rzut obronny na Wytrwałość. Od liczby akcji poświęconych na rzucenie zaklęcia zależą jego cele, zasięg, obszar i inne parametry.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatyczny)</strong> Zaklęcie ma zasięg dotykowy.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(werbalny, somatyczny)</strong> Zasięg zaklęcia wynosi 30 stóp. Jeśli leczysz żywe stworzenie, zwiększ liczbę przywracanych PW o 8.</p>\n<p><span class=\"action-glyph\">3</span> <strong>(materialny, somatyczny, werbalny)</strong> Rozpraszasz energię witalności w emanacji o promieniu 30 stóp. Zaklęcie obejmuje wszystkie żywe i nieumarłe stworzenia w tym obszarze.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Liczba przywracanych PW lub zadawane obrażenia wzrastają o 1k8. W wersji za 2 akcje liczba dodatkowo przywracanych PW wzrasta o 8.</p>"
                 },
                 "9EubrUESvMvR28HP": {
                     "name": "Leczenie",
-                    "description": "<p>You channel vitality energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is undead, you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, somatic, verbal)</strong> You disperse vitality energy in a 30-foot emanation. This targets all living and undead creatures in the burst.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                    "description": "<p>Kierujesz energią witalności, by leczyć żywych lub ranić nieumarłych. Jeśli celem jest żywe stworzenie, które się na to zgadza, przywracasz mu 1k8 PW. Jeśli celem jest nieumarły, zadajesz mu tyle samo obrażeń od witalności. Może on wykonać podstawowy rzut obronny na Wytrwałość. Od liczby akcji poświęconych na rzucenie zaklęcia zależą jego cele, zasięg, obszar i inne parametry.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatyczny)</strong> Zaklęcie ma zasięg dotykowy.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(werbalny, somatyczny)</strong> Zasięg zaklęcia wynosi 30 stóp. Jeśli leczysz żywe stworzenie, zwiększ liczbę przywracanych PW o 8.</p>\n<p><span class=\"action-glyph\">3</span> <strong>(materialny, somatyczny, werbalny)</strong> Rozpraszasz energię witalności w emanacji o promieniu 30 stóp. Zaklęcie obejmuje wszystkie żywe i nieumarłe stworzenia w tym obszarze.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Liczba przywracanych PW lub zadawane obrażenia wzrastają o 1k8. W wersji za 2 akcje liczba dodatkowo przywracanych PW wzrasta o 8.</p>"
                 },
                 "E4awmYbOGtCdDUff": {
                     "name": "Leczenie",
-                    "description": "<p>You channel vitality energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is undead, you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatic)</strong> The spell has a range of touch.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(verbal, somatic)</strong> The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8</p>\n<p><span class=\"action-glyph\">3</span> <strong>(material, somatic, verbal)</strong> You disperse vitality energy in a 30-foot emanation. This targets all living and undead creatures in the burst.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.</p>"
+                    "description": "<p>Kierujesz energią witalności, by leczyć żywych lub ranić nieumarłych. Jeśli celem jest żywe stworzenie, które się na to zgadza, przywracasz mu 1k8 PW. Jeśli celem jest nieumarły, zadajesz mu tyle samo obrażeń od witalności. Może on wykonać podstawowy rzut obronny na Wytrwałość. Od liczby akcji poświęconych na rzucenie zaklęcia zależą jego cele, zasięg, obszar i inne parametry.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatyczny)</strong> Zaklęcie ma zasięg dotykowy.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(werbalny, somatyczny)</strong> Zasięg zaklęcia wynosi 30 stóp. Jeśli leczysz żywe stworzenie, zwiększ liczbę przywracanych PW o 8.</p>\n<p><span class=\"action-glyph\">3</span> <strong>(materialny, somatyczny, werbalny)</strong> Rozpraszasz energię witalności w emanacji o promieniu 30 stóp. Zaklęcie obejmuje wszystkie żywe i nieumarłe stworzenia w tym obszarze.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Liczba przywracanych PW lub zadawane obrażenia wzrastają o 1k8. W wersji za 2 akcje liczba dodatkowo przywracanych PW wzrasta o 8.</p>"
                 },
                 "Magic Weapon": {
                     "name": "Magic Weapon",
@@ -360,7 +360,7 @@
                 },
                 "Message": {
                     "name": "Wiadomość",
-                    "description": "<p>You mouth words quietly, but instead of coming out of your mouth, they're transferred directly to the ears of the target. While others can't hear your words any better than if you normally mouthed them, the target can hear your words as if they were standing next to you.</p>\n<p>The target can give a brief response as a reaction, or as a free action on their next turn if they wish, but they must be able to see you and be within range to do so. If they respond, their response is delivered directly to your ear, just like the original message.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The spell's range increases to 500 feet.</p>"
+                    "description": "<p>Poruszasz ustami, niemal bezgłośnie wypowiadając słowa. Zamiast wydobywać się z twoich ust, słowa trafiają prosto do uszu celu. Inni słyszą je równie słabo jak przy zwykłym poruszaniu ustami, lecz do celu docierają tak wyraźnie, jakby stał tuż obok ciebie.</p>\n<p>Cel może krótko odpowiedzieć w ramach reakcji lub, jeśli woli, w ramach darmowej akcji w swojej następnej turze. Musi cię przy tym widzieć i znajdować się w zasięgu zaklęcia. Odpowiedź trafia prosto do twoich uszu, tak samo jak pierwotna wiadomość do uszu celu.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Zasięg zaklęcia wzrasta do 500 stóp.</p>"
                 },
                 "7hWNpLrPKvZMxbkH": {
                     "name": "Tarcza",
@@ -368,7 +368,7 @@
                 },
                 "Stabilize": {
                     "name": "Stabilizacja",
-                    "description": "<p>Vitality energy shuts death's door. The target loses the @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{Umierający} condition, though it remains @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} at 0 Hit Points.</p>"
+                    "description": "<p>Energia witalności zamyka wrota śmierci. Cel traci stan @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{Umierający}, ale nadal ma 0 PW i pozostaje @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}.</p>"
                 },
                 "TdQYYWwQZNdBaUt2": {
                     "name": "Tarcza",
@@ -376,11 +376,11 @@
                 },
                 "Chain Shirt": {
                     "name": "Koszulka Kolcza",
-                    "description": "<p>Czasami nazywana hauberk, jest to długa koszula zbudowana z tych samych metalowych pierścieni co kolczuga. Jest ona jednak znacznie lżejsza od kolczugi i chroni jedynie tors, ramiona i nogi noszącego.</p>"
+                    "description": "<p>Ta długa koszula, zwana niekiedy hauberkiem, powstaje z takich samych metalowych kółek jak kolczuga. Jest jednak od niej znacznie lżejsza i chroni tylko tułów, ramiona i uda.</p>"
                 },
                 "Religious Symbol (Wooden)": {
                     "name": "Symbol Religijny (Drewniany)",
-                    "description": "<p>Ten kawałek drewna lub srebra jest ozdobiony wizerunkiem reprezentującym bóstwo. Niektórzy boscy zaklinacze, tacy jak klerycy, mogą używać symbolu religijnego swojego bóstwa jako boskiego skupienia, aby używać pewnych zdolności i rzucać niektóre zaklęcia. Aby użyć symbolu religijnego, należy trzymać go w jednej ręce.</p>"
+                    "description": "<p>Ten kawałek drewna lub srebra zdobi wizerunek symbolizujący bóstwo. Niektóre osoby rzucające zaklęcia boskie, na przykład kapłani, mogą używać symbolu religijnego swojego bóstwa jako boskiego lokusu przy korzystaniu z wybranych zdolności i rzucaniu niektórych zaklęć. Aby użyć symbolu religijnego, musisz trzymać go w jednej ręce.</p>"
                 },
                 "6ii2IeWpDJ46u3xM": {
                     "name": "Rapier"
@@ -566,7 +566,7 @@
                     "name": "Widmowa Ręka"
                 },
                 "Site Bound": {
-                    "name": "Związany z miejscem",
+                    "name": "Więź z Miejscem",
                     "description": "<p>Duch może oddalić się nie więcej niż 120 stóp od miejsca, w którym został zabity lub miejsca, które nawiedza. Niektóre są związane z przedmiotami lub stworzeniami, które były dla nich wyjątkowe, a nie z lokalizacją.</p>"
                 },
                 "Incorporeal": {
@@ -574,7 +574,7 @@
                     "description": "<p>Duch nie ma ciała i może przechodzić przez obiekty fizyczne, choć nie może zakończyć swojej tury w jednym z nich. Większość testów wykorzystujących Siłę i wymagających ciała, takich jak @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwytanie}, nie działają przeciwko duchowi, a duch nie może próbować takich testów.</p>"
                 },
                 "Rejuvenation": {
-                    "name": "Przywracanie",
+                    "name": "Odrodzenie",
                     "description": "<p>Naprawiając niesprawiedliwość, która doprowadziła do śmierci ducha, może on przejść do zaświatów. W przeciwnym razie, po zniszczeniu, duch powstaje ponownie po [[/gmr 2d4 #days]]{2k4 dniach} w miejscu, z którym jest związany, w pełni wyleczony.</p>"
                 },
                 "Frightful Moan": {
@@ -607,7 +607,7 @@
                     "description": "<p>Ghul łowca zadaje dodatkowe 1k4 obrażeń stworzeniom, które posiadają stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
                 },
                 "Swift Leap": {
-                    "name": "Błyskawiczny Skok"
+                    "name": "Szybki Skok"
                 }
             }
         },
@@ -706,7 +706,7 @@
                     "description": "<p>Cel zraniony przez kły pająka musi odnieść sukces w rzucie obronnym na @Check[fortitude|dc:16|options:damaging-effect,inflicts:off-guard] lub otrzyma @Damage[1d10[poison]] obrażeń i zyska stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} na 1 rundę.</p>"
                 },
                 "Web Trap": {
-                    "name": "Pułapka z pajęczyny",
+                    "name": "Pułapka z Pajęczyny",
                     "description": "<p>Istota trafiona Atakiem pajęczyny olbrzymiego pająka przykleja się do najbliższej powierzchni. Nie może się poruszać, dopóki nie [[/act escape dc=17]]{Uwolni się}.</p>"
                 }
             }
@@ -844,7 +844,7 @@
             "descriptionHazard": "<p>Drewniana zapadnia przykrywa kwadratowy dół o boku 10 stóp i głębokości 20 stóp.</p>",
             "items": {
                 "Pitfall": {
-                    "name": "Dół Pułapka",
+                    "name": "Zapadnia",
                     "description": "<p>Jeśli istota wejdzie na zapadnię, wpadnie do środka, chyba że wykona udany rzut obronny [[/act grab-an-edge dc=16]]{Refleks}, by złapać się krawędzi. Studnia ma głębokość 20 stóp i zadaje @Damage[10[bludgeoning]|options:fall-damage] każdemu, kto wpadnie na dno.</p>"
                 }
             }
@@ -947,7 +947,7 @@
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, który wykrywa obecność magii. Dowiadujesz się jedynie, czy jest ona obecna. Możesz zignorować znaną ci magię, np. magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników.</p>\n<p>Magię iluzji wykrywasz tylko wtedy, gdy poziom jej efektu jest niższy od rangi twojego Wykrycia Magii. Przedmioty, które mają aurę iluzji, ale których wygląd nie wprowadza w błąd (np. mikstura niewidzialności), zazwyczaj wykrywasz normalnie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz szkołę magii, do której należy efekt o najwyższym poziomie wykryty w zasięgu zaklęcia. Jeśli kilka efektów jest równie silnych, MG wybiera ten, którego szkołę poznajesz.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz przybliżone położenie źródła magii o najwyższym poziomie. Podobnie jak w przypadku zmysłu nieprecyzyjnego możesz jedynie wskazać sześcian o boku 5 stóp, w którym znajduje się źródło. Jeśli jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Eggshell Necklace": {
                     "name": "Naszyjnik ze Skorupki Jajka"
@@ -980,7 +980,7 @@
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, który wykrywa obecność magii. Dowiadujesz się jedynie, czy jest ona obecna. Możesz zignorować znaną ci magię, np. magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników.</p>\n<p>Magię iluzji wykrywasz tylko wtedy, gdy poziom jej efektu jest niższy od rangi twojego Wykrycia Magii. Przedmioty, które mają aurę iluzji, ale których wygląd nie wprowadza w błąd (np. mikstura niewidzialności), zazwyczaj wykrywasz normalnie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz szkołę magii, do której należy efekt o najwyższym poziomie wykryty w zasięgu zaklęcia. Jeśli kilka efektów jest równie silnych, MG wybiera ten, którego szkołę poznajesz.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz przybliżone położenie źródła magii o najwyższym poziomie. Podobnie jak w przypadku zmysłu nieprecyzyjnego możesz jedynie wskazać sześcian o boku 5 stóp, w którym znajduje się źródło. Jeśli jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Figment": {
                     "name": "Wytwór Wyobraźni",
@@ -1011,7 +1011,7 @@
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, który wykrywa obecność magii. Dowiadujesz się jedynie, czy jest ona obecna. Możesz zignorować znaną ci magię, np. magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników.</p>\n<p>Magię iluzji wykrywasz tylko wtedy, gdy poziom jej efektu jest niższy od rangi twojego Wykrycia Magii. Przedmioty, które mają aurę iluzji, ale których wygląd nie wprowadza w błąd (np. mikstura niewidzialności), zazwyczaj wykrywasz normalnie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz szkołę magii, do której należy efekt o najwyższym poziomie wykryty w zasięgu zaklęcia. Jeśli kilka efektów jest równie silnych, MG wybiera ten, którego szkołę poznajesz.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz przybliżone położenie źródła magii o najwyższym poziomie. Podobnie jak w przypadku zmysłu nieprecyzyjnego możesz jedynie wskazać sześcian o boku 5 stóp, w którym znajduje się źródło. Jeśli jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Figment": {
                     "name": "Wytwór Wyobraźni",
@@ -1042,7 +1042,7 @@
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, który wykrywa obecność magii. Dowiadujesz się jedynie, czy jest ona obecna. Możesz zignorować znaną ci magię, np. magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników.</p>\n<p>Magię iluzji wykrywasz tylko wtedy, gdy poziom jej efektu jest niższy od rangi twojego Wykrycia Magii. Przedmioty, które mają aurę iluzji, ale których wygląd nie wprowadza w błąd (np. mikstura niewidzialności), zazwyczaj wykrywasz normalnie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz szkołę magii, do której należy efekt o najwyższym poziomie wykryty w zasięgu zaklęcia. Jeśli kilka efektów jest równie silnych, MG wybiera ten, którego szkołę poznajesz.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz przybliżone położenie źródła magii o najwyższym poziomie. Podobnie jak w przypadku zmysłu nieprecyzyjnego możesz jedynie wskazać sześcian o boku 5 stóp, w którym znajduje się źródło. Jeśli jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Figment": {
                     "name": "Wytwór Wyobraźni",
@@ -1073,7 +1073,7 @@
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, który wykrywa obecność magii. Dowiadujesz się jedynie, czy jest ona obecna. Możesz zignorować znaną ci magię, np. magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników.</p>\n<p>Magię iluzji wykrywasz tylko wtedy, gdy poziom jej efektu jest niższy od rangi twojego Wykrycia Magii. Przedmioty, które mają aurę iluzji, ale których wygląd nie wprowadza w błąd (np. mikstura niewidzialności), zazwyczaj wykrywasz normalnie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz szkołę magii, do której należy efekt o najwyższym poziomie wykryty w zasięgu zaklęcia. Jeśli kilka efektów jest równie silnych, MG wybiera ten, którego szkołę poznajesz.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz przybliżone położenie źródła magii o najwyższym poziomie. Podobnie jak w przypadku zmysłu nieprecyzyjnego możesz jedynie wskazać sześcian o boku 5 stóp, w którym znajduje się źródło. Jeśli jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Figment": {
                     "name": "Wytwór Wyobraźni",
@@ -1104,7 +1104,7 @@
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.</p>\n<p>You detect illusion magic only if that magic's effect has a lower level than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an invisibility potion) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the school of magic for the highest-level effect within range that the spell detects. If multiple effects are equally strong, the GM determines which you learn.</p>\n<p><strong>Heightened (4th)</strong> As 3rd level, but you also pinpoint the source of the highest-level magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, który wykrywa obecność magii. Dowiadujesz się jedynie, czy jest ona obecna. Możesz zignorować znaną ci magię, np. magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników.</p>\n<p>Magię iluzji wykrywasz tylko wtedy, gdy poziom jej efektu jest niższy od rangi twojego Wykrycia Magii. Przedmioty, które mają aurę iluzji, ale których wygląd nie wprowadza w błąd (np. mikstura niewidzialności), zazwyczaj wykrywasz normalnie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz szkołę magii, do której należy efekt o najwyższym poziomie wykryty w zasięgu zaklęcia. Jeśli kilka efektów jest równie silnych, MG wybiera ten, którego szkołę poznajesz.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz przybliżone położenie źródła magii o najwyższym poziomie. Podobnie jak w przypadku zmysłu nieprecyzyjnego możesz jedynie wskazać sześcian o boku 5 stóp, w którym znajduje się źródło. Jeśli jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Figment": {
                     "name": "Wytwór Wyobraźni",
@@ -1536,7 +1536,7 @@
                 },
                 "Scythe": {
                     "name": "Kosa",
-                    "description": "<p>Brak kary za atak wielokrotny</p>"
+                    "description": "<p>Bez kary za wielokrotny atak.</p>"
                 }
             }
         },
@@ -1544,7 +1544,7 @@
             "name": "Sea Hag (BB)",
             "tokenName": "Sea Hag",
             "publicNotes": "<p>Hags are malevolent predators who use magic and manipulation to lure children and young adults into their clutches. They seek out targets who are unhappy, innocent, or otherwise vulnerable, preying on their weaknesses before snatching them up. A sea hag has the upper half of a humanoid and the lower half of an octopus, with translucent skin and glowing lights visible beneath their flesh.</p>",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "items": {
                 "Claw": {
                     "name": "Pazur"
@@ -1616,8 +1616,8 @@
                     "description": "<p>Ataki przeciwko cieniowi są traktowane jako magiczne, jeśli cień lub używana broń są w świetle.</p>"
                 },
                 "Slink in Shadows": {
-                    "name": "Przemykając w cieniu",
-                    "description": "<p>The shadow can [[/act hide]] or end its [[/act sneak]] in a creature's or object's shadow.</p>"
+                    "name": "Przemykanie w Cieniach",
+                    "description": "<p>Cień może wykonać akcję [[/act hide]] lub zakończyć akcję [[/act sneak]] w cieniu stworzenia lub przedmiotu.</p>"
                 },
                 "Steal Shadow": {
                     "name": "Kradzież Cienia",
@@ -1720,7 +1720,7 @@
             "name": "Shulzara",
             "publicNotes": "<p>Hags are malevolent predators who use magic and manipulation to lure children and young adults into their clutches. They seek out targets who are unhappy, innocent, or otherwise vulnerable, preying on their weaknesses before snatching them up. A sea hag has the upper half of a humanoid and the lower half of an octopus, with translucent skin and glowing lights visible beneath their flesh.</p>",
             "blurb": "variant sea hag",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "items": {
                 "Arcane Spontaneous Spells": {
                     "name": "Tajemne Zaklęcia Spontaniczne"
@@ -1753,7 +1753,7 @@
                     "name": "Rogi"
                 },
                 "Broad Swipe": {
-                    "name": "Szerokie Zamachnięcie",
+                    "name": "Szeroki Zamach",
                     "description": "<p>Szkieletowy olbrzym wykonuje dwa Ataki wielkim toporem przeciwko dwóm sąsiadującym wrogom, z których obaj znajdują się w jego zasięgu. Drugi atak wykorzystuje tę samą karę do wielokrotnego ataku co pierwszy, ale ataki, które wykona po nim, otrzymują karę -10 do wielokrotnego ataku (lub karę -8 do wielokrotnego ataku za rogi).</p>"
                 },
                 "Terrifying Charge": {
@@ -1764,7 +1764,7 @@
         },
         "Skeleton Guard (BB)": {
             "name": "Strażnik Szkielet (ZN)",
-            "tokenName": "Skeleton Guard",
+            "tokenName": "Szkielet Strażnik",
             "publicNotes": "<p>Szkielety, stworzone z kości połączonych nekromancją, często nawiedzają stare lochy i patrolują zapomniane cmentarze. Wielu mistrzów zła woli trzymać wiecznie czujnych nieumarłych jako sługusów, aby uniknąć kosztów związanych z karmieniem i zaspokajaniem psychologicznych potrzeb żywych strażników.</p>\n<p>Zwykli szkieletowi strażnicy pozostają najpopularniejszymi szkieletowymi pupilami. Szkielety te są bezmyślne, co oznacza, że nie są w stanie rozumować, ale mogą wykonywać swoje podstawowe obowiązki polegające na pilnowaniu i atakowaniu intruzów. Grupa kilku szkieletów broniących tego samego miejsca zazwyczaj składa się z wojowników walczących wręcz i łuczników, którzy strzelają strzałami z daleka.</p>",
             "items": {
                 "jL9PDQ27Dz6UAMOH": {
@@ -1967,7 +1967,7 @@
                 "athletics": {
                     "special": {
                         "0": {
-                            "label": "do wspinania"
+                            "label": "do Wspinania"
                         }
                     }
                 }
@@ -2061,7 +2061,7 @@
                     "description": "<p>Cel zraniony przez kły pajęczego skradacza musi odnieść sukces w rzucie obronnym na @Check[fortitude|dc:19] lub otrzyma @Damage[1d12[poison]] obrażeń i zyska stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} na 1 rundę.</p>"
                 },
                 "Web Trap": {
-                    "name": "Pułapka z pajęczyny",
+                    "name": "Pułapka z Pajęczyny",
                     "description": "<p>Istota trafiona Atakiem pajęczyny pajęczego skradacza przykleja się do najbliższej powierzchni. Nie może się poruszać, dopóki nie [[/act escape dc=20]]{Uwolni się}.</p>"
                 }
             }

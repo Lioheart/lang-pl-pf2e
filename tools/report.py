@@ -17,7 +17,7 @@ GLOSSARY_PACKS = (
     "feats-srd", "spells-srd", "equipment-srd",
     "feat-effects", "spell-effects", "equipment-effects", "bestiary-ability-glossary-srd",
     "bestiary-effects", "deities", "boons-and-curses",
-    "bestiary-family-ability-glossary", "adventure-specific-actions",
+    "bestiary-family-ability-glossary", "abomination-vaults-bestiary", "adventure-specific-actions",
     "pathfinder-society-boons", "campaign-effects", "vehicles", "hazards", "kingmaker-features",
     "other-effects", "paizo-pregens", "pf2e-macros", "rollable-tables",
 )
@@ -96,6 +96,7 @@ REVIEWED = {
     "pf2e.spell-effects.json", "pf2e.spells-srd.json", "pf2e.vehicles.json",
     "pf2e.bestiary-ability-glossary-srd.json", "pf2e.bestiary-effects.json",
     "pf2e.bestiary-family-ability-glossary.json",
+    "pf2e.abomination-vaults-bestiary.json",
 }
 
 # Porównano wszystkie pola z EN, ale korekta językowa objęła część opisów.
@@ -113,8 +114,9 @@ def progress(entries, version):
     unknown = (REVIEWED | PARTIAL_REVIEW).difference(packs, folders, UI_FILES.values())
     if unknown:
         raise ValueError(f"Brak plików po redakcji w aktualnym wydaniu: {sorted(unknown)}")
+    total = len(UI_FILES) + len(folders) + len(packs)
     lines = [f"# Postęp tłumaczenia PF2e {version}", "",
-             "Zaznaczone pliki przeszły pełną redakcję z oryginałem. "
+             f"Zaznaczone pliki (**{len(REVIEWED)} z {total}**) przeszły pełną redakcję z oryginałem. "
              "Pozostałe zawierają już polskie teksty i czekają na zakończenie redakcji. "
              "[Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.", ""]
     for title, files, directory in [
@@ -127,7 +129,11 @@ def progress(entries, version):
         lines.extend([f"## {title} ({len(REVIEWED.intersection(files))} z {len(files)}{note})", ""])
         for name in files:
             if bestiaries and name == bestiaries[0]:
-                lines.extend(["", f"### Bestiariusze i zbiory BN ({len(bestiaries)})", ""])
+                done = len(REVIEWED.intersection(bestiaries))
+                lines.extend(["", f"### Bestiariusze i zbiory BN ({done} z {len(bestiaries)})", ""])
+                if done < len(bestiaries):
+                    lines.extend(["W plikach czekających na redakcję ujednolicono już część "
+                                  "powtarzających się nazw i opisów.", ""])
             mark = "x" if name in REVIEWED else " "
             status = " — przetłumaczono, sprawdzono technicznie cały plik i zredagowano część opisów" if name in PARTIAL_REVIEW else ""
             lines.append(f"- [{mark}] [`{name}`]({directory}/{name}){status}")

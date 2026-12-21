@@ -43,7 +43,7 @@
         "Advodaza": {
             "name": "Advodaza",
             "publicNotes": "<p>These devils prey upon the superstitious, masquerading as lost or obscure divinities, and ultimately corrupt whatever cults they rule.</p>",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "languagesDetails": "telepatia 100 stóp",
             "items": {
                 "Divine Innate Spells": {
@@ -110,7 +110,7 @@
             "name": "Alcabanoth",
             "publicNotes": "<p>These devils prey upon the superstitious, masquerading as lost or obscure divinities, and ultimately corrupt whatever cults they rule.</p>",
             "blurb": "Advodaza",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "languagesDetails": "telepatia 100 stóp",
             "items": {
                 "Divine Innate Spells": {
@@ -261,7 +261,7 @@
                     "description": "<p>The anguished flame compels the prayers of a creature they can see within 60 feet, and that creature must attempt a @Check[will|dc:41|traits:emotion,mental] save. A creature with the holy trait gets a degree of success one better than their result.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature uses its reaction to pray.</p>\n<p><strong>Failure</strong> The creature prays. It is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} and can't use reactions for 1 minute.</p>\n<p><strong>Critical Failure</strong> As failure, but the creature is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 2}.</p>"
                 },
                 "Focus Gaze": {
-                    "name": "Skupiony Wzrok",
+                    "name": "Skupienie Spojrzenia",
                     "description": "<p><strong>Requirements</strong> The anguished hellfire's solar flare aura is active</p><hr /><p><strong>Effect</strong> The anguished hellfire fixes their fiery eyes on a creature they can see within 30 feet. The target must immediately attempt a Fortitude save against the anguished hellfire's solar flare. If the creature was already @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} by solar flare before attempting its save, a failed save causes it to become @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} until the end of its next turn.</p>"
                 },
                 "Scourging Flame": {
@@ -353,7 +353,7 @@
             "blurb": "Female human cleric of Asmodeus",
             "items": {
                 "Divine Prepared Spells": {
-                    "name": "Boskie Przygotowywane Zaklęcia"
+                    "name": "Boskie Zaklęcia Przygotowane"
                 },
                 "Cleric Focus Spells": {
                     "name": "Cleric Focus Spells"
@@ -406,7 +406,7 @@
             "speedsDetails": "leśne przejście, podróż bez śladu",
             "items": {
                 "Primal Prepared Spells": {
-                    "name": "Pierwotne Przygotowywane Zaklęcia"
+                    "name": "Pierwotne Zaklęcia Przygotowane"
                 },
                 "Jaws": {
                     "name": "Szczęki"
@@ -489,7 +489,7 @@
         "Bdellavritra": {
             "name": "Bdellavritra",
             "publicNotes": "<p>Masters of possession, bdellavritras enact complex schemes through pawns in the mortal world. Even if expelled from their hosts, these fiends retain fearsome physical strength with bodies that bely their agility.</p>",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "languagesDetails": "telepatia 100 stóp, prawdziwa mowa",
             "items": {
                 "Divine Innate Spells": {
@@ -774,7 +774,7 @@
         },
         "Daidian Ruel": {
             "name": "Daidian Ruel",
-            "blurb": "Mężczyzna Grobowy Rycerz",
+            "blurb": "Grobowy rycerz",
             "acDetails": " (46 with shield raised)",
             "hpDetails": "przywracanie, leczenie pustką",
             "items": {
@@ -785,7 +785,7 @@
                     "name": "Greater Fearsome Fist"
                 },
                 "Rejuvenation": {
-                    "name": "Przywracanie",
+                    "name": "Odrodzenie",
                     "description": "<p>Gdy grobowy rycerz zostaje zniszczony, jego zbroja odbudowuje jego ciało w ciągu [[/gmr 1d10]] dni - lub szybciej, jeśli zbroja jest noszona przez żywego nosiciela. Jeśli ciało zostanie zniszczone wcześniej, proces rozpoczyna się od nowa.</p>\n<p>Grobowego rycerza można trwale zniszczyć jedynie poprzez zniszczenie jego pancerza (np. za pomocą @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{Dezintegracja}), przetransportowanie go do Kuźni Stworzenia lub wrzucenie do serca wulkanu.</p>"
                 },
                 "Sacrilegious Aura": {
@@ -796,7 +796,7 @@
                     "name": "Leczenie Pustką"
                 },
                 "Devastating Blast": {
-                    "name": "Niszczycielski Podmuch",
+                    "name": "Niszczycielski Wybuch",
                     "description": "<p>The graveknight unleashes a @Template[cone|distance:30] of energy. Creatures in the area take @Damage[21d6[mental]|options:area-damage] with a @Check[will|dc:40|basic|options:area-effect] save.</p>\n<p>The graveknight can use this ability once every [[/gmr 1d4 #Recharge Devastating Blast]] rounds.</p>"
                 },
                 "Graveknight's Curse": {
@@ -804,11 +804,11 @@
                     "description": "<p>This curse affects anyone who wears a graveknight's armor for at least 1 hour</p>\n<p><strong>Saving Throw</strong> @Check[will|dc:42] save</p>\n<p><strong>Onset</strong> 1 hour</p>\n<p><strong>Stage 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Doomed 1} and can't remove armor (1 day)</p>\n<p><strong>Stage 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Doomed 2}, –10-foot status penalty to Speeds, and can't remove armor (1 day)</p>\n<p><strong>Stage 3</strong> dies and transforms into the armor's graveknight.</p>"
                 },
                 "Phantom Mount": {
-                    "name": "Fantomowy Wierzchowiec",
+                    "name": "Widmowy Wierzchowiec",
                     "description": "<p>HP 125; AC 40, Fort +32, Ref +27, Will +29</p><hr /><p>The graveknight summons a supernatural mount, as @UUID[Compendium.pf2e.spells-srd.Item.WPKJOhEihhcIm2uQ]{Cudowny Wierzchowiec} heightened to a rank equal to half the graveknight's level. Unlike <em>marvelous mount</em>, the steed's AC and saving throw bonuses are all 4 lower than the graveknight's, and the steed has one-third the graveknight's Hit Points (rounded down).</p>\n<p>If the steed is destroyed, the graveknight must wait 1 hour before using this ability again.</p>"
                 },
                 "Ruinous Weapons": {
-                    "name": "Niszczycielski Oręż",
+                    "name": "Zgubna Broń",
                     "description": "<p>Any weapon the graveknight wields or unarmed attack the graveknight uses gains the effects of the <em>greater fearsome</em> weapon rune, deals an additional 1d6 mental damage, and functions as a <em>+1 striking</em> weapon rune.</p>"
                 },
                 "Weapon Master": {
@@ -1007,7 +1007,7 @@
         "Dream Drowner": {
             "name": "Dream Drowner",
             "publicNotes": "<p>Dream drowners are anemone-like predators from Orv's flooded vaults. A dream drowner indefinitely parasitizes and mentally controls a host to serve as its mount as it seeks out the thoughts of thinking prey to consume. So far, any attempt to communicate with these creatures elicits aggression, yet the beings' behavior demonstrates extraordinary intelligence.</p>",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "languagesDetails": "telepatia 100 stóp",
             "items": {
                 "Occult Innate Spells": {
@@ -1023,7 +1023,7 @@
                     "name": "Hipnoza (Do woli)"
                 },
                 "Mind Reading (At Will)": {
-                    "name": "Czytanie Umysłu (Do woli)"
+                    "name": "Czytanie Umysłu (do woli)"
                 },
                 "Tentacle": {
                     "name": "Macka"
@@ -1094,7 +1094,7 @@
                 },
                 "Outcast's Curse": {
                     "name": "Klątwa Wygnańca",
-                    "description": "<p>You afflict the target with a curse that makes its presence abrasive and off-putting. The target must attempt a Will save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> For 10 minutes, the target must roll twice and use the worse result whenever attempting a Deception, Diplomacy, Intimidation, or Performance check, and creatures they encounter have an initial attitude toward them of one step worse (for instance, @UUID[Compendium.pf2e.conditionitems.Item.I1ffBVISxLr2gC4u]{Nieprzyjazny} instead of @UUID[Compendium.pf2e.conditionitems.Item.fuG8dgthlDWfWjIA]{Obojętny}).</p>\n<p><strong>Failure</strong> As success, but the effect is permanent.</p>\n<p><strong>Critical Failure</strong> As failure, and creatures that the target encounters have an initial attitude toward them of two steps worse.</p>"
+                    "description": "<p>Nakładasz na cel klątwę, przez którą sama jego obecność drażni i odpycha innych. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na cel.</p>\n<p><strong>Sukces</strong> Przez 10 minut przy każdym teście Oszustwa, Dyplomacji, Zastraszania lub Występów cel musi rzucić dwukrotnie i przyjąć gorszy wynik. Początkowe nastawienie napotykanych stworzeń do celu jest o jeden stopień gorsze (np. @UUID[Compendium.pf2e.conditionitems.Item.I1ffBVISxLr2gC4u]{Nieprzyjazny} zamiast @UUID[Compendium.pf2e.conditionitems.Item.fuG8dgthlDWfWjIA]{Obojętny}).</p>\n<p><strong>Porażka</strong> Jak przy sukcesie, ale efekt jest trwały.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale początkowe nastawienie napotykanych stworzeń do celu jest o dwa stopnie gorsze.</p>"
                 },
                 "Create Food (Sweets Only)": {
                     "name": "Stworzenie Żywności (tylko słodycze)"
@@ -1447,7 +1447,7 @@
             "publicNotes": "<p>Kiedy armia diabłów najeżdża dany region, by skąpać go w rozlewie krwi i ogniu piekielnym, najprawdopodobniej jeden z nessarów zaplanował tę inwazję. Przebiegłe, potężne i bezwzględne nessari często służą bezpośrednio arcydiabłom. Rządzą piekielnymi księstwami, podporządkowują sobie światy śmiertelników i uzurpują sobie piekielnych rywali, używając niezrównanego despotyzmu i wyrachowanej dzikości. Aby zrealizować swoje tyrańskie machinacje, nessari chwytają dusze śmiertelników, które deprawują i przekształcają w piekielne sługi, które następnie mogą być kształtowane i przekształcane poprzez piekielne manipulacje w przerażające diabły, które tworzą potężne piekielne legiony. Często wybierają najbardziej nikczemne i okrutne orty do swoich armii, czerpiąc z deprawacji tych mniejszych diabłów podczas potężnych magicznych ceremonii, aby stworzyć ohydne i przerażające obrzydliwości, które mogą tchórzyć i wypatroszyć wrogów nessari.</p>\n<p>Każdy nessari jest tworzony głęboko w koszmarnych wnętrznościach Nessus, dziewiątej warstwy Piekła, aby służyć kaprysom arcydiabłów i piekielnych książąt. Te nessari, które nie opuszczają Nessus, by dowodzić piekielnymi legionami w wyższych warstwach Piekła, często tworzą dwory piekielnej elity, gromadząc kumpli i sekty, które kształtują polityczny krajobraz Piekła poprzez podstęp i manipulację. Jednak wiele nessarów postrzega siebie jako żywe ucieleśnienie piekielnego ognia, wszechogarniającego gniewu Piekła, dlatego wolą mieszkać w królestwach trawionych przez ogień. W Avernus, Dis, Malebolge, Nessus i Phlegethon nessari budują rozległe cytadele z siarki spowite płomieniami, by panować nad nimi.</p>\n<p>Zamiast być ponad ciągłymi walkami o władzę w diabolicznych szeregach, nessari są w samym ich środku. Nawet apokaliptyczne plany podboju lub spustoszenia światów śmiertelników zwykle zaczynają się od chęci wspięcia się o jeden stopień w górę nieśmiertelnej hierarchii Piekła. Z tego powodu najlepszym, a zarazem najniebezpieczniejszym sojusznikiem przeciwko nessari jest nessari obok nich.</p>\n<p>Nessari góruje nad innymi diabłami, osiągając co najmniej 16 stóp wysokości, ważąc ponad 1000 funtów i rozpościerając skrzydła na ponad 20 stóp.</p>\n<h2>Piekielni książęta</h2>\n<p>Elitarni członkowie piekielnej infrastruktury politycznej i hierarchii przywódczej, książęta piekieł są wybierani spośród najbardziej despotycznych, opresyjnych i podstępnych diabłów. Choć nie wszyscy piekielni książęta są nessari, naturalne skłonności nessari do podbojów i ucisku często czynią ich idealnymi kandydatami na to stanowisko. Aby stworzyć piekielnego księcia, dostosuj nessari tak, aby miał od 21 do 25 poziomu. Ze względu na swoją sprawność fizyczną, manipulacyjną naturę i potężne zdolności rzucania czarów, piekielni książęta są doskonałymi złoczyńcami w długotrwałych kampaniach.</p>\n<hr />\n<p>Mistrzowie korupcji i architekci podbojów, diabły starają się zarówno skusić śmiertelników do przyłączenia się do ich pogoni za wszystkim, co bluźniercze, jak i szerzyć tyranię we wszystkich światach. Pokusy, które oferują śmiertelnikom, sięgają od wielkich mocy przyznawanych przez podpisanie piekielnego kontraktu, po pokrętne przysługi wynikające z szeptanej obietnicy złożonej diabolicznemu patronowi lub dowolnej liczby jeszcze subtelniejszych wymian. Ci, którzy ulegną tym pokusom, zostają skazani na niekończące się męki w piekielnych czeluściach, z których jedyną nadzieją na ucieczkę jest możliwość awansu na diabła w piekielnych szeregach.</p>\n<p>Każdy diabeł ma określoną rolę do odegrania w utrzymaniu bezlitosnej machiny biurokratycznej, jaką jest Piekło, od żołnierzy i uczonych po inkwizytorów, prawników, sędziów i katów. Niższe orty wykonują podrzędną pracę na rzecz potężniejszych i bardziej wyspecjalizowanych diabłów, takich jak piechota i diabły kontraktowe, podczas gdy największe nessari dowodzą całymi piekielnymi armiami.</p>\n<p>Asmodeus stoi na szczycie struktury, którą stworzył, ale warstwy poniżej niego charakteryzują się ciągłą walką o pozycję. Większość diabolicznych planów ostatecznie służy poprawie miejsca intryganta w hierarchii.</p>",
             "blurb": "Male nessari general",
             "hpDetails": "regeneracja 30 (dezaktywowana przez świętość)",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "languagesDetails": "telepatia 100 stóp",
             "items": {
                 "Divine Innate Spells": {
@@ -1566,7 +1566,7 @@
             "blurb": "Variant world ender",
             "items": {
                 "Divine Prepared Spells": {
-                    "name": "Boskie Przygotowywane Zaklęcia"
+                    "name": "Boskie Zaklęcia Przygotowane"
                 },
                 "Staff of Fire (Major)": {
                     "name": "Kostur Ognia (Potężniejszy)"
@@ -1603,7 +1603,7 @@
             "name": "Greater Hellcat",
             "publicNotes": "<p>Hellcats are devious predators native to the fiery pits of Hell. While the fiendish creatures resemble undead skeletal smilodons, bones smoking with heat and dripping with boiling blood, they're actually living hellspawn whose transparent flesh reveals their burning skeleton. A typical hellcat is 9 feet long and weighs 1,000 pounds.</p>\n<p>Left to their own devices, hellcats spend their time hunting. As fiendish creatures, they don't need mortal sustenance but devour prey for the sheer pleasure of inflicting pain. They're also far more intelligent than most assume, and they resent being treated as unintelligent animals; those who treat a hellcat thusly might find themselves made into a trophy for its pack, as a hellcat will go to great lengths to coordinate elaborate revenge upon any who fail to show them proper respect.</p>\n<p>Though they can't speak, hellcats know Diabolic and can communicate by telepathy with any creature capable of speech. They rarely say much except to whisper threats and acknowledge the orders of their diabolic masters.</p>\n<p>Hellcats are quick to retreat if clearly outmatched or up against foes they're unable to reach, but they never forget prey that escapes them.</p>",
             "blurb": "Variant hellcat",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "languagesDetails": "Can't speak any language, Fiendish telepathy 100 feet",
             "items": {
                 "Claw": {
@@ -1681,7 +1681,7 @@
         },
         "Hellfire Hydra": {
             "name": "Hellfire Hydra",
-            "acDetails": "wszechstronne widzenie",
+            "acDetails": "widzenie dookólne",
             "hpDetails": "hellfire regeneration",
             "sensesDetails": "widzenie przez dym",
             "items": {
@@ -1972,7 +1972,7 @@
             "blurb": "Human diabolist",
             "items": {
                 "Divine Prepared Spells": {
-                    "name": "Boskie Przygotowywane Zaklęcia"
+                    "name": "Boskie Zaklęcia Przygotowane"
                 },
                 "2RvRKsw3x3HJM60g": {
                     "name": "Kostur Kontroli"
@@ -2029,7 +2029,7 @@
         "Infernal Tide": {
             "name": "Infernal Tide",
             "publicNotes": "<p>Sarglagons can gather to form an infernal tide, a troop that displays unnerving fluidity in the way its devils seem to flow around each other.</p>",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "speedsDetails": "ruch oddziału",
             "languagesDetails": "telepatia 100 stóp",
             "items": {
@@ -2069,7 +2069,7 @@
                     "name": "Ruch Oddziału"
                 },
                 "Drown": {
-                    "name": "Utonięcie",
+                    "name": "Utopienie",
                     "description": "<p>The infernal tide conjures murky water to fill the lungs of all creatures that can't breathe water within a @Template[type:cone|distance:30]. Each target in the area must attempt a @Check[fortitude|dc:30] save.</p><hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target coughs up water and becomes @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}.</p>\n<p><strong>Failure</strong> The target must hold its breath. The only action it can take is to attempt a @Check[fortitude|dc:30] save to expel the water, which is a single action.</p>\n<p><strong>Critical Failure</strong> The target falls @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} and begins suffocating. If the target succeeds at its Fortitude save while suffocating, it coughs up the water and can breathe again.</p>"
                 },
                 "Sarglagon Venom": {
@@ -2140,7 +2140,7 @@
             "blurb": "Male human cleric (warpriest) of Asmodeus",
             "items": {
                 "Divine Prepared Spells": {
-                    "name": "Boskie Przygotowywane Zaklęcia"
+                    "name": "Boskie Zaklęcia Przygotowane"
                 },
                 "Cleric Focus Spells": {
                     "name": "Cleric Focus Spells"
@@ -2238,7 +2238,7 @@
         "Mareshiah": {
             "name": "Mareshiah",
             "blurb": "Variant phistophilus",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "languagesDetails": "telepatia 100 stóp, prawdziwa mowa",
             "items": {
                 "Divine Innate Spells": {
@@ -2260,7 +2260,7 @@
                     "name": "Translokacja (Do woli)"
                 },
                 "Locate (At Will)": {
-                    "name": "Lokalizacja (Do woli)"
+                    "name": "Lokalizacja (do woli)"
                 },
                 "Binding Contract": {
                     "name": "Wiążący Kontrakt"
@@ -2278,11 +2278,11 @@
                     "name": "Stałe Zaklęcia"
                 },
                 "Ward Contract": {
-                    "name": "Strażnik Kontraktów",
+                    "name": "Ochrona Kontraktu",
                     "description": "<p>A signed contract carried by Mareshiah (including draped over her horns) is immune to damage from all creatures other than her. Mareshiah is immune to mental effects that would make them destroy, nullify, or alter a contract.</p>"
                 },
                 "Draft Contract": {
-                    "name": "Projekt Kontraktu",
+                    "name": "Sporządzenie Kontraktu",
                     "description": "<p>Mareshiah produces an infernal contract for a single living mortal. This contract can grant a wide range of abilities and effects, akin to the power of a wish ritual but fulfilled to the letter by Mareshiah. To receive any of those benefits, the mortal must willingly sign their true name to the contract. At that point, the mortal's soul is bound to Mareshiah and Hell.</p>\n<p>While the contract is in effect, the victim can't be restored to life except by a wish ritual or similar magic. If the mortal is restored to life by those means, Mareshiah knows which mortal came to life and can locate the creature or creatures who restored the mortal to life for 1 year, gaining the effects of a pinpoint spell. Avoiding the terms of an infernal contract is difficult and often dangerous.</p>"
                 },
                 "Greater Constrict": {
@@ -2369,7 +2369,7 @@
         "Merztorlegon": {
             "name": "Merztorlegon",
             "publicNotes": "<p>Merztorlegons are walking siege engines, their bodies bristling with ballistae and siege towers bolted to their shoulders. Their frontal armor leaves their back less defended, forcing Hell's commanders to support these juggernauts with infantry that can shield them from flanking strikes.</p>",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "items": {
                 "Divine Innate Spells": {
                     "name": "Boskie Zaklęcia Wrodzone"
@@ -2463,7 +2463,7 @@
             },
             "items": {
                 "Primal Prepared Spells": {
-                    "name": "Pierwotne Przygotowywane Zaklęcia"
+                    "name": "Pierwotne Zaklęcia Przygotowane"
                 },
                 "Primal Innate Spells": {
                     "name": "Pierwotne Zaklęcia Wrodzone"
@@ -2478,11 +2478,11 @@
                 },
                 "Wall of Thorns": {
                     "name": "Ściana Cierni",
-                    "description": "<p>Over the course of a minute, you cause a thick wall of thorny brambles to grow from the ground. You create a 5-foot-thick wall of brambles and thorns in a straight line up to 60 feet long and 10 feet high. You must create the wall in an unbroken open space so its edges don't pass through any creatures or objects, or the spell is lost. The wall stands vertically. If you wish, the wall can be of a shorter length or height. Everything on each side of the wall has cover from creatures on the opposite side, and the wall's spaces are difficult terrain. For every move action a creature uses to enter at least one of the wall's spaces, that creature takes 3d4 piercing damage.</p>\n<p>Each 10-foot-by-10-foot section of the wall has AC 10, Hardness 10, and 20 Hit Points. It's immune to critical hits and precision damage. A destroyed section can be moved through freely.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The Hit Points of each section of the wall increase by 5, and the piercing damage increases by 1d4.</p>"
+                    "description": "<p>Sprawiasz, że w ciągu minuty z ziemi wyrasta gęsta ściana ciernistych krzewów. Biegnie w linii prostej i ma 5 stóp grubości, do 60 stóp długości oraz 10 stóp wysokości. Musisz ją utworzyć w nieprzerwanej wolnej przestrzeni, tak aby jej krawędzie nie przecinały żadnych stworzeń ani przedmiotów. W przeciwnym razie zaklęcie przepada. Ściana stoi pionowo. Jeśli chcesz, może być krótsza lub niższa. Wszystko po obu stronach ściany ma osłonę przed stworzeniami po przeciwnej stronie. Pola zajęte przez ścianę stanowią trudny teren. Za każdą akcję ruchu, w ramach której stworzenie wchodzi na co najmniej jedno z tych pól, otrzymuje ono 3k4 obrażeń kłutych.</p>\n<p>Każdy odcinek o wymiarach 10 × 10 stóp ma KP 10, Twardość 10 i 20 PW oraz niewrażliwość na trafienia krytyczne i obrażenia precyzyjne. Przez zniszczony odcinek można swobodnie przechodzić.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Liczba PW każdego odcinka ściany wzrasta o 5, a obrażenia kłute o 1k4.</p>"
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Branch": {
                     "name": "Gałąź"
@@ -2662,7 +2662,7 @@
         "Ochiastis": {
             "name": "Ochiastis",
             "publicNotes": "<p>While Hell prefers to subjugate mortals by force, cow them with majesty, or bind them through contracts, even the most principled archdevil sometimes needs an assassin. In their natural form, an ochiastis resembles a nephilim with a narrow mane of venomous quills running from the top of their head to the small of their back. This fiend is a capable shapeshifter, yet their quills remain no matter the shape they take—a drawback an ochiastis tries to keep hidden by wearing a cloak or other bulky clothing. When not on missions, an ochiastis often lurks in urban areas, familiarizing themself with local behaviors and shortcuts.</p>",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "languagesDetails": "telepatia 100 stóp",
             "items": {
                 "Divine Innate Spells": {
@@ -2909,7 +2909,7 @@
                     "name": "Latanie (Stałe)"
                 },
                 "Fear (At Will)": {
-                    "name": "Strach (Do woli)"
+                    "name": "Strach (do woli)"
                 },
                 "Spell Effect: Fly": {
                     "name": "Efekt Zaklęcia: Latanie",
@@ -3131,7 +3131,7 @@
             "name": "Rotrovio",
             "items": {
                 "Divine Prepared Spells": {
-                    "name": "Boskie Przygotowywane Zaklęcia"
+                    "name": "Boskie Zaklęcia Przygotowane"
                 },
                 "ornzQ8ctjGvpCiTA": {
                     "name": "Słowo Generała"
@@ -3418,7 +3418,7 @@
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Read Aura": {
                     "name": "Wyczuwanie Aury",
@@ -3481,7 +3481,7 @@
         },
         "The Foresworn": {
             "name": "The Foresworn",
-            "blurb": "Mężczyzna Grobowy Rycerz",
+            "blurb": "Grobowy rycerz",
             "hpDetails": "(rejuvenation, void healing)",
             "items": {
                 "Fz9Winzyf8g8tlmE": {
@@ -3494,7 +3494,7 @@
                     "name": "Reaktywne Uderzenie"
                 },
                 "Rejuvenation": {
-                    "name": "Przywracanie",
+                    "name": "Odrodzenie",
                     "description": "<p>Gdy grobowy rycerz zostaje zniszczony, jego zbroja odbudowuje jego ciało w ciągu [[/gmr 1d10]] dni - lub szybciej, jeśli zbroja jest noszona przez żywego nosiciela. Jeśli ciało zostanie zniszczone wcześniej, proces rozpoczyna się od nowa.</p>\n<p>Grobowego rycerza można trwale zniszczyć jedynie poprzez zniszczenie jego pancerza (np. za pomocą @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{Dezintegracja}), przetransportowanie go do Kuźni Stworzenia lub wrzucenie do serca wulkanu.</p>"
                 },
                 "Sacrilegious Aura": {
@@ -3509,7 +3509,7 @@
                     "name": "Leczenie Pustką"
                 },
                 "Devastating Blast": {
-                    "name": "Niszczycielski Podmuch",
+                    "name": "Niszczycielski Wybuch",
                     "description": "<p>The graveknight unleashes a @Template[cone|distance:30] of energy. Creatures in the area take @Damage[20d4[electricity]|options:area-damage] for a creature of the graveknight's level with a @Check[reflex|dc:33|basic|options:area-effect].</p>\n<p>The graveknight can use this ability once every [[/gmr 1d4 #Recharge Devastating Blast]] rounds.</p>"
                 },
                 "Graveknight's Curse": {
@@ -3517,7 +3517,7 @@
                     "description": "<p>This curse affects anyone who wears a graveknight's armor for at least 1 hour</p>\n<p><strong>Saving Throw</strong> @Check[will|dc:37] save</p>\n<p><strong>Onset</strong> 1 hour</p>\n<p><strong>Stage 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Doomed 1} and can't remove armor (1 day)</p>\n<p><strong>Stage 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Doomed 2}, –10-foot status penalty to Speeds, and can't remove armor (1 day)</p>\n<p><strong>Stage 3</strong> dies and transforms into the armor's graveknight.</p>"
                 },
                 "Phantom Mount": {
-                    "name": "Fantomowy Wierzchowiec",
+                    "name": "Widmowy Wierzchowiec",
                     "description": "<p>HP 78; AC 30, Fort +22, Ref +16, Will +19</p><hr /><p>The graveknight summons a supernatural mount, as @UUID[Compendium.pf2e.spells-srd.Item.WPKJOhEihhcIm2uQ]{Cudowny Wierzchowiec} heightened to a rank equal to half the graveknight's level. Unlike <em>marvelous mount</em>, the steed's AC and saving throw bonuses are all 4 lower than the graveknight's, and the steed has one-third the graveknight's Hit Points (rounded down).</p>\n<p>If the steed is destroyed, the graveknight must wait 1 hour before using this ability again.</p>"
                 },
                 "Weapon Master": {
@@ -3591,7 +3591,7 @@
         "Threshold Kerulkagon": {
             "name": "Threshold Kerulkagon",
             "publicNotes": "<p>Kerulkagons are elite, griffon-like guardians specially chosen and transformed by the archdevil Barbatos to interrogate anyone using his plane's myriad portals.</p>",
-            "allSavesBonus": "+2 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +2 do wszystkich rzutów obronnych przeciwko magii",
             "languagesDetails": "telepatia 100 stóp",
             "items": {
                 "Divine Innate Spells": {
@@ -3629,7 +3629,7 @@
                     "name": "Stałe Zaklęcia"
                 },
                 "+2 Status to All Saves vs. Magic": {
-                    "name": "+2 Statusu do wszystkich Rzutów Obronnych przeciwko Magii"
+                    "name": "Premia statusowa +2 do wszystkich rzutów obronnych przeciwko magii"
                 },
                 "Anchored Form": {
                     "name": "Anchored Form",
@@ -3687,7 +3687,7 @@
                     "description": "<p><strong>Requirements</strong> The agent's last action was a successful Strike against an @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} creature</p><hr /><p><strong>Effect</strong> Until the end of the agent's next turn, the target takes a –10-foot status penalty to its Speeds or becomes @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1}. The agent decides which penalty to apply.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.yBTASi3FvnReAwHy]{Effect: Debilitating Strike}</p>"
                 },
                 "Deny Advantage": {
-                    "name": "Odmowa Przewagi",
+                    "name": "Pozbawienie Przewagi",
                     "description": "<p>The agent isn't @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} to hidden, undetected, or flanking creatures of their level or lower, or creatures their level or lower using surprise attack.</p>"
                 },
                 "Sneak Attack": {
@@ -3728,7 +3728,7 @@
                     "description": "<p>Skrytobójca może poruszać się z pełną szybkością, gdy @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skrada się}.</p>"
                 },
                 "Deny Advantage": {
-                    "name": "Odmowa Przewagi",
+                    "name": "Pozbawienie Przewagi",
                     "description": "<p>Zabójca nie jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dla istot 8. poziomu lub niższego, które są @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryte}, @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryte}, atakują z zaskoczenia lub używają @UUID[Compendium.pf2e.classfeatures.Item.w6rMqmGzhUahdnA7]{Ataku Zaskoczenia}.</p>"
                 },
                 "Nimble Dodge": {
@@ -3782,11 +3782,11 @@
                 },
                 "Darkness": {
                     "name": "Ciemność",
-                    "description": "<p>Tworzysz zasłonę ciemności, która uniemożliwia przenikanie światła lub jego emitowanie w obrębie obszaru. Światło nie wnika do obszaru zaklęcia, a wszelkie niemagiczne źródła światła, takie jak pochodnie czy latarnie, nie emitują światła, będąc wewnątrz obszaru, nawet jeśli ich zasięg światła wykraczałby poza ciemność. Zaklęcie to tłumi również magiczne światło o randze równej lub niższej niż ranga twojego zaklęcia ciemności. Światło nie może przenikać, więc istoty w obszarze nie widzą na zewnątrz. Od zewnątrz obszar wydaje się być kulą czystej ciemności.</p>\n<hr />\n<p><strong>Wzmocnienie (4. Ranga)</strong> Nawet istoty z widzeniem w ciemności (ale nie z większym widzeniem w ciemności) ledwo widzą przez tę magiczną zasłonę. Traktują cele dostrzeżone przez ciemność jako @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięte}.</p>"
+                    "description": "<p>Tworzysz zasłonę ciemności, przez którą nie przenika światło. Do obszaru nie dociera światło z zewnątrz, a niemagiczne źródła światła w jego obrębie, takie jak pochodnie czy latarnie, nie dają światła, nawet gdyby jego zasięg wykraczał poza obszar ciemności. Zaklęcie tłumi również magiczne światło o randze równej randze twojego zaklęcia Ciemność lub niższej. Ponieważ światło nie przenika przez zasłonę, stworzenia wewnątrz nie widzą, co się dzieje na zewnątrz. Z zewnątrz widać kulę nieprzeniknionego mroku.</p>\n<hr />\n<p><strong>Wzmocnienie (4. ranga)</strong> Nawet stworzenia z Widzeniem w Ciemności ledwie widzą przez ten mrok. Traktują cele widziane przez ciemność tak, jakby miały stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}. Ograniczenie to nie dotyczy stworzeń z Większym Widzeniem w Ciemności.</p>"
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
-                    "description": "<p>You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies. You detect illusion magic only if that magic's effect has a lower rank than the rank of your <em>detect magic</em> spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}) typically are detected normally.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM.</p>\n<p><strong>Heightened (4th)</strong> As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that).</p>"
+                    "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Ghost Claw": {
                     "name": "Ghost Claw"
@@ -4082,7 +4082,7 @@
         },
         "Vicious Levaloch Squad": {
             "name": "Vicious Levaloch Squad",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "speedsDetails": "ruch oddziału",
             "sensesDetails": "(commanded by weak deimavigga or Aspexia Rugatonn for initiative)",
             "languagesDetails": "telepatia 100 stóp",
@@ -4117,7 +4117,7 @@
         "Vinculatti": {
             "name": "Vinculatti",
             "publicNotes": "<p>Warden devils exist to capture and imprison mortals, whether as jailers in Hell or hunters summoned by diabolists. Vinculattis exercise little discretion and show less interest in a prisoner's sentence or condition. Warden devils take cruel satisfaction in heaping psychological distress on their charges, enumerating the pleasures a prisoner is now denied.</p>",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "sensesDetails": "fearsense (precise) 60 feet",
             "languagesDetails": "telepatia 100 stóp",
             "items": {
@@ -4193,7 +4193,7 @@
             "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko strachowi",
             "items": {
                 "Arcane Prepared Spells": {
-                    "name": "Tajemne Przygotowywane Zaklęcia"
+                    "name": "Tajemne Zaklęcia Przygotowane"
                 },
                 "Phantasmagoria": {
                     "name": "Fantasmagoria",
@@ -4269,7 +4269,7 @@
             "name": "Voulgarghas",
             "publicNotes": "<p>Masters of possession, bdellavritras enact complex schemes through pawns in the mortal world. Even if expelled from their hosts, these fiends retain fearsome physical strength with bodies that bely their agility.</p>",
             "blurb": "Variant male bdellavritra",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "languagesDetails": "telepatia 100 stóp, prawdziwa mowa",
             "items": {
                 "Divine Innate Spells": {
@@ -4382,7 +4382,7 @@
             "blurb": "Male azarketi psychic",
             "items": {
                 "Occult Prepared Spells": {
-                    "name": "Okultystyczne Przygotowywane Zaklęcia"
+                    "name": "Okultystyczne Zaklęcia Przygotowane"
                 },
                 "Key": {
                     "name": "Klucz",

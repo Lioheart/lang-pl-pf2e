@@ -36,6 +36,7 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
     let count = 0;
     for (const { id, meta, root, docs: embedded } of inputs) {
         const catalog = await read(new URL(`../${root}/pl/compendium/${id}.json`, import.meta.url));
+        const bestiary = root === "lang" && catalog.mapping?.publicNotes;
         const docs = embedded ?? await read(resolve(PF2E_JSON, meta.path + ".json"));
         const pack = new MappedCompendium({ ...meta, id }, catalog, { documentMappings, language: "pl" });
         const glossaryUI = id === "pf2e.bestiary-ability-glossary-srd"
@@ -61,6 +62,11 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
             check("command", actual.command, doc.command);
             for (const [field, path] of Object.entries(catalog.mapping ?? {})) {
                 if (typeof path === "string") check(field, helpers.getProperty(actual, path), entry[field]);
+            }
+            if (bestiary && entry.skills) {
+                for (const [path, value] of Object.entries(helpers.flattenObject(entry.skills))) {
+                    check("skills." + path, helpers.getProperty(actual.system.skills, path), value);
+                }
             }
             if (glossaryUI) {
                 // Opisy z samym @Localize pochodzą z systemu i nie mają pola w katalogu Babele.
@@ -114,6 +120,19 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
                     check(field + ".text", target?.text?.content, expected.text);
                     check(field + ".description", field === "items" ? target?.system?.description?.value : target?.description, expected.description);
                     if (field === "items") check("items.selfEffect", target?.system?.selfEffect?.name, expected.selfEffect);
+                    if (field === "items" && bestiary) {
+                        const mapping = catalog.mapping.items.mapping;
+                        for (const [name, value] of Object.entries(expected)) {
+                            if (["name", "description", "selfEffect"].includes(name)) continue;
+                            const path = mapping[name];
+                            if (typeof path === "string") check("items." + name, helpers.getProperty(target, path), value);
+                            if (path?.converter === "pf2eText") {
+                                for (const [key, text] of Object.entries(helpers.flattenObject(value))) {
+                                    check("items." + name + "." + key, helpers.getProperty(target, path.path + "." + key), text);
+                                }
+                            }
+                        }
+                    }
                 }
             }
         }
