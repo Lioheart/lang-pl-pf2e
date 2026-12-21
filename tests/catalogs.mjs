@@ -40,6 +40,8 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
         const pack = new MappedCompendium({ ...meta, id }, catalog, { documentMappings, language: "pl" });
         const glossaryUI = id === "pf2e.bestiary-ability-glossary-srd"
             ? await read(new URL("../lang/pl/pl.json", import.meta.url)) : null;
+        const familyUI = id === "pf2e.bestiary-family-ability-glossary"
+            ? await read(new URL("../lang/pl/re-pl.json", import.meta.url)) : null;
         assert.equal(docs.length, Object.keys(catalog.entries).length, id);
         for (const doc of docs) {
             const entry = catalog.entries[doc._id] ?? catalog.entries[doc.name];
@@ -68,11 +70,19 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
                     assert.ok(helpers.getProperty(glossaryUI, key)?.trim(), doc.name + " – " + key);
                 }
             }
-            if (id === "pf2e.bestiary-effects") {
-                // W efektach Babele podmienia napisy także w tablicach reguł i wariantów.
+            if (familyUI) {
+                for (const { value } of doc.system.rules) {
+                    if (typeof value === "string" && /^PF2E\.NPCAbility\..+\.Name$/.test(value)) {
+                        assert.equal(helpers.getProperty(familyUI, value), entry.name.replace(/^\([^)]+\) /, ""), value);
+                    }
+                }
+            }
+            if (id === "pf2e.bestiary-effects" || familyUI) {
+                // Po zastosowaniu tłumaczenia mogą się zmienić tylko pola tekstowe.
                 const expected = structuredClone(doc.system);
                 if (entry.description !== undefined) expected.description.value = entry.description;
                 if (entry.gmNote !== undefined) expected.description.gm = entry.gmNote;
+                if (entry.selfEffect) expected.selfEffect.name = entry.selfEffect;
                 if (entry.badges) expected.badge.labels = entry.badges;
                 for (const [path, value] of Object.entries(helpers.flattenObject(entry.rules ?? {}))) {
                     helpers.setProperty(expected.rules, path, value);

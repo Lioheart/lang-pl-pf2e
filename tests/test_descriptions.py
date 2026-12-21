@@ -87,6 +87,43 @@ class DescriptionTests(unittest.TestCase):
             headers = re.findall(r"<strong>(?:\d+ )?([^<]+)</strong>", effects[key]["description"])
             self.assertEqual(headers, effects[key]["badges"])
 
+    def test_bestiary_family_abilities(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.bestiary-family-ability-glossary.json")
+            for locale in ("en", "pl")
+        ]
+        glossary = read(ROOT / "glossary.json")
+        names = glossary[translated["label"]]
+        ui = dict(leaves(read(ROOT / "lang/pl/pl.json")))
+        abilities = translated["entries"]
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        self.assertEqual(len(abilities), len({entry["name"] for entry in abilities.values()}))
+        for key, entry in source["entries"].items():
+            with self.subTest(ability=key):
+                local = abilities[key]
+                self.assertEqual(local["name"], names[entry["name"]])
+                family = entry["name"].split(") ", 1)[0][1:]
+                if family in translated["folders"]:
+                    self.assertTrue(local["name"].startswith(f"({translated['folders'][family]}) "))
+                if "selfEffect" in entry:
+                    self.assertEqual(local["selfEffect"], glossary["Efekty Bestiariusza"][entry["selfEffect"]])
+                fields = dict(leaves(local))
+                for path, text in leaves(entry):
+                    value = fields[path]
+                    check_text((key, *path), text, value)
+                    if path[0] == "rules" and path[-1] == "text" and "{item|name}" in text:
+                        self.assertEqual(text, value)
+                    else:
+                        self.assertNotEqual(text, value)
+                        self.assertEqual(list(issues(text, value)), [], path)
+                    self.assertEqual(re.findall(r"\[[^\[\]]*\]", TOKEN.sub("", text)),
+                                     re.findall(r"\[[^\[\]]*\]", TOKEN.sub("", value)))
+                    for en, pl in zip(ROLL_LABEL.findall(text), ROLL_LABEL.findall(value), strict=True):
+                        self.assertNotEqual(en, pl)
+                    for code in re.findall(r"@Localize\[([^\]]+)\]", value):
+                        self.assertTrue(ui[tuple(code.split("."))].strip(), code)
+
     def test_vehicles(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.vehicles.json")

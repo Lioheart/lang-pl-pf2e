@@ -499,6 +499,21 @@ Nazwy [efektów](lang/pl/compendium/pf2e.bestiary-effects.json) znajdziesz w dzi
 | Speed / Speeds | Szybkość / wszystkie Szybkości | Przy karach za ruch zachowaj rozróżnienie między jedną Szybkością, wszystkimi Szybkościami i określonym rodzajem ruchu, np. pływaniem. |
 | Powder Burst / Rotting Stench | Wybuch Proszku / Fetor Rozkładu | Wybuch Proszku nakłada karę statusową. Fetor Rozkładu nakłada karę okolicznościową. |
 
+## Zdolności rodowe bestiariusza
+
+W [słowniku zdolności rodowych](lang/pl/compendium/pf2e.bestiary-family-ability-glossary.json) wybierz wpis po pełnej nazwie, łącznie z rodziną w nawiasie. Różne stworzenia mogą mieć zdolności o tych samych nazwach i innych zasadach. Na karcie stworzenia system często wyświetla samą nazwę z `PF2E.NPCAbility` w [re-pl.json](lang/pl/re-pl.json).
+
+| EN | PL | Użycie |
+|---|---|---|
+| Harrowkin / Harrowkin Suit / Read the Cards | Wróżebny / Kolor Wróżebnego / Odczytanie Kart | Kolor to jeden z sześciu kolorów talii Harrow. W opisie zdolności i efektu używaj tych samych nazw. |
+| Malevolent Possession / Feral Possession | Złowrogie Opętanie / Dzikie Opętanie | Duch opętuje cielesną istotę. Wrykolak przy 0 PW przenosi ducha do zwierzęcia. |
+| Drink Blood / Drink Essence / Drain Qi | Picie Krwi / Picie Esencji / Wysączenie Qi | Zwykły wampir nakłada stan Wysączony 1, a prawdziwy wampir Wysączony 2. Przy jiang-shi odróżniaj energię qi od zaklęć ki. |
+| Grapple / Grab / Grabbed | Chwytanie / Złapanie / Pochwycony | W Rozrywającym Chwycie zombie pierwsze określenie oznacza akcję Atletyki, drugie zdolność stworzenia, a trzecie stan ofiary. |
+| Ravener / Ravener Husk / Soul Ward | Pożeracz Dusz / Powłoka Pożeracza Dusz / Osłona Dusz | Osłona ma własną pulę PW. Powłoka powstaje, gdy osłona traci wszystkie PW, a stworzeniu pozostało więcej niż 1 PW. |
+| Vrykolakas / Vrykolakas Spawn | Wrykolak / Pomiot Wrykolaka | W nazwie pomiotu stosuj ten sam rdzeń co w nazwie rodziny wampirów. |
+| Soul Cage | Klatka Dusz / Klatka Duszy Lisza | W opisach zdolności lisza podpis zależy od przedmiotu wskazanego przez UUID. |
+| Omen Dragon / Fortune Dragon | Smok Omenów / Smok Fortuny | Wyzwanie Losu należy do smoka omenów. Używa go w ramach Instynktownego Wyzwania. |
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |

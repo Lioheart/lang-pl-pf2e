@@ -147,6 +147,15 @@ W [kompendium efektów bestiariusza](lang/pl/compendium/pf2e.bestiary-effects.js
 - **Harmonizująca Aura** w wariancie dla wrogów nakłada kary statusowe –2 do rzutów na obrażenia od dźwięku oraz –1 do KP i rzutów obronnych przeciwko efektom dźwiękowym i słuchowym. Angielski opis nazywa te ujemne modyfikatory premiami. W przekładzie uwzględniono wartości z reguł PF2e.
 - Obie wersje **Latarni Nadziei** odsyłają do zaklęcia **Fala Rozpaczy**. Polska etykieta wariantu Gestalt używa nazwy tego zaklęcia, choć angielska etykieta podaje „Crushing Despair”. W PF2e 8.7.2 obie reguły sprawdzają warunek `crushing-despair`, a zaklęcie ma identyfikator `wave-of-despair`. Przekład nie zmienia tego warunku.
 
+### Zdolności rodowe bestiariusza
+
+W [słowniku zdolności rodowych](lang/pl/compendium/pf2e.bestiary-family-ability-glossary.json) sprawdzono 487 nazw i opisów, 74 foldery, 2 notatki MG, 5 nazw efektów w `selfEffect` i 4 pola tekstowe reguł. Dwie reguły zawierają wyłącznie znaczniki i odwołania systemowe. W rzutach przetłumaczono 39 podpisów po `#`. Pola `[damageType]`, `[save effect]` i `[Nymph Effect]` zachowują oryginalną pisownię.
+
+[Glosariusz](GLOSARIUSZ.md#zdolności-rodowe-bestiariusza) rozróżnia warianty zdolności przypisane do konkretnych stworzeń. Przy porównywaniu kart z PF2e 8.7.2 warto uwzględnić dwie rozbieżności w źródle.
+
+- W **Instynktownym Wyzwaniu** angielski opis wymienia smoka fortuny. Zdolność należy do smoka omenów i odwołuje się do jego reakcji **Wyzwanie Losu**. Polski opis wskazuje smoka omenów.
+- W atucie [Zwierzę Domowe](lang/pl/compendium/pf2e.feats-srd.json) opcja **Kopacz** (Burrower) ma w źródle UUID `ICnpftxZEilrYjn0`. Prowadzi on do **Klątwy Zwierzołaka**. Zachowano identyfikator z PF2e i podpis odpowiadający zdolności zwierzęcia.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

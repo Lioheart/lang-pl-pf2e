@@ -95,6 +95,7 @@ REVIEWED = {
     "pf2e.pathfinder-society-boons.json", "pf2e.pf2e-macros.json", "pf2e.rollable-tables.json",
     "pf2e.spell-effects.json", "pf2e.spells-srd.json", "pf2e.vehicles.json",
     "pf2e.bestiary-ability-glossary-srd.json", "pf2e.bestiary-effects.json",
+    "pf2e.bestiary-family-ability-glossary.json",
 }
 
 # Porównano wszystkie pola z EN, ale korekta językowa objęła część opisów.
