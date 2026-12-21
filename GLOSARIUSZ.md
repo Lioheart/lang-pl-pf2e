@@ -60,6 +60,23 @@ Na [kartach postaci](lang/pl/compendium/pf2e.iconics.json) poziom podajemy po im
 
 W [dziennikach](lang/pl/compendium/pf2e.journals.json) klucze w `entries` i `pages` pozostają angielskie. Tłumacz wartości `name` i istniejące pola `text`. W opisie Wampira zapis `[[/r 1d6 #rounds]]{1d6 rounds}` przyjmuje postać `[[/r 1d6 #rundy]]{1k6 rund}`. Wewnątrz formuły zachowaj `1d6`.
 
+## Kingmaker
+
+Nazwy z [kompendium Kingmaker](lang/pl/compendium/pf2e.kingmaker-features.json) znajdują się w dziale „Kingmaker – Zdolności” w [indeksie EN → PL](glossary.json). Nazwy umiejętności, stanowisk i zasobów sprawdzaj na [karcie królestwa i armii](lang/pl/kingmaker-pl.json).
+
+| EN | PL | Użycie |
+|---|---|---|
+| Kingdom turn / War encounter | Tura królestwa / starcie wojenne | W starciu wojennym armia ma swoją turę w każdej rundzie. Tura królestwa obejmuje m.in. fazę utrzymania i fazę aktywności. |
+| Army activity / War action | Aktywność armii / akcja wojenna | Przemieszczenie Armii to aktywność. Natarcie to akcja wojenna. |
+| Claim / Clear / Abandon Hex | Zajęcie / Oczyszczenie / Porzucenie Heksu | Heks można oczyścić przed przyłączeniem go do królestwa. |
+| Control DC / Negotiation DC | ST Kontroli / ST Negocjacji | Przy zawieraniu umowy handlowej obowiązuje wyższa z tych wartości. |
+| Resource Points / Resource Dice | Punkty Zasobów (PZ) / Kości Zasobów | Odróżniaj liczbę kości od liczby PZ. Podpis rzutu `[[/r 1d4 #RP]]{1d4 RP}` tłumacz jako `[[/r 1d4 #PZ]]{1k4 PZ}`. |
+| Commodity / Consumption | Towar / Zużycie | Ilość towaru podawaj w jednostkach, np. „2 jednostki drewna”. |
+| Unrest / Ruin | Niepokój / Ruina | Kategorie Ruiny to Korupcja, Przestępczość, Rozpad i Niesnaski. Każda ma własną wartość, próg i karę. |
+| Warfare / Maneuver / Scouting | Wojskowość / Manewr / Rozpoznanie | Wojskowość jest umiejętnością królestwa. Manewr i Rozpoznanie dotyczą armii. |
+| Mired / Pinned | Ograniczona Mobilność / Przygwożdżona | Przy wartości 4 armia zostaje Przygwożdżona. Stan armii ma inne skutki niż stan postaci „Spowolniony”. |
+| Shaken / Routed / Defeated | Wstrząśnięta / Rozgromiona / Pokonana | Wstrząśnięta 4 oznacza rozgromienie armii. Armia zostaje pokonana, gdy traci ostatni PW. |
+
 ## Zdolności chowańca
 
 | EN | PL | Użycie |

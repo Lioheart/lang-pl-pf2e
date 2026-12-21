@@ -13,7 +13,7 @@ Zaznaczone pliki przeszły pełną redakcję z oryginałem. Pozostałe zawieraj�
 
 - [x] [`pf2e._packs-folders.json`](lang/pl/compendium/pf2e._packs-folders.json)
 
-## Kompendia systemu (22 z 100)
+## Kompendia systemu (23 z 100)
 
 - [x] [`pf2e.action-macros.json`](lang/pl/compendium/pf2e.action-macros.json)
 - [x] [`pf2e.actionspf2e.json`](lang/pl/compendium/pf2e.actionspf2e.json)
@@ -37,7 +37,7 @@ Zaznaczone pliki przeszły pełną redakcję z oryginałem. Pozostałe zawieraj�
 - [x] [`pf2e.heritages.json`](lang/pl/compendium/pf2e.heritages.json)
 - [x] [`pf2e.iconics.json`](lang/pl/compendium/pf2e.iconics.json)
 - [x] [`pf2e.journals.json`](lang/pl/compendium/pf2e.journals.json)
-- [ ] [`pf2e.kingmaker-features.json`](lang/pl/compendium/pf2e.kingmaker-features.json)
+- [x] [`pf2e.kingmaker-features.json`](lang/pl/compendium/pf2e.kingmaker-features.json)
 - [ ] [`pf2e.other-effects.json`](lang/pl/compendium/pf2e.other-effects.json)
 - [ ] [`pf2e.paizo-pregens.json`](lang/pl/compendium/pf2e.paizo-pregens.json)
 - [ ] [`pf2e.pathfinder-society-boons.json`](lang/pl/compendium/pf2e.pathfinder-society-boons.json)

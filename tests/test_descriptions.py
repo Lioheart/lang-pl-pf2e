@@ -7,6 +7,43 @@ from tools.report import REVIEWED, stats
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_kingmaker_features(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.kingmaker-features.json")
+            for locale in ("en", "pl")
+        ]
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        glossary = read(ROOT / "glossary.json")[translated["label"]]
+        ui = read(ROOT / "lang/pl/kingmaker-pl.json")["PF2E.Kingmaker"]
+        for kind in ("Basic", "Tactical"):
+            self.assertEqual(translated["folders"][f"Army War Actions ({kind})"],
+                             ui["Army"][kind + "WarActions"])
+        rolls = {"RP": ui["Kingdom"]["Resources"]["RP"], "Unrest": ui["Kingdom"]["Unrest"],
+                 "damage": "obrażenia"}
+        link = re.compile(r"@UUID\[Compendium\.pf2e\.kingmaker-features\.Item\.\w+\]\{([^}]+)\}")
+        for key, entry in source["entries"].items():
+            local = translated["entries"][key]
+            self.assertEqual(local["name"], glossary[entry["name"]])
+            fields = dict(leaves(local))
+            for path, text in leaves(entry):
+                with self.subTest(entry=key, field=path):
+                    label = fields[path]
+                    check_text((key, *path), text, label)
+                    self.assertEqual(label.strip(), label)
+                    self.assertEqual(list(issues(text, label)), [])
+            en, pl = entry["description"], local["description"]
+            with self.subTest(entry=key):
+                # Każdy stopień wyniku ma własne koszty, rzuty i odsyłacze.
+                for a, b in zip(en.splitlines(), pl.splitlines(), strict=True):
+                    self.assertEqual(list(issues(a, b)), [])
+                for a, b in zip(ROLL_LABEL.finditer(en), ROLL_LABEL.finditer(pl), strict=True):
+                    self.assertEqual(b["label"], rolls[a["label"]])
+                for a, b in zip(link.findall(en), link.findall(pl), strict=True):
+                    name = re.sub(r" \d+$", "", a)
+                    target = "Deploy Army" if name == "deployed" else name
+                    self.assertEqual(b, glossary[target] + a[len(name):])
+
     def test_journals(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.journals.json")

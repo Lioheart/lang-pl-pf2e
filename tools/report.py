@@ -17,7 +17,7 @@ GLOSSARY_PACKS = (
     "feats-srd", "spells-srd", "equipment-srd",
     "feat-effects", "spell-effects", "equipment-effects", "bestiary-effects", "deities", "boons-and-curses",
     "bestiary-family-ability-glossary", "adventure-specific-actions",
-    "pathfinder-society-boons", "campaign-effects", "vehicles", "hazards",
+    "pathfinder-society-boons", "campaign-effects", "vehicles", "hazards", "kingmaker-features",
 )
 
 
@@ -89,6 +89,7 @@ REVIEWED = {
     "pf2e.equipment-effects.json", "pf2e.equipment-srd.json",
     "pf2e.familiar-abilities.json", "pf2e.feat-effects.json", "pf2e.feats-srd.json",
     "pf2e.hazards.json", "pf2e.heritages.json", "pf2e.iconics.json", "pf2e.journals.json",
+    "pf2e.kingmaker-features.json",
 }
 
 # Porównano wszystkie pola z EN, ale korekta językowa objęła część opisów.

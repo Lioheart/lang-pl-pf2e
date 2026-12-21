@@ -83,6 +83,18 @@ W źródle występuje kilka rozbieżności istotnych przy grze.
 - Niektóre nagłówki klas różnią się od zdolności osadzonych przez `@Embed`. U **Przywoływacza** pod „Bliźniaczymi Niszczycielami” jest Wspólny Refleks, a u **Wiedźmy** pod „Wolą Ucznia” jest Specjalizacja w Broni. U **Wynalazcy** i **Taumaturga** pod „Determinacją” jest Dwojaka Wola. Zachowano polecenia z wydania systemu.
 - W **Automatycznym Zwiększaniu Premii** tabela na 17. poziomie podaje dwie umiejętności z premią +1, a opis wyboru na 20. poziomie mówi o trzech. W **Efektach Pogodowych** przedziały temperatur częściowo na siebie zachodzą. W obu miejscach zachowano wartości źródłowe.
 
+### Kingmaker
+
+W [kompendium Kingmaker](lang/pl/compendium/pf2e.kingmaker-features.json) sprawdzono 132 wpisy, w tym 49 aktywności, 17 atutów i 9 cech królestwa oraz 57 wpisów dotyczących armii. [Glosariusz](GLOSARIUSZ.md#kingmaker) objaśnia m.in. różnicę między aktywnościami armii a akcjami wojennymi.
+
+W wydaniu PF2e 8.7.2 trzy opisy zwykłego sukcesu odsyłają omyłkowo do tego samego wyniku. W tłumaczeniu przyjęto, że punktem odniesienia jest krytyczny sukces, z wyjątkami podanymi w opisie zwykłego sukcesu.
+
+- **Nawadnianie** nie daje zwrotu PZ przy zwykłym sukcesie.
+- **Przysięga Wierności** pozwala przyjąć grupę do królestwa bez zajmowania jej heksu. Koszt w PZ określa rzut jedną Kością Zasobów.
+- **Prośba o Pomoc Zagraniczną** daje do wyboru PZ z rzutu jedną Kością Zasobów albo premię okolicznościową +2 do testu.
+
+W opisie taktyki **Skrwawiona, lecz Niezłomna** użyto nazwy „Manewr” zgodnej z kartą armii i regułą `maneuver-check`. W taktyce **Strzelec Wyborowy** modyfikator –2 nazwano karą statusową zgodnie z wartością w regule i dalszą częścią opisu. W atucie **Wolność i Sprawiedliwość** zachowano podane w opisie ograniczenie premii do testów opartych na Lojalności. Sama reguła systemu wymienia tylko dwie aktywności. Tłumaczenie pozostawia mechanikę systemu bez zmian.
+
 ### Zagrożenia i pułapki
 
 W [kompendium zagrożeń](lang/pl/compendium/pf2e.hazards.json) sprawdzono 53 zagrożenia i 80 osadzonych wpisów. W **Wyrzutni Włóczni** akcja i atak mają tę samą nazwę, dlatego Babele rozróżnia je po identyfikatorach. W **Uścisku Potępionych** nawet przy krytycznym sukcesie stworzenie zyskuje stan Potępiony 1, zgodnie ze źródłem PF2e 8.7.2.
