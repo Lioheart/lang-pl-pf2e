@@ -638,7 +638,7 @@
                 },
                 "Sleep": {
                     "name": "Sen",
-                    "description": "<p>Each creature in the area becomes drowsy and might fall asleep. A creature that falls @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} from this spell doesn't fall @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} or release what it's holding. This spell doesn't prevent creatures from waking up due to a successful Perception check, limiting its utility in combat.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes a -1 status penalty to Perception checks for 1 round.</p>\n<p><strong>Failure</strong> The creature falls Unconscious. If it's still Unconscious after 1 minute, it wakes up automatically.</p>\n<p><strong>Critical Failure</strong> The creature falls Unconscious. If it's still Unconscious after 1 hour, it wakes up automatically.</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The creatures fall Unconscious for 1 round on a failure or 1 minute on a critical failure. They fall Prone and release what they're holding, and they can't attempt Perception checks to wake up. When the duration ends, the creature is sleeping normally instead of automatically waking up.</p>"
+                    "description": "<p>Każde stworzenie na obszarze zaklęcia ogarnia senność i może ono zasnąć. Stworzenie, które wskutek tego zaklęcia zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}, nie zyskuje stanu @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} ani nie wypuszcza tego, co trzyma. Udany test Percepcji nadal może je obudzić, co ogranicza przydatność zaklęcia w walce.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje karę statusową –1 do testów Percepcji na 1 rundę.</p>\n<p><strong>Porażka</strong> Stworzenie zyskuje stan Nieprzytomny. Jeśli po 1 minucie nadal ma ten stan, automatycznie się budzi.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie zyskuje stan Nieprzytomny. Jeśli po 1 godzinie nadal ma ten stan, automatycznie się budzi.</p>\n<hr />\n<p><strong>Wzmocnienie (4. ranga)</strong> Przy porażce stworzenia zyskują stan Nieprzytomny na 1 rundę, a przy krytycznej porażce na 1 minutę. Zyskują też stan Przewrócony, wypuszczają to, co trzymają, i nie mogą wykonywać testów Percepcji w celu przebudzenia się. Po upływie tego czasu śpią dalej zwykłym snem, zamiast automatycznie się obudzić.</p>"
                 },
                 "Astrolabe": {
                     "name": "Astrolabium"
@@ -936,10 +936,10 @@
             "hpDetails": "(4 segmenty); Progi 60 (3 segmenty), 30 (2 segmenty)",
             "allSavesBonus": "+3 statusu przeciwko testom na Zastraszanie",
             "speedsDetails": "przytłaczająca przewaga, ruch oddziału",
-            "sensesDetails": "bystre oczy",
+            "sensesDetails": "bystry wzrok",
             "items": {
                 "Keen Eyes": {
-                    "name": "Bystre Oczy",
+                    "name": "Bystry Wzrok",
                     "description": "<p>Niziołek zyskuje premię +2 do okoliczności podczas używania akcji @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukanie} w celu znalezienia @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukrytych} lub @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykrytych} istot w promieniu 30 stóp od nich. Za każdym razem, gdy niziołek celuje w istotę, która jest @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Ukryta} lub przed nim przysłonięta, zmniejsz ST testu płaskiego do @Check[flat|dc:3] dla celu przysłoniętego lub @Check[flat|dc:9] dla ukrytego.</p>"
                 },
                 "+3 Status vs. Intimidation Checks": {
@@ -1155,7 +1155,7 @@
                     "description": "<p><strong>Wyzwalacz</strong> Zbieracz kości otrzymuje obuchowe obrażenia.</p><hr /><p><strong>Efekt</strong> Zbieracz kości ustawia swoją prowizoryczną zbroję tak, aby pochłonąć część uderzenia, powodując odłamanie się kawałków kości. Wszystkie sąsiednie stworzenia otrzymują @Damage[2d4[piercing]|options:area-damage] obrażeń (@Check[reflex|dc:16|basic|options:area-effect]).</p>"
                 },
                 "Rugged Travel": {
-                    "name": "Wytrzymała Podróż",
+                    "name": "Marsz przez Bezdroża",
                     "description": "<p>Kholo ignoruje pierwsze pole trudnego terenu, na które wkracza za każdym razem, gdy wykonuje Krok lub Bieg.</p>"
                 }
             }
@@ -2258,7 +2258,7 @@
                 },
                 "Divine Decree": {
                     "name": "Boski Dekret",
-                    "description": "<p>Wypowiadasz potężną litanię swojej wiary, nakaz, który szkodzi tym, którzy sprzeciwiają się twoim ideałom. Zadajesz 7k10 obrażeń duchowych swoim wrogom w obszarze; każdy wróg musi wykonać rzut obronny na Wytrwałość.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia i jest @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabione 2} przez 1 minutę.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia i jest osłabione 2 na 1 minutę. Jeśli znajdujesz się na swoim planie macierzystym, a stworzenie nie, zostaje ono odesłane na swój plan macierzysty. Stworzenie na poziomie 10 lub niższym musi również wykonać rzut obronny na Wolę lub zostanie @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowane} na 1 minutę; jeśli rzut zakończy się krytyczną porażką, umiera (jest to efekt śmierci).</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k10, a poziom stworzeń, które muszą wykonać drugą próbę rzutu obronnego w przypadku krytycznej porażki, wzrasta o 2.</p>"
+                    "description": "<p>Wygłaszasz potężną litanię zgodnie z nakazami swojej wiary. To dekret godzący w tych, którzy sprzeciwiają się twoim ideałom. Zadajesz wrogom na obszarze zaklęcia 7k10 obrażeń duchowych. Każdy wróg musi wykonać rzut obronny na Wytrwałość.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2} na 1 minutę.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia i zyskuje stan Osłabiony 2 na 1 minutę. Jeśli znajdujesz się na swoim planie macierzystym, a stworzenie jest poza swoim, wraca ono na swój plan macierzysty. Stworzenie na 10. lub niższym poziomie musi ponadto odnieść sukces w rzucie obronnym na Wolę, inaczej zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} na 1 minutę. Przy krytycznej porażce umiera (jest to efekt śmierci).</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k10, a maksymalny poziom stworzeń, które po krytycznej porażce muszą wykonać drugi rzut obronny, wzrasta o 2.</p>"
                 },
                 "Truespeech (Constant)": {
                     "name": "Prawdomówność (Stałe)"
@@ -4772,7 +4772,7 @@
                     "description": "<p>W przypadku spotkań związanych z gotowaniem i smakiem szef kuchni stanowi wyzwanie na poziomie 7.</p>"
                 },
                 "Keen Eyes": {
-                    "name": "Bystre Oczy",
+                    "name": "Bystry Wzrok",
                     "description": "<p>Niziołek zyskuje premię +2 do okoliczności podczas używania akcji @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukanie} w celu znalezienia @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukrytych} lub @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykrytych} istot w promieniu 30 stóp od nich. Za każdym razem, gdy niziołek celuje w istotę, która jest @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Ukryta} lub przed nim przysłonięta, zmniejsz ST testu płaskiego do @Check[flat|dc:3] dla celu przysłoniętego lub @Check[flat|dc:9] dla ukrytego.</p>"
                 },
                 "Dash of Spice": {
@@ -4798,7 +4798,7 @@
         "Halfling Smuggler": {
             "name": "Niziołek Przemytnik",
             "publicNotes": "<p>Przemytnicy z rasy niziołków są poszukiwani ze względu na ich umiejętność sprawnego poruszania się w mrocznym półświatku w celu przemieszczania nielegalnych towarów i informacji.</p><hr /><p>Niziołkowie czerpią radość z prostych przyjemności — wypicia kufla piwa w pubie lub ogrzania stóp przy kominku.</p>",
-            "sensesDetails": "bystre oczy",
+            "sensesDetails": "bystry wzrok",
             "items": {
                 "Arsenic": {
                     "name": "Arszenik",
@@ -4821,7 +4821,7 @@
                     "description": "<p>Przemytnik jest biegły w poruszaniu się po oficjalnych kanałach i nawiązuje kontakty w sieci, aby zapewnić przepływ swoich towarów. Otrzymuje +2 premii okolicznościowej do @UUID[Compendium.pf2e.actionspf2e.Item.OX4fy22hQgUHDr0q]{Wywarcia wrażenia} i @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Prośby} w stosunku do członków lokalnej biurokracji.</p>"
                 },
                 "Keen Eyes": {
-                    "name": "Bystre Oczy",
+                    "name": "Bystry Wzrok",
                     "description": "<p>Niziołek zyskuje premię +2 do okoliczności podczas używania akcji @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukanie} w celu znalezienia @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukrytych} lub @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykrytych} istot w promieniu 30 stóp od nich. Za każdym razem, gdy niziołek celuje w istotę, która jest @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Ukryta} lub przed nim przysłonięta, zmniejsz ST testu płaskiego do @Check[flat|dc:3] dla celu przysłoniętego lub @Check[flat|dc:9] dla ukrytego.</p>"
                 },
                 "Distracting Escape": {
@@ -4844,7 +4844,7 @@
         "Halfling Yarnspinner": {
             "name": "Niziołek Gawędziarz",
             "publicNotes": "<p>Gawędziarze snują fascynujące opowieści, które bawią, uczą i zachowują bogate dziedzictwo ludu niziołków na przestrzeni pokoleń.</p><hr /><p>Niziołkowie czerpią radość z prostych przyjemności — wypicia kufla piwa w pubie lub ogrzania stóp przy kominku.</p>",
-            "sensesDetails": "bystre oczy",
+            "sensesDetails": "bystry wzrok",
             "skills": {
                 "performance": {
                     "special": {
@@ -4883,7 +4883,7 @@
                     "name": "Kostur z Procą Niziołków"
                 },
                 "Keen Eyes": {
-                    "name": "Bystre Oczy",
+                    "name": "Bystry Wzrok",
                     "description": "<p>Niziołek zyskuje premię +2 do okoliczności podczas używania akcji @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukanie} w celu znalezienia @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukrytych} lub @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykrytych} istot w promieniu 30 stóp od nich. Za każdym razem, gdy niziołek celuje w istotę, która jest @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Ukryta} lub przed nim przysłonięta, zmniejsz ST testu płaskiego do @Check[flat|dc:3] dla celu przysłoniętego lub @Check[flat|dc:9] dla ukrytego.</p>"
                 },
                 "Tale Specialist": {
@@ -5663,7 +5663,7 @@
                     "name": "+1 premia do Percepcji za znajdowanie ukrytych przedmiotów"
                 },
                 "Efficient Capture": {
-                    "name": "Efektywne Przechwytywanie",
+                    "name": "Sprawne Pojmanie",
                     "description": "<p><strong>Requirements</strong> The jailer has manacles in hand and is adjacent to a creature</p>\n<hr />\n<p><strong>Effect</strong> The jailer attempts to bind the creature's wrists or ankles with the manacles. If the jailer succeeds at an attack roll with a @Check[efficient-capture|against:ac]{+9} modifier against the target's AC, they apply the manacles.</p>"
                 },
                 "Intimidating Strike": {
@@ -5873,7 +5873,7 @@
                     "description": "<p>Kholo zwiadowca Atakuje, wykonuje Krok, a następnie ponownie Atakuje. Jeśli kholo zwiadowca trafi tego samego wroga obydwoma Atakami, wróg ten otrzymuje dodatkowe obrażenia @Damage[1d6[persistent,bleed]].</p>"
                 },
                 "Rugged Travel": {
-                    "name": "Wytrzymała Podróż",
+                    "name": "Marsz przez Bezdroża",
                     "description": "<p>Kholo ignoruje pierwsze pole trudnego terenu, na które wkracza za każdym razem, gdy wykonuje Krok lub Bieg.</p>"
                 },
                 "Solo Hunter": {
@@ -5904,7 +5904,7 @@
                     "description": "<p><strong>Wymagania</strong> Pragmatyk kholo znajduje się w pobliżu wroga.</p><hr /><p><strong>Efekt</strong> Pragmatyk kholo tworzy korzystną linię ataku dla sojusznika znajdującego się w odległości do 10 stóp od tego samego przeciwnika, a następnie oddala się od niego. Przeciwnik jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do następnego ataku sojusznika pragmatyka kholo.</p>"
                 },
                 "Rugged Travel": {
-                    "name": "Wytrzymała Podróż",
+                    "name": "Marsz przez Bezdroża",
                     "description": "<p>Kholo ignoruje pierwsze pole trudnego terenu, na które wkracza za każdym razem, gdy wykonuje Krok lub Bieg.</p>"
                 },
                 "Spear Parry": {
@@ -8159,7 +8159,7 @@
         "Reckless Scientist": {
             "name": "Nierozważny Badacz",
             "publicNotes": "<p>Zadaniem nierozważnego badacza jest łamanie zasad rzeczywistości, bez względu na koszty.</p><hr /><p>Złoczyńcy dążą do osiągnięcia samolubnych i okrutnych celów, nie zważając na nikogo, kto stanie im na drodze.</p>",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko truciznom",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko truciznom",
             "items": {
                 "Work Coat (Functions as Leather Armor)": {
                     "name": "Płaszcz Roboczy (pełni funkcję Skórzni)"
@@ -8587,7 +8587,7 @@
                 "crafting": {
                     "special": {
                         "0": {
-                            "label": "do wytwarzania przedmiotów alchemicznych"
+                            "label": "do Wytwarzania przedmiotów alchemicznych"
                         }
                     }
                 }
@@ -9158,7 +9158,7 @@
         "Tempest Incarnate": {
             "name": "Tempest Incarnate",
             "publicNotes": "<p>When a sorcerer's blood calls to storm and sky, they can become a frightening force to behold. When that power matures, they become living conduits of the tempest.</p><hr /><p>A primalist is a wielder of primal energies and magic, sometimes taught by forces of primal power, including powerful elementals or fey of the First World. Primalists protect the natural world, offering strong medicine to those in need while facing suspicion from those who don't understand their ways.</p>\n<p>A great many primalists belong to druidic circles, and even those who aren't members tend to be familiar with the most prominent ones in their homeland.</p>",
-            "speedsDetails": "błyskawiczność",
+            "speedsDetails": "szybkość ruchów",
             "items": {
                 "Primal Spontaneous Spells": {
                     "name": "Pierwotne Zaklęcia Spontaniczne"
@@ -9198,7 +9198,7 @@
                     "description": "<p>A creature that fails a saving throw against a @UUID[Compendium.pf2e.spells-srd.Item.wLIvH0AT1u7oa64N]{Kataklizm} or @UUID[Compendium.pf2e.spells-srd.Item.yLJROsQtyrPIKcDx]{Gniewna Burza} spell cast by the tempest incarnate becomes @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2} (or @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 3} on a critical failure). A creature can only be frightened once by each casting of <em>wrathful storm</em>.</p>"
                 },
                 "Swiftness": {
-                    "name": "Błyskawiczność",
+                    "name": "Szybkość Ruchów",
                     "description": "<p>The tempest incarnate's movement doesn't trigger reactions.</p>"
                 },
                 "Push 10 Feet": {
@@ -9617,7 +9617,7 @@
                 },
                 "Sleep": {
                     "name": "Sen",
-                    "description": "<p>Each creature in the area becomes drowsy and might fall asleep. A creature that falls @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} from this spell doesn't fall @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} or release what it's holding. This spell doesn't prevent creatures from waking up due to a successful Perception check, limiting its utility in combat.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes a -1 status penalty to Perception checks for 1 round.</p>\n<p><strong>Failure</strong> The creature falls Unconscious. If it's still Unconscious after 1 minute, it wakes up automatically.</p>\n<p><strong>Critical Failure</strong> The creature falls Unconscious. If it's still Unconscious after 1 hour, it wakes up automatically.</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The creatures fall Unconscious for 1 round on a failure or 1 minute on a critical failure. They fall Prone and release what they're holding, and they can't attempt Perception checks to wake up. When the duration ends, the creature is sleeping normally instead of automatically waking up.</p>"
+                    "description": "<p>Każde stworzenie na obszarze zaklęcia ogarnia senność i może ono zasnąć. Stworzenie, które wskutek tego zaklęcia zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}, nie zyskuje stanu @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} ani nie wypuszcza tego, co trzyma. Udany test Percepcji nadal może je obudzić, co ogranicza przydatność zaklęcia w walce.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje karę statusową –1 do testów Percepcji na 1 rundę.</p>\n<p><strong>Porażka</strong> Stworzenie zyskuje stan Nieprzytomny. Jeśli po 1 minucie nadal ma ten stan, automatycznie się budzi.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie zyskuje stan Nieprzytomny. Jeśli po 1 godzinie nadal ma ten stan, automatycznie się budzi.</p>\n<hr />\n<p><strong>Wzmocnienie (4. ranga)</strong> Przy porażce stworzenia zyskują stan Nieprzytomny na 1 rundę, a przy krytycznej porażce na 1 minutę. Zyskują też stan Przewrócony, wypuszczają to, co trzymają, i nie mogą wykonywać testów Percepcji w celu przebudzenia się. Po upływie tego czasu śpią dalej zwykłym snem, zamiast automatycznie się obudzić.</p>"
                 },
                 "ibx8xhXEmfox2gCq": {
                     "name": "Gwiazdonóż"
@@ -10457,7 +10457,7 @@
                     "description": "<p><strong>Trigger</strong> A creature the zealot can see damages a follower of @UUID[Compendium.pf2e.deities.Item.QRkcFciCOmFoxF1B]{Asmodeus} other than the zealot</p><hr /><p><strong>Effect</strong> The zealot is affected by a @UUID[Compendium.pf2e.spells-srd.Item.Gb7SeieEvd0pL2Eh]{Pewne Uderzenie} spell. If the zealot makes an attack roll against anyone other than the triggering creature, the <em>sure strike</em> ends with no effect.</p>"
                 },
                 "Channel Smite": {
-                    "name": "Kierowane Ugodzenie",
+                    "name": "Cios Boską Energią",
                     "description": "<p><strong>Cost</strong> the zealot expends a @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz]{Krzywda} spell</p><hr /><p><strong>Effect</strong> The zealot makes a melee Strike. If it hits, they damage the target with a 1-action <em>harm</em> spell. The target automatically gets a failure (or a critical failure if the Strike was a critical hit). The spell doesn't have the manipulate trait when cast this way.</p>"
                 },
                 "Deadly Simplicity": {

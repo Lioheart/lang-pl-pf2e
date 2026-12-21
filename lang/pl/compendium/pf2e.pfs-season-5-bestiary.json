@@ -146,7 +146,7 @@
                     "description": "<p>287's ghost touches a creature in reach. If the target is a living creature it takes damage from the ghost's ghostly hand with a @Check[fortitude|dc:30] save. If the ghost is in their living visage they can disguise Feed on the Living as a benign touch and delay the effects for 1 minute while keeping the target unaware of the effect. A creature can be affected by only one delayed Feed on the Living at a time and if the ghost loses their living visage during that minute the Feed on the Living is lost.</p>\n<hr />\n<p><strong>Critical Success</strong> The target's life energy overpowers the ghost. 287's ghost takes @Damage[5[vitality]] damage, and the target is unaffected.</p>\n<p><strong>Success</strong> The target takes half damage, and the ghost regains HP equal to the damage dealt.</p>\n<p><strong>Failure</strong> The target takes full damage and is @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} for 1 minute and the ghost regains HP equal to the damage dealt.</p>\n<p><strong>Critical Failure</strong> The target takes double damage and is @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} for 1 minute and the ghost regains HP equal to the damage dealt.</p>"
                 },
                 "Frightful Moan": {
-                    "name": "Przeraźliwy Jęk",
+                    "name": "Przerażający Jęk",
                     "description": "<p>The ghost laments its fate, forcing each living creature within @Template[emanation|distance:30]{30 feet} to attempt a @Check[will|dc:30|options:area-effect,inflicts:frightened] save. On a failure, a creature becomes @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2} (or @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 3} on a critical failure). On a success, a creature is temporarily immune to this ghost's frightful moan for 1 minute.</p>"
                 },
                 "Ravenous Undoing": {
@@ -154,7 +154,7 @@
                     "description": "<p>In each 24-hour period, 287's ghost must use Feed on the Living to consume 30 HP (any HP the ghost would gain count toward this total, even if the ghost has enough HP that they don't actually regain the full amount). If the ghost hasn't consumed enough HP, they mindlessly and recklessly feed on any living creature they come across until satiated.</p>"
                 },
                 "Telekinetic Assault": {
-                    "name": "Telekinetyczne Natarcie",
+                    "name": "Atak Telekinetyczny",
                     "description": "<p>The ghost cries out in pain and anguish as small objects and debris fly about in a @Template[emanation|distance:30]. Creatures in this area take @Damage[6d6[bludgeoning]|options:area-damage] damage, subject to a @Check[reflex|dc:30|basic|options:area-effect] save.</p>"
                 },
                 "Ghost Lore": {
@@ -197,7 +197,7 @@
                     "description": "<p>In each 24-hour period, 287's ghost must use Feed on the Living to consume 30 HP (any HP the ghost would gain count toward this total, even if the ghost has enough HP that they don't actually regain the full amount). If the ghost hasn't consumed enough HP, they mindlessly and recklessly feed on any living creature they come across until satiated.</p>"
                 },
                 "Telekinetic Assault": {
-                    "name": "Telekinetyczne Natarcie",
+                    "name": "Atak Telekinetyczny",
                     "description": "<p>The ghost cries out in pain and anguish as small objects and debris fly about in a @Template[emanation|distance:30]. Creatures in this area take @Damage[3d6[bludgeoning]|options:area-damage] damage, subject to a @Check[reflex|dc:25|basic|options:area-effect] save.</p>"
                 },
                 "Ghost Lore": {
@@ -336,8 +336,8 @@
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Searing Light": {
-                    "name": "Searing Light",
-                    "description": "<p>You shoot a blazing ray of light tinged with holy energy. Make a ranged spell attack. The ray deals 5d6 fire damage. If the target is a fiend or undead, you deal an extra 5d6 spirit damage.</p>\n<p>If the light passes through an area of magical darkness or targets a creature affected by magical darkness, <em>searing light</em> attempts to counteract the darkness. If you need to determine whether the light passes through an area of darkness, draw a line between yourself and the spell's target</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes double fire damage, as well as double spirit damage if a fiend or undead.</p>\n<p><strong>Success</strong> The target takes full damage</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The fire damage increases by 2d6, and the spirit damage against fiends and undead increases by 2d6.</p>\n<p>@Damage[((@item.level*2)-1)d6[spirit]]{Scaling Spirit Damage}</p>"
+                    "name": "Palące Światło",
+                    "description": "<p>Wystrzeliwujesz płomienny promień światła nasycony świętą energią. Wykonaj atak dystansowy zaklęciem. Promień zadaje 5k6 obrażeń od ognia. Jeśli celem jest czart lub nieumarły, zadajesz dodatkowo 5k6 obrażeń duchowych.</p>\n<p>Jeśli promień przechodzi przez obszar magicznej ciemności lub jego celem jest stworzenie objęte jej działaniem, <em>Palące Światło</em> próbuje przeciwdziałać ciemności. Aby ustalić, czy promień przechodzi przez obszar ciemności, poprowadź linię od siebie do celu zaklęcia.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje podwójne obrażenia od ognia, a jeśli jest czartem lub nieumarłym, również podwójne obrażenia duchowe.</p>\n<p><strong>Sukces</strong> Cel otrzymuje pełne obrażenia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia od ognia wzrastają o 2k6, a obrażenia duchowe zadawane czartom i nieumarłym wzrastają o 2k6.</p>\n<p>@Damage[((@item.level*2)-1)d6[spirit]]{Obrażenia duchowe zależne od rangi zaklęcia}</p>"
                 },
                 "Dancing Lights": {
                     "name": "Tańczące Światła",
@@ -539,11 +539,11 @@
                 },
                 "Fireball": {
                     "name": "Kula Ognia",
-                    "description": "<p>A roaring blast of fire appears at a spot you designate, dealing 6d6 fire damage.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "description": "<p>We wskazanym przez ciebie miejscu z hukiem wybucha ogień, zadając 6k6 obrażeń od ognia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Abyssal Pact": {
-                    "name": "Abyssal Pact",
-                    "description": "<p>You call in a favor from another demon whose level is no more than double <em>Abyssal pact's</em> spell rank, two demons whose levels are each at least 2 less than double the spell rank, or three demons whose levels are each at least 3 less than double the spell rank.</p>\n<hr />\n<p><strong>Critical Success</strong> You conjure the demon or demons. They are eager to pursue the task, so they don't ask for a favor.</p>\n<p><strong>Success</strong> You conjure the demon or demons. They are not eager to pursue the task, so they require a favor in return.</p>\n<p><strong>Failure</strong> You don't conjure any demons.</p>\n<p><strong>Critical Failure</strong> The demon or demons are angry that you disturbed them. They appear before you, but they immediately attack you.</p>"
+                    "name": "Pakt Otchłani",
+                    "description": "<p>Prosisz o przysługę innego demona, którego poziom nie przekracza dwukrotności rangi <em>Paktu Otchłani</em>. Możesz też poprosić dwa demony, jeśli poziom każdego z nich jest niższy od tej granicy o co najmniej 2, lub trzy demony, jeśli poziom każdego z nich jest niższy od niej o co najmniej 3.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Przywołujesz demona lub demony. Chętnie wykonają zadanie i nie proszą o nic w zamian.</p>\n<p><strong>Sukces</strong> Przywołujesz demona lub demony. Niechętnie podejmują się zadania i żądają w zamian przysługi.</p>\n<p><strong>Porażka</strong> Nie udaje ci się przywołać żadnego demona.</p>\n<p><strong>Krytyczna Porażka</strong> Demon lub demony gniewają się, że im przeszkadzasz. Pojawiają się przed tobą i natychmiast atakują.</p>"
                 },
                 "Produce Flame": {
                     "name": "Wywołanie Płomienia",
@@ -719,7 +719,7 @@
                     "description": "<p>The grenadier's bombs have a range increment of 30 feet (instead of 20 feet).</p>"
                 },
                 "Quick Bomber": {
-                    "name": "Szybki Bombowiec",
+                    "name": "Szybki Bombardier",
                     "description": "<p>The grenadier draws an alchemical bomb with an Interact action and throws it as a ranged Strike.</p>"
                 }
             }
@@ -909,7 +909,7 @@
                 },
                 "Flaming Sphere": {
                     "name": "Płonąca Sfera",
-                    "description": "<p>You create a sphere of flame in a square within range. The sphere must be supported by a solid surface, such as a stone floor. The sphere deals 3d6 fire damage to each creature in the square where it first appears; each creature must attempt a basic Reflex save. On subsequent rounds, the first time you Sustain this Spell, you can leave the sphere in its square or roll it to another square within range. It deals 3d6 fire damage (basic Reflex save) to each creature in that square.</p>\n<p>Creatures that succeed at their save take no damage (instead of half).</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d6.</p>"
+                    "description": "<p>Na polu w zasięgu zaklęcia tworzysz kulę ognia. Musi się ona opierać na twardej powierzchni, na przykład na kamiennej posadzce. Każdemu stworzeniu na polu, na którym się pojawia, kula zadaje 3k6 obrażeń od ognia. Każde z nich musi wykonać podstawowy rzut obronny na Refleks. Przy pierwszym Podtrzymaniu zaklęcia w każdej kolejnej rundzie możesz pozostawić kulę na jej polu albo potoczyć ją na inne pole w zasięgu. Kula zadaje 3k6 obrażeń od ognia każdemu stworzeniu na tym polu (podstawowy rzut obronny na Refleks).</p>\n<p>Przy sukcesie w rzucie obronnym stworzenie unika wszystkich obrażeń, a nie tylko połowy.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k6.</p>"
                 },
                 "Hideous Laughter": {
                     "name": "Upiorny Śmiech",
@@ -921,7 +921,7 @@
                 },
                 "Electric Arc": {
                     "name": "Łuk Elektryczny",
-                    "description": "<p>An arc of lightning leaps from one target to another. You deal electricity damage equal to 1d4 plus your spellcasting ability modifier.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d4.</p>"
+                    "description": "<p>Łuk błyskawicy przeskakuje z jednego celu na drugi. Zadajesz obrażenia od elektryczności równe 1k4 plus modyfikator twojego atrybutu rzucania zaklęć.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k4.</p>"
                 },
                 "Feather Fall": {
                     "name": "Spadanie jak Piórko",
@@ -974,7 +974,7 @@
                 },
                 "Flaming Sphere": {
                     "name": "Płonąca Sfera",
-                    "description": "<p>You create a sphere of flame in a square within range. The sphere must be supported by a solid surface, such as a stone floor. The sphere deals 3d6 fire damage to each creature in the square where it first appears; each creature must attempt a basic Reflex save. On subsequent rounds, the first time you Sustain this Spell, you can leave the sphere in its square or roll it to another square within range. It deals 3d6 fire damage (basic Reflex save) to each creature in that square.</p>\n<p>Creatures that succeed at their save take no damage (instead of half).</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d6.</p>"
+                    "description": "<p>Na polu w zasięgu zaklęcia tworzysz kulę ognia. Musi się ona opierać na twardej powierzchni, na przykład na kamiennej posadzce. Każdemu stworzeniu na polu, na którym się pojawia, kula zadaje 3k6 obrażeń od ognia. Każde z nich musi wykonać podstawowy rzut obronny na Refleks. Przy pierwszym Podtrzymaniu zaklęcia w każdej kolejnej rundzie możesz pozostawić kulę na jej polu albo potoczyć ją na inne pole w zasięgu. Kula zadaje 3k6 obrażeń od ognia każdemu stworzeniu na tym polu (podstawowy rzut obronny na Refleks).</p>\n<p>Przy sukcesie w rzucie obronnym stworzenie unika wszystkich obrażeń, a nie tylko połowy.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k6.</p>"
                 },
                 "Hideous Laughter": {
                     "name": "Upiorny Śmiech",
@@ -986,7 +986,7 @@
                 },
                 "Electric Arc": {
                     "name": "Łuk Elektryczny",
-                    "description": "<p>An arc of lightning leaps from one target to another. You deal electricity damage equal to 1d4 plus your spellcasting ability modifier.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d4.</p>"
+                    "description": "<p>Łuk błyskawicy przeskakuje z jednego celu na drugi. Zadajesz obrażenia od elektryczności równe 1k4 plus modyfikator twojego atrybutu rzucania zaklęć.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k4.</p>"
                 },
                 "Feather Fall": {
                     "name": "Spadanie jak Piórko",
@@ -1376,8 +1376,8 @@
                     "duration": "10 minut"
                 },
                 "Abyssal Pact": {
-                    "name": "Abyssal Pact",
-                    "description": "<p>You call in a favor from another demon whose level is no more than double <em>Abyssal pact's</em> spell rank, two demons whose levels are each at least 2 less than double the spell rank, or three demons whose levels are each at least 3 less than double the spell rank.</p>\n<hr />\n<p><strong>Critical Success</strong> You conjure the demon or demons. They are eager to pursue the task, so they don't ask for a favor.</p>\n<p><strong>Success</strong> You conjure the demon or demons. They are not eager to pursue the task, so they require a favor in return.</p>\n<p><strong>Failure</strong> You don't conjure any demons.</p>\n<p><strong>Critical Failure</strong> The demon or demons are angry that you disturbed them. They appear before you, but they immediately attack you.</p>"
+                    "name": "Pakt Otchłani",
+                    "description": "<p>Prosisz o przysługę innego demona, którego poziom nie przekracza dwukrotności rangi <em>Paktu Otchłani</em>. Możesz też poprosić dwa demony, jeśli poziom każdego z nich jest niższy od tej granicy o co najmniej 2, lub trzy demony, jeśli poziom każdego z nich jest niższy od niej o co najmniej 3.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Przywołujesz demona lub demony. Chętnie wykonają zadanie i nie proszą o nic w zamian.</p>\n<p><strong>Sukces</strong> Przywołujesz demona lub demony. Niechętnie podejmują się zadania i żądają w zamian przysługi.</p>\n<p><strong>Porażka</strong> Nie udaje ci się przywołać żadnego demona.</p>\n<p><strong>Krytyczna Porażka</strong> Demon lub demony gniewają się, że im przeszkadzasz. Pojawiają się przed tobą i natychmiast atakują.</p>"
                 },
                 "Command (At Will, Animals Only)": {
                     "name": "Command (At Will, Animals Only)",
@@ -1580,12 +1580,12 @@
                     "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Discern Location": {
-                    "name": "Discern Location",
-                    "description": "<p>You learn the name of the target's exact location (including the building, community, and country) and plane of existence. You can target a creature only if you've seen it in person, have one of its significant belongings, or have a piece of its body. To target an object, you must have touched it or have a fragment of it. Discern location automatically overcomes protections against detection and divination of lower level than this spell, even if they would normally have a chance to block it.</p>"
+                    "name": "Ustalenie Położenia",
+                    "description": "<p>Dowiadujesz się, jak nazywa się miejsce, w którym dokładnie znajduje się cel. Poznajesz nazwy budynku, miejscowości i kraju, a także nazwę planu egzystencji. Możesz obrać za cel stworzenie tylko wtedy, gdy zdarzyło ci się widzieć je osobiście, masz należący do niego ważny przedmiot lub część jego ciała. Aby obrać za cel przedmiot, musisz mieć jego fragment lub wcześniej go dotknąć. Ustalenie Położenia automatycznie pokonuje zabezpieczenia przed wykrywaniem i magią wróżbiarską, jeśli ich poziom jest niższy niż ranga zaklęcia. Dzieje się tak nawet wtedy, gdy normalnie mogłyby je powstrzymać.</p>"
                 },
                 "Dimensional Anchor": {
-                    "name": "Dimensional Anchor",
-                    "description": "<p>You interfere with the target's ability to teleport and travel between dimensions. Dimensional anchor attempts to counteract any teleportation effect, or any effect that would move the target to a different plane. The duration is determined by the target's Will save.</p>\n<hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The effect's duration is 1 minute.</p>\n<p><strong>Failure</strong> The effect's duration is 10 minutes.</p>\n<p><strong>Critical Failure</strong> The effect's duration is 1 hour.</p>"
+                    "name": "Kotwica Wymiarów",
+                    "description": "<p>Utrudniasz celowi teleportację i podróże między wymiarami. Kotwica Wymiarów próbuje przeciwdziałać każdemu efektowi teleportacji oraz każdemu efektowi, który przeniósłby cel na inny plan. Czas trwania zaklęcia zależy od wyniku rzutu obronnego celu na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Efekt trwa 1 minutę.</p>\n<p><strong>Porażka</strong> Efekt trwa 10 minut.</p>\n<p><strong>Krytyczna Porażka</strong> Efekt trwa 1 godzinę.</p>"
                 },
                 "Haste": {
                     "name": "Przyspieszenie",
@@ -2267,12 +2267,12 @@
                     "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Discern Location": {
-                    "name": "Discern Location",
-                    "description": "<p>You learn the name of the target's exact location (including the building, community, and country) and plane of existence. You can target a creature only if you've seen it in person, have one of its significant belongings, or have a piece of its body. To target an object, you must have touched it or have a fragment of it. Discern location automatically overcomes protections against detection and divination of lower level than this spell, even if they would normally have a chance to block it.</p>"
+                    "name": "Ustalenie Położenia",
+                    "description": "<p>Dowiadujesz się, jak nazywa się miejsce, w którym dokładnie znajduje się cel. Poznajesz nazwy budynku, miejscowości i kraju, a także nazwę planu egzystencji. Możesz obrać za cel stworzenie tylko wtedy, gdy zdarzyło ci się widzieć je osobiście, masz należący do niego ważny przedmiot lub część jego ciała. Aby obrać za cel przedmiot, musisz mieć jego fragment lub wcześniej go dotknąć. Ustalenie Położenia automatycznie pokonuje zabezpieczenia przed wykrywaniem i magią wróżbiarską, jeśli ich poziom jest niższy niż ranga zaklęcia. Dzieje się tak nawet wtedy, gdy normalnie mogłyby je powstrzymać.</p>"
                 },
                 "Dimensional Anchor": {
-                    "name": "Dimensional Anchor",
-                    "description": "<p>You interfere with the target's ability to teleport and travel between dimensions. Dimensional anchor attempts to counteract any teleportation effect, or any effect that would move the target to a different plane. The duration is determined by the target's Will save.</p>\n<hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The effect's duration is 1 minute.</p>\n<p><strong>Failure</strong> The effect's duration is 10 minutes.</p>\n<p><strong>Critical Failure</strong> The effect's duration is 1 hour.</p>"
+                    "name": "Kotwica Wymiarów",
+                    "description": "<p>Utrudniasz celowi teleportację i podróże między wymiarami. Kotwica Wymiarów próbuje przeciwdziałać każdemu efektowi teleportacji oraz każdemu efektowi, który przeniósłby cel na inny plan. Czas trwania zaklęcia zależy od wyniku rzutu obronnego celu na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Efekt trwa 1 minutę.</p>\n<p><strong>Porażka</strong> Efekt trwa 10 minut.</p>\n<p><strong>Krytyczna Porażka</strong> Efekt trwa 1 godzinę.</p>"
                 },
                 "Haste": {
                     "name": "Przyspieszenie",
@@ -2516,7 +2516,7 @@
                     "description": "<p>Wysyłasz impuls, który wykrywa obecność magii. Dowiadujesz się jedynie, czy jest ona obecna. Możesz zignorować znaną ci magię, np. magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników.</p>\n<p>Magię iluzji wykrywasz tylko wtedy, gdy poziom jej efektu jest niższy od rangi twojego Wykrycia Magii. Przedmioty, które mają aurę iluzji, ale których wygląd nie wprowadza w błąd (np. mikstura niewidzialności), zazwyczaj wykrywasz normalnie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz szkołę magii, do której należy efekt o najwyższym poziomie wykryty w zasięgu zaklęcia. Jeśli kilka efektów jest równie silnych, MG wybiera ten, którego szkołę poznajesz.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz przybliżone położenie źródła magii o najwyższym poziomie. Podobnie jak w przypadku zmysłu nieprecyzyjnego możesz jedynie wskazać sześcian o boku 5 stóp, w którym znajduje się źródło. Jeśli jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Illusory Object (At Will)": {
-                    "name": "Iluzoryczny Przedmiot (Do woli)",
+                    "name": "Iluzoryczny Przedmiot (do woli)",
                     "description": "<p>Tworzysz iluzoryczny obraz nieruchomego obiektu. Cały obraz musi mieścić się w obszarze zaklęcia. Ruch w obrębie obrazu wygląda naturalnie, lecz sam obraz nie wydaje dźwięków ani nie ma zapachu. Woda w iluzorycznym wodospadzie będzie na przykład spadać bezgłośnie.</p>\n<p>Każde stworzenie, które dotknie obrazu lub użyje akcji Szukanie, by go zbadać, może spróbować przejrzeć iluzję.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Obraz wydaje odpowiednie dźwięki, ma naturalny zapach i jest wyczuwalny w dotyku. Zaklęcie zyskuje cechę „słuchowy”. Czas trwania wzrasta do 1 godziny.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Jak na 2. randze, lecz czas trwania jest nieograniczony.</p>"
                 },
                 "Claw": {
@@ -2717,7 +2717,7 @@
             "name": "Exhausted Raja Rakshasa",
             "publicNotes": "<p>When not disguised as a humanoid, the raja rakshasa has the head of an animal. The hands of a raja rakshasa are more subtly unsettling, for the fingers of these fiends bend outward, away from the palms.</p>\n<p>More than any other types of rakshasa, rajas scoff at religion. They understand the power of the divine, yet they view themselves as the only things worthy of worship from mortal creatures; not even their own immortals are deemed deserving of such glorification. Raja rakshasas often form close-knit families that work together to bring down mortal cities or to rule them from the shadows within. Such families of rakshasas often incorporate other breeds of the fiend, often using dandasukas as favored servants or stealthy spies. Even though a raja family works together to achieve a shared goal, infighting and treachery among their own is a constant threat.</p>\n<hr />\n<p>Rakshasas are evil spirits that cloak themselves in the guises of humanoid creatures, that they might walk unseen among their prey. They embody what is taboo among most societies, and in the shape of those they seek to defile, rakshasas gorge themselves on these hideous acts. A wide range of rakshasas exist; presented below are the diminutive, sinister dandasuka rakshasa and the infamous raja rakshasa, who are the most widespread and commonly encountered of these fiends.</p>",
             "blurb": "Variant raja rakshasa",
-            "allSavesBonus": "+2 statusu do wszystkich rzutów obronnych przeciwko magii, +3 statusu do wszystkich rzutów obronnych przeciwko magii boskiej",
+            "allSavesBonus": "premia statusowa +2 do wszystkich rzutów obronnych przeciwko magii, premia statusowa +3 do wszystkich rzutów obronnych przeciwko magii boskiej",
             "items": {
                 "Occult Spontaneous Spells": {
                     "name": "Okultystyczne Zaklęcia Spontaniczne"
@@ -2781,10 +2781,10 @@
                     "name": "Premia statusowa +2 do wszystkich rzutów obronnych przeciwko magii"
                 },
                 "+3 Status to All Saves vs. Divine Magic": {
-                    "name": "+3 Statusu do wszystkich Rzutów Obronnych przeciwko Magii Boskiej"
+                    "name": "Premia statusowa +3 do wszystkich rzutów obronnych przeciwko magii boskiej"
                 },
                 "Scoff at the Divine": {
-                    "name": "Scoff at the Divine",
+                    "name": "Drwina z Boskości",
                     "description": "<p><strong>Trigger</strong> A creature within 30 feet casts a divine spell or uses a divine ability</p>\n<p><strong>Requirements</strong> The raja rakshasa has an unexpended spell slot that can be used to cast @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii}</p><hr /><p><strong>Effect</strong> The raja rakshasa expends a spell slot that could be used to cast dispel magic and attempts to counteract the triggering spell or ability. The raja rakshasa can't Scoff at the Divine for [[/gmr 1d4 #rounds]]{1d4 rounds}.</p>"
                 },
                 "Change Shape": {
@@ -3573,12 +3573,12 @@
                     "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Discern Location": {
-                    "name": "Discern Location",
-                    "description": "<p>You learn the name of the target's exact location (including the building, community, and country) and plane of existence. You can target a creature only if you've seen it in person, have one of its significant belongings, or have a piece of its body. To target an object, you must have touched it or have a fragment of it. Discern location automatically overcomes protections against detection and divination of lower level than this spell, even if they would normally have a chance to block it.</p>"
+                    "name": "Ustalenie Położenia",
+                    "description": "<p>Dowiadujesz się, jak nazywa się miejsce, w którym dokładnie znajduje się cel. Poznajesz nazwy budynku, miejscowości i kraju, a także nazwę planu egzystencji. Możesz obrać za cel stworzenie tylko wtedy, gdy zdarzyło ci się widzieć je osobiście, masz należący do niego ważny przedmiot lub część jego ciała. Aby obrać za cel przedmiot, musisz mieć jego fragment lub wcześniej go dotknąć. Ustalenie Położenia automatycznie pokonuje zabezpieczenia przed wykrywaniem i magią wróżbiarską, jeśli ich poziom jest niższy niż ranga zaklęcia. Dzieje się tak nawet wtedy, gdy normalnie mogłyby je powstrzymać.</p>"
                 },
                 "Dimensional Anchor": {
-                    "name": "Dimensional Anchor",
-                    "description": "<p>You interfere with the target's ability to teleport and travel between dimensions. Dimensional anchor attempts to counteract any teleportation effect, or any effect that would move the target to a different plane. The duration is determined by the target's Will save.</p>\n<hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The effect's duration is 1 minute.</p>\n<p><strong>Failure</strong> The effect's duration is 10 minutes.</p>\n<p><strong>Critical Failure</strong> The effect's duration is 1 hour.</p>"
+                    "name": "Kotwica Wymiarów",
+                    "description": "<p>Utrudniasz celowi teleportację i podróże między wymiarami. Kotwica Wymiarów próbuje przeciwdziałać każdemu efektowi teleportacji oraz każdemu efektowi, który przeniósłby cel na inny plan. Czas trwania zaklęcia zależy od wyniku rzutu obronnego celu na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Efekt trwa 1 minutę.</p>\n<p><strong>Porażka</strong> Efekt trwa 10 minut.</p>\n<p><strong>Krytyczna Porażka</strong> Efekt trwa 1 godzinę.</p>"
                 },
                 "Haste": {
                     "name": "Przyspieszenie",
@@ -3641,7 +3641,7 @@
                 },
                 "Breath of Life": {
                     "name": "Oddech Życia",
-                    "description": "<p><strong>Trigger</strong> A living creature within range would die.</p>\n<hr />\n<p>Your blessing revives a creature at the moment of its death. You prevent the target from dying and restore Hit Points to the target equal to 4d8 plus your spellcasting ability modifier. You can't use <em>breath of life</em> if the triggering effect was @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{Dezintegracja} or a death effect.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Żywe stworzenie w zasięgu miałoby zginąć.</p>\n<hr />\n<p>Twoje błogosławieństwo przywraca stworzenie do życia w chwili, gdy miałoby umrzeć. Zapobiegasz śmierci celu i przywracasz mu PW w liczbie równej 4k8 plus modyfikator twojego atrybutu rzucania zaklęć. Nie możesz użyć <em>Oddechu Życia</em>, jeśli reakcję miałaby wywołać @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{Dezintegracja} lub efekt śmierci.</p>"
                 },
                 "Freedom of Movement": {
                     "name": "Swoboda Ruchu",
@@ -3665,8 +3665,8 @@
                     "time": "10 minut"
                 },
                 "Searing Light": {
-                    "name": "Searing Light",
-                    "description": "<p>You shoot a blazing ray of light tinged with holy energy. Make a ranged spell attack. The ray deals 5d6 fire damage. If the target is a fiend or undead, you deal an extra 5d6 spirit damage.</p>\n<p>If the light passes through an area of magical darkness or targets a creature affected by magical darkness, <em>searing light</em> attempts to counteract the darkness. If you need to determine whether the light passes through an area of darkness, draw a line between yourself and the spell's target</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes double fire damage, as well as double spirit damage if a fiend or undead.</p>\n<p><strong>Success</strong> The target takes full damage</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The fire damage increases by 2d6, and the spirit damage against fiends and undead increases by 2d6.</p>\n<p>@Damage[((@item.level*2)-1)d6[spirit]]{Scaling Spirit Damage}</p>"
+                    "name": "Palące Światło",
+                    "description": "<p>Wystrzeliwujesz płomienny promień światła nasycony świętą energią. Wykonaj atak dystansowy zaklęciem. Promień zadaje 5k6 obrażeń od ognia. Jeśli celem jest czart lub nieumarły, zadajesz dodatkowo 5k6 obrażeń duchowych.</p>\n<p>Jeśli promień przechodzi przez obszar magicznej ciemności lub jego celem jest stworzenie objęte jej działaniem, <em>Palące Światło</em> próbuje przeciwdziałać ciemności. Aby ustalić, czy promień przechodzi przez obszar ciemności, poprowadź linię od siebie do celu zaklęcia.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje podwójne obrażenia od ognia, a jeśli jest czartem lub nieumarłym, również podwójne obrażenia duchowe.</p>\n<p><strong>Sukces</strong> Cel otrzymuje pełne obrażenia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia od ognia wzrastają o 2k6, a obrażenia duchowe zadawane czartom i nieumarłym wzrastają o 2k6.</p>\n<p>@Damage[((@item.level*2)-1)d6[spirit]]{Obrażenia duchowe zależne od rangi zaklęcia}</p>"
                 },
                 "Calm Emotions": {
                     "name": "Uspokojenie Emocji",
@@ -3757,7 +3757,7 @@
                 },
                 "Healing Potion (Lesser)": {
                     "name": "Mikstura Leczenia (Mniejsza)",
-                    "description": "<p>Mikstura leczenia to fiolka z rubinowo-czerwonym płynem, który wywołuje mrowienie i sprawia, że rany szybko się goją. Po wypiciu eliksiru leczniczego odzyskujesz @Damage[(2d8+5)[healing]] Punktów Wytrzymałości.</p>"
+                    "description": "<p>Mikstura leczenia to rubinowoczerwony płyn zamknięty w fiolce. Podczas picia czujesz mrowienie, a twoje rany szybko się goją. Po wypiciu mikstury leczenia odzyskujesz @Damage[(2d8+5)[healing]] PW.</p>"
                 },
                 "nqb7mXuxHlDG3xov": {
                     "name": "Krótki Miecz"
@@ -3819,7 +3819,7 @@
                 },
                 "Healing Potion (Lesser)": {
                     "name": "Mikstura Leczenia (Mniejsza)",
-                    "description": "<p>Mikstura leczenia to fiolka z rubinowo-czerwonym płynem, który wywołuje mrowienie i sprawia, że rany szybko się goją. Po wypiciu eliksiru leczniczego odzyskujesz @Damage[(2d8+5)[healing]] Punktów Wytrzymałości.</p>"
+                    "description": "<p>Mikstura leczenia to rubinowoczerwony płyn zamknięty w fiolce. Podczas picia czujesz mrowienie, a twoje rany szybko się goją. Po wypiciu mikstury leczenia odzyskujesz @Damage[(2d8+5)[healing]] PW.</p>"
                 },
                 "nqb7mXuxHlDG3xov": {
                     "name": "Krótki Miecz"
@@ -4146,13 +4146,13 @@
                     "name": "Tajemne Zaklęcia Przygotowane"
                 },
                 "Resilient Sphere": {
-                    "name": "Resilient Sphere",
-                    "description": "<p>You create an immobile sphere of force to either trap or protect the target, blocking anything that would pass through the sphere. The sphere has AC 5, Hardness 10, and 40 Hit Points. It's immune to critical hits and precision damage. Disintegrate destroys the sphere instantly. If the target is unwilling, the effects of the sphere depend on the target's Reflex save.</p>\n<hr /><p><strong>Critical Success</strong> The target disrupts the sphere's integrity, causing it to collapse entirely.</p>\n<p><strong>Success</strong> The sphere functions normally but has only 10 Hit Points instead of 40.</p>\n<p><strong>Failure</strong> The sphere has its normal effect.</p>",
+                    "name": "Odporna Sfera",
+                    "description": "<p>Tworzysz nieruchomą sferę mocy, by uwięzić lub ochronić cel. Nic nie może się przedostać przez sferę. Ma ona KP 5, Twardość 10 i 40 PW. Jest niewrażliwa na trafienia krytyczne i obrażenia precyzyjne. Dezintegracja natychmiast niszczy sferę. Jeśli cel nie wyraża zgody, działanie sfery zależy od wyniku jego rzutu obronnego na Refleks.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Cel narusza spójność sfery, przez co ta całkowicie się rozpada.</p>\n<p><strong>Sukces</strong> Sfera działa normalnie, ale ma tylko 10 PW zamiast 40.</p>\n<p><strong>Porażka</strong> Sfera działa normalnie.</p>",
                     "target": "1 Duże lub mniejsze stworzenie"
                 },
                 "Fireball": {
                     "name": "Kula Ognia",
-                    "description": "<p>A roaring blast of fire appears at a spot you designate, dealing 6d6 fire damage.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "description": "<p>We wskazanym przez ciebie miejscu z hukiem wybucha ogień, zadając 6k6 obrażeń od ognia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Glyph of Warding": {
                     "name": "Glif Ochronny",
@@ -4222,7 +4222,7 @@
             "name": "Orcish Throat Slitters",
             "items": {
                 "Bloodseeker Beak (Affixed to Rapier)": {
-                    "name": "Bloodseeker Beak (Affixed to Rapier)",
+                    "name": "Dziób Krwiopijcy (przymocowany do rapiera)",
                     "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">F</span> (koncentracja)</p>\n<p><strong>Wyzwalacz</strong> Trafiasz odsłoniętą istotę bronią z przymocowanym przedmiotem</p>\n<hr />\n<p>Ta długa, wydrążona sonda jest pozyskiwana od osławionej krwiożerczej bestii i kapie z niej strużka krwi.</p>\n<p>Kiedy aktywujesz dziób, zadajesz dodatkowe 1k4 precyzyjnych obrażeń w rzucie na obrażenia. Jeśli zadasz stworowi obrażenia od podstępnego ataku, zadasz również @Damage[1d4[bleed]].</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.5XdkHIUgc6psBxQq]{Efekt: Dziób Krwiopijcy}</p>"
                 },
                 "qXm6BLtA6ZrhBkPg": {
@@ -4411,7 +4411,7 @@
                 },
                 "Breath of Life": {
                     "name": "Oddech Życia",
-                    "description": "<p><strong>Trigger</strong> A living creature within range would die.</p>\n<hr />\n<p>Your blessing revives a creature at the moment of its death. You prevent the target from dying and restore Hit Points to the target equal to 4d8 plus your spellcasting ability modifier. You can't use <em>breath of life</em> if the triggering effect was @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{Dezintegracja} or a death effect.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Żywe stworzenie w zasięgu miałoby zginąć.</p>\n<hr />\n<p>Twoje błogosławieństwo przywraca stworzenie do życia w chwili, gdy miałoby umrzeć. Zapobiegasz śmierci celu i przywracasz mu PW w liczbie równej 4k8 plus modyfikator twojego atrybutu rzucania zaklęć. Nie możesz użyć <em>Oddechu Życia</em>, jeśli reakcję miałaby wywołać @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{Dezintegracja} lub efekt śmierci.</p>"
                 },
                 "Freedom of Movement": {
                     "name": "Swoboda Ruchu",
@@ -4435,8 +4435,8 @@
                     "time": "10 minut"
                 },
                 "Searing Light": {
-                    "name": "Searing Light",
-                    "description": "<p>You shoot a blazing ray of light tinged with holy energy. Make a ranged spell attack. The ray deals 5d6 fire damage. If the target is a fiend or undead, you deal an extra 5d6 spirit damage.</p>\n<p>If the light passes through an area of magical darkness or targets a creature affected by magical darkness, <em>searing light</em> attempts to counteract the darkness. If you need to determine whether the light passes through an area of darkness, draw a line between yourself and the spell's target</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes double fire damage, as well as double spirit damage if a fiend or undead.</p>\n<p><strong>Success</strong> The target takes full damage</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The fire damage increases by 2d6, and the spirit damage against fiends and undead increases by 2d6.</p>\n<p>@Damage[((@item.level*2)-1)d6[spirit]]{Scaling Spirit Damage}</p>"
+                    "name": "Palące Światło",
+                    "description": "<p>Wystrzeliwujesz płomienny promień światła nasycony świętą energią. Wykonaj atak dystansowy zaklęciem. Promień zadaje 5k6 obrażeń od ognia. Jeśli celem jest czart lub nieumarły, zadajesz dodatkowo 5k6 obrażeń duchowych.</p>\n<p>Jeśli promień przechodzi przez obszar magicznej ciemności lub jego celem jest stworzenie objęte jej działaniem, <em>Palące Światło</em> próbuje przeciwdziałać ciemności. Aby ustalić, czy promień przechodzi przez obszar ciemności, poprowadź linię od siebie do celu zaklęcia.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje podwójne obrażenia od ognia, a jeśli jest czartem lub nieumarłym, również podwójne obrażenia duchowe.</p>\n<p><strong>Sukces</strong> Cel otrzymuje pełne obrażenia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia od ognia wzrastają o 2k6, a obrażenia duchowe zadawane czartom i nieumarłym wzrastają o 2k6.</p>\n<p>@Damage[((@item.level*2)-1)d6[spirit]]{Obrażenia duchowe zależne od rangi zaklęcia}</p>"
                 },
                 "Calm Emotions": {
                     "name": "Uspokojenie Emocji",
@@ -4689,7 +4689,7 @@
                     "description": "<p>Wysyłasz impuls, który wykrywa obecność magii. Dowiadujesz się jedynie, czy jest ona obecna. Możesz zignorować znaną ci magię, np. magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników.</p>\n<p>Magię iluzji wykrywasz tylko wtedy, gdy poziom jej efektu jest niższy od rangi twojego Wykrycia Magii. Przedmioty, które mają aurę iluzji, ale których wygląd nie wprowadza w błąd (np. mikstura niewidzialności), zazwyczaj wykrywasz normalnie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz szkołę magii, do której należy efekt o najwyższym poziomie wykryty w zasięgu zaklęcia. Jeśli kilka efektów jest równie silnych, MG wybiera ten, którego szkołę poznajesz.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz przybliżone położenie źródła magii o najwyższym poziomie. Podobnie jak w przypadku zmysłu nieprecyzyjnego możesz jedynie wskazać sześcian o boku 5 stóp, w którym znajduje się źródło. Jeśli jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Illusory Object (At Will)": {
-                    "name": "Iluzoryczny Przedmiot (Do woli)",
+                    "name": "Iluzoryczny Przedmiot (do woli)",
                     "description": "<p>Tworzysz iluzoryczny obraz nieruchomego obiektu. Cały obraz musi mieścić się w obszarze zaklęcia. Ruch w obrębie obrazu wygląda naturalnie, lecz sam obraz nie wydaje dźwięków ani nie ma zapachu. Woda w iluzorycznym wodospadzie będzie na przykład spadać bezgłośnie.</p>\n<p>Każde stworzenie, które dotknie obrazu lub użyje akcji Szukanie, by go zbadać, może spróbować przejrzeć iluzję.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Obraz wydaje odpowiednie dźwięki, ma naturalny zapach i jest wyczuwalny w dotyku. Zaklęcie zyskuje cechę „słuchowy”. Czas trwania wzrasta do 1 godziny.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Jak na 2. randze, lecz czas trwania jest nieograniczony.</p>"
                 },
                 "Claw": {
@@ -5129,7 +5129,7 @@
                 },
                 "Sleep": {
                     "name": "Sen",
-                    "description": "<p>Each creature in the area becomes drowsy and might fall asleep. A creature that falls @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} from this spell doesn't fall @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} or release what it's holding. This spell doesn't prevent creatures from waking up due to a successful Perception check, limiting its utility in combat.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes a -1 status penalty to Perception checks for 1 round.</p>\n<p><strong>Failure</strong> The creature falls Unconscious. If it's still Unconscious after 1 minute, it wakes up automatically.</p>\n<p><strong>Critical Failure</strong> The creature falls Unconscious. If it's still Unconscious after 1 hour, it wakes up automatically.</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The creatures fall Unconscious for 1 round on a failure or 1 minute on a critical failure. They fall Prone and release what they're holding, and they can't attempt Perception checks to wake up. When the duration ends, the creature is sleeping normally instead of automatically waking up.</p>"
+                    "description": "<p>Każde stworzenie na obszarze zaklęcia ogarnia senność i może ono zasnąć. Stworzenie, które wskutek tego zaklęcia zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}, nie zyskuje stanu @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} ani nie wypuszcza tego, co trzyma. Udany test Percepcji nadal może je obudzić, co ogranicza przydatność zaklęcia w walce.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje karę statusową –1 do testów Percepcji na 1 rundę.</p>\n<p><strong>Porażka</strong> Stworzenie zyskuje stan Nieprzytomny. Jeśli po 1 minucie nadal ma ten stan, automatycznie się budzi.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie zyskuje stan Nieprzytomny. Jeśli po 1 godzinie nadal ma ten stan, automatycznie się budzi.</p>\n<hr />\n<p><strong>Wzmocnienie (4. ranga)</strong> Przy porażce stworzenia zyskują stan Nieprzytomny na 1 rundę, a przy krytycznej porażce na 1 minutę. Zyskują też stan Przewrócony, wypuszczają to, co trzymają, i nie mogą wykonywać testów Percepcji w celu przebudzenia się. Po upływie tego czasu śpią dalej zwykłym snem, zamiast automatycznie się obudzić.</p>"
                 },
                 "Speak with Plants (Constant)": {
                     "name": "Rozmowa z Roślinami (Stałe)",
@@ -5270,7 +5270,7 @@
                 },
                 "Humanoid Form": {
                     "name": "Humanoidalna Postać",
-                    "description": "<p>You transform your appearance to that of a Small or Medium humanoid, such as a dwarf, elf, goblin, halfling, human, orc, or lizardfolk. You gain the humanoid trait in addition to your other traits while in this form, as well as any trait related to the creature's kind (such as goblin or human). If this transformation reduces your size, it reduces your reach accordingly (as the shrink spell). This transformation doesn't change your statistics in any way, and you don't gain any special abilities of the humanoid form you assume. You can still wear and use your gear, which changes size (if necessary) to match your new form. If items leave your person, they return to their usual size.</p>\n<p>Humanoid form grants you a +4 status bonus to Deception checks to pass as a generic member of the chosen ancestry, and you add your level even if you're untrained, but you can't make yourself look like a specific person. If you want to Impersonate an individual, you still need to create a disguise, though the GM won't factor in the difference in ancestry when determining the DC of your Deception check. You can Dismiss this spell.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You gain darkvision or low-light vision if the form you assume has that ability.</p>\n<p><strong>Heightened (5th)</strong> You can take on the appearance of a Large humanoid. If this increases your size, you gain the effects of the enlarge spell.</p>"
+                    "description": "<p>Przybierasz wygląd Małego lub Średniego humanoida, np. krasnoluda, elfa, goblina, niziołka, człowieka, orka lub jaszczuroludzia. W tej postaci zachowujesz swoje cechy i zyskujesz cechę „humanoid” oraz cechy związane z rodzajem stworzenia, np. „goblin” lub „człowiek”. Jeśli przemiana zmniejsza twój rozmiar, odpowiednio zmniejsza też zasięg wręcz (jak przy zaklęciu Pomniejszenie). Poza tym nie zmienia twoich statystyk ani nie daje ci żadnych specjalnych zdolności przyjętej postaci. Nadal możesz nosić ekwipunek i korzystać z niego. W razie potrzeby dostosowuje się on rozmiarem do twojej nowej postaci. Przedmioty, które przestajesz mieć przy sobie, odzyskują zwykły rozmiar.</p>\n<p>Humanoidalna Postać zapewnia premię statusową +4 do testów Oszustwa, gdy podajesz się za typowego przedstawiciela wybranego pochodzenia. Dodajesz swój poziom nawet bez Treningu. Zaklęcie nie pozwala przybrać wyglądu konkretnej osoby. Jeśli chcesz kogoś Naśladować, nadal musisz przygotować przebranie, ale MG pomija różnicę pochodzenia przy ustalaniu ST testu Oszustwa. Możesz Odwołać to zaklęcie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Zyskujesz widzenie w ciemności lub widzenie w słabym świetle, jeśli przyjęta postać ma tę zdolność.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Możesz przybrać wygląd Dużego humanoida. Jeśli zwiększa to twój rozmiar, zyskujesz efekty zaklęcia Powiększenie.</p>"
                 },
                 "Invisibility": {
                     "name": "Niewidzialność",
@@ -5361,13 +5361,13 @@
                     "name": "Tajemne Zaklęcia Przygotowane"
                 },
                 "Resilient Sphere": {
-                    "name": "Resilient Sphere",
-                    "description": "<p>You create an immobile sphere of force to either trap or protect the target, blocking anything that would pass through the sphere. The sphere has AC 5, Hardness 10, and 40 Hit Points. It's immune to critical hits and precision damage. Disintegrate destroys the sphere instantly. If the target is unwilling, the effects of the sphere depend on the target's Reflex save.</p>\n<hr /><p><strong>Critical Success</strong> The target disrupts the sphere's integrity, causing it to collapse entirely.</p>\n<p><strong>Success</strong> The sphere functions normally but has only 10 Hit Points instead of 40.</p>\n<p><strong>Failure</strong> The sphere has its normal effect.</p>",
+                    "name": "Odporna Sfera",
+                    "description": "<p>Tworzysz nieruchomą sferę mocy, by uwięzić lub ochronić cel. Nic nie może się przedostać przez sferę. Ma ona KP 5, Twardość 10 i 40 PW. Jest niewrażliwa na trafienia krytyczne i obrażenia precyzyjne. Dezintegracja natychmiast niszczy sferę. Jeśli cel nie wyraża zgody, działanie sfery zależy od wyniku jego rzutu obronnego na Refleks.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Cel narusza spójność sfery, przez co ta całkowicie się rozpada.</p>\n<p><strong>Sukces</strong> Sfera działa normalnie, ale ma tylko 10 PW zamiast 40.</p>\n<p><strong>Porażka</strong> Sfera działa normalnie.</p>",
                     "target": "1 Duże lub mniejsze stworzenie"
                 },
                 "Fireball": {
                     "name": "Kula Ognia",
-                    "description": "<p>A roaring blast of fire appears at a spot you designate, dealing 6d6 fire damage.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "description": "<p>We wskazanym przez ciebie miejscu z hukiem wybucha ogień, zadając 6k6 obrażeń od ognia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Glyph of Warding": {
                     "name": "Glif Ochronny",
@@ -6368,7 +6368,7 @@
                     "description": "<p><strong>Requirements</strong> Tok is adjacent to at least one enemy</p>\n<hr />\n<p><strong>Effect</strong> He Strides up to his speed plus 5 feet and gains a +2 circumstance bonus to AC against reactions triggered by this movement. He must end this movement in a space that's not adjacent to any enemy.</p>"
                 },
                 "Quick Bomber": {
-                    "name": "Szybki Bombowiec",
+                    "name": "Szybki Bombardier",
                     "description": "<p>Interact to draw and Strike to throw a bomb</p>"
                 },
                 "Quicktrap": {
@@ -6425,7 +6425,7 @@
                     "description": "<p><strong>Requirements</strong> Tok is adjacent to at least one enemy</p>\n<hr />\n<p><strong>Effect</strong> He Strides up to his speed plus 5 feet and gains a +2 circumstance bonus to AC against reactions triggered by this movement. He must end this movement in a space that's not adjacent to any enemy.</p>"
                 },
                 "Quick Bomber": {
-                    "name": "Szybki Bombowiec",
+                    "name": "Szybki Bombardier",
                     "description": "<p>Interact to draw and Strike to throw a bomb</p>"
                 },
                 "Quicktrap": {
@@ -6720,7 +6720,7 @@
                     "description": "<p>Wanikkawi becomes @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} if he has the @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony} condition.</p>"
                 },
                 "Attack of Opportunity (Special)": {
-                    "name": "Atak Okazyjny (Specjalne)",
+                    "name": "Atak Okazyjny (Specjalny)",
                     "description": "<p>jaws only.</p>\n<p>On a critical success, Wanikkawi can immediately attempt to @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr]{Grab} as a free action.</p>\n<p>@Localize[PF2E.NPC.Abilities.Glossary.AttackOfOpportunity]</p>"
                 },
                 "Demand Pact": {
@@ -6753,7 +6753,7 @@
                     "description": "<p>Wanikkawi becomes @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} if he has the @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony} condition.</p>"
                 },
                 "Attack of Opportunity (Special)": {
-                    "name": "Atak Okazyjny (Specjalne)",
+                    "name": "Atak Okazyjny (Specjalny)",
                     "description": "<p>jaws only.</p>\n<p>On a critical success, Wanikkawi can immediately attempt to @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr]{Grab} as a free action.</p>\n<p>@Localize[PF2E.NPC.Abilities.Glossary.AttackOfOpportunity]</p>"
                 },
                 "Demand Pact": {
@@ -6819,12 +6819,12 @@
                     "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Discern Location": {
-                    "name": "Discern Location",
-                    "description": "<p>You learn the name of the target's exact location (including the building, community, and country) and plane of existence. You can target a creature only if you've seen it in person, have one of its significant belongings, or have a piece of its body. To target an object, you must have touched it or have a fragment of it. Discern location automatically overcomes protections against detection and divination of lower level than this spell, even if they would normally have a chance to block it.</p>"
+                    "name": "Ustalenie Położenia",
+                    "description": "<p>Dowiadujesz się, jak nazywa się miejsce, w którym dokładnie znajduje się cel. Poznajesz nazwy budynku, miejscowości i kraju, a także nazwę planu egzystencji. Możesz obrać za cel stworzenie tylko wtedy, gdy zdarzyło ci się widzieć je osobiście, masz należący do niego ważny przedmiot lub część jego ciała. Aby obrać za cel przedmiot, musisz mieć jego fragment lub wcześniej go dotknąć. Ustalenie Położenia automatycznie pokonuje zabezpieczenia przed wykrywaniem i magią wróżbiarską, jeśli ich poziom jest niższy niż ranga zaklęcia. Dzieje się tak nawet wtedy, gdy normalnie mogłyby je powstrzymać.</p>"
                 },
                 "Dimensional Anchor": {
-                    "name": "Dimensional Anchor",
-                    "description": "<p>You interfere with the target's ability to teleport and travel between dimensions. Dimensional anchor attempts to counteract any teleportation effect, or any effect that would move the target to a different plane. The duration is determined by the target's Will save.</p>\n<hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The effect's duration is 1 minute.</p>\n<p><strong>Failure</strong> The effect's duration is 10 minutes.</p>\n<p><strong>Critical Failure</strong> The effect's duration is 1 hour.</p>"
+                    "name": "Kotwica Wymiarów",
+                    "description": "<p>Utrudniasz celowi teleportację i podróże między wymiarami. Kotwica Wymiarów próbuje przeciwdziałać każdemu efektowi teleportacji oraz każdemu efektowi, który przeniósłby cel na inny plan. Czas trwania zaklęcia zależy od wyniku rzutu obronnego celu na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Efekt trwa 1 minutę.</p>\n<p><strong>Porażka</strong> Efekt trwa 10 minut.</p>\n<p><strong>Krytyczna Porażka</strong> Efekt trwa 1 godzinę.</p>"
                 },
                 "Haste": {
                     "name": "Przyspieszenie",
@@ -6958,12 +6958,12 @@
                     "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Discern Location": {
-                    "name": "Discern Location",
-                    "description": "<p>You learn the name of the target's exact location (including the building, community, and country) and plane of existence. You can target a creature only if you've seen it in person, have one of its significant belongings, or have a piece of its body. To target an object, you must have touched it or have a fragment of it. Discern location automatically overcomes protections against detection and divination of lower level than this spell, even if they would normally have a chance to block it.</p>"
+                    "name": "Ustalenie Położenia",
+                    "description": "<p>Dowiadujesz się, jak nazywa się miejsce, w którym dokładnie znajduje się cel. Poznajesz nazwy budynku, miejscowości i kraju, a także nazwę planu egzystencji. Możesz obrać za cel stworzenie tylko wtedy, gdy zdarzyło ci się widzieć je osobiście, masz należący do niego ważny przedmiot lub część jego ciała. Aby obrać za cel przedmiot, musisz mieć jego fragment lub wcześniej go dotknąć. Ustalenie Położenia automatycznie pokonuje zabezpieczenia przed wykrywaniem i magią wróżbiarską, jeśli ich poziom jest niższy niż ranga zaklęcia. Dzieje się tak nawet wtedy, gdy normalnie mogłyby je powstrzymać.</p>"
                 },
                 "Dimensional Anchor": {
-                    "name": "Dimensional Anchor",
-                    "description": "<p>You interfere with the target's ability to teleport and travel between dimensions. Dimensional anchor attempts to counteract any teleportation effect, or any effect that would move the target to a different plane. The duration is determined by the target's Will save.</p>\n<hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The effect's duration is 1 minute.</p>\n<p><strong>Failure</strong> The effect's duration is 10 minutes.</p>\n<p><strong>Critical Failure</strong> The effect's duration is 1 hour.</p>"
+                    "name": "Kotwica Wymiarów",
+                    "description": "<p>Utrudniasz celowi teleportację i podróże między wymiarami. Kotwica Wymiarów próbuje przeciwdziałać każdemu efektowi teleportacji oraz każdemu efektowi, który przeniósłby cel na inny plan. Czas trwania zaklęcia zależy od wyniku rzutu obronnego celu na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Efekt trwa 1 minutę.</p>\n<p><strong>Porażka</strong> Efekt trwa 10 minut.</p>\n<p><strong>Krytyczna Porażka</strong> Efekt trwa 1 godzinę.</p>"
                 },
                 "Haste": {
                     "name": "Przyspieszenie",
@@ -7095,7 +7095,7 @@
             "name": "Weary Raja Rakshasa",
             "publicNotes": "<p>When not disguised as a humanoid, the raja rakshasa has the head of an animal. The hands of a raja rakshasa are more subtly unsettling, for the fingers of these fiends bend outward, away from the palms.</p>\n<p>More than any other types of rakshasa, rajas scoff at religion. They understand the power of the divine, yet they view themselves as the only things worthy of worship from mortal creatures; not even their own immortals are deemed deserving of such glorification. Raja rakshasas often form close-knit families that work together to bring down mortal cities or to rule them from the shadows within. Such families of rakshasas often incorporate other breeds of the fiend, often using dandasukas as favored servants or stealthy spies. Even though a raja family works together to achieve a shared goal, infighting and treachery among their own is a constant threat.</p>\n<hr />\n<p>Rakshasas are evil spirits that cloak themselves in the guises of humanoid creatures, that they might walk unseen among their prey. They embody what is taboo among most societies, and in the shape of those they seek to defile, rakshasas gorge themselves on these hideous acts. A wide range of rakshasas exist; presented below are the diminutive, sinister dandasuka rakshasa and the infamous raja rakshasa, who are the most widespread and commonly encountered of these fiends.</p>",
             "blurb": "Variant raja rakshasa",
-            "allSavesBonus": "+2 statusu do wszystkich rzutów obronnych przeciwko magii, +3 statusu do wszystkich rzutów obronnych przeciwko magii boskiej",
+            "allSavesBonus": "premia statusowa +2 do wszystkich rzutów obronnych przeciwko magii, premia statusowa +3 do wszystkich rzutów obronnych przeciwko magii boskiej",
             "items": {
                 "Occult Spontaneous Spells": {
                     "name": "Okultystyczne Zaklęcia Spontaniczne"
@@ -7159,10 +7159,10 @@
                     "name": "Premia statusowa +2 do wszystkich rzutów obronnych przeciwko magii"
                 },
                 "+3 Status to All Saves vs. Divine Magic": {
-                    "name": "+3 Statusu do wszystkich Rzutów Obronnych przeciwko Magii Boskiej"
+                    "name": "Premia statusowa +3 do wszystkich rzutów obronnych przeciwko magii boskiej"
                 },
                 "Scoff at the Divine": {
-                    "name": "Scoff at the Divine",
+                    "name": "Drwina z Boskości",
                     "description": "<p><strong>Trigger</strong> A creature within 30 feet casts a divine spell or uses a divine ability</p>\n<p><strong>Requirements</strong> The raja rakshasa has an unexpended spell slot that can be used to cast @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii}</p><hr /><p><strong>Effect</strong> The raja rakshasa expends a spell slot that could be used to cast dispel magic and attempts to counteract the triggering spell or ability. The raja rakshasa can't Scoff at the Divine for [[/gmr 1d4 #rounds]]{1d4 rounds}.</p>"
                 },
                 "Change Shape": {
@@ -7175,7 +7175,7 @@
             "name": "Well-Fed Dandasuka",
             "publicNotes": "<p>Known as \"biters\" among the more powerful rakshasa castes, dandasukas serve as spies and assassins for rakshasa clans or powerful spellcasters who have found methods to bind one of these fiends to their will. Born to manipulate and murder, these half-sized terrors revel in their work and delight in the sight of blood. They often dress in extravagant clothes dyed with ostentatious colors and wear numerous elaborate accessories, whether in their true form or in disguise as human children, halfling merchants, or anything else that helps them blend into their targeted society.</p>\n<p>A dandasuka rakshasa is constantly haunted by a monstrous hunger that gnaws at its hyperactive body, forcing it to feed often. In combat, a dandasuka might pause to lick a bloody blade or lap at a pool of spilled blood on the floor. These creatures settle for other meat when they must, but much prefer the taste of mortal humanoid flesh. Regular offers of such victuals can keep a dandasuka loyal to anyone willing to provide frequent meals, but care must be taken in keeping a dandasuka, for many stories tell of them being overly eager to serve an adored benefactor, taking off-hand remarks too literally, and performing services of violence that were never intended.</p>\n<hr />\n<p>Rakshasas are evil spirits that cloak themselves in the guises of humanoid creatures, that they might walk unseen among their prey. They embody what is taboo among most societies, and in the shape of those they seek to defile, rakshasas gorge themselves on these hideous acts. A wide range of rakshasas exist; presented below are the diminutive, sinister dandasuka rakshasa and the infamous raja rakshasa, who are the most widespread and commonly encountered of these fiends.</p>",
             "blurb": "Variant dandasuka",
-            "allSavesBonus": "+2 statusu do wszystkich rzutów obronnych przeciwko magii, +3 statusu do wszystkich rzutów obronnych przeciwko magii boskiej",
+            "allSavesBonus": "premia statusowa +2 do wszystkich rzutów obronnych przeciwko magii, premia statusowa +3 do wszystkich rzutów obronnych przeciwko magii boskiej",
             "items": {
                 "Occult Spontaneous Spells": {
                     "name": "Okultystyczne Zaklęcia Spontaniczne"
@@ -7214,7 +7214,7 @@
                     "name": "Premia statusowa +2 do wszystkich rzutów obronnych przeciwko magii"
                 },
                 "+3 Status to All Saves vs. Divine Magic": {
-                    "name": "+3 Statusu do wszystkich Rzutów Obronnych przeciwko Magii Boskiej"
+                    "name": "Premia statusowa +3 do wszystkich rzutów obronnych przeciwko magii boskiej"
                 },
                 "Bloody Mist": {
                     "name": "Bloody Mist",

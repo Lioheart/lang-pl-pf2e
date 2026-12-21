@@ -100,9 +100,9 @@
                     "name": "Boskie Zaklęcia Wrodzone"
                 },
                 "Flesh to Stone": {
-                    "name": "Flesh to Stone",
-                    "description": "<p>You try to turn the target's flesh into stone. The target must attempt a Fortitude save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 round.</p>\n<p><strong>Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} and must attempt a Fortitude save at the end of each of its turns; this ongoing save has the incapacitation trait. On a failed save, the Slowed condition increases by 1 (or 2 on a critical failure). A successful save reduces the Slowed condition by 1. When a creature is unable to act due to the Slowed condition from flesh to stone, the creature is permanently non-magically @UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{Spetryfikowany}. The spell ends if the creature is Petrified or the Slowed condition is removed.</p>\n<p><strong>Critical Failure</strong> As failure, but the target is initially @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 2}.</p>",
-                    "target": "1 istota stworzona z ciała"
+                    "name": "Ciało w Kamień",
+                    "description": "<p>Próbujesz przemienić ciało celu w kamień. Cel musi wykonać rzut obronny na Wytrwałość.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} na 1 rundę.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} i na końcu każdej swojej tury musi wykonać rzut obronny na Wytrwałość. Te kolejne rzuty mają cechę „obezwładnienie”. Porażka zwiększa wartość stanu Spowolniony o 1, a krytyczna porażka o 2. Sukces zmniejsza wartość stanu Spowolniony o 1. Gdy stan Spowolniony wywołany zaklęciem Ciało w Kamień całkowicie uniemożliwi stworzeniu działanie, stworzenie na stałe zyskuje niemagiczny stan @UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{Spetryfikowany}. Zaklęcie kończy się, gdy stworzenie ulegnie petryfikacji lub gdy stan Spowolniony zostanie usunięty.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale początkowo cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 2}.</p>",
+                    "target": "1 stworzenie z ciała i krwi"
                 },
                 "Stone Tell": {
                     "name": "Stone Tell",
@@ -122,7 +122,7 @@
                 },
                 "Earthbind (At Will)": {
                     "name": "Wiązanie Ziemią (Do woli)",
-                    "description": "<p>Using the weight of earth, you hamper a target's flight, with effects based on its Fortitude save. If the creature reaches the ground safely, it doesn't take falling damage.</p>\n<hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target falls safely up to 120 feet.</p>\n<p><strong>Failure</strong> The target falls safely up to 120 feet. If it hits the ground, it can't Fly, levitate, or otherwise leave the ground for 1 round.</p>\n<p><strong>Critical Failure</strong> The target falls safely up to 120 feet. If it hits the ground, it can't Fly, levitate, or otherwise leave the ground for 1 minute.</p>"
+                    "description": "<p>Wykorzystujesz ciężar ziemi, by utrudnić celowi lot. Efekty zależą od wyniku jego rzutu obronnego na Wytrwałość. Jeśli stworzenie bezpiecznie dotrze do ziemi, nie otrzyma obrażeń od upadku.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Cel bezpiecznie opada o maksymalnie 120 stóp.</p>\n<p><strong>Porażka</strong> Cel bezpiecznie opada o maksymalnie 120 stóp. Jeśli uderzy w ziemię, przez 1 rundę nie może wykonywać akcji Latanie, lewitować ani w żaden inny sposób odrywać się od ziemi.</p>\n<p><strong>Krytyczna Porażka</strong> Cel bezpiecznie opada o maksymalnie 120 stóp. Jeśli uderzy w ziemię, przez 1 minutę nie może wykonywać akcji Latanie, lewitować ani w żaden inny sposób odrywać się od ziemi.</p>"
                 },
                 "Holy Warhammer": {
                     "name": "Święty Młot Bojowy"
@@ -393,7 +393,7 @@
             },
             "items": {
                 "Branch": {
-                    "name": "Gałąź"
+                    "name": "Konar"
                 },
                 "Root": {
                     "name": "Korzeń"
@@ -427,7 +427,7 @@
             },
             "items": {
                 "Branch": {
-                    "name": "Gałąź"
+                    "name": "Konar"
                 },
                 "Root": {
                     "name": "Korzeń"
@@ -587,7 +587,7 @@
                     "description": "<p>Skupiasz uwagę na wybranym przedmiocie i otwierasz umysł na magiczne aury. Gdy skończysz rzucać zaklęcie, wiesz, czy przedmiot jest magiczny. Jeśli tak, poznajesz również szkołę magii.</p>\n<p>Jeśli przedmiot jest iluzją, wykrywasz to tylko wtedy, gdy poziom efektu jest niższy od rangi twojego zaklęcia Wyczuwanie Aury.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Możesz obrać za cel do 10 przedmiotów.</p>\n<p><strong>Wzmocnienie (6. ranga)</strong> Możesz obrać za cel dowolną liczbę przedmiotów.</p>"
                 },
                 "Ventriloquism (At Will)": {
-                    "name": "Brzuchomówstwo (Do woli)"
+                    "name": "Brzuchomówstwo (do woli)"
                 },
                 "Third Eye": {
                     "name": "Trzecie Oko",
@@ -652,7 +652,7 @@
             "descriptionHazard": "<p>A spectral assailant drives a stake into a dying vampire's heart; the vampire collapses and releases a surge of void energy.</p>",
             "items": {
                 "Death Throes": {
-                    "name": "Konające Drgawki",
+                    "name": "Przedśmiertne Drgawki",
                     "description": "<p><strong>Trigger</strong> A creature touches the vampire's corpse</p>\n<hr />\n<p><strong>Effect</strong> A surge of void energy fills the room as the corpse lurches as though staked. The haunt deals @Damage[10d8[void]|options:area-damage] damage to creatures within @Template[emanation|distance:30]{30 feet} of the corpse; this damage heals undead creatures for the same amount. Living creatures must attempt a @Check[will|dc:30|options:area-effect,damaging-effect,inflicts:drained] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}. This drained condition is reduced by 1 after 10 minutes.</p>\n<p><strong>Failure</strong> The creature takes full damage and becomes drained 1.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 2}.</p>"
                 }
             }
@@ -673,7 +673,7 @@
                     "description": "<p>Dostrzegasz niewyraźny zarys przyszłości. Rzucając zaklęcie, zapytaj o skutki konkretnego sposobu działania. Zaklęcie pozwala przewidzieć, co wydarzy się w ciągu najbliższych 30 minut. MG wybiera spośród poniższych odpowiedzi tę, która jego zdaniem najlepiej opisuje przewidywany wynik.</p>\n<ul>\n<li><strong>Pomyślność</strong> Skutki będą dobre.</li>\n<li><strong>Nieszczęście</strong> Skutki będą złe.</li>\n<li><strong>Pomyślność</strong> i Nieszczęście – część skutków będzie dobra, a część zła.</li>\n<li><strong>Nic</strong> Nie należy się spodziewać szczególnie dobrych ani złych skutków.</li>\n</ul>\n<p>MG wykonuje w tajemnicy @Check[flat|dc:6|traits:secret]. Przy porażce odpowiedź zawsze brzmi „nic”, więc nie sposób stwierdzić, czy taka przepowiednia jest trafna. Jeśli przy kolejnym rzuceniu Wróżby ktokolwiek zapyta o to samo, MG korzysta z wyniku ukrytego testu z pierwszego rzucenia zaklęcia. Jeśli jednak zmienią się okoliczności, odpowiedź może być inna.</p>"
                 },
                 "Obscuring Mist": {
-                    "name": "Obscuring Mist",
+                    "name": "Spowijająca Mgła",
                     "description": "<p>Przywołujesz obłok mgły. Wszystkie stworzenia we mgle zyskują stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}. Dla nich z kolei wszystkie stworzenia poza mgłą są Przysłonięte. Możesz Odwołać obłok.</p>"
                 },
                 "zkvNDt3HOWSmCOid": {
@@ -720,8 +720,8 @@
                 },
                 "Disintegrate": {
                     "name": "Dezintegracja",
-                    "description": "<p>You fire a green ray at your target. Make a spell attack. On a hit, you deal 12d10 damage, and the target must attempt a basic Fortitude save. On a critical hit, treat the save result as one degree worse. A creature reduced to 0 HP is reduced to fine powder; its gear remains. An object you hit is destroyed (no save), regardless of Hardness, unless it's an artifact or similarly hard to destroy. A single casting can destroy no more than a 10-foot cube of matter. This automatically destroys any force construct, such as a wall of force.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d10.</p>",
-                    "target": "1 stworzenie lub przedmiot bez opieki"
+                    "description": "<p>Wystrzeliwujesz w stronę celu zielony promień. Wykonaj atak zaklęciem. Przy trafieniu zadajesz 12k10 obrażeń, a cel musi wykonać podstawowy rzut obronny na Wytrwałość. Przy trafieniu krytycznym pogorsz wynik rzutu obronnego o jeden stopień. Stworzenie, którego PW spadną do 0, rozsypuje się w drobny pył. Jego ekwipunek pozostaje nienaruszony. Trafiony przedmiot ulega zniszczeniu bez rzutu obronnego, niezależnie od Twardości, chyba że jest artefaktem lub równie trudno go zniszczyć. Jednym rzuceniem zaklęcia możesz zniszczyć najwyżej sześcian materii o boku 10 stóp. Zaklęcie automatycznie niszczy każdą konstrukcję z mocy, taką jak Ściana Mocy.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia zwiększają się o 2k10.</p>",
+                    "target": "1 stworzenie lub przedmiot bez nadzoru"
                 },
                 "Scorching Ray": {
                     "name": "Scorching Ray",
@@ -906,7 +906,7 @@
             "name": "Choking Tethers",
             "disable": "<p>@Check[thievery|dc:48] (legendary) to disable each tether or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (10th rank, counteract DC 48) to counteract each tether</p>",
             "routine": "<p>(six actions) This trap loses 2 actions each turn for each disabled shadow tether. Each shadow tether has 2 actions it can use to either Strike a creature or Constrict a @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} creature, in any combination.</p>",
-            "stealth": "<p>(legendarny)</p>",
+            "stealth": "<p>(legenda)</p>",
             "descriptionHazard": "<p>Three shadow tethers form when a creature reaches the hall's midpoint; each lashes, grabs, and crushes creatures in the hall.</p>",
             "items": {
                 "Constrict": {
@@ -1026,7 +1026,7 @@
             "name": "Compression Tunnel",
             "disable": "<p>@Check[athletics|dc:46] (legendary) twice to push back the shadows or @Check[thievery|dc:48] (legendary) three times to pierce through the shadows</p>",
             "routine": "<p>(1 action) The tunnel compresses, crushing all creatures in it and dealing @Damage[(4d10+22)[bludgeoning]] damage (@Check[fortitude|dc:42|basic]). On a failed save, a creature additionally becomes @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} ([[/act escape dc=42]]).</p>",
-            "stealth": "<p>(legendarny)</p>",
+            "stealth": "<p>(legenda)</p>",
             "descriptionHazard": "<p>This shadow tunnel compresses when creatures pass through.</p>",
             "items": {
                 "Shudder": {
@@ -1086,7 +1086,7 @@
                 },
                 "Detect Alignment": {
                     "name": "Detect Alignment",
-                    "description": "<p>Your eyes glow as you sense aligned auras. Choose chaotic, evil, good, or lawful. You detect auras of that alignment. You receive no information beyond presence or absence. You can choose not to detect creatures or effects you're aware have that alignment.</p>\n<p>Only creatures of 6th level or higher-unless divine spellcasters, undead, or beings from the Outer Sphere-have alignment auras.</p>\n<hr />\n<p><strong>Heightened (2nd)</strong> You learn each aura's location and strength.</p>"
+                    "description": "<p>Twoje oczy rozbłyskują, gdy wyczuwasz aury charakteru. Wybierz chaos, zło, dobro lub praworządność. Wykrywasz aury odpowiadające wybranemu aspektowi charakteru. Dowiadujesz się jedynie, czy są obecne. Możesz pominąć stworzenia i efekty, o których wiesz, że mają taki charakter.</p>\n<p>Aurę charakteru mają tylko stworzenia na poziomie 6. lub wyższym. To ograniczenie nie dotyczy postaci rzucających zaklęcia boskie, nieumarłych ani istot ze Sfery Zewnętrznej.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Poznajesz położenie i siłę każdej aury.</p>"
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
@@ -1101,8 +1101,8 @@
                     "description": "<p>Poruszasz ustami, niemal bezgłośnie wypowiadając słowa. Zamiast wydobywać się z twoich ust, słowa trafiają prosto do uszu celu. Inni słyszą je równie słabo jak przy zwykłym poruszaniu ustami, lecz do celu docierają tak wyraźnie, jakby stał tuż obok ciebie.</p>\n<p>Cel może krótko odpowiedzieć w ramach reakcji lub, jeśli woli, w ramach darmowej akcji w swojej następnej turze. Musi cię przy tym widzieć i znajdować się w zasięgu zaklęcia. Odpowiedź trafia prosto do twoich uszu, tak samo jak pierwotna wiadomość do uszu celu.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Zasięg zaklęcia wzrasta do 500 stóp.</p>"
                 },
                 "Pass Without Trace": {
-                    "name": "Pass Without Trace",
-                    "description": "<p>You obscure the tracks you leave behind and make it harder for others to find you. The DC of checks to Track you gains a +4 status bonus or is equal to your spell DC, whichever results in a higher DC. You can benefit from only one pass without trace spell at a time.</p>\n<hr />\n<p><strong>Heightened (2nd)</strong> The duration increases to 8 hours.</p>\n<p><strong>Heightened (4th)</strong> The duration increases to 8 hours. The spell has a range of 20 feet and an area of a 20-foot-emanation, affecting up to 10 creatures of your choice within that area.</p>"
+                    "name": "Przejście bez Śladu",
+                    "description": "<p>Zacierasz za sobą ślady, przez co trudniej cię odnaleźć. Gdy ktoś próbuje cię Tropić, dodaj do ST jego testu premię statusową +4 lub zastosuj swój ST zaklęć, zależnie od tego, która wartość jest wyższa. Możesz korzystać z efektów tylko jednego zaklęcia Przejście bez Śladu naraz.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Czas trwania wydłuża się do 8 godzin.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Czas trwania wydłuża się do 8 godzin. Zasięg zaklęcia wynosi 20 stóp, a jego obszar to emanacja o promieniu 20 stóp. Zaklęcie obejmuje do 10 wybranych przez ciebie stworzeń na tym obszarze.</p>"
                 },
                 "Ray of Enfeeblement": {
                     "name": "Promień Osłabienia",
@@ -1115,7 +1115,7 @@
                 },
                 "pxjai5bMTbvqW3Qn": {
                     "name": "Walking Stick",
-                    "description": "<p>This twisted and grim-looking staff is adorned with hideous skull and bone motifs. While wielding the staff, you gain a +2 circumstance bonus to checks to identify necromancy magic.</p>\n<p><strong>Activate</strong> Cast a Spell</p>\n<hr />\n<p><strong>Effect</strong> You expend a number of charges from the staff to cast a spell from its list.</p>\n<ul>\n<li><strong>Cantrip</strong> @UUID[Compendium.pf2e.spells-srd.Item.mAMEt4FFbdqoRnkN]{Wypaczenie Pustki}</li>\n<li><strong>1st</strong> @UUID[Compendium.pf2e.spells-srd.Item.k34hDOfIIMAxNL4a]{Ponure Macki}, @UUID[Compendium.pf2e.spells-srd.Item.J7Y7tl0bbdz7TcCc]{Osłabienie}</li>\n<li><strong>2nd</strong> @UUID[Compendium.pf2e.spells-srd.Item.fZPCv2VHuM2yPbC8]{Głuchota}, @UUID[Compendium.pf2e.spells-srd.Item.xRgU9rrhmGAgG4Rc]{Spokojny Odpoczynek}</li>\n<li><strong>3rd</strong> @UUID[Compendium.pf2e.spells-srd.Item.VosLNn2M8S7JH67D]{Ślepota}, @UUID[Compendium.pf2e.spells-srd.Item.N1Z1oLPdBxaSgrEE]{Wampiryczna Uczta}</li>\n<li><strong>4th</strong> @UUID[Compendium.pf2e.spells-srd.Item.k34hDOfIIMAxNL4a]{Ponure Macki}, @UUID[Compendium.pf2e.spells-srd.Item.N1Z1oLPdBxaSgrEE]{Wampiryczna Uczta}</li>\n</ul>\n<p><strong>Craft Requirements</strong> Supply one casting of all listed levels of all listed spells.</p>",
+                    "description": "<p>Ten powykręcany kostur ma ponury wygląd. Zdobią go przerażające motywy czaszek i kości. Gdy nim władasz, zyskujesz premię okolicznościową +2 do testów rozpoznawania magii nekromantycznej.</p>\n<p><strong>Aktywacja</strong> Rzuć Zaklęcie</p>\n<hr />\n<p><strong>Efekt</strong> Zużywasz odpowiednią liczbę ładunków kostura, by rzucić zaklęcie z jego listy.</p>\n<ul>\n<li><strong>Sztuczka</strong> @UUID[Compendium.pf2e.spells-srd.Item.mAMEt4FFbdqoRnkN]{Wypaczenie Pustki}</li>\n<li><strong>1. ranga</strong> @UUID[Compendium.pf2e.spells-srd.Item.k34hDOfIIMAxNL4a]{Ponure Macki}, @UUID[Compendium.pf2e.spells-srd.Item.J7Y7tl0bbdz7TcCc]{Osłabienie}</li>\n<li><strong>2. ranga</strong> @UUID[Compendium.pf2e.spells-srd.Item.fZPCv2VHuM2yPbC8]{Głuchota}, @UUID[Compendium.pf2e.spells-srd.Item.xRgU9rrhmGAgG4Rc]{Spokojny Odpoczynek}</li>\n<li><strong>3. ranga</strong> @UUID[Compendium.pf2e.spells-srd.Item.VosLNn2M8S7JH67D]{Ślepota}, @UUID[Compendium.pf2e.spells-srd.Item.N1Z1oLPdBxaSgrEE]{Wampiryczna Uczta}</li>\n<li><strong>4. ranga</strong> @UUID[Compendium.pf2e.spells-srd.Item.k34hDOfIIMAxNL4a]{Ponure Macki}, @UUID[Compendium.pf2e.spells-srd.Item.N1Z1oLPdBxaSgrEE]{Wampiryczna Uczta}</li>\n</ul>\n<p><strong>Wymagania przy wytwarzaniu</strong> Zapewnij po jednym rzuceniu każdego z wymienionych zaklęć na każdej podanej randze.</p>",
                     "rules": {
                         "0": {
                             "label": "Kostur Nekromancji (identyfikacja magii nekromancji)"
@@ -1398,8 +1398,8 @@
                     "name": "Pierwotne Zaklęcia Wrodzone"
                 },
                 "Searing Light": {
-                    "name": "Searing Light",
-                    "description": "<p>You shoot a blazing ray of light tinged with holy energy. Make a ranged spell attack. The ray deals 5d6 fire damage. If the target is a fiend or undead, you deal an extra 5d6 spirit damage.</p>\n<p>If the light passes through an area of magical darkness or targets a creature affected by magical darkness, <em>searing light</em> attempts to counteract the darkness. If you need to determine whether the light passes through an area of darkness, draw a line between yourself and the spell's target</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes double fire damage, as well as double spirit damage if a fiend or undead.</p>\n<p><strong>Success</strong> The target takes full damage</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The fire damage increases by 2d6, and the spirit damage against fiends and undead increases by 2d6.</p>\n<p>@Damage[((@item.level*2)-1)d6[spirit]]{Scaling Spirit Damage}</p>"
+                    "name": "Palące Światło",
+                    "description": "<p>Wystrzeliwujesz płomienny promień światła nasycony świętą energią. Wykonaj atak dystansowy zaklęciem. Promień zadaje 5k6 obrażeń od ognia. Jeśli celem jest czart lub nieumarły, zadajesz dodatkowo 5k6 obrażeń duchowych.</p>\n<p>Jeśli promień przechodzi przez obszar magicznej ciemności lub jego celem jest stworzenie objęte jej działaniem, <em>Palące Światło</em> próbuje przeciwdziałać ciemności. Aby ustalić, czy promień przechodzi przez obszar ciemności, poprowadź linię od siebie do celu zaklęcia.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje podwójne obrażenia od ognia, a jeśli jest czartem lub nieumarłym, również podwójne obrażenia duchowe.</p>\n<p><strong>Sukces</strong> Cel otrzymuje pełne obrażenia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia od ognia wzrastają o 2k6, a obrażenia duchowe zadawane czartom i nieumarłym wzrastają o 2k6.</p>\n<p>@Damage[((@item.level*2)-1)d6[spirit]]{Obrażenia duchowe zależne od rangi zaklęcia}</p>"
                 },
                 "Speak with Animals (At Will)": {
                     "name": "Rozmowa ze Zwierzętami (Do woli)",
@@ -1407,7 +1407,7 @@
                 },
                 "Electric Arc": {
                     "name": "Łuk Elektryczny",
-                    "description": "<p>An arc of lightning leaps from one target to another. You deal electricity damage equal to 1d4 plus your spellcasting ability modifier.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d4.</p>"
+                    "description": "<p>Łuk błyskawicy przeskakuje z jednego celu na drugi. Zadajesz obrażenia od elektryczności równe 1k4 plus modyfikator twojego atrybutu rzucania zaklęć.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k4.</p>"
                 },
                 "Read Aura": {
                     "name": "Wyczuwanie Aury",
@@ -1492,21 +1492,21 @@
                     "name": "Tajemne Zaklęcia Spontaniczne"
                 },
                 "Horrid Wilting": {
-                    "name": "Horrid Wilting",
-                    "description": "<p>You pull the moisture from the targets' bodies, dealing 10d10 void damage. Creatures made of water (such as water elementals) and plant creatures use the outcome for one degree of success worse than the result of their saving throw. Creatures whose bodies contain no significant moisture (such as earth elementals) are immune to horrid wilting.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d10.</p>"
+                    "name": "Potworne Wysuszenie",
+                    "description": "<p>Wysysasz wilgoć z ciał celów, zadając 10k10 obrażeń od pustki. W przypadku stworzeń zbudowanych z wody (takich jak żywiołaki wody) i stworzeń roślinnych pogorsz wynik rzutu obronnego o jeden stopień. Stworzenia, których ciała nie zawierają znacznej ilości wilgoci (takie jak żywiołaki ziemi), są niewrażliwe na Potworne Wysuszenie.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k10.</p>"
                 },
                 "Prismatic Spray": {
                     "name": "Pryzmatyczny Deszcz",
-                    "description": "<p>A spray of rainbow light beams cascades from your open hand. Each creature in the area must roll 1d8 on the table below to see which beam affects it, then attempt a saving throw of the indicated type. The table notes any additional traits that apply to each type of ray. If a creature is struck by multiple beams, it uses the same d20 result for all its saving throws. For all rays, a successful saving throw negates the effect for that creature.</p>\n<h3><strong>Prismatic Spray</strong></h3>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>1d8</th>\n<th>Color</th>\n<th>Save</th>\n<th>Effects (Traits)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Red</td>\n<td>Reflex</td>\n<td>50 fire damage (fire)</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Orange</td>\n<td>Reflex</td>\n<td>60 acid damage (acid)</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Yellow</td>\n<td>Reflex</td>\n<td>70 electricity damage (electricity)</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Green</td>\n<td>Fortitude</td>\n<td>30 poison damage and @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} for 1 minute (poison)</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Blue</td>\n<td>Fortitude</td>\n<td>Affected as if by @UUID[Compendium.pf2e.spells-srd.Item.znv4ECL7ZtuiagtA]{Petryfikacja}</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Indigo</td>\n<td>Will</td>\n<td>Confused, as the @UUID[Compendium.pf2e.spells-srd.Item.8kJbiBEjMWG4VUjs]{Wypaczenie Umysłu} spell (mental)</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Violet</td>\n<td>Will</td>\n<td>Slowed for 1 minute; if a critical failure, sent to another plane, as @UUID[Compendium.pf2e.spells-srd.Item.5bTt2CvYHPvaR7QQ]{Planarna Teleportacja} (teleportation)</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Potent beam</td>\n<td>-</td>\n<td>Affected by two beams - roll twice, rerolling any duplicates or results of 8</td>\n</tr>\n</tbody>\n</table>"
+                    "description": "<p>Z twojej otwartej dłoni tryska kaskada tęczowych promieni. Każde stworzenie na obszarze zaklęcia musi rzucić 1k8, by ustalić według poniższej tabeli, który promień na nie działa, a następnie wykonać rzut obronny wskazanego rodzaju. Tabela podaje też dodatkowe cechy poszczególnych promieni. Stworzenie trafione kilkoma promieniami stosuje ten sam wynik k20 do wszystkich rzutów obronnych. W przypadku każdego promienia udany rzut obronny chroni stworzenie przed jego efektem.</p>\n<h3><strong>Pryzmatyczny Deszcz</strong></h3>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>1k8</th>\n<th>Kolor</th>\n<th>Rzut obronny</th>\n<th>Efekty (cechy)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Czerwony</td>\n<td>Refleks</td>\n<td>50 obrażeń od ognia (ogień)</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Pomarańczowy</td>\n<td>Refleks</td>\n<td>60 obrażeń od kwasu (kwas)</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Żółty</td>\n<td>Refleks</td>\n<td>70 obrażeń od elektryczności (elektryczność)</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Zielony</td>\n<td>Wytrwałość</td>\n<td>30 obrażeń od trucizny i stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} na 1 minutę (trucizna)</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Niebieski</td>\n<td>Wytrwałość</td>\n<td>Efekt jak przy zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.znv4ECL7ZtuiagtA]{Petryfikacja}</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Indygo</td>\n<td>Wola</td>\n<td>Stan Zdezorientowany jak przy zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.8kJbiBEjMWG4VUjs]{Wypaczenie Umysłu} (mentalny)</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Fioletowy</td>\n<td>Wola</td>\n<td>Stan Spowolniony na 1 minutę. Przy krytycznej porażce przeniesienie na inny plan jak przy zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.5bTt2CvYHPvaR7QQ]{Planarna Teleportacja} (teleportacja)</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Potężny promień</td>\n<td>-</td>\n<td>Na stworzenie działają dwa promienie. Rzuć dwukrotnie, przerzucając powtórzenia i każdy wynik 8.</td>\n</tr>\n</tbody>\n</table>"
                 },
                 "Disintegrate": {
                     "name": "Dezintegracja",
-                    "description": "<p>You fire a green ray at your target. Make a spell attack. On a hit, you deal 12d10 damage, and the target must attempt a basic Fortitude save. On a critical hit, treat the save result as one degree worse. A creature reduced to 0 HP is reduced to fine powder; its gear remains. An object you hit is destroyed (no save), regardless of Hardness, unless it's an artifact or similarly hard to destroy. A single casting can destroy no more than a 10-foot cube of matter. This automatically destroys any force construct, such as a wall of force.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d10.</p>",
-                    "target": "1 stworzenie lub przedmiot bez opieki"
+                    "description": "<p>Wystrzeliwujesz w stronę celu zielony promień. Wykonaj atak zaklęciem. Przy trafieniu zadajesz 12k10 obrażeń, a cel musi wykonać podstawowy rzut obronny na Wytrwałość. Przy trafieniu krytycznym pogorsz wynik rzutu obronnego o jeden stopień. Stworzenie, którego PW spadną do 0, rozsypuje się w drobny pył. Jego ekwipunek pozostaje nienaruszony. Trafiony przedmiot ulega zniszczeniu bez rzutu obronnego, niezależnie od Twardości, chyba że jest artefaktem lub równie trudno go zniszczyć. Jednym rzuceniem zaklęcia możesz zniszczyć najwyżej sześcian materii o boku 10 stóp. Zaklęcie automatycznie niszczy każdą konstrukcję z mocy, taką jak Ściana Mocy.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia zwiększają się o 2k10.</p>",
+                    "target": "1 stworzenie lub przedmiot bez nadzoru"
                 },
                 "Spellwrack": {
                     "name": "Zniekształcenie Magii",
-                    "description": "<p>You cause any spells cast on the target to spill out their energy in harmful surges. The target must attempt a Will save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> Whenever the target becomes affected by a spell with a duration, the target takes @Damage[2d12[persistent,force]] damage. Each time it takes persistent force damage from spellwrack, it reduces the remaining duration of spells affecting it by 1 round. Only a successful Arcana check against your spell DC can help the target recover from the @UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{Trwałe Obrażenia}; the curse and the Persistent Damage end after 1 minute.</p>\n<p><strong>Failure</strong> As success, but the curse and Persistent Damage do not end on their own.</p>\n<p><strong>Critical Failure</strong> As failure, but the persistent force damage is @Damage[4d12[persistent,force]] damage.</p>"
+                    "description": "<p>Sprawiasz, że z każdego zaklęcia rzuconego na cel wyzwalają się niszczycielskie fale energii. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Za każdym razem, gdy cel zostaje objęty działaniem zaklęcia o określonym czasie trwania, otrzymuje @Damage[2d12[persistent,force]] obrażeń. Ilekroć otrzymuje trwałe obrażenia od mocy ze Zniekształcenia Magii, pozostały czas działania każdego zaklęcia, które na niego wpływa, skraca się o 1 rundę. Tylko udany test Arkanów przeciwko twojemu ST zaklęć pozwala celowi usunąć stan @UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{Trwałe Obrażenia}. Klątwa i Trwałe Obrażenia ustępują po 1 minucie.</p>\n<p><strong>Porażka</strong> Jak przy sukcesie, ale klątwa i Trwałe Obrażenia nie kończą się samoistnie.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale trwałe obrażenia od mocy wynoszą @Damage[4d12[persistent,force]].</p>"
                 },
                 "Cloudkill": {
                     "name": "Zabójcza Chmura"
@@ -1516,17 +1516,17 @@
                     "description": "<p>The target can soar through the air, gaining a fly Speed equal to its Speed or 20 feet, whichever is greater.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The duration increases to 1 hour.</p>"
                 },
                 "Resilient Sphere": {
-                    "name": "Resilient Sphere",
-                    "description": "<p>You create an immobile sphere of force to either trap or protect the target, blocking anything that would pass through the sphere. The sphere has AC 5, Hardness 10, and 40 Hit Points. It's immune to critical hits and precision damage. Disintegrate destroys the sphere instantly. If the target is unwilling, the effects of the sphere depend on the target's Reflex save.</p>\n<hr /><p><strong>Critical Success</strong> The target disrupts the sphere's integrity, causing it to collapse entirely.</p>\n<p><strong>Success</strong> The sphere functions normally but has only 10 Hit Points instead of 40.</p>\n<p><strong>Failure</strong> The sphere has its normal effect.</p>",
+                    "name": "Odporna Sfera",
+                    "description": "<p>Tworzysz nieruchomą sferę mocy, by uwięzić lub ochronić cel. Nic nie może się przedostać przez sferę. Ma ona KP 5, Twardość 10 i 40 PW. Jest niewrażliwa na trafienia krytyczne i obrażenia precyzyjne. Dezintegracja natychmiast niszczy sferę. Jeśli cel nie wyraża zgody, działanie sfery zależy od wyniku jego rzutu obronnego na Refleks.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Cel narusza spójność sfery, przez co ta całkowicie się rozpada.</p>\n<p><strong>Sukces</strong> Sfera działa normalnie, ale ma tylko 10 PW zamiast 40.</p>\n<p><strong>Porażka</strong> Sfera działa normalnie.</p>",
                     "target": "1 Duże lub mniejsze stworzenie"
                 },
                 "Earthbind": {
                     "name": "Wiązanie Ziemią",
-                    "description": "<p>Using the weight of earth, you hamper a target's flight, with effects based on its Fortitude save. If the creature reaches the ground safely, it doesn't take falling damage.</p>\n<hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target falls safely up to 120 feet.</p>\n<p><strong>Failure</strong> The target falls safely up to 120 feet. If it hits the ground, it can't Fly, levitate, or otherwise leave the ground for 1 round.</p>\n<p><strong>Critical Failure</strong> The target falls safely up to 120 feet. If it hits the ground, it can't Fly, levitate, or otherwise leave the ground for 1 minute.</p>"
+                    "description": "<p>Wykorzystujesz ciężar ziemi, by utrudnić celowi lot. Efekty zależą od wyniku jego rzutu obronnego na Wytrwałość. Jeśli stworzenie bezpiecznie dotrze do ziemi, nie otrzyma obrażeń od upadku.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Cel bezpiecznie opada o maksymalnie 120 stóp.</p>\n<p><strong>Porażka</strong> Cel bezpiecznie opada o maksymalnie 120 stóp. Jeśli uderzy w ziemię, przez 1 rundę nie może wykonywać akcji Latanie, lewitować ani w żaden inny sposób odrywać się od ziemi.</p>\n<p><strong>Krytyczna Porażka</strong> Cel bezpiecznie opada o maksymalnie 120 stóp. Jeśli uderzy w ziemię, przez 1 minutę nie może wykonywać akcji Latanie, lewitować ani w żaden inny sposób odrywać się od ziemi.</p>"
                 },
                 "Fireball": {
                     "name": "Kula Ognia",
-                    "description": "<p>A roaring blast of fire appears at a spot you designate, dealing 6d6 fire damage.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "description": "<p>We wskazanym przez ciebie miejscu z hukiem wybucha ogień, zadając 6k6 obrażeń od ognia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Wall of Wind": {
                     "name": "Ściana Wiatru",
@@ -1543,8 +1543,8 @@
                     "description": "<p>Widzisz stworzenia i przedmioty ze stanem @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}. Dostrzegasz ich półprzezroczyste zarysy, więc mają względem ciebie stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Czas trwania zaklęcia wynosi 8 godzin.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.T5bk6UH7yuYog1Fp]{Efekt Zaklęcia: Widzenie Niewidzialnego}</p>"
                 },
                 "Color Spray": {
-                    "name": "Color Spray",
-                    "description": "<p>Swirling colors affect viewers based on their Will saves.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} for 1 round.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}, @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} for 1 round, and Dazzled for 1 minute.</p>\n<p><strong>Critical Failure</strong> The creature is Stunned for 1 round and Blinded for 1 minute.</p>"
+                    "name": "Wachlarz Barw",
+                    "description": "<p>Wpływ wirujących barw na patrzące na nie stworzenia zależy od wyników ich rzutów obronnych na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} na 1 rundę.</p>\n<p><strong>Porażka</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 1}, a także stan @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} na 1 rundę i stan Zamroczony na 1 minutę.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie zyskuje stan Ogłuszony na 1 rundę oraz stan Oślepiony na 1 minutę.</p>"
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
@@ -1552,7 +1552,7 @@
                 },
                 "Electric Arc": {
                     "name": "Łuk Elektryczny",
-                    "description": "<p>An arc of lightning leaps from one target to another. You deal electricity damage equal to 1d4 plus your spellcasting ability modifier.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d4.</p>"
+                    "description": "<p>Łuk błyskawicy przeskakuje z jednego celu na drugi. Zadajesz obrażenia od elektryczności równe 1k4 plus modyfikator twojego atrybutu rzucania zaklęć.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k4.</p>"
                 },
                 "Gust of Wind": {
                     "name": "Podmuch Wiatru",
@@ -1710,8 +1710,8 @@
             "hpDetails": "leczenie pustką",
             "items": {
                 "Thieves' Tools (Infiltrator)": {
-                    "name": "Narzędzia Złodzieja (Infiltrator)",
-                    "description": "<p>Potrzebujesz narzędzi złodziejskich, aby @UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Otwierać Zamki} lub @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Dezaktywować Urządzenia} (niektórych rodzajów) przy użyciu umiejętności Złodziejstwa. Narzędzia złodziejskie infiltratora dodają premię +1 do testów na otwieranie zamków i wyłączanie urządzeń.</p>\n<p>Jeśli twój narzędzia złodziejskie są uszkodzone, możesz je naprawić, zastępując @UUID[Compendium.pf2e.equipment-srd.Item.BznmPaRjI4Orb0IH]{Zapasowymi Wytrychami} odpowiednimi do twoich narzędzi; nie wymaga to używania akcji Naprawa. Jeśli nosisz przy sobie narzędzia złodziejskie, możesz je wyjąć i schować jako część akcji, w której będą użyte.</p>"
+                    "name": "Zestaw Narzędzi Złodzieja (Infiltrator)",
+                    "description": "<p>Potrzebujesz zestawu narzędzi złodzieja, by za pomocą Złodziejstwa @UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Otwierać Zamki} lub @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Unieszkodliwiać Urządzenia} niektórych rodzajów. Zestaw infiltratora zapewnia premię z przedmiotu +1 do testów Otwierania Zamków i Unieszkodliwiania Urządzeń.</p>\n<p>Jeśli zestaw narzędzi złodzieja jest uszkodzony, możesz go naprawić, zastępując uszkodzone wytrychy @UUID[Compendium.pf2e.equipment-srd.Item.BznmPaRjI4Orb0IH]{Zapasowymi Wytrychami} pasującymi do zestawu. Nie wymaga to akcji Naprawa. Jeśli nosisz zestaw na sobie, możesz go wyjąć i schować w ramach akcji, w której go używasz.</p>"
                 },
                 "Striking Snare": {
                     "name": "Sidła Uderzeń",
@@ -1725,15 +1725,15 @@
                 },
                 "Stench": {
                     "name": "Smród",
-                    "description": "<p>10 stóp. Istota wchodząca w aurę lub rozpoczynająca swoją turę w aurze musi odnieść sukces w rzucie obronnym @Check[fortitude|dc:26|options:area-effect,inflicts:sickened,inflicts:slowed] lub będzie miała @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} (plus @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolnienie 1} tak długo, jak ma mdłości przy krytycznej porażce).</p>\n<p>Znajdując się w obrębie aury, istota otrzymuje karę okoliczności -2 do rzutów obronnych na chorobę i do pozbycia się mdłości. Istota, której uda się rzut obronny, staje się tymczasowo odporna przez 1 minutę.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wX9L6fbqVMLP05hn]{Efekt: Smród}</p>"
+                    "description": "<p>10 stóp. Stworzenie wchodzące w aurę lub rozpoczynające w niej turę musi wykonać rzut obronny @Check[fortitude|dc:26|options:area-effect,inflicts:sickened,inflicts:slowed]. W razie porażki zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} (przy krytycznej porażce także @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1}, dopóki ma stan Mdłości).</p>\n<p>W obrębie aury stworzenie otrzymuje karę okolicznościową –2 do rzutów obronnych przeciwko chorobom oraz rzutów obronnych pozwalających pozbyć się stanu Mdłości. Po udanym rzucie obronnym stworzenie zyskuje tymczasową niewrażliwość na 1 minutę.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wX9L6fbqVMLP05hn]{Efekt: Smród}</p>"
                 },
                 "Consume Flesh": {
                     "name": "Pożarcie Ciała",
                     "description": "<p><strong>Requirements</strong> The ghast is adjacent to the corpse of a creature that died within the last hour.</p>\n<hr />\n<p><strong>Effect</strong> The ghast devours a chunk of the corpse and regains @Damage[6d6[healing]] Hit Points</p>\n<p>It can regain Hit Points from any given corpse only once.</p>"
                 },
                 "Ghast Fever": {
-                    "name": "Gorączka Ghasta",
-                    "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:26]</p>\n<hr />\n<p><strong>Stage 1</strong> carrier with no ill effect (1 day)</p>\n<p><strong>Stage 2</strong> @Damage[3d8[void]] damage and regains half as many Hit Points from all healing (1 day)</p>\n<p><strong>Stage 3</strong> as stage 2 (1 day)</p>\n<p><strong>Stage 4</strong> @Damage[3d8[void]] damage and gains no benefit from healing (1 day)</p>\n<p><strong>Stage 5</strong> as stage 4 (1 day)</p>\n<p><strong>Stage 6</strong> dead, and rises as a @UUID[Compendium.pf2e.pathfinder-bestiary.Actor.VC7rtYR4hLxwg7WZ]{Ghast} the next midnight</p>"
+                    "name": "Gorączka Ghastów",
+                    "description": "<p><strong>Rzut obronny</strong> @Check[fortitude|dc:26]</p>\n<hr />\n<p><strong>Stadium 1</strong> bezobjawowe nosicielstwo (1 dzień)</p>\n<p><strong>Stadium 2</strong> @Damage[3d8[void]] obrażeń i odzyskiwanie o połowę mniej PW z każdego leczenia (1 dzień)</p>\n<p><strong>Stadium 3</strong> jak w stadium 2 (1 dzień)</p>\n<p><strong>Stadium 4</strong> @Damage[3d8[void]] obrażeń i brak korzyści z leczenia (1 dzień)</p>\n<p><strong>Stadium 5</strong> jak w stadium 4 (1 dzień)</p>\n<p><strong>Stadium 6</strong> śmierć i powstanie jako @UUID[Compendium.pf2e.pathfinder-bestiary.Actor.VC7rtYR4hLxwg7WZ]{Ghast} o najbliższej północy</p>"
                 },
                 "Paralysis": {
                     "name": "Paraliż",
@@ -1764,12 +1764,12 @@
                 },
                 "Uncontrollable Dance": {
                     "name": "Niekontrolowany Taniec",
-                    "description": "<p>The target is overcome with an all-consuming urge to dance. For the duration of the spell, the target is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} and can't use reactions. While affected, the creature can't use actions with the move trait except to dance, using the Stride action to move up to half its Speed.</p>\n<hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The spell's duration is 3 rounds, and the target must spend at least 1 action each turn dancing.</p>\n<p><strong>Failure</strong> The spell's duration is 1 minute, and the target must spend at least 2 actions each turn dancing.</p>\n<p><strong>Critical Failure</strong> The spell's duration is 1 minute, and the target must spend all its actions each turn dancing.</p>"
+                    "description": "<p>Cel ogarnia nieodparta potrzeba tańca. Na czas trwania zaklęcia zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} i nie może wykonywać reakcji. Akcje z cechą „ruch” może przeznaczać wyłącznie na taniec. W tym celu wykonuje Bieg na odległość do połowy swojej Szybkości.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Efekt nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Zaklęcie trwa 3 rundy. W każdej turze cel musi poświęcić na taniec co najmniej 1 akcję.</p>\n<p><strong>Porażka</strong> Zaklęcie trwa 1 minutę. W każdej turze cel musi poświęcić na taniec co najmniej 2 akcje.</p>\n<p><strong>Krytyczna Porażka</strong> Zaklęcie trwa 1 minutę. W każdej turze cel musi poświęcić na taniec wszystkie akcje.</p>"
                 },
                 "Plane Shift (Self Only; to Shadow Plane or Material Plane Only)": {
                     "name": "Plane Shift (Self Only; to Shadow Plane or Material Plane Only)",
-                    "description": "<p>You and your allies traverse the barriers between planes of existence. The targets move to another plane, such as the Plane of Fire, the Netherworld, or the Outer Rifts. You must have specific knowledge of the destination plane and use a magic tuning fork created from material from that plane as a focus for the spell. While the tuning forks for most prominent planes are uncommon, just like the spell plane shift, more obscure planes and demiplanes often have rare tuning forks. The spell is highly imprecise, and you appear 1d20x25 miles from the last place one of the targets (of your choice) was located the last time that target traveled to the plane. If it's the first time traveling to a particular plane for all targets, you appear at a random location on the plane. Plane shift doesn't provide a means of return travel, though casting plane shift again allows you to return to your previous plane unless there are extenuating circumstances.</p>",
-                    "target": "1 dobrowolna istota lub do 8 dobrowolnych istot trzymających się za ręce"
+                    "description": "<p>Ty i twoi sojusznicy przekraczacie bariery między planami egzystencji. Cele przenoszą się na inny plan, np. na Plan Ognia, do Podświata lub do Zewnętrznych Szczelin. Musisz mieć konkretne informacje o planie docelowym i użyć jako ogniska zaklęcia magicznego kamertonu wykonanego z materiału pochodzącego z tego planu. Kamertony do większości znanych planów są niepospolite, podobnie jak samo zaklęcie Przeniesienie Między Planami. Kamertony do mniej znanych planów i półplanów często są rzadkie. Zaklęcie jest bardzo nieprecyzyjne. Wybierz jeden z celów. Pojawiacie się w odległości 1k20 × 25 mil od miejsca, w którym ten cel zakończył swój ostatni pobyt na danym planie. Jeśli wszystkie cele podróżują tam po raz pierwszy, pojawiacie się w losowym miejscu na tym planie. Przeniesienie Między Planami nie zapewnia podróży powrotnej, choć ponowne rzucenie tego zaklęcia pozwala wrócić na poprzedni plan, o ile nie przeszkodzą wam wyjątkowe okoliczności.</p>",
+                    "target": "1 chętne stworzenie lub do 8 chętnych stworzeń trzymających się za ręce"
                 },
                 "Planar Binding": {
                     "name": "Wiązanie Planarne",
@@ -1924,8 +1924,8 @@
                 },
                 "Plane Shift (Self Only; to Shadow Plane or Material Plane Only)": {
                     "name": "Plane Shift (Self Only; to Shadow Plane or Material Plane Only)",
-                    "description": "<p>You and your allies traverse the barriers between planes of existence. The targets move to another plane, such as the Plane of Fire, the Netherworld, or the Outer Rifts. You must have specific knowledge of the destination plane and use a magic tuning fork created from material from that plane as a focus for the spell. While the tuning forks for most prominent planes are uncommon, just like the spell plane shift, more obscure planes and demiplanes often have rare tuning forks. The spell is highly imprecise, and you appear 1d20x25 miles from the last place one of the targets (of your choice) was located the last time that target traveled to the plane. If it's the first time traveling to a particular plane for all targets, you appear at a random location on the plane. Plane shift doesn't provide a means of return travel, though casting plane shift again allows you to return to your previous plane unless there are extenuating circumstances.</p>",
-                    "target": "1 dobrowolna istota lub do 8 dobrowolnych istot trzymających się za ręce"
+                    "description": "<p>Ty i twoi sojusznicy przekraczacie bariery między planami egzystencji. Cele przenoszą się na inny plan, np. na Plan Ognia, do Podświata lub do Zewnętrznych Szczelin. Musisz mieć konkretne informacje o planie docelowym i użyć jako ogniska zaklęcia magicznego kamertonu wykonanego z materiału pochodzącego z tego planu. Kamertony do większości znanych planów są niepospolite, podobnie jak samo zaklęcie Przeniesienie Między Planami. Kamertony do mniej znanych planów i półplanów często są rzadkie. Zaklęcie jest bardzo nieprecyzyjne. Wybierz jeden z celów. Pojawiacie się w odległości 1k20 × 25 mil od miejsca, w którym ten cel zakończył swój ostatni pobyt na danym planie. Jeśli wszystkie cele podróżują tam po raz pierwszy, pojawiacie się w losowym miejscu na tym planie. Przeniesienie Między Planami nie zapewnia podróży powrotnej, choć ponowne rzucenie tego zaklęcia pozwala wrócić na poprzedni plan, o ile nie przeszkodzą wam wyjątkowe okoliczności.</p>",
+                    "target": "1 chętne stworzenie lub do 8 chętnych stworzeń trzymających się za ręce"
                 },
                 "Gaseous Form (At Will)": {
                     "name": "Gaseous Form (At Will)"
@@ -2001,7 +2001,7 @@
                 },
                 "Full Plate": {
                     "name": "Pełna Zbroja Płytowa",
-                    "description": "<p>Zbroja płytowa składa się z połączonych ze sobą płyt, które otaczają niemal całe ciało stalową skorupą. Jest kosztowna i ciężka, a osoba ją nosząca często potrzebuje pomocy, aby ją prawidłowo założyć, ale zapewnia jedną z najlepszych form ochrony, jakie może zapewnić zbroja. Komplet tej zbroi zawiera podszewkę z wyściełanej zbroi oraz parę rękawic.</p>"
+                    "description": "<p>Pełna zbroja płytowa składa się z zazębiających się płyt, które okrywają niemal całe ciało stalowym pancerzem. Jest droga i ciężka, a jej prawidłowe założenie często wymaga czyjejś pomocy. Niewiele zbroi dorównuje jej jednak pod względem ochrony. Do zbroi dołączono zakładaną pod spód przeszywalnicę i parę rękawic.</p>"
                 },
                 "Jaws": {
                     "name": "Szczęki"
@@ -2185,8 +2185,8 @@
             "hpDetails": "leczenie pustką",
             "items": {
                 "Thieves' Tools (Infiltrator)": {
-                    "name": "Narzędzia Złodzieja (Infiltrator)",
-                    "description": "<p>Potrzebujesz narzędzi złodziejskich, aby @UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Otwierać Zamki} lub @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Dezaktywować Urządzenia} (niektórych rodzajów) przy użyciu umiejętności Złodziejstwa. Narzędzia złodziejskie infiltratora dodają premię +1 do testów na otwieranie zamków i wyłączanie urządzeń.</p>\n<p>Jeśli twój narzędzia złodziejskie są uszkodzone, możesz je naprawić, zastępując @UUID[Compendium.pf2e.equipment-srd.Item.BznmPaRjI4Orb0IH]{Zapasowymi Wytrychami} odpowiednimi do twoich narzędzi; nie wymaga to używania akcji Naprawa. Jeśli nosisz przy sobie narzędzia złodziejskie, możesz je wyjąć i schować jako część akcji, w której będą użyte.</p>"
+                    "name": "Zestaw Narzędzi Złodzieja (Infiltrator)",
+                    "description": "<p>Potrzebujesz zestawu narzędzi złodzieja, by za pomocą Złodziejstwa @UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Otwierać Zamki} lub @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Unieszkodliwiać Urządzenia} niektórych rodzajów. Zestaw infiltratora zapewnia premię z przedmiotu +1 do testów Otwierania Zamków i Unieszkodliwiania Urządzeń.</p>\n<p>Jeśli zestaw narzędzi złodzieja jest uszkodzony, możesz go naprawić, zastępując uszkodzone wytrychy @UUID[Compendium.pf2e.equipment-srd.Item.BznmPaRjI4Orb0IH]{Zapasowymi Wytrychami} pasującymi do zestawu. Nie wymaga to akcji Naprawa. Jeśli nosisz zestaw na sobie, możesz go wyjąć i schować w ramach akcji, w której go używasz.</p>"
                 },
                 "Shadow Essence": {
                     "name": "Esencja Cienia",
@@ -2277,7 +2277,7 @@
                 "Celestial Brand": {
                     "name": "Niebiańskie Znamię",
                     "description": "<p>A blazing symbol appears on the target, cursing it to face divine justice. You and your allies receive a +1 status bonus to your attack rolls and skill checks against it.</p>\n<p>Anytime a good creature damages it, the good creature deals an additional @Damage[1d4[spirit]] damage. The target is then temporarily immune for 1 minute.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The spirit damage increases by 1.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.A61eVVVyUuaUl3tz]{Spell Effect: Celestial Brand}</p>",
-                    "target": "1 evil creature"
+                    "target": "1 złe stworzenie"
                 },
                 "WcO3N3EegSrZKRmf": {
                     "name": "Miecz Dwuręczny"
@@ -2476,7 +2476,7 @@
                 },
                 "Breath of Life": {
                     "name": "Oddech Życia",
-                    "description": "<p><strong>Trigger</strong> A living creature within range would die.</p>\n<hr />\n<p>Your blessing revives a creature at the moment of its death. You prevent the target from dying and restore Hit Points to the target equal to 4d8 plus your spellcasting ability modifier. You can't use <em>breath of life</em> if the triggering effect was @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{Dezintegracja} or a death effect.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Żywe stworzenie w zasięgu miałoby zginąć.</p>\n<hr />\n<p>Twoje błogosławieństwo przywraca stworzenie do życia w chwili, gdy miałoby umrzeć. Zapobiegasz śmierci celu i przywracasz mu PW w liczbie równej 4k8 plus modyfikator twojego atrybutu rzucania zaklęć. Nie możesz użyć <em>Oddechu Życia</em>, jeśli reakcję miałaby wywołać @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{Dezintegracja} lub efekt śmierci.</p>"
                 },
                 "Remove Curse": {
                     "name": "Remove Curse",
@@ -2569,7 +2569,7 @@
                 },
                 "Prismatic Spray": {
                     "name": "Pryzmatyczny Deszcz",
-                    "description": "<p>A spray of rainbow light beams cascades from your open hand. Each creature in the area must roll 1d8 on the table below to see which beam affects it, then attempt a saving throw of the indicated type. The table notes any additional traits that apply to each type of ray. If a creature is struck by multiple beams, it uses the same d20 result for all its saving throws. For all rays, a successful saving throw negates the effect for that creature.</p>\n<h3><strong>Prismatic Spray</strong></h3>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>1d8</th>\n<th>Color</th>\n<th>Save</th>\n<th>Effects (Traits)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Red</td>\n<td>Reflex</td>\n<td>50 fire damage (fire)</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Orange</td>\n<td>Reflex</td>\n<td>60 acid damage (acid)</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Yellow</td>\n<td>Reflex</td>\n<td>70 electricity damage (electricity)</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Green</td>\n<td>Fortitude</td>\n<td>30 poison damage and @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} for 1 minute (poison)</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Blue</td>\n<td>Fortitude</td>\n<td>Affected as if by @UUID[Compendium.pf2e.spells-srd.Item.znv4ECL7ZtuiagtA]{Petryfikacja}</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Indigo</td>\n<td>Will</td>\n<td>Confused, as the @UUID[Compendium.pf2e.spells-srd.Item.8kJbiBEjMWG4VUjs]{Wypaczenie Umysłu} spell (mental)</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Violet</td>\n<td>Will</td>\n<td>Slowed for 1 minute; if a critical failure, sent to another plane, as @UUID[Compendium.pf2e.spells-srd.Item.5bTt2CvYHPvaR7QQ]{Planarna Teleportacja} (teleportation)</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Potent beam</td>\n<td>-</td>\n<td>Affected by two beams - roll twice, rerolling any duplicates or results of 8</td>\n</tr>\n</tbody>\n</table>"
+                    "description": "<p>Z twojej otwartej dłoni tryska kaskada tęczowych promieni. Każde stworzenie na obszarze zaklęcia musi rzucić 1k8, by ustalić według poniższej tabeli, który promień na nie działa, a następnie wykonać rzut obronny wskazanego rodzaju. Tabela podaje też dodatkowe cechy poszczególnych promieni. Stworzenie trafione kilkoma promieniami stosuje ten sam wynik k20 do wszystkich rzutów obronnych. W przypadku każdego promienia udany rzut obronny chroni stworzenie przed jego efektem.</p>\n<h3><strong>Pryzmatyczny Deszcz</strong></h3>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>1k8</th>\n<th>Kolor</th>\n<th>Rzut obronny</th>\n<th>Efekty (cechy)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Czerwony</td>\n<td>Refleks</td>\n<td>50 obrażeń od ognia (ogień)</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Pomarańczowy</td>\n<td>Refleks</td>\n<td>60 obrażeń od kwasu (kwas)</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Żółty</td>\n<td>Refleks</td>\n<td>70 obrażeń od elektryczności (elektryczność)</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Zielony</td>\n<td>Wytrwałość</td>\n<td>30 obrażeń od trucizny i stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} na 1 minutę (trucizna)</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Niebieski</td>\n<td>Wytrwałość</td>\n<td>Efekt jak przy zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.znv4ECL7ZtuiagtA]{Petryfikacja}</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Indygo</td>\n<td>Wola</td>\n<td>Stan Zdezorientowany jak przy zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.8kJbiBEjMWG4VUjs]{Wypaczenie Umysłu} (mentalny)</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Fioletowy</td>\n<td>Wola</td>\n<td>Stan Spowolniony na 1 minutę. Przy krytycznej porażce przeniesienie na inny plan jak przy zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.5bTt2CvYHPvaR7QQ]{Planarna Teleportacja} (teleportacja)</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Potężny promień</td>\n<td>-</td>\n<td>Na stworzenie działają dwa promienie. Rzuć dwukrotnie, przerzucając powtórzenia i każdy wynik 8.</td>\n</tr>\n</tbody>\n</table>"
                 },
                 "Visions of Danger": {
                     "name": "Wizje Niebezpieczeństwa",
@@ -2623,7 +2623,7 @@
                 },
                 "Counter Performance": {
                     "name": "Kontrujący Występ",
-                    "description": "<p><strong>Trigger</strong> You or an ally within 60 feet rolls a saving throw against an auditory or visual effect.</p>\n<hr />\n<p>Your performance protects you and your allies. Roll a Performance check for a type you know: an auditory performance if the trigger was auditory, or a visual one for a visual trigger. You and allies in the area can use the better result between your Performance check and the saving throw.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Rzut obronny przeciwko efektowi słuchowemu lub wizualnemu wykonujesz ty lub sojusznik w odległości do 60 stóp od ciebie.</p>\n<hr />\n<p>Twój występ chroni ciebie i sojuszników. Wykonaj test Występów dla znanego ci rodzaju występu. Na efekt słuchowy musisz odpowiedzieć występem słuchowym, a na wizualny – wizualnym. Ty i każdy z sojuszników w obszarze możecie wybrać lepszy z dwóch wyników – twojego testu Występów lub własnego rzutu obronnego.</p>"
                 },
                 "Daze": {
                     "name": "Oszołomienie",
@@ -2797,8 +2797,8 @@
                     "name": "Okultystyczne Zaklęcia Skupienia"
                 },
                 "Maze": {
-                    "name": "Maze",
-                    "description": "<p>You transport the target into an extradimensional maze of eldritch origin and trap it there. Once each turn, the target can spend 1 action to attempt a Survival check or Perception check against your spell DC to escape the maze. The possible outcomes are as follows. Teleportation magic doesn't help the creature escape unless the magic can transport across planes, such as plane shift. When the spell ends, either because the target escaped or the duration ran out, the target returns to the space it occupied when it was banished, or to the nearest space if the original is now filled.</p>\n<hr /><p><strong>Critical Success</strong> The target escapes and the spell ends.</p>\n<p><strong>Success</strong> The target is on the right path to the exit. If the target was already on the right path, it escapes the maze and the spell ends.</p>\n<p><strong>Failure</strong> The target makes no progress toward escape.</p>\n<p><strong>Critical Failure</strong> The target makes no progress toward escape, and if it was on the right path, it no longer is.</p>"
+                    "name": "Labirynt",
+                    "description": "<p>Przenosisz cel do pozawymiarowego labiryntu stworzonego przez tajemne moce i więzisz go w środku. Raz na turę cel może poświęcić 1 akcję, by spróbować wydostać się z labiryntu. W tym celu wykonuje test Przetrwania lub Percepcji przeciwko twojemu ST zaklęć. Możliwe wyniki opisano poniżej. W ucieczce może pomóc tylko magia teleportacyjna, która pozwala podróżować między planami, np. zaklęcie Przeniesienie Między Planami. Gdy zaklęcie się kończy wskutek ucieczki celu lub upływu czasu działania, cel wraca na miejsce, które zajmował w chwili wygnania. Jeśli jest ono już zajęte, pojawia się w najbliższym wolnym miejscu.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Cel ucieka i zaklęcie się kończy.</p>\n<p><strong>Sukces</strong> Cel jest na właściwej drodze do wyjścia. Jeśli już był na właściwej drodze, ucieka z labiryntu i zaklęcie się kończy.</p>\n<p><strong>Porażka</strong> Cel nie zbliża się do wyjścia.</p>\n<p><strong>Krytyczna Porażka</strong> Cel nie zbliża się do wyjścia, a jeśli był na właściwej drodze, gubi ją.</p>"
                 },
                 "Project Image": {
                     "name": "Projekcja Obrazu",
@@ -2806,11 +2806,11 @@
                 },
                 "Reverse Gravity": {
                     "name": "Odwrócenie Grawitacji",
-                    "description": "<p>You reverse gravity in the area. Creatures and objects that aren't secured to the ground immediately fall upward to the top of the area. A creature might be able to Grab an Edge to arrest its fall if it falls past an appropriate surface. If a creature falls against a solid object (such as a ceiling), it takes the appropriate amount of falling damage and lands on the surface. Once an object or creature reaches the top of the area, it floats, caught between the normal and reversed gravity. The creature can move along the plane where the two forms of gravity meet. Creatures that can levitate or fly can use those abilities to mitigate the effects of reverse gravity.When reverse gravity ends, all creatures and objects caught in the area fall back down. Likewise, anything that moves beyond the spell's area is subjected to normal gravity again.</p>"
+                    "description": "<p>Odwracasz grawitację na obszarze zaklęcia. Stworzenia i przedmioty nieprzymocowane do podłoża natychmiast spadają ku górnej granicy obszaru. Mijając odpowiednią powierzchnię, stworzenie może próbować powstrzymać upadek akcją Chwycenie Krawędzi. Jeśli uderzy w stały obiekt, np. sufit, otrzymuje odpowiednie obrażenia od upadku i ląduje na jego powierzchni. Na górnej granicy obszaru stworzenia i przedmioty zawisają pomiędzy strefami zwykłej i odwróconej grawitacji. Stworzenie może się poruszać wzdłuż tej płaszczyzny. Lewitacja i lot pozwalają złagodzić skutki zaklęcia Odwrócenie Grawitacji. Gdy kończy się Odwrócenie Grawitacji, wszystkie stworzenia i przedmioty w obszarze spadają na dół. Wszystko, co opuszcza obszar zaklęcia, znów podlega zwykłej grawitacji.</p>"
                 },
                 "Warp Mind": {
                     "name": "Wypaczenie Umysłu",
-                    "description": "<p>You scramble a creature's mental faculties and sensory input. The target must attempt a Will saving throw. Regardless of the result of that save, the target is then temporarily immune for 10 minutes. Warp mind's effects happen instantly, so dispel magic and other effects that counteract spells can't counteract them. However, alter reality, miracle, primal phenomenon, restoration, or wish can still counteract the effects.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target spends the first action on its next turn with the @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} condition.</p>\n<p><strong>Failure</strong> The target is Confused for 1 minute.</p>\n<p><strong>Critical Failure</strong> The target is Confused permanently.</p>"
+                    "description": "<p>Zaburzasz tok myśli stworzenia i sposób, w jaki odbiera ono bodźce zmysłowe. Cel musi wykonać rzut obronny na Wolę. Niezależnie od wyniku zyskuje następnie tymczasową niewrażliwość na 10 minut. Skutki Wypaczenia Umysłu są natychmiastowe, więc Rozproszenie Magii i inne efekty przeciwdziałające zaklęciom nie mogą ich zniweczyć. Nadal można im jednak przeciwdziałać za pomocą zaklęć Zmiana Rzeczywistości, Cud, Pierwotny Fenomen, Odnowa lub Życzenie.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Podczas pierwszej akcji w swojej następnej turze cel ma stan @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany}.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan Zdezorientowany na 1 minutę.</p>\n<p><strong>Krytyczna Porażka</strong> Cel na stałe zyskuje stan Zdezorientowany.</p>"
                 },
                 "Dominate (At Will)": {
                     "name": "Dominate (At Will)"
@@ -2883,7 +2883,7 @@
                 },
                 "Sleep": {
                     "name": "Sen",
-                    "description": "<p>Each creature in the area becomes drowsy and might fall asleep. A creature that falls @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} from this spell doesn't fall @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} or release what it's holding. This spell doesn't prevent creatures from waking up due to a successful Perception check, limiting its utility in combat.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes a -1 status penalty to Perception checks for 1 round.</p>\n<p><strong>Failure</strong> The creature falls Unconscious. If it's still Unconscious after 1 minute, it wakes up automatically.</p>\n<p><strong>Critical Failure</strong> The creature falls Unconscious. If it's still Unconscious after 1 hour, it wakes up automatically.</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The creatures fall Unconscious for 1 round on a failure or 1 minute on a critical failure. They fall Prone and release what they're holding, and they can't attempt Perception checks to wake up. When the duration ends, the creature is sleeping normally instead of automatically waking up.</p>"
+                    "description": "<p>Każde stworzenie na obszarze zaklęcia ogarnia senność i może ono zasnąć. Stworzenie, które wskutek tego zaklęcia zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}, nie zyskuje stanu @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} ani nie wypuszcza tego, co trzyma. Udany test Percepcji nadal może je obudzić, co ogranicza przydatność zaklęcia w walce.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje karę statusową –1 do testów Percepcji na 1 rundę.</p>\n<p><strong>Porażka</strong> Stworzenie zyskuje stan Nieprzytomny. Jeśli po 1 minucie nadal ma ten stan, automatycznie się budzi.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie zyskuje stan Nieprzytomny. Jeśli po 1 godzinie nadal ma ten stan, automatycznie się budzi.</p>\n<hr />\n<p><strong>Wzmocnienie (4. ranga)</strong> Przy porażce stworzenia zyskują stan Nieprzytomny na 1 rundę, a przy krytycznej porażce na 1 minutę. Zyskują też stan Przewrócony, wypuszczają to, co trzymają, i nie mogą wykonywać testów Percepcji w celu przebudzenia się. Po upływie tego czasu śpią dalej zwykłym snem, zamiast automatycznie się obudzić.</p>"
                 },
                 "Telekinetic Projectile": {
                     "name": "Telekinetyczny Pocisk",
@@ -3023,7 +3023,7 @@
                 "athletics": {
                     "special": {
                         "0": {
-                            "label": "do chwytania"
+                            "label": "do Chwytania"
                         }
                     }
                 }
@@ -3037,7 +3037,7 @@
                 },
                 "Earthbind": {
                     "name": "Wiązanie Ziemią",
-                    "description": "<p>Using the weight of earth, you hamper a target's flight, with effects based on its Fortitude save. If the creature reaches the ground safely, it doesn't take falling damage.</p>\n<hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target falls safely up to 120 feet.</p>\n<p><strong>Failure</strong> The target falls safely up to 120 feet. If it hits the ground, it can't Fly, levitate, or otherwise leave the ground for 1 round.</p>\n<p><strong>Critical Failure</strong> The target falls safely up to 120 feet. If it hits the ground, it can't Fly, levitate, or otherwise leave the ground for 1 minute.</p>"
+                    "description": "<p>Wykorzystujesz ciężar ziemi, by utrudnić celowi lot. Efekty zależą od wyniku jego rzutu obronnego na Wytrwałość. Jeśli stworzenie bezpiecznie dotrze do ziemi, nie otrzyma obrażeń od upadku.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Cel bezpiecznie opada o maksymalnie 120 stóp.</p>\n<p><strong>Porażka</strong> Cel bezpiecznie opada o maksymalnie 120 stóp. Jeśli uderzy w ziemię, przez 1 rundę nie może wykonywać akcji Latanie, lewitować ani w żaden inny sposób odrywać się od ziemi.</p>\n<p><strong>Krytyczna Porażka</strong> Cel bezpiecznie opada o maksymalnie 120 stóp. Jeśli uderzy w ziemię, przez 1 minutę nie może wykonywać akcji Latanie, lewitować ani w żaden inny sposób odrywać się od ziemi.</p>"
                 },
                 "Haste": {
                     "name": "Przyspieszenie",
@@ -3153,16 +3153,16 @@
                     "name": "Boskie Zaklęcia Wrodzone"
                 },
                 "Time Stop": {
-                    "name": "Time Stop",
-                    "description": "<p>You temporarily stop time for everything but yourself, allowing you to use several actions in what appears to others to be no time at all. Immediately after casting time stop, you can use up to 9 actions in 3 sets of up to 3 actions each.</p>\n<p>After each set of actions, 1 round passes, but only for you, effects specifically targeting or affecting you, and effects you create during the stoppage. All other creatures and objects are invulnerable to your attacks, and you can't target or affect them with anything.</p>\n<p>Once you have finished your actions, time begins to flow again for the rest of the world. If you created an effect with a duration that extends beyond the time stop's duration, such as wall of fire, it immediately affects others again, but it doesn't have any of the effects that happen only when you first cast the spell.</p>"
+                    "name": "Zatrzymanie Czasu",
+                    "description": "<p>Na chwilę zatrzymujesz czas dla wszystkiego poza sobą. Możesz wykonać kilka akcji, choć dla innych nie upływa nawet chwila. Natychmiast po rzuceniu Zatrzymania Czasu możesz wykonać do 9 akcji w 3 seriach po maksymalnie 3 akcje.</p>\n<p>Po każdej serii mija 1 runda, ale tylko dla ciebie, efektów wymierzonych bezpośrednio w ciebie lub na ciebie działających oraz efektów, które tworzysz w zatrzymanym czasie. Pozostałe stworzenia i przedmioty są niewrażliwe na twoje ataki. Nie możesz obierać ich za cel ani w żaden sposób na nie wpływać.</p>\n<p>Kiedy skończysz wykonywać akcje, dla reszty świata znów zaczyna płynąć czas. Jeśli utworzony przez ciebie efekt trwa dłużej niż Zatrzymanie Czasu, np. Ściana Ognia, natychmiast zaczyna wpływać na innych. Pomija się jednak skutki występujące wyłącznie w chwili Rzucenia Zaklęcia.</p>"
                 },
                 "Implosion": {
                     "name": "Implozja",
-                    "description": "<p>You crush the target by causing it to collapse in on itself, dealing 75 damage. The first time each round you Sustain the Spell, you must choose a new target to be subject to the same effect; the same creature can never be targeted more than once with a single casting of this spell. You also can't affect more than one creature per turn with implosion. You can't target a creature that's incorporeal, gaseous, or liquid, or otherwise lacking a solid form.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 10.</p>"
+                    "description": "<p>Cel zapada się w sobie pod miażdżącą siłą zaklęcia i otrzymuje 75 obrażeń. Gdy po raz pierwszy w danej rundzie Podtrzymujesz zaklęcie, musisz wybrać nowy cel tego samego efektu. Przy jednym rzuceniu zaklęcia nie możesz dwukrotnie wybrać tego samego stworzenia. Implozja może objąć najwyżej jedno stworzenie na turę. Nie możesz wybrać stworzenia bezcielesnego, gazowego, płynnego lub w inny sposób pozbawionego stałej postaci.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia zwiększają się o 10.</p>"
                 },
                 "Horrid Wilting": {
-                    "name": "Horrid Wilting",
-                    "description": "<p>You pull the moisture from the targets' bodies, dealing 10d10 void damage. Creatures made of water (such as water elementals) and plant creatures use the outcome for one degree of success worse than the result of their saving throw. Creatures whose bodies contain no significant moisture (such as earth elementals) are immune to horrid wilting.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d10.</p>"
+                    "name": "Potworne Wysuszenie",
+                    "description": "<p>Wysysasz wilgoć z ciał celów, zadając 10k10 obrażeń od pustki. W przypadku stworzeń zbudowanych z wody (takich jak żywiołaki wody) i stworzeń roślinnych pogorsz wynik rzutu obronnego o jeden stopień. Stworzenia, których ciała nie zawierają znacznej ilości wilgoci (takie jak żywiołaki ziemi), są niewrażliwe na Potworne Wysuszenie.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k10.</p>"
                 },
                 "Project Image": {
                     "name": "Projekcja Obrazu",
@@ -3170,8 +3170,8 @@
                 },
                 "Disintegrate": {
                     "name": "Dezintegracja",
-                    "description": "<p>You fire a green ray at your target. Make a spell attack. On a hit, you deal 12d10 damage, and the target must attempt a basic Fortitude save. On a critical hit, treat the save result as one degree worse. A creature reduced to 0 HP is reduced to fine powder; its gear remains. An object you hit is destroyed (no save), regardless of Hardness, unless it's an artifact or similarly hard to destroy. A single casting can destroy no more than a 10-foot cube of matter. This automatically destroys any force construct, such as a wall of force.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d10.</p>",
-                    "target": "1 stworzenie lub przedmiot bez opieki"
+                    "description": "<p>Wystrzeliwujesz w stronę celu zielony promień. Wykonaj atak zaklęciem. Przy trafieniu zadajesz 12k10 obrażeń, a cel musi wykonać podstawowy rzut obronny na Wytrwałość. Przy trafieniu krytycznym pogorsz wynik rzutu obronnego o jeden stopień. Stworzenie, którego PW spadną do 0, rozsypuje się w drobny pył. Jego ekwipunek pozostaje nienaruszony. Trafiony przedmiot ulega zniszczeniu bez rzutu obronnego, niezależnie od Twardości, chyba że jest artefaktem lub równie trudno go zniszczyć. Jednym rzuceniem zaklęcia możesz zniszczyć najwyżej sześcian materii o boku 10 stóp. Zaklęcie automatycznie niszczy każdą konstrukcję z mocy, taką jak Ściana Mocy.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia zwiększają się o 2k10.</p>",
+                    "target": "1 stworzenie lub przedmiot bez nadzoru"
                 },
                 "True Seeing": {
                     "name": "Prawdziwe Widzenie",
@@ -3224,7 +3224,7 @@
                 },
                 "Electric Arc": {
                     "name": "Łuk Elektryczny",
-                    "description": "<p>An arc of lightning leaps from one target to another. You deal electricity damage equal to 1d4 plus your spellcasting ability modifier.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d4.</p>"
+                    "description": "<p>Łuk błyskawicy przeskakuje z jednego celu na drugi. Zadajesz obrażenia od elektryczności równe 1k4 plus modyfikator twojego atrybutu rzucania zaklęć.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k4.</p>"
                 },
                 "Harm": {
                     "name": "Krzywda",
@@ -3272,7 +3272,7 @@
                 },
                 "Rejuvenation": {
                     "name": "Odrodzenie",
-                    "description": "<p>When a lich is destroyed, its soul immediately transfers to its <em>@UUID[Compendium.pf2e.equipment-srd.Item.NEbr7nKuiluJgBHT]{Soul Cage}</em>. A lich can be permanently destroyed only if its <em>soul cage</em> is found and destroyed.</p>"
+                    "description": "<p>W chwili zniszczenia lisza jego dusza natychmiast przenosi się do przedmiotu <em>@UUID[Compendium.pf2e.equipment-srd.Item.NEbr7nKuiluJgBHT]{Klatka Duszy Lisza}</em>. Lisza można trwale zniszczyć tylko przez odnalezienie i zniszczenie jego <em>klatki dusz</em>.</p>"
                 },
                 "Drain Soul Cage": {
                     "name": "Czerpanie z Klatki Dusz",
@@ -3315,14 +3315,14 @@
                     "name": "Zaklęcia Skupienia"
                 },
                 "Finger of Death": {
-                    "name": "Finger of Death",
-                    "description": "<p>You point your finger toward the target and speak a word of slaying. You deal 70 void damage to the target. If the damage from <em>finger of death</em> reduces the target to 0 Hit Points, the target dies instantly.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 10.</p>",
+                    "name": "Palec Śmierci",
+                    "description": "<p>Wskazujesz cel palcem i wypowiadasz słowo zagłady. Zadajesz celowi 70 obrażeń od pustki. Jeśli obrażenia od <em>Palca Śmierci</em> obniżą PW celu do 0, cel natychmiast umiera.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia zwiększają się o 10.</p>",
                     "target": "1 żywe stworzenie"
                 },
                 "Plane Shift": {
-                    "name": "Plane Shift",
-                    "description": "<p>You and your allies traverse the barriers between planes of existence. The targets move to another plane, such as the Plane of Fire, the Netherworld, or the Outer Rifts. You must have specific knowledge of the destination plane and use a magic tuning fork created from material from that plane as a focus for the spell. While the tuning forks for most prominent planes are uncommon, just like the spell plane shift, more obscure planes and demiplanes often have rare tuning forks. The spell is highly imprecise, and you appear 1d20x25 miles from the last place one of the targets (of your choice) was located the last time that target traveled to the plane. If it's the first time traveling to a particular plane for all targets, you appear at a random location on the plane. Plane shift doesn't provide a means of return travel, though casting plane shift again allows you to return to your previous plane unless there are extenuating circumstances.</p>",
-                    "target": "1 dobrowolna istota lub do 8 dobrowolnych istot trzymających się za ręce"
+                    "name": "Przeniesienie Między Planami",
+                    "description": "<p>Ty i twoi sojusznicy przekraczacie bariery między planami egzystencji. Cele przenoszą się na inny plan, np. na Plan Ognia, do Podświata lub do Zewnętrznych Szczelin. Musisz mieć konkretne informacje o planie docelowym i użyć jako ogniska zaklęcia magicznego kamertonu wykonanego z materiału pochodzącego z tego planu. Kamertony do większości znanych planów są niepospolite, podobnie jak samo zaklęcie Przeniesienie Między Planami. Kamertony do mniej znanych planów i półplanów często są rzadkie. Zaklęcie jest bardzo nieprecyzyjne. Wybierz jeden z celów. Pojawiacie się w odległości 1k20 × 25 mil od miejsca, w którym ten cel zakończył swój ostatni pobyt na danym planie. Jeśli wszystkie cele podróżują tam po raz pierwszy, pojawiacie się w losowym miejscu na tym planie. Przeniesienie Między Planami nie zapewnia podróży powrotnej, choć ponowne rzucenie tego zaklęcia pozwala wrócić na poprzedni plan, o ile nie przeszkodzą wam wyjątkowe okoliczności.</p>",
+                    "target": "1 chętne stworzenie lub do 8 chętnych stworzeń trzymających się za ręce"
                 },
                 "Shadow Raid": {
                     "name": "Cienisty Rajd",
@@ -3330,7 +3330,7 @@
                 },
                 "Teleport": {
                     "name": "Teleportacja",
-                    "description": "<p>You and the targets are instantly transported to any location within range, as long as you can identify the location precisely both by its position relative to your starting position and by its appearance (or other identifying features). Incorrect knowledge of the location's appearance usually causes the spell to fail, but it could instead lead to teleporting to an unwanted location or some other unusual mishap determined by the GM. Teleport is not precise over great distances. The targets appear at a distance from the intended destination equal to roughly 1 percent of the total distance traveled, in a direction determined by the GM. For short journeys, this lack of precision is irrelevant, but for long distances this could be up to 1 mile.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> You and the other targets can travel to any location within 1,000 miles.</p>\n<p><strong>Heightened (8th)</strong> You and the other targets can travel to any location on the same planet. If you travel more than 1,000 miles, you arrive only 10 miles off target.</p>\n<p><strong>Heightened (9th)</strong> You and the other targets can travel to any location on another planet within the same solar system. Assuming you have accurate knowledge of the location's position and appearance, you arrive on the new planet 100 miles off target.</p>\n<p><strong>Heightened (10th)</strong> As the 9th-rank version, but you and the other targets can travel to any planet within the same galaxy.</p>"
+                    "description": "<p>Ty i pozostałe cele natychmiast przenosicie się w dowolne miejsce w zasięgu. Musisz umieć dokładnie określić zarówno jego położenie względem punktu wyjścia, jak i wygląd (lub inne cechy rozpoznawcze). Błędne wyobrażenie o wyglądzie miejsca docelowego zwykle sprawia, że zaklęcie zawodzi, ale może też doprowadzić do teleportacji w niewłaściwe miejsce lub innego niezwykłego wypadku ustalonego przez MG. Na dużych odległościach Teleportacja jest niedokładna. Cele pojawiają się w odległości około 1 procenta przebytej drogi od zamierzonego miejsca, w kierunku wybranym przez MG. Przy krótkich podróżach błąd jest bez znaczenia, ale przy długich może wynieść nawet 1 milę.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Ty i pozostałe cele możecie przenieść się w dowolne miejsce w promieniu 1 000 mil.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Ty i pozostałe cele możecie przenieść się w dowolne miejsce na tej samej planecie. Jeśli pokonacie ponad 1 000 mil, pojawicie się zaledwie 10 mil od zamierzonego miejsca.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Ty i pozostałe cele możecie przenieść się w dowolne miejsce na innej planecie w tym samym układzie słonecznym. Jeśli dokładnie znasz położenie i wygląd miejsca docelowego, pojawicie się na nowej planecie 100 mil od niego.</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Jak w wersji 9. rangi, ale ty i pozostałe cele możecie przenieść się na dowolną planetę w tej samej galaktyce.</p>"
                 },
                 "Blink Charge": {
                     "name": "Migająca Szarża",
@@ -3718,7 +3718,7 @@
                 },
                 "Electric Arc": {
                     "name": "Łuk Elektryczny",
-                    "description": "<p>An arc of lightning leaps from one target to another. You deal electricity damage equal to 1d4 plus your spellcasting ability modifier.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d4.</p>"
+                    "description": "<p>Łuk błyskawicy przeskakuje z jednego celu na drugi. Zadajesz obrażenia od elektryczności równe 1k4 plus modyfikator twojego atrybutu rzucania zaklęć.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k4.</p>"
                 },
                 "Produce Flame": {
                     "name": "Wywołanie Płomienia",
@@ -3761,7 +3761,7 @@
             "name": "Keystone Repulsion",
             "disable": "<p>@Check[thievery|dc:48] (legendary) to remove each keystone or @Check[occultism|dc:48] (legendary) to manipulate the magic to isolate each keystone</p>",
             "routine": "<p>(4 actions) The trap loses 1 action each turn for each removed or isolated keystone. Each keystone spends 1 action to release a wave of force, dealing @Damage[(4d10+22)[force]] damage in a @Template[cone|distance:15] (@Check[reflex|dc:42|basic]) and pushing each creature back 5 feet. On a failed save, the distance a creature is pushed increases to 10 feet.</p>",
-            "stealth": "<p>(legendarny)</p>",
+            "stealth": "<p>(legenda)</p>",
             "descriptionHazard": "<p>Four magic keystones repel creatures when one is damaged or tampered with.</p>",
             "items": {
                 "Repel": {
@@ -3827,7 +3827,7 @@
                 },
                 "Chromatic Wall": {
                     "name": "Chromatyczna Ściana",
-                    "description": "<p>You create an opaque wall of light in a single vibrant color. The wall is straight and vertical, stretching 60 feet long and 30 feet high. If the wall would pass through a creature, the spell is lost. The wall sheds bright light for 20 feet on each side, and dim light for the next 20 feet. You can ignore the wall's effects.</p>\n<p>Roll 1d4 to determine the color of the wall. Each color has a particular effect on items, effects, or creatures that attempt to pass through. Chromatic wall can't be counteracted normally; rather, each color is automatically counteracted when targeted by a specific spell, even if that spell's rank is lower than that of chromatic wall.</p>\n<ol>\n<li><strong>Red</strong> The wall destroys ranged weapon ammunition (such as arrows and crossbow bolts) that would pass through, and it deals 20 fire damage to anyone passing through, with a basic Reflex save. Cone of cold can counteract a red chromatic wall.</li>\n<li><strong>Orange</strong> The wall destroys thrown weapons that would pass through, and it deals 25 acid damage to anyone passing through, with a basic Reflex save. Gust of wind can counteract an orange chromatic wall.</li>\n<li><strong>Yellow</strong> The wall stops acid, cold, electricity, fire, force, sonic, vitality, and void effects from passing through, and it deals 30 electricity damage to anyone passing through, with a basic Reflex save. Disintegrate can counteract a yellow chromatic wall.</li>\n<li><strong>Green</strong> The wall stops toxins, gases, and breath weapons from passing through. It deals 10 poison damage to anyone passing through and makes them @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} for 1 minute. A basic Fortitude save reduces the damage and negates the Enfeebled condition on a success. Passwall can counteract a green chromatic wall.</li>\n</ol>\n<hr />\n<p><strong>Heightened (7th)</strong> The spell's duration increases to 1 hour. Roll 1d8 to determine the wall's color; the results for 5-8 are below. A red, orange, yellow, or green wall deals an extra 10 damage.</p>\n<ol start=\"5\">\n<li><strong>Blue</strong> The wall stops auditory, petrification, sonic and visual effects from passing through, and creatures passing through are subject to the effects of flesh to stone. Magic missile can counteract a blue chromatic wall.</li>\n<li><strong>Indigo</strong> The wall stops divination and mental effects from passing through, and those passing through are subject to the effects of warp mind. Searing light can counteract an indigo chromatic wall.</li>\n<li><strong>Violet</strong> The wall prevents spells from targeting the other side (area effects still cross as normal). Creatures passing through must succeed at a Will save or they are @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 minute; on a critical failure, the creature is instead sent to another plane, with the effect of plane shift. Dispel magic can counteract a violet chromatic wall.</li>\n<li><strong>Reroll</strong>, and creatures that pass through the wall take a -2 circumstance penalty to their saves.</li>\n</ol>"
+                    "description": "<p>Tworzysz nieprzezroczystą ścianę światła o jednej intensywnej barwie. Ściana jest prosta i pionowa, ma 60 stóp długości i 30 stóp wysokości. Jeśli miałaby przeciąć jakieś stworzenie, zaklęcie przepada. Po obu stronach ściana rzuca jasne światło na 20 stóp i słabe na kolejne 20 stóp. Możesz ignorować jej efekty.</p>\n<p>Rzuć 1k4, by ustalić kolor ściany. Każdy kolor inaczej oddziałuje na przedmioty, efekty i stworzenia próbujące przekroczyć ścianę. Chromatycznej Ścianie nie można przeciwdziałać na zwykłych zasadach. Każdemu kolorowi automatycznie przeciwdziała określone zaklęcie rzucone na ścianę, nawet jeśli ma niższą rangę od Chromatycznej Ściany.</p>\n<ol>\n<li><strong>Czerwona</strong> Ściana niszczy przelatującą przez nią amunicję do broni dystansowej, np. strzały i bełty. Każdemu, kto przez nią przechodzi, zadaje 20 obrażeń od ognia (podstawowy rzut obronny na Refleks). Czerwonej ścianie przeciwdziała Stożek Mrozu.</li>\n<li><strong>Pomarańczowa</strong> Ściana niszczy przelatującą przez nią broń miotaną. Każdemu, kto przez nią przechodzi, zadaje 25 obrażeń od kwasu (podstawowy rzut obronny na Refleks). Pomarańczowej ścianie przeciwdziała Podmuch Wiatru.</li>\n<li><strong>Żółta</strong> Ściana zatrzymuje efekty kwasu, zimna, elektryczności, ognia, mocy, dźwięku, witalności i pustki. Każdemu, kto przez nią przechodzi, zadaje 30 obrażeń od elektryczności (podstawowy rzut obronny na Refleks). Żółtej ścianie przeciwdziała Dezintegracja.</li>\n<li><strong>Zielona</strong> Ściana zatrzymuje toksyny, gazy i Zionięcia. Każdemu, kto przez nią przechodzi, zadaje 10 obrażeń od trucizny i nadaje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} na 1 minutę. Podstawowy rzut obronny na Wytrwałość pozwala zmniejszyć obrażenia, a w razie sukcesu zapobiega też uzyskaniu stanu Osłabiony. Zielonej ścianie przeciwdziała Przejście przez Ścianę.</li>\n</ol>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Czas trwania zaklęcia wydłuża się do 1 godziny. Rzuć 1k8, by ustalić kolor ściany. Wyniki 5–8 opisano poniżej. Czerwona, pomarańczowa, żółta lub zielona ściana zadaje dodatkowo 10 obrażeń.</p>\n<ol start=\"5\">\n<li><strong>Niebieska</strong> Ściana zatrzymuje efekty słuchowe, petryfikacji, dźwiękowe i wzrokowe. Na przechodzące przez nią stworzenia działa zaklęcie Ciało w Kamień. Niebieskiej ścianie przeciwdziała Magiczny Pocisk.</li>\n<li><strong>Indygo</strong> Ściana zatrzymuje efekty wróżbiarskie i mentalne. Na przechodzących przez nią działa zaklęcie Wypaczenie Umysłu. Ścianie w kolorze indygo przeciwdziała Palące Światło.</li>\n<li><strong>Fioletowa</strong> Nie można obierać za cel zaklęć niczego po drugiej stronie ściany (efekty obszarowe przechodzą normalnie). Przechodzące przez nią stworzenia muszą odnieść sukces w rzucie obronnym na Wolę albo zyskają stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} na 1 minutę. Przy krytycznej porażce zamiast tego trafiają na inny plan za sprawą efektu zaklęcia Przeniesienie Między Planami. Fioletowej ścianie przeciwdziała Rozproszenie Magii.</li>\n<li><strong>Ponów rzut.</strong> Stworzenia przechodzące przez ścianę otrzymują karę okolicznościową –2 do rzutów obronnych.</li>\n</ol>"
                 },
                 "Crushing Despair": {
                     "name": "Przytłaczająca Rozpacz",
@@ -3869,7 +3869,7 @@
                 },
                 "Counter Performance": {
                     "name": "Kontrujący Występ",
-                    "description": "<p><strong>Trigger</strong> You or an ally within 60 feet rolls a saving throw against an auditory or visual effect.</p>\n<hr />\n<p>Your performance protects you and your allies. Roll a Performance check for a type you know: an auditory performance if the trigger was auditory, or a visual one for a visual trigger. You and allies in the area can use the better result between your Performance check and the saving throw.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Rzut obronny przeciwko efektowi słuchowemu lub wizualnemu wykonujesz ty lub sojusznik w odległości do 60 stóp od ciebie.</p>\n<hr />\n<p>Twój występ chroni ciebie i sojuszników. Wykonaj test Występów dla znanego ci rodzaju występu. Na efekt słuchowy musisz odpowiedzieć występem słuchowym, a na wizualny – wizualnym. Ty i każdy z sojuszników w obszarze możecie wybrać lepszy z dwóch wyników – twojego testu Występów lub własnego rzutu obronnego.</p>"
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
@@ -3890,7 +3890,7 @@
                 },
                 "Loremaster's Etude": {
                     "name": "Etiuda Mistrza Wiedzy",
-                    "description": "<p><strong>Trigger</strong> You or an ally within range attempts a skill check to Recall Knowledge.</p>\n<hr />\n<p><strong>Effect</strong> You call upon your muse's deep mysteries, granting the target a greater ability to think and recall information. Roll the triggering Recall Knowledge skill check twice and use the better result.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Ty lub sojusznik w zasięgu wykonujecie test umiejętności w celu Przywołania Wiedzy.</p>\n<hr />\n<p><strong>Efekt</strong> Sięgasz po najgłębsze tajemnice swojej muzy, wyostrzając umysł i pamięć celu. W teście umiejętności na Przywołanie Wiedzy, który wywołał reakcję, rzuć dwukrotnie i wybierz lepszy wynik.</p>"
                 },
                 "Message": {
                     "name": "Wiadomość",
@@ -3966,8 +3966,8 @@
                 },
                 "Plane Shift (Self And Locked Soul Only, To The Boneyard Only)": {
                     "name": "Plane Shift (Self And Locked Soul Only, To The Boneyard Only)",
-                    "description": "<p>You and your allies traverse the barriers between planes of existence. The targets move to another plane, such as the Plane of Fire, the Netherworld, or the Outer Rifts. You must have specific knowledge of the destination plane and use a magic tuning fork created from material from that plane as a focus for the spell. While the tuning forks for most prominent planes are uncommon, just like the spell plane shift, more obscure planes and demiplanes often have rare tuning forks. The spell is highly imprecise, and you appear 1d20x25 miles from the last place one of the targets (of your choice) was located the last time that target traveled to the plane. If it's the first time traveling to a particular plane for all targets, you appear at a random location on the plane. Plane shift doesn't provide a means of return travel, though casting plane shift again allows you to return to your previous plane unless there are extenuating circumstances.</p>",
-                    "target": "1 dobrowolna istota lub do 8 dobrowolnych istot trzymających się za ręce"
+                    "description": "<p>Ty i twoi sojusznicy przekraczacie bariery między planami egzystencji. Cele przenoszą się na inny plan, np. na Plan Ognia, do Podświata lub do Zewnętrznych Szczelin. Musisz mieć konkretne informacje o planie docelowym i użyć jako ogniska zaklęcia magicznego kamertonu wykonanego z materiału pochodzącego z tego planu. Kamertony do większości znanych planów są niepospolite, podobnie jak samo zaklęcie Przeniesienie Między Planami. Kamertony do mniej znanych planów i półplanów często są rzadkie. Zaklęcie jest bardzo nieprecyzyjne. Wybierz jeden z celów. Pojawiacie się w odległości 1k20 × 25 mil od miejsca, w którym ten cel zakończył swój ostatni pobyt na danym planie. Jeśli wszystkie cele podróżują tam po raz pierwszy, pojawiacie się w losowym miejscu na tym planie. Przeniesienie Między Planami nie zapewnia podróży powrotnej, choć ponowne rzucenie tego zaklęcia pozwala wrócić na poprzedni plan, o ile nie przeszkodzą wam wyjątkowe okoliczności.</p>",
+                    "target": "1 chętne stworzenie lub do 8 chętnych stworzeń trzymających się za ręce"
                 },
                 "Wall of Force": {
                     "name": "Ściana Mocy",
@@ -4000,8 +4000,8 @@
                     "description": "<p>Nawiązujesz przelotny kontakt z umysłem celu i próbujesz odczytać jego myśli. Cel musi wykonać rzut obronny na Wolę, po czym zyskuje tymczasową niewrażliwość na twoje Czytanie Umysłu na 1 godzinę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> W chwili rzucania zaklęcia cel odbiera twoje niewyraźne, powierzchowne myśli.</p>\n<p><strong>Sukces</strong> Porównujesz modyfikator Inteligencji celu ze swoim i dowiadujesz się, który jest wyższy lub czy oba są równe.</p>\n<p><strong>Porażka</strong> W chwili rzucania zaklęcia odbierasz niewyraźne, powierzchowne myśli celu. Porównujesz modyfikator Inteligencji celu ze swoim i dowiadujesz się, który jest wyższy lub czy oba są równe.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce. Przez czas działania zaklęcia możesz je Podtrzymywać, by ponownie poznawać powierzchowne myśli celu. Celowi nie przysługują dodatkowe rzuty obronne.</p>"
                 },
                 "Searing Light": {
-                    "name": "Searing Light",
-                    "description": "<p>You shoot a blazing ray of light tinged with holy energy. Make a ranged spell attack. The ray deals 5d6 fire damage. If the target is a fiend or undead, you deal an extra 5d6 spirit damage.</p>\n<p>If the light passes through an area of magical darkness or targets a creature affected by magical darkness, <em>searing light</em> attempts to counteract the darkness. If you need to determine whether the light passes through an area of darkness, draw a line between yourself and the spell's target</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes double fire damage, as well as double spirit damage if a fiend or undead.</p>\n<p><strong>Success</strong> The target takes full damage</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The fire damage increases by 2d6, and the spirit damage against fiends and undead increases by 2d6.</p>\n<p>@Damage[((@item.level*2)-1)d6[spirit]]{Scaling Spirit Damage}</p>"
+                    "name": "Palące Światło",
+                    "description": "<p>Wystrzeliwujesz płomienny promień światła nasycony świętą energią. Wykonaj atak dystansowy zaklęciem. Promień zadaje 5k6 obrażeń od ognia. Jeśli celem jest czart lub nieumarły, zadajesz dodatkowo 5k6 obrażeń duchowych.</p>\n<p>Jeśli promień przechodzi przez obszar magicznej ciemności lub jego celem jest stworzenie objęte jej działaniem, <em>Palące Światło</em> próbuje przeciwdziałać ciemności. Aby ustalić, czy promień przechodzi przez obszar ciemności, poprowadź linię od siebie do celu zaklęcia.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje podwójne obrażenia od ognia, a jeśli jest czartem lub nieumarłym, również podwójne obrażenia duchowe.</p>\n<p><strong>Sukces</strong> Cel otrzymuje pełne obrażenia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia od ognia wzrastają o 2k6, a obrażenia duchowe zadawane czartom i nieumarłym wzrastają o 2k6.</p>\n<p>@Damage[((@item.level*2)-1)d6[spirit]]{Obrażenia duchowe zależne od rangi zaklęcia}</p>"
                 },
                 "Zone of Truth": {
                     "name": "Zone of Truth",
@@ -4039,7 +4039,7 @@
                 },
                 "Detect Alignment (Constant)": {
                     "name": "Wykrycie Charakteru (Stałe)",
-                    "description": "<p>Your eyes glow as you sense aligned auras. Choose chaotic, evil, good, or lawful. You detect auras of that alignment. You receive no information beyond presence or absence. You can choose not to detect creatures or effects you're aware have that alignment.</p>\n<p>Only creatures of 6th level or higher-unless divine spellcasters, undead, or beings from the Outer Sphere-have alignment auras.</p>\n<hr />\n<p><strong>Heightened (2nd)</strong> You learn each aura's location and strength.</p>"
+                    "description": "<p>Twoje oczy rozbłyskują, gdy wyczuwasz aury charakteru. Wybierz chaos, zło, dobro lub praworządność. Wykrywasz aury odpowiadające wybranemu aspektowi charakteru. Dowiadujesz się jedynie, czy są obecne. Możesz pominąć stworzenia i efekty, o których wiesz, że mają taki charakter.</p>\n<p>Aurę charakteru mają tylko stworzenia na poziomie 6. lub wyższym. To ograniczenie nie dotyczy postaci rzucających zaklęcia boskie, nieumarłych ani istot ze Sfery Zewnętrznej.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Poznajesz położenie i siłę każdej aury.</p>"
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
@@ -4215,7 +4215,7 @@
             "name": "Mental Assault",
             "disable": "<p>@Check[thievery|dc:48] (legendary) to deface the symbols or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (10th rank, counteract DC 48) to counteract the trap.</p>",
             "reset": "<p>The trap resets automatically if triggered and doesn't reset if disabled.</p>",
-            "stealth": "<p>(legendarny)</p>",
+            "stealth": "<p>(legenda)</p>",
             "descriptionHazard": "<p>Magic sigils @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} in the grain of the wooden door trigger a magic trap that damages the mind of anyone attempting to pick the door's lock.</p>",
             "items": {
                 "Shatter Mind": {
@@ -4378,7 +4378,7 @@
                 },
                 "Implosion": {
                     "name": "Implozja",
-                    "description": "<p>You crush the target by causing it to collapse in on itself, dealing 75 damage. The first time each round you Sustain the Spell, you must choose a new target to be subject to the same effect; the same creature can never be targeted more than once with a single casting of this spell. You also can't affect more than one creature per turn with implosion. You can't target a creature that's incorporeal, gaseous, or liquid, or otherwise lacking a solid form.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 10.</p>"
+                    "description": "<p>Cel zapada się w sobie pod miażdżącą siłą zaklęcia i otrzymuje 75 obrażeń. Gdy po raz pierwszy w danej rundzie Podtrzymujesz zaklęcie, musisz wybrać nowy cel tego samego efektu. Przy jednym rzuceniu zaklęcia nie możesz dwukrotnie wybrać tego samego stworzenia. Implozja może objąć najwyżej jedno stworzenie na turę. Nie możesz wybrać stworzenia bezcielesnego, gazowego, płynnego lub w inny sposób pozbawionego stałej postaci.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia zwiększają się o 10.</p>"
                 },
                 "Enervation": {
                     "name": "Podrażnienie",
@@ -4636,8 +4636,8 @@
                     "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">1</span> Atak</p>\n<hr />\n<p>Płynne odczynniki w tej fiolce szybko pochłaniają ciepło, gdy są wystawione na działanie powietrza. Fiolka z mrozem zadaje wymienione obrażenia od zimna i obrażenia od rozprysków zimna. W przypadku trafienia cel otrzymuje karę statusową do Szybkości do końca swojej następnej tury. Wiele rodzajów fiolek mrozu zapewnia także premię do rzutów ataku.</p>\n<p>Otrzymujesz premię +1 do rzutów ataku, bomba zadaje 2k6 obrażeń od zimna i 2 obrażenia od zimnego rozprysku, a cel otrzymuje karę –10 stóp.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.LdmzgBOTjCete4F7]{Efekt: Fiolka Mrozu}</p>"
                 },
                 "Alchemist's Tools": {
-                    "name": "Narzędzia Alchemika",
-                    "description": "<p>Ta mobilna kolekcja fiolek i chemikaliów może być używana do prostych zadań alchemicznych.</p>"
+                    "name": "Zestaw Narzędzi Alchemika",
+                    "description": "<p>Ten przenośny zestaw fiolek i odczynników służy do prostych prac alchemicznych.</p>"
                 },
                 "Bracelet of Dashing": {
                     "name": "Bransoletka Sprintu",
@@ -4645,7 +4645,7 @@
                 },
                 "Formula Book": {
                     "name": "Księga Receptur",
-                    "description": "<p>Księga receptur zawiera formuły niezbędne do tworzenia przedmiotów innych niż zwykły sprzęt z tego rozdziału; postacie z klasy alchemika zazwyczaj otrzymują jedną za darmo. Każda księga receptur może zawierać receptury do 100 różnych przedmiotów. Formuły mogą być również zapisane na pergaminach, tabliczkach i niemal każdym innym nośniku; nie ma potrzeby kopiowania ich do konkretnej księgi, o ile można mieć je pod ręką, aby się do nich odwoływać.</p>"
+                    "description": "<p>Księga receptur zawiera receptury niezbędne do wytwarzania przedmiotów innych niż powszechny ekwipunek z tego rozdziału. Alchemicy zwykle otrzymują taką księgę bezpłatnie. W każdej księdze mieszczą się receptury na maksymalnie 100 różnych przedmiotów. Receptury można też zapisywać na arkuszach pergaminu, tabliczkach i niemal każdym innym nośniku. Jeśli masz je pod ręką i możesz do nich zajrzeć, nie musisz ich przepisywać do konkretnej księgi.</p>"
                 },
                 "Antidote (Lesser, Infused)": {
                     "name": "Antidote (Lesser, Infused)",
@@ -4684,7 +4684,7 @@
                     "description": "<p>Any living, non-elf creature hit by Pesgahi's attack must succeed at a @Check[fortitude|dc:19|options:inflicts:paralyzed] save or become @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}. It can attempt a new save at the end of each of its turns, and the DC cumulatively decreases by 1 on each such save.</p>"
                 },
                 "Quick Bomber": {
-                    "name": "Szybki Bombowiec",
+                    "name": "Szybki Bombardier",
                     "description": "<p>Pesgahi can use Interact to draw a bomb and then Strike with it.</p>"
                 },
                 "Swift Leap": {
@@ -4966,7 +4966,7 @@
             "name": "Fala Psychiczna",
             "disable": "<p>@Check[arcana|dc:50] (legendary) to stymie the psychic energy before it manifests</p>",
             "reset": "<p>1 hour.</p>",
-            "stealth": "<p>(legendarny)</p>",
+            "stealth": "<p>(legenda)</p>",
             "descriptionHazard": "<p>A wave of psychic energy ripples through the room, violently prying into the minds of creatures in the area and alerting Kemnebi to the presence of intruders.</p>",
             "items": {
                 "Psychic Assault": {
@@ -4988,11 +4988,11 @@
                     "description": "<p>Tworzysz iluzoryczną scenę obejmującą do 10 odrębnych stworzeń lub przedmiotów różnej wielkości. Wszystkie muszą mieścić się w obszarze zaklęcia. Wydają odpowiednie dźwięki, mają właściwy zapach i są przekonujące w dotyku. Żaden element sceny nie może mówić. Stworzenia przedstawione w scenie nie mają zdolności bojowych ani statystyk, jakie nadaje zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.f8SBoXiXQjlCKqly]{Iluzoryczne Stworzenie}. Scena nie zmienia otoczenia, ale możesz umieścić ją w iluzorycznej scenerii stworzonej przez zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.HBJPsonQnWcC3qdX]{Miraż}.</p>\n<p>Scena może być statyczna lub przebiegać według ustalonego scenariusza. Nawet scena statyczna zawiera drobne, naturalne ruchy, np. iluzoryczna kartka papieru szeleści na wietrze. Scenariusz może trwać do 1 minuty, po czym powtarza się od początku. Możesz na przykład przedstawić dwóch walczących orków. Za każdym razem ich walka przebiega identycznie. Pod koniec każdej pętli walczący wracają na pozycje wyjściowe, ale możesz tak dopracować przejście, by trudno było dostrzec moment powtórki. Kto obserwuje scenę dłużej niż kilka minut, niemal zawsze zauważa powtórzenia. Po stworzeniu iluzji nie możesz już zmienić scenariusza.</p>\n<p>Każde stworzenie, które dotknie dowolnej części obrazu lub zbada ją za pomocą akcji Szukanie, może spróbować przejrzeć iluzję. Jeżeli wejdzie w interakcję z częścią iluzji, przejrzy tylko tę część. Całą scenę przejrzy jedynie przy krytycznym sukcesie.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Stworzenia i przedmioty w scenie mogą mówić. Układając scenariusz, musisz wypowiedzieć kwestie każdej postaci. Zaklęcie odpowiednio zmienia twój głos dla każdej roli.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Jak na 6. randze, lecz czas trwania jest nieograniczony.</p>"
                 },
                 "Telekinetic Haul (At Will)": {
-                    "name": "Telekinetyczny Udźwig (Do woli)",
-                    "description": "<p>You move the target up to 20 feet, potentially suspending it in midair. When you Sustain the Spell, you can do so again, or you can choose a different eligible target to move.</p>"
+                    "name": "Telekinetyczny Udźwig (do woli)",
+                    "description": "<p>Przemieszczasz cel o maksymalnie 20 stóp. Możesz pozostawić go zawieszonego w powietrzu. Gdy Podtrzymujesz zaklęcie, możesz powtórzyć ten ruch lub wybrać i przemieścić inny cel spełniający warunki zaklęcia.</p>"
                 },
                 "Telekinetic Maneuver (At Will)": {
-                    "name": "Telekinetyczny Manewr (Do woli)",
+                    "name": "Telekinetyczny Manewr (do woli)",
                     "description": "<p>Porywem telekinetycznej mocy poruszasz wroga lub przedmiot, który ma przy sobie. Możesz spróbować wykonać wobec celu akcję Rozbrojenie, Pchnięcie lub Przewracanie, zastępując test Atletyki rzutem na atak zaklęciem.</p>"
                 },
                 "Mage Hand": {
@@ -5120,7 +5120,7 @@
                     "name": "Przygotowywane Zaklęcia Czarodzieja"
                 },
                 "Wizard School Spells": {
-                    "name": "Zaklęcia Szkoły Czarodziejów"
+                    "name": "Zaklęcia Szkoły Czarodzieja"
                 },
                 "Feeblemind": {
                     "name": "Otępienie",
@@ -5260,7 +5260,7 @@
                     "name": "Sztylet"
                 },
                 "Keen Eyes": {
-                    "name": "Bystre Oczy",
+                    "name": "Bystry Wzrok",
                     "description": "<p>Ruby gains a +2 circumstance bonus when using the [[/act seek]] action to find @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} or @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty} creatures within 30 feet. When she targets an opponent that's @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} or hidden, she reduces the DC of the flat check to @Check[flat|dc:3] for a concealed target or @Check[flat|dc:9] for a hidden one.</p>"
                 },
                 "Daring Gambit": {
@@ -5293,8 +5293,8 @@
                 },
                 "Disintegrate": {
                     "name": "Dezintegracja",
-                    "description": "<p>You fire a green ray at your target. Make a spell attack. On a hit, you deal 12d10 damage, and the target must attempt a basic Fortitude save. On a critical hit, treat the save result as one degree worse. A creature reduced to 0 HP is reduced to fine powder; its gear remains. An object you hit is destroyed (no save), regardless of Hardness, unless it's an artifact or similarly hard to destroy. A single casting can destroy no more than a 10-foot cube of matter. This automatically destroys any force construct, such as a wall of force.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d10.</p>",
-                    "target": "1 stworzenie lub przedmiot bez opieki"
+                    "description": "<p>Wystrzeliwujesz w stronę celu zielony promień. Wykonaj atak zaklęciem. Przy trafieniu zadajesz 12k10 obrażeń, a cel musi wykonać podstawowy rzut obronny na Wytrwałość. Przy trafieniu krytycznym pogorsz wynik rzutu obronnego o jeden stopień. Stworzenie, którego PW spadną do 0, rozsypuje się w drobny pył. Jego ekwipunek pozostaje nienaruszony. Trafiony przedmiot ulega zniszczeniu bez rzutu obronnego, niezależnie od Twardości, chyba że jest artefaktem lub równie trudno go zniszczyć. Jednym rzuceniem zaklęcia możesz zniszczyć najwyżej sześcian materii o boku 10 stóp. Zaklęcie automatycznie niszczy każdą konstrukcję z mocy, taką jak Ściana Mocy.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia zwiększają się o 2k10.</p>",
+                    "target": "1 stworzenie lub przedmiot bez nadzoru"
                 },
                 "Mislead": {
                     "name": "Zmylenie",
@@ -5347,8 +5347,8 @@
                     "description": "<p>Wysyłasz impuls, który wykrywa obecność magii. Dowiadujesz się jedynie, czy jest ona obecna. Możesz zignorować znaną ci magię, np. magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników.</p>\n<p>Magię iluzji wykrywasz tylko wtedy, gdy poziom jej efektu jest niższy od rangi twojego Wykrycia Magii. Przedmioty, które mają aurę iluzji, ale których wygląd nie wprowadza w błąd (np. mikstura niewidzialności), zazwyczaj wykrywasz normalnie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz szkołę magii, do której należy efekt o najwyższym poziomie wykryty w zasięgu zaklęcia. Jeśli kilka efektów jest równie silnych, MG wybiera ten, którego szkołę poznajesz.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz przybliżone położenie źródła magii o najwyższym poziomie. Podobnie jak w przypadku zmysłu nieprecyzyjnego możesz jedynie wskazać sześcian o boku 5 stóp, w którym znajduje się źródło. Jeśli jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Floating Disk": {
-                    "name": "Floating Disk",
-                    "description": "<p>A disk of magical force materializes adjacent to you. This disk is 2 feet in diameter and follows 5 feet behind you, floating just above the ground. It holds up to 5 Bulk of objects (though they must be able to fit and balance on its surface). Any objects atop the disk fall to the ground when the spell ends.</p>\n<p>The spell ends if a creature tries to ride atop the disk, if the disk is overloaded, if anyone tries to lift or force the disk higher above the ground, or if you move more than 30 feet away from the disk.</p>"
+                    "name": "Unoszący się Dysk",
+                    "description": "<p>Tuż obok ciebie pojawia się dysk z magicznej mocy. Ma 2 stopy średnicy i podąża 5 stóp za tobą, unosząc się tuż nad ziemią. Może przewozić przedmioty o łącznej Masie do 5, o ile mieszczą się na nim i da się je stabilnie ułożyć. Gdy zaklęcie się kończy, wszystkie przedmioty leżące na dysku spadają na ziemię.</p>\n<p>Zaklęcie kończy się, jeśli jakieś stworzenie spróbuje podróżować na dysku, jeśli dysk zostanie przeciążony, jeśli ktoś spróbuje go podnieść lub zmusić do uniesienia się wyżej nad ziemię albo jeśli oddalisz się od niego na więcej niż 30 stóp.</p>"
                 },
                 "Light": {
                     "name": "Światło",
@@ -5473,7 +5473,7 @@
                 },
                 "Earthbind": {
                     "name": "Wiązanie Ziemią",
-                    "description": "<p>Using the weight of earth, you hamper a target's flight, with effects based on its Fortitude save. If the creature reaches the ground safely, it doesn't take falling damage.</p>\n<hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target falls safely up to 120 feet.</p>\n<p><strong>Failure</strong> The target falls safely up to 120 feet. If it hits the ground, it can't Fly, levitate, or otherwise leave the ground for 1 round.</p>\n<p><strong>Critical Failure</strong> The target falls safely up to 120 feet. If it hits the ground, it can't Fly, levitate, or otherwise leave the ground for 1 minute.</p>"
+                    "description": "<p>Wykorzystujesz ciężar ziemi, by utrudnić celowi lot. Efekty zależą od wyniku jego rzutu obronnego na Wytrwałość. Jeśli stworzenie bezpiecznie dotrze do ziemi, nie otrzyma obrażeń od upadku.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Cel bezpiecznie opada o maksymalnie 120 stóp.</p>\n<p><strong>Porażka</strong> Cel bezpiecznie opada o maksymalnie 120 stóp. Jeśli uderzy w ziemię, przez 1 rundę nie może wykonywać akcji Latanie, lewitować ani w żaden inny sposób odrywać się od ziemi.</p>\n<p><strong>Krytyczna Porażka</strong> Cel bezpiecznie opada o maksymalnie 120 stóp. Jeśli uderzy w ziemię, przez 1 minutę nie może wykonywać akcji Latanie, lewitować ani w żaden inny sposób odrywać się od ziemi.</p>"
                 },
                 "See Invisibility": {
                     "name": "Widzenie Niewidzialności",
@@ -5560,7 +5560,7 @@
                 },
                 "Counter Performance": {
                     "name": "Kontrujący Występ",
-                    "description": "<p><strong>Trigger</strong> You or an ally within 60 feet rolls a saving throw against an auditory or visual effect.</p>\n<hr />\n<p>Your performance protects you and your allies. Roll a Performance check for a type you know: an auditory performance if the trigger was auditory, or a visual one for a visual trigger. You and allies in the area can use the better result between your Performance check and the saving throw.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Rzut obronny przeciwko efektowi słuchowemu lub wizualnemu wykonujesz ty lub sojusznik w odległości do 60 stóp od ciebie.</p>\n<hr />\n<p>Twój występ chroni ciebie i sojuszników. Wykonaj test Występów dla znanego ci rodzaju występu. Na efekt słuchowy musisz odpowiedzieć występem słuchowym, a na wizualny – wizualnym. Ty i każdy z sojuszników w obszarze możecie wybrać lepszy z dwóch wyników – twojego testu Występów lub własnego rzutu obronnego.</p>"
                 },
                 "Daze": {
                     "name": "Oszołomienie",
@@ -5804,7 +5804,7 @@
                 },
                 "Sunburst": {
                     "name": "Słoneczny Wybuch",
-                    "description": "<p>A powerful globe of searing sunlight explodes in the area, dealing 8d10 fire damage to all creatures in the area, plus 8d10 additional vitality damage to undead creatures. Each creature and object in the area must attempt a Reflex save. If the globe overlaps with an area of magical darkness, sunburst attempts to counteract the darkness effect.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature or object is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage.</p>\n<p><strong>Critical Failure</strong> The creature takes full damage. If it's a creature, it becomes @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} permanently.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The fire damage increases by 1d10, and the vitality damage against undead increases by 1d10.</p>"
+                    "description": "<p>Na obszarze zaklęcia wybucha potężna kula palącego światła słonecznego. Zadaje wszystkim stworzeniom na tym obszarze 8k10 obrażeń od ognia, a nieumarłym dodatkowo 8k10 obrażeń od witalności. Każde stworzenie i każdy przedmiot na tym obszarze musi wykonać rzut obronny na Refleks. Jeśli kula choć częściowo pokrywa się z obszarem magicznej ciemności, Słoneczny Wybuch próbuje przeciwdziałać efektowi ciemności.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na stworzenie ani przedmiot.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia.</p>\n<p><strong>Krytyczna Porażka</strong> Cel otrzymuje pełne obrażenia. Jeśli jest stworzeniem, na stałe zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony}.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia od ognia wzrastają o 1k10, a obrażenia od witalności zadawane nieumarłym o 1k10.</p>"
                 },
                 "Scintillating Safeguard": {
                     "name": "Migające Zabezpieczenie",
@@ -5813,7 +5813,7 @@
                 },
                 "Breath of Life": {
                     "name": "Oddech Życia",
-                    "description": "<p><strong>Trigger</strong> A living creature within range would die.</p>\n<hr />\n<p>Your blessing revives a creature at the moment of its death. You prevent the target from dying and restore Hit Points to the target equal to 4d8 plus your spellcasting ability modifier. You can't use <em>breath of life</em> if the triggering effect was @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{Dezintegracja} or a death effect.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Żywe stworzenie w zasięgu miałoby zginąć.</p>\n<hr />\n<p>Twoje błogosławieństwo przywraca stworzenie do życia w chwili, gdy miałoby umrzeć. Zapobiegasz śmierci celu i przywracasz mu PW w liczbie równej 4k8 plus modyfikator twojego atrybutu rzucania zaklęć. Nie możesz użyć <em>Oddechu Życia</em>, jeśli reakcję miałaby wywołać @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{Dezintegracja} lub efekt śmierci.</p>"
                 },
                 "Tongues": {
                     "name": "Języki"
@@ -5827,8 +5827,8 @@
                     "description": "<p>Rozbudzasz w celu ducha bohaterstwa. Zyskuje on premię statusową +1 do rzutów na atak, testów Percepcji, rzutów obronnych i testów umiejętności.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Premia statusowa wzrasta do +2.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Premia statusowa wzrasta do +3.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.l9HRQggofFGIxEse]{Efekt Zaklęcia: Bohaterstwo}</p>"
                 },
                 "Searing Light": {
-                    "name": "Searing Light",
-                    "description": "<p>You shoot a blazing ray of light tinged with holy energy. Make a ranged spell attack. The ray deals 5d6 fire damage. If the target is a fiend or undead, you deal an extra 5d6 spirit damage.</p>\n<p>If the light passes through an area of magical darkness or targets a creature affected by magical darkness, <em>searing light</em> attempts to counteract the darkness. If you need to determine whether the light passes through an area of darkness, draw a line between yourself and the spell's target</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes double fire damage, as well as double spirit damage if a fiend or undead.</p>\n<p><strong>Success</strong> The target takes full damage</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The fire damage increases by 2d6, and the spirit damage against fiends and undead increases by 2d6.</p>\n<p>@Damage[((@item.level*2)-1)d6[spirit]]{Scaling Spirit Damage}</p>"
+                    "name": "Palące Światło",
+                    "description": "<p>Wystrzeliwujesz płomienny promień światła nasycony świętą energią. Wykonaj atak dystansowy zaklęciem. Promień zadaje 5k6 obrażeń od ognia. Jeśli celem jest czart lub nieumarły, zadajesz dodatkowo 5k6 obrażeń duchowych.</p>\n<p>Jeśli promień przechodzi przez obszar magicznej ciemności lub jego celem jest stworzenie objęte jej działaniem, <em>Palące Światło</em> próbuje przeciwdziałać ciemności. Aby ustalić, czy promień przechodzi przez obszar ciemności, poprowadź linię od siebie do celu zaklęcia.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje podwójne obrażenia od ognia, a jeśli jest czartem lub nieumarłym, również podwójne obrażenia duchowe.</p>\n<p><strong>Sukces</strong> Cel otrzymuje pełne obrażenia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia od ognia wzrastają o 2k6, a obrażenia duchowe zadawane czartom i nieumarłym wzrastają o 2k6.</p>\n<p>@Damage[((@item.level*2)-1)d6[spirit]]{Obrażenia duchowe zależne od rangi zaklęcia}</p>"
                 },
                 "Consecrate": {
                     "name": "Konsekracja",
@@ -5945,7 +5945,7 @@
         "Shadow Hooks": {
             "name": "Shadow Hooks",
             "disable": "<p>@Check[thievery|dc:50] (legendary) to disable the trap's sensors</p>",
-            "stealth": "<p>(legendarny)</p>",
+            "stealth": "<p>(legenda)</p>",
             "descriptionHazard": "<p>Hooks of solidified shadow extend from the walls, hook into creatures, and pull, tearing them open.</p>",
             "items": {
                 "Tearing Hooks": {
@@ -5961,7 +5961,7 @@
             "name": "Shadow Lash",
             "disable": "<p>@Check[arcana|dc:46] (legendary) to drain the magic from each shadow lash or @Check[thievery|dc:48] (legendary) to disable each shadow lash</p>",
             "routine": "<p>(8 actions) This trap loses 2 actions each turn for each disabled shadow lash. Each shadow lash has 2 actions it can use to perform the following actions.</p>",
-            "stealth": "<p>(legendarny)</p>",
+            "stealth": "<p>(legenda)</p>",
             "descriptionHazard": "<p>Four pillars manifest shadow lashes that attack intruders.</p>",
             "items": {
                 "Long-Rage Lash": {
@@ -5969,7 +5969,7 @@
                     "description": "<p>The lash lengthens, increasing its reach to 60 feet, and makes a lash Strike. The lash's length then reverts to normal.</p>"
                 },
                 "Manifest": {
-                    "name": "Zmaterializuj",
+                    "name": "Objawienie",
                     "description": "<p><strong>Trigger</strong> A creature other than Kemnebi enters the chamber</p>\n<hr />\n<p><strong>Effect</strong> Four pillars manifest a writhing whip composed of solidified shadows. The trap then rolls initiative.</p>"
                 },
                 "Lash": {
@@ -6212,7 +6212,7 @@
                 },
                 "Full Plate": {
                     "name": "Pełna Zbroja Płytowa",
-                    "description": "<p>Zbroja płytowa składa się z połączonych ze sobą płyt, które otaczają niemal całe ciało stalową skorupą. Jest kosztowna i ciężka, a osoba ją nosząca często potrzebuje pomocy, aby ją prawidłowo założyć, ale zapewnia jedną z najlepszych form ochrony, jakie może zapewnić zbroja. Komplet tej zbroi zawiera podszewkę z wyściełanej zbroi oraz parę rękawic.</p>"
+                    "description": "<p>Pełna zbroja płytowa składa się z zazębiających się płyt, które okrywają niemal całe ciało stalowym pancerzem. Jest droga i ciężka, a jej prawidłowe założenie często wymaga czyjejś pomocy. Niewiele zbroi dorównuje jej jednak pod względem ochrony. Do zbroi dołączono zakładaną pod spód przeszywalnicę i parę rękawic.</p>"
                 },
                 "6mXwNSo7lB8MtcDs": {
                     "name": "Kopia"
@@ -6257,7 +6257,7 @@
                     "name": "Przygotowywane Zaklęcia Czarodzieja"
                 },
                 "Wizard School Spells": {
-                    "name": "Zaklęcia Szkoły Czarodziejów"
+                    "name": "Zaklęcia Szkoły Czarodzieja"
                 },
                 "Feeblemind": {
                     "name": "Otępienie",
@@ -6447,7 +6447,7 @@
                 },
                 "Spiritual Epidemic": {
                     "name": "Duchowa Epidemia",
-                    "description": "<p>You curse the target, sapping its spirit and leaving a contagious trap in its essence. The target must attempt a Will save. Any creature that casts a divine or occult spell on the target while it's affected is targeted by spiritual epidemic and must also attempt a Will save. The curse continues to spread in this way.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2} for 1 round.</p>\n<p><strong>Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2} for 1 minute and @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} permanently.</p>\n<p><strong>Critical Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 3} for 1 minute and @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2} permanently.</p>"
+                    "description": "<p>Rzucasz na cel klątwę, która osłabia jego ducha i pozostawia w jego esencji zaraźliwą pułapkę. Cel wykonuje rzut obronny na Wolę. Każde stworzenie, które rzuci na niego zaklęcie boskie lub okultystyczne, gdy klątwa działa, samo staje się celem Duchowej Epidemii i również wykonuje rzut obronny na Wolę. W ten sposób klątwa szerzy się dalej.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Cel zyskuje stany @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2} i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 2} na 1 rundę.</p>\n<p><strong>Porażka</strong> Cel zyskuje stany @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2} i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 2} na 1 minutę oraz stany @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} na stałe.</p>\n<p><strong>Krytyczna Porażka</strong> Cel zyskuje stany @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2} i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 3} na 1 minutę oraz stany @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2} i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 2} na stałe.</p>"
                 },
                 "Divine Vessel": {
                     "name": "Boskie Naczynie",
@@ -6455,8 +6455,8 @@
                     "duration": "1 minuta"
                 },
                 "Finger of Death": {
-                    "name": "Finger of Death",
-                    "description": "<p>You point your finger toward the target and speak a word of slaying. You deal 70 void damage to the target. If the damage from <em>finger of death</em> reduces the target to 0 Hit Points, the target dies instantly.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 10.</p>",
+                    "name": "Palec Śmierci",
+                    "description": "<p>Wskazujesz cel palcem i wypowiadasz słowo zagłady. Zadajesz celowi 70 obrażeń od pustki. Jeśli obrażenia od <em>Palca Śmierci</em> obniżą PW celu do 0, cel natychmiast umiera.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia zwiększają się o 10.</p>",
                     "target": "1 żywe stworzenie"
                 },
                 "Zealous Conviction": {
@@ -6503,8 +6503,8 @@
                     }
                 },
                 "Restore Senses": {
-                    "name": "Restore Senses",
-                    "description": "<p>You attempt to counteract a single effect imposing the @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} or @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} conditions on the target, restoring its vision or hearing. This can counteract both temporary magic and permanent consequences of magic, but it doesn't cure someone who does not have the sense due to some natural state or effect, such as from birth or from a non-magical wound or toxin.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> The spell's range increases to 30 feet, and you can target up to 10 creatures. You can choose the effect to counteract separately for each selected creature.</p>",
+                    "name": "Przywrócenie Zmysłów",
+                    "description": "<p>Aby przywrócić celowi wzrok lub słuch, próbujesz przeciwdziałać jednemu efektowi, który nadaje mu stan @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} lub @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły}. Zaklęcie może przeciwdziałać zarówno tymczasowej magii, jak i trwałym następstwom działania magii. Nie przywróci jednak zmysłu osobie, która jest go pozbawiona z przyczyn naturalnych, np. od urodzenia albo wskutek niemagicznej rany lub toksyny.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Zasięg zaklęcia wzrasta do 30 stóp. Możesz obrać za cel do 10 stworzeń. Dla każdego z nich możesz osobno wybrać efekt, któremu chcesz przeciwdziałać.</p>",
                     "target": "1 stworzenie",
                     "heightening": {
                         "6": {
@@ -6627,7 +6627,7 @@
             "name": "Soul-Drinking Spirit Collectors",
             "disable": "<p>@Check[religion|dc:47] (legendary) to sever the connection between Urgathoa and each spirit collector, @Check[thievery|dc:50] (legendary) to deactivate each spirit collector, or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (9th rank; counteract DC 50) to counteract each spirit collector</p>",
             "routine": "<p>(4 actions) This trap loses 1 action each turn for each disabled spirit collector. Each spirit collector uses 1 action to drain the souls of all creatures within 30 feet, dealing @Damage[(4d10+20)[force]] damage (@Check[fortitude|dc:46|basic]). On a failed save, a creature becomes @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1} and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} or increases their drained and stupefied conditions by 1 (by 2 on a critical failure).</p>",
-            "stealth": "<p>(legendarny)</p>",
+            "stealth": "<p>(legenda)</p>",
             "descriptionHazard": "<p>Four spirit collectors drain the souls from nearby creatures.</p>",
             "items": {
                 "Repulse": {
@@ -6640,7 +6640,7 @@
             "name": "Spiraling Comets",
             "hpDetails": "Per comet",
             "disable": "<p>@Check[religion|dc:42] (master) to command each comet to disperse with Pharasmin prayers, or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (8th rank; counteract DC 42) to counteract each comet</p>",
-            "reset": "<p>The trap resets after 1 hour.</p>",
+            "reset": "<p>Pułapka uzbraja się ponownie po 1 godzinie.</p>",
             "routine": "<p>(3 action) The trap loses 1 action each turn for each comet disabled, counteracted, or destroyed. Each comet uses 1 action to attack the nearest intruder with a comet Strike.</p>",
             "stealth": "<p>(mistrz)</p>",
             "descriptionHazard": "<p>Three blue comets orbiting the room turn red and attack when intruders enter.</p>",
@@ -7033,8 +7033,8 @@
                 },
                 "Plane Shift (to the Universe, Void, or Netherworld only)": {
                     "name": "Plane Shift (to the Universe, Void, or Netherworld only)",
-                    "description": "<p>You and your allies traverse the barriers between planes of existence. The targets move to another plane, such as the Plane of Fire, the Netherworld, or the Outer Rifts. You must have specific knowledge of the destination plane and use a magic tuning fork created from material from that plane as a focus for the spell. While the tuning forks for most prominent planes are uncommon, just like the spell plane shift, more obscure planes and demiplanes often have rare tuning forks. The spell is highly imprecise, and you appear 1d20x25 miles from the last place one of the targets (of your choice) was located the last time that target traveled to the plane. If it's the first time traveling to a particular plane for all targets, you appear at a random location on the plane. Plane shift doesn't provide a means of return travel, though casting plane shift again allows you to return to your previous plane unless there are extenuating circumstances.</p>",
-                    "target": "1 dobrowolna istota lub do 8 dobrowolnych istot trzymających się za ręce"
+                    "description": "<p>Ty i twoi sojusznicy przekraczacie bariery między planami egzystencji. Cele przenoszą się na inny plan, np. na Plan Ognia, do Podświata lub do Zewnętrznych Szczelin. Musisz mieć konkretne informacje o planie docelowym i użyć jako ogniska zaklęcia magicznego kamertonu wykonanego z materiału pochodzącego z tego planu. Kamertony do większości znanych planów są niepospolite, podobnie jak samo zaklęcie Przeniesienie Między Planami. Kamertony do mniej znanych planów i półplanów często są rzadkie. Zaklęcie jest bardzo nieprecyzyjne. Wybierz jeden z celów. Pojawiacie się w odległości 1k20 × 25 mil od miejsca, w którym ten cel zakończył swój ostatni pobyt na danym planie. Jeśli wszystkie cele podróżują tam po raz pierwszy, pojawiacie się w losowym miejscu na tym planie. Przeniesienie Między Planami nie zapewnia podróży powrotnej, choć ponowne rzucenie tego zaklęcia pozwala wrócić na poprzedni plan, o ile nie przeszkodzą wam wyjątkowe okoliczności.</p>",
+                    "target": "1 chętne stworzenie lub do 8 chętnych stworzeń trzymających się za ręce"
                 },
                 "True Seeing": {
                     "name": "Prawdziwe Widzenie",
@@ -7109,7 +7109,7 @@
             "disable": "<p>@Check[arcana|dc:48], @Check[nature|dc:48], @Check[occultism|dc:48], or @Check[religion|dc:48] (master) four times on the Fiendflame Cage to calm it through ritual incantations</p>",
             "reset": "<p>The trap resets after 24 hours.</p>",
             "routine": "<p>(2 actions) On its initiative, the Fiendflame Cage uses 1 action to release a wave of hellfire, dealing @Damage[(2d10+12)[spirit],(2d10+12)[fire]|traits:unholy]{2d10+12 spirit damage and 2d10+12 fire damage} to all creatures in a @Template[burst|distance:15]{15-foot-radius burst} (@Check[reflex|dc:47|basic]). The Fiendflame Cage uses its second action to release a wave of holy light, dealing @Damage[(2d10+12)[spirit],(2d10+12)[fire]|traits:holy]{2d10+12 spirit damage and 2d10+12 fire damage} to all creatures in a @Template[burst|distance:15]{15-foot-radius burst} (@Check[reflex|dc:47|basic]).</p>",
-            "stealth": "<p>(legendarny)</p>",
+            "stealth": "<p>(legenda)</p>",
             "descriptionHazard": "<p>The Fiendflame Cage is uncontrolled, releasing holy light and hellfire in the area.</p>",
             "items": {
                 "Smite": {
@@ -7158,7 +7158,7 @@
                     "description": "<p>A ravener senses the spiritual essence of living and undead creatures within the listed range. Creatures whose material bodies are one unit with their souls, like celestials and fiends, appear brighter to this sense.</p>"
                 },
                 "Attack of Opportunity (Jaws Only)": {
-                    "name": "Atak Okazyjny (Tylko Szczęki)",
+                    "name": "Atak Okazyjny (Tylko Szczękami)",
                     "description": "<p>Jaws only.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.AttackOfOpportunity]</p>"
                 },
                 "Cowering Fear": {
@@ -7203,7 +7203,7 @@
             "hpDetails": "Per Eye",
             "disable": "<p>@Check[religion|dc:48] (legendary) to disenchant each eye through prayer or @Check[thievery|dc:48] (legendary) to disable each eye</p>",
             "routine": "<p>(1 action) The trap shoots a concentrated beam of fire at a random intruder. The trap makes an eye beam Strike. If one of Urgathoa's eyes has been disabled, this Strike deals half damage.</p>",
-            "stealth": "<p>(legendarny)</p>",
+            "stealth": "<p>(legenda)</p>",
             "descriptionHazard": "<p>A statue of Urgathoa fires eye beams at intruders.</p>",
             "items": {
                 "Glare": {
@@ -7211,7 +7211,7 @@
                     "description": "<p><strong>Trigger</strong> A creature other than Kemnebi enters the chamber</p>\n<hr />\n<p><strong>Effect</strong> The trap shoots a concentrated beam of fire at the triggering creature. The trap makes an eye beam Strike. If one of Urgathoa's eyes has been disabled, this Strike deals half damage. The trap then rolls initiative.</p>"
                 },
                 "Eye Beam": {
-                    "name": "Eye Beam"
+                    "name": "Promień z Oka"
                 }
             }
         },
@@ -7288,7 +7288,7 @@
                     "name": "Przygotowywane Zaklęcia Czarodzieja"
                 },
                 "Wizard School Spells": {
-                    "name": "Zaklęcia Szkoły Czarodziejów"
+                    "name": "Zaklęcia Szkoły Czarodzieja"
                 },
                 "Feeblemind": {
                     "name": "Otępienie",
@@ -7394,7 +7394,7 @@
                 "athletics": {
                     "special": {
                         "0": {
-                            "label": "do chwytania"
+                            "label": "do Chwytania"
                         }
                     }
                 }
@@ -7474,11 +7474,11 @@
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Searing Light": {
-                    "name": "Searing Light",
-                    "description": "<p>You shoot a blazing ray of light tinged with holy energy. Make a ranged spell attack. The ray deals 5d6 fire damage. If the target is a fiend or undead, you deal an extra 5d6 spirit damage.</p>\n<p>If the light passes through an area of magical darkness or targets a creature affected by magical darkness, <em>searing light</em> attempts to counteract the darkness. If you need to determine whether the light passes through an area of darkness, draw a line between yourself and the spell's target</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes double fire damage, as well as double spirit damage if a fiend or undead.</p>\n<p><strong>Success</strong> The target takes full damage</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The fire damage increases by 2d6, and the spirit damage against fiends and undead increases by 2d6.</p>\n<p>@Damage[((@item.level*2)-1)d6[spirit]]{Scaling Spirit Damage}</p>"
+                    "name": "Palące Światło",
+                    "description": "<p>Wystrzeliwujesz płomienny promień światła nasycony świętą energią. Wykonaj atak dystansowy zaklęciem. Promień zadaje 5k6 obrażeń od ognia. Jeśli celem jest czart lub nieumarły, zadajesz dodatkowo 5k6 obrażeń duchowych.</p>\n<p>Jeśli promień przechodzi przez obszar magicznej ciemności lub jego celem jest stworzenie objęte jej działaniem, <em>Palące Światło</em> próbuje przeciwdziałać ciemności. Aby ustalić, czy promień przechodzi przez obszar ciemności, poprowadź linię od siebie do celu zaklęcia.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje podwójne obrażenia od ognia, a jeśli jest czartem lub nieumarłym, również podwójne obrażenia duchowe.</p>\n<p><strong>Sukces</strong> Cel otrzymuje pełne obrażenia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia od ognia wzrastają o 2k6, a obrażenia duchowe zadawane czartom i nieumarłym wzrastają o 2k6.</p>\n<p>@Damage[((@item.level*2)-1)d6[spirit]]{Obrażenia duchowe zależne od rangi zaklęcia}</p>"
                 },
                 "Invisibility (At Will)": {
-                    "name": "Niewidzialność (Do woli)",
+                    "name": "Niewidzialność (do woli)",
                     "description": "<p>Otulony iluzją cel staje się @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}. Jest @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty} dla wszystkich stworzeń. Mogą one jednak próbować go odnaleźć. Względem tych, które go odnajdą, jest jedynie @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty}. Zaklęcie wygasa, gdy tylko cel zakończy wrogą akcję.</p>\n<hr />\n<p><strong>Wzmocnienie (4. ranga)</strong> Zaklęcie trwa 1 minutę i nie kończy się, gdy cel wykona wrogą akcję.</p>"
                 },
                 "mKNSE9q3LtnCb49y": {
@@ -7528,7 +7528,7 @@
                 },
                 "Teleport": {
                     "name": "Teleportacja",
-                    "description": "<p>You and the targets are instantly transported to any location within range, as long as you can identify the location precisely both by its position relative to your starting position and by its appearance (or other identifying features). Incorrect knowledge of the location's appearance usually causes the spell to fail, but it could instead lead to teleporting to an unwanted location or some other unusual mishap determined by the GM. Teleport is not precise over great distances. The targets appear at a distance from the intended destination equal to roughly 1 percent of the total distance traveled, in a direction determined by the GM. For short journeys, this lack of precision is irrelevant, but for long distances this could be up to 1 mile.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> You and the other targets can travel to any location within 1,000 miles.</p>\n<p><strong>Heightened (8th)</strong> You and the other targets can travel to any location on the same planet. If you travel more than 1,000 miles, you arrive only 10 miles off target.</p>\n<p><strong>Heightened (9th)</strong> You and the other targets can travel to any location on another planet within the same solar system. Assuming you have accurate knowledge of the location's position and appearance, you arrive on the new planet 100 miles off target.</p>\n<p><strong>Heightened (10th)</strong> As the 9th-rank version, but you and the other targets can travel to any planet within the same galaxy.</p>"
+                    "description": "<p>Ty i pozostałe cele natychmiast przenosicie się w dowolne miejsce w zasięgu. Musisz umieć dokładnie określić zarówno jego położenie względem punktu wyjścia, jak i wygląd (lub inne cechy rozpoznawcze). Błędne wyobrażenie o wyglądzie miejsca docelowego zwykle sprawia, że zaklęcie zawodzi, ale może też doprowadzić do teleportacji w niewłaściwe miejsce lub innego niezwykłego wypadku ustalonego przez MG. Na dużych odległościach Teleportacja jest niedokładna. Cele pojawiają się w odległości około 1 procenta przebytej drogi od zamierzonego miejsca, w kierunku wybranym przez MG. Przy krótkich podróżach błąd jest bez znaczenia, ale przy długich może wynieść nawet 1 milę.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Ty i pozostałe cele możecie przenieść się w dowolne miejsce w promieniu 1 000 mil.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Ty i pozostałe cele możecie przenieść się w dowolne miejsce na tej samej planecie. Jeśli pokonacie ponad 1 000 mil, pojawicie się zaledwie 10 mil od zamierzonego miejsca.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Ty i pozostałe cele możecie przenieść się w dowolne miejsce na innej planecie w tym samym układzie słonecznym. Jeśli dokładnie znasz położenie i wygląd miejsca docelowego, pojawicie się na nowej planecie 100 mil od niego.</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Jak w wersji 9. rangi, ale ty i pozostałe cele możecie przenieść się na dowolną planetę w tej samej galaktyce.</p>"
                 },
                 "Wall of Ice": {
                     "name": "Ściana Lodu",
@@ -7665,7 +7665,7 @@
                 },
                 "Electric Arc": {
                     "name": "Łuk Elektryczny",
-                    "description": "<p>An arc of lightning leaps from one target to another. You deal electricity damage equal to 1d4 plus your spellcasting ability modifier.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d4.</p>"
+                    "description": "<p>Łuk błyskawicy przeskakuje z jednego celu na drugi. Zadajesz obrażenia od elektryczności równe 1k4 plus modyfikator twojego atrybutu rzucania zaklęć.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k4.</p>"
                 },
                 "Mage Hand": {
                     "name": "Magiczna Dłoń",
@@ -7825,7 +7825,7 @@
                 },
                 "Divine Decree": {
                     "name": "Boski Dekret",
-                    "description": "<p>Wypowiadasz potężną litanię swojej wiary, nakaz, który szkodzi tym, którzy sprzeciwiają się twoim ideałom. Zadajesz 7k10 obrażeń duchowych swoim wrogom w obszarze; każdy wróg musi wykonać rzut obronny na Wytrwałość.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia i jest @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabione 2} przez 1 minutę.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia i jest osłabione 2 na 1 minutę. Jeśli znajdujesz się na swoim planie macierzystym, a stworzenie nie, zostaje ono odesłane na swój plan macierzysty. Stworzenie na poziomie 10 lub niższym musi również wykonać rzut obronny na Wolę lub zostanie @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowane} na 1 minutę; jeśli rzut zakończy się krytyczną porażką, umiera (jest to efekt śmierci).</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k10, a poziom stworzeń, które muszą wykonać drugą próbę rzutu obronnego w przypadku krytycznej porażki, wzrasta o 2.</p>"
+                    "description": "<p>Wygłaszasz potężną litanię zgodnie z nakazami swojej wiary. To dekret godzący w tych, którzy sprzeciwiają się twoim ideałom. Zadajesz wrogom na obszarze zaklęcia 7k10 obrażeń duchowych. Każdy wróg musi wykonać rzut obronny na Wytrwałość.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2} na 1 minutę.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia i zyskuje stan Osłabiony 2 na 1 minutę. Jeśli znajdujesz się na swoim planie macierzystym, a stworzenie jest poza swoim, wraca ono na swój plan macierzysty. Stworzenie na 10. lub niższym poziomie musi ponadto odnieść sukces w rzucie obronnym na Wolę, inaczej zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} na 1 minutę. Przy krytycznej porażce umiera (jest to efekt śmierci).</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k10, a maksymalny poziom stworzeń, które po krytycznej porażce muszą wykonać drugi rzut obronny, wzrasta o 2.</p>"
                 },
                 "True Seeing (Constant)": {
                     "name": "Prawdziwe Widzenie (stałe)",
@@ -7909,7 +7909,7 @@
                     "time": "1 minuta"
                 },
                 "Charm (At Will)": {
-                    "name": "Zauroczenie (Do woli)"
+                    "name": "Zauroczenie (do woli)"
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
@@ -7989,7 +7989,7 @@
                 },
                 "Electric Arc": {
                     "name": "Łuk Elektryczny",
-                    "description": "<p>An arc of lightning leaps from one target to another. You deal electricity damage equal to 1d4 plus your spellcasting ability modifier.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d4.</p>"
+                    "description": "<p>Łuk błyskawicy przeskakuje z jednego celu na drugi. Zadajesz obrażenia od elektryczności równe 1k4 plus modyfikator twojego atrybutu rzucania zaklęć.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k4.</p>"
                 },
                 "Magic Missile": {
                     "name": "Magiczny Pocisk",
@@ -8031,7 +8031,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p>\n<p><strong>Requirements</strong> Yulthruk hasn't acted yet on his turn</p>\n<hr />\n<p><strong>Effect</strong> On his turn Yulthruk can Cast a Spell he's prepared and already cast this day without spending a spell slot. Yulthruk must still meet the spell's other requirements.</p>"
                 },
                 "Ghast Fever": {
-                    "name": "Gorączka Ghasta",
+                    "name": "Gorączka Ghastów",
                     "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:28]</p>\n<hr />\n<p><strong>Stage 1</strong> carrier with no ill effect (1 day)</p>\n<p><strong>Stage 2</strong> @Damage[3d8[void]] damage and regains half as many Hit Points from all healing (1 day)</p>\n<p><strong>Stage 3</strong> as stage 2 (1 day)</p>\n<p><strong>Stage 4</strong> @Damage[3d8[void]] damage and gains no benefit from healing (1 day)</p>\n<p><strong>Stage 5</strong> as stage 4 (1 day)</p>\n<p><strong>Stage 6</strong> dead, and rises as a @UUID[Compendium.pf2e.pathfinder-bestiary.Actor.VC7rtYR4hLxwg7WZ]{Ghast} the next midnight</p>"
                 },
                 "Paralysis": {
@@ -8065,8 +8065,8 @@
                     "name": "Boskie Zaklęcia Skupienia"
                 },
                 "Finger of Death": {
-                    "name": "Finger of Death",
-                    "description": "<p>You point your finger toward the target and speak a word of slaying. You deal 70 void damage to the target. If the damage from <em>finger of death</em> reduces the target to 0 Hit Points, the target dies instantly.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 10.</p>",
+                    "name": "Palec Śmierci",
+                    "description": "<p>Wskazujesz cel palcem i wypowiadasz słowo zagłady. Zadajesz celowi 70 obrażeń od pustki. Jeśli obrażenia od <em>Palca Śmierci</em> obniżą PW celu do 0, cel natychmiast umiera.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia zwiększają się o 10.</p>",
                     "target": "1 żywe stworzenie"
                 },
                 "Planar Binding": {
@@ -8257,7 +8257,7 @@
                     "name": "Przygotowywane Zaklęcia Czarodzieja"
                 },
                 "Wizard School Spells": {
-                    "name": "Zaklęcia Szkoły Czarodziejów"
+                    "name": "Zaklęcia Szkoły Czarodzieja"
                 },
                 "Feeblemind": {
                     "name": "Otępienie",

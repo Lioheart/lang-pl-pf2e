@@ -3,7 +3,7 @@ import unittest
 from tools.check_descriptions import decode, issues, plain, spreadsheet_cell
 from tools.interface import check_text
 from tools.localize import ROLL_LABEL, ROOT, TOKEN, UI_FILES, leaves, read, square_brackets
-from tools.report import REVIEWED, stats
+from tools.report import REVIEWED, REVIEWED_BESTIARIES, stats
 
 
 class DescriptionTests(unittest.TestCase):
@@ -124,9 +124,14 @@ class DescriptionTests(unittest.TestCase):
                     for code in re.findall(r"@Localize\[([^\]]+)\]", value):
                         self.assertTrue(ui[tuple(code.split("."))].strip(), code)
 
-    def test_abomination_vaults(self):
+    def test_reviewed_bestiaries(self):
+        for pack in REVIEWED_BESTIARIES:
+            with self.subTest(pack=pack):
+                self.check_bestiary(pack)
+
+    def check_bestiary(self, pack):
         source, translated = [
-            read(ROOT / "lang" / locale / "compendium/pf2e.abomination-vaults-bestiary.json")
+            read(ROOT / "lang" / locale / f"compendium/pf2e.{pack}.json")
             for locale in ("en", "pl")
         ]
         glossary = read(ROOT / "glossary.json")
@@ -134,11 +139,20 @@ class DescriptionTests(unittest.TestCase):
         ui = dict(leaves(read(ROOT / "lang/pl/pl.json")))
         self.assertEqual(source["mapping"], translated["mapping"])
         self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        self.assertEqual(set(names), {entry["name"] for entry in source["entries"].values()})
         self.assertEqual(len(names), len(set(names.values())))
+        for key, title in source["folders"].items():
+            local_title = translated["folders"][key]
+            self.assertNotEqual(title, local_title)
+            check_text((pack, "folders", key), title, local_title)
         for key, entry in source["entries"].items():
             with self.subTest(actor=key):
                 local = translated["entries"][key]
                 self.assertEqual(local["name"], names[entry["name"]])
+                for item, card in entry.get("items", {}).items():
+                    for group in ("Dziedziny wiedzy", "Bestiariusz – Słownik Zdolności"):
+                        if card["name"] in glossary[group]:
+                            self.assertEqual(local["items"][item]["name"], glossary[group][card["name"]])
                 fields = dict(leaves(local))
                 for path, text in leaves(entry):
                     value = fields[path]
@@ -156,10 +170,24 @@ class DescriptionTests(unittest.TestCase):
                     self.assertEqual(re.findall(r"\[[^\[\]]*\]", TOKEN.sub("", text)),
                                      re.findall(r"\[[^\[\]]*\]", TOKEN.sub("", value)))
 
+    def test_age_of_ashes_abilities(self):
+        entries = read(ROOT / "lang/pl/compendium/pf2e.age-of-ashes-bestiary.json")["entries"]
+        families = read(ROOT / "glossary.json")["Bestiariusz – Słownik Zdolności Rodowych"]
+        # Te nazwy występują również w atutach postaci z innym przekładem.
+        for actor, family, ability in (("Candlaron's Echo", "Ghost", "Frightful Moan"),
+                                       ("Falrok", "Ghoul", "Swift Leap")):
+            title = families[f"({family}) {ability}"].split(") ", 1)[1]
+            self.assertEqual(entries[actor]["items"][ability]["name"], title)
+
+        # W źródle oba warianty wskazują egzekutora, choć mają różnych właścicieli.
+        for actor in ("Aluum Enforcer", "Spiritbound Aluum"):
+            shriek = entries[actor]["items"]["Soul Shriek"]
+            self.assertIn(entries[actor]["name"].casefold(), plain(shriek["description"]).casefold())
+
     def test_repeated_bestiary_descriptions(self):
         # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.
         root = ROOT / "lang"
-        pack = "pf2e.abomination-vaults-bestiary.json"
+        packs = [f"pf2e.{pack}.json" for pack in REVIEWED_BESTIARIES]
 
         def descriptions(name):
             source = read(root / "en/compendium" / name)
@@ -168,7 +196,8 @@ class DescriptionTests(unittest.TestCase):
             translated = read(root / "pl/compendium" / name)["entries"]
             for key, entry in source["entries"].items():
                 local = translated[key]
-                for field in ("publicNotes", "privateNotes", "blurb", "descriptionHazard"):
+                for field in ("publicNotes", "privateNotes", "blurb", "descriptionHazard",
+                              "disable", "reset", "routine", "stealth"):
                     if field in entry:
                         yield key, field, entry[field], local[field]
                 for item, card in entry.get("items", {}).items():
@@ -176,10 +205,11 @@ class DescriptionTests(unittest.TestCase):
                         yield key, "description", card["description"], local["items"][item]["description"]
 
         memory = {}
-        for key, field, text, value in descriptions(pack):
-            self.assertEqual(memory.setdefault((field, text), value), value, key)
+        for pack in packs:
+            for key, field, text, value in descriptions(pack):
+                self.assertEqual(memory.setdefault((field, text), value), value, (pack, key, field))
         for path in (root / "en/compendium").glob("pf2e.*.json"):
-            if path.name == pack:
+            if path.name in packs:
                 continue
             for key, field, text, value in descriptions(path.name):
                 if (field, text) not in memory:

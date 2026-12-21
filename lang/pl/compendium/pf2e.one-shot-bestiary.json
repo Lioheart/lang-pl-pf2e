@@ -71,7 +71,7 @@
                     "description": "<p>The armored cave bear Strides up to its Speed in a straight line, slamming its armored skull into every creature whose space it moves into. Each creature in this line of movement must attempt a @Check[fortitude|dc:26] save. The armored cave bear can't use Armored Charge again for [[/gmr 1d4 #Recharge Armored Charge]]{1d4 rounds}.</p><hr /><p><strong>Critical Success</strong> The creature takes no damage and stops the armored cave bear's movement.</p>\n<p><strong>Success</strong> The creature takes no damage.</p>\n<p><strong>Failure</strong> The creature takes @Damage[4d8[bludgeoning]] damage.</p>\n<p><strong>Critical Failure</strong> The creature takes @Damage[8d8[bludgeoning]] damage and is knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
                 },
                 "Mauler": {
-                    "name": "Miażdżący Cios",
+                    "name": "Miażdżyciel",
                     "description": "<p>The armored cave bear gains a +4 circumstance bonus to damage rolls against creatures it has @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}.</p>"
                 },
                 "Rush": {
@@ -129,12 +129,12 @@
                     "description": "<p>Piekielny kontrakt Auldegrunda z Alocerem.</p>"
                 },
                 "Key Ring": {
-                    "name": "Kółko na klucze",
+                    "name": "Pęk Kluczy",
                     "gmNote": "<p>Contains keys to all locks in Lionlodge.</p>"
                 },
                 "Healing Potion (Lesser)": {
                     "name": "Mikstura Leczenia (Mniejsza)",
-                    "description": "<p>Mikstura leczenia to fiolka z rubinowo-czerwonym płynem, który wywołuje mrowienie i sprawia, że rany szybko się goją. Po wypiciu eliksiru leczniczego odzyskujesz @Damage[(2d8+5)[healing]] Punktów Wytrzymałości.</p>"
+                    "description": "<p>Mikstura leczenia to rubinowoczerwony płyn zamknięty w fiolce. Podczas picia czujesz mrowienie, a twoje rany szybko się goją. Po wypiciu mikstury leczenia odzyskujesz @Damage[(2d8+5)[healing]] PW.</p>"
                 },
                 "Sleep Arrow": {
                     "name": "Strzałka Usypiająca",
@@ -419,7 +419,7 @@
                     "description": "<p>Doatara deals an extra 2d6 poison damage when she deals piercing or slashing damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} creatures.</p>"
                 },
                 "Quick Bomber": {
-                    "name": "Szybki Bombowiec",
+                    "name": "Szybki Bombardier",
                     "description": "<p>Doatara Interacts to draw a bomb, then Strikes with it.</p>"
                 },
                 "Toxic Flourish": {
@@ -448,8 +448,8 @@
                     "description": "<p>Otulony iluzją cel staje się @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}. Jest @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty} dla wszystkich stworzeń. Mogą one jednak próbować go odnaleźć. Względem tych, które go odnajdą, jest jedynie @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty}. Zaklęcie wygasa, gdy tylko cel zakończy wrogą akcję.</p>\n<hr />\n<p><strong>Wzmocnienie (4. ranga)</strong> Zaklęcie trwa 1 minutę i nie kończy się, gdy cel wykona wrogą akcję.</p>"
                 },
                 "Restore Senses": {
-                    "name": "Restore Senses",
-                    "description": "<p>You attempt to counteract a single effect imposing the @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} or @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} conditions on the target, restoring its vision or hearing. This can counteract both temporary magic and permanent consequences of magic, but it doesn't cure someone who does not have the sense due to some natural state or effect, such as from birth or from a non-magical wound or toxin.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> The spell's range increases to 30 feet, and you can target up to 10 creatures. You can choose the effect to counteract separately for each selected creature.</p>",
+                    "name": "Przywrócenie Zmysłów",
+                    "description": "<p>Aby przywrócić celowi wzrok lub słuch, próbujesz przeciwdziałać jednemu efektowi, który nadaje mu stan @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} lub @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły}. Zaklęcie może przeciwdziałać zarówno tymczasowej magii, jak i trwałym następstwom działania magii. Nie przywróci jednak zmysłu osobie, która jest go pozbawiona z przyczyn naturalnych, np. od urodzenia albo wskutek niemagicznej rany lub toksyny.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Zasięg zaklęcia wzrasta do 30 stóp. Możesz obrać za cel do 10 stworzeń. Dla każdego z nich możesz osobno wybrać efekt, któremu chcesz przeciwdziałać.</p>",
                     "target": "1 stworzenie"
                 },
                 "Detect Magic": {
@@ -499,7 +499,7 @@
                     "name": "Sztylet"
                 },
                 "Channel Smite": {
-                    "name": "Kierowane Ugodzenie",
+                    "name": "Cios Boską Energią",
                     "description": "<p><strong>Requirements</strong> Doatara expends a @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz]{Krzywda} spell</p>\n<hr />\n<p><strong>Effect</strong> Doatara makes a melee Strike and adds the <em>harm</em> spell's void damage to the Strike's damage.</p>"
                 },
                 "Poison Weapon": {
@@ -876,7 +876,7 @@
                     "name": "Boskie Zaklęcia Wrodzone"
                 },
                 "Charm (At Will)": {
-                    "name": "Zauroczenie (Do woli)",
+                    "name": "Zauroczenie (do woli)",
                     "duration": "do następnych codziennych przygotowań"
                 },
                 "Dimension Door (At Will)": {
@@ -983,7 +983,7 @@
                     "name": "Stałe Zaklęcia"
                 },
                 "+1 Status to All Saves vs. Magic": {
-                    "name": "+1 premii statusowej do wszystkich rzutów obronnych przeciwko magii"
+                    "name": "Premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii"
                 },
                 "Ward Contract": {
                     "name": "Ochrona Kontraktu",
@@ -1095,7 +1095,7 @@
             },
             "items": {
                 "Key Ring": {
-                    "name": "Kółko na klucze",
+                    "name": "Pęk Kluczy",
                     "gmNote": "<p>Carried by Auldegrund's simulacrum.</p>"
                 },
                 "TqC1uaMbn5081Gzl": {

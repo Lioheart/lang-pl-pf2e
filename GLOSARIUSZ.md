@@ -532,6 +532,25 @@ W [słowniku zdolności rodowych](lang/pl/compendium/pf2e.bestiary-family-abilit
 
 Przy przenoszeniu tłumaczenia do innego bestiariusza porównaj cały angielski opis wraz z poleceniami Foundry. Sama nazwa zdolności nie rozstrzyga o jej działaniu. Zachowaj liczby i etykiety obszarów z mapy. W podpisach rzutów tłumacz także wielowyrazowe etykiety, np. `[[/gmr 1d4 #Recharge Poisoned Breath]]{1d4 rounds}` na `[[/gmr 1d4 #Odnowienie Zatrutego Zionięcia]]{1k4 rund}`.
 
+## Era Popiołów
+
+[Indeks EN → PL](glossary.json) zawiera 130 nazw z [bestiariusza Ery Popiołów](lang/pl/compendium/pf2e.age-of-ashes-bestiary.json). Przy porównywaniu kart sprawdzaj osobno nazwę stworzenia, nazwy jego akcji i podpisy odsyłaczy do innych kompendiów.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Age of Ashes / Breachill / Citadel Altaerein | Era Popiołów / Breachill / Cytadela Altaerein | Zachowaj nazwę miasta także w dziedzinie Wiedza o Breachill. |
+| Alseta’s Ring / Alseta’s Landing / Jewelgate | Pierścień Alsety / Przystań Alsety / Klejnotowa Brama | Pomniejsza Smocza Burza obejmuje Pierścień Alsety. Upiór Aiudary powstaje m.in. w Przystani Alsety. |
+| Dragonstorm / Dragonstorm Breath | Smocza Burza / Zionięcie Smoczą Burzą | Pierwsza nazwa oznacza zagrożenie. Druga występuje także w podpisie rzutu na odnowienie zionięcia. |
+| Forge-Spurned / Soul Chain | Odtrącony przez Kuźnię / Łańcuch Dusz | W opisie broni podaj runy właściwe dla jej posiadacza. Przeklęty Odtrącony przez Kuźnię włada adamantynowym łańcuchem +2. |
+| Aluum Enforcer / Spiritbound Aluum | Aluum Egzekutor / Aluum Związany z Duchem | Oba konstrukty mają Wrzask Duszy. Porównaj polecenia obrażeń i rzutów obronnych na obu kartach. |
+| Scarlet Triad / Cinderclaw Gauntlet | Szkarłatna Triada / Rękawica Żużlowego Szponu | W nazwach członków Triady stosuj dopełniacz, np. „Agent Szkarłatnej Triady”. |
+| Shell / Shell Game / Shell Block | Pancerz / Schowanie się w Pancerzu / Blok Pancerzem | Te nazwy dotyczą groboskorupa. Magiczna osłona Dahaka to Powłoka Dahaka. |
+| Maul / Sap | Ciężki Młot / Głuszak | Tak nazywają się rodzaje broni. U lamparta *Maul* oznacza Rozszarpanie, a u drzewnych stworzeń *Sap* może oznaczać Żywicę. |
+| Frightful Moan / Swift Leap | Przerażający Jęk / Szybki Skok | Na kartach stworzeń używaj nazw z [rodowego słownika zdolności](lang/pl/compendium/pf2e.bestiary-family-ability-glossary.json). Odpowiednie atuty postaci to Przeraźliwy Jęk i Błyskawiczny Skok. |
+| Tarrasque, The Armageddon Engine / Xotani, The Firebleeder | Tarrasque, Machina Armagedonu / Xotani, Krwawiący Ogniem | Oba pomioty Rovaguga mają wspólny akapit w notatkach. Na żetonie Xotaniego pozostaje samo imię. |
+
+W nazwach wyposażenia zachowaj oznaczenia w nawiasach kwadratowych. `[Infused]` wskazuje przedmiot nasycony, a `[Applied to 4 Bolts]` oznacza, że truciznę naniesiono na cztery bełty.
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |

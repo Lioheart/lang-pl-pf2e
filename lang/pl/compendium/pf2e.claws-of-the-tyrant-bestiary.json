@@ -163,7 +163,7 @@
                     "name": "Rozproszenie Magii (Do woli)"
                 },
                 "Detect Magic (Constant)": {
-                    "name": "Wykrycie Magii (Stałe)",
+                    "name": "Wykrycie Magii (stałe)",
                     "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Hand of Fate": {
@@ -565,7 +565,7 @@
             "descriptionHazard": "<p>The spirits of community members linger on after their tragic deaths.</p>",
             "items": {
                 "Manifest": {
-                    "name": "Zmaterializuj",
+                    "name": "Objawienie",
                     "description": "<p><strong>Trigger</strong> A creature the spirits knew in life enters the haunted area</p><hr /><p><strong>Effect</strong> The spirits manifest with a terrible wailing. Each creature in the area must succeed at a @Check[will|dc:20|options:inflicts:frightened,inflicts:immobilized] save or be @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1} (or @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2} on a critical failure). Frightened creatures are @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} for as long as they remain frightened. The haunt then rolls initiative.</p>"
                 }
             }
@@ -766,7 +766,7 @@
                 },
                 "Divine Decree": {
                     "name": "Boski Dekret",
-                    "description": "<p>Wypowiadasz potężną litanię swojej wiary, nakaz, który szkodzi tym, którzy sprzeciwiają się twoim ideałom. Zadajesz 7k10 obrażeń duchowych swoim wrogom w obszarze; każdy wróg musi wykonać rzut obronny na Wytrwałość.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia i jest @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabione 2} przez 1 minutę.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia i jest osłabione 2 na 1 minutę. Jeśli znajdujesz się na swoim planie macierzystym, a stworzenie nie, zostaje ono odesłane na swój plan macierzysty. Stworzenie na poziomie 10 lub niższym musi również wykonać rzut obronny na Wolę lub zostanie @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowane} na 1 minutę; jeśli rzut zakończy się krytyczną porażką, umiera (jest to efekt śmierci).</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k10, a poziom stworzeń, które muszą wykonać drugą próbę rzutu obronnego w przypadku krytycznej porażki, wzrasta o 2.</p>"
+                    "description": "<p>Wygłaszasz potężną litanię zgodnie z nakazami swojej wiary. To dekret godzący w tych, którzy sprzeciwiają się twoim ideałom. Zadajesz wrogom na obszarze zaklęcia 7k10 obrażeń duchowych. Każdy wróg musi wykonać rzut obronny na Wytrwałość.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2} na 1 minutę.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia i zyskuje stan Osłabiony 2 na 1 minutę. Jeśli znajdujesz się na swoim planie macierzystym, a stworzenie jest poza swoim, wraca ono na swój plan macierzysty. Stworzenie na 10. lub niższym poziomie musi ponadto odnieść sukces w rzucie obronnym na Wolę, inaczej zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} na 1 minutę. Przy krytycznej porażce umiera (jest to efekt śmierci).</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k10, a maksymalny poziom stworzeń, które po krytycznej porażce muszą wykonać drugi rzut obronny, wzrasta o 2.</p>"
                 },
                 "Truespeech (Constant)": {
                     "name": "Prawdomówność (Stałe)"
@@ -1048,7 +1048,7 @@
                     "description": "<p><span class=\"action-glyph\">1</span> to <span class=\"action-glyph\">3</span></p>\n<p><strong>Frequency</strong> once per round</p><hr /><p><strong>Effect</strong> Members of the cavalry leap from their mounts and attack each enemy within 10 feet (@Check[reflex|dc:41|basic] save).</p>\n<p>The damage depends on the number of actions.</p>\n<p><span class=\"action-glyph\">1</span> @Damage[(2d12+14)[piercing], (2d12+14)[slashing],1d12[void]]{2d12+14 piercing and slashing plus 1d12 void}</p>\n<p><span class=\"action-glyph\">2</span> @Damage[(3d12+14)[piercing], (3d12+14)[slashing],1d12[void]]{3d12+14 piercing and slashing plus 1d12 void}</p>\n<p><span class=\"action-glyph\">3</span> @Damage[(4d12+14)[piercing], (4d12+14)[slashing],1d12[void]]{4d12+14 piercing and slashing plus 1d12 void}</p>"
                 },
                 "Hail of Arrows": {
-                    "name": "Hail of Arrows",
+                    "name": "Grad Strzał",
                     "description": "<p>Members of the raised cavalry draw or reload their shortbows, then launch a ranged attack in the form of a volley. This volley is a @Template[type:burst|distance:10] within 60 feet that deals @Damage[7d8[piercing]|options:area-damage] damage (@Check[reflex|dc:41|basic|options:area-effect] save). When the cavalry is reduced to 2 segments, this area decreases to a @Template[type:burst|distance:5].</p>"
                 },
                 "Trampling Charge": {

@@ -191,7 +191,7 @@
                     "description": "<p>Aliver applies a dose of poison (typically a dose of @UUID[Compendium.pf2e.equipment-srd.Item.aBOPYlfHAcXUmhF7]{Jad Olbrzymiej Osy}) to a bolt on his crossbow, then takes careful aim with the poisoned bolt and attempts a ranged Strike with his hand crossbow. If he hits, he inflicts an additional 1d6 piercing damage with the bolt as well as the poison effect.</p>"
                 },
                 "Quick Bomber": {
-                    "name": "Szybki Bombowiec",
+                    "name": "Szybki Bombardier",
                     "description": "<p>Aliver Interacts to draw a bomb, then Strikes with it.</p>"
                 }
             }
@@ -448,7 +448,7 @@
                     "description": "<p>Chertus makes a Strike with his fist and increases his reach by 5 feet for this Strike.</p>"
                 },
                 "Pummeling Flurry": {
-                    "name": "Pummeling Flurry",
+                    "name": "Grad Ciosów",
                     "description": "<p>Chertus swings his fist in a pummeling arc, then makes a fist Strike and compares the attack roll result to the AC of up to two adjacent foes. He then rolls damage and applies it to each creature he hits. This counts as two attacks for his multiple attack penalty.</p>"
                 },
                 "Snatch Weapon": {
@@ -888,7 +888,7 @@
                     "description": "<p><strong>Requirements</strong> The ghast is adjacent to the corpse of a creature that died within the last hour.</p>\n<hr />\n<p><strong>Effect</strong> The ghast devours a chunk of the corpse and regains @Damage[5d6[healing]] Hit Points.</p>\n<p>It can regain Hit Points from any given corpse only once.</p>\n<p>A ghast cultist can also scoop up a handful of maggots to feed upon if they're adjacent to the large bowl in the middle of area <strong>J1</strong>.</p>"
                 },
                 "Ghast Fever": {
-                    "name": "Gorączka Ghasta",
+                    "name": "Gorączka Ghastów",
                     "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:25]</p>\n<hr />\n<p><strong>Stage 1</strong> carrier with no ill effect (1 day)</p>\n<p><strong>Stage 2</strong> @Damage[3d8[void]] damage and regains half as many Hit Points from all healing (1 day)</p>\n<p><strong>Stage 3</strong> as stage 2 (1 day)</p>\n<p><strong>Stage 4</strong> @Damage[3d8[void]] damage and gains no benefit from healing (1 day)</p>\n<p><strong>Stage 5</strong> as stage 4 (1 day)</p>\n<p><strong>Stage 6</strong> dead, and rises as a @UUID[Compendium.pf2e.pathfinder-bestiary.Actor.VC7rtYR4hLxwg7WZ]{Ghast} the next midnight</p>"
                 },
                 "Paralysis": {
@@ -1151,8 +1151,8 @@
                 },
                 "Plane Shift (to Astral Plane, Elemental Planes, or Material Plane Only)": {
                     "name": "Plane Shift (to Astral Plane, Elemental Planes, or Material Plane Only)",
-                    "description": "<p>You and your allies traverse the barriers between planes of existence. The targets move to another plane, such as the Plane of Fire, the Netherworld, or the Outer Rifts. You must have specific knowledge of the destination plane and use a magic tuning fork created from material from that plane as a focus for the spell. While the tuning forks for most prominent planes are uncommon, just like the spell plane shift, more obscure planes and demiplanes often have rare tuning forks. The spell is highly imprecise, and you appear 1d20x25 miles from the last place one of the targets (of your choice) was located the last time that target traveled to the plane. If it's the first time traveling to a particular plane for all targets, you appear at a random location on the plane. Plane shift doesn't provide a means of return travel, though casting plane shift again allows you to return to your previous plane unless there are extenuating circumstances.</p>",
-                    "target": "1 dobrowolna istota lub do 8 dobrowolnych istot trzymających się za ręce"
+                    "description": "<p>Ty i twoi sojusznicy przekraczacie bariery między planami egzystencji. Cele przenoszą się na inny plan, np. na Plan Ognia, do Podświata lub do Zewnętrznych Szczelin. Musisz mieć konkretne informacje o planie docelowym i użyć jako ogniska zaklęcia magicznego kamertonu wykonanego z materiału pochodzącego z tego planu. Kamertony do większości znanych planów są niepospolite, podobnie jak samo zaklęcie Przeniesienie Między Planami. Kamertony do mniej znanych planów i półplanów często są rzadkie. Zaklęcie jest bardzo nieprecyzyjne. Wybierz jeden z celów. Pojawiacie się w odległości 1k20 × 25 mil od miejsca, w którym ten cel zakończył swój ostatni pobyt na danym planie. Jeśli wszystkie cele podróżują tam po raz pierwszy, pojawiacie się w losowym miejscu na tym planie. Przeniesienie Między Planami nie zapewnia podróży powrotnej, choć ponowne rzucenie tego zaklęcia pozwala wrócić na poprzedni plan, o ile nie przeszkodzą wam wyjątkowe okoliczności.</p>",
+                    "target": "1 chętne stworzenie lub do 8 chętnych stworzeń trzymających się za ręce"
                 },
                 "Shape Stone (At Will)": {
                     "name": "Kształtowanie Kamienia (Do woli)"
@@ -1168,7 +1168,7 @@
                     "description": "<p>Migoczący pył obrysowuje sylwetki stworzeń w obszarze zaklęcia. Każde z nich musi wykonać rzut obronny na Refleks. Stworzenie, którego niewidzialność tłumi to zaklęcie, zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} zamiast stanu @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}. Dotyczy to zarówno stworzeń już Niewidzialnych, jak i tych, które zostaną objęte nowym efektem niewidzialności, zanim tłumienie dobiegnie końca.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Sukces</strong> Niewidzialność celu zostaje stłumiona na 2 rundy.</p>\n<p><strong>Porażka</strong> Cel jest @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} przez 1 minutę, a jego niewidzialność zostaje stłumiona na 1 minutę.</p>\n<p><strong>Krytyczna Porażka</strong> Cel jest @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} przez 1 rundę i Zamroczony przez 10 minut. Jego niewidzialność zostaje stłumiona na 10 minut.</p>"
                 },
                 "Detect Magic (Constant)": {
-                    "name": "Wykrycie Magii (Stałe)",
+                    "name": "Wykrycie Magii (stałe)",
                     "description": "<p>Wysyłasz impuls, który wykrywa obecność magii. Dowiadujesz się jedynie, czy jest ona obecna. Możesz zignorować znaną ci magię, np. magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników.</p>\n<p>Magię iluzji wykrywasz tylko wtedy, gdy poziom jej efektu jest niższy od rangi twojego Wykrycia Magii. Przedmioty, które mają aurę iluzji, ale których wygląd nie wprowadza w błąd (np. mikstura niewidzialności), zazwyczaj wykrywasz normalnie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz szkołę magii, do której należy efekt o najwyższym poziomie wykryty w zasięgu zaklęcia. Jeśli kilka efektów jest równie silnych, MG wybiera ten, którego szkołę poznajesz.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz przybliżone położenie źródła magii o najwyższym poziomie. Podobnie jak w przypadku zmysłu nieprecyzyjnego możesz jedynie wskazać sześcian o boku 5 stóp, w którym znajduje się źródło. Jeśli jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "8B4xwRLas4rp2NnR": {
@@ -1358,7 +1358,7 @@
                 },
                 "Thunderstone (Greater)": {
                     "name": "Kamień Gromu (Większy)",
-                    "description": "<p><strong>Activate</strong> <span class=\"action-glyph\">1</span> Strike</p>\n<hr />\n<p>When this stone hits a creature or a hard surface, it explodes with a deafening bang. A thunderstone deals the listed sonic damage and sonic splash damage, and each creature within 10 feet of the space in which the stone exploded must succeed at a @Check[fortitude|dc:28|name:Greater Thunderstone|showDC:all] saving throw with the listed DC or be @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} until the end of its next turn. Many types of thunderstone grant an item bonus to attack rolls.</p>\n<p>You gain a +2 item bonus to attack rolls. The bomb deals 3d4 sonic damage and 3 sonic splash damage, and the DC is 28.</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">1</span> Atak</p>\n<hr />\n<p>Gdy ten kamyk uderza w stworzenie lub twardą powierzchnię, wybucha z ogłuszającym hukiem. Wybuchowy kamień zadaje podane obrażenia od dźwięku i obrażenia rozpryskowe od dźwięku. Każde stworzenie w promieniu 10 stóp od miejsca wybuchu musi odnieść sukces w rzucie obronnym @Check[fortitude|dc:28|name:Greater Thunderstone|showDC:all] o podanym ST. W przeciwnym razie otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} do końca swojej następnej tury. Wiele rodzajów wybuchowego kamienia zapewnia premię z przedmiotu do rzutów na atak.</p>\n<p>Zyskujesz premię z przedmiotu +2 do rzutów na atak. Bomba zadaje 3k4 obrażeń od dźwięku i 3 pkt. obrażeń rozpryskowych od dźwięku, a ST wynosi 28.</p>"
                 },
                 "Formula Book": {
                     "name": "Księga Receptur",
@@ -1396,13 +1396,13 @@
                     "name": "Pazur"
                 },
                 "Greater Acid Flask": {
-                    "name": "Większa Kolba Kwasu"
+                    "name": "Większa Fiolka Kwasu"
                 },
                 "Greater Alchemist's Fire": {
-                    "name": "Greater Alchemist's Fire"
+                    "name": "Większy Ogień Alchemiczny"
                 },
                 "Greater Thunderstone": {
-                    "name": "Greater Thunderstone"
+                    "name": "Większy Wybuchowy Kamień"
                 },
                 "Infused Items": {
                     "name": "Nasycone Przedmioty",
@@ -1425,7 +1425,7 @@
                     "description": "<p>When Kanker throws a bomb, he can maximize the bomb's explosive potential, allowing him to cause the bomb to deal 7 splash damage rather than the normal amount, and the splash damage affects every creature within 10 feet of the target.</p>"
                 },
                 "Ghast Fever": {
-                    "name": "Gorączka Ghasta",
+                    "name": "Gorączka Ghastów",
                     "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:32]</p>\n<hr />\n<p><strong>Stage 1</strong> carrier with no ill effect (1 day)</p>\n<p><strong>Stage 2</strong> @Damage[3d8[void]] damage and regains half as many Hit Points from all healing (1 day)</p>\n<p><strong>Stage 3</strong> as stage 2 (1 day)</p>\n<p><strong>Stage 4</strong> @Damage[3d8[void]] damage and gains no benefit from healing (1 day)</p>\n<p><strong>Stage 5</strong> as stage 4 (1 day)</p>\n<p><strong>Stage 6</strong> dead, and rises as a @UUID[Compendium.pf2e.pathfinder-bestiary.Actor.VC7rtYR4hLxwg7WZ]{Ghast} the next midnight</p>"
                 },
                 "Paralysis": {
@@ -1433,7 +1433,7 @@
                     "description": "<p>Any living creature hit by a ghast's attack must succeed at a @Check[fortitude|dc:32|options:inflicts:paralyzed] save or become @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}. It can attempt a new save at the end of each of its turns, and the DC cumulatively decreases by 1 on each such save.</p>"
                 },
                 "Quick Bomber": {
-                    "name": "Szybki Bombowiec",
+                    "name": "Szybki Bombardier",
                     "description": "<p>Kanker draws an alchemical bomb with an Interact action and throws it as a ranged Strike.</p>"
                 },
                 "Swift Leap": {
@@ -1643,11 +1643,11 @@
                     "description": "<p>Ukończenie projektu maga-ducha pozwala mu przejść do zaświatów.</p>\n<hr />\n<p>Kiedy duch zostaje zniszczony, formuje się ponownie po [[/br 2d4 #days]]{2k4 dniach} w obrębie miejsca, z którym jest związany, w pełni wyleczony. Duch może zostać trwale zniszczony tylko wtedy, gdy ktoś określi powód jego istnienia i naprawi to, co uniemożliwia duchowi odpoczynek.</p>"
                 },
                 "Frightful Moan": {
-                    "name": "Przeraźliwy Jęk",
+                    "name": "Przerażający Jęk",
                     "description": "<p>Duch opłakuje swój los, zmuszając każdą żywą istotę w promieniu @Template[emanation|distance:30]{30 stóp} do podjęcia próby @Check[will|dc:29|options:area-effect,inflicts:frightened] rzutu obronnego. Przy porażce, istota staje się @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszona 2} (lub @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszona 3} przy Krytycznej Porażce). Przy sukcesie, istota jest tymczasowo Niewrażliwa na przeraźliwy jęk tego ducha przez 1 minutę.</p>"
                 },
                 "Telekinetic Assault": {
-                    "name": "Telekinetyczne Natarcie",
+                    "name": "Atak Telekinetyczny",
                     "description": "<p>Duch wykrzykuje w bólu i cierpieniu, podczas gdy małe przedmioty i gruzy unoszą się w promieniu @Template[emanation|distance:30]. Istoty w tym obszarze otrzymują @Damage[6d6[bludgeoning]|options:area-damage] obrażeń, podlegając podstawowemu rzutowi obronnemu na Refleks @Check[reflex|dc:29|basic|options:area-effect].</p>"
                 }
             }
@@ -1665,7 +1665,7 @@
                     "description": "<p><strong>Trigger</strong> A creature moves into the room beyond the northern stairs</p>\n<hr />\n<p><strong>Effect</strong> A combination of biting flies and ravenous creepy-crawlies swarm the triggering creature. The creature takes @Damage[6d6[piercing]] damage (@Check[reflex|dc:30|basic] save). If the creature took any damage, it's automatically exposed to ghast fever. The hazard then rolls initiative.</p>"
                 },
                 "Ghast Fever": {
-                    "name": "Gorączka Ghasta",
+                    "name": "Gorączka Ghastów",
                     "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:30]</p>\n<hr />\n<p><strong>Stage 1</strong> carrier with no ill effect (1 day)</p>\n<p><strong>Stage 2</strong> @Damage[3d8[void]] damage and regains half as many Hit Points from all healing (1 day)</p>\n<p><strong>Stage 3</strong> as stage 2 (1 day)</p>\n<p><strong>Stage 4</strong> @Damage[3d8[void]] damage and gains no benefit from healing (1 day)</p>\n<p><strong>Stage 5</strong> as stage 4 (1 day)</p>\n<p><strong>Stage 6</strong> dead, and rises as a @UUID[Compendium.pf2e.pathfinder-bestiary.Actor.VC7rtYR4hLxwg7WZ]{Ghast} the next midnight</p>"
                 }
             }
@@ -1725,7 +1725,7 @@
                     "description": "<p>Gosreg wyczuwa mentalną esencję istoty jako precyzyjny zmysł o wymienionym zasięgu; nie może wyczuwać bezmyślnych istot za pomocą zmysłu myśli.</p>"
                 },
                 "+1 Status to All Saves vs. Magic": {
-                    "name": "+1 premii statusowej do wszystkich rzutów obronnych przeciwko magii"
+                    "name": "Premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii"
                 },
                 "Unsettled Aura": {
                     "name": "Aura Niepokoju",
@@ -1755,7 +1755,7 @@
                 },
                 "Divine Decree": {
                     "name": "Boski Dekret",
-                    "description": "<p>Wypowiadasz potężną litanię swojej wiary, nakaz, który szkodzi tym, którzy sprzeciwiają się twoim ideałom. Zadajesz 7k10 obrażeń duchowych swoim wrogom w obszarze; każdy wróg musi wykonać rzut obronny na Wytrwałość.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia i jest @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabione 2} przez 1 minutę.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia i jest osłabione 2 na 1 minutę. Jeśli znajdujesz się na swoim planie macierzystym, a stworzenie nie, zostaje ono odesłane na swój plan macierzysty. Stworzenie na poziomie 10 lub niższym musi również wykonać rzut obronny na Wolę lub zostanie @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowane} na 1 minutę; jeśli rzut zakończy się krytyczną porażką, umiera (jest to efekt śmierci).</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k10, a poziom stworzeń, które muszą wykonać drugą próbę rzutu obronnego w przypadku krytycznej porażki, wzrasta o 2.</p>"
+                    "description": "<p>Wygłaszasz potężną litanię zgodnie z nakazami swojej wiary. To dekret godzący w tych, którzy sprzeciwiają się twoim ideałom. Zadajesz wrogom na obszarze zaklęcia 7k10 obrażeń duchowych. Każdy wróg musi wykonać rzut obronny na Wytrwałość.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2} na 1 minutę.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia i zyskuje stan Osłabiony 2 na 1 minutę. Jeśli znajdujesz się na swoim planie macierzystym, a stworzenie jest poza swoim, wraca ono na swój plan macierzysty. Stworzenie na 10. lub niższym poziomie musi ponadto odnieść sukces w rzucie obronnym na Wolę, inaczej zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} na 1 minutę. Przy krytycznej porażce umiera (jest to efekt śmierci).</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k10, a maksymalny poziom stworzeń, które po krytycznej porażce muszą wykonać drugi rzut obronny, wzrasta o 2.</p>"
                 },
                 "Consecrate": {
                     "name": "Konsekracja",
@@ -1922,7 +1922,7 @@
                 },
                 "Draconic Momentum": {
                     "name": "Smoczy Impet",
-                    "description": "<p>Smok odzyskuje możliwość użycia Zionięcia za każdym razem, gdy uzyska trafienie krytyczne przy Ataku.</p>"
+                    "description": "<p>Za każdym razem, gdy smok uzyska trafienie krytyczne Atakiem, odzyskuje możliwość użycia Zionięcia.</p>"
                 },
                 "Thassilon Lore": {
                     "name": "Wiedza o Thassilon"
@@ -1958,7 +1958,7 @@
                     "description": "<p>Na wybranym stworzeniu lub przedmiocie umieszczasz swój niepowtarzalny magiczny znak o powierzchni około 1 cala kwadratowego. Nie wyrządza to żadnej szkody. Znak może być widoczny lub niewidoczny. Możesz go ukryć lub uwidocznić, dotykając celu w ramach akcji Interakcja. Znak można zmyć lub zeskrobać w ciągu 5 minut. Na stworzeniu znak samoistnie zanika w ciągu tygodnia. Im wyższa ranga wzmocnionego zaklęcia, tym dłużej utrzymuje się znak.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Znak znika po 1 miesiącu.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Znak znika po 1 roku.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Znak nigdy nie zanika.</p>"
                 },
                 "Ventriloquism (At Will)": {
-                    "name": "Brzuchomówstwo (Do woli)"
+                    "name": "Brzuchomówstwo (do woli)"
                 },
                 "Religious Symbol of Ydersius": {
                     "name": "Symbol Religijny Ydersius",
@@ -1974,7 +1974,7 @@
                     "name": "Telepatia 100 stóp"
                 },
                 "+1 Status to All Saves vs. Magic": {
-                    "name": "+1 premii statusowej do wszystkich rzutów obronnych przeciwko magii"
+                    "name": "Premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii"
                 },
                 "+4 Status to Will Saves vs. Mental": {
                     "name": "+4 Statusu do rzutów obronnych Woli przeciwko Mentalnym"
@@ -2257,7 +2257,7 @@
                     "description": "<p><strong>Frequency</strong> once per round</p>\n<hr />\n<p><strong>Effect</strong> Tunch whistles in a way that causes the sound to manifest elsewhere, potentially distracting a foe. One target of Tunch's choice that he can see within 30 feet must attempt a @Check[will|dc:22] save or become @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} until the start of Tunch's next turn by the distracting whistling sound that seems to come from behind them. The target is then temporarily immune to Distracting Whistle for 1 hour.</p>"
                 },
                 "Quick Bomber": {
-                    "name": "Szybki Bombowiec",
+                    "name": "Szybki Bombardier",
                     "description": "<p>Tunch Interacts to draw a bomb, then Strikes with it.</p>"
                 }
             }
@@ -2350,7 +2350,7 @@
                     "name": "Iluzoryczne Przebranie (do woli)"
                 },
                 "Ventriloquism (At Will)": {
-                    "name": "Brzuchomówstwo (Do woli)"
+                    "name": "Brzuchomówstwo (do woli)"
                 },
                 "+2 Striking Serpent Dagger": {
                     "name": "+2 Striking Serpent Dagger"
@@ -2373,7 +2373,7 @@
                     "name": "Telepatia 100 stóp"
                 },
                 "+1 Status to All Saves vs. Magic": {
-                    "name": "+1 premii statusowej do wszystkich rzutów obronnych przeciwko magii"
+                    "name": "Premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii"
                 },
                 "+4 Status to Will Saves vs. Mental": {
                     "name": "+4 Statusu do rzutów obronnych Woli przeciwko Mentalnym"
@@ -2422,7 +2422,7 @@
                     "description": "<p><strong>Requirements</strong> The ghast is adjacent to the corpse of a creature that died within the last hour.</p>\n<hr />\n<p><strong>Effect</strong> The ghast devours a chunk of the corpse and regains @Damage[4d6[healing]] Hit Points.</p>\n<p>It can regain Hit Points from any given corpse only once.</p>"
                 },
                 "Ghast Fever": {
-                    "name": "Gorączka Ghasta",
+                    "name": "Gorączka Ghastów",
                     "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:22]</p>\n<hr />\n<p><strong>Stage 1</strong> carrier with no ill effect (1 day)</p>\n<p><strong>Stage 2</strong> @Damage[3d8[void]] damage and regains half as many Hit Points from all healing (1 day)</p>\n<p><strong>Stage 3</strong> as stage 2 (1 day)</p>\n<p><strong>Stage 4</strong> @Damage[3d8[void]] damage and gains no benefit from healing (1 day)</p>\n<p><strong>Stage 5</strong> as stage 4 (1 day)</p>\n<p><strong>Stage 6</strong> dead, and rises as a @UUID[Compendium.pf2e.pathfinder-bestiary.Actor.VC7rtYR4hLxwg7WZ]{Ghast} the next midnight</p>"
                 },
                 "Paralysis": {

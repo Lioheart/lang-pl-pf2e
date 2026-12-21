@@ -10,6 +10,9 @@ if __package__:
 else:
     from localize import ROOT, UI_FILES, leaves, read, unchanged_prose
 
+# Jedna lista dla indeksu nazw, wykazu postępu i kontroli powtórzeń.
+REVIEWED_BESTIARIES = ("abomination-vaults-bestiary", "age-of-ashes-bestiary")
+
 # Osobne działy zachowują różne znaczenia tego samego angielskiego hasła.
 GLOSSARY_PACKS = (
     "conditionitems", "classes", "ancestries", "heritages", "backgrounds",
@@ -17,7 +20,7 @@ GLOSSARY_PACKS = (
     "feats-srd", "spells-srd", "equipment-srd",
     "feat-effects", "spell-effects", "equipment-effects", "bestiary-ability-glossary-srd",
     "bestiary-effects", "deities", "boons-and-curses",
-    "bestiary-family-ability-glossary", "abomination-vaults-bestiary", "adventure-specific-actions",
+    "bestiary-family-ability-glossary", *REVIEWED_BESTIARIES, "adventure-specific-actions",
     "pathfinder-society-boons", "campaign-effects", "vehicles", "hazards", "kingmaker-features",
     "other-effects", "paizo-pregens", "pf2e-macros", "rollable-tables",
 )
@@ -96,7 +99,7 @@ REVIEWED = {
     "pf2e.spell-effects.json", "pf2e.spells-srd.json", "pf2e.vehicles.json",
     "pf2e.bestiary-ability-glossary-srd.json", "pf2e.bestiary-effects.json",
     "pf2e.bestiary-family-ability-glossary.json",
-    "pf2e.abomination-vaults-bestiary.json",
+    *(f"pf2e.{pack}.json" for pack in REVIEWED_BESTIARIES),
 }
 
 # Porównano wszystkie pola z EN, ale korekta językowa objęła część opisów.

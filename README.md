@@ -168,6 +168,17 @@ W źródle PF2e 8.7.2 są trzy szczegóły istotne przy prowadzeniu przygody.
 - **Wybuch Mocy** w Wybuchowej Zapadce opisuje uniknięcie obrażeń przy sukcesie. Przycisk rzutu na Wytrwałość o ST 29 ma w systemie parametr `basic`. Zachowano opis i parametr z oryginału.
 - W jednym z wariantów **Halucynacji** powtarza się akapit o krytycznym sukcesie. Oba akapity pozostały na karcie.
 
+### Era Popiołów
+
+[Bestiariusz Ery Popiołów](lang/pl/compendium/pf2e.age-of-ashes-bestiary.json) obejmuje sześć ksiąg, 103 postacie i stworzenia oraz 27 zagrożeń. Na kartach sprawdzono 1438 osadzonych wpisów, w tym 1007 pól opisu. W całym bestiariuszu są 894 odsyłacze UUID i 52 podpisy rzutów po `#`. [Glosariusz](GLOSARIUSZ.md#era-popiołów) wyjaśnia nazwy własne i znaczenie powtarzających się terminów.
+
+W PF2e 8.7.2 niektóre karty zachowują starsze nazwy zaklęć. W nazwie na karcie stosujemy przekład z przygody, a przy odsyłaczu do kompendium nazwę wskazanego zaklęcia.
+
+- Wendigo ma na karcie **Spacer w Chmurach** (*Wind Walk*). Wyzwalacz **Pędu z Wiatrem** odsyła do **Migracji** (*Migration*).
+- **Aluum Związany z Duchem** ma na karcie **Związanie Duszy** (*Bind Soul*). Jego zdolności odsyłają do **Przejęcia Duszy**. W angielskim opisie **Wrzasku Duszy** omyłkowo występuje aluum egzekutor. Polski opis wskazuje posiadacza zdolności. Obrażenia wynoszą 16k6 u aluuma związanego z duchem i 9k6 u egzekutora.
+
+Test powtórzeń porównuje pełne angielskie opisy z obu sprawdzonych bestiariuszy z wpisami we wszystkich zbiorach BN. Obejmuje też notatki i pola zagrożeń. W [wykazie postępu](POSTEP.md) poprawienie wspólnych fragmentów nie oznacza zakończenia redakcji całego zbioru.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

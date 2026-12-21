@@ -343,7 +343,7 @@
                 },
                 "Healing Potion (Lesser)": {
                     "name": "Mikstura Leczenia (Mniejsza)",
-                    "description": "<p>Mikstura leczenia to fiolka z rubinowo-czerwonym płynem, który wywołuje mrowienie i sprawia, że rany szybko się goją. Po wypiciu eliksiru leczniczego odzyskujesz @Damage[(2d8+5)[healing]] Punktów Wytrzymałości.</p>"
+                    "description": "<p>Mikstura leczenia to rubinowoczerwony płyn zamknięty w fiolce. Podczas picia czujesz mrowienie, a twoje rany szybko się goją. Po wypiciu mikstury leczenia odzyskujesz @Damage[(2d8+5)[healing]] PW.</p>"
                 },
                 "Nauseating Snare": {
                     "name": "Sidła Mdłości",
@@ -415,7 +415,7 @@
                 },
                 "Counter Performance": {
                     "name": "Kontrujący Występ",
-                    "description": "<p><strong>Trigger</strong> You or an ally within 60 feet rolls a saving throw against an auditory or visual effect.</p>\n<hr />\n<p>Your performance protects you and your allies. Roll a Performance check for a type you know: an auditory performance if the trigger was auditory, or a visual one for a visual trigger. You and allies in the area can use the better result between your Performance check and the saving throw.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Rzut obronny przeciwko efektowi słuchowemu lub wizualnemu wykonujesz ty lub sojusznik w odległości do 60 stóp od ciebie.</p>\n<hr />\n<p>Twój występ chroni ciebie i sojuszników. Wykonaj test Występów dla znanego ci rodzaju występu. Na efekt słuchowy musisz odpowiedzieć występem słuchowym, a na wizualny – wizualnym. Ty i każdy z sojuszników w obszarze możecie wybrać lepszy z dwóch wyników – twojego testu Występów lub własnego rzutu obronnego.</p>"
                 },
                 "Daze": {
                     "name": "Oszołomienie",
@@ -609,15 +609,15 @@
             "name": "Gristleburst",
             "items": {
                 "Alchemist's Tools": {
-                    "name": "Narzędzia Alchemika",
-                    "description": "<p>Ta mobilna kolekcja fiolek i chemikaliów może być używana do prostych zadań alchemicznych.</p>"
+                    "name": "Zestaw Narzędzi Alchemika",
+                    "description": "<p>Ten przenośny zestaw fiolek i odczynników służy do prostych prac alchemicznych.</p>"
                 },
                 "Formula Scraps (as Formula Book)": {
                     "name": "Świstki papieru z formułami (jako książka z formułami)",
-                    "description": "<p>Księga receptur zawiera formuły niezbędne do tworzenia przedmiotów innych niż zwykły sprzęt z tego rozdziału; postacie z klasy alchemika zazwyczaj otrzymują jedną za darmo. Każda księga receptur może zawierać receptury do 100 różnych przedmiotów. Formuły mogą być również zapisane na pergaminach, tabliczkach i niemal każdym innym nośniku; nie ma potrzeby kopiowania ich do konkretnej księgi, o ile można mieć je pod ręką, aby się do nich odwoływać.</p>"
+                    "description": "<p>Księga receptur zawiera receptury niezbędne do wytwarzania przedmiotów innych niż powszechny ekwipunek z tego rozdziału. Alchemicy zwykle otrzymują taką księgę bezpłatnie. W każdej księdze mieszczą się receptury na maksymalnie 100 różnych przedmiotów. Receptury można też zapisywać na arkuszach pergaminu, tabliczkach i niemal każdym innym nośniku. Jeśli masz je pod ręką i możesz do nich zajrzeć, nie musisz ich przepisywać do konkretnej księgi.</p>"
                 },
                 "Infused Reagents": {
-                    "name": "Nasączone Odczynniki"
+                    "name": "Nasycone Odczynniki"
                 },
                 "qtitqUWLk197Ri3j": {
                     "name": "Sztylet"
@@ -636,7 +636,7 @@
                     "description": "<p>Gristleburst ma przy sobie następujące przedmioty, które działają przez 24 godziny lub do czasu, gdy następnym razem dokona codziennych przygotowań:</p>\n<p>@UUID[Compendium.pf2e.equipment-srd.Item.M1k5QQc1qQLxzyCK]{Kolba Kwasu (Mniejsza)} (2)</p>\n<p>@UUID[Compendium.pf2e.equipment-srd.Item.yd3kEK21YknZLlcT]{Ogień Alchemiczny (Mniejsza)} (4)</p>\n<p>@UUID[Compendium.pf2e.equipment-srd.Item.7Y2yOr4ltpP2tyuL]{Eliksir Orlego Oka (Mniejsza)} (2)</p>"
                 },
                 "Quick Bomber": {
-                    "name": "Szybki Bombowiec",
+                    "name": "Szybki Bombardier",
                     "description": "<p>Gristleburst losuje bombę alchemiczną w ramach akcji Interakcji i rzuca nią jako atak dystansowy.</p>"
                 },
                 "Quick Smoke Bomb": {
@@ -709,8 +709,8 @@
                     "description": "<p>Błogosławieństwo z zaświatów sprawia, że twoi towarzysze celniej uderzają. Ty i twoi sojusznicy zyskujecie premię statusową +1 do rzutów na atak, dopóki znajdujecie się w obrębie emanacji. Począwszy od tury następującej po rzuceniu Błogosławieństwa, raz na turę możesz poświęcić jedną akcję z cechą „koncentracja”, by zwiększyć promień emanacji o 5 stóp.</p>\n<p>Błogosławieństwo może przeciwdziałać zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.7ZinJNzxq0XF0oMx]{Zguba}.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Gqy7K6FnbLtwGpud]{Efekt Zaklęcia: Błogosławieństwo}</p>"
                 },
                 "Burning Hands": {
-                    "name": "Burning Hands",
-                    "description": "<p>Gouts of flame rush from your hands. You deal 2d6 fire damage to creatures in the area.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "name": "Płonące Dłonie",
+                    "description": "<p>Z twoich dłoni tryskają strumienie płomieni. Zadajesz stworzeniom na obszarze zaklęcia 2k6 obrażeń od ognia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia zwiększają się o 2k6.</p>"
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
@@ -789,8 +789,8 @@
                     "description": "<p>You create an illusory image of a Large or smaller creature. It generates the appropriate sounds, smells, and feels believable to the touch. If you and the image are ever farther than 500 feet apart, the spell ends.</p>\n<p>The image can't speak, but you can use your actions to speak through the creature, with the spell disguising your voice as appropriate. You might need to attempt a Deception or Performance check to mimic the creature, as determined by the GM. This is especially likely if you're trying to imitate a specific person and engage with someone that person knows.</p>\n<p>In combat, the illusion can use 2 actions per turn, which it uses when you Sustain the Spell. It uses your spell attack roll for attack rolls and your spell DC for its AC. Its saving throw modifiers are equal to your spell DC - 10. It is substantial enough that it can flank other creatures. If the image is hit by an attack or fails a save, the spell ends.</p>\n<p>The illusion can cause damage by making the target believe the illusion's attacks are real, but it cannot otherwise directly affect the physical world. If the illusory creature hits with a Strike, the target takes mental damage equal to 1d4 plus your spellcasting ability modifier. This is a mental effect. The illusion's Strikes are nonlethal. If the damage doesn't correspond to the image of the monster-for example, if an illusory Large dragon deals only 5 damage-the GM might allow the target to attempt a Perception check to disbelieve the spell as a free action. Any relevant resistances and weaknesses apply if the target thinks they do, as judged by the GM. For example, if the illusion wields a warhammer and attacks a creature resistant to bludgeoning damage, the creature would take less mental damage. However, illusory damage does not deactivate regeneration or trigger other effects that require a certain damage type. The GM should track illusory damage dealt by the illusion.</p>\n<p>Any creature that touches the image or uses the Seek action to examine it can attempt to disbelieve your illusion. When a creature disbelieves the illusion, it recovers from half the damage it had taken from it (if any) and doesn't take any further damage from it.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage of the image's Strikes increases by 1d4, and the maximum size of creature you can create increases by one (to a maximum of Gargantuan).</p>"
                 },
                 "Color Spray": {
-                    "name": "Color Spray",
-                    "description": "<p>Swirling colors affect viewers based on their Will saves.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} for 1 round.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}, @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} for 1 round, and Dazzled for 1 minute.</p>\n<p><strong>Critical Failure</strong> The creature is Stunned for 1 round and Blinded for 1 minute.</p>"
+                    "name": "Wachlarz Barw",
+                    "description": "<p>Wpływ wirujących barw na patrzące na nie stworzenia zależy od wyników ich rzutów obronnych na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} na 1 rundę.</p>\n<p><strong>Porażka</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 1}, a także stan @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} na 1 rundę i stan Zamroczony na 1 minutę.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie zyskuje stan Ogłuszony na 1 rundę oraz stan Oślepiony na 1 minutę.</p>"
                 },
                 "Dancing Lights": {
                     "name": "Tańczące Światła",
@@ -1047,7 +1047,7 @@
         },
         "Squirrelwind": {
             "name": "Wiewiórczy Wicher",
-            "speedsDetails": "błyskawiczność",
+            "speedsDetails": "szybkość ruchów",
             "items": {
                 "Gust": {
                     "name": "Podmuch"
@@ -1064,7 +1064,7 @@
                     "description": "<p>Każdy wróg w aurze wiewiórczego świergotu otrzymuje @Damage[1d8[slashing]] obrażeń.</p>"
                 },
                 "Swiftness": {
-                    "name": "Błyskawiczność",
+                    "name": "Szybkość Ruchów",
                     "description": "<p>Ruch wiewiórczego wichru nie wywołuje reakcji.</p>"
                 },
                 "Push 10 feet": {
@@ -1169,7 +1169,7 @@
         "Weredigo": {
             "name": "Weredigo",
             "sensesDetails": "wyczuwanie głodu",
-            "languagesDetails": "Telepatia 1 mila",
+            "languagesDetails": "telepatia 1 mila",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
@@ -1255,7 +1255,7 @@
                     "name": "Prawdomówność (Stałe)"
                 },
                 "Ventriloquism (At Will)": {
-                    "name": "Brzuchomówstwo (Do woli)"
+                    "name": "Brzuchomówstwo (do woli)"
                 },
                 "Anvil and Hammer": {
                     "name": "Młot i Kowadło"
