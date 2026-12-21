@@ -112,6 +112,12 @@ W wydaniu PF2e 8.7.2 trzy opisy zwykłego sukcesu odsyłają omyłkowo do tego s
 
 W opisie taktyki **Skrwawiona, lecz Niezłomna** użyto nazwy „Manewr” zgodnej z kartą armii i regułą `maneuver-check`. W taktyce **Strzelec Wyborowy** modyfikator –2 nazwano karą statusową zgodnie z wartością w regule i dalszą częścią opisu. W atucie **Wolność i Sprawiedliwość** zachowano podane w opisie ograniczenie premii do testów opartych na Lojalności. Sama reguła systemu wymienia tylko dwie aktywności. Tłumaczenie pozostawia mechanikę systemu bez zmian.
 
+### Tabele losowe
+
+W [69 tabelach losowych](lang/pl/compendium/pf2e.rollable-tables.json) sprawdzono 1465 wyników. Nazwy 1077 wyników powiązanych z dokumentami porównano z ekwipunkiem, kartami krytycznymi, bóstwami i zaklęciami. Podpisy 52 kart z Talii Punktów Bohaterstwa odpowiadają tytułom stron w [dzienniku](lang/pl/compendium/pf2e.journals.json). [Glosariusz](GLOSARIUSZ.md#tabele-losowe) opisuje zasady zapisu wyników.
+
+W PF2e 8.7.2 domyślne rzuty w dwóch tabelach 4. poziomu pomijają łącznie dziewięć pozycji. Dla przedmiotów zużywalnych formuła `1d111` pomija sześć pozycji w zakresie 112–141. Dla przedmiotów trwałych `1d84` pomija trzy pozycje w zakresie 85–99. Przekład obejmuje również te wyniki. Formuły i zakresy pozostają zgodne z systemem.
+
 ### Inne efekty
 
 W [kompendium innych efektów](lang/pl/compendium/pf2e.other-effects.json) sprawdzono 53 wpisy. Podpisy odsyłaczy odpowiadają polskim nazwom akcji, stanów, kart i sekcji dziennika. [Glosariusz](GLOSARIUSZ.md#inne-efekty) wyjaśnia m.in., czyj poziom określa liczbę tymczasowych PW z karty „Złap Oddech”.

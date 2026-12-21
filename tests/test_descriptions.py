@@ -7,6 +7,58 @@ from tools.report import REVIEWED, stats
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_rollable_tables(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.rollable-tables.json")
+            for locale in ("en", "pl")
+        ]
+        glossary = read(ROOT / "glossary.json")
+        ui = read(ROOT / "lang/pl/pl.json")["PF2E"]
+        self.assertEqual(translated["label"], ui["RollTable"]["Plural"])
+        fields = dict(leaves(translated))
+        self.assertEqual(list(dict(leaves(source))), list(fields))
+        for path, text in leaves(source):
+            with self.subTest(field=path):
+                local = fields[path]
+                check_text(path, text, local)
+                self.assertEqual(re.findall(r"\[[^\[\]]*\]", TOKEN.sub("", text)),
+                                 re.findall(r"\[[^\[\]]*\]", TOKEN.sub("", local)))
+                if text != local:
+                    self.assertEqual(list(issues(text, local)), [])
+                elif path[-1] == "description":
+                    # W Talii Kart Iluzji występują m.in. Centaur, Troll i Hydra.
+                    self.assertEqual(path[1], "Deck of Illusions Cards")
+                    self.assertIn("results", path)
+
+        packs = ROOT / "lang/pl/compendium"
+        deck = read(packs / "pf2e.journals.json")["entries"]["Hero Point Deck"]
+        cards = read(packs / "pf2e.criticaldeck.json")["entries"]
+        tables = translated["entries"]
+        self.assertEqual(tables["Hero Point Deck"]["name"], deck["name"])
+        for key in ("Rod of Wonder", "Deck of Many Things"):
+            self.assertEqual(tables[key]["name"], glossary["Ekwipunek"][key])
+        for key, entry in source["entries"].items():
+            local = tables[key]
+            self.assertEqual(local["name"], glossary[translated["label"]][entry["name"]])
+            for span, result in entry["results"].items():
+                with self.subTest(table=key, result=span):
+                    target = local["results"][span]
+                    if key == "Hero Point Deck":
+                        link, title = result["description"].split("{")
+                        page = deck["pages"][title.removesuffix("}")]
+                        self.assertEqual(target["description"], link + "{" + page["name"] + "}")
+                    elif "name" in result:
+                        name = result["name"]
+                        if key in ("Critical Fumble Deck", "Critical Hit Deck"):
+                            expected = cards[name]["name"]
+                        elif key == "Deities, Faiths and Philosophies":
+                            expected = glossary["Bóstwa"][name]
+                        elif key == "Rod of Wonder":
+                            expected = glossary["Zaklęcia"][name]
+                        else:
+                            expected = glossary["Ekwipunek"][name]
+                        self.assertEqual(target["name"], expected)
+
     def test_pf2e_macros(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.pf2e-macros.json")

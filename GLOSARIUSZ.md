@@ -276,6 +276,20 @@ Przy zmianie nazwy dziedzictwa sprawdź podpisy odsyłaczy, etykiety reguł i wy
 | Normal / Double / Triple damage | Zwykłe / podwójne / potrójne obrażenia | Mnożnik sprawdzaj osobno dla każdego wariantu karty. |
 | Until healed | Do czasu wyleczenia | Tego sformułowania używamy, gdy opis nie wymaga konkretnej metody leczenia. |
 
+## Tabele losowe
+
+Nazwy [tabel losowych](lang/pl/compendium/pf2e.rollable-tables.json) zawiera dział „Tabele Losowe” w [indeksie EN → PL](glossary.json). Klucze wyników, np. `1-6`, oznaczają zakresy rzutów. Przy weryfikacji nazwy wyniku sprawdź dokument wskazany przez `documentUuid` w źródle PF2e.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Consumables / Permanent Items | Przedmioty zużywalne / trwałe | Poziom podajemy po nazwie grupy, np. „Przedmioty trwałe 4. poziomu”. |
+| Hero Point Deck | Talia Punktów Bohaterstwa | Podpisy łączy odpowiadają tytułom kart w dzienniku. |
+| Rod of Wonder | Berło Cudów | Tę samą nazwę stosujemy w ekwipunku i na karcie krytycznego pudła nr 49. |
+| Warpwave / Warpwaves | Fala Wypaczenia / Fale Wypaczenia | Zdolność protean i efekt Laski Zamętu występują w liczbie pojedynczej. Tabela ma nazwę w liczbie mnogiej. |
+| Wellspring Surges | Przypływy Źródła | Wynik „Niech gra orkiestra” ilustruje działanie Skondensowanej Many. |
+
+W tabelach spotkań po liczbie stworzeń stosujemy znak × i nazwę w mianowniku, np. `[[/r 1d4]] × Bandyta`. Taki zapis pasuje do każdego wyniku rzutu.
+
 ## Inne efekty
 
 Nazwy wszystkich 53 efektów zawiera dział „Inne Efekty” w [glosariuszu EN → PL](glossary.json). W odsyłaczach do Talii Punktów Bohaterstwa stosuj tytuł karty. Nazwa powiązanego efektu ma dodatkowo przedrostek „Efekt: ”.
