@@ -140,6 +140,13 @@ W **Połknięciu w Całości** i **Tratowaniu** zachowano oryginalne pola `[List
 
 W angielskim interfejsie etykieta `AttackEffectGreaterConstrict` brzmi „Improved Constrict”. System przypisuje ją do zdolności `greater-constrict`, więc karta ataku i [glosariusz](GLOSARIUSZ.md#zdolności-z-bestiariusza) używają tej samej nazwy „Większe Zaciskanie”.
 
+### Efekty bestiariusza
+
+W [kompendium efektów bestiariusza](lang/pl/compendium/pf2e.bestiary-effects.json) sprawdzono 720 nazw, 713 opisów, 26 etykiet w `badges`, 24 pola w `rules` i jedną notatkę MG. **Złowrogie Oko** ma opis wyłącznie w `gmNote`. Sześć innych efektów ma w katalogu tłumaczeń tylko nazwę. [Glosariusz](GLOSARIUSZ.md#efekty-bestiariusza) rozróżnia m.in. aury o podobnych nazwach.
+
+- **Harmonizująca Aura** w wariancie dla wrogów nakłada kary statusowe –2 do rzutów na obrażenia od dźwięku oraz –1 do KP i rzutów obronnych przeciwko efektom dźwiękowym i słuchowym. Angielski opis nazywa te ujemne modyfikatory premiami. W przekładzie uwzględniono wartości z reguł PF2e.
+- Obie wersje **Latarni Nadziei** odsyłają do zaklęcia **Fala Rozpaczy**. Polska etykieta wariantu Gestalt używa nazwy tego zaklęcia, choć angielska etykieta podaje „Crushing Despair”. W PF2e 8.7.2 obie reguły sprawdzają warunek `crushing-despair`, a zaklęcie ma identyfikator `wave-of-despair`. Przekład nie zmienia tego warunku.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

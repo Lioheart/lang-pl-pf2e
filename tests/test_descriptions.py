@@ -47,6 +47,46 @@ class DescriptionTests(unittest.TestCase):
         for key in ("Engulf", "Swallow Whole"):
             self.assertIn("Rozerwanie [0]", translated["entries"][key]["description"])
 
+    def test_bestiary_effects(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.bestiary-effects.json")
+            for locale in ("en", "pl")
+        ]
+        glossary = read(ROOT / "glossary.json")
+        names = glossary[translated["label"]]
+        effects = translated["entries"]
+        ui = {path: value for file in UI_FILES.values() for path, value in leaves(read(ROOT / "lang/pl" / file))}
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        self.assertEqual(len(effects), len({entry["name"] for entry in effects.values()}))
+        for key, entry in source["entries"].items():
+            with self.subTest(effect=key):
+                local = effects[key]
+                self.assertEqual(local["name"], names[entry["name"]])
+                title = entry["name"].removeprefix("Effect: ")
+                for group in ("Akcje", "Atuty", "Zaklęcia", "Zdolności Chowańca", "Bestiariusz – Słownik Zdolności"):
+                    if title in glossary[group]:
+                        self.assertEqual(local["name"], "Efekt: " + glossary[group][title])
+                fields = dict(leaves(local))
+                for path, text in leaves(entry):
+                    value = fields[path]
+                    check_text((key, *path), text, value)
+                    if text == value:
+                        self.assertTrue(re.fullmatch(r"-?\d+", value) or "@Localize[" in value, path)
+                    else:
+                        self.assertEqual(list(issues(text, value)), [], path)
+                    for code in re.findall(r"@Localize\[([^\]]+)\]", value):
+                        self.assertTrue(ui[tuple(code.split("."))].strip(), code)
+        engulf = effects["Effect: Engulf and Swallow Whole"]["description"]
+        for ability in ("Engulf", "Swallow Whole"):
+            self.assertIn("{" + glossary["Bestiariusz – Słownik Zdolności"][ability] + "}", engulf)
+        self.assertIn("lekkiej lub mniejszej Masie", engulf)
+        self.assertIn("podatność 2", effects["Effect: A Thousand Cuts"]["description"])
+        self.assertIn("nie ma cechy Bezmyślny", effects["Effect: Unsettled Aura"]["description"])
+        for key in ("Effect: Grab Debris", "Effect: Flesh Mutation"):
+            headers = re.findall(r"<strong>(?:\d+ )?([^<]+)</strong>", effects[key]["description"])
+            self.assertEqual(headers, effects[key]["badges"])
+
     def test_vehicles(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.vehicles.json")

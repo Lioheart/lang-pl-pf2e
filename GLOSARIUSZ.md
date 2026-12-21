@@ -485,6 +485,20 @@ W [kompendium pojazdów](lang/pl/compendium/pf2e.vehicles.json) nazwa na karcie 
 | Form Up / Change Formation | Ustawienie w Szyku / Zmiana Formacji | Pierwsza akcja zmienia rozmieszczenie pól oddziału. Druga pozwala przyjąć określoną formację, np. klin. |
 | Attack of Opportunity / Reactive Strike | Atak Okazyjny / Reaktywne Uderzenie | Starsza i nowsza wersja mają osobne wpisy w kompendium. |
 
+## Efekty bestiariusza
+
+Nazwy [efektów](lang/pl/compendium/pf2e.bestiary-effects.json) znajdziesz w dziale „Efekty Bestiariusza” w [indeksie EN → PL](glossary.json). Przy tłumaczeniu kart stworzeń sprawdź nazwę efektu po identyfikatorze w `@UUID`. Podobnie nazwane aury mogą działać inaczej.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Aura of Command / Commanding Aura | Aura Dowodzenia / Rozkazująca Aura | Pierwsza daje premię do rzutów na atak i rzutów obronnych na Wolę. Druga w podstawowym wariancie daje 8 tymczasowych PW. |
+| Aura of Disquietude / Unsettled Aura | Aura Niepokoju / Niepokojąca Aura | Pierwsza uniemożliwia flankowanie. Druga nakłada karę do rzutów obronnych na Wolę na stworzenia bez cechy Bezmyślny. |
+| Body Shield / Living Shield | Żywa Tarcza / Żywa Osłona | Premia z efektu Żywa Tarcza kumuluje się z premią za osłonę. Żywa Osłona wymaga sąsiadowania z archontem. |
+| Engulf and Swallow Whole | Pochłanianie i Połknięcie w Całości | Wspólny efekt obu zdolności. Broń może mieć co najwyżej lekką Masę. Stany to Pochwycony i Spowolniony 1. |
+| Grab / Grabbed / Constrict | Złapanie / Pochwycony / Zaciskanie | W Postaci Węża odsyłacz prowadzi do zdolności Złapanie. Mechaniczny wąż w trybie dusiciela korzysta z Zaciskania. |
+| Speed / Speeds | Szybkość / wszystkie Szybkości | Przy karach za ruch zachowaj rozróżnienie między jedną Szybkością, wszystkimi Szybkościami i określonym rodzajem ruchu, np. pływaniem. |
+| Powder Burst / Rotting Stench | Wybuch Proszku / Fetor Rozkładu | Wybuch Proszku nakłada karę statusową. Fetor Rozkładu nakłada karę okolicznościową. |
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |

@@ -68,6 +68,17 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
                     assert.ok(helpers.getProperty(glossaryUI, key)?.trim(), doc.name + " – " + key);
                 }
             }
+            if (id === "pf2e.bestiary-effects") {
+                // W efektach Babele podmienia napisy także w tablicach reguł i wariantów.
+                const expected = structuredClone(doc.system);
+                if (entry.description !== undefined) expected.description.value = entry.description;
+                if (entry.gmNote !== undefined) expected.description.gm = entry.gmNote;
+                if (entry.badges) expected.badge.labels = entry.badges;
+                for (const [path, value] of Object.entries(helpers.flattenObject(entry.rules ?? {}))) {
+                    helpers.setProperty(expected.rules, path, value);
+                }
+                assert.deepEqual(actual.system, expected, doc.name);
+            }
             if (id === "pf2e.spells-srd") {
                 for (const field of ["heightening", "spellVariants"]) {
                     if (!entry[field]) continue;
