@@ -2795,7 +2795,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -2831,7 +2831,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Slow": {
                     "name": "Spowolnienie",
@@ -3311,7 +3311,7 @@
                     "name": "Prawdomówność (Stałe)"
                 },
                 "Suggestion (At Will)": {
-                    "name": "Sugestia (Do woli)"
+                    "name": "Sugestia (do woli)"
                 },
                 "Translocate (At Will)": {
                     "name": "Translokacja (Do woli)"
@@ -3657,7 +3657,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -3904,7 +3904,7 @@
                 },
                 "Swift Leap": {
                     "name": "Szybki Skok",
-                    "description": "<p>Ghul wykonuje skok do połowy swojej Szybkości. Ten ruch nie wywołuje reakcji.</p>"
+                    "description": "<p>Ghul skacze na odległość do połowy swojej Szybkości. Ten ruch nie wyzwala reakcji.</p>"
                 },
                 "Grab": {
                     "name": "Złapanie"
@@ -3935,7 +3935,7 @@
                     "name": "Wyczucie Drgań (Nieprecyzyjne) 30 stóp"
                 },
                 "Attach": {
-                    "name": "Przymocowanie",
+                    "name": "Przywarcie",
                     "description": "<p>The geode Leaps up to 15 feet and makes a crystal teeth Strike. If it hits a creature larger than itself, it can attach to that creature. Doing so is like Grabbing the creature ([[/act escape dc=17]]), but the geode moves with that creature rather than holding it in place. The geode is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} while attached. If the geode is killed or pushed away while attached to a creature, that creature takes @Damage[1[bleed]]{1 persistent bleed} damage. Escaping the attached geode or removing the geode in other ways doesn't cause bleed damage.</p>"
                 },
                 "Gnaw": {
@@ -4021,7 +4021,7 @@
                     "name": "Boskie Zaklęcia Wrodzone"
                 },
                 "Speak with Animals (Constant)": {
-                    "name": "Rozmowa ze Zwierzętami (Stałe)"
+                    "name": "Rozmowa ze Zwierzętami (stałe)"
                 },
                 "Abyssal Pact": {
                     "name": "Pakt Otchłani",
@@ -4243,11 +4243,11 @@
                     "description": "<p>30 feet. A non-demon creature that ends its turn in the aura must attempt a @Check[fortitude|dc:31|options:area-effect,inflicts:slowed,inflicts:paralyzed] save. If it fails, it's @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 round, and if it critically fails, it is @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} for 1 round.</p>"
                 },
                 "Succor Vulnerability": {
-                    "name": "Podatność na Wspieranie",
-                    "description": "<p>Okaleczenie shemhazian jest częścią ich samych i nie mogą oni znieść widoku jego odwrócenia. Za każdym razem, gdy istota leczy się z obrażeń zadanych przez shemhazian w swojej ostatniej turze, demon otrzymuje @Damage[3d6[mental]] obrażeń.</p>"
+                    "name": "Podatność na Niesienie Pomocy",
+                    "description": "<p>Okaleczenia zadane przez shemhaziana są częścią jego samego i demon nie może znieść widoku gojących się ran. Gdy po raz pierwszy w rundzie stworzenie wyleczy obrażenia zadane mu przez shemhaziana w jego ostatniej turze, demon otrzymuje @Damage[3d6[mental]] obrażeń.</p>"
                 },
                 "Tail Whip": {
-                    "name": "Uderzenie Ogonem",
+                    "name": "Smagnięcie Ogonem",
                     "description": "<p><strong>Wyzwalacz</strong> Istota znajdująca się w zasięgu ogona shemhaziana opuszcza pole podczas wykonywanej przez niego akcji ruchu</p>\n<hr />\n<p><strong>Efekt</strong> Shemhazian próbuje [[/act trip]]{Przewrócić} wyzwalającą istotę. W przypadku powodzenia, istota również otrzymuje obrażenia tak, jakby shemhazian zadał atak ogonem, a jeśli istota leciała, spada na 30 stóp.</p>"
                 },
                 "Enfeebling Bite": {
@@ -4255,7 +4255,7 @@
                     "description": "<p>If the shemhazian's jaws Strike damages a creature, the target is @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 3} for 24 hours. The target can attempt a @Check[fortitude|dc:33|options:inflicts:enfeebled] save to reduce this to @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} (or be unaffected on a critical success).</p>"
                 },
                 "Focused Gaze": {
-                    "name": "Skoncentrowany Wzrok",
+                    "name": "Skupione Spojrzenie",
                     "description": "<p>The shemhazian focuses their gaze on a non-demon creature they can see within 30 feet. If that creature isn't already @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony} by the shemhazian's paralyzing gaze, it must attempt a save against the shemhazian's paralyzing gaze. If that creature is slowed, it must succeed at a @Check[fortitude|dc:31|options:inflicts:paralyzed] save or be @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} for 1 round.</p>\n<p>A shemhazian can't use this ability against the same creature more than once per round.</p>"
                 },
                 "Rend": {
@@ -4588,7 +4588,7 @@
                     "description": "<p>Łucznik hobgoblinów ignoruje stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>\n<p>Ich cele nie korzystają z mniejszej osłony i zmniejszają premię KP ze standardowej osłony o 2 przeciwko atakowi hobgoblina łucznika.</p>"
                 },
                 "Running Reload": {
-                    "name": "Przeładowanie w biegu",
+                    "name": "Przeładowanie w Biegu",
                     "description": "<p>Łucznik Biegnie, Kroczy lub @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skrada się}, a następnie wchodzi w Interakcję, aby przeładować.</p>"
                 }
             }
@@ -4695,7 +4695,7 @@
             "name": "Hot Spring Statue",
             "publicNotes": "<p>Zwiększone rozmiary i moc olbrzymich ożywionych posągów sprawiają, że są one najbardziej przydatne w dużych skarbcach, przestronnych komnatach lub na zewnątrz. Zadania wykraczające poza ich możliwości zazwyczaj wymagają bardziej zaawansowanej konstrukcji, a nie ożywionego obiektu.</p>\n<hr />\n<p>Dzięki imitacji życia, zyskanej poprzez rytuały lub inną tajemniczą magię, ożywione przedmioty przybierają różne formy i pełnią rozmaite funkcje. Wiele z tych stworzeń służy jako strażnicy, zaskakując nieświadomych poszukiwaczy przygód nagłym atakiem. Inne z kolei pełnią rolę niegroźnych rozrywek dla wyjątkowo bogatych, jako prości służący stworzeni do wykonywania niewdzięcznych prac i tym podobnych czynności.</p>",
             "blurb": "Variant Giant Animated Statue",
-            "acDetails": "(22 kiedy popsuty); pancerz konstruktu",
+            "acDetails": "(22 po uszkodzeniu), pancerz konstruktu",
             "items": {
                 "Stone Fist": {
                     "name": "Kamienna Pięść"
@@ -4705,7 +4705,7 @@
                 },
                 "Construct Armor (Hardness 10)": {
                     "name": "Pancerz Konstruktu (Twardość 10)",
-                    "description": "<p>Podobnie jak zwykłe przedmioty, ożywiony posąg posiada Twardość. Redukuje ona wszelkie obrażenia, które posąg otrzymuje, o wartość równą Twardości. Gdy Punkty Wytrzymałości ożywionego posągu zostaną zredukowane do mniej niż połowy lub natychmiast po otrzymaniu obrażeń w wyniku trafienia krytycznego, konstrukcja jego pancerza pęka, a Klasa Pancerza zostaje zredukowana do 22.</p>"
+                    "description": "<p>Olbrzymi ożywiony posąg ma Twardość jak zwykły przedmiot. Wszystkie otrzymywane przez niego obrażenia zmniejszają się o wartość Twardości. Gdy liczba PW posągu spadnie poniżej połowy lub gdy posąg otrzyma obrażenia od trafienia krytycznego, jego pancerz konstrukta natychmiast pęka, a Klasa Pancerza spada do 22.</p>"
                 },
                 "Boil Alive": {
                     "name": "Boil Alive",
@@ -6597,7 +6597,7 @@
                     "name": "Ssawka"
                 },
                 "Slam": {
-                    "name": "Rozstrzaskanie"
+                    "name": "Uderzenie"
                 },
                 "Steal Voice": {
                     "name": "Kradzież Głosu",
@@ -6635,7 +6635,7 @@
             "name": "Reinforced Hot Spring Statue",
             "publicNotes": "<p>Zwiększone rozmiary i moc olbrzymich ożywionych posągów sprawiają, że są one najbardziej przydatne w dużych skarbcach, przestronnych komnatach lub na zewnątrz. Zadania wykraczające poza ich możliwości zazwyczaj wymagają bardziej zaawansowanej konstrukcji, a nie ożywionego obiektu.</p>\n<hr />\n<p>Dzięki imitacji życia, zyskanej poprzez rytuały lub inną tajemniczą magię, ożywione przedmioty przybierają różne formy i pełnią rozmaite funkcje. Wiele z tych stworzeń służy jako strażnicy, zaskakując nieświadomych poszukiwaczy przygód nagłym atakiem. Inne z kolei pełnią rolę niegroźnych rozrywek dla wyjątkowo bogatych, jako prości służący stworzeni do wykonywania niewdzięcznych prac i tym podobnych czynności.</p>",
             "blurb": "Variant Giant Animated Statue",
-            "acDetails": "(22 kiedy popsuty); pancerz konstruktu",
+            "acDetails": "(22 po uszkodzeniu), pancerz konstruktu",
             "items": {
                 "Stone Fist": {
                     "name": "Kamienna Pięść"
@@ -6645,7 +6645,7 @@
                 },
                 "Construct Armor (Hardness 10)": {
                     "name": "Pancerz Konstruktu (Twardość 10)",
-                    "description": "<p>Podobnie jak zwykłe przedmioty, ożywiony posąg posiada Twardość. Redukuje ona wszelkie obrażenia, które posąg otrzymuje, o wartość równą Twardości. Gdy Punkty Wytrzymałości ożywionego posągu zostaną zredukowane do mniej niż połowy lub natychmiast po otrzymaniu obrażeń w wyniku trafienia krytycznego, konstrukcja jego pancerza pęka, a Klasa Pancerza zostaje zredukowana do 22.</p>"
+                    "description": "<p>Olbrzymi ożywiony posąg ma Twardość jak zwykły przedmiot. Wszystkie otrzymywane przez niego obrażenia zmniejszają się o wartość Twardości. Gdy liczba PW posągu spadnie poniżej połowy lub gdy posąg otrzyma obrażenia od trafienia krytycznego, jego pancerz konstrukta natychmiast pęka, a Klasa Pancerza spada do 22.</p>"
                 },
                 "Boil Alive": {
                     "name": "Boil Alive",
@@ -7183,7 +7183,7 @@
             "name": "Shadowpact Statue",
             "publicNotes": "<p>Ożywione posągi są często używane do ochrony krypt, małych świątyń lub obszarów w budynkach rządowych, gdzie mogą być umieszczone pośród normalnych posągów, aby ukryć swoją prawdziwą naturę, dopóki intruz nie wzbudzi ich gniewu. Wielu mniej skrupulatnych poszukiwaczy przygód, napędzanych paranoją, że posągi ożywią się i zaatakują, rozbija napotkane posągi, rujnując nieszkodliwe, starożytne relikty.</p>\n<hr />\n<p>Dzięki imitacji życia, zyskanej poprzez rytuały lub inną tajemniczą magię, ożywione przedmioty przybierają różne formy i pełnią rozmaite funkcje. Wiele z tych stworzeń służy jako strażnicy, zaskakując nieświadomych poszukiwaczy przygód nagłym atakiem. Inne z kolei pełnią rolę niegroźnych rozrywek dla wyjątkowo bogatych, jako prości służący stworzeni do wykonywania niewdzięcznych prac i tym podobnych czynności.</p>",
             "blurb": "Variant giant animated statue",
-            "acDetails": "(22 kiedy popsuty); pancerz konstruktu",
+            "acDetails": "(22 po uszkodzeniu), pancerz konstruktu",
             "items": {
                 "Stone Fist": {
                     "name": "Kamienna Pięść"
@@ -7354,7 +7354,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -7750,7 +7750,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Hunk of Wet Meat": {
                     "name": "Hunk of Wet Meat"
@@ -7879,7 +7879,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -7924,7 +7924,7 @@
         "Spiders' Hunting Pit": {
             "name": "Spiders' Hunting Pit",
             "disable": "<p>@Check[thievery|dc:18] (trained) to deconstruct the webbing or @Check[acrobatics|dc:20] to pull the webbing apart without getting trapped or hit by rocks.</p>",
-            "reset": "<p>1 week</p>",
+            "reset": "<p>1 tydzień</p>",
             "descriptionHazard": "<p>Loose debris covers a patch of what appears as solid ground in a 10 feet by 5 feet area. It's actually covering thin webbing strung over a 20 foot pit.</p>",
             "items": {
                 "Pitfall": {
@@ -8740,7 +8740,7 @@
                     "name": "Wyczucie Drgań (Nieprecyzyjne) 30 stóp"
                 },
                 "Attach": {
-                    "name": "Przymocowanie",
+                    "name": "Przywarcie",
                     "description": "<p>The geode Leaps up to 15 feet and makes a crystal teeth Strike. If it hits a creature larger than itself, it can attach to that creature. Doing so is like Grabbing the creature ([[/act escape dc=15]]), but the geode moves with that creature rather than holding it in place. The geode is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} while attached. If the geode is killed or pushed away while attached to a creature, that creature takes @Damage[1[bleed]]{1 persistent bleed} damage. Escaping the attached geode or removing the geode in other ways doesn't cause bleed damage.</p>"
                 },
                 "Gnaw": {
@@ -8992,10 +8992,10 @@
             "name": "Whippoorwill Piranha Swarm",
             "publicNotes": "<p>More teeth and fury than body, few fish command as much fear and anxiety as the piranha. They move almost exclusively in schools, overwhelming larger creatures with sheer numbers and ferocity. Piranhas aggress toward sudden disturbances in the water and can smell blood from far away. Harvested piranha teeth serve as excellent cutting tools.</p>\n<hr />\n<p>Swimming in vast shoals through open ocean underneath the sparkling sun, lurking deep in the muddy beds of rivers, or schooling in pristine lakes, fish are found nearly anywhere there is water.</p>",
             "blurb": "Variant piranha swarm",
-            "sensesDetails": "zmysł krwi",
+            "sensesDetails": "wyczuwanie krwi",
             "items": {
                 "Blood Scent": {
-                    "name": "Zmysł Krwi",
+                    "name": "Wyczuwanie Krwi",
                     "description": "<p>The piranha swarm can smell blood in the water from up to 1 mile away.</p>"
                 },
                 "Feeding Frenzy": {
@@ -9195,7 +9195,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -9231,7 +9231,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Slow": {
                     "name": "Spowolnienie",

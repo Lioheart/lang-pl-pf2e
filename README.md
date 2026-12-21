@@ -177,7 +177,18 @@ W PF2e 8.7.2 niektóre karty zachowują starsze nazwy zaklęć. W nazwie na karc
 - Wendigo ma na karcie **Spacer w Chmurach** (*Wind Walk*). Wyzwalacz **Pędu z Wiatrem** odsyła do **Migracji** (*Migration*).
 - **Aluum Związany z Duchem** ma na karcie **Związanie Duszy** (*Bind Soul*). Jego zdolności odsyłają do **Przejęcia Duszy**. W angielskim opisie **Wrzasku Duszy** omyłkowo występuje aluum egzekutor. Polski opis wskazuje posiadacza zdolności. Obrażenia wynoszą 16k6 u aluuma związanego z duchem i 9k6 u egzekutora.
 
-Test powtórzeń porównuje pełne angielskie opisy z obu sprawdzonych bestiariuszy z wpisami we wszystkich zbiorach BN. Obejmuje też notatki i pola zagrożeń. W [wykazie postępu](POSTEP.md) poprawienie wspólnych fragmentów nie oznacza zakończenia redakcji całego zbioru.
+### Agenci Edgewatch
+
+[Bestiariusz Agentów Edgewatch](lang/pl/compendium/pf2e.agents-of-edgewatch-bestiary.json) obejmuje sześć ksiąg, 147 postaci i stworzeń oraz 37 zagrożeń. Na kartach sprawdzono 1888 osadzonych wpisów, w tym 1286 opisów. W całym pliku zweryfikowano 1011 odsyłaczy UUID i 47 podpisów rzutów po `#`. [Glosariusz](GLOSARIUSZ.md#agenci-edgewatch) wyjaśnia nazwy postaci, przedmiotów i zdolności.
+
+W źródłach PF2e 8.7.2 warto zwrócić uwagę na kilka różnic między opisami a działaniem kart.
+
+- **Miotacz Beczek** ma w opisie Nakręcania podpis „Złodziejstwa o ST 31”, ale kliknięcie uruchamia polecenie `[[/act disable-device dc=33]]`. Zachowano obie wartości z oryginału.
+- **Komandos Gwiezdnej Straży** ma zdolność o angielskiej nazwie *Binding Blast*. Opis mówi o błysku i stanach Zamroczony oraz Oślepiony. Stąd polska nazwa **Oślepiający Wybuch**.
+- W **Wydajnym Nakręcaniu** mechanicznego amalgamatu i **Anatomii Proteańskiej** imentesha źródło wspomina inne stworzenia. Polskie opisy odnoszą się do właścicieli zdolności. W **Jeźdźczyni Koszmaru** z Eterycznego Wypadu korzystają jędza i jej wierzchowiec.
+- Na karcie **Pełzającej Szczeliny** odsyłacz w opisie Dołu Pozawymiarowego ma podpis *Grab*, chociaż prowadzi do *Improved Grab*. Zachowano podpis odpowiadający Złapaniu i oryginalny identyfikator Ulepszonego Złapania.
+
+Test powtórzeń porównuje pełne opisy ze sprawdzonych bestiariuszy z wpisami we wszystkich zbiorach BN o identycznym angielskim tekście. Obejmuje też notatki i pola zagrożeń. W [wykazie postępu](POSTEP.md) zaznaczamy plik dopiero po redakcji całego zbioru.
 
 ### Efekty zaklęć
 

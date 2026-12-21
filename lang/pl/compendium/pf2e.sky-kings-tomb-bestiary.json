@@ -225,11 +225,11 @@
                     "name": "Paint"
                 },
                 "Backdrop": {
-                    "name": "Backdrop",
+                    "name": "Tło",
                     "description": "<p>When a creature attempts to Strike a living graffiti and critically misses, the attacker hits the surface behind the living graffiti.</p>"
                 },
                 "Surface-Bound": {
-                    "name": "Surface-Bound",
+                    "name": "Więź z Powierzchnią",
                     "description": "<p>A living graffiti can move only along flat surfaces. If the surface it's on is destroyed, the graffiti takes @Damage[1d6[untyped]] damage and is shunted to the nearest flat surface. If there's no flat surface within 5 feet, the graffiti is destroyed.</p>"
                 },
                 "Splatter": {
@@ -294,7 +294,7 @@
             "items": {
                 "Alchemist's Fire (Moderate) (Infused)": {
                     "name": "Alchemist's Fire (Moderate) (Infused)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to połączenie lotnych cieczy, które zapalają się pod wpływem powietrza. Ogień alchemika zadaje 2k8 obrażeń od ognia, 2 trwałe obrażenia od ognia i 2 obrażenia od rozprysków ognia. Zyskujesz premię +1 do rzutów ataku przedmiotem.</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to mieszanina lotnych cieczy, które zapalają się w kontakcie z powietrzem. Zadaje 2k8 obrażeń od ognia, 2 pkt. trwałych obrażeń od ognia i 2 pkt. obrażeń rozpryskowych od ognia. Zyskujesz premię z przedmiotu +1 do rzutów na atak.</p>"
                 },
                 "Sulfur Bomb (Moderate) (Infused)": {
                     "name": "Sulfur Bomb (Moderate) (Infused)",
@@ -306,7 +306,7 @@
                 },
                 "Elixir of Life (Moderate) (Infused)": {
                     "name": "Eliksir Życia (Średni) (Nasycony)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<hr />\n<p>Eliksiry życia przyspieszają naturalne procesy leczenia i system odpornościowy żywych istot. Po wypiciu tego eliksiru odzyskujesz @Damage[(5d6+12)[healing]] Punktów Wytrzymałości i zyskuje premię +2 do rzutów obronnych przeciwko chorobom i truciznom na 10 minut.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lPRuIRbu0rHBkoKY]{Efekt: Eliksir Życia}</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p>Eliksir życia przyspiesza naturalne procesy gojenia i wzmacnia układ odpornościowy żywego stworzenia. Po wypiciu eliksiru odzyskujesz @Damage[(5d6+12)[healing]] PW i zyskujesz premię z przedmiotu +2 do rzutów obronnych przeciwko chorobom i truciznom na 10 minut.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lPRuIRbu0rHBkoKY]{Efekt: Eliksir Życia}</p>"
                 },
                 "2ETZYSDjPSJhXKDl": {
                     "name": "Sztylet"
@@ -315,7 +315,7 @@
                     "name": "Sztylet"
                 },
                 "Moderate Alchemist's Fire": {
-                    "name": "Moderate Alchemist's Fire"
+                    "name": "Ogień Alchemiczny (Średni)"
                 },
                 "Moderate Sulfur Bomb": {
                     "name": "Moderate Sulfur Bomb"
@@ -439,7 +439,7 @@
                 },
                 "Knock": {
                     "name": "Pukanie",
-                    "description": "<p>You make the target easier to open. Knock grants a +4 status bonus to any creature that tries to open the target door, lock, or container with an Athletics or a Thievery check. You can attempt a Thievery check to open the target as part of casting knock, and you add your level even if you're untrained.</p>\n<p>Knock counteracts @UUID[Compendium.pf2e.spells-srd.Item.Azoh0BSoCASrA1lr]{Zamknięcie}.</p>"
+                    "description": "<p>Ułatwiasz otwarcie drzwi, zamka lub pojemnika. Każde stworzenie, które próbuje otworzyć cel za pomocą testu Atletyki lub Złodziejstwa, zyskuje premię statusową +4 do tego testu. W ramach rzucania Pukania możesz wykonać test Złodziejstwa, by otworzyć cel. Dodajesz do niego swój poziom nawet bez Treningu.</p>\n<p>Pukanie przeciwdziała @UUID[Compendium.pf2e.spells-srd.Item.Azoh0BSoCASrA1lr]{Zamknięciu}.</p>"
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
@@ -513,7 +513,7 @@
                     "description": "<p>Caligni assassins are @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} in dim light or darkness even to creatures that can see clearly in those light levels.</p>"
                 },
                 "Swift Sneak": {
-                    "name": "Błyskawiczne Skradanie",
+                    "name": "Błyskawiczne Skradanie się",
                     "description": "<p>The assassin can move their full speed while Sneaking.</p>"
                 },
                 "Countershadow": {
@@ -628,7 +628,7 @@
         },
         "Crimson Worm Statue": {
             "name": "Crimson Worm Statue",
-            "acDetails": "(22 kiedy popsuty); pancerz konstruktu",
+            "acDetails": "(22 po uszkodzeniu), pancerz konstruktu",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
@@ -675,7 +675,7 @@
             "descriptionHazard": "<p>A series of hidden launch tubes fire toxic darts at a 5-foot square.</p>",
             "items": {
                 "Dart Volley": {
-                    "name": "Salwa Strzałek",
+                    "name": "Salwa Rzutek",
                     "description": "<p><strong>Trigger</strong> Pressure is applied to the floor tile</p>\n<hr />\n<p><strong>Effect</strong> The trap shoots 4 darts as a single attack.</p>"
                 },
                 "Darts": {
@@ -1057,7 +1057,7 @@
             "name": "Gray Worm",
             "publicNotes": "<p>One subspecies that some call unnatural is the gray worm. It is theorized that these cave worms hatched near the corpses of thousands of graves, perhaps deep in the layers of the Darklands that once held large populations at the moment of Starfall. The void energy associated with the collective extinction of so much life has warped these worms so that they embody the misery and death caused by the cataclysm. They are unique among cave worms in that they prefer not to swallow prey alive, but to eat only dead flesh.</p>",
             "hpDetails": "leczenie pustką",
-            "sensesDetails": "zmysł krwi",
+            "sensesDetails": "wyczuwanie krwi",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
@@ -1072,7 +1072,7 @@
                     "name": "Wyczucie Drgań (Nieprecyzyjne) 100 stóp"
                 },
                 "Blood Scent": {
-                    "name": "Zmysł Krwi",
+                    "name": "Wyczuwanie Krwi",
                     "description": "<p>The gray worm can smell blood in the air from up to 1 mile away, or in the earth from up to 1,000 feet away.</p>"
                 },
                 "Inexorable": {
@@ -1721,7 +1721,7 @@
                 },
                 "Tanglefoot Bag (Moderate)": {
                     "name": "Plączący Worek (Średni)",
-                    "description": "<p><strong>Activate</strong> <span class=\"action-glyph\">1</span> Strike</p>\n<hr />\n<p>A tanglefoot bag is filled with sticky substances. When you hit a creature with a tanglefoot bag, that creature takes a –15-foot status penalty to its Speeds for 1 minute. You gain a +1 item bonus to attack rolls, and the Escape DC is 19 ([[/act escape dc=19]]).</p>\n<p>On a critical hit, a creature in contact with a solid surface becomes stuck to the surface and @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} for 1 round, and a creature flying via wings has its wings tangled, causing it to fall safely to the ground and become unable to Fly again for 1 round. Tanglefoot bags are not effective when used on a creature that is in water.</p>\n<p>The target can end any effects by Escaping or spending a total of 3 actions to carefully remove the sticky substances. These Interact actions don't have to be consecutive, and other creatures can provide the actions as well.</p>",
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">1</span> Atak</p>\n<hr />\n<p>Plączący worek jest wypełniony lepkimi substancjami. Stworzenie, które trafisz takim workiem, na 1 minutę otrzymuje karę statusową –15 stóp do każdej ze swoich Szybkości. Zyskujesz premię z przedmiotu +1 do rzutów na atak. ST Uwolnienia wynosi 19 ([[/act escape dc=19]]).</p>\n<p>Przy trafieniu krytycznym stworzenie dotykające stałej powierzchni przykleja się do niej i otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} na 1 rundę. Stworzeniu latającemu za pomocą skrzydeł sklejają się skrzydła, przez co bezpiecznie opada na ziemię i przez 1 rundę nie może ponownie Latać. Plączące worki nie działają na stworzenia znajdujące się w wodzie.</p>\n<p>Cel może usunąć wszystkie efekty za pomocą Uwolnienia lub poświęcić łącznie 3 akcje Interakcja na staranne usunięcie lepkich substancji. Akcje te nie muszą następować kolejno i mogą je wykonywać także inne stworzenia.</p>",
                     "rules": {
                         "0": {
                             "title": "TYPES.Item.effect"
@@ -2653,7 +2653,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -2903,7 +2903,7 @@
                     "description": "<p>Kierujesz energią pustki, by ranić żywych lub leczyć nieumarłych. Jeśli celem jest żywe stworzenie, zadajesz mu 1k8 obrażeń od pustki. Może ono wykonać podstawowy rzut obronny na Wytrwałość. Jeśli celem jest nieumarły, który się na to zgadza, przywracasz mu tyle samo PW. Od liczby akcji poświęconych na rzucenie zaklęcia zależą jego cele, zasięg, obszar i inne parametry.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatyczny)</strong> Zaklęcie ma zasięg dotykowy.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(werbalny, somatyczny)</strong> Zasięg zaklęcia wynosi 30 stóp. Jeśli leczysz nieumarłego, zwiększ liczbę przywracanych PW o 8.</p>\n<p><span class=\"action-glyph\">3</span> <strong>(materialny, werbalny, somatyczny)</strong> Rozpraszasz energię pustki w emanacji o promieniu 30 stóp. Zaklęcie obejmuje wszystkie żywe i nieumarłe stworzenia w tym obszarze.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Liczba przywracanych PW lub zadawane obrażenia wzrastają o 1k8. W wersji za 2 akcje liczba dodatkowo przywracanych PW wzrasta o 8.</p>"
                 },
                 "Ray of Enfeeblement (At Will)": {
-                    "name": "Promień Osłabienia (Do woli)",
+                    "name": "Promień Osłabienia (do woli)",
                     "description": "<p>Z twojej dłoni wystrzela promień, który wysysa z wroga siły. Wykonaj atak dystansowy zaklęciem przeciwko celowi. Jeśli trafisz, cel wykonuje rzut obronny na Wytrwałość, by ustalić efekt zaklęcia. Jeśli w rzucie na atak uzyskasz krytyczny sukces, potraktuj wynik rzutu obronnego celu jako o jeden stopień gorszy.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1}.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 3}.</p>",
                     "duration": "1 minuta"
                 },
@@ -2937,7 +2937,7 @@
                     "description": "<p>Magia pozwala celowi działać szybciej. Zyskuje on stan @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Przyspieszony}. W każdej rundzie może wykorzystać dodatkową akcję wyłącznie na Atak albo Bieg.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Możesz obrać za cel do 6 stworzeń.</p>"
                 },
                 "Ray of Enfeeblement (At Will)": {
-                    "name": "Promień Osłabienia (Do woli)",
+                    "name": "Promień Osłabienia (do woli)",
                     "description": "<p>Z twojej dłoni wystrzela promień, który wysysa z wroga siły. Wykonaj atak dystansowy zaklęciem przeciwko celowi. Jeśli trafisz, cel wykonuje rzut obronny na Wytrwałość, by ustalić efekt zaklęcia. Jeśli w rzucie na atak uzyskasz krytyczny sukces, potraktuj wynik rzutu obronnego celu jako o jeden stopień gorszy.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1}.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 3}.</p>",
                     "duration": "1 minuta"
                 },
@@ -2967,7 +2967,7 @@
                     "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Ray of Enfeeblement (At Will)": {
-                    "name": "Promień Osłabienia (Do woli)",
+                    "name": "Promień Osłabienia (do woli)",
                     "description": "<p>Z twojej dłoni wystrzela promień, który wysysa z wroga siły. Wykonaj atak dystansowy zaklęciem przeciwko celowi. Jeśli trafisz, cel wykonuje rzut obronny na Wytrwałość, by ustalić efekt zaklęcia. Jeśli w rzucie na atak uzyskasz krytyczny sukces, potraktuj wynik rzutu obronnego celu jako o jeden stopień gorszy.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1}.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 3}.</p>",
                     "duration": "1 minuta"
                 },
@@ -2997,7 +2997,7 @@
                     "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Ray of Enfeeblement (At Will)": {
-                    "name": "Promień Osłabienia (Do woli)",
+                    "name": "Promień Osłabienia (do woli)",
                     "description": "<p>Z twojej dłoni wystrzela promień, który wysysa z wroga siły. Wykonaj atak dystansowy zaklęciem przeciwko celowi. Jeśli trafisz, cel wykonuje rzut obronny na Wytrwałość, by ustalić efekt zaklęcia. Jeśli w rzucie na atak uzyskasz krytyczny sukces, potraktuj wynik rzutu obronnego celu jako o jeden stopień gorszy.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1}.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 3}.</p>",
                     "duration": "1 minuta"
                 },
@@ -3031,7 +3031,7 @@
                     "description": "<p>Kierujesz energią witalności, by leczyć żywych lub ranić nieumarłych. Jeśli celem jest żywe stworzenie, które się na to zgadza, przywracasz mu 1k8 PW. Jeśli celem jest nieumarły, zadajesz mu tyle samo obrażeń od witalności. Może on wykonać podstawowy rzut obronny na Wytrwałość. Od liczby akcji poświęconych na rzucenie zaklęcia zależą jego cele, zasięg, obszar i inne parametry.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatyczny)</strong> Zaklęcie ma zasięg dotykowy.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(werbalny, somatyczny)</strong> Zasięg zaklęcia wynosi 30 stóp. Jeśli leczysz żywe stworzenie, zwiększ liczbę przywracanych PW o 8.</p>\n<p><span class=\"action-glyph\">3</span> <strong>(materialny, somatyczny, werbalny)</strong> Rozpraszasz energię witalności w emanacji o promieniu 30 stóp. Zaklęcie obejmuje wszystkie żywe i nieumarłe stworzenia w tym obszarze.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Liczba przywracanych PW lub zadawane obrażenia wzrastają o 1k8. W wersji za 2 akcje liczba dodatkowo przywracanych PW wzrasta o 8.</p>"
                 },
                 "Ray of Enfeeblement (At Will)": {
-                    "name": "Promień Osłabienia (Do woli)",
+                    "name": "Promień Osłabienia (do woli)",
                     "description": "<p>Z twojej dłoni wystrzela promień, który wysysa z wroga siły. Wykonaj atak dystansowy zaklęciem przeciwko celowi. Jeśli trafisz, cel wykonuje rzut obronny na Wytrwałość, by ustalić efekt zaklęcia. Jeśli w rzucie na atak uzyskasz krytyczny sukces, potraktuj wynik rzutu obronnego celu jako o jeden stopień gorszy.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1}.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 3}.</p>",
                     "duration": "1 minuta"
                 },
@@ -3061,7 +3061,7 @@
                     "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Ray of Enfeeblement (At Will)": {
-                    "name": "Promień Osłabienia (Do woli)",
+                    "name": "Promień Osłabienia (do woli)",
                     "description": "<p>Z twojej dłoni wystrzela promień, który wysysa z wroga siły. Wykonaj atak dystansowy zaklęciem przeciwko celowi. Jeśli trafisz, cel wykonuje rzut obronny na Wytrwałość, by ustalić efekt zaklęcia. Jeśli w rzucie na atak uzyskasz krytyczny sukces, potraktuj wynik rzutu obronnego celu jako o jeden stopień gorszy.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1}.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 3}.</p>",
                     "duration": "1 minuta"
                 },
@@ -3091,7 +3091,7 @@
                     "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Ray of Enfeeblement (At Will)": {
-                    "name": "Promień Osłabienia (Do woli)",
+                    "name": "Promień Osłabienia (do woli)",
                     "description": "<p>Z twojej dłoni wystrzela promień, który wysysa z wroga siły. Wykonaj atak dystansowy zaklęciem przeciwko celowi. Jeśli trafisz, cel wykonuje rzut obronny na Wytrwałość, by ustalić efekt zaklęcia. Jeśli w rzucie na atak uzyskasz krytyczny sukces, potraktuj wynik rzutu obronnego celu jako o jeden stopień gorszy.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1}.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 3}.</p>",
                     "duration": "1 minuta"
                 },
@@ -3125,7 +3125,7 @@
                     "description": "<p>W twoje nogi wstępuje siła, dzięki której możesz skakać wysoko i daleko. Skaczesz na odległość 30 stóp w dowolnym kierunku bez dotykania ziemi po drodze. Musisz wylądować na polu o stałym podłożu w odległości do 30 stóp od ciebie. W przeciwnym razie po wykonaniu następnej akcji zaczynasz spadać.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Zaklęcie ma zasięg dotykowy, obejmuje jedno dotknięte stworzenie i trwa 1 minutę. W tym czasie cel może skakać w opisany sposób za każdym razem, gdy wykonuje akcję Skok.</p>"
                 },
                 "Ray of Enfeeblement (At Will)": {
-                    "name": "Promień Osłabienia (Do woli)",
+                    "name": "Promień Osłabienia (do woli)",
                     "description": "<p>Z twojej dłoni wystrzela promień, który wysysa z wroga siły. Wykonaj atak dystansowy zaklęciem przeciwko celowi. Jeśli trafisz, cel wykonuje rzut obronny na Wytrwałość, by ustalić efekt zaklęcia. Jeśli w rzucie na atak uzyskasz krytyczny sukces, potraktuj wynik rzutu obronnego celu jako o jeden stopień gorszy.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1}.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 3}.</p>",
                     "duration": "1 minuta"
                 },
@@ -3160,7 +3160,7 @@
                     "target": "ty i dowolna liczba stworzeń w zasięgu"
                 },
                 "Ray of Enfeeblement (At Will)": {
-                    "name": "Promień Osłabienia (Do woli)",
+                    "name": "Promień Osłabienia (do woli)",
                     "description": "<p>Z twojej dłoni wystrzela promień, który wysysa z wroga siły. Wykonaj atak dystansowy zaklęciem przeciwko celowi. Jeśli trafisz, cel wykonuje rzut obronny na Wytrwałość, by ustalić efekt zaklęcia. Jeśli w rzucie na atak uzyskasz krytyczny sukces, potraktuj wynik rzutu obronnego celu jako o jeden stopień gorszy.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1}.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 3}.</p>",
                     "duration": "1 minuta"
                 },
@@ -3234,7 +3234,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -3768,7 +3768,7 @@
                     "description": "<p>You amplify your voice, loud enough for you to be heard easily at a great distance. For the duration, your voice can be heard loudly and clearly by all listeners within 500 feet, even if other ambient noise would otherwise block the sound. Despite the volume, this doesn't make your voice jarring or distracting. This doesn't increase the range or area of other auditory or linguistic effects, and physical barriers such as walls and doors still block or muffle your voice as normal.</p>\n<p>Your loud voice makes it easier to Coerce others, and the acoustics assist in Performing at a large venue. You gain a +1 status bonus to checks to Coerce and auditory Performance checks to Perform at a large venue. You can Dismiss the spell.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.9yzlmYUdvdQshTDF]{Spell Effect: Bullhorn}</p>\n<hr />\n<p><strong>Heightened (5th)</strong> Your voice can be heard clearly up to 1,200 feet away.</p>\n<p><strong>Heightened (7th)</strong> Your voice can be heard clearly up to 1 mile away.</p>",
                     "heightening": {
                         "7": {
-                            "range": "1 mila (1,5 km)"
+                            "range": "1 mila"
                         }
                     }
                 },

@@ -221,7 +221,7 @@
                     "name": "Chelicerae"
                 },
                 "Attach": {
-                    "name": "Przymocowanie",
+                    "name": "Przywarcie",
                     "description": "<p>When a bee borer hits a target larger than itself, its legs attach it to that creature. While attached, the bee borer moves with the creature. The bee borer and the creature it's attached to are both @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}. The borer remains attached until the creature dies or [[/act escape dc=19]]{Escapes}.</p>"
                 },
                 "Drain Fat": {
@@ -233,13 +233,13 @@
         "Bristled Reef Shark": {
             "name": "Bristled Reef Shark",
             "publicNotes": "<p>Small enough to slip through labyrinthine corals yet large enough to overpower potential prey, bristled reef sharks prowl coastal reefs at night. By day, they're gregarious creatures that congregate in large groups and communicate with each other by performing dance-like maneuvers. On occasion, the sharks team up to drive away predators or mob large prey; more often, they dart for cover amid the corals. Those that aren't fast enough to avoid being swallowed by orcas and larger sharks flare their dorsal spines, forcing most predators to cough up the bristled shark who quickly flees to safety.</p>",
-            "sensesDetails": "zmysł krwi",
+            "sensesDetails": "wyczuwanie krwi",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
                 },
                 "Blood Scent": {
-                    "name": "Zmysł Krwi",
+                    "name": "Wyczuwanie Krwi",
                     "description": "<p>Rekin może wyczuć krew w wodzie z odległości do 1 mili.</p>"
                 },
                 "Bristle": {
@@ -247,7 +247,7 @@
                     "description": "<p><strong>Trigger</strong> The bristled reef shark becomes @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}, @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, or otherwise @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} in a creature's grasp</p><hr /><p><strong>Effect</strong> The shark flares its bristles, dealing @Damage[1d6[piercing]] damage to the triggering creature (@Check[reflex|dc:17|basic]). If the creature critically fails, the shark can also try to @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Uwolnienie} as part of this reaction.</p>"
                 },
                 "Compression": {
-                    "name": "Kompresja",
+                    "name": "Ściśnięcie",
                     "description": "<p>When a bristled reef shark successfully Squeezes, it moves though the tight space at half speed (or full speed on a critical success).</p>"
                 },
                 "Reef Rake": {
@@ -866,7 +866,7 @@
                     "name": "Żądło"
                 },
                 "Venom Stream": {
-                    "name": "Venom Stream"
+                    "name": "Strumień Jadu"
                 },
                 "Gigantic Bee Royal Guardian Venom": {
                     "name": "Gigantic Bee Royal Guardian Venom",
@@ -1132,7 +1132,7 @@
                     "name": "Dziób"
                 },
                 "Capsize": {
-                    "name": "Wywrócenie",
+                    "name": "Wywrócenie Łodzi",
                     "description": "<p>The mammoth squid tries to capsize an adjacent aquatic vessel of its size or smaller. It must succeed at a @Check[athletics|dc:40] check (reduce the DC by 10 for each size smaller the vessel is than the mammoth squid) or the pilot's Sailing Lore DC, whichever is higher.</p>"
                 },
                 "Constrict": {
@@ -1371,7 +1371,7 @@
                     "name": "Pazur"
                 },
                 "CJmKI3mpG1MoHCYW": {
-                    "name": "Wiedza Bardów",
+                    "name": "Wiedza Barda",
                     "description": "<p>Sphinxes are naturally curious, and their love of puzzles and mysteries leads them to gather information on a broad range of topics. Neshkefru has Bardic Lore, a special Lore skill that can be used only to @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Przywołanie Wiedzy}, but on any topic.</p>"
                 },
                 "Prescient Pounce": {
@@ -1391,7 +1391,7 @@
                     "description": "<p><strong>Frequency</strong> Once per day</p><hr /><p><strong>Effect</strong> Neshkefru howls a torrent of prophecies that overwhelm listeners. All creatures in a @Template[type:emanation|distance:20] must attempt a @Check[will|dc:27|options:area-effect,damaging-effect,inflicts:confused,inflicts:dazzled] save.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes @Damage[1d4[persistent,mental]|options:area-damage] damage.</p>\n<p><strong>Failure</strong> The creature takes @Damage[2d4[persistent,mental]|options:area-damage] damage and is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} until the persistent damage ends.</p>\n<p><strong>Critical Failure</strong> The creature takes @Damage[3d4[persistent,mental]|options:area-damage] damage and is @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} until the persistent damage ends.</p>"
                 },
                 "fqH17p9IzmxSXWli": {
-                    "name": "Wiedza Bardów"
+                    "name": "Wiedza Barda"
                 }
             }
         },
@@ -1675,7 +1675,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Soothe": {
                     "name": "Ukojenie",
@@ -1861,7 +1861,7 @@
                     "description": "<p>In wet environments like open water, tide pools, and even wet ship decks, a riptide octopus swarm can [[/act hide]] and [[/act sneak]] without cover or being @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>"
                 },
                 "Compression": {
-                    "name": "Kompresja",
+                    "name": "Ściśnięcie",
                     "description": "<p>A riptide octopus swarm can move through a gap at least 6 inches wide without Squeezing and can Squeeze through a gap at least 1 inch wide.</p>"
                 },
                 "Swarming Bites": {

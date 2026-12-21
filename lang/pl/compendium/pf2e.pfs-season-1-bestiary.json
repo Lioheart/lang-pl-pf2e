@@ -90,11 +90,11 @@
                     "name": "Pięść"
                 },
                 "Berserk": {
-                    "name": "Szał Berserkera",
+                    "name": "Szał",
                     "description": "<p>A severely damaged flesh golem has a chance of going berserk. If it has 8 or fewer HP at the start of its turn, the golem must succeed at a @Check[flat|dc:5] check or go berserk. A berserk golem wildly attacks the nearest living creature, or the nearest object if no creatures are nearby.</p>"
                 },
                 "Electric Reflexes": {
-                    "name": "Reakcja Elektryczna",
+                    "name": "Elektryczny Odruch",
                     "description": "<p><strong>Trigger</strong> The golem takes electricity damage and a creature is adjacent to it</p>\n<hr />\n<p><strong>Effect</strong> The golem lashes out and tries to grab a nearby creature. The golem attempts an Athletics check to [[/act grapple]] an adjacent creature. The creature also takes @Damage[1d4[electricity]] damage on a success, or @Damage[2d4[electricity]] damage on a critical success.</p>"
                 },
                 "Golem Antimagic": {
@@ -102,11 +102,11 @@
                     "description": "<p>Harmed by fire (@Damage[2d6[untyped]], @Damage[1d4[untyped]] from areas and persistent damage); healed by electricity (area effects @Damage[1d4[healing]] HP); slowed by cold</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.GolemAntimagic]</p>"
                 },
                 "Vulnerable to Flesh to Stone": {
-                    "name": "Wrażliwy na Ciało w Kamień",
+                    "name": "Podatność na Przemianę Ciała w Kamień",
                     "description": "<p>Casting a @UUID[Compendium.pf2e.spells-srd.Item.znv4ECL7ZtuiagtA]{Petryfikacja} spell on the golem affects it normally.</p>"
                 },
                 "Berserk Slam": {
-                    "name": "Cios Berserkera",
+                    "name": "Cios w Szale",
                     "description": "<p><strong>Requirements</strong> The golem is berserk</p>\n<hr />\n<p><strong>Effect</strong> The flesh golem Strikes with its fist at a -1 circumstance penalty. If it hits, it deals 1d4 extra damage and knocks the target @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
                 }
             }
@@ -128,11 +128,11 @@
                     "name": "Pięść"
                 },
                 "Berserk": {
-                    "name": "Szał Berserkera",
+                    "name": "Szał",
                     "description": "<p>A severely damaged flesh golem has a chance of going berserk. If it has 20 or fewer HP at the start of its turn, the golem must succeed at a @Check[flat|dc:5] check or go berserk. A berserk golem wildly attacks the nearest living creature, or the nearest object if no creatures are nearby.</p>"
                 },
                 "Electric Reflexes": {
-                    "name": "Reakcja Elektryczna",
+                    "name": "Elektryczny Odruch",
                     "description": "<p><strong>Trigger</strong> The golem takes electricity damage and a creature is adjacent to it</p>\n<hr />\n<p><strong>Effect</strong> The golem lashes out and tries to grab a nearby creature. The golem attempts an Athletics check to [[/act grapple]] an adjacent creature. The creature also takes @Damage[1d8[electricity]] damage on a success, or @Damage[2d8[electricity]] damage on a critical success.</p>"
                 },
                 "Golem Antimagic": {
@@ -140,11 +140,11 @@
                     "description": "<p>Harmed by fire (@Damage[2d10[untyped]], @Damage[1d8[untyped]] from areas and persistent damage); healed by electricity (area effects @Damage[2d4[healing]] HP); slowed by cold</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.GolemAntimagic]</p>"
                 },
                 "Vulnerable to Flesh to Stone": {
-                    "name": "Wrażliwy na Ciało w Kamień",
+                    "name": "Podatność na Przemianę Ciała w Kamień",
                     "description": "<p>Casting a @UUID[Compendium.pf2e.spells-srd.Item.znv4ECL7ZtuiagtA]{Petryfikacja} spell on the golem affects it normally.</p>"
                 },
                 "Berserk Slam": {
-                    "name": "Cios Berserkera",
+                    "name": "Cios w Szale",
                     "description": "<p><strong>Requirements</strong> The golem is berserk</p>\n<hr />\n<p><strong>Effect</strong> The flesh golem Strikes with its fist at a -1 circumstance penalty. If it hits, it deals 1d6 extra damage and knocks the target @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
                 }
             }
@@ -561,8 +561,8 @@
                     "description": "<p>Tworzysz iluzoryczną scenę obejmującą do 10 odrębnych stworzeń lub przedmiotów różnej wielkości. Wszystkie muszą mieścić się w obszarze zaklęcia. Wydają odpowiednie dźwięki, mają właściwy zapach i są przekonujące w dotyku. Żaden element sceny nie może mówić. Stworzenia przedstawione w scenie nie mają zdolności bojowych ani statystyk, jakie nadaje zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.f8SBoXiXQjlCKqly]{Iluzoryczne Stworzenie}. Scena nie zmienia otoczenia, ale możesz umieścić ją w iluzorycznej scenerii stworzonej przez zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.HBJPsonQnWcC3qdX]{Miraż}.</p>\n<p>Scena może być statyczna lub przebiegać według ustalonego scenariusza. Nawet scena statyczna zawiera drobne, naturalne ruchy, np. iluzoryczna kartka papieru szeleści na wietrze. Scenariusz może trwać do 1 minuty, po czym powtarza się od początku. Możesz na przykład przedstawić dwóch walczących orków. Za każdym razem ich walka przebiega identycznie. Pod koniec każdej pętli walczący wracają na pozycje wyjściowe, ale możesz tak dopracować przejście, by trudno było dostrzec moment powtórki. Kto obserwuje scenę dłużej niż kilka minut, niemal zawsze zauważa powtórzenia. Po stworzeniu iluzji nie możesz już zmienić scenariusza.</p>\n<p>Każde stworzenie, które dotknie dowolnej części obrazu lub zbada ją za pomocą akcji Szukanie, może spróbować przejrzeć iluzję. Jeżeli wejdzie w interakcję z częścią iluzji, przejrzy tylko tę część. Całą scenę przejrzy jedynie przy krytycznym sukcesie.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Stworzenia i przedmioty w scenie mogą mówić. Układając scenariusz, musisz wypowiedzieć kwestie każdej postaci. Zaklęcie odpowiednio zmienia twój głos dla każdej roli.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Jak na 6. randze, lecz czas trwania jest nieograniczony.</p>"
                 },
                 "Passwall": {
-                    "name": "Passwall",
-                    "description": "<p>You create a visible tunnel through the wall in the chosen area, replacing the area with empty space. If the wall is thicker than 10 feet, the tunnel ends 10 feet in. Even a small layer of metal in the wall prevents this spell from functioning. This spell doesn't reduce the integrity of the structure. When the spell ends, anyone inside the tunnel is shunted to the nearest exit.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The tunnel can be up to 20 feet deep. The areas of the wall that contain your tunnel's entrance appear completely normal (unless viewed with true seeing or a similar effect), despite the tunnel's existence. The tunnel's entrance functions as a solid wall, but you can specify a password or a trigger, allowing creatures to enter the tunnel freely.</p>"
+                    "name": "Przejście przez Ścianę",
+                    "description": "<p>W wybranym obszarze zastępujesz fragment ściany pustą przestrzenią, tworząc widoczny tunel. Jeśli ściana ma więcej niż 10 stóp grubości, tunel kończy się po 10 stopach. Nawet cienka warstwa metalu w ścianie uniemożliwia działanie zaklęcia. Zaklęcie nie osłabia konstrukcji. Po jego zakończeniu każde stworzenie w tunelu zostaje wypchnięte do najbliższego wyjścia.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Tunel może sięgać na głębokość 20 stóp. Fragmenty ściany kryjące wejście wyglądają zupełnie zwyczajnie, chyba że ktoś ogląda je za pomocą Prawdziwego Widzenia lub podobnego efektu. Wejście działa jak lita ściana, ale możesz ustalić hasło lub wyzwalacz pozwalający stworzeniom swobodnie wejść do tunelu.</p>"
                 },
                 "Prying Eye": {
                     "name": "Wścibskie Oko",
@@ -693,7 +693,7 @@
             "items": {
                 "h3Uq4kg1LDmEsZpc": {
                     "name": "Ogień Alchemiczny (Mniejszy)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to połączenie lotnych cieczy, które zapalają się pod wpływem powietrza. Ogień alchemika zadaje 1k8 obrażeń od ognia, 1 trwałe obrażenie od ognia i 1 obrażenie od rozprysków ognia.</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to mieszanina lotnych cieczy, które zapalają się w kontakcie z powietrzem. Zadaje 1k8 obrażeń od ognia, 1 pkt. trwałych obrażeń od ognia i 1 pkt. obrażeń rozpryskowych od ognia.</p>"
                 },
                 "v3ULrNFKHjNGZnHM": {
                     "name": "Krótki Miecz"
@@ -715,7 +715,7 @@
             "items": {
                 "UUcWx0e6XvS02WC4": {
                     "name": "Ogień Alchemiczny (Mniejszy)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to połączenie lotnych cieczy, które zapalają się pod wpływem powietrza. Ogień alchemika zadaje 1k8 obrażeń od ognia, 1 trwałe obrażenie od ognia i 1 obrażenie od rozprysków ognia.</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to mieszanina lotnych cieczy, które zapalają się w kontakcie z powietrzem. Zadaje 1k8 obrażeń od ognia, 1 pkt. trwałych obrażeń od ognia i 1 pkt. obrażeń rozpryskowych od ognia.</p>"
                 },
                 "qr7Ps8kvuNnGuKbe": {
                     "name": "Krótki Miecz"
@@ -739,7 +739,7 @@
                     "name": "Kolczasta Noga"
                 },
                 "Attach": {
-                    "name": "Przymocowanie",
+                    "name": "Przywarcie",
                     "description": "<p>When a barbed bloodseeker hits a target larger than itself, its barbed legs attach it to that creature. This is similar to @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbing} the creature, but the bloodseeker moves with that creature rather than holding it in place.</p>\n<p>The bloodseeker is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} while attached. If the bloodseeker is killed or pushed away while attached to a creature it has drained blood from, that creature takes @Damage[1[bleed]] damage. Escaping the attach or removing the bloodseeker in other ways doesn't cause bleed damage.</p>"
                 },
                 "Blood Drain": {
@@ -801,7 +801,7 @@
                 },
                 "Invisibility Potion": {
                     "name": "Mikstura Niewidzialności",
-                    "description": "<p>Mikstura niewidzialności jest bezbarwna i dziwnie lekka. Po jej wypiciu zyskujesz efekty zaklęcia niewidzialności 2. rangi.</p>"
+                    "description": "<p>Mikstura niewidzialności jest bezbarwna i zaskakująco lekka. Po jej wypiciu zyskujesz efekty zaklęcia Niewidzialność 2. rangi.</p>"
                 },
                 "CsM53CBPoq7z7RFL": {
                     "name": "Kostur"
@@ -887,7 +887,7 @@
                 },
                 "Invisibility Potion": {
                     "name": "Mikstura Niewidzialności",
-                    "description": "<p>Mikstura niewidzialności jest bezbarwna i dziwnie lekka. Po jej wypiciu zyskujesz efekty zaklęcia niewidzialności 2. rangi.</p>"
+                    "description": "<p>Mikstura niewidzialności jest bezbarwna i zaskakująco lekka. Po jej wypiciu zyskujesz efekty zaklęcia Niewidzialność 2. rangi.</p>"
                 },
                 "7w8qjUyJMnIut2xS": {
                     "name": "Kostur"
@@ -921,7 +921,7 @@
                 },
                 "Frost Vial (Moderate) (Infused)": {
                     "name": "Frost Vial (Moderate) (Infused)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">1</span> Atak</p>\n<hr />\n<p>Płynne odczynniki w tej fiolce szybko pochłaniają ciepło, gdy są wystawione na działanie powietrza. Fiolka z mrozem zadaje wymienione obrażenia od zimna i obrażenia od rozprysków zimna. W przypadku trafienia cel otrzymuje karę statusową do Szybkości do końca swojej następnej tury. Wiele rodzajów fiolek mrozu zapewnia także premię do rzutów ataku.</p>\n<p>Otrzymujesz premię +1 do rzutów ataku, bomba zadaje 2k6 obrażeń od zimna i 2 obrażenia od zimnego rozprysku, a cel otrzymuje karę –10 stóp.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.LdmzgBOTjCete4F7]{Efekt: Fiolka Mrozu}</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">1</span> Atak</p>\n<hr />\n<p>Płynne odczynniki w tej fiolce po zetknięciu z powietrzem gwałtownie pochłaniają ciepło. Fiolka mrozu zadaje podane obrażenia od zimna oraz obrażenia rozpryskowe od zimna. Przy trafieniu cel otrzymuje karę statusową do wszystkich Szybkości do końca swojej następnej tury. Wiele rodzajów fiolek mrozu zapewnia też premię z przedmiotu do rzutów na atak.</p>\n<p>Zyskujesz premię z przedmiotu +1 do rzutów na atak. Bomba zadaje 2k6 obrażeń od zimna oraz 2 pkt. obrażeń rozpryskowych od zimna, a kara dla celu wynosi –10 stóp.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.LdmzgBOTjCete4F7]{Efekt: Fiolka Mrozu}</p>"
                 },
                 "Alchemist's Tools": {
                     "name": "Zestaw Narzędzi Alchemika",
@@ -929,13 +929,13 @@
                 },
                 "eb8s0uvtX8R3rFJw": {
                     "name": "Gogle Alchemika",
-                    "description": "<p>These brass goggles are engraved with flame patterns and have thick, heavy lenses.</p>\n<p>While worn, they give you a +1 item bonus to Crafting checks to Craft alchemical items and a +1 item bonus to attack rolls with alchemical bombs.</p>\n<p>You can also ignore lesser cover when making Strikes with alchemical bombs.</p>",
+                    "description": "<p>Te mosiężne gogle zdobi grawerowany wzór płomieni. Mają grube, ciężkie soczewki.</p>\n<p>Gdy nosisz gogle, zyskujesz premię z przedmiotu +1 do testów Rzemiosła w ramach aktywności Wytwarzanie przy tworzeniu przedmiotów alchemicznych oraz premię z przedmiotu +1 do rzutów na atak bombami alchemicznymi.</p>\n<p>Wykonując Ataki bombami alchemicznymi, ignorujesz mniejszą osłonę.</p>",
                     "rules": {
                         "0": {
                             "label": "Gogle Alchemika (Wytwarzanie przedmiotów alchemicznych)"
                         },
                         "1": {
-                            "label": "Alchemist Goggles (alchemical bombs)"
+                            "label": "Gogle Alchemika (bomby alchemiczne)"
                         }
                     }
                 },
@@ -943,7 +943,7 @@
                     "name": "Kukri"
                 },
                 "Moderate Acid Flask": {
-                    "name": "Moderate Acid Flask"
+                    "name": "Fiolka Kwasu (Średnia)"
                 },
                 "Moderate Bottled Lightning": {
                     "name": "Moderate Bottled Lightning"
@@ -1011,7 +1011,7 @@
                 },
                 "Wooden Shield": {
                     "name": "Drewniana Tarcza",
-                    "description": "<p>Choć są one dostępne w różnych kształtach i rozmiarach, ochrona oferowana przez drewniane tarcze wynika z wytrzymałości materiałów, z których są wykonane. Chociaż drewniane tarcze są tańsze niż stalowe, łatwiej się łamią.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Twardość</th>\n<th>PW</th>\n<th>Próg Uszkodzenia</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3</td>\n<td>12</td>\n<td>6</td>\n</tr>\n</tbody>\n</table>"
+                    "description": "<p>Drewniane tarcze mają rozmaite kształty i rozmiary, a ich właściwości ochronne wynikają z wytrzymałości użytego materiału. Są tańsze od stalowych, ale łatwiej pękają.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Twardość</th>\n<th>PW</th>\n<th>PU</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3</td>\n<td>12</td>\n<td>6</td>\n</tr>\n</tbody>\n</table>"
                 },
                 "Jaws": {
                     "name": "Szczęki"
@@ -1055,7 +1055,7 @@
                     }
                 },
                 "Running Reload": {
-                    "name": "Przeładowanie w biegu",
+                    "name": "Przeładowanie w Biegu",
                     "description": "<p>The Blue Streak ambusher Strides, Steps, or Sneaks, and then Interacts to reload.</p>"
                 }
             }
@@ -1120,7 +1120,7 @@
                 },
                 "Darkvision Elixir (Lesser)": {
                     "name": "Eliksir Widzenia w Ciemności (Mniejszy)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">1</span> Interakcja</p>\n<p>Po wypiciu tego eliksiru twój wzrok staje się ostrzejszy w ciemności. Zyskujesz zdolność widzenia w ciemności na 10 minut.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.7UL8belWmo7U5YGM]{Efekt: Eliksir Widzenia w Ciemności (Mniejszy)}</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">1</span> Interakcja</p>\n<p>Po wypiciu eliksiru lepiej dostrzegasz szczegóły w mroku. Zyskujesz widzenie w ciemności na 10 minut.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.7UL8belWmo7U5YGM]{Efekt: Eliksir Widzenia w Ciemności (Mniejszy)}</p>"
                 },
                 "Shortsword": {
                     "name": "Krótki Miecz"
@@ -1175,11 +1175,11 @@
                 },
                 "Knock": {
                     "name": "Pukanie",
-                    "description": "<p>You make the target easier to open. Knock grants a +4 status bonus to any creature that tries to open the target door, lock, or container with an Athletics or a Thievery check. You can attempt a Thievery check to open the target as part of casting knock, and you add your level even if you're untrained.</p>\n<p>Knock counteracts @UUID[Compendium.pf2e.spells-srd.Item.Azoh0BSoCASrA1lr]{Zamknięcie}.</p>"
+                    "description": "<p>Ułatwiasz otwarcie drzwi, zamka lub pojemnika. Każde stworzenie, które próbuje otworzyć cel za pomocą testu Atletyki lub Złodziejstwa, zyskuje premię statusową +4 do tego testu. W ramach rzucania Pukania możesz wykonać test Złodziejstwa, by otworzyć cel. Dodajesz do niego swój poziom nawet bez Treningu.</p>\n<p>Pukanie przeciwdziała @UUID[Compendium.pf2e.spells-srd.Item.Azoh0BSoCASrA1lr]{Zamknięciu}.</p>"
                 },
                 "See Invisibility": {
                     "name": "Widzenie Niewidzialności",
-                    "description": "<p>You can see @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny} creatures and objects. They appear to you as translucent shapes, and they are @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} to you.</p>\n<hr />\n<p><strong>Heightened (5th)</strong> The spell has a duration of 8 hours.</p>"
+                    "description": "<p>Widzisz stworzenia i przedmioty ze stanem @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}. Dostrzegasz ich półprzezroczyste zarysy, więc mają względem ciebie stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Czas trwania zaklęcia wynosi 8 godzin.</p>"
                 },
                 "Dancing Lights": {
                     "name": "Tańczące Światła",
@@ -1204,7 +1204,7 @@
                 },
                 "Mage Armor": {
                     "name": "Zbroja Maga",
-                    "description": "<p>You ward yourself with shimmering magical energy, gaining a +1 item bonus to AC and a maximum Dexterity modifier of +5. While wearing mage armor, you use your unarmored proficiency to calculate your AC.</p>\n<hr />\n<p><strong>Heightened (4th)</strong> You gain a +1 item bonus to saving throws.</p>\n<p><strong>Heightened (6th)</strong> The item bonus to AC increases to +2, and you gain a +1 item bonus to saving throws.</p>\n<p><strong>Heightened (8th)</strong> The item bonus to AC increases to +2, and you gain a +2 item bonus to saving throws.</p>\n<p><strong>Heightened (10th)</strong> The item bonus to AC increases to +3, and you gain a +3 item bonus to saving throws.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.qkwb5DD3zmKwvbk0]{Spell Effect: Mystic Armor}</p>",
+                    "description": "<p>Otaczasz się połyskującą magiczną energią. Zyskujesz premię z przedmiotu +1 do KP, a maksymalny modyfikator Zręczności wynosi +5. Podczas noszenia Zbroi Maga obliczasz KP na podstawie swojej biegłości w obronie bez pancerza.</p>\n<hr />\n<p><strong>Wzmocnienie (4. ranga)</strong> Zyskujesz premię z przedmiotu +1 do rzutów obronnych.</p>\n<p><strong>Wzmocnienie (6. ranga)</strong> Premia z przedmiotu do KP wzrasta do +2. Zyskujesz też premię z przedmiotu +1 do rzutów obronnych.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Premia z przedmiotu do KP wzrasta do +2. Zyskujesz też premię z przedmiotu +2 do rzutów obronnych.</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Premia z przedmiotu do KP wzrasta do +3. Zyskujesz też premię z przedmiotu +3 do rzutów obronnych.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.qkwb5DD3zmKwvbk0]{Efekt Zaklęcia: Mistyczna Zbroja}</p>",
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
                 "Mage Hand": {
@@ -1221,7 +1221,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "True Strike": {
                     "name": "Prawdziwy Atak",
@@ -1291,7 +1291,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Techno-Junk Laser Pistol (10 charges)": {
                     "name": "Techno-Junk Laser Pistol (10 charges)"
@@ -1514,7 +1514,7 @@
                 },
                 "zHUvGiR99ym3c7Ny": {
                     "name": "Iluzoryczne Przebranie",
-                    "description": "<p>You create an illusion that causes you to appear as another creature of the same body shape, and with roughly similar height (within 6 inches) and weight (within 50 pounds), as yourself. The disguise is typically good enough to hide your identity, but not to impersonate a specific individual. The spell doesn't change your voice, scent, or mannerisms. You can change the appearance of your clothing and worn items, such as making your armor look like a dress. Held items are unaffected, and any worn item you remove returns to its true appearance.</p>\n<p>Casting illusory disguise counts as setting up a disguise for the Impersonate use of Deception; it ignores any circumstance penalties you might take for disguising yourself as a dissimilar creature, it gives you a +4 status bonus to Deception checks to prevent others from seeing through your disguise, and you add your level even if you're untrained. You can Dismiss this spell.</p>\n<hr />\n<p><strong>Heightened (2nd)</strong> The spell also disguises your voice and scent, and it gains the auditory trait.</p>\n<p><strong>Heightened (3rd)</strong> You can appear as any creature of the same size, even a specific individual. You must have seen an individual to take on their appearance. The spell also disguises your voice and scent, and it gains the auditory trait.</p>"
+                    "description": "<p>Tworzysz iluzję, dzięki której wyglądasz jak inne stworzenie o takiej samej budowie ciała, podobnym wzroście i podobnej wadze. Różnica wzrostu nie może przekraczać 6 cali, a wagi – 50 funtów. Przebranie zwykle wystarcza do ukrycia twojej tożsamości, ale nie do podszycia się pod konkretną osobę. Zaklęcie nie zmienia twojego głosu, zapachu ani sposobu bycia. Możesz zmienić wygląd ubrania i noszonych przedmiotów, na przykład sprawić, by pancerz wyglądał jak suknia. Zaklęcie nie wpływa na przedmioty trzymane w dłoniach. Wszystko, co zdejmiesz, odzyskuje prawdziwy wygląd.</p>\n<p>Rzucenie Iluzorycznego Przebrania liczy się jako przygotowanie przebrania na potrzeby akcji Naśladowanie z użyciem Oszustwa. Pomijasz wszelkie kary okolicznościowe za upodabnianie się do odmiennego od ciebie stworzenia. Do testów Oszustwa mających zapobiec przejrzeniu twojego przebrania zyskujesz premię statusową +4 i dodajesz swój poziom, nawet jeśli nie masz treningu. Możesz Odwołać to zaklęcie.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Zaklęcie zmienia też twój głos i zapach oraz zyskuje cechę „słuchowy”.</p>\n<p><strong>Wzmocnienie (3. ranga)</strong> Możesz przybrać wygląd dowolnego stworzenia twojego rozmiaru, nawet konkretnej osoby, o ile zdarzyło ci się ją wcześniej widzieć. Zaklęcie zmienia też twój głos i zapach oraz zyskuje cechę „słuchowy”.</p>"
                 },
                 "Invisibility": {
                     "name": "Niewidzialność",
@@ -1531,7 +1531,7 @@
                 },
                 "Hhhz94A9hWs4FlLN": {
                     "name": "Iluzoryczne Przebranie",
-                    "description": "<p>You create an illusion that causes you to appear as another creature of the same body shape, and with roughly similar height (within 6 inches) and weight (within 50 pounds), as yourself. The disguise is typically good enough to hide your identity, but not to impersonate a specific individual. The spell doesn't change your voice, scent, or mannerisms. You can change the appearance of your clothing and worn items, such as making your armor look like a dress. Held items are unaffected, and any worn item you remove returns to its true appearance.</p>\n<p>Casting illusory disguise counts as setting up a disguise for the Impersonate use of Deception; it ignores any circumstance penalties you might take for disguising yourself as a dissimilar creature, it gives you a +4 status bonus to Deception checks to prevent others from seeing through your disguise, and you add your level even if you're untrained. You can Dismiss this spell.</p>\n<hr />\n<p><strong>Heightened (2nd)</strong> The spell also disguises your voice and scent, and it gains the auditory trait.</p>\n<p><strong>Heightened (3rd)</strong> You can appear as any creature of the same size, even a specific individual. You must have seen an individual to take on their appearance. The spell also disguises your voice and scent, and it gains the auditory trait.</p>"
+                    "description": "<p>Tworzysz iluzję, dzięki której wyglądasz jak inne stworzenie o takiej samej budowie ciała, podobnym wzroście i podobnej wadze. Różnica wzrostu nie może przekraczać 6 cali, a wagi – 50 funtów. Przebranie zwykle wystarcza do ukrycia twojej tożsamości, ale nie do podszycia się pod konkretną osobę. Zaklęcie nie zmienia twojego głosu, zapachu ani sposobu bycia. Możesz zmienić wygląd ubrania i noszonych przedmiotów, na przykład sprawić, by pancerz wyglądał jak suknia. Zaklęcie nie wpływa na przedmioty trzymane w dłoniach. Wszystko, co zdejmiesz, odzyskuje prawdziwy wygląd.</p>\n<p>Rzucenie Iluzorycznego Przebrania liczy się jako przygotowanie przebrania na potrzeby akcji Naśladowanie z użyciem Oszustwa. Pomijasz wszelkie kary okolicznościowe za upodabnianie się do odmiennego od ciebie stworzenia. Do testów Oszustwa mających zapobiec przejrzeniu twojego przebrania zyskujesz premię statusową +4 i dodajesz swój poziom, nawet jeśli nie masz treningu. Możesz Odwołać to zaklęcie.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Zaklęcie zmienia też twój głos i zapach oraz zyskuje cechę „słuchowy”.</p>\n<p><strong>Wzmocnienie (3. ranga)</strong> Możesz przybrać wygląd dowolnego stworzenia twojego rozmiaru, nawet konkretnej osoby, o ile zdarzyło ci się ją wcześniej widzieć. Zaklęcie zmienia też twój głos i zapach oraz zyskuje cechę „słuchowy”.</p>"
                 },
                 "Inspire Courage": {
                     "name": "Natchnienie Odwagą",
@@ -1809,7 +1809,7 @@
                     "name": "Strzykawka"
                 },
                 "Alchemical Rupture": {
-                    "name": "Rozerwanie Alchemiczne",
+                    "name": "Pęknięcie Komory Alchemicznej",
                     "description": "<p>When an alchemical golem takes physical damage from a critical hit or is affected by a @UUID[Compendium.pf2e.spells-srd.Item.1xbFBQDRs0hT5xZ9]{Strzaskanie} spell, one glass chamber within its body shatters, spewing alchemical liquid in a @Template[emanation|distance:5].</p>\n<p>Roll on the altered alchemical chambers list to determine which one shatters, and any creatures hit are affected as listed (@Check[reflex|dc:24]).</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>[[/gmr 1d6 #Alchemical Chambers]]</th>\n<th>Alchemical Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1-2</td>\n<td>@Check[fortitude|dc:19] or @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} (@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} on a critical failure)</td>\n</tr>\n<tr>\n<td>3-4</td>\n<td>@Check[fortitude|dc:19] or @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical failure)</td>\n</tr>\n<tr>\n<td>5-6</td>\n<td>@Check[fortitude|dc:19] or @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony} for 1 round (slowed for 2 rounds on a critical failure)</td>\n</tr>\n</tbody>\n</table>"
                 },
                 "Altered Alchemical Chambers": {
@@ -1821,7 +1821,7 @@
                     "description": "<p>Harmed by sonic (@Damage[1d8[untyped]], @Damage[1d6[untyped]] from areas or persistent damage); slowed by cold</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.GolemAntimagic]</p>"
                 },
                 "Alchemical Injection": {
-                    "name": "Wstrzyknięcie Alchemiczne",
+                    "name": "Alchemiczny Zastrzyk",
                     "description": "<p>When an alchemical golem hits a creature with a syringe Strike, roll 1d6 on the alchemical chambers list to determine the additional effect of the attack.</p>\n<p>The syringe exposes the creature to the effect rolled.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>[[/gmr 1d6 #Alchemical Chambers]]</th>\n<th>Alchemical Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1-2</td>\n<td>@Check[fortitude|dc:19] or @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} (@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} on a critical failure)</td>\n</tr>\n<tr>\n<td>3-4</td>\n<td>@Check[fortitude|dc:19] or @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical failure)</td>\n</tr>\n<tr>\n<td>5-6</td>\n<td>@Check[fortitude|dc:19] or @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony} for 1 round (slowed for 2 rounds on a critical failure)</td>\n</tr>\n</tbody>\n</table>"
                 }
             }
@@ -1952,7 +1952,7 @@
                     "name": "Strzykawka"
                 },
                 "Alchemical Rupture": {
-                    "name": "Rozerwanie Alchemiczne",
+                    "name": "Pęknięcie Komory Alchemicznej",
                     "description": "<p>When an alchemical golem takes physical damage from a critical hit or is affected by a @UUID[Compendium.pf2e.spells-srd.Item.1xbFBQDRs0hT5xZ9]{Strzaskanie} spell, one glass chamber within its body shatters, spewing alchemical liquid in a @Template[emanation|distance:5].</p>\n<p>Roll on the altered alchemical chambers list to determine which one shatters, and any creatures hit are affected as listed (@Check[reflex|dc:16]).</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>[[/gmr 1d6 #Alchemical Chambers]]</th>\n<th>Alchemical Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1-2</td>\n<td>@Check[fortitude|dc:15] or @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} (@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} on a critical failure)</td>\n</tr>\n<tr>\n<td>3-4</td>\n<td>@Check[fortitude|dc:15] or @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical failure)</td>\n</tr>\n<tr>\n<td>5-6</td>\n<td>@Check[fortitude|dc:15] or @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony} for 1 round (slowed for 2 rounds on a critical failure)</td>\n</tr>\n</tbody>\n</table>"
                 },
                 "Altered Alchemical Chambers": {
@@ -1964,7 +1964,7 @@
                     "description": "<p>Harmed by sonic (@Damage[1d8[untyped]], @Damage[1d6[untyped]] from areas or persistent damage); slowed by cold</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.GolemAntimagic]</p>"
                 },
                 "Alchemical Injection": {
-                    "name": "Wstrzyknięcie Alchemiczne",
+                    "name": "Alchemiczny Zastrzyk",
                     "description": "<p>When an alchemical golem hits a creature with a syringe Strike, roll 1d6 on the alchemical chambers list to determine the additional effect of the attack.</p>\n<p>The syringe exposes the creature to the effect rolled.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>[[/gmr 1d6 #Alchemical Chambers]]</th>\n<th>Alchemical Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1-2</td>\n<td>@Check[fortitude|dc:15] or @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} (@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} on a critical failure)</td>\n</tr>\n<tr>\n<td>3-4</td>\n<td>@Check[fortitude|dc:15] or @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical failure)</td>\n</tr>\n<tr>\n<td>5-6</td>\n<td>@Check[fortitude|dc:15] or @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony} for 1 round (slowed for 2 rounds on a critical failure)</td>\n</tr>\n</tbody>\n</table>"
                 }
             }
@@ -2084,7 +2084,7 @@
                 },
                 "Guidance": {
                     "name": "Wskazówki",
-                    "description": "<p>You ask for divine guidance, granting the target a +1 status bonus to one attack roll, Perception check, saving throw, or skill check the target attempts before the duration ends. The target chooses which roll to use the bonus on before rolling. If the target uses the bonus, the spell ends. Either way, the target is then temporarily immune for 1 hour.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3qHKBDF7lrHw8jFK]{Spell Effect: Guidance}</p>"
+                    "description": "<p>Prosisz bóstwo o wskazówki. Cel zyskuje premię statusową +1 do jednego rzutu na atak, testu Percepcji, rzutu obronnego lub testu umiejętności wykonywanego w czasie działania zaklęcia. Przed rzutem cel decyduje, czy skorzystać z premii. Jeśli z niej skorzysta, zaklęcie się kończy. Niezależnie od tego, czy cel wykorzysta premię, po zakończeniu zaklęcia staje się na nie tymczasowo niewrażliwy na 1 godzinę.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3qHKBDF7lrHw8jFK]{Efekt Zaklęcia: Wskazówki}</p>"
                 },
                 "Prestidigitation": {
                     "name": "Kuglarstwo",
@@ -2119,7 +2119,7 @@
                     "name": "Przygotowane Zaklęcia Okultystyczne"
                 },
                 "Spell Immunity": {
-                    "name": "Niewrażliwość na Czary",
+                    "name": "Niewrażliwość na Zaklęcie",
                     "duration": "24 godziny"
                 },
                 "Vampiric Touch": {
@@ -2157,7 +2157,7 @@
                 },
                 "Guidance": {
                     "name": "Wskazówki",
-                    "description": "<p>You ask for divine guidance, granting the target a +1 status bonus to one attack roll, Perception check, saving throw, or skill check the target attempts before the duration ends. The target chooses which roll to use the bonus on before rolling. If the target uses the bonus, the spell ends. Either way, the target is then temporarily immune for 1 hour.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3qHKBDF7lrHw8jFK]{Spell Effect: Guidance}</p>"
+                    "description": "<p>Prosisz bóstwo o wskazówki. Cel zyskuje premię statusową +1 do jednego rzutu na atak, testu Percepcji, rzutu obronnego lub testu umiejętności wykonywanego w czasie działania zaklęcia. Przed rzutem cel decyduje, czy skorzystać z premii. Jeśli z niej skorzysta, zaklęcie się kończy. Niezależnie od tego, czy cel wykorzysta premię, po zakończeniu zaklęcia staje się na nie tymczasowo niewrażliwy na 1 godzinę.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3qHKBDF7lrHw8jFK]{Efekt Zaklęcia: Wskazówki}</p>"
                 },
                 "Prestidigitation": {
                     "name": "Kuglarstwo",
@@ -2202,7 +2202,7 @@
                 },
                 "Hydraulic Push": {
                     "name": "Hydrauliczne Pchnięcie",
-                    "description": "<p>You call forth a powerful blast of pressurized water that bludgeons the target and knocks it back. Make a ranged spell attack roll.</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes 6d6 bludgeoning damage and is knocked back 10 feet.</p>\n<p><strong>Success</strong> The target takes 3d6 bludgeoning damage and is knocked back 5 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "description": "<p>Uderzasz w cel potężnym strumieniem wody pod ciśnieniem i odpychasz go. Wykonaj rzut na atak dystansowy zaklęciem.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje 6k6 obrażeń obuchowych i zostaje odepchnięty o 10 stóp.</p>\n<p><strong>Sukces</strong> Cel otrzymuje 3k6 obrażeń obuchowych i zostaje odepchnięty o 5 stóp.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Magic Fang": {
                     "name": "Magiczny Kieł",
@@ -2262,7 +2262,7 @@
                 },
                 "Hydraulic Push": {
                     "name": "Hydrauliczne Pchnięcie",
-                    "description": "<p>You call forth a powerful blast of pressurized water that bludgeons the target and knocks it back. Make a ranged spell attack roll.</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes 6d6 bludgeoning damage and is knocked back 10 feet.</p>\n<p><strong>Success</strong> The target takes 3d6 bludgeoning damage and is knocked back 5 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "description": "<p>Uderzasz w cel potężnym strumieniem wody pod ciśnieniem i odpychasz go. Wykonaj rzut na atak dystansowy zaklęciem.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje 6k6 obrażeń obuchowych i zostaje odepchnięty o 10 stóp.</p>\n<p><strong>Sukces</strong> Cel otrzymuje 3k6 obrażeń obuchowych i zostaje odepchnięty o 5 stóp.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Magic Fang": {
                     "name": "Magiczny Kieł",
@@ -2322,7 +2322,7 @@
                 },
                 "Speak with Plants (Constant)": {
                     "name": "Rozmowa z Roślinami (Stałe)",
-                    "description": "<p>You can ask questions of and receive answers from plants, but the spell doesn't make them more friendly or intelligent than normal. Most normal plants have a distinctive view of the world around them, so they don't recognize details about creatures or know anything about the world beyond their immediate vicinity. Cunning plant monsters are likely to be terse and evasive, while less intelligent ones often make inane comments.</p>",
+                    "description": "<p>Możesz zadawać pytania roślinom, a one mogą ci odpowiadać. Zachowują jednak swoje zwykłe nastawienie i inteligencję. Większość zwyczajnych roślin postrzega świat na swój sposób. Nie rozróżniają szczegółów wyglądu stworzeń i nic nie wiedzą o świecie poza najbliższym otoczeniem. Przebiegłe roślinne potwory bywają małomówne i odpowiadają wymijająco, a te mniej inteligentne często wygadują niedorzeczności.</p>",
                     "duration": "10 minut"
                 },
                 "Suggestion": {
@@ -2557,7 +2557,7 @@
                 },
                 "Fear": {
                     "name": "Strach",
-                    "description": "<p>You plant fear in the target; it must attempt a Will save.</p>\n<hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}.</p>\n<p><strong>Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2}.</p>\n<p><strong>Critical Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 3} and @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Ucieczka} for 1 round.</p>\n<hr /><p><strong>Heightened (3rd)</strong> You can target up to five creatures.</p>"
+                    "description": "<p>Wzbudzasz strach w celu, który musi wykonać rzut obronny na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 3} i przez 1 rundę ma stan @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Ucieczka}.</p>\n<hr /><p><strong>Wzmocnienie (3. ranga)</strong> Możesz obrać za cel do pięciu stworzeń.</p>"
                 },
                 "Harm": {
                     "name": "Krzywda",
@@ -2570,7 +2570,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the Shield Block reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the magic missile spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji Blok Tarczą. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu Magiczny Pocisk.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Religious Symbol (Wooden)": {
                     "name": "Symbol Religijny (Drewniany)",
@@ -2635,7 +2635,7 @@
                     "name": "Kolczasta Noga"
                 },
                 "Attach": {
-                    "name": "Przymocowanie",
+                    "name": "Przywarcie",
                     "description": "<p>When a Glass River midge hits a target larger than itself, its barbed legs attach it to that creature. This is similar to Grabbing the creature, but the midge moves with that creature rather than holding it in place. The midge is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} while attached. If the midge is killed or pushed away while attached to a creature it has drained blood from, that creature takes @Damage[1[bleed]] damage. @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Escaping} the attach or removing the midge in other ways doesn't cause bleed damage.</p>"
                 },
                 "Blood Drain": {
@@ -2665,8 +2665,8 @@
                     "description": "<p>Z twoich dłoni tryskają strumienie płomieni. Zadajesz stworzeniom na obszarze zaklęcia 2k6 obrażeń od ognia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia zwiększają się o 2k6.</p>"
                 },
                 "Hydraulic Push (At Will)": {
-                    "name": "Hydrauliczne Pchnięcie (Do woli)",
-                    "description": "<p>You call forth a powerful blast of pressurized water that bludgeons the target and knocks it back. Make a ranged spell attack roll.</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes 6d6 bludgeoning damage and is knocked back 10 feet.</p>\n<p><strong>Success</strong> The target takes 3d6 bludgeoning damage and is knocked back 5 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "name": "Hydrauliczne Pchnięcie (do woli)",
+                    "description": "<p>Uderzasz w cel potężnym strumieniem wody pod ciśnieniem i odpychasz go. Wykonaj rzut na atak dystansowy zaklęciem.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje 6k6 obrażeń obuchowych i zostaje odepchnięty o 10 stóp.</p>\n<p><strong>Sukces</strong> Cel otrzymuje 3k6 obrażeń obuchowych i zostaje odepchnięty o 5 stóp.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -2924,19 +2924,19 @@
                     "name": "Pięść"
                 },
                 "Berserk": {
-                    "name": "Szał Berserkera",
+                    "name": "Szał",
                     "description": "<p>A severely damaged flesh golem has a chance of going berserk. If it has 40 or fewer HP at the start of its turn, the golem must succeed at a @Check[flat|dc:5] check or go berserk. A berserk golem wildly attacks the nearest living creature, or the nearest object if no creatures are nearby.</p>"
                 },
                 "Golem Antimagic": {
                     "name": "Antymagia Golema",
-                    "description": "<p>Harmed by fire (@Damage[5d8[untyped]], @Damage[3d4[untyped]] from areas or persistent damage); healed by electricity (area @Damage[2d4[healing]] HP); slowed by cold</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.GolemAntimagic]</p>"
+                    "description": "<p>Ogień zadaje mu obrażenia (@Damage[5d8[untyped]], a w przypadku efektów obszarowych lub obrażeń trwałych @Damage[3d4[untyped]]). Elektryczność go leczy (efekt obszarowy przywraca @Damage[2d4[healing]] PW), a zimno spowalnia.</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.GolemAntimagic]</p>"
                 },
                 "Vulnerable to Flesh to Stone": {
-                    "name": "Wrażliwy na Ciało w Kamień",
-                    "description": "<p>Rzucenie zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.znv4ECL7ZtuiagtA]{Petryfikacja} na golema cielesnego wpływa na niego normalnie.</p>"
+                    "name": "Podatność na Przemianę Ciała w Kamień",
+                    "description": "<p>Zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.znv4ECL7ZtuiagtA]{Petryfikacja} rzucone na golema z ciała działa na niego normalnie.</p>"
                 },
                 "Berserk Slam": {
-                    "name": "Cios Berserkera",
+                    "name": "Cios w Szale",
                     "description": "<p><strong>Requirements</strong> The golem is berserk</p>\n<hr />\n<p><strong>Effect</strong> The flesh golem Strikes with its fist at a -1 circumstance penalty. If it hits, it deals 1d6 extra damage and knocks the target @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
                 }
             }
@@ -2986,7 +2986,7 @@
                     "name": "Macka"
                 },
                 "Leaping Charge": {
-                    "name": "Skoczna Szarża",
+                    "name": "Szarża ze Skokiem",
                     "description": "<p>The fleshforge prototype Strides up to 10 feet, ignoring difficult terrain as it leaps over obstacles. It then makes a fist Strike, gaining a +1 circumstance bonus to its attack roll.</p>"
                 }
             }
@@ -3084,7 +3084,7 @@
                     "name": "Macka"
                 },
                 "Leaping Charge": {
-                    "name": "Skoczna Szarża",
+                    "name": "Szarża ze Skokiem",
                     "description": "<p>The fleshforge prototype Strides up to 10 feet, ignoring difficult terrain as it leaps over obstacles. It then makes a fist Strike, gaining a +1 circumstance bonus to its attack roll.</p>"
                 }
             }
@@ -3290,7 +3290,7 @@
                     "name": "Kolczasta Noga"
                 },
                 "Attach": {
-                    "name": "Przymocowanie",
+                    "name": "Przywarcie",
                     "description": "<p>When a Glass River midge hits a target larger than itself, its barbed legs attach it to that creature. This is similar to Grabbing the creature, but the midge moves with that creature rather than holding it in place. The midge is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} while attached. If the midge is killed or pushed away while attached to a creature it has drained blood from, that creature takes @Damage[1[bleed]] damage. @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Escaping} the attach or removing the midge in other ways doesn't cause bleed damage.</p>"
                 },
                 "Blood Drain": {
@@ -3315,7 +3315,7 @@
         "Goblin Warrior (PFS 1-01)": {
             "name": "Goblin Warrior (PFS 1-01)",
             "tokenName": "Goblin Warrior",
-            "publicNotes": "<p>The frontline fighters of goblin tribes prefer to fight in large groups-especially when they can outnumber their foes at least three to one.</p>\n<hr />\n<p>These small humanoids have green or gray skin and large heads with wide ears. While some goblins are civilized and have worked hard to be considered upstanding members of humanoid communities, most are impetuous and vicious creatures who delight in wreaking havoc. These goblins think nothing of slaughtering livestock, stealing infants, or burning down a building purely for momentary delight. They revel in playing malicious tricks on taller humanoids, whom they call \"longshanks.\"</p>\n<p>Goblins are superstitious, with an intense awe of magic and a fascination with fire; goblins who master magic or fire earn great respect from their kin. Most other humanoids find it difficult to understand goblins' outlook: they hate canines but eagerly share their lairs with so-called \"goblin dogs,\" they fearlessly attack larger creatures but are terrified of horses, and they despise vegetables yet consider pickles a delicacy. To a goblin, of course, these are all perfectly sensible life choices.</p>",
+            "publicNotes": "<p>Goblińscy wojownicy walczący w pierwszym szeregu najchętniej ruszają do boju w dużych grupach, zwłaszcza gdy na każdego wroga przypada co najmniej trzech goblinów.</p>\n<hr />\n<p>Te małe humanoidy mają zieloną lub szarą skórę, duże głowy i szerokie uszy. Niektóre gobliny wiodą cywilizowane życie i ciężko zapracowały na opinię prawych członków społeczności humanoidów. Większość to jednak porywcze, złośliwe istoty, które uwielbiają siać zamęt. Dla chwili uciechy bez wahania wyrżną stado bydła, porwą niemowlę lub podpalą dom. Z upodobaniem płatają złośliwe figle wyższym od siebie humanoidom, których nazywają „długonogami”.</p>\n<p>Gobliny są przesądne. Magia budzi w nich nabożny lęk, a ogień je fascynuje. Kto opanuje magię lub okiełzna ogień, zyskuje wielki szacunek współplemieńców. Większości innych humanoidów trudno zrozumieć gobliński sposób myślenia. Gobliny nienawidzą psowatych, ale chętnie dzielą leża z tak zwanymi goblińskimi psami. Bez lęku atakują większe od siebie istoty, choć panicznie boją się koni. Gardzą warzywami, a ogórki kiszone uważają za przysmak. Dla goblina wszystkie te wybory są oczywiście najzupełniej rozsądne.</p>",
             "items": {
                 "CnmgzGmi2Avq67QA": {
                     "name": "Kundlociach"
@@ -3361,13 +3361,13 @@
             "name": "Great White Shark (PFS 1-12)",
             "tokenName": "Great White Shark",
             "publicNotes": "<p>Żarłacz biały to jeden z największych gatunków rekinów, będący największym drapieżnikiem wśród przybrzeżnych wód powierzchniowych, w których poluje. Ci cisi zabójcy suną z gracją przez ocean, zawsze w poszukiwaniu następnego posiłku.</p>\n<hr />\n<p>Rekiny o różnych kształtach i rozmiarach przemierzają oceany, w dużej mierze niezmienione, od czasów pierwotnych. Są skutecznymi, bezwzględnymi drapieżnikami z wieloma rzędami ostrych jak brzytwa zębów zdolnych do błyskawicznego rozerwania ofiary. Ich niesamowita zdolność wyczuwania krwi w wodzie oznacza, że rekiny mogą pojawić się na każdej scenie wodnej rzezi.</p>",
-            "sensesDetails": "zmysł krwi",
+            "sensesDetails": "wyczuwanie krwi",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
                 },
                 "Blood Scent": {
-                    "name": "Zmysł Krwi",
+                    "name": "Wyczuwanie Krwi",
                     "description": "<p>Rekin może wyczuć krew w wodzie z odległości do 1 mili.</p>"
                 },
                 "Breach": {
@@ -3845,7 +3845,7 @@
                 },
                 "Mage Armor": {
                     "name": "Zbroja Maga",
-                    "description": "<p>You ward yourself with shimmering magical energy, gaining a +1 item bonus to AC and a maximum Dexterity modifier of +5. While wearing mage armor, you use your unarmored proficiency to calculate your AC.</p>\n<hr />\n<p><strong>Heightened (4th)</strong> You gain a +1 item bonus to saving throws.</p>\n<p><strong>Heightened (6th)</strong> The item bonus to AC increases to +2, and you gain a +1 item bonus to saving throws.</p>\n<p><strong>Heightened (8th)</strong> The item bonus to AC increases to +2, and you gain a +2 item bonus to saving throws.</p>\n<p><strong>Heightened (10th)</strong> The item bonus to AC increases to +3, and you gain a +3 item bonus to saving throws.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.qkwb5DD3zmKwvbk0]{Spell Effect: Mystic Armor}</p>",
+                    "description": "<p>Otaczasz się połyskującą magiczną energią. Zyskujesz premię z przedmiotu +1 do KP, a maksymalny modyfikator Zręczności wynosi +5. Podczas noszenia Zbroi Maga obliczasz KP na podstawie swojej biegłości w obronie bez pancerza.</p>\n<hr />\n<p><strong>Wzmocnienie (4. ranga)</strong> Zyskujesz premię z przedmiotu +1 do rzutów obronnych.</p>\n<p><strong>Wzmocnienie (6. ranga)</strong> Premia z przedmiotu do KP wzrasta do +2. Zyskujesz też premię z przedmiotu +1 do rzutów obronnych.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Premia z przedmiotu do KP wzrasta do +2. Zyskujesz też premię z przedmiotu +2 do rzutów obronnych.</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Premia z przedmiotu do KP wzrasta do +3. Zyskujesz też premię z przedmiotu +3 do rzutów obronnych.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.qkwb5DD3zmKwvbk0]{Efekt Zaklęcia: Mistyczna Zbroja}</p>",
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
                 "Magic Missile": {
@@ -3854,7 +3854,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Gray Robe": {
                     "name": "Gray Robe"
@@ -3898,7 +3898,7 @@
                 },
                 "Mage Armor": {
                     "name": "Zbroja Maga",
-                    "description": "<p>You ward yourself with shimmering magical energy, gaining a +1 item bonus to AC and a maximum Dexterity modifier of +5. While wearing mage armor, you use your unarmored proficiency to calculate your AC.</p>\n<hr />\n<p><strong>Heightened (4th)</strong> You gain a +1 item bonus to saving throws.</p>\n<p><strong>Heightened (6th)</strong> The item bonus to AC increases to +2, and you gain a +1 item bonus to saving throws.</p>\n<p><strong>Heightened (8th)</strong> The item bonus to AC increases to +2, and you gain a +2 item bonus to saving throws.</p>\n<p><strong>Heightened (10th)</strong> The item bonus to AC increases to +3, and you gain a +3 item bonus to saving throws.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.qkwb5DD3zmKwvbk0]{Spell Effect: Mystic Armor}</p>",
+                    "description": "<p>Otaczasz się połyskującą magiczną energią. Zyskujesz premię z przedmiotu +1 do KP, a maksymalny modyfikator Zręczności wynosi +5. Podczas noszenia Zbroi Maga obliczasz KP na podstawie swojej biegłości w obronie bez pancerza.</p>\n<hr />\n<p><strong>Wzmocnienie (4. ranga)</strong> Zyskujesz premię z przedmiotu +1 do rzutów obronnych.</p>\n<p><strong>Wzmocnienie (6. ranga)</strong> Premia z przedmiotu do KP wzrasta do +2. Zyskujesz też premię z przedmiotu +1 do rzutów obronnych.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Premia z przedmiotu do KP wzrasta do +2. Zyskujesz też premię z przedmiotu +2 do rzutów obronnych.</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Premia z przedmiotu do KP wzrasta do +3. Zyskujesz też premię z przedmiotu +3 do rzutów obronnych.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.qkwb5DD3zmKwvbk0]{Efekt Zaklęcia: Mistyczna Zbroja}</p>",
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
                 "Magic Missile": {
@@ -3907,7 +3907,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Gray Robe": {
                     "name": "Gray Robe"
@@ -3933,7 +3933,7 @@
                 },
                 "Speak with Plants (Constant) (Weeds Only)": {
                     "name": "Speak with Plants (Constant) (Weeds Only)",
-                    "description": "<p>You can ask questions of and receive answers from plants, but the spell doesn't make them more friendly or intelligent than normal. Most normal plants have a distinctive view of the world around them, so they don't recognize details about creatures or know anything about the world beyond their immediate vicinity. Cunning plant monsters are likely to be terse and evasive, while less intelligent ones often make inane comments.</p>",
+                    "description": "<p>Możesz zadawać pytania roślinom, a one mogą ci odpowiadać. Zachowują jednak swoje zwykłe nastawienie i inteligencję. Większość zwyczajnych roślin postrzega świat na swój sposób. Nie rozróżniają szczegółów wyglądu stworzeń i nic nie wiedzą o świecie poza najbliższym otoczeniem. Przebiegłe roślinne potwory bywają małomówne i odpowiadają wymijająco, a te mniej inteligentne często wygadują niedorzeczności.</p>",
                     "duration": "10 minut"
                 },
                 "Stalk": {
@@ -3963,7 +3963,7 @@
                 },
                 "Speak with Plants (Constant) (Weeds Only)": {
                     "name": "Speak with Plants (Constant) (Weeds Only)",
-                    "description": "<p>You can ask questions of and receive answers from plants, but the spell doesn't make them more friendly or intelligent than normal. Most normal plants have a distinctive view of the world around them, so they don't recognize details about creatures or know anything about the world beyond their immediate vicinity. Cunning plant monsters are likely to be terse and evasive, while less intelligent ones often make inane comments.</p>",
+                    "description": "<p>Możesz zadawać pytania roślinom, a one mogą ci odpowiadać. Zachowują jednak swoje zwykłe nastawienie i inteligencję. Większość zwyczajnych roślin postrzega świat na swój sposób. Nie rozróżniają szczegółów wyglądu stworzeń i nic nie wiedzą o świecie poza najbliższym otoczeniem. Przebiegłe roślinne potwory bywają małomówne i odpowiadają wymijająco, a te mniej inteligentne często wygadują niedorzeczności.</p>",
                     "duration": "10 minut"
                 },
                 "Stalk": {
@@ -4353,7 +4353,7 @@
             "name": "Kanker",
             "items": {
                 "Innate Occult Spells": {
-                    "name": "Innate Occult Spells"
+                    "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Levitate": {
                     "name": "Lewitacja",
@@ -4423,7 +4423,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "True Strike": {
                     "name": "Prawdziwy Atak",
@@ -4482,7 +4482,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "True Strike": {
                     "name": "Prawdziwy Atak",
@@ -4533,7 +4533,7 @@
                 },
                 "Hydraulic Push": {
                     "name": "Hydrauliczne Pchnięcie",
-                    "description": "<p>You call forth a powerful blast of pressurized water that bludgeons the target and knocks it back. Make a ranged spell attack roll.</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes 6d6 bludgeoning damage and is knocked back 10 feet.</p>\n<p><strong>Success</strong> The target takes 3d6 bludgeoning damage and is knocked back 5 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "description": "<p>Uderzasz w cel potężnym strumieniem wody pod ciśnieniem i odpychasz go. Wykonaj rzut na atak dystansowy zaklęciem.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje 6k6 obrażeń obuchowych i zostaje odepchnięty o 10 stóp.</p>\n<p><strong>Sukces</strong> Cel otrzymuje 3k6 obrażeń obuchowych i zostaje odepchnięty o 5 stóp.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Produce Flame": {
                     "name": "Wywołanie Płomienia",
@@ -4555,7 +4555,7 @@
                 },
                 "Wooden Shield": {
                     "name": "Drewniana Tarcza",
-                    "description": "<p>Choć są one dostępne w różnych kształtach i rozmiarach, ochrona oferowana przez drewniane tarcze wynika z wytrzymałości materiałów, z których są wykonane. Chociaż drewniane tarcze są tańsze niż stalowe, łatwiej się łamią.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Twardość</th>\n<th>PW</th>\n<th>Próg Uszkodzenia</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3</td>\n<td>12</td>\n<td>6</td>\n</tr>\n</tbody>\n</table>"
+                    "description": "<p>Drewniane tarcze mają rozmaite kształty i rozmiary, a ich właściwości ochronne wynikają z wytrzymałości użytego materiału. Są tańsze od stalowych, ale łatwiej pękają.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Twardość</th>\n<th>PW</th>\n<th>PU</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3</td>\n<td>12</td>\n<td>6</td>\n</tr>\n</tbody>\n</table>"
                 },
                 "Claws": {
                     "name": "Pazury"
@@ -4590,7 +4590,7 @@
                 },
                 "Hydraulic Push": {
                     "name": "Hydrauliczne Pchnięcie",
-                    "description": "<p>You call forth a powerful blast of pressurized water that bludgeons the target and knocks it back. Make a ranged spell attack roll.</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes 6d6 bludgeoning damage and is knocked back 10 feet.</p>\n<p><strong>Success</strong> The target takes 3d6 bludgeoning damage and is knocked back 5 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "description": "<p>Uderzasz w cel potężnym strumieniem wody pod ciśnieniem i odpychasz go. Wykonaj rzut na atak dystansowy zaklęciem.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje 6k6 obrażeń obuchowych i zostaje odepchnięty o 10 stóp.</p>\n<p><strong>Sukces</strong> Cel otrzymuje 3k6 obrażeń obuchowych i zostaje odepchnięty o 5 stóp.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Produce Flame": {
                     "name": "Wywołanie Płomienia",
@@ -4612,7 +4612,7 @@
                 },
                 "Wooden Shield": {
                     "name": "Drewniana Tarcza",
-                    "description": "<p>Choć są one dostępne w różnych kształtach i rozmiarach, ochrona oferowana przez drewniane tarcze wynika z wytrzymałości materiałów, z których są wykonane. Chociaż drewniane tarcze są tańsze niż stalowe, łatwiej się łamią.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Twardość</th>\n<th>PW</th>\n<th>Próg Uszkodzenia</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3</td>\n<td>12</td>\n<td>6</td>\n</tr>\n</tbody>\n</table>"
+                    "description": "<p>Drewniane tarcze mają rozmaite kształty i rozmiary, a ich właściwości ochronne wynikają z wytrzymałości użytego materiału. Są tańsze od stalowych, ale łatwiej pękają.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Twardość</th>\n<th>PW</th>\n<th>PU</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3</td>\n<td>12</td>\n<td>6</td>\n</tr>\n</tbody>\n</table>"
                 },
                 "Claws": {
                     "name": "Pazury"
@@ -4656,7 +4656,7 @@
                 },
                 "39Mo2x5PgcPdMSMS": {
                     "name": "Ogień Alchemiczny (Mniejszy)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to połączenie lotnych cieczy, które zapalają się pod wpływem powietrza. Ogień alchemika zadaje 1k8 obrażeń od ognia, 1 trwałe obrażenie od ognia i 1 obrażenie od rozprysków ognia.</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to mieszanina lotnych cieczy, które zapalają się w kontakcie z powietrzem. Zadaje 1k8 obrażeń od ognia, 1 pkt. trwałych obrażeń od ognia i 1 pkt. obrażeń rozpryskowych od ognia.</p>"
                 },
                 "Claw": {
                     "name": "Pazur"
@@ -4804,7 +4804,7 @@
             "items": {
                 "kmEvA3Oqt3qLoHBy": {
                     "name": "Ogień Alchemiczny (Mniejszy)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to połączenie lotnych cieczy, które zapalają się pod wpływem powietrza. Ogień alchemika zadaje 1k8 obrażeń od ognia, 1 trwałe obrażenie od ognia i 1 obrażenie od rozprysków ognia.</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to mieszanina lotnych cieczy, które zapalają się w kontakcie z powietrzem. Zadaje 1k8 obrażeń od ognia, 1 pkt. trwałych obrażeń od ognia i 1 pkt. obrażeń rozpryskowych od ognia.</p>"
                 },
                 "Snare Kit": {
                     "name": "Zestaw do Tworzenia Sideł",
@@ -4879,7 +4879,7 @@
             "items": {
                 "jcJjMvUhk0jLoIg1": {
                     "name": "Ogień Alchemiczny (Mniejszy)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to połączenie lotnych cieczy, które zapalają się pod wpływem powietrza. Ogień alchemika zadaje 1k8 obrażeń od ognia, 1 trwałe obrażenie od ognia i 1 obrażenie od rozprysków ognia.</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to mieszanina lotnych cieczy, które zapalają się w kontakcie z powietrzem. Zadaje 1k8 obrażeń od ognia, 1 pkt. trwałych obrażeń od ognia i 1 pkt. obrażeń rozpryskowych od ognia.</p>"
                 },
                 "yDIuApGqKF4695Oq": {
                     "name": "Włócznia"
@@ -5168,7 +5168,7 @@
                 },
                 "Speak with Plants (Constant) (Trees Only)": {
                     "name": "Speak with Plants (Constant) (Trees Only)",
-                    "description": "<p>You can ask questions of and receive answers from plants, but the spell doesn't make them more friendly or intelligent than normal. Most normal plants have a distinctive view of the world around them, so they don't recognize details about creatures or know anything about the world beyond their immediate vicinity. Cunning plant monsters are likely to be terse and evasive, while less intelligent ones often make inane comments.</p>",
+                    "description": "<p>Możesz zadawać pytania roślinom, a one mogą ci odpowiadać. Zachowują jednak swoje zwykłe nastawienie i inteligencję. Większość zwyczajnych roślin postrzega świat na swój sposób. Nie rozróżniają szczegółów wyglądu stworzeń i nic nie wiedzą o świecie poza najbliższym otoczeniem. Przebiegłe roślinne potwory bywają małomówne i odpowiadają wymijająco, a te mniej inteligentne często wygadują niedorzeczności.</p>",
                     "duration": "10 minut"
                 },
                 "Razor-sharp Leaf": {
@@ -5201,7 +5201,7 @@
                 },
                 "Speak with Plants (Constant) (Trees Only)": {
                     "name": "Speak with Plants (Constant) (Trees Only)",
-                    "description": "<p>You can ask questions of and receive answers from plants, but the spell doesn't make them more friendly or intelligent than normal. Most normal plants have a distinctive view of the world around them, so they don't recognize details about creatures or know anything about the world beyond their immediate vicinity. Cunning plant monsters are likely to be terse and evasive, while less intelligent ones often make inane comments.</p>",
+                    "description": "<p>Możesz zadawać pytania roślinom, a one mogą ci odpowiadać. Zachowują jednak swoje zwykłe nastawienie i inteligencję. Większość zwyczajnych roślin postrzega świat na swój sposób. Nie rozróżniają szczegółów wyglądu stworzeń i nic nie wiedzą o świecie poza najbliższym otoczeniem. Przebiegłe roślinne potwory bywają małomówne i odpowiadają wymijająco, a te mniej inteligentne często wygadują niedorzeczności.</p>",
                     "duration": "10 minut"
                 },
                 "Razor-sharp Leaf": {
@@ -5248,7 +5248,7 @@
             "acDetails": "(14 kiedy popsuty); pancerz konstruktu",
             "items": {
                 "Slam": {
-                    "name": "Rozstrzaskanie"
+                    "name": "Uderzenie"
                 },
                 "Construct Armor (Hardness 2)": {
                     "name": "Pancerz Konstruktu (Twardość 2)",
@@ -5477,7 +5477,7 @@
                     "description": "<p>30 feet. Fey glamours shed from Qxal's wings like scale dust, causing hallucinations. A creature entering the aura or starting its turn in the area must attempt a @Check[will|dc:21] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected and is temporarily immune to the scale dust for 24 hours.</p>\n<p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> The creature hallucinates that it is beginning to transform into a plant or animal native to their homeland, becoming either @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1}, @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1}, or @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1}, at Qxal's choice. The condition lasts for 1 hour. Each time a creature fails this save, Qxal can choose an additional condition.</p>\n<p><strong>Critical Failure</strong> As failure, but the condition value is 2 (@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2}, @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2}, or @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2}).</p>"
                 },
                 "Capsize": {
-                    "name": "Wywrócenie",
+                    "name": "Wywrócenie Łodzi",
                     "description": "<p><strong>Requirements</strong> The manifestation is standing on the deck of the <em>Unsinkable</em>.</p>\n<hr />\n<p><strong>Effect</strong> The manifestation shakes the ship violently. @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Przewracanie} every foe on the <em>Unsinkable</em> (roll one @Check[athletics] check and compare the result to each foe's Fortitude DC).</p>"
                 },
                 "Flutter": {
@@ -5532,7 +5532,7 @@
                     "description": "<p>30 feet. Fey glamours shed from Qxal's wings like scale dust, causing hallucinations. A creature entering the aura or starting its turn in the area must attempt a @Check[will|dc:23] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected and is temporarily immune to the scale dust for 24 hours.</p>\n<p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> The creature hallucinates that it is beginning to transform into a plant or animal native to their homeland, becoming either @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1}, @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1}, or @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1}, at Qxal's choice. The condition lasts for 1 hour. Each time a creature fails this save, Qxal can choose an additional condition.</p>\n<p><strong>Critical Failure</strong> As failure, but the condition value is 2 (@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2}, @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2}, or @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2}).</p>"
                 },
                 "Capsize": {
-                    "name": "Wywrócenie",
+                    "name": "Wywrócenie Łodzi",
                     "description": "<p><strong>Requirements</strong> The manifestation is standing on the deck of the <em>Unsinkable</em>.</p>\n<hr />\n<p><strong>Effect</strong> The manifestation shakes the ship violently. @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Przewracanie} every foe on the <em>Unsinkable</em> (roll one @Check[athletics] check and compare the result to each foe's Fortitude DC).</p>"
                 },
                 "Flutter": {
@@ -5717,7 +5717,7 @@
             "name": "Minor Summoning Rune",
             "tokenName": "Summoning Rune",
             "disable": "<p>@Check[acrobatics|dc:13] to approach without triggering the trap followed by @Check[thievery|dc:15] (trained) to erase the rune, or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii}(1st level; counteract DC 13) to counteract the rune</p>",
-            "reset": "<p>Pułapka resetuje się każdego dnia o świcie.</p>",
+            "reset": "<p>Pułapka uzbraja się ponownie każdego dnia o świcie.</p>",
             "stealth": "<p>(trening)</p>",
             "descriptionHazard": "<p>A cloud of invisible magical sensors covers four squares on the map. One of these hazards is in the squares directly above each of the four yellow runes on the map, and the other is in the squares directly above each of the four blue runes on the map.</p>",
             "items": {
@@ -5784,7 +5784,7 @@
                 },
                 "Bane": {
                     "name": "Zguba",
-                    "description": "<p>You fill the minds of your enemies with doubt.</p>\n<p>Enemies in the area must succeed at a Will save or take a -1 status penalty to attack rolls as long as they are in the area.</p>\n<p>Once per turn, starting the turn after you cast bane, you can use a single action, which has the concentrate trait, to increase the emanation's radius by 5 feet and force enemies in the area that weren't yet affected to attempt another saving throw.</p>\n<p>Bane can counteract bless.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.UTLp7omqsiC36bso]{Spell Effect: Bane}</p>"
+                    "description": "<p>Zasiewasz wątpliwości w umysłach wrogów.</p>\n<p>Każdy wróg w obszarze musi odnieść sukces w rzucie obronnym na Wolę. W przeciwnym razie otrzymuje karę statusową –1 do rzutów na atak, dopóki pozostaje w obszarze.</p>\n<p>Począwszy od tury następującej po rzuceniu Zguby, raz na turę możesz poświęcić jedną akcję z cechą „koncentracja”, by zwiększyć promień emanacji o 5 stóp i zmusić wrogów w obszarze, na których zaklęcie dotąd nie zadziałało, do ponownego wykonania rzutu obronnego.</p>\n<p>Zguba może przeciwdziałać zaklęciu Błogosławieństwo.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.UTLp7omqsiC36bso]{Efekt Zaklęcia: Zguba}</p>"
                 },
                 "Prestidigitation": {
                     "name": "Kuglarstwo",
@@ -6025,7 +6025,7 @@
                     "description": "<p>Najprostsza magia jest na twoje usługi. Dopóki Podtrzymujesz zaklęcie, możesz wywoływać proste efekty magiczne. Przy każdym Podtrzymaniu wybierz jedną z czterech możliwości.</p>\n<ul>\n<li><strong>Gotowanie</strong> Ochłodź, ogrzej lub przypraw 1 funt nieożywionej materii.</li>\n<li><strong>Unoszenie</strong> Powoli unieś na wysokość 1 stopy nad podłoże przedmiot o lekkiej lub znikomej Masie, którego nikt nie trzyma ani nie nosi.</li>\n<li><strong>Tworzenie</strong> Z zastygłej magicznej substancji stwórz tymczasowy przedmiot o znikomej Masie. Wygląda topornie i sztucznie, a przy tym jest wyjątkowo kruchy. Nie może służyć jako narzędzie, broń ani komponent zaklęcia.</li>\n<li><strong>Porządki</strong> Zmień kolor przedmiotu o lekkiej lub znikomej Masie, wyczyść go albo zabrudź. Oddziaływanie na przedmiot o Masie 1 wymaga 10 rund koncentracji, a na cięższy przedmiot – 1 minuty na każdą jednostkę Masy.</li>\n</ul>\n<p>Kuglarstwo nie może zadawać obrażeń ani wywoływać niekorzystnych stanów. Poza wymienionymi wyżej wyjątkami wszelkie faktyczne zmiany w przedmiocie utrzymują się tylko tak długo, jak długo Podtrzymujesz zaklęcie.</p>"
                 },
                 "Slam": {
-                    "name": "Rozstrzaskanie"
+                    "name": "Uderzenie"
                 },
                 "Spiralling Tails": {
                     "name": "Spiralling Tails"
@@ -6194,7 +6194,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Telekinetic Projectile": {
                     "name": "Telekinetyczny Pocisk",
@@ -6254,7 +6254,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Telekinetic Projectile": {
                     "name": "Telekinetyczny Pocisk",
@@ -6262,7 +6262,7 @@
                 },
                 "AtxIAw30P3agaagK": {
                     "name": "Miecz Bękarci",
-                    "description": "<p>Ten miecz o szerokim ostrzu, czasami nazywany mieczem półtoraręcznym, ma dłuższą rękojeść, dzięki czemu może być trzymany w jednej ręce lub używany oburącz, aby zapewnić dodatkową siłę przebicia lub cięcia.</p>"
+                    "description": "<p>Ten miecz o szerokiej głowni, zwany też półtoraręcznym, ma wydłużoną rękojeść. Można go trzymać w jednej dłoni lub chwycić oburącz, by zadawać silniejsze pchnięcia lub cięcia.</p>"
                 },
                 "vgbl3kf7yQHvIqev": {
                     "name": "Miecz Bękarci"
@@ -6542,7 +6542,7 @@
                 },
                 "Healing Potion (Moderate)": {
                     "name": "Mikstura Leczenia (Średnia)",
-                    "description": "<p>Mikstura leczenia to fiolka z rubinowo-czerwonym płynem, który wywołuje mrowienie i sprawia, że rany szybko się goją. Po wypiciu eliksiru leczniczego odzyskujesz @Damage[(3d8+10)[healing]] Punktów Wytrzymałości.</p>"
+                    "description": "<p>Mikstura leczenia to rubinowoczerwony płyn zamknięty w fiolce. Podczas picia czujesz mrowienie, a twoje rany szybko się goją. Po wypiciu mikstury leczenia odzyskujesz @Damage[(3d8+10)[healing]] PW.</p>"
                 },
                 "Coins made from cut jewels": {
                     "name": "Coins made from cut jewels"
@@ -6674,7 +6674,7 @@
                 },
                 "9kWHfaCRBVx8LIP7": {
                     "name": "Ogień Alchemiczny (Mniejszy)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to połączenie lotnych cieczy, które zapalają się pod wpływem powietrza. Ogień alchemika zadaje 1k8 obrażeń od ognia, 1 trwałe obrażenie od ognia i 1 obrażenie od rozprysków ognia.</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to mieszanina lotnych cieczy, które zapalają się w kontakcie z powietrzem. Zadaje 1k8 obrażeń od ognia, 1 pkt. trwałych obrażeń od ognia i 1 pkt. obrażeń rozpryskowych od ognia.</p>"
                 },
                 "Pv2KS6jcexf1PsNg": {
                     "name": "Błyskawica w butelce (Mniejsza)",
@@ -6877,7 +6877,7 @@
                 },
                 "Speak with Plants (Constant) (Trees Only)": {
                     "name": "Speak with Plants (Constant) (Trees Only)",
-                    "description": "<p>You can ask questions of and receive answers from plants, but the spell doesn't make them more friendly or intelligent than normal. Most normal plants have a distinctive view of the world around them, so they don't recognize details about creatures or know anything about the world beyond their immediate vicinity. Cunning plant monsters are likely to be terse and evasive, while less intelligent ones often make inane comments.</p>",
+                    "description": "<p>Możesz zadawać pytania roślinom, a one mogą ci odpowiadać. Zachowują jednak swoje zwykłe nastawienie i inteligencję. Większość zwyczajnych roślin postrzega świat na swój sposób. Nie rozróżniają szczegółów wyglądu stworzeń i nic nie wiedzą o świecie poza najbliższym otoczeniem. Przebiegłe roślinne potwory bywają małomówne i odpowiadają wymijająco, a te mniej inteligentne często wygadują niedorzeczności.</p>",
                     "duration": "10 minut"
                 },
                 "Claws": {
@@ -6906,7 +6906,7 @@
                 },
                 "Speak with Plants (Constant) (Trees Only)": {
                     "name": "Speak with Plants (Constant) (Trees Only)",
-                    "description": "<p>You can ask questions of and receive answers from plants, but the spell doesn't make them more friendly or intelligent than normal. Most normal plants have a distinctive view of the world around them, so they don't recognize details about creatures or know anything about the world beyond their immediate vicinity. Cunning plant monsters are likely to be terse and evasive, while less intelligent ones often make inane comments.</p>",
+                    "description": "<p>Możesz zadawać pytania roślinom, a one mogą ci odpowiadać. Zachowują jednak swoje zwykłe nastawienie i inteligencję. Większość zwyczajnych roślin postrzega świat na swój sposób. Nie rozróżniają szczegółów wyglądu stworzeń i nic nie wiedzą o świecie poza najbliższym otoczeniem. Przebiegłe roślinne potwory bywają małomówne i odpowiadają wymijająco, a te mniej inteligentne często wygadują niedorzeczności.</p>",
                     "duration": "10 minut"
                 },
                 "Claws": {
@@ -7113,8 +7113,8 @@
                     "description": "<p>Z twoich dłoni tryskają strumienie płomieni. Zadajesz stworzeniom na obszarze zaklęcia 2k6 obrażeń od ognia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia zwiększają się o 2k6.</p>"
                 },
                 "Hydraulic Push (At Will)": {
-                    "name": "Hydrauliczne Pchnięcie (Do woli)",
-                    "description": "<p>You call forth a powerful blast of pressurized water that bludgeons the target and knocks it back. Make a ranged spell attack roll.</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes 6d6 bludgeoning damage and is knocked back 10 feet.</p>\n<p><strong>Success</strong> The target takes 3d6 bludgeoning damage and is knocked back 5 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "name": "Hydrauliczne Pchnięcie (do woli)",
+                    "description": "<p>Uderzasz w cel potężnym strumieniem wody pod ciśnieniem i odpychasz go. Wykonaj rzut na atak dystansowy zaklęciem.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje 6k6 obrażeń obuchowych i zostaje odepchnięty o 10 stóp.</p>\n<p><strong>Sukces</strong> Cel otrzymuje 3k6 obrażeń obuchowych i zostaje odepchnięty o 5 stóp.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -7137,8 +7137,8 @@
                     "description": "<p>Z twoich dłoni tryskają strumienie płomieni. Zadajesz stworzeniom na obszarze zaklęcia 2k6 obrażeń od ognia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia zwiększają się o 2k6.</p>"
                 },
                 "Hydraulic Push (At Will)": {
-                    "name": "Hydrauliczne Pchnięcie (Do woli)",
-                    "description": "<p>You call forth a powerful blast of pressurized water that bludgeons the target and knocks it back. Make a ranged spell attack roll.</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes 6d6 bludgeoning damage and is knocked back 10 feet.</p>\n<p><strong>Success</strong> The target takes 3d6 bludgeoning damage and is knocked back 5 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "name": "Hydrauliczne Pchnięcie (do woli)",
+                    "description": "<p>Uderzasz w cel potężnym strumieniem wody pod ciśnieniem i odpychasz go. Wykonaj rzut na atak dystansowy zaklęciem.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje 6k6 obrażeń obuchowych i zostaje odepchnięty o 10 stóp.</p>\n<p><strong>Sukces</strong> Cel otrzymuje 3k6 obrażeń obuchowych i zostaje odepchnięty o 5 stóp.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -7520,10 +7520,10 @@
                 },
                 "See Invisibility": {
                     "name": "Widzenie Niewidzialności",
-                    "description": "<p>You can see @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny} creatures and objects. They appear to you as translucent shapes, and they are @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} to you.</p>\n<hr />\n<p><strong>Heightened (5th)</strong> The spell has a duration of 8 hours.</p>"
+                    "description": "<p>Widzisz stworzenia i przedmioty ze stanem @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}. Dostrzegasz ich półprzezroczyste zarysy, więc mają względem ciebie stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Czas trwania zaklęcia wynosi 8 godzin.</p>"
                 },
                 "Shield Other": {
-                    "name": "Shield Other"
+                    "name": "Osłona Bliźniego"
                 },
                 "Detect Alignment": {
                     "name": "Detect Alignment",
@@ -7840,7 +7840,7 @@
                 },
                 "Hydraulic Push": {
                     "name": "Hydrauliczne Pchnięcie",
-                    "description": "<p>You call forth a powerful blast of pressurized water that bludgeons the target and knocks it back. Make a ranged spell attack roll.</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes 6d6 bludgeoning damage and is knocked back 10 feet.</p>\n<p><strong>Success</strong> The target takes 3d6 bludgeoning damage and is knocked back 5 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "description": "<p>Uderzasz w cel potężnym strumieniem wody pod ciśnieniem i odpychasz go. Wykonaj rzut na atak dystansowy zaklęciem.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje 6k6 obrażeń obuchowych i zostaje odepchnięty o 10 stóp.</p>\n<p><strong>Sukces</strong> Cel otrzymuje 3k6 obrażeń obuchowych i zostaje odepchnięty o 5 stóp.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Fishing Knife": {
                     "name": "Fishing Knife"
@@ -7881,7 +7881,7 @@
                 },
                 "Hydraulic Push": {
                     "name": "Hydrauliczne Pchnięcie",
-                    "description": "<p>You call forth a powerful blast of pressurized water that bludgeons the target and knocks it back. Make a ranged spell attack roll.</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes 6d6 bludgeoning damage and is knocked back 10 feet.</p>\n<p><strong>Success</strong> The target takes 3d6 bludgeoning damage and is knocked back 5 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "description": "<p>Uderzasz w cel potężnym strumieniem wody pod ciśnieniem i odpychasz go. Wykonaj rzut na atak dystansowy zaklęciem.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje 6k6 obrażeń obuchowych i zostaje odepchnięty o 10 stóp.</p>\n<p><strong>Sukces</strong> Cel otrzymuje 3k6 obrażeń obuchowych i zostaje odepchnięty o 5 stóp.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Fishing Knife": {
                     "name": "Fishing Knife"
@@ -8000,7 +8000,7 @@
                 },
                 "Bane": {
                     "name": "Zguba",
-                    "description": "<p>You fill the minds of your enemies with doubt.</p>\n<p>Enemies in the area must succeed at a Will save or take a -1 status penalty to attack rolls as long as they are in the area.</p>\n<p>Once per turn, starting the turn after you cast bane, you can use a single action, which has the concentrate trait, to increase the emanation's radius by 5 feet and force enemies in the area that weren't yet affected to attempt another saving throw.</p>\n<p>Bane can counteract bless.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.UTLp7omqsiC36bso]{Spell Effect: Bane}</p>"
+                    "description": "<p>Zasiewasz wątpliwości w umysłach wrogów.</p>\n<p>Każdy wróg w obszarze musi odnieść sukces w rzucie obronnym na Wolę. W przeciwnym razie otrzymuje karę statusową –1 do rzutów na atak, dopóki pozostaje w obszarze.</p>\n<p>Począwszy od tury następującej po rzuceniu Zguby, raz na turę możesz poświęcić jedną akcję z cechą „koncentracja”, by zwiększyć promień emanacji o 5 stóp i zmusić wrogów w obszarze, na których zaklęcie dotąd nie zadziałało, do ponownego wykonania rzutu obronnego.</p>\n<p>Zguba może przeciwdziałać zaklęciu Błogosławieństwo.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.UTLp7omqsiC36bso]{Efekt Zaklęcia: Zguba}</p>"
                 },
                 "Chill Touch": {
                     "name": "Lodowaty Dotyk",
@@ -8028,7 +8028,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Touch of Undeath": {
                     "name": "Dotyk Nieśmierci",
@@ -8220,7 +8220,7 @@
             "acDetails": "(16 kiedy popsuty); pancerz konstruktu",
             "items": {
                 "Slam": {
-                    "name": "Rozstrzaskanie"
+                    "name": "Uderzenie"
                 },
                 "Construct Armor (Hardness 6)": {
                     "name": "Pancerz Konstruktu (Twardość 6)",
@@ -8423,7 +8423,7 @@
             "name": "Summoning Rune (PFS 1-11)",
             "tokenName": "Summoning Rune",
             "disable": "<p>@Check[acrobatics|dc:15] to approach without triggering the trap followed by @Check[thievery|dc:17] (trained) to erase the rune, or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (1st rank; counteract DC 15) to counteract the rune</p>",
-            "reset": "<p>Pułapka resetuje się każdego dnia o świcie.</p>",
+            "reset": "<p>Pułapka uzbraja się ponownie każdego dnia o świcie.</p>",
             "stealth": "<p>(trening)</p>",
             "descriptionHazard": "<p>A cloud of invisible magical sensors covers four squares on the map. One of these hazards is in the squares directly above each of the four yellow runes on the map, and the other is in the squares directly above each of the four blue runes on the map.</p>",
             "items": {
@@ -8558,7 +8558,7 @@
                 },
                 "Silence": {
                     "name": "Wyciszenie",
-                    "description": "<p>The target makes no sound, preventing creatures from noticing it using hearing or other senses alone. The target can't use sonic attacks, nor can it use actions with the auditory trait. This prevents it from casting spells that include verbal components.</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The spell effect emanates from the touched creature, silencing all sound in or passing through a 10- foot radius and preventing any auditory and sonic effects in the affected area. While within the radius, creatures are subject to the same effects as the target. Depending upon the position of the effect, a creature might notice the lack of sound reaching it (blocking off the noise coming from a party, for example).</p>"
+                    "description": "<p>Cel nie wydaje żadnych dźwięków, więc nie da się go wykryć za pomocą samego słuchu lub innych zmysłów. Nie może używać ataków dźwiękowych ani akcji z cechą „słuchowy”. Uniemożliwia mu to rzucanie zaklęć ze składnikami werbalnymi.</p>\n<hr />\n<p><strong>Wzmocnienie (4. ranga)</strong> Efekt zaklęcia emanuje z dotkniętego stworzenia. W promieniu 10 stóp wycisza wszystkie dźwięki powstające na tym obszarze lub przechodzące przez niego i uniemożliwia działanie wszelkich efektów słuchowych i dźwiękowych. Stworzenia w tym promieniu podlegają tym samym ograniczeniom co cel. Zależnie od położenia obszaru stworzenie może zauważyć, że pewne dźwięki do niego nie docierają, na przykład gdy zaklęcie tłumi odgłosy wydawane przez drużynę.</p>"
                 },
                 "Flaming Mace": {
                     "name": "Płonąca Buława"
@@ -8604,7 +8604,7 @@
                 },
                 "Silence": {
                     "name": "Wyciszenie",
-                    "description": "<p>The target makes no sound, preventing creatures from noticing it using hearing or other senses alone. The target can't use sonic attacks, nor can it use actions with the auditory trait. This prevents it from casting spells that include verbal components.</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The spell effect emanates from the touched creature, silencing all sound in or passing through a 10- foot radius and preventing any auditory and sonic effects in the affected area. While within the radius, creatures are subject to the same effects as the target. Depending upon the position of the effect, a creature might notice the lack of sound reaching it (blocking off the noise coming from a party, for example).</p>"
+                    "description": "<p>Cel nie wydaje żadnych dźwięków, więc nie da się go wykryć za pomocą samego słuchu lub innych zmysłów. Nie może używać ataków dźwiękowych ani akcji z cechą „słuchowy”. Uniemożliwia mu to rzucanie zaklęć ze składnikami werbalnymi.</p>\n<hr />\n<p><strong>Wzmocnienie (4. ranga)</strong> Efekt zaklęcia emanuje z dotkniętego stworzenia. W promieniu 10 stóp wycisza wszystkie dźwięki powstające na tym obszarze lub przechodzące przez niego i uniemożliwia działanie wszelkich efektów słuchowych i dźwiękowych. Stworzenia w tym promieniu podlegają tym samym ograniczeniom co cel. Zależnie od położenia obszaru stworzenie może zauważyć, że pewne dźwięki do niego nie docierają, na przykład gdy zaklęcie tłumi odgłosy wydawane przez drużynę.</p>"
                 },
                 "Flaming Mace": {
                     "name": "Płonąca Buława"
@@ -8809,7 +8809,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -8836,7 +8836,7 @@
                 },
                 "Hydraulic Push": {
                     "name": "Hydrauliczne Pchnięcie",
-                    "description": "<p>You call forth a powerful blast of pressurized water that bludgeons the target and knocks it back. Make a ranged spell attack roll.</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes 6d6 bludgeoning damage and is knocked back 10 feet.</p>\n<p><strong>Success</strong> The target takes 3d6 bludgeoning damage and is knocked back 5 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "description": "<p>Uderzasz w cel potężnym strumieniem wody pod ciśnieniem i odpychasz go. Wykonaj rzut na atak dystansowy zaklęciem.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje 6k6 obrażeń obuchowych i zostaje odepchnięty o 10 stóp.</p>\n<p><strong>Sukces</strong> Cel otrzymuje 3k6 obrażeń obuchowych i zostaje odepchnięty o 5 stóp.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Know Direction": {
                     "name": "Poznanie Kierunku",
@@ -8902,7 +8902,7 @@
                 },
                 "Hydraulic Push": {
                     "name": "Hydrauliczne Pchnięcie",
-                    "description": "<p>You call forth a powerful blast of pressurized water that bludgeons the target and knocks it back. Make a ranged spell attack roll.</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes 6d6 bludgeoning damage and is knocked back 10 feet.</p>\n<p><strong>Success</strong> The target takes 3d6 bludgeoning damage and is knocked back 5 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "description": "<p>Uderzasz w cel potężnym strumieniem wody pod ciśnieniem i odpychasz go. Wykonaj rzut na atak dystansowy zaklęciem.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje 6k6 obrażeń obuchowych i zostaje odepchnięty o 10 stóp.</p>\n<p><strong>Sukces</strong> Cel otrzymuje 3k6 obrażeń obuchowych i zostaje odepchnięty o 5 stóp.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Know Direction": {
                     "name": "Poznanie Kierunku",
@@ -9061,7 +9061,7 @@
                     "description": "<p>Najprostsza magia jest na twoje usługi. Dopóki Podtrzymujesz zaklęcie, możesz wywoływać proste efekty magiczne. Przy każdym Podtrzymaniu wybierz jedną z czterech możliwości.</p>\n<ul>\n<li><strong>Gotowanie</strong> Ochłodź, ogrzej lub przypraw 1 funt nieożywionej materii.</li>\n<li><strong>Unoszenie</strong> Powoli unieś na wysokość 1 stopy nad podłoże przedmiot o lekkiej lub znikomej Masie, którego nikt nie trzyma ani nie nosi.</li>\n<li><strong>Tworzenie</strong> Z zastygłej magicznej substancji stwórz tymczasowy przedmiot o znikomej Masie. Wygląda topornie i sztucznie, a przy tym jest wyjątkowo kruchy. Nie może służyć jako narzędzie, broń ani komponent zaklęcia.</li>\n<li><strong>Porządki</strong> Zmień kolor przedmiotu o lekkiej lub znikomej Masie, wyczyść go albo zabrudź. Oddziaływanie na przedmiot o Masie 1 wymaga 10 rund koncentracji, a na cięższy przedmiot – 1 minuty na każdą jednostkę Masy.</li>\n</ul>\n<p>Kuglarstwo nie może zadawać obrażeń ani wywoływać niekorzystnych stanów. Poza wymienionymi wyżej wyjątkami wszelkie faktyczne zmiany w przedmiocie utrzymują się tylko tak długo, jak długo Podtrzymujesz zaklęcie.</p>"
                 },
                 "Slam": {
-                    "name": "Rozstrzaskanie"
+                    "name": "Uderzenie"
                 },
                 "Spiralling Tails": {
                     "name": "Spiralling Tails"
@@ -9161,14 +9161,14 @@
                 },
                 "Fly": {
                     "name": "Lot",
-                    "description": "<p>The target can soar through the air, gaining a fly Speed equal to its Speed or 20 feet, whichever is greater.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The duration increases to 1 hour.</p>"
+                    "description": "<p>Cel może szybować w powietrzu, zyskując Szybkość lotu równą jego Szybkości lub 20 stóp, w zależności od tego, która wartość jest większa.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Czas trwania wzrasta do 1 godziny.</p>"
                 },
                 "See Invisibility (Constant)": {
                     "name": "Widzenie Niewidzialności (stałe)",
-                    "description": "<p>You can see @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny} creatures and objects. They appear to you as translucent shapes, and they are @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} to you.</p>\n<hr />\n<p><strong>Heightened (5th)</strong> The spell has a duration of 8 hours.</p>"
+                    "description": "<p>Widzisz stworzenia i przedmioty ze stanem @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}. Dostrzegasz ich półprzezroczyste zarysy, więc mają względem ciebie stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Czas trwania zaklęcia wynosi 8 godzin.</p>"
                 },
                 "Detect Alignment (At Will) (Good Only)": {
-                    "name": "Detect Alignment (At Will) (Good Only)",
+                    "name": "Wykrycie Charakteru (do woli) (tylko dobro)",
                     "description": "<p>Twoje oczy rozbłyskują, gdy wyczuwasz aury charakteru. Wybierz chaos, zło, dobro lub praworządność. Wykrywasz aury odpowiadające wybranemu aspektowi charakteru. Dowiadujesz się jedynie, czy są obecne. Możesz pominąć stworzenia i efekty, o których wiesz, że mają taki charakter.</p>\n<p>Aurę charakteru mają tylko stworzenia na poziomie 6. lub wyższym. To ograniczenie nie dotyczy postaci rzucających zaklęcia boskie, nieumarłych ani istot ze Sfery Zewnętrznej.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Poznajesz położenie i siłę każdej aury.</p>"
                 },
                 "Jaws": {
@@ -9549,7 +9549,7 @@
                 },
                 "Dispel Magic": {
                     "name": "Rozproszenie Magii",
-                    "description": "<p>You unravel the magic behind a spell or effect. Attempt a counteract check against the target. If you succeed against a spell effect, you counteract it. If you succeed against a magic item, the item becomes a mundane item of its type for 10 minutes. This doesn't change the item's non-magical properties. If the target is an artifact or similar item, you automatically fail.</p>"
+                    "description": "<p>Rozplątujesz magiczne sploty podtrzymujące zaklęcie lub efekt. Wykonaj test przeciwdziałania przeciwko celowi. Przy sukcesie przeciwko efektowi zaklęcia skutecznie mu przeciwdziałasz. Jeśli test powiedzie się przeciwko magicznemu przedmiotowi, na 10 minut staje się on zwykłym przedmiotem swojego rodzaju. Jego niemagiczne właściwości pozostają bez zmian. Jeśli celem jest artefakt lub podobny przedmiot, automatycznie ponosisz porażkę.</p>"
                 },
                 "Detect Magic (Constant)": {
                     "name": "Wykrycie Magii (stałe)",
@@ -9561,7 +9561,7 @@
                 },
                 "Unseen Servant (At will)": {
                     "name": "Unseen Servant (At will)",
-                    "description": "<p>You summon an unseen servant, which you can command as part of Sustaining the Spell. It serves you until its Hit Points are reduced to 0, at which point the spell ends, or until you stop Sustaining the Spell. The unseen servant gains the summoned trait.</p>\n<p><strong>Unseen Servant</strong> [Creature] [-1] [No Alignment] [Medium]</p>\n<hr />\n<p><strong>AC</strong> 13, <strong>Fort</strong> +0, <strong>Ref</strong> +4, <strong>Will</strong> +0 <strong>HP</strong> 4</p>\n<p><strong>Immunities</strong> disease, mental, non-magical attacks, paralysis, poison, precision, unconscious</p>\n<p><strong>Resistances</strong> all damage 5 (except force or ghost touch)</p>\n<p><strong>Speed</strong> fly 30 feet</p>\n<p><strong>Force Body</strong> An unseen servant's physical body is made of force. It can't use attack actions. It can move and use Interact actions to do things such as fetch objects, open unstuck or unlocked doors, hold chairs, and clean. It can't pass through solid objects.</p>"
+                    "description": "<p>Przywołujesz niewidzialnego sługę, któremu możesz wydawać rozkazy w ramach Podtrzymywania zaklęcia. Sługa wykonuje twoje polecenia do końca działania zaklęcia. Zaklęcie kończy się, gdy jego Punkty Wytrzymałości spadną do 0 lub gdy przestaniesz Podtrzymywać zaklęcie. Niewidzialny sługa zyskuje cechę „przywołany”.</p>\n<p><strong>Niewidzialny Sługa</strong> [Creature] [-1] [No Alignment] [Medium]</p>\n<hr />\n<p><strong>KP</strong> 13, <strong>Wytrwałość</strong> +0, <strong>Refleks</strong> +4, <strong>Wola</strong> +0, <strong>PW</strong> 4</p>\n<p><strong>Niewrażliwości</strong> choroby, efekty mentalne, ataki niemagiczne, paraliż, trucizny, obrażenia precyzyjne, utrata przytomności</p>\n<p><strong>Odporności</strong> wszystkie obrażenia 5 (z wyjątkiem obrażeń od mocy i zadawanych bronią z runą niematerialnego dotyku)</p>\n<p><strong>Szybkość</strong> lot 30 stóp</p>\n<p><strong>Ciało z Mocy</strong> Fizyczne ciało niewidzialnego sługi jest zbudowane z mocy. Sługa nie może wykonywać akcji z cechą „atak”. Może się poruszać i wykonywać akcje Interakcji, by na przykład przynosić przedmioty, otwierać niezablokowane lub niezamknięte na klucz drzwi, przytrzymywać krzesła i sprzątać. Nie może przenikać przez lite przedmioty.</p>"
                 },
                 "+1 Ranseur": {
                     "name": "+1 Ranseur"
@@ -9695,7 +9695,7 @@
                 },
                 "Guidance": {
                     "name": "Wskazówki",
-                    "description": "<p>You ask for divine guidance, granting the target a +1 status bonus to one attack roll, Perception check, saving throw, or skill check the target attempts before the duration ends. The target chooses which roll to use the bonus on before rolling. If the target uses the bonus, the spell ends. Either way, the target is then temporarily immune for 1 hour.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3qHKBDF7lrHw8jFK]{Spell Effect: Guidance}</p>"
+                    "description": "<p>Prosisz bóstwo o wskazówki. Cel zyskuje premię statusową +1 do jednego rzutu na atak, testu Percepcji, rzutu obronnego lub testu umiejętności wykonywanego w czasie działania zaklęcia. Przed rzutem cel decyduje, czy skorzystać z premii. Jeśli z niej skorzysta, zaklęcie się kończy. Niezależnie od tego, czy cel wykorzysta premię, po zakończeniu zaklęcia staje się na nie tymczasowo niewrażliwy na 1 godzinę.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3qHKBDF7lrHw8jFK]{Efekt Zaklęcia: Wskazówki}</p>"
                 },
                 "Inspire Courage": {
                     "name": "Natchnienie Odwagą"
@@ -9710,11 +9710,11 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Unseen Servant": {
                     "name": "Niewidzialny Sługa",
-                    "description": "<p>You summon an unseen servant, which you can command as part of Sustaining the Spell. It serves you until its Hit Points are reduced to 0, at which point the spell ends, or until you stop Sustaining the Spell. The unseen servant gains the summoned trait.</p>\n<p><strong>Unseen Servant</strong> [Creature] [-1] [No Alignment] [Medium]</p>\n<hr />\n<p><strong>AC</strong> 13, <strong>Fort</strong> +0, <strong>Ref</strong> +4, <strong>Will</strong> +0 <strong>HP</strong> 4</p>\n<p><strong>Immunities</strong> disease, mental, non-magical attacks, paralysis, poison, precision, unconscious</p>\n<p><strong>Resistances</strong> all damage 5 (except force or ghost touch)</p>\n<p><strong>Speed</strong> fly 30 feet</p>\n<p><strong>Force Body</strong> An unseen servant's physical body is made of force. It can't use attack actions. It can move and use Interact actions to do things such as fetch objects, open unstuck or unlocked doors, hold chairs, and clean. It can't pass through solid objects.</p>"
+                    "description": "<p>Przywołujesz niewidzialnego sługę, któremu możesz wydawać rozkazy w ramach Podtrzymywania zaklęcia. Sługa wykonuje twoje polecenia do końca działania zaklęcia. Zaklęcie kończy się, gdy jego Punkty Wytrzymałości spadną do 0 lub gdy przestaniesz Podtrzymywać zaklęcie. Niewidzialny sługa zyskuje cechę „przywołany”.</p>\n<p><strong>Niewidzialny Sługa</strong> [Creature] [-1] [No Alignment] [Medium]</p>\n<hr />\n<p><strong>KP</strong> 13, <strong>Wytrwałość</strong> +0, <strong>Refleks</strong> +4, <strong>Wola</strong> +0, <strong>PW</strong> 4</p>\n<p><strong>Niewrażliwości</strong> choroby, efekty mentalne, ataki niemagiczne, paraliż, trucizny, obrażenia precyzyjne, utrata przytomności</p>\n<p><strong>Odporności</strong> wszystkie obrażenia 5 (z wyjątkiem obrażeń od mocy i zadawanych bronią z runą niematerialnego dotyku)</p>\n<p><strong>Szybkość</strong> lot 30 stóp</p>\n<p><strong>Ciało z Mocy</strong> Fizyczne ciało niewidzialnego sługi jest zbudowane z mocy. Sługa nie może wykonywać akcji z cechą „atak”. Może się poruszać i wykonywać akcje Interakcji, by na przykład przynosić przedmioty, otwierać niezablokowane lub niezamknięte na klucz drzwi, przytrzymywać krzesła i sprzątać. Nie może przenikać przez lite przedmioty.</p>"
                 },
                 "Wax and Official Seals (Pathfinder Society)": {
                     "name": "Wax and Official Seals (Pathfinder Society)"
@@ -9814,7 +9814,7 @@
                 },
                 "Guidance": {
                     "name": "Wskazówki",
-                    "description": "<p>You ask for divine guidance, granting the target a +1 status bonus to one attack roll, Perception check, saving throw, or skill check the target attempts before the duration ends. The target chooses which roll to use the bonus on before rolling. If the target uses the bonus, the spell ends. Either way, the target is then temporarily immune for 1 hour.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3qHKBDF7lrHw8jFK]{Spell Effect: Guidance}</p>"
+                    "description": "<p>Prosisz bóstwo o wskazówki. Cel zyskuje premię statusową +1 do jednego rzutu na atak, testu Percepcji, rzutu obronnego lub testu umiejętności wykonywanego w czasie działania zaklęcia. Przed rzutem cel decyduje, czy skorzystać z premii. Jeśli z niej skorzysta, zaklęcie się kończy. Niezależnie od tego, czy cel wykorzysta premię, po zakończeniu zaklęcia staje się na nie tymczasowo niewrażliwy na 1 godzinę.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3qHKBDF7lrHw8jFK]{Efekt Zaklęcia: Wskazówki}</p>"
                 },
                 "Inspire Courage": {
                     "name": "Natchnienie Odwagą"
@@ -9829,11 +9829,11 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Unseen Servant": {
                     "name": "Niewidzialny Sługa",
-                    "description": "<p>You summon an unseen servant, which you can command as part of Sustaining the Spell. It serves you until its Hit Points are reduced to 0, at which point the spell ends, or until you stop Sustaining the Spell. The unseen servant gains the summoned trait.</p>\n<p><strong>Unseen Servant</strong> [Creature] [-1] [No Alignment] [Medium]</p>\n<hr />\n<p><strong>AC</strong> 13, <strong>Fort</strong> +0, <strong>Ref</strong> +4, <strong>Will</strong> +0 <strong>HP</strong> 4</p>\n<p><strong>Immunities</strong> disease, mental, non-magical attacks, paralysis, poison, precision, unconscious</p>\n<p><strong>Resistances</strong> all damage 5 (except force or ghost touch)</p>\n<p><strong>Speed</strong> fly 30 feet</p>\n<p><strong>Force Body</strong> An unseen servant's physical body is made of force. It can't use attack actions. It can move and use Interact actions to do things such as fetch objects, open unstuck or unlocked doors, hold chairs, and clean. It can't pass through solid objects.</p>"
+                    "description": "<p>Przywołujesz niewidzialnego sługę, któremu możesz wydawać rozkazy w ramach Podtrzymywania zaklęcia. Sługa wykonuje twoje polecenia do końca działania zaklęcia. Zaklęcie kończy się, gdy jego Punkty Wytrzymałości spadną do 0 lub gdy przestaniesz Podtrzymywać zaklęcie. Niewidzialny sługa zyskuje cechę „przywołany”.</p>\n<p><strong>Niewidzialny Sługa</strong> [Creature] [-1] [No Alignment] [Medium]</p>\n<hr />\n<p><strong>KP</strong> 13, <strong>Wytrwałość</strong> +0, <strong>Refleks</strong> +4, <strong>Wola</strong> +0, <strong>PW</strong> 4</p>\n<p><strong>Niewrażliwości</strong> choroby, efekty mentalne, ataki niemagiczne, paraliż, trucizny, obrażenia precyzyjne, utrata przytomności</p>\n<p><strong>Odporności</strong> wszystkie obrażenia 5 (z wyjątkiem obrażeń od mocy i zadawanych bronią z runą niematerialnego dotyku)</p>\n<p><strong>Szybkość</strong> lot 30 stóp</p>\n<p><strong>Ciało z Mocy</strong> Fizyczne ciało niewidzialnego sługi jest zbudowane z mocy. Sługa nie może wykonywać akcji z cechą „atak”. Może się poruszać i wykonywać akcje Interakcji, by na przykład przynosić przedmioty, otwierać niezablokowane lub niezamknięte na klucz drzwi, przytrzymywać krzesła i sprzątać. Nie może przenikać przez lite przedmioty.</p>"
                 },
                 "Wax and Official Seals (Pathfinder Society)": {
                     "name": "Wax and Official Seals (Pathfinder Society)"
@@ -9886,7 +9886,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -9896,7 +9896,7 @@
                     "description": "<p>Zombie jest na stałe @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} i nie może używać reakcji.</p>"
                 },
                 "Rotting Aura": {
-                    "name": "Aura Rozkładu",
+                    "name": "Aura Zgnilizny",
                     "description": "<p>10 feet. The zombie emits an aura of rot and disease that causes wounds to fester and turn sour.</p>\n<p>Any living creature that starts its turn within 10 feet of the zombie and is not at full Hit Points takes @Damage[1d6[untyped]] damage as its wounds fester. Creatures that take a critical hit from the zombie also take this damage immediately.</p>"
                 },
                 "Improved Push 5 feet": {
@@ -9916,7 +9916,7 @@
                     "description": "<p><strong>Wymagania</strong> Stworzenie jest dla zombie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycone} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładnione}.</p>"
                 },
                 "Rotting Aura": {
-                    "name": "Aura Rozkładu",
+                    "name": "Aura Zgnilizny",
                     "description": "<p>10 feet. The zombie emits an aura of rot and disease that causes wounds to fester and turn sour.</p>\n<p>Any living creature that starts its turn within 10 feet of the zombie and is not at full Hit Points takes @Damage[1d6[untyped]] damage as its wounds fester.</p>"
                 }
             }
@@ -9927,7 +9927,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "BAxw19AQOdOOlP63": {
                     "name": "Kawałek Mięcha"
@@ -9958,7 +9958,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Jaws": {
                     "name": "Szczęki"
@@ -9971,7 +9971,7 @@
                     "description": "<p>Zombie jest na stałe @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} i nie może używać reakcji.</p>"
                 },
                 "Rotting Aura": {
-                    "name": "Aura Rozkładu",
+                    "name": "Aura Zgnilizny",
                     "description": "<p>10 feet. The zombie riding horse emits an aura of rot and disease that causes wounds to fester and turn sour.</p>\n<p>Any living creature that starts its turn within 10 feet of the zombie and is not at full Hit Points takes @Damage[1d6[untyped]] damage (@Check[fortitude|dc:14|basic] save) as its wounds fester.</p>"
                 },
                 "Feast": {
@@ -9992,7 +9992,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -10013,7 +10013,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Jaws": {
                     "name": "Szczęki"
@@ -10026,7 +10026,7 @@
                     "description": "<p>Zombie jest na stałe @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} i nie może używać reakcji.</p>"
                 },
                 "Rotting Aura": {
-                    "name": "Aura Rozkładu",
+                    "name": "Aura Zgnilizny",
                     "description": "<p>10 feet. The zombie riding horse emits an aura of rot and disease that causes wounds to fester and turn sour.</p>\n<p>Any living creature that starts its turn within 10 feet of the zombie and is not at full Hit Points takes @Damage[1d6[untyped]] damage (@Check[fortitude|dc:17|basic] save) as its wounds fester.</p>"
                 },
                 "Feast": {

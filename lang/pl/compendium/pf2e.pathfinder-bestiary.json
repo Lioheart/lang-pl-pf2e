@@ -185,19 +185,19 @@
                     "description": "<p>An alchemical golem's body contains six alchemical chambers filled with different substances. When an alchemical golem ability calls upon a randomly determined alchemical effect, roll 1d6 and consult the following:</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>[[/gmr 1d6 #Alchemical Chambers]]</th>\n<th>Alchemical Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>\n<p>Acid Damage</p>\n</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Cold Damage</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Electricity Damage</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Fire Damage</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Poison Damage</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Sickness: @Check[fortitude|dc:26|name:Alchemical Sickness|traits:disease] save or @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical failure)</td>\n</tr>\n</tbody>\n</table>"
                 },
                 "Alchemical Rupture": {
-                    "name": "Rozerwanie Alchemiczne",
+                    "name": "Pęknięcie Komory Alchemicznej",
                     "description": "<p>When an alchemical golem takes physical damage from a critical hit or is affected by a @UUID[Compendium.pf2e.spells-srd.Item.1xbFBQDRs0hT5xZ9]{Strzaskanie} spell, one glass chamber within its body shatters, spewing alchemical liquid in a @Template[emanation|distance:5]{5-foot emanation}.</p>\n<p>Roll on the alchemical chambers list to determine which one shatters-on a roll of 1-5, creatures in the area take 10d6 damage of the appropriate type (@Check[reflex|dc:28|basic|options:area-effect]). On a roll of 6, creatures must instead save against the sickness effect.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>[[/gmr 1d6 #Alchemical Rupture]]</th>\n<th>Alchemical Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>\n<p>@Damage[10d6[acid]|options:area-damage] damage @Check[reflex|dc:28|basic|options:area-effect|traits:acid]</p>\n</td>\n</tr>\n<tr>\n<td>2</td>\n<td>@Damage[10d6[cold]|options:area-damage] damage @Check[reflex|dc:28|basic|options:area-effect|traits:cold]</td>\n</tr>\n<tr>\n<td>3</td>\n<td>@Damage[10d6[electricity]|options:area-damage] damage @Check[reflex|dc:28|basic|options:area-effect|traits:electricity]</td>\n</tr>\n<tr>\n<td>4</td>\n<td>@Damage[10d6[fire]|options:area-damage] damage @Check[reflex|dc:28|basic|options:area-effect|traits:fire]</td>\n</tr>\n<tr>\n<td>5</td>\n<td>@Damage[10d6[poison]|options:area-damage] damage @Check[reflex|dc:28|basic|options:area-effect|traits:poison]</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Sickness: @Check[fortitude|dc:26|name:Alchemical Sickness|options:area-effect|traits:disease] save or @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical failure)</td>\n</tr>\n</tbody>\n</table>"
                 },
                 "Golem Antimagic": {
                     "name": "Antymagia Golema",
-                    "description": "<p>Harmed by sonic (@Damage[5d8[untyped]], @Damage[2d6[untyped]] from areas or persistent damage); healed by acid (area @Damage[2d4[healing]] HP); slowed by cold</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.GolemAntimagic]</p>"
+                    "description": "<p>Dźwięk zadaje mu obrażenia (@Damage[5d8[untyped]], a w przypadku efektów obszarowych lub obrażeń trwałych @Damage[2d6[untyped]]). Kwas go leczy (efekt obszarowy przywraca @Damage[2d4[healing]] PW), a zimno spowalnia.</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.GolemAntimagic]</p>"
                 },
                 "Vulnerable to Shatter": {
                     "name": "Podatność na Strzaskanie",
-                    "description": "<p>Casting a @UUID[Compendium.pf2e.spells-srd.Item.1xbFBQDRs0hT5xZ9]{Strzaskanie} spell on an alchemical golem affects the golem normally, but also causes an alchemical rupture.</p>"
+                    "description": "<p>Zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.1xbFBQDRs0hT5xZ9]{Strzaskanie} rzucone na golema alchemicznego działa na niego normalnie, a ponadto wywołuje Pęknięcie Komory Alchemicznej.</p>"
                 },
                 "Alchemical Injection": {
-                    "name": "Wstrzyknięcie Alchemiczne",
+                    "name": "Alchemiczny Zastrzyk",
                     "description": "<p>When an alchemical golem hits a creature with a syringe Strike, roll 1d6 on the alchemical chambers list to determine the additional effect of the attack. The syringe deals an additional 2d6 damage of the appropriate type (or exposes the target to the sickness effect, as appropriate).</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>[[/gmr 1d6 #Alchemical Injection]]</th>\n<th>Alchemical Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>\n<p>@Damage[2d6[acid]] damage</p>\n</td>\n</tr>\n<tr>\n<td>2</td>\n<td>@Damage[2d6[cold]] damage</td>\n</tr>\n<tr>\n<td>3</td>\n<td>@Damage[2d6[electricity]] damage</td>\n</tr>\n<tr>\n<td>4</td>\n<td>@Damage[2d6[fire]] damage</td>\n</tr>\n<tr>\n<td>5</td>\n<td>@Damage[2d6[poison]] damage</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Sickness: @Check[fortitude|dc:26|name:Alchemical Sickness|traits:disease] save or @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical failure)</td>\n</tr>\n</tbody>\n</table>"
                 },
                 "Generate Bomb": {
@@ -214,16 +214,16 @@
                     "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Project Image (At Will)": {
-                    "name": "Projekcja Obrazu (Do woli)",
-                    "description": "<p>You project an illusory image of yourself. You must stay within range of the image, and if at any point you can't see the image, the spell ends. Whenever you Cast a Spell other than one whose area is an emanation, you can cause the spell effect to originate from either yourself or the image. Because the image is an illusion, it can't benefit from spells, though visual manifestations of the spell appear. The image has the same AC and saves as you. If it is hit by an attack or fails a save, the spell ends.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The maximum duration you can Sustain the Spell increases to 10 minutes.</p>"
+                    "name": "Projekcja Obrazu (do woli)",
+                    "description": "<p>Tworzysz iluzoryczny obraz siebie. Musisz pozostawać w jego zasięgu. Jeśli choć na chwilę stracisz obraz z oczu, zaklęcie się kończy. Ilekroć Rzucasz Zaklęcie, którego obszar nie jest emanacją, możesz sprawić, by jego efekt miał początek w tobie albo w obrazie. Jako iluzja obraz nie może czerpać korzyści z zaklęć, choć widać na nim ich wizualne przejawy. Obraz ma takie same KP i rzuty obronne jak ty. Jeśli trafi go atak lub nie zda rzutu obronnego, zaklęcie się kończy.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Maksymalny czas Podtrzymywania zaklęcia wydłuża się do 10 minut.</p>"
                 },
                 "Illusory Scene (At Will)": {
                     "name": "Iluzoryczna Scena (Do woli)",
                     "description": "<p>Tworzysz iluzoryczną scenę obejmującą do 10 odrębnych stworzeń lub przedmiotów różnej wielkości. Wszystkie muszą mieścić się w obszarze zaklęcia. Wydają odpowiednie dźwięki, mają właściwy zapach i są przekonujące w dotyku. Żaden element sceny nie może mówić. Stworzenia przedstawione w scenie nie mają zdolności bojowych ani statystyk, jakie nadaje zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.f8SBoXiXQjlCKqly]{Iluzoryczne Stworzenie}. Scena nie zmienia otoczenia, ale możesz umieścić ją w iluzorycznej scenerii stworzonej przez zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.HBJPsonQnWcC3qdX]{Miraż}.</p>\n<p>Scena może być statyczna lub przebiegać według ustalonego scenariusza. Nawet scena statyczna zawiera drobne, naturalne ruchy, np. iluzoryczna kartka papieru szeleści na wietrze. Scenariusz może trwać do 1 minuty, po czym powtarza się od początku. Możesz na przykład przedstawić dwóch walczących orków. Za każdym razem ich walka przebiega identycznie. Pod koniec każdej pętli walczący wracają na pozycje wyjściowe, ale możesz tak dopracować przejście, by trudno było dostrzec moment powtórki. Kto obserwuje scenę dłużej niż kilka minut, niemal zawsze zauważa powtórzenia. Po stworzeniu iluzji nie możesz już zmienić scenariusza.</p>\n<p>Każde stworzenie, które dotknie dowolnej części obrazu lub zbada ją za pomocą akcji Szukanie, może spróbować przejrzeć iluzję. Jeżeli wejdzie w interakcję z częścią iluzji, przejrzy tylko tę część. Całą scenę przejrzy jedynie przy krytycznym sukcesie.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Stworzenia i przedmioty w scenie mogą mówić. Układając scenariusz, musisz wypowiedzieć kwestie każdej postaci. Zaklęcie odpowiednio zmienia twój głos dla każdej roli.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Jak na 6. randze, lecz czas trwania jest nieograniczony.</p>"
                 },
                 "Hallucinatory Terrain (At Will)": {
-                    "name": "Hallucinatory Terrain (At Will)",
-                    "description": "<p>You create an illusion that causes natural terrain to look, sound, feel, and smell like a different kind of terrain. This doesn't disguise any structures or creatures in the area. Any creature that touches the illusion or uses the Seek action to examine it can attempt to disbelieve your illusion.</p>\n<hr />\n<p><strong>Heightened (5th)</strong> Your image can also disguise structures or create illusory structures (but still doesn't disguise creatures).</p>",
+                    "name": "Iluzoryczny Teren (do woli)",
+                    "description": "<p>Tworzysz iluzję, dzięki której naturalny teren wygląda, brzmi, pachnie i jest wyczuwalny w dotyku jak inny rodzaj terenu. Iluzja nie maskuje budowli ani stworzeń w obszarze. Każde stworzenie, które dotknie iluzji lub użyje akcji Szukanie, by ją zbadać, może spróbować ją przejrzeć.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Możesz również maskować budowle lub tworzyć ich iluzje. Nadal nie możesz maskować stworzeń.</p>",
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
                 "Veil (At Will)": {
@@ -290,8 +290,8 @@
                     "description": "<p>Tworzysz iluzoryczną scenę obejmującą do 10 odrębnych stworzeń lub przedmiotów różnej wielkości. Wszystkie muszą mieścić się w obszarze zaklęcia. Wydają odpowiednie dźwięki, mają właściwy zapach i są przekonujące w dotyku. Żaden element sceny nie może mówić. Stworzenia przedstawione w scenie nie mają zdolności bojowych ani statystyk, jakie nadaje zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.f8SBoXiXQjlCKqly]{Iluzoryczne Stworzenie}. Scena nie zmienia otoczenia, ale możesz umieścić ją w iluzorycznej scenerii stworzonej przez zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.HBJPsonQnWcC3qdX]{Miraż}.</p>\n<p>Scena może być statyczna lub przebiegać według ustalonego scenariusza. Nawet scena statyczna zawiera drobne, naturalne ruchy, np. iluzoryczna kartka papieru szeleści na wietrze. Scenariusz może trwać do 1 minuty, po czym powtarza się od początku. Możesz na przykład przedstawić dwóch walczących orków. Za każdym razem ich walka przebiega identycznie. Pod koniec każdej pętli walczący wracają na pozycje wyjściowe, ale możesz tak dopracować przejście, by trudno było dostrzec moment powtórki. Kto obserwuje scenę dłużej niż kilka minut, niemal zawsze zauważa powtórzenia. Po stworzeniu iluzji nie możesz już zmienić scenariusza.</p>\n<p>Każde stworzenie, które dotknie dowolnej części obrazu lub zbada ją za pomocą akcji Szukanie, może spróbować przejrzeć iluzję. Jeżeli wejdzie w interakcję z częścią iluzji, przejrzy tylko tę część. Całą scenę przejrzy jedynie przy krytycznym sukcesie.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Stworzenia i przedmioty w scenie mogą mówić. Układając scenariusz, musisz wypowiedzieć kwestie każdej postaci. Zaklęcie odpowiednio zmienia twój głos dla każdej roli.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Jak na 6. randze, lecz czas trwania jest nieograniczony.</p>"
                 },
                 "Passwall": {
-                    "name": "Passwall",
-                    "description": "<p>You create a visible tunnel through the wall in the chosen area, replacing the area with empty space. If the wall is thicker than 10 feet, the tunnel ends 10 feet in. Even a small layer of metal in the wall prevents this spell from functioning. This spell doesn't reduce the integrity of the structure. When the spell ends, anyone inside the tunnel is shunted to the nearest exit.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The tunnel can be up to 20 feet deep. The areas of the wall that contain your tunnel's entrance appear completely normal (unless viewed with true seeing or a similar effect), despite the tunnel's existence. The tunnel's entrance functions as a solid wall, but you can specify a password or a trigger, allowing creatures to enter the tunnel freely.</p>"
+                    "name": "Przejście przez Ścianę",
+                    "description": "<p>W wybranym obszarze zastępujesz fragment ściany pustą przestrzenią, tworząc widoczny tunel. Jeśli ściana ma więcej niż 10 stóp grubości, tunel kończy się po 10 stopach. Nawet cienka warstwa metalu w ścianie uniemożliwia działanie zaklęcia. Zaklęcie nie osłabia konstrukcji. Po jego zakończeniu każde stworzenie w tunelu zostaje wypchnięte do najbliższego wyjścia.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Tunel może sięgać na głębokość 20 stóp. Fragmenty ściany kryjące wejście wyglądają zupełnie zwyczajnie, chyba że ktoś ogląda je za pomocą Prawdziwego Widzenia lub podobnego efektu. Wejście działa jak lita ściana, ale możesz ustalić hasło lub wyzwalacz pozwalający stworzeniom swobodnie wejść do tunelu.</p>"
                 },
                 "Prying Eye": {
                     "name": "Wścibskie Oko",
@@ -364,7 +364,7 @@
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Dispel Magic (At Will)": {
-                    "name": "Rozproszenie Magii (Do woli)"
+                    "name": "Rozproszenie Magii (do woli)"
                 },
                 "Abyssal Pact": {
                     "name": "Pakt Otchłani",
@@ -412,7 +412,7 @@
                     "description": "<p>Any weapon a balor wields becomes a <em>+3 @UUID[Compendium.pf2e.equipment-srd.Item.woxl2FrrgAcJDu0t]{Major Striking} @UUID[Compendium.pf2e.equipment-srd.Item.6xaxxKfvXED6LfIY]{Runa Dekapitacji} weapon</em> made of cold iron and silver while the demon holds it. A weapon that isn't eligible for the vorpal rune doesn't gain its effects. The demon can conjure a whip made of flames with an Interact action. This whip gains the same benefits as other weapons the balor wields.</p>"
                 },
                 "Lifedrinker": {
-                    "name": "Lifedrinker",
+                    "name": "Spijanie Życia",
                     "description": "<p><strong>Trigger</strong> The balor kills a living creature that is at least 15th level.</p>\n<hr />\n<p><strong>Effect</strong> The balor drinks the triggering creature's life force and regains @Damage[(10d8+80)[healing]] Hit Points.</p>"
                 },
                 "Whip Reposition": {
@@ -994,7 +994,7 @@
                     "name": "Kolczasta Noga"
                 },
                 "Attach": {
-                    "name": "Przymocowanie",
+                    "name": "Przywarcie",
                     "description": "<p>Gdy krwiopijca uderzy w cel większy od siebie, jego kolczaste odnóża przyłączają go do tej istoty. Działa to podobnie jak chwytanie istoty, z tą różnicą, że krwiopijca porusza się wraz z nią, zamiast ją unieruchamiać.</p>\n<p>Kiedy krwiopijca jest przyłączony, ma status @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}. Jeśli krwiopijca zostanie zabity lub odepchnięty, gdy jest przyłączony do istoty, z której wyssał krew, istota ta otrzymuje @Damage[1[bleed]] punktów obrażeń.</p>\n<p>Uwolnienie przed przyczepieniem lub pozbycie się krwiopijcy w inny sposób nie powoduje obrażeń od krwawienia.</p>"
                 },
                 "Blood Drain": {
@@ -1106,7 +1106,7 @@
                 },
                 "Hallucinatory Terrain": {
                     "name": "Hallucinatory Terrain",
-                    "description": "<p>You create an illusion that causes natural terrain to look, sound, feel, and smell like a different kind of terrain. This doesn't disguise any structures or creatures in the area. Any creature that touches the illusion or uses the Seek action to examine it can attempt to disbelieve your illusion.</p>\n<hr />\n<p><strong>Heightened (5th)</strong> Your image can also disguise structures or create illusory structures (but still doesn't disguise creatures).</p>",
+                    "description": "<p>Tworzysz iluzję, dzięki której naturalny teren wygląda, brzmi, pachnie i jest wyczuwalny w dotyku jak inny rodzaj terenu. Iluzja nie maskuje budowli ani stworzeń w obszarze. Każde stworzenie, które dotknie iluzji lub użyje akcji Szukanie, by ją zbadać, może spróbować ją przejrzeć.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Możesz również maskować budowle lub tworzyć ich iluzje. Nadal nie możesz maskować stworzeń.</p>",
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
                 "Dream Message": {
@@ -1209,15 +1209,15 @@
                 },
                 "Project Image (See Mirage)": {
                     "name": "Project Image (See Mirage)",
-                    "description": "<p>You project an illusory image of yourself. You must stay within range of the image, and if at any point you can't see the image, the spell ends. Whenever you Cast a Spell other than one whose area is an emanation, you can cause the spell effect to originate from either yourself or the image. Because the image is an illusion, it can't benefit from spells, though visual manifestations of the spell appear. The image has the same AC and saves as you. If it is hit by an attack or fails a save, the spell ends.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The maximum duration you can Sustain the Spell increases to 10 minutes.</p>"
+                    "description": "<p>Tworzysz iluzoryczny obraz siebie. Musisz pozostawać w jego zasięgu. Jeśli choć na chwilę stracisz obraz z oczu, zaklęcie się kończy. Ilekroć Rzucasz Zaklęcie, którego obszar nie jest emanacją, możesz sprawić, by jego efekt miał początek w tobie albo w obrazie. Jako iluzja obraz nie może czerpać korzyści z zaklęć, choć widać na nim ich wizualne przejawy. Obraz ma takie same KP i rzuty obronne jak ty. Jeśli trafi go atak lub nie zda rzutu obronnego, zaklęcie się kończy.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Maksymalny czas Podtrzymywania zaklęcia wydłuża się do 10 minut.</p>"
                 },
                 "Hallucinatory Terrain (At Will)": {
-                    "name": "Hallucinatory Terrain (At Will)",
-                    "description": "<p>You create an illusion that causes natural terrain to look, sound, feel, and smell like a different kind of terrain. This doesn't disguise any structures or creatures in the area. Any creature that touches the illusion or uses the Seek action to examine it can attempt to disbelieve your illusion.</p>\n<hr />\n<p><strong>Heightened (5th)</strong> Your image can also disguise structures or create illusory structures (but still doesn't disguise creatures).</p>",
+                    "name": "Iluzoryczny Teren (do woli)",
+                    "description": "<p>Tworzysz iluzję, dzięki której naturalny teren wygląda, brzmi, pachnie i jest wyczuwalny w dotyku jak inny rodzaj terenu. Iluzja nie maskuje budowli ani stworzeń w obszarze. Każde stworzenie, które dotknie iluzji lub użyje akcji Szukanie, by ją zbadać, może spróbować ją przejrzeć.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Możesz również maskować budowle lub tworzyć ich iluzje. Nadal nie możesz maskować stworzeń.</p>",
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
                 "Illusory Creature (At Will)": {
-                    "name": "Illusory Creature (At Will)",
+                    "name": "Iluzoryczne Stworzenie (do woli)",
                     "description": "<p>Tworzysz iluzję Dużego lub mniejszego stworzenia. Obraz wydaje odpowiednie dźwięki, ma właściwy zapach i jest przekonujący w dotyku. Jeśli odległość między tobą a obrazem przekroczy 500 stóp, zaklęcie wygasa.</p>\n<p>Obraz sam nie mówi, ale możesz poświęcić własne akcje, by przemówić jego ustami. Zaklęcie odpowiednio zmieni twój głos. MG może wymagać testu Oszustwa lub Występów, by naśladować stworzenie, zwłaszcza gdy podszywasz się pod konkretną osobę i rozmawiasz z jej znajomym.</p>\n<p>W walce iluzja może wykonać 2 akcje na turę. Wykonuje je, gdy Podtrzymujesz zaklęcie. Do swoich rzutów na atak iluzja używa twojego rzutu na atak zaklęciem. Jej KP jest równa twojemu ST zaklęć, a modyfikatory rzutów obronnych wynoszą tyle, ile twój ST zaklęć – 10. Iluzja jest na tyle namacalna, że może flankować inne stworzenia. Jeśli trafi ją atak lub nie zda rzutu obronnego, zaklęcie wygasa.</p>\n<p>Iluzja może zadawać obrażenia, przekonując cel, że jej ataki są prawdziwe. Poza tym nie może bezpośrednio wpływać na świat fizyczny. Gdy iluzoryczne stworzenie trafi Atakiem, cel otrzymuje obrażenia mentalne równe 1k4 plus modyfikator twojego atrybutu rzucania zaklęć. Jest to efekt mentalny. Ataki iluzji są nieśmiercionośne. Jeśli obrażenia nie odpowiadają wyglądowi potwora, np. iluzoryczny Duży smok zadaje tylko 5 obrażeń, MG może pozwolić celowi natychmiast wykonać test Percepcji, by przejrzeć iluzję. Uwzględnij odpowiednie odporności i podatności, jeśli zdaniem MG cel sądzi, że mają zastosowanie. Na przykład gdy iluzja atakuje młotem bojowym stworzenie odporne na obrażenia obuchowe, otrzymuje ono mniej obrażeń mentalnych. Iluzoryczne obrażenia nie wyłączają jednak regeneracji ani nie wywołują innych efektów wymagających określonego rodzaju obrażeń. MG powinien osobno zapisywać obrażenia zadane przez iluzję.</p>\n<p>Każde stworzenie, które dotknie iluzji lub użyje akcji Szukanie, by ją zbadać, może spróbować ją przejrzeć. Jeśli mu się uda, odzyskuje PW równe połowie otrzymanych od niej obrażeń i nie otrzymuje od niej dalszych obrażeń.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia zadawane przez Ataki iluzji wzrastają o 1k4. Możesz przedstawić stworzenie o jedną kategorię większe, maksymalnie Ogromne.</p>"
                 },
                 "Create Water (At Will) (See Desert Thirst)": {
@@ -1306,7 +1306,7 @@
                 },
                 "Project Image (See Mirage)": {
                     "name": "Project Image (See Mirage)",
-                    "description": "<p>You project an illusory image of yourself. You must stay within range of the image, and if at any point you can't see the image, the spell ends. Whenever you Cast a Spell other than one whose area is an emanation, you can cause the spell effect to originate from either yourself or the image. Because the image is an illusion, it can't benefit from spells, though visual manifestations of the spell appear. The image has the same AC and saves as you. If it is hit by an attack or fails a save, the spell ends.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The maximum duration you can Sustain the Spell increases to 10 minutes.</p>"
+                    "description": "<p>Tworzysz iluzoryczny obraz siebie. Musisz pozostawać w jego zasięgu. Jeśli choć na chwilę stracisz obraz z oczu, zaklęcie się kończy. Ilekroć Rzucasz Zaklęcie, którego obszar nie jest emanacją, możesz sprawić, by jego efekt miał początek w tobie albo w obrazie. Jako iluzja obraz nie może czerpać korzyści z zaklęć, choć widać na nim ich wizualne przejawy. Obraz ma takie same KP i rzuty obronne jak ty. Jeśli trafi go atak lub nie zda rzutu obronnego, zaklęcie się kończy.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Maksymalny czas Podtrzymywania zaklęcia wydłuża się do 10 minut.</p>"
                 },
                 "Baleful Polymorph": {
                     "name": "Złowroga Przemiana",
@@ -1339,12 +1339,12 @@
                 },
                 "Hallucinatory Terrain": {
                     "name": "Hallucinatory Terrain",
-                    "description": "<p>You create an illusion that causes natural terrain to look, sound, feel, and smell like a different kind of terrain. This doesn't disguise any structures or creatures in the area. Any creature that touches the illusion or uses the Seek action to examine it can attempt to disbelieve your illusion.</p>\n<hr />\n<p><strong>Heightened (5th)</strong> Your image can also disguise structures or create illusory structures (but still doesn't disguise creatures).</p>",
+                    "description": "<p>Tworzysz iluzję, dzięki której naturalny teren wygląda, brzmi, pachnie i jest wyczuwalny w dotyku jak inny rodzaj terenu. Iluzja nie maskuje budowli ani stworzeń w obszarze. Każde stworzenie, które dotknie iluzji lub użyje akcji Szukanie, by ją zbadać, może spróbować ją przejrzeć.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Możesz również maskować budowle lub tworzyć ich iluzje. Nadal nie możesz maskować stworzeń.</p>",
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
                 "Hallucinatory Terrain (At Will)": {
-                    "name": "Hallucinatory Terrain (At Will)",
-                    "description": "<p>You create an illusion that causes natural terrain to look, sound, feel, and smell like a different kind of terrain. This doesn't disguise any structures or creatures in the area. Any creature that touches the illusion or uses the Seek action to examine it can attempt to disbelieve your illusion.</p>\n<hr />\n<p><strong>Heightened (5th)</strong> Your image can also disguise structures or create illusory structures (but still doesn't disguise creatures).</p>",
+                    "name": "Iluzoryczny Teren (do woli)",
+                    "description": "<p>Tworzysz iluzję, dzięki której naturalny teren wygląda, brzmi, pachnie i jest wyczuwalny w dotyku jak inny rodzaj terenu. Iluzja nie maskuje budowli ani stworzeń w obszarze. Każde stworzenie, które dotknie iluzji lub użyje akcji Szukanie, by ją zbadać, może spróbować ją przejrzeć.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Możesz również maskować budowle lub tworzyć ich iluzje. Nadal nie możesz maskować stworzeń.</p>",
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
                 "Dream Message": {
@@ -1357,7 +1357,7 @@
                     "description": "<p>Tworzysz wzór mieniący się różnymi barwami, który unosi się w powietrzu niczym chmura o geometrycznych kształtach. Stworzenia przebywające w obrębie wzoru mają stan @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony}. Ponadto stworzenie musi wykonać rzut obronny na Wolę, jeśli znajduje się w obrębie wzoru w chwili rzucenia zaklęcia, wchodzi w jego obszar, kończy w nim turę albo wykonuje wobec wzoru akcję Szukanie lub Interakcja. Stworzenie, które pod wpływem wzoru ma już stan @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Zafascynowany}, nie wykonuje kolejnych rzutów obronnych.</p>\n<hr />\n<p><strong>Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Porażka</strong> Cel jest Zafascynowany wzorem.</p>\n<p><strong>Krytyczna Porażka</strong> Cel jest Zafascynowany wzorem. Dopóki jest Zafascynowany, nie może używać reakcji.</p>"
                 },
                 "Illusory Creature (At Will)": {
-                    "name": "Illusory Creature (At Will)",
+                    "name": "Iluzoryczne Stworzenie (do woli)",
                     "description": "<p>Tworzysz iluzję Dużego lub mniejszego stworzenia. Obraz wydaje odpowiednie dźwięki, ma właściwy zapach i jest przekonujący w dotyku. Jeśli odległość między tobą a obrazem przekroczy 500 stóp, zaklęcie wygasa.</p>\n<p>Obraz sam nie mówi, ale możesz poświęcić własne akcje, by przemówić jego ustami. Zaklęcie odpowiednio zmieni twój głos. MG może wymagać testu Oszustwa lub Występów, by naśladować stworzenie, zwłaszcza gdy podszywasz się pod konkretną osobę i rozmawiasz z jej znajomym.</p>\n<p>W walce iluzja może wykonać 2 akcje na turę. Wykonuje je, gdy Podtrzymujesz zaklęcie. Do swoich rzutów na atak iluzja używa twojego rzutu na atak zaklęciem. Jej KP jest równa twojemu ST zaklęć, a modyfikatory rzutów obronnych wynoszą tyle, ile twój ST zaklęć – 10. Iluzja jest na tyle namacalna, że może flankować inne stworzenia. Jeśli trafi ją atak lub nie zda rzutu obronnego, zaklęcie wygasa.</p>\n<p>Iluzja może zadawać obrażenia, przekonując cel, że jej ataki są prawdziwe. Poza tym nie może bezpośrednio wpływać na świat fizyczny. Gdy iluzoryczne stworzenie trafi Atakiem, cel otrzymuje obrażenia mentalne równe 1k4 plus modyfikator twojego atrybutu rzucania zaklęć. Jest to efekt mentalny. Ataki iluzji są nieśmiercionośne. Jeśli obrażenia nie odpowiadają wyglądowi potwora, np. iluzoryczny Duży smok zadaje tylko 5 obrażeń, MG może pozwolić celowi natychmiast wykonać test Percepcji, by przejrzeć iluzję. Uwzględnij odpowiednie odporności i podatności, jeśli zdaniem MG cel sądzi, że mają zastosowanie. Na przykład gdy iluzja atakuje młotem bojowym stworzenie odporne na obrażenia obuchowe, otrzymuje ono mniej obrażeń mentalnych. Iluzoryczne obrażenia nie wyłączają jednak regeneracji ani nie wywołują innych efektów wymagających określonego rodzaju obrażeń. MG powinien osobno zapisywać obrażenia zadane przez iluzję.</p>\n<p>Każde stworzenie, które dotknie iluzji lub użyje akcji Szukanie, by ją zbadać, może spróbować ją przejrzeć. Jeśli mu się uda, odzyskuje PW równe połowie otrzymanych od niej obrażeń i nie otrzymuje od niej dalszych obrażeń.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia zadawane przez Ataki iluzji wzrastają o 1k4. Możesz przedstawić stworzenie o jedną kategorię większe, maksymalnie Ogromne.</p>"
                 },
                 "Invisibility": {
@@ -1514,7 +1514,7 @@
                 },
                 "Hallucinatory Terrain": {
                     "name": "Hallucinatory Terrain",
-                    "description": "<p>You create an illusion that causes natural terrain to look, sound, feel, and smell like a different kind of terrain. This doesn't disguise any structures or creatures in the area. Any creature that touches the illusion or uses the Seek action to examine it can attempt to disbelieve your illusion.</p>\n<hr />\n<p><strong>Heightened (5th)</strong> Your image can also disguise structures or create illusory structures (but still doesn't disguise creatures).</p>",
+                    "description": "<p>Tworzysz iluzję, dzięki której naturalny teren wygląda, brzmi, pachnie i jest wyczuwalny w dotyku jak inny rodzaj terenu. Iluzja nie maskuje budowli ani stworzeń w obszarze. Każde stworzenie, które dotknie iluzji lub użyje akcji Szukanie, by ją zbadać, może spróbować ją przejrzeć.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Możesz również maskować budowle lub tworzyć ich iluzje. Nadal nie możesz maskować stworzeń.</p>",
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
                 "Dream Message": {
@@ -1606,7 +1606,7 @@
                     "name": "Tajemne Zaklęcia Wrodzone"
                 },
                 "Speak with Animals (Constant)": {
-                    "name": "Rozmowa ze Zwierzętami (Stałe)",
+                    "name": "Rozmowa ze Zwierzętami (stałe)",
                     "duration": "10 minut"
                 },
                 "Jaws": {
@@ -1684,7 +1684,7 @@
                     "description": "<p>Przybierasz wygląd Małego lub Średniego humanoida, np. krasnoluda, elfa, goblina, niziołka, człowieka, orka lub jaszczuroludzia. W tej postaci zachowujesz swoje cechy i zyskujesz cechę „humanoid” oraz cechy związane z rodzajem stworzenia, np. „goblin” lub „człowiek”. Jeśli przemiana zmniejsza twój rozmiar, odpowiednio zmniejsza też zasięg wręcz (jak przy zaklęciu Pomniejszenie). Poza tym nie zmienia twoich statystyk ani nie daje ci żadnych specjalnych zdolności przyjętej postaci. Nadal możesz nosić ekwipunek i korzystać z niego. W razie potrzeby dostosowuje się on rozmiarem do twojej nowej postaci. Przedmioty, które przestajesz mieć przy sobie, odzyskują zwykły rozmiar.</p>\n<p>Humanoidalna Postać zapewnia premię statusową +4 do testów Oszustwa, gdy podajesz się za typowego przedstawiciela wybranego pochodzenia. Dodajesz swój poziom nawet bez Treningu. Zaklęcie nie pozwala przybrać wyglądu konkretnej osoby. Jeśli chcesz kogoś Naśladować, nadal musisz przygotować przebranie, ale MG pomija różnicę pochodzenia przy ustalaniu ST testu Oszustwa. Możesz Odwołać to zaklęcie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Zyskujesz widzenie w ciemności lub widzenie w słabym świetle, jeśli przyjęta postać ma tę zdolność.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Możesz przybrać wygląd Dużego humanoida. Jeśli zwiększa to twój rozmiar, zyskujesz efekty zaklęcia Powiększenie.</p>"
                 },
                 "Speak with Animals (Constant)": {
-                    "name": "Rozmowa ze Zwierzętami (Stałe)",
+                    "name": "Rozmowa ze Zwierzętami (stałe)",
                     "duration": "10 minut"
                 },
                 "Alarm": {
@@ -1756,7 +1756,7 @@
                     "name": "Tajemne Zaklęcia Wrodzone"
                 },
                 "Speak with Animals (Constant)": {
-                    "name": "Rozmowa ze Zwierzętami (Stałe)",
+                    "name": "Rozmowa ze Zwierzętami (stałe)",
                     "duration": "10 minut"
                 },
                 "Jaws": {
@@ -1769,7 +1769,7 @@
                     "name": "Skrzydło"
                 },
                 "Tremorsense (Imprecise) 60 feet": {
-                    "name": "Wyczucie Drgań (Nieprecyzyjne) 60 stóp"
+                    "name": "Wyczucie Drgań (nieprecyzyjne) 60 stóp"
                 },
                 "Frightful Presence": {
                     "name": "Przerażająca Obecność",
@@ -1812,7 +1812,7 @@
                 },
                 "Project Image": {
                     "name": "Projekcja Obrazu",
-                    "description": "<p>You project an illusory image of yourself. You must stay within range of the image, and if at any point you can't see the image, the spell ends. Whenever you Cast a Spell other than one whose area is an emanation, you can cause the spell effect to originate from either yourself or the image. Because the image is an illusion, it can't benefit from spells, though visual manifestations of the spell appear. The image has the same AC and saves as you. If it is hit by an attack or fails a save, the spell ends.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The maximum duration you can Sustain the Spell increases to 10 minutes.</p>"
+                    "description": "<p>Tworzysz iluzoryczny obraz siebie. Musisz pozostawać w jego zasięgu. Jeśli choć na chwilę stracisz obraz z oczu, zaklęcie się kończy. Ilekroć Rzucasz Zaklęcie, którego obszar nie jest emanacją, możesz sprawić, by jego efekt miał początek w tobie albo w obrazie. Jako iluzja obraz nie może czerpać korzyści z zaklęć, choć widać na nim ich wizualne przejawy. Obraz ma takie same KP i rzuty obronne jak ty. Jeśli trafi go atak lub nie zda rzutu obronnego, zaklęcie się kończy.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Maksymalny czas Podtrzymywania zaklęcia wydłuża się do 10 minut.</p>"
                 },
                 "Reverse Gravity": {
                     "name": "Odwrócenie Grawitacji",
@@ -1854,7 +1854,7 @@
                     "description": "<p>Przybierasz wygląd Małego lub Średniego humanoida, np. krasnoluda, elfa, goblina, niziołka, człowieka, orka lub jaszczuroludzia. W tej postaci zachowujesz swoje cechy i zyskujesz cechę „humanoid” oraz cechy związane z rodzajem stworzenia, np. „goblin” lub „człowiek”. Jeśli przemiana zmniejsza twój rozmiar, odpowiednio zmniejsza też zasięg wręcz (jak przy zaklęciu Pomniejszenie). Poza tym nie zmienia twoich statystyk ani nie daje ci żadnych specjalnych zdolności przyjętej postaci. Nadal możesz nosić ekwipunek i korzystać z niego. W razie potrzeby dostosowuje się on rozmiarem do twojej nowej postaci. Przedmioty, które przestajesz mieć przy sobie, odzyskują zwykły rozmiar.</p>\n<p>Humanoidalna Postać zapewnia premię statusową +4 do testów Oszustwa, gdy podajesz się za typowego przedstawiciela wybranego pochodzenia. Dodajesz swój poziom nawet bez Treningu. Zaklęcie nie pozwala przybrać wyglądu konkretnej osoby. Jeśli chcesz kogoś Naśladować, nadal musisz przygotować przebranie, ale MG pomija różnicę pochodzenia przy ustalaniu ST testu Oszustwa. Możesz Odwołać to zaklęcie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Zyskujesz widzenie w ciemności lub widzenie w słabym świetle, jeśli przyjęta postać ma tę zdolność.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Możesz przybrać wygląd Dużego humanoida. Jeśli zwiększa to twój rozmiar, zyskujesz efekty zaklęcia Powiększenie.</p>"
                 },
                 "Speak with Animals (Constant)": {
-                    "name": "Rozmowa ze Zwierzętami (Stałe)",
+                    "name": "Rozmowa ze Zwierzętami (stałe)",
                     "duration": "10 minut"
                 },
                 "Alarm": {
@@ -1896,7 +1896,7 @@
                     "name": "Skrzydło"
                 },
                 "Tremorsense (Imprecise) 60 feet": {
-                    "name": "Wyczucie Drgań (Nieprecyzyjne) 60 stóp"
+                    "name": "Wyczucie Drgań (nieprecyzyjne) 60 stóp"
                 },
                 "Frightful Presence": {
                     "name": "Przerażająca Obecność",
@@ -1925,7 +1925,7 @@
                     "name": "Tajemne Zaklęcia Wrodzone"
                 },
                 "Speak with Animals (Constant)": {
-                    "name": "Rozmowa ze Zwierzętami (Stałe)",
+                    "name": "Rozmowa ze Zwierzętami (stałe)",
                     "duration": "10 minut"
                 },
                 "Jaws": {
@@ -1983,7 +1983,7 @@
                     "description": "<p>Przybierasz wygląd Małego lub Średniego humanoida, np. krasnoluda, elfa, goblina, niziołka, człowieka, orka lub jaszczuroludzia. W tej postaci zachowujesz swoje cechy i zyskujesz cechę „humanoid” oraz cechy związane z rodzajem stworzenia, np. „goblin” lub „człowiek”. Jeśli przemiana zmniejsza twój rozmiar, odpowiednio zmniejsza też zasięg wręcz (jak przy zaklęciu Pomniejszenie). Poza tym nie zmienia twoich statystyk ani nie daje ci żadnych specjalnych zdolności przyjętej postaci. Nadal możesz nosić ekwipunek i korzystać z niego. W razie potrzeby dostosowuje się on rozmiarem do twojej nowej postaci. Przedmioty, które przestajesz mieć przy sobie, odzyskują zwykły rozmiar.</p>\n<p>Humanoidalna Postać zapewnia premię statusową +4 do testów Oszustwa, gdy podajesz się za typowego przedstawiciela wybranego pochodzenia. Dodajesz swój poziom nawet bez Treningu. Zaklęcie nie pozwala przybrać wyglądu konkretnej osoby. Jeśli chcesz kogoś Naśladować, nadal musisz przygotować przebranie, ale MG pomija różnicę pochodzenia przy ustalaniu ST testu Oszustwa. Możesz Odwołać to zaklęcie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Zyskujesz widzenie w ciemności lub widzenie w słabym świetle, jeśli przyjęta postać ma tę zdolność.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Możesz przybrać wygląd Dużego humanoida. Jeśli zwiększa to twój rozmiar, zyskujesz efekty zaklęcia Powiększenie.</p>"
                 },
                 "Speak with Animals (Constant)": {
-                    "name": "Rozmowa ze Zwierzętami (Stałe)",
+                    "name": "Rozmowa ze Zwierzętami (stałe)",
                     "duration": "10 minut"
                 },
                 "Alarm": {
@@ -2055,7 +2055,7 @@
                     "description": "<p>Przywołujesz obłok mgły. Wszystkie stworzenia we mgle zyskują stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}. Dla nich z kolei wszystkie stworzenia poza mgłą są Przysłonięte. Możesz Odwołać obłok.</p>"
                 },
                 "Speak with Animals (Constant)": {
-                    "name": "Rozmowa ze Zwierzętami (Stałe)",
+                    "name": "Rozmowa ze Zwierzętami (stałe)",
                     "duration": "10 minut"
                 },
                 "Jaws": {
@@ -2145,7 +2145,7 @@
                     "description": "<p>Przywołujesz obłok mgły. Wszystkie stworzenia we mgle zyskują stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}. Dla nich z kolei wszystkie stworzenia poza mgłą są Przysłonięte. Możesz Odwołać obłok.</p>"
                 },
                 "Speak with Animals (Constant)": {
-                    "name": "Rozmowa ze Zwierzętami (Stałe)",
+                    "name": "Rozmowa ze Zwierzętami (stałe)",
                     "duration": "10 minut"
                 },
                 "Alarm": {
@@ -2159,7 +2159,7 @@
                 },
                 "Hydraulic Push": {
                     "name": "Hydrauliczne Pchnięcie",
-                    "description": "<p>You call forth a powerful blast of pressurized water that bludgeons the target and knocks it back. Make a ranged spell attack roll.</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes 6d6 bludgeoning damage and is knocked back 10 feet.</p>\n<p><strong>Success</strong> The target takes 3d6 bludgeoning damage and is knocked back 5 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "description": "<p>Uderzasz w cel potężnym strumieniem wody pod ciśnieniem i odpychasz go. Wykonaj rzut na atak dystansowy zaklęciem.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje 6k6 obrażeń obuchowych i zostaje odepchnięty o 10 stóp.</p>\n<p><strong>Sukces</strong> Cel otrzymuje 3k6 obrażeń obuchowych i zostaje odepchnięty o 5 stóp.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Light": {
                     "name": "Światło",
@@ -2231,7 +2231,7 @@
                     "description": "<p>Przywołujesz obłok mgły. Wszystkie stworzenia we mgle zyskują stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}. Dla nich z kolei wszystkie stworzenia poza mgłą są Przysłonięte. Możesz Odwołać obłok.</p>"
                 },
                 "Speak with Animals (Constant)": {
-                    "name": "Rozmowa ze Zwierzętami (Stałe)",
+                    "name": "Rozmowa ze Zwierzętami (stałe)",
                     "duration": "10 minut"
                 },
                 "Jaws": {
@@ -2344,7 +2344,7 @@
                     "description": "<p>Przywołujesz obłok mgły. Wszystkie stworzenia we mgle zyskują stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}. Dla nich z kolei wszystkie stworzenia poza mgłą są Przysłonięte. Możesz Odwołać obłok.</p>"
                 },
                 "Speak with Animals (Constant)": {
-                    "name": "Rozmowa ze Zwierzętami (Stałe)",
+                    "name": "Rozmowa ze Zwierzętami (stałe)",
                     "duration": "10 minut"
                 },
                 "Alarm": {
@@ -2358,7 +2358,7 @@
                 },
                 "Hydraulic Push": {
                     "name": "Hydrauliczne Pchnięcie",
-                    "description": "<p>You call forth a powerful blast of pressurized water that bludgeons the target and knocks it back. Make a ranged spell attack roll.</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes 6d6 bludgeoning damage and is knocked back 10 feet.</p>\n<p><strong>Success</strong> The target takes 3d6 bludgeoning damage and is knocked back 5 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "description": "<p>Uderzasz w cel potężnym strumieniem wody pod ciśnieniem i odpychasz go. Wykonaj rzut na atak dystansowy zaklęciem.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje 6k6 obrażeń obuchowych i zostaje odepchnięty o 10 stóp.</p>\n<p><strong>Sukces</strong> Cel otrzymuje 3k6 obrażeń obuchowych i zostaje odepchnięty o 5 stóp.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Light": {
                     "name": "Światło",
@@ -2431,7 +2431,7 @@
                     "name": "Tajemne Zaklęcia Wrodzone"
                 },
                 "Speak with Animals (Constant)": {
-                    "name": "Rozmowa ze Zwierzętami (Stałe)",
+                    "name": "Rozmowa ze Zwierzętami (stałe)",
                     "duration": "10 minut"
                 },
                 "Jaws": {
@@ -2494,7 +2494,7 @@
                     "name": "Rozumienie Języka"
                 },
                 "Speak with Animals (Constant)": {
-                    "name": "Rozmowa ze Zwierzętami (Stałe)",
+                    "name": "Rozmowa ze Zwierzętami (stałe)",
                     "duration": "10 minut"
                 },
                 "Alarm": {
@@ -2508,7 +2508,7 @@
                 },
                 "Hydraulic Push": {
                     "name": "Hydrauliczne Pchnięcie",
-                    "description": "<p>You call forth a powerful blast of pressurized water that bludgeons the target and knocks it back. Make a ranged spell attack roll.</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes 6d6 bludgeoning damage and is knocked back 10 feet.</p>\n<p><strong>Success</strong> The target takes 3d6 bludgeoning damage and is knocked back 5 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "description": "<p>Uderzasz w cel potężnym strumieniem wody pod ciśnieniem i odpychasz go. Wykonaj rzut na atak dystansowy zaklęciem.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje 6k6 obrażeń obuchowych i zostaje odepchnięty o 10 stóp.</p>\n<p><strong>Sukces</strong> Cel otrzymuje 3k6 obrażeń obuchowych i zostaje odepchnięty o 5 stóp.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Light": {
                     "name": "Światło",
@@ -2575,7 +2575,7 @@
                     "description": "<p>Buletta otrzymuje premię okolicznościową +1 do rzutów na atak i obrażenia zadawane szczękami w walce z określonym typem stworzeń, uznanym za jej ulubiony pokarm. O ile nie zaznaczono inaczej, ulubioną ofiarą buletty są niziołki. Elfy nigdy nie są ulubioną ofiarą buletty.</p>"
                 },
                 "Leaping Charge": {
-                    "name": "Skoczna Szarża",
+                    "name": "Szarża ze Skokiem",
                     "description": "<p>Buletta próbuje wykonać @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{Skok wzwyż} lub @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{Skok w dal}. Jeśli w szczytowym momencie skoku wzwyż lub na końcu skoku w dal znajduje się w sąsiedztwie wroga, może w tym momencie wykonać atak pazurami na wroga. Jeśli buletta skacze co najmniej 5 stóp w pionie lub co najmniej 20 stóp w poziomie, może wykonać dwa ataki pazurami zamiast jednego. Kara za wielokrotny atak buletty nie wzrasta, dopóki nie wykona on wszystkich ataków pazurami, które są częścią jego Skocznej Szarży.</p>"
                 },
                 "Powerful Jumper": {
@@ -2587,7 +2587,7 @@
         "Bunyip": {
             "name": "Bunyip",
             "publicNotes": "<p>Bunyips are dangerous aquatic predators that resemble a cross between a shark and a seal. Found in freshwater inlets or saltwater coves worldwide, bunyips hunt where prey is plentiful, often to the consternation of coastal residents and fisherfolk.</p>\n<p>Despite their outlandish appearance and tendency to defend their territory with loud, bellowing roars that echo for great distances, bunyips are very rarely sighted by humanoids, leaving many to question their existence. For hundreds of years, bunyips were widely regarded as nothing more than folk tales, and even now that their existence as a species has been proven, the existence of any particular bunyip in a local area is often met with heavy skepticism. While their limited shapechanging abilities are no doubt a significant part of the reason for this air of mystery, another major factor is that the aquatic creatures rarely hunt humanoids, preferring to eat smaller animals. Most bunyips avoid human contact, except when one wanders too close to their den or favorite hunting spot, at which point the territorial bunyip attacks with swift and terrible ferocity. Many scholars agree that a large number of unexplained disappearances near coastal areas are the result of unreported bunyip aggression.</p>\n<p>In some ports, bunyips have learned that delicious prizes can be had from the chum and garbage discarded by fishing boats and merchant vessels. They lurk close to the shore and carefully choose their victims, plucking them off docks and small boats. These bunyips are particularly careful to keep their true forms hidden, but this does little to dull rumors of monster-infested waters.</p>",
-            "sensesDetails": "zmysł krwi",
+            "sensesDetails": "wyczuwanie krwi",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
@@ -2596,7 +2596,7 @@
                     "name": "Ogon"
                 },
                 "Blood Scent": {
-                    "name": "Zmysł Krwi",
+                    "name": "Wyczuwanie Krwi",
                     "description": "<p>The bunyip can smell blood in the water from up to 1 mile away.</p>"
                 },
                 "Aquatic Opportunity (Special)": {
@@ -2675,7 +2675,7 @@
                     "description": "<p>Widzisz stworzenia i przedmioty ze stanem @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}. Dostrzegasz ich półprzezroczyste zarysy, więc mają względem ciebie stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Czas trwania zaklęcia wynosi 8 godzin.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.T5bk6UH7yuYog1Fp]{Efekt Zaklęcia: Widzenie Niewidzialnego}</p>"
                 },
                 "Detect Alignment (At Will) (Good Only)": {
-                    "name": "Detect Alignment (At Will) (Good Only)",
+                    "name": "Wykrycie Charakteru (do woli) (tylko dobro)",
                     "description": "<p>Twoje oczy rozbłyskują, gdy wyczuwasz aury charakteru. Wybierz chaos, zło, dobro lub praworządność. Wykrywasz aury odpowiadające wybranemu aspektowi charakteru. Dowiadujesz się jedynie, czy są obecne. Możesz pominąć stworzenia i efekty, o których wiesz, że mają taki charakter.</p>\n<p>Aurę charakteru mają tylko stworzenia na poziomie 6. lub wyższym. To ograniczenie nie dotyczy postaci rzucających zaklęcia boskie, nieumarłych ani istot ze Sfery Zewnętrznej.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Poznajesz położenie i siłę każdej aury.</p>"
                 },
                 "Jaws": {
@@ -2738,7 +2738,7 @@
                     "name": "Pięść"
                 },
                 "Berserk": {
-                    "name": "Szał Berserkera",
+                    "name": "Szał",
                     "description": "<p>A severely damaged clay golem has a chance of going berserk. If it has 50 or fewer Hit Points at the start of its turn, the golem must succeed at a @Check[flat|dc:5] check or go berserk. A berserk golem wildly attacks the nearest living creature, or the nearest object if no creatures are nearby.</p>"
                 },
                 "Golem Antimagic": {
@@ -2754,7 +2754,7 @@
                     "description": "<p>A @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{Dezintegracja} spell affects the golem but deals half the normal amount of damage and causes the golem to become @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 2} for 1 round.</p>"
                 },
                 "Berserk Slam": {
-                    "name": "Cios Berserkera",
+                    "name": "Cios w Szale",
                     "description": "<p><strong>Requirements</strong> The golem is berserk.</p>\n<hr />\n<p><strong>Effect</strong> The clay golem Strikes with its fist at a -1 circumstance penalty. If it hits, it deals an additional 1d8 damage and knocks the target @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
                 },
                 "Cursed Wound": {
@@ -2810,7 +2810,7 @@
                     "description": "<p>Cel ogarnia niepohamowany śmiech. Musi wykonać rzut obronny na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel nie może powstrzymać śmiechu i nie może używać reakcji.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} i nie może używać reakcji.</p>\n<p><strong>Krytyczna Porażka</strong> Cel pada na ziemię, zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} i przez 1 rundę nie może wykonywać akcji ani używać reakcji. Następnie odczuwa skutki porażki.</p>"
                 },
                 "Grease (At Will)": {
-                    "name": "Grease (At Will)",
+                    "name": "Tłuszcz (do woli)",
                     "description": "<p>Wyczarowujesz tłuszcz. Wybierz obszar albo cel.</p>\n<ul>\n<li><strong>Obszar</strong> <strong>[4 contiguous 5-foot squares]</strong> Tłuszcz pokrywa całe stałe podłoże na czterech przylegających do siebie polach o boku pięciu stóp. Każde stworzenie stojące na śliskiej powierzchni musi odnieść sukces w rzucie obronnym na Refleks lub teście Akrobatyki przeciwko twojemu ST zaklęć. W przeciwnym razie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Stworzenie, które w czasie działania zaklęcia używa akcji, by wejść na tłustą powierzchnię, musi wykonać rzut obronny na Refleks albo test Akrobatyki w ramach Balansowania. Przy Kroku lub Czołganiu się nie musi wykonywać testu ani rzutu obronnego.</li>\n<li><strong>Cel</strong> <strong>[1 object of Bulk 1 or less]</strong> Wybierz jeden przedmiot o Masie nieprzekraczającej jednej jednostki. Jeśli rzucisz zaklęcie na przedmiot, którego nikt nie trzyma ani nie nosi, każdy, kto próbuje go podnieść, musi w tym celu odnieść sukces w teście Akrobatyki lub rzucie obronnym na Refleks przeciwko twojemu ST zaklęć. Jeśli ktoś ma przedmiot przy sobie, musi wykonać test Akrobatyki lub rzut obronny na Refleks. Przy porażce stworzenie trzymające przedmiot lub władające nim otrzymuje karę okolicznościową –2 do wszystkich testów związanych z jego użyciem. Przy krytycznej porażce wypuszcza przedmiot, który ląduje na sąsiednim polu wybranym przez MG. Jeśli rzucisz to zaklęcie na przedmiot noszony na ciele, noszące go stworzenie zyskuje premię okolicznościową +2 do rzutów obronnych na Wytrwałość przeciwko próbom Chwytania go.</li>\n</ul>"
                 },
                 "Jaws": {
@@ -2878,8 +2878,8 @@
                     "description": "<p>Z tajemniczej energii wyczarowujesz tymczasowy przedmiot. Musi się składać z materiałów pochodzenia roślinnego (takich jak drewno lub papier), a jego objętość nie może przekraczać 5 stóp sześciennych. Jego wykonanie nie może wymagać misternej pracy artystycznej ani skomplikowanych ruchomych części. Nigdy nie można nim pokryć kosztu ani spełnić podobnego wymogu. Nie może być wykonany z materiałów szlachetnych ani z materiałów o rzadkości niepospolitej lub wyższej. Od razu widać, że to tymczasowy wytwór magii, więc nie da się go sprzedać ani podać za prawdziwy.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Przedmiot jest metalowy i może zawierać powszechne minerały, takie jak skaleń lub kwarc.</p>"
                 },
                 "Stoneskin": {
-                    "name": "Stoneskin",
-                    "description": "<p>The target's skin hardens like stone. It gains resistance 5 to physical damage, except adamantine. Each time the target is hit by a bludgeoning, piercing, or slashing attack, stoneskin's duration decreases by 1 minute.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> The resistance increases to 10.</p>\n<p><strong>Heightened (8th)</strong> The resistance increases to 15.</p>\n<p><strong>Heightened (10th)</strong> The resistance increases to 20.</p>"
+                    "name": "Kamienna Skóra",
+                    "description": "<p>Skóra celu twardnieje niczym kamień. Cel zyskuje odporność 5 na obrażenia fizyczne z wyjątkiem zadawanych adamantyną. Każde trafienie celu atakiem obuchowym, kłutym lub ciętym skraca czas trwania Kamiennej Skóry o 1 minutę.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Odporność wzrasta do 10.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Odporność wzrasta do 15.</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Odporność wzrasta do 20.</p>"
                 },
                 "Haste": {
                     "name": "Przyspieszenie",
@@ -2911,7 +2911,7 @@
                     "description": "<p>Wysyłasz impuls, który wykrywa obecność magii. Dowiadujesz się jedynie, czy jest ona obecna. Możesz zignorować znaną ci magię, np. magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników.</p>\n<p>Magię iluzji wykrywasz tylko wtedy, gdy poziom jej efektu jest niższy od rangi twojego Wykrycia Magii. Przedmioty, które mają aurę iluzji, ale których wygląd nie wprowadza w błąd (np. mikstura niewidzialności), zazwyczaj wykrywasz normalnie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz szkołę magii, do której należy efekt o najwyższym poziomie wykryty w zasięgu zaklęcia. Jeśli kilka efektów jest równie silnych, MG wybiera ten, którego szkołę poznajesz.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz przybliżone położenie źródła magii o najwyższym poziomie. Podobnie jak w przypadku zmysłu nieprecyzyjnego możesz jedynie wskazać sześcian o boku 5 stóp, w którym znajduje się źródło. Jeśli jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Grease (At Will)": {
-                    "name": "Grease (At Will)",
+                    "name": "Tłuszcz (do woli)",
                     "description": "<p>Wyczarowujesz tłuszcz. Wybierz obszar albo cel.</p>\n<ul>\n<li><strong>Obszar</strong> <strong>[4 contiguous 5-foot squares]</strong> Tłuszcz pokrywa całe stałe podłoże na czterech przylegających do siebie polach o boku pięciu stóp. Każde stworzenie stojące na śliskiej powierzchni musi odnieść sukces w rzucie obronnym na Refleks lub teście Akrobatyki przeciwko twojemu ST zaklęć. W przeciwnym razie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Stworzenie, które w czasie działania zaklęcia używa akcji, by wejść na tłustą powierzchnię, musi wykonać rzut obronny na Refleks albo test Akrobatyki w ramach Balansowania. Przy Kroku lub Czołganiu się nie musi wykonywać testu ani rzutu obronnego.</li>\n<li><strong>Cel</strong> <strong>[1 object of Bulk 1 or less]</strong> Wybierz jeden przedmiot o Masie nieprzekraczającej jednej jednostki. Jeśli rzucisz zaklęcie na przedmiot, którego nikt nie trzyma ani nie nosi, każdy, kto próbuje go podnieść, musi w tym celu odnieść sukces w teście Akrobatyki lub rzucie obronnym na Refleks przeciwko twojemu ST zaklęć. Jeśli ktoś ma przedmiot przy sobie, musi wykonać test Akrobatyki lub rzut obronny na Refleks. Przy porażce stworzenie trzymające przedmiot lub władające nim otrzymuje karę okolicznościową –2 do wszystkich testów związanych z jego użyciem. Przy krytycznej porażce wypuszcza przedmiot, który ląduje na sąsiednim polu wybranym przez MG. Jeśli rzucisz to zaklęcie na przedmiot noszony na ciele, noszące go stworzenie zyskuje premię okolicznościową +2 do rzutów obronnych na Wytrwałość przeciwko próbom Chwytania go.</li>\n</ul>"
                 },
                 "Illusory Object": {
@@ -2981,7 +2981,7 @@
                     "description": "<p>Cel ogarnia niepohamowany śmiech. Musi wykonać rzut obronny na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel nie może powstrzymać śmiechu i nie może używać reakcji.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} i nie może używać reakcji.</p>\n<p><strong>Krytyczna Porażka</strong> Cel pada na ziemię, zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} i przez 1 rundę nie może wykonywać akcji ani używać reakcji. Następnie odczuwa skutki porażki.</p>"
                 },
                 "Grease (At Will)": {
-                    "name": "Grease (At Will)",
+                    "name": "Tłuszcz (do woli)",
                     "description": "<p>Wyczarowujesz tłuszcz. Wybierz obszar albo cel.</p>\n<ul>\n<li><strong>Obszar</strong> <strong>[4 contiguous 5-foot squares]</strong> Tłuszcz pokrywa całe stałe podłoże na czterech przylegających do siebie polach o boku pięciu stóp. Każde stworzenie stojące na śliskiej powierzchni musi odnieść sukces w rzucie obronnym na Refleks lub teście Akrobatyki przeciwko twojemu ST zaklęć. W przeciwnym razie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Stworzenie, które w czasie działania zaklęcia używa akcji, by wejść na tłustą powierzchnię, musi wykonać rzut obronny na Refleks albo test Akrobatyki w ramach Balansowania. Przy Kroku lub Czołganiu się nie musi wykonywać testu ani rzutu obronnego.</li>\n<li><strong>Cel</strong> <strong>[1 object of Bulk 1 or less]</strong> Wybierz jeden przedmiot o Masie nieprzekraczającej jednej jednostki. Jeśli rzucisz zaklęcie na przedmiot, którego nikt nie trzyma ani nie nosi, każdy, kto próbuje go podnieść, musi w tym celu odnieść sukces w teście Akrobatyki lub rzucie obronnym na Refleks przeciwko twojemu ST zaklęć. Jeśli ktoś ma przedmiot przy sobie, musi wykonać test Akrobatyki lub rzut obronny na Refleks. Przy porażce stworzenie trzymające przedmiot lub władające nim otrzymuje karę okolicznościową –2 do wszystkich testów związanych z jego użyciem. Przy krytycznej porażce wypuszcza przedmiot, który ląduje na sąsiednim polu wybranym przez MG. Jeśli rzucisz to zaklęcie na przedmiot noszony na ciele, noszące go stworzenie zyskuje premię okolicznościową +2 do rzutów obronnych na Wytrwałość przeciwko próbom Chwytania go.</li>\n</ul>"
                 },
                 "Jaws": {
@@ -3046,7 +3046,7 @@
                 },
                 "Prismatic Wall": {
                     "name": "Pryzmatyczna Ściana",
-                    "description": "<p>You create an opaque wall of shimmering, multicolored light. The wall is straight and vertical, stretching 60 feet long and 30 feet high. You must form the wall in an unbroken open space so its edges don't pass through any creatures or objects, or the spell is lost. You can pass through the wall and ignore its effects. The wall sheds bright light out to 20 feet on each side (and dim light to the next 20 feet). Creatures other than you that come into the wall's light must attempt a Will save; they're @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} for 1 round on a success, @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} for 1 round on a failure, and Blinded for 1 minute on a critical failure. They are then temporarily immune to the blinding effect for 1 hour.</p>\n<p>A prismatic wall has seven different layers, each a different color. Red, orange, yellow, and green have the effect of a 5th-rank @UUID[Compendium.pf2e.spells-srd.Item.forsqeofEszBNtLq]{Chromatyczna Ściana} spell of that color, and the others have the effect of a 7th-rank Chromatic Wall spell of that color. A creature that tries to pass through the wall must attempt a saving throw against each component wall. The effects take place simultaneously, so a creature turned to stone by the blue wall is still treated as a creature for the indigo and violet walls.</p>\n<p>The wall as a whole is immune to counteracting effects of the wall's level or lower; each color must be counteracted by its specific spell, as described in chromatic wall. This must be done in order (red, orange, yellow, green, blue, indigo, then violet). A given color can't be affected until the previous color is counteracted. Counteracting a color wall removes that color's effect from the wall, and counteracting them all ends prismatic wall. You can Dismiss the spell.</p>"
+                    "description": "<p>Tworzysz nieprzezroczystą ścianę z migoczącego, wielobarwnego światła. Jest prosta, pionowa i ma 60 stóp długości oraz 30 stóp wysokości. Musisz utworzyć ją w otwartej przestrzeni bez przeszkód, tak by jej krawędzie nie przecinały żadnych stworzeń ani przedmiotów. W przeciwnym razie zaklęcie przepada. Możesz przechodzić przez ścianę i ignorować jej efekty. Ściana rzuca jasne światło na 20 stóp po obu stronach (i słabe światło na dalsze 20 stóp). Stworzenia inne niż ty, które wejdą w światło ściany, muszą wykonać rzut obronny na Wolę. Przy sukcesie zyskują stan @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} na 1 rundę, przy porażce stan @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} na 1 rundę, a przy krytycznej porażce stan Oślepiony na 1 minutę. Następnie zyskują tymczasową niewrażliwość na efekt oślepienia na 1 godzinę.</p>\n<p>Pryzmatyczna Ściana ma siedem warstw, każdą w innym kolorze. Czerwona, pomarańczowa, żółta i zielona działają jak zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.forsqeofEszBNtLq]{Chromatyczna Ściana} 5. rangi odpowiedniego koloru, a pozostałe jak Chromatyczna Ściana 7. rangi w danym kolorze. Stworzenie próbujące przejść przez ścianę musi wykonać rzut obronny przeciwko każdej warstwie. Wszystkie efekty następują jednocześnie, więc istota zamieniona w kamień przez niebieską ścianę jest nadal traktowana jako stworzenie na potrzeby efektów warstw indygo i fioletowej.</p>\n<p>Cała ściana jest niewrażliwa na efekty przeciwdziałania o poziomie równym lub niższym od jej własnego. Każdemu kolorowi trzeba przeciwdziałać właściwym zaklęciem zgodnie z opisem Chromatycznej Ściany. Obowiązuje kolejność od czerwonego przez pomarańczowy, żółty, zielony, niebieski i indygo po fioletowy. Na dany kolor nie można wpłynąć, dopóki skutecznie nie przeciwdziała się poprzedniemu. Udane przeciwdziałanie warstwie usuwa efekt jej koloru ze ściany, a usunięcie wszystkich kończy działanie Pryzmatycznej Ściany. Możesz Odwołać zaklęcie.</p>"
                 },
                 "Prismatic Spray": {
                     "name": "Pryzmatyczny Deszcz",
@@ -3054,7 +3054,7 @@
                 },
                 "Project Image": {
                     "name": "Projekcja Obrazu",
-                    "description": "<p>You project an illusory image of yourself. You must stay within range of the image, and if at any point you can't see the image, the spell ends. Whenever you Cast a Spell other than one whose area is an emanation, you can cause the spell effect to originate from either yourself or the image. Because the image is an illusion, it can't benefit from spells, though visual manifestations of the spell appear. The image has the same AC and saves as you. If it is hit by an attack or fails a save, the spell ends.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The maximum duration you can Sustain the Spell increases to 10 minutes.</p>"
+                    "description": "<p>Tworzysz iluzoryczny obraz siebie. Musisz pozostawać w jego zasięgu. Jeśli choć na chwilę stracisz obraz z oczu, zaklęcie się kończy. Ilekroć Rzucasz Zaklęcie, którego obszar nie jest emanacją, możesz sprawić, by jego efekt miał początek w tobie albo w obrazie. Jako iluzja obraz nie może czerpać korzyści z zaklęć, choć widać na nim ich wizualne przejawy. Obraz ma takie same KP i rzuty obronne jak ty. Jeśli trafi go atak lub nie zda rzutu obronnego, zaklęcie się kończy.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Maksymalny czas Podtrzymywania zaklęcia wydłuża się do 10 minut.</p>"
                 },
                 "Reverse Gravity": {
                     "name": "Odwrócenie Grawitacji",
@@ -3088,8 +3088,8 @@
                     "name": "Kształtowanie Kamienia (Do woli)"
                 },
                 "Stoneskin": {
-                    "name": "Stoneskin",
-                    "description": "<p>The target's skin hardens like stone. It gains resistance 5 to physical damage, except adamantine. Each time the target is hit by a bludgeoning, piercing, or slashing attack, stoneskin's duration decreases by 1 minute.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> The resistance increases to 10.</p>\n<p><strong>Heightened (8th)</strong> The resistance increases to 15.</p>\n<p><strong>Heightened (10th)</strong> The resistance increases to 20.</p>"
+                    "name": "Kamienna Skóra",
+                    "description": "<p>Skóra celu twardnieje niczym kamień. Cel zyskuje odporność 5 na obrażenia fizyczne z wyjątkiem zadawanych adamantyną. Każde trafienie celu atakiem obuchowym, kłutym lub ciętym skraca czas trwania Kamiennej Skóry o 1 minutę.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Odporność wzrasta do 10.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Odporność wzrasta do 15.</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Odporność wzrasta do 20.</p>"
                 },
                 "Haste": {
                     "name": "Przyspieszenie",
@@ -3121,7 +3121,7 @@
                     "description": "<p>Wysyłasz impuls, który wykrywa obecność magii. Dowiadujesz się jedynie, czy jest ona obecna. Możesz zignorować znaną ci magię, np. magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników.</p>\n<p>Magię iluzji wykrywasz tylko wtedy, gdy poziom jej efektu jest niższy od rangi twojego Wykrycia Magii. Przedmioty, które mają aurę iluzji, ale których wygląd nie wprowadza w błąd (np. mikstura niewidzialności), zazwyczaj wykrywasz normalnie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz szkołę magii, do której należy efekt o najwyższym poziomie wykryty w zasięgu zaklęcia. Jeśli kilka efektów jest równie silnych, MG wybiera ten, którego szkołę poznajesz.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz przybliżone położenie źródła magii o najwyższym poziomie. Podobnie jak w przypadku zmysłu nieprecyzyjnego możesz jedynie wskazać sześcian o boku 5 stóp, w którym znajduje się źródło. Jeśli jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Grease (At Will)": {
-                    "name": "Grease (At Will)",
+                    "name": "Tłuszcz (do woli)",
                     "description": "<p>Wyczarowujesz tłuszcz. Wybierz obszar albo cel.</p>\n<ul>\n<li><strong>Obszar</strong> <strong>[4 contiguous 5-foot squares]</strong> Tłuszcz pokrywa całe stałe podłoże na czterech przylegających do siebie polach o boku pięciu stóp. Każde stworzenie stojące na śliskiej powierzchni musi odnieść sukces w rzucie obronnym na Refleks lub teście Akrobatyki przeciwko twojemu ST zaklęć. W przeciwnym razie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Stworzenie, które w czasie działania zaklęcia używa akcji, by wejść na tłustą powierzchnię, musi wykonać rzut obronny na Refleks albo test Akrobatyki w ramach Balansowania. Przy Kroku lub Czołganiu się nie musi wykonywać testu ani rzutu obronnego.</li>\n<li><strong>Cel</strong> <strong>[1 object of Bulk 1 or less]</strong> Wybierz jeden przedmiot o Masie nieprzekraczającej jednej jednostki. Jeśli rzucisz zaklęcie na przedmiot, którego nikt nie trzyma ani nie nosi, każdy, kto próbuje go podnieść, musi w tym celu odnieść sukces w teście Akrobatyki lub rzucie obronnym na Refleks przeciwko twojemu ST zaklęć. Jeśli ktoś ma przedmiot przy sobie, musi wykonać test Akrobatyki lub rzut obronny na Refleks. Przy porażce stworzenie trzymające przedmiot lub władające nim otrzymuje karę okolicznościową –2 do wszystkich testów związanych z jego użyciem. Przy krytycznej porażce wypuszcza przedmiot, który ląduje na sąsiednim polu wybranym przez MG. Jeśli rzucisz to zaklęcie na przedmiot noszony na ciele, noszące go stworzenie zyskuje premię okolicznościową +2 do rzutów obronnych na Wytrwałość przeciwko próbom Chwytania go.</li>\n</ul>"
                 },
                 "Illusory Object": {
@@ -3192,7 +3192,7 @@
                     "name": "Tajemne Zaklęcia Wrodzone"
                 },
                 "Grease (At Will)": {
-                    "name": "Grease (At Will)",
+                    "name": "Tłuszcz (do woli)",
                     "description": "<p>Wyczarowujesz tłuszcz. Wybierz obszar albo cel.</p>\n<ul>\n<li><strong>Obszar</strong> <strong>[4 contiguous 5-foot squares]</strong> Tłuszcz pokrywa całe stałe podłoże na czterech przylegających do siebie polach o boku pięciu stóp. Każde stworzenie stojące na śliskiej powierzchni musi odnieść sukces w rzucie obronnym na Refleks lub teście Akrobatyki przeciwko twojemu ST zaklęć. W przeciwnym razie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Stworzenie, które w czasie działania zaklęcia używa akcji, by wejść na tłustą powierzchnię, musi wykonać rzut obronny na Refleks albo test Akrobatyki w ramach Balansowania. Przy Kroku lub Czołganiu się nie musi wykonywać testu ani rzutu obronnego.</li>\n<li><strong>Cel</strong> <strong>[1 object of Bulk 1 or less]</strong> Wybierz jeden przedmiot o Masie nieprzekraczającej jednej jednostki. Jeśli rzucisz zaklęcie na przedmiot, którego nikt nie trzyma ani nie nosi, każdy, kto próbuje go podnieść, musi w tym celu odnieść sukces w teście Akrobatyki lub rzucie obronnym na Refleks przeciwko twojemu ST zaklęć. Jeśli ktoś ma przedmiot przy sobie, musi wykonać test Akrobatyki lub rzut obronny na Refleks. Przy porażce stworzenie trzymające przedmiot lub władające nim otrzymuje karę okolicznościową –2 do wszystkich testów związanych z jego użyciem. Przy krytycznej porażce wypuszcza przedmiot, który ląduje na sąsiednim polu wybranym przez MG. Jeśli rzucisz to zaklęcie na przedmiot noszony na ciele, noszące go stworzenie zyskuje premię okolicznościową +2 do rzutów obronnych na Wytrwałość przeciwko próbom Chwytania go.</li>\n</ul>"
                 },
                 "Jaws": {
@@ -3269,7 +3269,7 @@
                     "description": "<p>Wysyłasz impuls, który wykrywa obecność magii. Dowiadujesz się jedynie, czy jest ona obecna. Możesz zignorować znaną ci magię, np. magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników.</p>\n<p>Magię iluzji wykrywasz tylko wtedy, gdy poziom jej efektu jest niższy od rangi twojego Wykrycia Magii. Przedmioty, które mają aurę iluzji, ale których wygląd nie wprowadza w błąd (np. mikstura niewidzialności), zazwyczaj wykrywasz normalnie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz szkołę magii, do której należy efekt o najwyższym poziomie wykryty w zasięgu zaklęcia. Jeśli kilka efektów jest równie silnych, MG wybiera ten, którego szkołę poznajesz.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz przybliżone położenie źródła magii o najwyższym poziomie. Podobnie jak w przypadku zmysłu nieprecyzyjnego możesz jedynie wskazać sześcian o boku 5 stóp, w którym znajduje się źródło. Jeśli jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Grease (At Will)": {
-                    "name": "Grease (At Will)",
+                    "name": "Tłuszcz (do woli)",
                     "description": "<p>Wyczarowujesz tłuszcz. Wybierz obszar albo cel.</p>\n<ul>\n<li><strong>Obszar</strong> <strong>[4 contiguous 5-foot squares]</strong> Tłuszcz pokrywa całe stałe podłoże na czterech przylegających do siebie polach o boku pięciu stóp. Każde stworzenie stojące na śliskiej powierzchni musi odnieść sukces w rzucie obronnym na Refleks lub teście Akrobatyki przeciwko twojemu ST zaklęć. W przeciwnym razie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Stworzenie, które w czasie działania zaklęcia używa akcji, by wejść na tłustą powierzchnię, musi wykonać rzut obronny na Refleks albo test Akrobatyki w ramach Balansowania. Przy Kroku lub Czołganiu się nie musi wykonywać testu ani rzutu obronnego.</li>\n<li><strong>Cel</strong> <strong>[1 object of Bulk 1 or less]</strong> Wybierz jeden przedmiot o Masie nieprzekraczającej jednej jednostki. Jeśli rzucisz zaklęcie na przedmiot, którego nikt nie trzyma ani nie nosi, każdy, kto próbuje go podnieść, musi w tym celu odnieść sukces w teście Akrobatyki lub rzucie obronnym na Refleks przeciwko twojemu ST zaklęć. Jeśli ktoś ma przedmiot przy sobie, musi wykonać test Akrobatyki lub rzut obronny na Refleks. Przy porażce stworzenie trzymające przedmiot lub władające nim otrzymuje karę okolicznościową –2 do wszystkich testów związanych z jego użyciem. Przy krytycznej porażce wypuszcza przedmiot, który ląduje na sąsiednim polu wybranym przez MG. Jeśli rzucisz to zaklęcie na przedmiot noszony na ciele, noszące go stworzenie zyskuje premię okolicznościową +2 do rzutów obronnych na Wytrwałość przeciwko próbom Chwytania go.</li>\n</ul>"
                 },
                 "Illusory Object": {
@@ -4069,23 +4069,23 @@
                     "name": "Pięść"
                 },
                 "Berserk": {
-                    "name": "Szał Berserkera",
+                    "name": "Szał",
                     "description": "<p>A severely damaged flesh golem has a chance of going berserk. If it has 40 or fewer HP at the start of its turn, the golem must succeed at a @Check[flat|dc:5] check or go berserk. A berserk golem wildly attacks the nearest living creature, or the nearest object if no creatures are nearby.</p>"
                 },
                 "Electric Reflexes": {
-                    "name": "Reakcja Elektryczna",
-                    "description": "<p><strong>Trigger</strong> The golem takes electricity damage and a creature is adjacent to it.</p>\n<hr />\n<p><strong>Effect</strong> The golem lashes out and tries to grab a nearby creature. The golem attempts an Athletics check to [[/act grapple]] an adjacent creature. The creature also takes @Damage[3d6[electricity]] damage on a success, or @Damage[6d6[electricity]] damage on a critical success.</p>"
+                    "name": "Elektryczny Odruch",
+                    "description": "<p><strong>Wyzwalacz</strong> Golem otrzymuje obrażenia od elektryczności i sąsiaduje z jakimś stworzeniem.</p>\n<hr />\n<p><strong>Efekt</strong> Golem gwałtownie wyciąga ręce, próbując pochwycić pobliskie stworzenie. Wykonuje test Atletyki w ramach akcji [[/act grapple]] przeciwko sąsiadującemu stworzeniu. W razie sukcesu stworzenie otrzymuje także @Damage[3d6[electricity]] obrażeń, a w razie krytycznego sukcesu @Damage[6d6[electricity]] obrażeń.</p>"
                 },
                 "Golem Antimagic": {
                     "name": "Antymagia Golema",
-                    "description": "<p>Harmed by fire (@Damage[5d8[untyped]], @Damage[3d4[untyped]] from areas or persistent damage); healed by electricity (area @Damage[2d4[healing]] HP); slowed by cold</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.GolemAntimagic]</p>"
+                    "description": "<p>Ogień zadaje mu obrażenia (@Damage[5d8[untyped]], a w przypadku efektów obszarowych lub obrażeń trwałych @Damage[3d4[untyped]]). Elektryczność go leczy (efekt obszarowy przywraca @Damage[2d4[healing]] PW), a zimno spowalnia.</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.GolemAntimagic]</p>"
                 },
                 "Vulnerable to Flesh to Stone": {
-                    "name": "Wrażliwy na Ciało w Kamień",
-                    "description": "<p>Rzucenie zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.znv4ECL7ZtuiagtA]{Petryfikacja} na golema cielesnego wpływa na niego normalnie.</p>"
+                    "name": "Podatność na Przemianę Ciała w Kamień",
+                    "description": "<p>Zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.znv4ECL7ZtuiagtA]{Petryfikacja} rzucone na golema z ciała działa na niego normalnie.</p>"
                 },
                 "Berserk Slam": {
-                    "name": "Cios Berserkera",
+                    "name": "Cios w Szale",
                     "description": "<p><strong>Requirements</strong> The flesh golem is berserk.</p>\n<hr />\n<p><strong>Effect</strong> The flesh golem Strikes with its fist at a -1 circumstance penalty. If it hits, it deals 1d6 extra damage and knocks the target @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
                 }
             }
@@ -4111,7 +4111,7 @@
                     "description": "<p>A gelatinous cube can sense nearby motion through vibration and air movement.</p>"
                 },
                 "Transparent": {
-                    "name": "Transparent",
+                    "name": "Przezroczystość",
                     "description": "<p>A gelatinous cube is so clear that it's difficult to spot. A successful @Check[perception|dc:23|traits:action:search] check is required to notice a stationary cube, and a creature must be @UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU]{Searching} to attempt this check.</p>\n<p>A creature that walks into the cube is automatically Engulfed (this usually causes the GM to call for initiative).</p>"
                 },
                 "Engulf": {
@@ -4144,7 +4144,7 @@
                 },
                 "Wall of Ice": {
                     "name": "Ściana Lodu",
-                    "description": "<p>You sculpt an ice barrier that blocks sight and, once shattered, freezes foes. You create either a 1-foot-thick wall of ice in a straight line up to 60 feet long and 10 feet high (the wall doesn't have to be vertical, but it must be anchored on both sides to a solid surface) or a 1-foot-thick, 10-foot radius hemisphere of ice. The ice that makes up the wall is opaque. If you wish, the wall can be of a smaller length, height, or radius.</p>\n<p>You must create the wall in an unbroken open space so its edges don't pass through any creatures or objects, or the spell is lost. Each 10-foot-by-10-foot section of the wall has AC 10, Hardness 10, and 40 Hit Points, and it's immune to critical hits, cold damage, and precision damage. A section also has weakness to fire 15; a section of the wall destroyed by fire melts, evaporating into water and steam. A section destroyed by means other than fire leaves behind a chilling mass of ice that is difficult terrain and deals 2d6 cold damage to any creature passing through it.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The Hit Points of each section of the wall increase by 10, and the cold damage dealt to creatures crossing a destroyed section increases by 1d6.</p>"
+                    "description": "<p>Tworzysz lodową barierę, która zasłania widok, a po rozbiciu mrozi wrogów. Możesz utworzyć prostą ścianę lodu grubości 1 stopy, długości do 60 stóp i wysokości 10 stóp. Nie musi stać pionowo, ale musi być zakotwiczona z obu stron w solidnym podłożu. Możesz też utworzyć lodową półkulę o grubości 1 stopy i promieniu 10 stóp. Lód jest nieprzezroczysty. Jeśli chcesz, możesz zmniejszyć długość, wysokość lub promień ściany.</p>\n<p>Musisz utworzyć ścianę w nieprzerwanej wolnej przestrzeni, tak aby jej krawędzie nie przecinały żadnych stworzeń ani przedmiotów. W przeciwnym razie zaklęcie przepada. Każdy odcinek o wymiarach 10 × 10 stóp ma KP 10, Twardość 10 i 40 PW oraz niewrażliwość na trafienia krytyczne, obrażenia od zimna i obrażenia precyzyjne. Ma też podatność 15 na ogień. Odcinek zniszczony ogniem topi się i zmienia w wodę oraz parę. Po odcinku zniszczonym w inny sposób pozostaje mroźna masa lodu, która stanowi trudny teren i zadaje 2k6 obrażeń od zimna każdemu przechodzącemu przez nią stworzeniu.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Liczba PW każdego odcinka ściany wzrasta o 10, a obrażenia od zimna zadawane stworzeniom przechodzącym przez zniszczony odcinek o 1k6.</p>"
                 },
                 "Dimension Door": {
                     "name": "Drzwi Wymiarów",
@@ -4216,8 +4216,8 @@
                 },
                 "Resurrect": {
                     "name": "Wskrzeszenie",
-                    "description": "<p>You attempt to call forth the target's soul and return it to its body. This requires the target's body to be present and relatively intact. The target must have died within the past year. If @UUID[Compendium.pf2e.deities.Item.QZD0u1jxwz0kj8uI]{Pharasma} has decided that the target's time has come or the target doesn't wish to return, this ritual automatically fails, but you discover this after the successful Religion check and can end the ritual without paying the cost.</p>\n<hr />\n<p><strong>Critical Success</strong> You resurrect the target. They return to life with full Hit Points and the same spells prepared and points in their pools they had when they died, and still suffering from any long-term debilitations of the old body. The target meets an agent of their deity during the resurrection who inspires them, granting them a +1 status bonus to attack rolls, Perception, saving throws, and skill checks for 1 week. The target is also permanently changed in some way by their time in the afterlife, such as gaining a slight personality shift, a streak of white in the hair, or a strange new birthmark.</p>\n<p><strong>Success</strong> As critical success, except the target returns to life with 1 Hit Point and no spells prepared or points in any pools, and still is affected by any long-term debilitations of the old body. Instead of inspiring them, the character's time in the Boneyard has left them temporarily debilitated. The target is @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1}, @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}, and @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} for 1 week; these conditions can't be removed or reduced by any means until the week has passed.</p>\n<p><strong>Failure</strong> Your attempt is unsuccessful.</p>\n<p><strong>Critical Failure</strong> Something goes horribly wrong-an evil spirit possesses the body, the body transforms into a special kind of undead, or some worse fate befalls the target.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> You can resurrect a target of up to 12th level, and the base cost is 125 gp.</p>\n<p><strong>Heightened (7th)</strong> You can use resurrect even with only a small portion of the body; the ritual creates a new body on a success or critical success. The target must have died within the past decade. The ritual requires four secondary casters, each of whom must be at least half the target's level. The target can be up to 14th level, and the base cost is 200 gp.</p>\n<p><strong>Heightened (8th)</strong> As 7th level, but the target can be up to 16th level and the base cost is 300 gp.</p>\n<p><strong>Heightened (9th)</strong> You can use resurrect even without the body as long as you know the target's name and have touched a portion of its body at any time. The target must have died within the past century, and it doesn't gain the negative conditions on a success. The ritual requires eight secondary casters, each of whom must be at least half the target's level. The target can be up to 18th level, and the base cost is 600 gp.</p>\n<p><strong>Heightened (10th)</strong> As 9th level, except it doesn't matter how long ago the target died. The ritual requires 16 secondary casters, each of whom must be at least half the target's level. The target can be up to 20th level, and the ritual's base cost is 1,000 gp.</p>",
-                    "cost": "diamonds worth a total value of 75 gp × the target's level"
+                    "description": "<p>Próbujesz przywołać duszę celu i sprowadzić ją z powrotem do ciała. Potrzebujesz do tego stosunkowo nienaruszonego ciała celu. Od śmierci celu nie mógł upłynąć więcej niż rok. Jeśli @UUID[Compendium.pf2e.deities.Item.QZD0u1jxwz0kj8uI]{Pharasma} uznała, że nadszedł czas śmierci celu, lub cel nie chce wrócić do życia, rytuał automatycznie kończy się porażką. Dowiadujesz się o tym po udanym teście Religii i możesz zakończyć rytuał bez ponoszenia kosztu.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Wskrzeszasz cel. Wraca on do życia z pełną liczbą PW oraz z zaklęciami i punktami w pulach, które miał przygotowane lub dostępne w chwili śmierci. Nadal cierpi na wszystkie długotrwałe dolegliwości poprzedniego ciała. Podczas wskrzeszenia cel spotyka wysłannika swojego bóstwa, który dodaje mu otuchy. Dzięki temu cel na 1 tydzień zyskuje premię statusową +1 do rzutów na atak, Percepcji, rzutów obronnych i testów umiejętności. Pobyt w zaświatach pozostawia też trwały ślad, taki jak drobna zmiana osobowości, białe pasmo włosów lub nowe, osobliwe znamię.</p>\n<p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale cel wraca do życia z 1 PW, bez przygotowanych zaklęć i z pustymi pulami punktów. Nadal cierpi na wszystkie długotrwałe dolegliwości poprzedniego ciała. Zamiast dodać mu otuchy, pobyt na Cmentarzysku tymczasowo go osłabia. Cel zyskuje stany @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1}, @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 1} i @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} na 1 tydzień. Dopóki tydzień nie minie, nie można w żaden sposób usunąć tych stanów ani zmniejszyć ich wartości.</p>\n<p><strong>Porażka</strong> Nie udaje ci się wskrzesić celu.</p>\n<p><strong>Krytyczna Porażka</strong> Dochodzi do katastrofy. Zły duch opętuje ciało, ciało przemienia się w szczególny rodzaj nieumarłego lub cel spotyka jeszcze gorszy los.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Możesz wskrzesić cel do 12. poziomu, a podstawowy koszt wynosi 125 sz.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Do Wskrzeszenia wystarczy nawet mały fragment ciała. Przy sukcesie lub krytycznym sukcesie rytuał tworzy nowe ciało. Od śmierci celu nie mogło upłynąć więcej niż dziesięć lat. Rytuał wymaga czterech pomocników. Poziom każdego z nich musi wynosić co najmniej połowę poziomu celu. Maksymalny poziom celu wynosi 14, a podstawowy koszt to 200 sz.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Jak w wersji 7. rangi, ale maksymalny poziom celu wynosi 16, a podstawowy koszt to 300 sz.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Możesz odprawić Wskrzeszenie nawet bez ciała, o ile znasz imię celu i zdarzyło ci się kiedyś dotknąć dowolnej części jego ciała. Od śmierci celu nie mogło upłynąć więcej niż sto lat. Przy sukcesie cel nie zyskuje negatywnych stanów. Rytuał wymaga ośmiu pomocników. Poziom każdego z nich musi wynosić co najmniej połowę poziomu celu. Maksymalny poziom celu wynosi 18, a podstawowy koszt to 600 sz.</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Jak w wersji 9. rangi, ale nie ma znaczenia, ile czasu upłynęło od śmierci celu. Rytuał wymaga 16 pomocników. Poziom każdego z nich musi wynosić co najmniej połowę poziomu celu. Maksymalny poziom celu wynosi 20, a podstawowy koszt rytuału to 1 000 sz.</p>",
+                    "cost": "diamenty o łącznej wartości 75 sz × poziom celu"
                 },
                 "Tongues (Constant)": {
                     "name": "Języki (stałe)"
@@ -4233,7 +4233,7 @@
                     "target": "1 przedmiot"
                 },
                 "Dispel Magic (At Will)": {
-                    "name": "Rozproszenie Magii (Do woli)"
+                    "name": "Rozproszenie Magii (do woli)"
                 },
                 "Invisibility (At Will) (Self Only)": {
                     "name": "Niewidzialność (do woli) (tylko na siebie)",
@@ -4249,7 +4249,7 @@
                     "description": "<p>Tworzysz do czterech unoszących się w powietrzu świateł. Odległość między dowolnymi dwoma światłami nie może przekraczać 10 stóp. Każde świeci jak pochodnia. Gdy Podtrzymujesz zaklęcie, możesz przesunąć dowolną liczbę świateł o maksymalnie 60 stóp. Światło, które oddali się od ciebie na więcej niż 120 stóp lub od któregokolwiek z pozostałych świateł na więcej niż 10 stóp, gaśnie.</p>"
                 },
                 "Detect Alignment (At Will) (Evil Only)": {
-                    "name": "Detect Alignment (At Will) (Evil Only)",
+                    "name": "Wykrycie Charakteru (do woli) (tylko zło)",
                     "description": "<p>Twoje oczy rozbłyskują, gdy wyczuwasz aury charakteru. Wybierz chaos, zło, dobro lub praworządność. Wykrywasz aury odpowiadające wybranemu aspektowi charakteru. Dowiadujesz się jedynie, czy są obecne. Możesz pominąć stworzenia i efekty, o których wiesz, że mają taki charakter.</p>\n<p>Aurę charakteru mają tylko stworzenia na poziomie 6. lub wyższym. To ograniczenie nie dotyczy postaci rzucających zaklęcia boskie, nieumarłych ani istot ze Sfery Zewnętrznej.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Poznajesz położenie i siłę każdej aury.</p>"
                 },
                 "Detect Magic": {
@@ -4275,25 +4275,25 @@
                     "target": "1 przedmiot o Masie 1 lub mniejszej, bez nadzoru albo w posiadaniu twoim lub chętnego sojusznika"
                 },
                 "Holy Greatsword": {
-                    "name": "Holy Greatsword"
+                    "name": "Święty Miecz Dwuręczny"
                 },
                 "Light Ray": {
-                    "name": "Light Ray"
+                    "name": "Promień Światła"
                 },
                 "Free Blade": {
-                    "name": "Free Blade",
+                    "name": "Ostrze Wolności",
                     "description": "<p><strong>Trigger</strong> The ghaele ends its turn while unable to act or attempts a greatsword Strike that would take a circumstance or status penalty.</p>\n<hr />\n<p><strong>Effect</strong> A ghaele's blade is implacable in the pursuit of freedom, and its energies can overpower any effect that would interfere with its swordplay. The ghaele attempts to counteract each effect that prevents it from making a greatsword Strike, gives it a penalty to its greatsword Strike, or prevents it from acting. The ghaele can use this ability even if it's otherwise unable to act.</p>"
                 },
                 "Light Form": {
-                    "name": "Light Form",
+                    "name": "Postać Światła",
                     "description": "<p>A ghaele's body is partially corporeal and partially composed of light, with a color corresponding to the elemental energy currently residing in its blade (see Choose Weakness). It can move through solid objects but can't end its action within a solid object.</p>"
                 },
                 "Choose Weakness": {
-                    "name": "Choose Weakness",
+                    "name": "Wybór Podatności",
                     "description": "<p>A ghaele attempts to @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Przywołanie Wiedzy} about a foe it is facing. If successful, it can change the elemental damage dealt by its greatsword and light ray to acid, cold, electricity, fire, or sonic, usually to match the a foe's weakness. It can also change its energy resistance to any of these energy types (this can be a different type than for its attacks). The choices remain until it next uses Choose Weakness.</p>"
                 },
                 "Ghaele's Gaze": {
-                    "name": "Ghaele's Gaze",
+                    "name": "Spojrzenie Ghaele",
                     "description": "<p>When a ghaele fixes its gaze upon a non-good creature, the creature suffers the effects of @UUID[Compendium.pf2e.spells-srd.Item.sX2o0HH4RjJDAZ8C]{Boski Dekret} (@Check[will|dc:33] save). If it survives, the creature is temporarily immune to Ghaele's Gaze for 1 minute.</p>"
                 },
                 "Holy Blade": {
@@ -4444,7 +4444,7 @@
                     "name": "Języki (stałe)"
                 },
                 "Confusion (At Will)": {
-                    "name": "Dezorientacja (Do woli)"
+                    "name": "Dezorientacja (do woli)"
                 },
                 "Dimension Door": {
                     "name": "Drzwi Wymiarów",
@@ -4455,7 +4455,7 @@
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Dispel Magic (At Will)": {
-                    "name": "Rozproszenie Magii (Do woli)"
+                    "name": "Rozproszenie Magii (do woli)"
                 },
                 "Mirror Image (At Will)": {
                     "name": "Mirror Image (At Will)"
@@ -4485,11 +4485,11 @@
                     "name": "Telepatia 100 stóp"
                 },
                 "Truth Vulnerability": {
-                    "name": "Truth Vulnerability",
+                    "name": "Podatność na Prawdę",
                     "description": "<p>A glabrezu's lies sustain them, and the truth can destroy them. Whenever a revelation effect counteracts or reveals the glabrezu's illusions or the glabrezu fails a save against an effect that would prevent them from lying (such as @UUID[Compendium.pf2e.spells-srd.Item.aewxsale5xWEPKLk]{Pierścień Prawdy}), the demon takes @Damage[3d6[mental]] damage. They take this damage only once per effect, even if the effect reveals multiple illusions or prevents multiple lies.</p>"
                 },
                 "Captive Rake": {
-                    "name": "Captive Rake",
+                    "name": "Rozszarpanie Jeńca",
                     "description": "<p><strong>Requirements</strong> A creature is @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} in the glabrezu's pincer.</p>\n<hr />\n<p><strong>Effect</strong> The glabrezu pulls the grabbed creature up to 5 feet closer, then makes two claw Strikes against it. Those Strikes count as one attack when determining a treachery demon's multiple attack penalty, and the penalty doesn't increase until after both Strikes.</p>"
                 },
                 "Steady Spellcasting": {
@@ -4497,15 +4497,15 @@
                     "description": "<p>When a reaction would disrupt a glabrezu's spell, the demon can attempt a @Check[flat|dc:15] check, avoiding the disruption on a success.</p>"
                 },
                 "Sudden Betrayal": {
-                    "name": "Sudden Betrayal",
-                    "description": "<p>A glabrezu can always use Deception when rolling initiative as long as they're aware of at least one opponent before initiative is rolled. When using Deception for initiative, the demon gains a +2 circumstance bonus to Deception.</p>"
+                    "name": "Nagła Zdrada",
+                    "description": "<p>Glabrezu może zawsze użyć Oszustwa w rzucie na inicjatywę, jeśli przed rzutem wie o obecności choć jednego przeciwnika. Gdy demon używa Oszustwa do ustalenia inicjatywy, zyskuje premię okolicznościową +2 do Oszustwa.</p>"
                 },
                 "Treacherous Veil": {
-                    "name": "Treacherous Veil",
-                    "description": "<p>A glabrezu's @UUID[Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo]{Iluzoryczne Przebranie} can allow it to appear as a creature of any size.</p>"
+                    "name": "Zdradziecki Całun",
+                    "description": "<p>Zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo]{Iluzoryczne Przebranie} pozwala glabrezu przybrać wygląd stworzenia dowolnego rozmiaru.</p>"
                 },
                 "Twisted Desires": {
-                    "name": "Twisted Desires",
+                    "name": "Wypaczone Pragnienia",
                     "description": "<p>Once per month, a glabrezu can grant a mortal humanoid the effects of a @UUID[Compendium.pf2e.spells-srd.Item.YfJTXyVGzLhM6V8U]{Cud} spell granted by an Abyssal patron, though the glabrezu always perverts the <em>miracle</em> according to their own treacherous nature.</p>"
                 }
             }
@@ -5147,8 +5147,8 @@
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Stoneskin": {
-                    "name": "Stoneskin",
-                    "description": "<p>The target's skin hardens like stone. It gains resistance 5 to physical damage, except adamantine. Each time the target is hit by a bludgeoning, piercing, or slashing attack, stoneskin's duration decreases by 1 minute.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> The resistance increases to 10.</p>\n<p><strong>Heightened (8th)</strong> The resistance increases to 15.</p>\n<p><strong>Heightened (10th)</strong> The resistance increases to 20.</p>"
+                    "name": "Kamienna Skóra",
+                    "description": "<p>Skóra celu twardnieje niczym kamień. Cel zyskuje odporność 5 na obrażenia fizyczne z wyjątkiem zadawanych adamantyną. Każde trafienie celu atakiem obuchowym, kłutym lub ciętym skraca czas trwania Kamiennej Skóry o 1 minutę.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Odporność wzrasta do 10.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Odporność wzrasta do 15.</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Odporność wzrasta do 20.</p>"
                 },
                 "Suggestion": {
                     "name": "Sugestia",
@@ -5330,7 +5330,7 @@
                 },
                 "Prismatic Wall": {
                     "name": "Pryzmatyczna Ściana",
-                    "description": "<p>You create an opaque wall of shimmering, multicolored light. The wall is straight and vertical, stretching 60 feet long and 30 feet high. You must form the wall in an unbroken open space so its edges don't pass through any creatures or objects, or the spell is lost. You can pass through the wall and ignore its effects. The wall sheds bright light out to 20 feet on each side (and dim light to the next 20 feet). Creatures other than you that come into the wall's light must attempt a Will save; they're @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} for 1 round on a success, @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} for 1 round on a failure, and Blinded for 1 minute on a critical failure. They are then temporarily immune to the blinding effect for 1 hour.</p>\n<p>A prismatic wall has seven different layers, each a different color. Red, orange, yellow, and green have the effect of a 5th-rank @UUID[Compendium.pf2e.spells-srd.Item.forsqeofEszBNtLq]{Chromatyczna Ściana} spell of that color, and the others have the effect of a 7th-rank Chromatic Wall spell of that color. A creature that tries to pass through the wall must attempt a saving throw against each component wall. The effects take place simultaneously, so a creature turned to stone by the blue wall is still treated as a creature for the indigo and violet walls.</p>\n<p>The wall as a whole is immune to counteracting effects of the wall's level or lower; each color must be counteracted by its specific spell, as described in chromatic wall. This must be done in order (red, orange, yellow, green, blue, indigo, then violet). A given color can't be affected until the previous color is counteracted. Counteracting a color wall removes that color's effect from the wall, and counteracting them all ends prismatic wall. You can Dismiss the spell.</p>"
+                    "description": "<p>Tworzysz nieprzezroczystą ścianę z migoczącego, wielobarwnego światła. Jest prosta, pionowa i ma 60 stóp długości oraz 30 stóp wysokości. Musisz utworzyć ją w otwartej przestrzeni bez przeszkód, tak by jej krawędzie nie przecinały żadnych stworzeń ani przedmiotów. W przeciwnym razie zaklęcie przepada. Możesz przechodzić przez ścianę i ignorować jej efekty. Ściana rzuca jasne światło na 20 stóp po obu stronach (i słabe światło na dalsze 20 stóp). Stworzenia inne niż ty, które wejdą w światło ściany, muszą wykonać rzut obronny na Wolę. Przy sukcesie zyskują stan @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} na 1 rundę, przy porażce stan @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} na 1 rundę, a przy krytycznej porażce stan Oślepiony na 1 minutę. Następnie zyskują tymczasową niewrażliwość na efekt oślepienia na 1 godzinę.</p>\n<p>Pryzmatyczna Ściana ma siedem warstw, każdą w innym kolorze. Czerwona, pomarańczowa, żółta i zielona działają jak zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.forsqeofEszBNtLq]{Chromatyczna Ściana} 5. rangi odpowiedniego koloru, a pozostałe jak Chromatyczna Ściana 7. rangi w danym kolorze. Stworzenie próbujące przejść przez ścianę musi wykonać rzut obronny przeciwko każdej warstwie. Wszystkie efekty następują jednocześnie, więc istota zamieniona w kamień przez niebieską ścianę jest nadal traktowana jako stworzenie na potrzeby efektów warstw indygo i fioletowej.</p>\n<p>Cała ściana jest niewrażliwa na efekty przeciwdziałania o poziomie równym lub niższym od jej własnego. Każdemu kolorowi trzeba przeciwdziałać właściwym zaklęciem zgodnie z opisem Chromatycznej Ściany. Obowiązuje kolejność od czerwonego przez pomarańczowy, żółty, zielony, niebieski i indygo po fioletowy. Na dany kolor nie można wpłynąć, dopóki skutecznie nie przeciwdziała się poprzedniemu. Udane przeciwdziałanie warstwie usuwa efekt jej koloru ze ściany, a usunięcie wszystkich kończy działanie Pryzmatycznej Ściany. Możesz Odwołać zaklęcie.</p>"
                 },
                 "Contingency": {
                     "name": "Warunkowość",
@@ -5363,8 +5363,8 @@
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Stoneskin": {
-                    "name": "Stoneskin",
-                    "description": "<p>The target's skin hardens like stone. It gains resistance 5 to physical damage, except adamantine. Each time the target is hit by a bludgeoning, piercing, or slashing attack, stoneskin's duration decreases by 1 minute.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> The resistance increases to 10.</p>\n<p><strong>Heightened (8th)</strong> The resistance increases to 15.</p>\n<p><strong>Heightened (10th)</strong> The resistance increases to 20.</p>"
+                    "name": "Kamienna Skóra",
+                    "description": "<p>Skóra celu twardnieje niczym kamień. Cel zyskuje odporność 5 na obrażenia fizyczne z wyjątkiem zadawanych adamantyną. Każde trafienie celu atakiem obuchowym, kłutym lub ciętym skraca czas trwania Kamiennej Skóry o 1 minutę.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Odporność wzrasta do 10.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Odporność wzrasta do 15.</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Odporność wzrasta do 20.</p>"
                 },
                 "Suggestion": {
                     "name": "Sugestia",
@@ -5763,8 +5763,8 @@
                     "time": "10 minut"
                 },
                 "Neutralize Poison": {
-                    "name": "Neutralize Poison",
-                    "description": "<p>You pour healing magic through the target in an attempt to cure one poison afflicting it. Attempt a counteract check against the poison.</p>",
+                    "name": "Neutralizacja Trucizny",
+                    "description": "<p>Kierujesz strumień leczniczej magii przez ciało celu, by zneutralizować jedną z działających na niego trucizn. Wykonaj test przeciwdziałania tej truciźnie.</p>",
                     "target": "1 stworzenie"
                 },
                 "Remove Disease": {
@@ -5945,23 +5945,23 @@
                     "description": "<p>Harmed by acid (@Damage[6d10[untyped]], @Damage[2d8[untyped]] from areas or persistent damage); healed by fire (area @Damage[2d8[healing]] HP); slowed by electricity</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.GolemAntimagic]</p>"
                 },
                 "Vulnerable to Neutralize Poison": {
-                    "name": "Vulnerable to Neutralize Poison",
-                    "description": "<p>Casting @UUID[Compendium.pf2e.spells-srd.Item.SUKaxVZW2TlM8lu0]{Zmycie Dolegliwości} on the golem deactivates its Breath Weapon for 1 minute.</p>"
+                    "name": "Podatność na Neutralizację Trucizny",
+                    "description": "<p>Rzucenie na golema zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.SUKaxVZW2TlM8lu0]{Usunięcie Dolegliwości} uniemożliwia mu używanie Zionięcia przez 1 minutę.</p>"
                 },
                 "Vulnerable to Rust": {
-                    "name": "Vulnerable to Rust",
-                    "description": "<p>Magical rusting effects, like a rust monster's antennae, affect the iron golem normally.</p>"
+                    "name": "Podatność na Rdzę",
+                    "description": "<p>Magiczne efekty powodujące rdzewienie, takie jak działanie czułków rdzewiacza, wpływają na żelaznego golema w zwykły sposób.</p>"
                 },
                 "Breath Weapon": {
                     "name": "Zionięcie",
-                    "description": "<p>The iron golem exhales poisonous gas in a @Template[burst|distance:10]{10-foot radius} centered on the corner of one of the iron golem's squares.</p>\n<p>The gas persists for 1 round. Any creature in the area (or that later enters the area) is exposed to the iron golem's poison.</p>\n<p>The golem can't use its Breath Weapon again for [[/gmr 1d4 #Recharge Breath Weapon]]{1d4 rounds}.</p>"
+                    "description": "<p>Żelazny golem wydmuchuje trujący gaz na obszarze o @Template[burst|distance:10]{promieniu 10 stóp}, którego środek znajduje się w rogu jednego z pól zajmowanych przez golema.</p>\n<p>Gaz utrzymuje się przez 1 rundę. Każde stworzenie w tym obszarze lub wchodzące do niego później zostaje narażone na truciznę żelaznego golema.</p>\n<p>Golem nie może ponownie użyć Zionięcia przez [[/gmr 1d4 #Odnowienie Zionięcia]]{1k4 rund}.</p>"
                 },
                 "Inexorable March": {
                     "name": "Niepowstrzymany Marsz",
                     "description": "<p>@Check[fortitude|dc:37|traits:damaging-effect]</p>\n<p>Przy krytycznym sukcesie stworzenie stawiające opór nie otrzymuje obrażeń; w przeciwnym razie otrzymuje obrażenia, jakby zostało trafione pięścią golema.</p>\n<hr />\n<p>Golem wykonuje Bieg do wartości swojej Szybkości, odsuwając każde stworzenie, na którego pole wchodzi oraz zadając mu obrażenia, jeśli próbuje ono powstrzymać jego ruch. Stworzenie może próbować zablokować mu drogę, odnosząc sukces w rzucie obronnym na Wytrwałość.</p>"
                 },
                 "Iron Golem Poison": {
-                    "name": "Iron Golem Poison",
+                    "name": "Trucizna Żelaznego Golema",
                     "description": "<p>Any @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony} value from this poison is reduced by 1 every hour.</p>\n<p><strong>Saving Throw</strong> @Check[fortitude|dc:33]</p>\n<hr />\n<p><strong>Maximum Duration</strong> 4 rounds</p>\n<p><strong>Stage 1</strong> @Damage[2d6[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1} (1 round)</p>\n<p><strong>Stage 2</strong> @Damage[4d6[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 2} (1 round)</p>\n<p><strong>Stage 3</strong> @Damage[8d6[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 3} (1 round)</p>"
                 }
             }
@@ -6342,7 +6342,7 @@
                 },
                 "VRgvIwuUtl5eBQdf": {
                     "name": "Miecz Bękarci",
-                    "description": "<p>Ten miecz o szerokim ostrzu, czasami nazywany mieczem półtoraręcznym, ma dłuższą rękojeść, dzięki czemu może być trzymany w jednej ręce lub używany oburącz, aby zapewnić dodatkową siłę przebicia lub cięcia.</p>"
+                    "description": "<p>Ten miecz o szerokiej głowni, zwany też półtoraręcznym, ma wydłużoną rękojeść. Można go trzymać w jednej dłoni lub chwycić oburącz, by zadawać silniejsze pchnięcia lub cięcia.</p>"
                 },
                 "DFldqlT6ytrPqmmo": {
                     "name": "Miecz Bękarci"
@@ -6373,7 +6373,7 @@
                     "name": "Boskie Zaklęcia Wrodzone"
                 },
                 "Detect Alignment (At Will) (Evil Only)": {
-                    "name": "Detect Alignment (At Will) (Evil Only)",
+                    "name": "Wykrycie Charakteru (do woli) (tylko zło)",
                     "description": "<p>Twoje oczy rozbłyskują, gdy wyczuwasz aury charakteru. Wybierz chaos, zło, dobro lub praworządność. Wykrywasz aury odpowiadające wybranemu aspektowi charakteru. Dowiadujesz się jedynie, czy są obecne. Możesz pominąć stworzenia i efekty, o których wiesz, że mają taki charakter.</p>\n<p>Aurę charakteru mają tylko stworzenia na poziomie 6. lub wyższym. To ograniczenie nie dotyczy postaci rzucających zaklęcia boskie, nieumarłych ani istot ze Sfery Zewnętrznej.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Poznajesz położenie i siłę każdej aury.</p>"
                 },
                 "Heal": {
@@ -6387,7 +6387,7 @@
                     "target": "1 przedmiot o Masie 1 lub mniejszej, bez nadzoru albo w posiadaniu twoim lub chętnego sojusznika"
                 },
                 "Light Ray": {
-                    "name": "Light Ray"
+                    "name": "Promień Światła"
                 },
                 "Retributive Strike": {
                     "name": "Atak Odwetowy",
@@ -6412,7 +6412,7 @@
                     "name": "Boskie Zaklęcia Wrodzone"
                 },
                 "Detect Alignment (At Will) (Evil Only)": {
-                    "name": "Detect Alignment (At Will) (Evil Only)",
+                    "name": "Wykrycie Charakteru (do woli) (tylko zło)",
                     "description": "<p>Twoje oczy rozbłyskują, gdy wyczuwasz aury charakteru. Wybierz chaos, zło, dobro lub praworządność. Wykrywasz aury odpowiadające wybranemu aspektowi charakteru. Dowiadujesz się jedynie, czy są obecne. Możesz pominąć stworzenia i efekty, o których wiesz, że mają taki charakter.</p>\n<p>Aurę charakteru mają tylko stworzenia na poziomie 6. lub wyższym. To ograniczenie nie dotyczy postaci rzucających zaklęcia boskie, nieumarłych ani istot ze Sfery Zewnętrznej.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Poznajesz położenie i siłę każdej aury.</p>"
                 },
                 "Heal": {
@@ -6429,7 +6429,7 @@
                     "name": "Płomień Sprawiedliwości"
                 },
                 "Light Ray": {
-                    "name": "Light Ray"
+                    "name": "Promień Światła"
                 },
                 "bVwQccP3j81toBAq": {
                     "name": "Płomień Sprawiedliwości"
@@ -6533,7 +6533,7 @@
                 },
                 "Hallucinatory Terrain": {
                     "name": "Hallucinatory Terrain",
-                    "description": "<p>You create an illusion that causes natural terrain to look, sound, feel, and smell like a different kind of terrain. This doesn't disguise any structures or creatures in the area. Any creature that touches the illusion or uses the Seek action to examine it can attempt to disbelieve your illusion.</p>\n<hr />\n<p><strong>Heightened (5th)</strong> Your image can also disguise structures or create illusory structures (but still doesn't disguise creatures).</p>",
+                    "description": "<p>Tworzysz iluzję, dzięki której naturalny teren wygląda, brzmi, pachnie i jest wyczuwalny w dotyku jak inny rodzaj terenu. Iluzja nie maskuje budowli ani stworzeń w obszarze. Każde stworzenie, które dotknie iluzji lub użyje akcji Szukanie, by ją zbadać, może spróbować ją przejrzeć.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Możesz również maskować budowle lub tworzyć ich iluzje. Nadal nie możesz maskować stworzeń.</p>",
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
                 "Blur (At Will)": {
@@ -6548,8 +6548,8 @@
                     "description": "<p>Wysyłasz impuls, który wykrywa obecność magii. Dowiadujesz się jedynie, czy jest ona obecna. Możesz zignorować znaną ci magię, np. magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników.</p>\n<p>Magię iluzji wykrywasz tylko wtedy, gdy poziom jej efektu jest niższy od rangi twojego Wykrycia Magii. Przedmioty, które mają aurę iluzji, ale których wygląd nie wprowadza w błąd (np. mikstura niewidzialności), zazwyczaj wykrywasz normalnie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz szkołę magii, do której należy efekt o najwyższym poziomie wykryty w zasięgu zaklęcia. Jeśli kilka efektów jest równie silnych, MG wybiera ten, którego szkołę poznajesz.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz przybliżone położenie źródła magii o najwyższym poziomie. Podobnie jak w przypadku zmysłu nieprecyzyjnego możesz jedynie wskazać sześcian o boku 5 stóp, w którym znajduje się źródło. Jeśli jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Hydraulic Push (At Will)": {
-                    "name": "Hydrauliczne Pchnięcie (Do woli)",
-                    "description": "<p>You call forth a powerful blast of pressurized water that bludgeons the target and knocks it back. Make a ranged spell attack roll.</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes 6d6 bludgeoning damage and is knocked back 10 feet.</p>\n<p><strong>Success</strong> The target takes 3d6 bludgeoning damage and is knocked back 5 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "name": "Hydrauliczne Pchnięcie (do woli)",
+                    "description": "<p>Uderzasz w cel potężnym strumieniem wody pod ciśnieniem i odpychasz go. Wykonaj rzut na atak dystansowy zaklęciem.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje 6k6 obrażeń obuchowych i zostaje odepchnięty o 10 stóp.</p>\n<p><strong>Sukces</strong> Cel otrzymuje 3k6 obrażeń obuchowych i zostaje odepchnięty o 5 stóp.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Illusory Object": {
                     "name": "Iluzoryczny Przedmiot",
@@ -6754,7 +6754,7 @@
                     "description": "<p>Zmieniasz wybrane stworzenie w niegroźne zwierzę typowe dla okolicy. Efekty zależą od wyniku jego rzutu obronnego na Wytrwałość.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Ciało celu nabiera drobnych cech tego zwierzęcia. Wskutek częściowej przemiany celowi przewraca się w żołądku i zyskuje on stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Gdy ustąpią Mdłości, ciało celu wraca do normy.</p>\n<p><strong>Porażka</strong> Cel przemienia się na 1 minutę, lecz zachowuje własny umysł. Jeśli poświęci wszystkie akcje w swojej turze na skupienie się na pierwotnej postaci, może wykonać rzut obronny na Wolę, by natychmiast zakończyć efekt.</p>\n<p><strong>Krytyczna Porażka</strong> Cel przemienia się ciałem i umysłem w wybrane niegroźne zwierzę. Przemiana trwa bezterminowo.</p>"
                 },
                 "Scrying": {
-                    "name": "Przepowiednia",
+                    "name": "Magiczna Obserwacja",
                     "description": "<p>Za pomocą magii szpiegujesz wybrane stworzenie. Magiczna Obserwacja działa jak @UUID[Compendium.pf2e.spells-srd.Item.zvKWclOZ7A53DObE]{Jasnowidzenie}, ale obraz jest mniej dokładny i nie wystarcza do użycia Teleportacji ani podobnych zaklęć. Zamiast w wybranym miejscu w promieniu 500 stóp oko pojawia się tuż nad celem. Możesz wskazać cel z imienia lub dotknąć jednej z jego rzeczy albo fragmentu jego ciała. Jeśli nie znasz celu osobiście, ST Magicznej Obserwacji jest niższy o 2. Jeśli nie znasz nawet tożsamości celu (na przykład masz tylko kieł nieznanego stworzenia znaleziony na miejscu zbrodni), ST jest niższy o 10. Efekt Magicznej Obserwacji zależy od wyniku rzutu obronnego celu na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie zawodzi, a cel zyskuje na nie tymczasową niewrażliwość na 1 tydzień. Cel widzi cię też przez chwilę i w przybliżeniu dowiaduje się, w jakim kierunku i jak daleko od niego się znajdujesz.</p>\n<p><strong>Sukces</strong> Zaklęcie zawodzi, a cel zyskuje na nie tymczasową niewrażliwość na 1 dzień.</p>\n<p><strong>Porażka</strong> Zaklęcie działa.</p>\n<p><strong>Krytyczna Porażka</strong> Zaklęcie działa, a gdy cel się porusza, oko podąża za nim, pokonując do 60 stóp na rundę.</p>"
                 },
                 "Spellwrack": {
@@ -6778,7 +6778,7 @@
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
                 "Dream Message (At Will)": {
-                    "name": "Senna Wiadomość (Do woli)",
+                    "name": "Senna Wiadomość (do woli)",
                     "description": "<p>Przesyłasz celowi wiadomość we śnie. Przekaz jest jednostronny i może trwać do 1 minuty (około 150 słów). Jeśli cel śpi, otrzymuje wiadomość natychmiast. W przeciwnym razie otrzyma ją, gdy następnym razem zaśnie. W chwili doręczenia wiadomości zaklęcie się kończy i wiesz, że wiadomość dotarła.</p>\n<hr />\n<p><strong>Wzmocnienie (4. ranga)</strong> Możesz obrać za cel do 10 stworzeń, które znasz osobiście i z imienia. Musisz wysłać wszystkim tę samą wiadomość. Zaklęcie kończy się dla każdego stworzenia osobno.</p>",
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
@@ -6803,16 +6803,16 @@
                     "description": "<p>Tworzysz iluzję, dzięki której wyglądasz jak inne stworzenie o takiej samej budowie ciała, podobnym wzroście i podobnej wadze. Różnica wzrostu nie może przekraczać 6 cali, a wagi – 50 funtów. Przebranie zwykle wystarcza do ukrycia twojej tożsamości, ale nie do podszycia się pod konkretną osobę. Zaklęcie nie zmienia twojego głosu, zapachu ani sposobu bycia. Możesz zmienić wygląd ubrania i noszonych przedmiotów, na przykład sprawić, by pancerz wyglądał jak suknia. Zaklęcie nie wpływa na przedmioty trzymane w dłoniach. Wszystko, co zdejmiesz, odzyskuje prawdziwy wygląd.</p>\n<p>Rzucenie Iluzorycznego Przebrania liczy się jako przygotowanie przebrania na potrzeby akcji @UUID[Compendium.pf2e.action-macros.Macro.k5nW4jGyXD0Oq9LR]{Naśladowanie} z użyciem Oszustwa. Pomijasz wszelkie kary okolicznościowe za upodabnianie się do odmiennego od ciebie stworzenia. Do testów Oszustwa mających zapobiec przejrzeniu twojego przebrania zyskujesz premię statusową +4 i dodajesz swój poziom, nawet jeśli nie masz treningu. Możesz Odwołać to zaklęcie.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Zaklęcie zmienia też twój głos i zapach oraz zyskuje cechy „słuchowy” i „zapachowy”.</p>\n<p><strong>Wzmocnienie (3. ranga)</strong> Możesz przybrać wygląd dowolnego stworzenia twojego rozmiaru, nawet konkretnej osoby, o ile zdarzyło ci się ją wcześniej widzieć. Zaklęcie zmienia też twój głos i zapach oraz zyskuje cechy „słuchowy” i „zapachowy”.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3Ktyd5F9lOPo4myk]{Efekt Zaklęcia: Iluzoryczne Przebranie}</p>"
                 },
                 "Magic Missile (At Will)": {
-                    "name": "Salwa Mocy (Do woli)",
+                    "name": "Magiczny Pocisk (do woli)",
                     "description": "<p>Posyłasz pocisk z czystej mocy w stronę stworzenia, które widzisz. Pocisk trafia automatycznie i zadaje 1k4+1 obrażeń od mocy. Za każdą dodatkową akcję poświęconą na rzucenie zaklęcia wystrzeliwujesz o jeden pocisk więcej, maksymalnie trzy pociski za 3 akcje. Dla każdego pocisku wybierasz cel osobno. Jeśli w ten sam cel wystrzeliwujesz więcej niż jeden pocisk, zsumuj obrażenia przed uwzględnieniem premii i kar do obrażeń, odporności, podatności i podobnych efektów.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Za każdą poświęconą akcję wystrzeliwujesz jeden dodatkowy pocisk.</p>"
                 },
                 "Ray of Enfeeblement (At Will)": {
-                    "name": "Promień Osłabienia (Do woli)",
+                    "name": "Promień Osłabienia (do woli)",
                     "description": "<p>Z twojej dłoni wystrzela promień, który wysysa z wroga siły. Wykonaj atak dystansowy zaklęciem przeciwko celowi. Jeśli trafisz, cel wykonuje rzut obronny na Wytrwałość, by ustalić efekt zaklęcia. Jeśli w rzucie na atak uzyskasz krytyczny sukces, potraktuj wynik rzutu obronnego celu jako o jeden stopień gorszy.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1}.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 3}.</p>",
                     "duration": "1 minuta"
                 },
                 "Sleep (At Will)": {
-                    "name": "Sen (Do woli)",
+                    "name": "Sen (do woli)",
                     "description": "<p>Każde stworzenie na obszarze zaklęcia ogarnia senność i może ono zasnąć. Stworzenie, które wskutek tego zaklęcia zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}, nie zyskuje stanu @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} ani nie wypuszcza tego, co trzyma. Udany test Percepcji nadal może je obudzić, co ogranicza przydatność zaklęcia w walce.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje karę statusową –1 do testów Percepcji na 1 rundę.</p>\n<p><strong>Porażka</strong> Stworzenie zyskuje stan Nieprzytomny. Jeśli po 1 minucie nadal ma ten stan, automatycznie się budzi.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie zyskuje stan Nieprzytomny. Jeśli po 1 godzinie nadal ma ten stan, automatycznie się budzi.</p>\n<hr />\n<p><strong>Wzmocnienie (4. ranga)</strong> Przy porażce stworzenia zyskują stan Nieprzytomny na 1 rundę, a przy krytycznej porażce na 1 minutę. Zyskują też stan Przewrócony, wypuszczają to, co trzymają, i nie mogą wykonywać testów Percepcji w celu przebudzenia się. Po upływie tego czasu śpią dalej zwykłym snem, zamiast automatycznie się obudzić.</p>"
                 },
                 "Jaws": {
@@ -6826,7 +6826,7 @@
                     "description": "<p>A night hag adds @UUID[Compendium.pf2e.spells-srd.Item.OsOhx3TGIZ7AhD0P]{Dominacja}, @UUID[Compendium.pf2e.spells-srd.Item.Uqj344bezBq3ESdq]{Koszmar}, @UUID[Compendium.pf2e.spells-srd.Item.r784cIz17eWujtQj]{Przepowiednia}, and @UUID[Compendium.pf2e.spells-srd.Item.8Umt1AzYfFbC4fui]{Zniekształcenie Magii} to her coven's spells.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Coven]</p>"
                 },
                 "Nightmare Rider": {
-                    "name": "Nightmare Rider",
+                    "name": "Jeźdźczyni Koszmaru",
                     "description": "<p>When a night hag rides a @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.qRUqoezeEnQ2KdyT]{Nightmare}, the nightmare also gains the night hag's status bonus to saves against magic, and both the hag and rider benefit when the night hag uses her <em>@UUID[Compendium.pf2e.equipment-srd.Item.yhw1mr4oDhzMQc3D]{Heartstone's}</em> @UUID[Compendium.pf2e.spells-srd.Item.D2nPKbIS67m9199U]{Eteryczny Wypad} innate spell.</p>"
                 },
                 "+2 Status to All Saves vs. Magic": {
@@ -6841,15 +6841,15 @@
                 },
                 "Change Shape": {
                     "name": "Zmiana Kształtu",
-                    "description": "<p>The night hag can take on the appearance of any Medium female humanoid. This doesn't change her Speed or her attack and damage bonuses with her Strikes, but might change the damage type her Strikes deal (typically to bludgeoning).</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
+                    "description": "<p>Nocna jędza może przybrać wygląd dowolnego Średniego humanoida płci żeńskiej. Nie zmienia to jej Szybkości ani premii do ataku i obrażeń jej Ataków, ale może zmienić rodzaj obrażeń zadawanych przez jej Ataki (zwykle na obuchowe).</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
                 },
                 "Dream Haunting": {
                     "name": "Nawiedzanie Snów",
                     "description": "<p>If a night hag is ethereal and hovering over a sleeping chaotic or evil creature, she can ride the victim's back until dawn. The creature endures tormenting dreams as the hag casts @UUID[Compendium.pf2e.spells-srd.Item.Uqj344bezBq3ESdq]{Koszmar} on it, and is exposed to abyssal plague. Any drained caused by dream haunting is cumulative.</p>\n<p>Only an ethereal being can confront the night hag and stop her dream haunting.</p>"
                 },
                 "Spell Ambush": {
-                    "name": "Zasadzka Zaklęć",
-                    "description": "<p>Stworzenie @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięte} wobec nocnej wiedźmy otrzymuje karę okoliczności -2 do testów i ST obrony przed jej zaklęciami.</p>"
+                    "name": "Magiczna Zasadzka",
+                    "description": "<p>Stworzenie mające wobec nocnej jędzy stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} otrzymuje karę okolicznościową –2 do testów i ST służących obronie przed jej zaklęciami.</p>"
                 }
             }
         },
@@ -6968,7 +6968,7 @@
                     "target": "na siebie"
                 },
                 "Detect Alignment (At Will) (Good Only)": {
-                    "name": "Detect Alignment (At Will) (Good Only)",
+                    "name": "Wykrycie Charakteru (do woli) (tylko dobro)",
                     "description": "<p>Twoje oczy rozbłyskują, gdy wyczuwasz aury charakteru. Wybierz chaos, zło, dobro lub praworządność. Wykrywasz aury odpowiadające wybranemu aspektowi charakteru. Dowiadujesz się jedynie, czy są obecne. Możesz pominąć stworzenia i efekty, o których wiesz, że mają taki charakter.</p>\n<p>Aurę charakteru mają tylko stworzenia na poziomie 6. lub wyższym. To ograniczenie nie dotyczy postaci rzucających zaklęcia boskie, nieumarłych ani istot ze Sfery Zewnętrznej.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Poznajesz położenie i siłę każdej aury.</p>"
                 },
                 "Detect Magic": {
@@ -7014,8 +7014,8 @@
                     "name": "Pierwotne Zaklęcia Wrodzone"
                 },
                 "Hydraulic Push (At Will)": {
-                    "name": "Hydrauliczne Pchnięcie (Do woli)",
-                    "description": "<p>You call forth a powerful blast of pressurized water that bludgeons the target and knocks it back. Make a ranged spell attack roll.</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes 6d6 bludgeoning damage and is knocked back 10 feet.</p>\n<p><strong>Success</strong> The target takes 3d6 bludgeoning damage and is knocked back 5 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "name": "Hydrauliczne Pchnięcie (do woli)",
+                    "description": "<p>Uderzasz w cel potężnym strumieniem wody pod ciśnieniem i odpychasz go. Wykonaj rzut na atak dystansowy zaklęciem.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje 6k6 obrażeń obuchowych i zostaje odepchnięty o 10 stóp.</p>\n<p><strong>Sukces</strong> Cel otrzymuje 3k6 obrażeń obuchowych i zostaje odepchnięty o 5 stóp.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Tentacle": {
                     "name": "Macka"
@@ -7075,7 +7075,7 @@
                     "name": "Pazur"
                 },
                 "Tremorsense (Imprecise) 60 feet": {
-                    "name": "Wyczucie Drgań (Nieprecyzyjne) 60 stóp"
+                    "name": "Wyczucie Drgań (nieprecyzyjne) 60 stóp"
                 },
                 "Telepathy 100 feet": {
                     "name": "Telepatia 100 stóp"
@@ -7288,8 +7288,8 @@
                     "description": "<p>Pogrążasz w rozpaczy stworzenia w obszarze. O skutkach dla każdego z nich decyduje jego rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Przez 1 rundę stworzenie nie może używać reakcji. Na początku swojej tury musi ponowić rzut obronny. W razie porażki zanosi się niepowstrzymanym szlochem i na tę turę zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1}.</p>\n<p><strong>Porażka</strong> Jak przy sukcesie, ale czas trwania wynosi 1 minutę.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, a ponadto stworzenie automatycznie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} na 1 minutę.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Obszar powiększa się do stożka o długości 60 stóp.</p>"
                 },
                 "Stoneskin": {
-                    "name": "Stoneskin",
-                    "description": "<p>The target's skin hardens like stone. It gains resistance 5 to physical damage, except adamantine. Each time the target is hit by a bludgeoning, piercing, or slashing attack, stoneskin's duration decreases by 1 minute.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> The resistance increases to 10.</p>\n<p><strong>Heightened (8th)</strong> The resistance increases to 15.</p>\n<p><strong>Heightened (10th)</strong> The resistance increases to 20.</p>"
+                    "name": "Kamienna Skóra",
+                    "description": "<p>Skóra celu twardnieje niczym kamień. Cel zyskuje odporność 5 na obrażenia fizyczne z wyjątkiem zadawanych adamantyną. Każde trafienie celu atakiem obuchowym, kłutym lub ciętym skraca czas trwania Kamiennej Skóry o 1 minutę.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Odporność wzrasta do 10.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Odporność wzrasta do 15.</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Odporność wzrasta do 20.</p>"
                 },
                 "Suggestion": {
                     "name": "Sugestia",
@@ -7405,7 +7405,7 @@
                     "name": "Tajemne Zaklęcia Wrodzone"
                 },
                 "Suggestion (At Will)": {
-                    "name": "Sugestia (Do woli)",
+                    "name": "Sugestia (do woli)",
                     "description": "<p>Trudno oprzeć się twoim słodkim słowom. Zaproponuj sposób działania, który wyda się celowi logiczny. Sugestia nie może prowadzić do samozniszczenia ani być w oczywisty sposób sprzeczna z interesem celu. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel. Cel zdaje sobie sprawę z próby przejęcia nad nim kontroli.</p>\n<p><strong>Sukces</strong> Zaklęcie nie wpływa na cel. Cel uważa, że to była zwykła rozmowa, i nie zdaje sobie sprawy z próby rzucenia na niego zaklęcia.</p>\n<p><strong>Porażka</strong> Cel natychmiast zaczyna stosować się do sugestii. Zaklęcie działa przez 1 minutę. Kończy się wcześniej, jeśli cel doprowadzi do końca konkretne zadanie lub jeśli dalsze działanie groziłoby samozniszczeniem albo innymi oczywistymi szkodami.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale podstawowy czas działania wynosi 1 godzinę.</p>\n<hr /><p><strong>Wzmocnienie (8. ranga)</strong> Możesz obrać za cel do 10 stworzeń.</p>"
                 },
                 "Wall of Fire (At Will)": {
@@ -7492,7 +7492,7 @@
                 },
                 "Prismatic Wall": {
                     "name": "Pryzmatyczna Ściana",
-                    "description": "<p>You create an opaque wall of shimmering, multicolored light. The wall is straight and vertical, stretching 60 feet long and 30 feet high. You must form the wall in an unbroken open space so its edges don't pass through any creatures or objects, or the spell is lost. You can pass through the wall and ignore its effects. The wall sheds bright light out to 20 feet on each side (and dim light to the next 20 feet). Creatures other than you that come into the wall's light must attempt a Will save; they're @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} for 1 round on a success, @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} for 1 round on a failure, and Blinded for 1 minute on a critical failure. They are then temporarily immune to the blinding effect for 1 hour.</p>\n<p>A prismatic wall has seven different layers, each a different color. Red, orange, yellow, and green have the effect of a 5th-rank @UUID[Compendium.pf2e.spells-srd.Item.forsqeofEszBNtLq]{Chromatyczna Ściana} spell of that color, and the others have the effect of a 7th-rank Chromatic Wall spell of that color. A creature that tries to pass through the wall must attempt a saving throw against each component wall. The effects take place simultaneously, so a creature turned to stone by the blue wall is still treated as a creature for the indigo and violet walls.</p>\n<p>The wall as a whole is immune to counteracting effects of the wall's level or lower; each color must be counteracted by its specific spell, as described in chromatic wall. This must be done in order (red, orange, yellow, green, blue, indigo, then violet). A given color can't be affected until the previous color is counteracted. Counteracting a color wall removes that color's effect from the wall, and counteracting them all ends prismatic wall. You can Dismiss the spell.</p>"
+                    "description": "<p>Tworzysz nieprzezroczystą ścianę z migoczącego, wielobarwnego światła. Jest prosta, pionowa i ma 60 stóp długości oraz 30 stóp wysokości. Musisz utworzyć ją w otwartej przestrzeni bez przeszkód, tak by jej krawędzie nie przecinały żadnych stworzeń ani przedmiotów. W przeciwnym razie zaklęcie przepada. Możesz przechodzić przez ścianę i ignorować jej efekty. Ściana rzuca jasne światło na 20 stóp po obu stronach (i słabe światło na dalsze 20 stóp). Stworzenia inne niż ty, które wejdą w światło ściany, muszą wykonać rzut obronny na Wolę. Przy sukcesie zyskują stan @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} na 1 rundę, przy porażce stan @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} na 1 rundę, a przy krytycznej porażce stan Oślepiony na 1 minutę. Następnie zyskują tymczasową niewrażliwość na efekt oślepienia na 1 godzinę.</p>\n<p>Pryzmatyczna Ściana ma siedem warstw, każdą w innym kolorze. Czerwona, pomarańczowa, żółta i zielona działają jak zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.forsqeofEszBNtLq]{Chromatyczna Ściana} 5. rangi odpowiedniego koloru, a pozostałe jak Chromatyczna Ściana 7. rangi w danym kolorze. Stworzenie próbujące przejść przez ścianę musi wykonać rzut obronny przeciwko każdej warstwie. Wszystkie efekty następują jednocześnie, więc istota zamieniona w kamień przez niebieską ścianę jest nadal traktowana jako stworzenie na potrzeby efektów warstw indygo i fioletowej.</p>\n<p>Cała ściana jest niewrażliwa na efekty przeciwdziałania o poziomie równym lub niższym od jej własnego. Każdemu kolorowi trzeba przeciwdziałać właściwym zaklęciem zgodnie z opisem Chromatycznej Ściany. Obowiązuje kolejność od czerwonego przez pomarańczowy, żółty, zielony, niebieski i indygo po fioletowy. Na dany kolor nie można wpłynąć, dopóki skutecznie nie przeciwdziała się poprzedniemu. Udane przeciwdziałanie warstwie usuwa efekt jej koloru ze ściany, a usunięcie wszystkich kończy działanie Pryzmatycznej Ściany. Możesz Odwołać zaklęcie.</p>"
                 },
                 "Fiery Body": {
                     "name": "Ogniste Ciało",
@@ -7526,11 +7526,11 @@
                     "description": "<p>Pogrążasz w rozpaczy stworzenia w obszarze. O skutkach dla każdego z nich decyduje jego rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Przez 1 rundę stworzenie nie może używać reakcji. Na początku swojej tury musi ponowić rzut obronny. W razie porażki zanosi się niepowstrzymanym szlochem i na tę turę zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1}.</p>\n<p><strong>Porażka</strong> Jak przy sukcesie, ale czas trwania wynosi 1 minutę.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, a ponadto stworzenie automatycznie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} na 1 minutę.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Obszar powiększa się do stożka o długości 60 stóp.</p>"
                 },
                 "Stoneskin": {
-                    "name": "Stoneskin",
-                    "description": "<p>The target's skin hardens like stone. It gains resistance 5 to physical damage, except adamantine. Each time the target is hit by a bludgeoning, piercing, or slashing attack, stoneskin's duration decreases by 1 minute.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> The resistance increases to 10.</p>\n<p><strong>Heightened (8th)</strong> The resistance increases to 15.</p>\n<p><strong>Heightened (10th)</strong> The resistance increases to 20.</p>"
+                    "name": "Kamienna Skóra",
+                    "description": "<p>Skóra celu twardnieje niczym kamień. Cel zyskuje odporność 5 na obrażenia fizyczne z wyjątkiem zadawanych adamantyną. Każde trafienie celu atakiem obuchowym, kłutym lub ciętym skraca czas trwania Kamiennej Skóry o 1 minutę.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Odporność wzrasta do 10.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Odporność wzrasta do 15.</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Odporność wzrasta do 20.</p>"
                 },
                 "Suggestion (At Will)": {
-                    "name": "Sugestia (Do woli)",
+                    "name": "Sugestia (do woli)",
                     "description": "<p>Trudno oprzeć się twoim słodkim słowom. Zaproponuj sposób działania, który wyda się celowi logiczny. Sugestia nie może prowadzić do samozniszczenia ani być w oczywisty sposób sprzeczna z interesem celu. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel. Cel zdaje sobie sprawę z próby przejęcia nad nim kontroli.</p>\n<p><strong>Sukces</strong> Zaklęcie nie wpływa na cel. Cel uważa, że to była zwykła rozmowa, i nie zdaje sobie sprawy z próby rzucenia na niego zaklęcia.</p>\n<p><strong>Porażka</strong> Cel natychmiast zaczyna stosować się do sugestii. Zaklęcie działa przez 1 minutę. Kończy się wcześniej, jeśli cel doprowadzi do końca konkretne zadanie lub jeśli dalsze działanie groziłoby samozniszczeniem albo innymi oczywistymi szkodami.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale podstawowy czas działania wynosi 1 godzinę.</p>\n<hr /><p><strong>Wzmocnienie (8. ranga)</strong> Możesz obrać za cel do 10 stworzeń.</p>"
                 },
                 "Wall of Fire (At Will)": {
@@ -7715,8 +7715,8 @@
                     "description": "<p>Pogrążasz w rozpaczy stworzenia w obszarze. O skutkach dla każdego z nich decyduje jego rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Przez 1 rundę stworzenie nie może używać reakcji. Na początku swojej tury musi ponowić rzut obronny. W razie porażki zanosi się niepowstrzymanym szlochem i na tę turę zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1}.</p>\n<p><strong>Porażka</strong> Jak przy sukcesie, ale czas trwania wynosi 1 minutę.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, a ponadto stworzenie automatycznie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} na 1 minutę.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Obszar powiększa się do stożka o długości 60 stóp.</p>"
                 },
                 "Stoneskin": {
-                    "name": "Stoneskin",
-                    "description": "<p>The target's skin hardens like stone. It gains resistance 5 to physical damage, except adamantine. Each time the target is hit by a bludgeoning, piercing, or slashing attack, stoneskin's duration decreases by 1 minute.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> The resistance increases to 10.</p>\n<p><strong>Heightened (8th)</strong> The resistance increases to 15.</p>\n<p><strong>Heightened (10th)</strong> The resistance increases to 20.</p>"
+                    "name": "Kamienna Skóra",
+                    "description": "<p>Skóra celu twardnieje niczym kamień. Cel zyskuje odporność 5 na obrażenia fizyczne z wyjątkiem zadawanych adamantyną. Każde trafienie celu atakiem obuchowym, kłutym lub ciętym skraca czas trwania Kamiennej Skóry o 1 minutę.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Odporność wzrasta do 10.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Odporność wzrasta do 15.</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Odporność wzrasta do 20.</p>"
                 },
                 "Haste": {
                     "name": "Przyspieszenie",
@@ -7822,7 +7822,7 @@
                     "name": "Ogon"
                 },
                 "Tremorsense (Imprecise) 60 feet": {
-                    "name": "Wyczucie Drgań (Nieprecyzyjne) 60 stóp"
+                    "name": "Wyczucie Drgań (nieprecyzyjne) 60 stóp"
                 },
                 "Heat": {
                     "name": "Ciepło",
@@ -8144,7 +8144,7 @@
                     "name": "Pięść"
                 },
                 "Tremorsense (Imprecise) 60 feet": {
-                    "name": "Wyczucie Drgań (Nieprecyzyjne) 60 stóp"
+                    "name": "Wyczucie Drgań (nieprecyzyjne) 60 stóp"
                 },
                 "Earth Glide": {
                     "name": "Ziemny Ślizg",
@@ -8155,7 +8155,7 @@
                     "description": "<p>When the shaitan Pushes a creature into a stone barrier, the target must succeed at a @Check[reflex|dc:22] save or become merged with the barrier (as @UUID[Compendium.pf2e.spells-srd.Item.vh1RpbWfqdNC4L3P]{Jedność z Kamieniem}). The victim can attempt to [[/act escape dc=28]].</p>"
                 },
                 "Push 10 feet": {
-                    "name": "Pchnięcie 10 stóp"
+                    "name": "Popchnięcie o 10 stóp"
                 }
             }
         },
@@ -8211,7 +8211,7 @@
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Shield Other": {
-                    "name": "Shield Other"
+                    "name": "Osłona Bliźniego"
                 },
                 "Message": {
                     "name": "Wiadomość",
@@ -8825,11 +8825,11 @@
                     "name": "Języki (stałe)"
                 },
                 "Zone of Truth (At Will)": {
-                    "name": "Zone of Truth (At Will)",
-                    "description": "<p>You designate an area in which creatures are compelled to speak only truth. Creatures within or entering the area have difficulty lying. Each potentially affected creature must attempt a Will save when the spell is cast or when the creature first enters the area. It uses the results of this initial save if it leaves and reenters the area. Affected creatures are aware of this enchantment; therefore, they can avoid answering questions to which they would normally respond with a lie, or they can be evasive as long as they remain within the boundaries of the truth.</p>\n<hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes a -2 status penalty to Deception checks.</p>\n<p><strong>Failure</strong> The target can't speak any deliberate and intentional lies, and it takes a -2 status penalty to Deception checks.</p>\n<p><strong>Critical Failure</strong> The target can't speak any deliberate and intentional lies and takes a -4 status penalty to Deception checks.</p>"
+                    "name": "Strefa Prawdy (do woli)",
+                    "description": "<p>Wyznaczasz obszar, w którym magia zmusza stworzenia do mówienia wyłącznie prawdy. Stworzeniom przebywającym w tym obszarze lub wchodzącym do niego trudno jest kłamać. Każde stworzenie, na które może zadziałać zaklęcie, musi wykonać rzut obronny na Wolę w chwili rzucenia zaklęcia lub przy pierwszym wejściu w obszar. Jeśli opuści obszar i wróci, nadal obowiązuje wynik pierwszego rzutu. Stworzenia poddane działaniu zaklęcia zdają sobie z tego sprawę. Mogą więc uchylić się od odpowiedzi na pytania, na które zwykle odpowiedziałyby kłamstwem, albo udzielać wymijających, lecz prawdziwych odpowiedzi.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel otrzymuje karę statusową –2 do testów Oszustwa.</p>\n<p><strong>Porażka</strong> Cel nie może świadomie skłamać i otrzymuje karę statusową –2 do testów Oszustwa.</p>\n<p><strong>Krytyczna Porażka</strong> Cel nie może świadomie skłamać i otrzymuje karę statusową –4 do testów Oszustwa.</p>"
                 },
                 "Detect Alignment (At Will) (Evil Only)": {
-                    "name": "Detect Alignment (At Will) (Evil Only)",
+                    "name": "Wykrycie Charakteru (do woli) (tylko zło)",
                     "description": "<p>Twoje oczy rozbłyskują, gdy wyczuwasz aury charakteru. Wybierz chaos, zło, dobro lub praworządność. Wykrywasz aury odpowiadające wybranemu aspektowi charakteru. Dowiadujesz się jedynie, czy są obecne. Możesz pominąć stworzenia i efekty, o których wiesz, że mają taki charakter.</p>\n<p>Aurę charakteru mają tylko stworzenia na poziomie 6. lub wyższym. To ograniczenie nie dotyczy postaci rzucających zaklęcia boskie, nieumarłych ani istot ze Sfery Zewnętrznej.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Poznajesz położenie i siłę każdej aury.</p>"
                 },
                 "Detect Magic": {
@@ -9058,8 +9058,8 @@
                     "description": "<p>Przezwyciężasz grawitację, unosząc cel 5 stóp nad ziemię. W czasie działania zaklęcia możesz przesunąć cel o 10 stóp w górę lub w dół w ramach jednej akcji z cechą „koncentracja”. Lewitujące stworzenie otrzymuje karę okolicznościową –2 do rzutów na atak. Może użyć akcji Interakcja, aby ustabilizować pozycję i znieść tę karę do końca swojej tury. Jeśli cel sąsiaduje z odpowiednio stabilnym obiektem lub elementem terenu, może przemieszczać się wzdłuż jego powierzchni. Po pionowej powierzchni, np. ścianie, może się Wspinać, a po poziomej, np. suficie, może się Czołgać. MG określa, które powierzchnie się do tego nadają.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.JqrTrvwV7pYStMXz]{Efekt Zaklęcia: Lewitacja}</p>"
                 },
                 "Zone of Truth": {
-                    "name": "Zone of Truth",
-                    "description": "<p>You designate an area in which creatures are compelled to speak only truth. Creatures within or entering the area have difficulty lying. Each potentially affected creature must attempt a Will save when the spell is cast or when the creature first enters the area. It uses the results of this initial save if it leaves and reenters the area. Affected creatures are aware of this enchantment; therefore, they can avoid answering questions to which they would normally respond with a lie, or they can be evasive as long as they remain within the boundaries of the truth.</p>\n<hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes a -2 status penalty to Deception checks.</p>\n<p><strong>Failure</strong> The target can't speak any deliberate and intentional lies, and it takes a -2 status penalty to Deception checks.</p>\n<p><strong>Critical Failure</strong> The target can't speak any deliberate and intentional lies and takes a -4 status penalty to Deception checks.</p>"
+                    "name": "Strefa Prawdy",
+                    "description": "<p>Wyznaczasz obszar, w którym magia zmusza stworzenia do mówienia wyłącznie prawdy. Stworzeniom przebywającym w tym obszarze lub wchodzącym do niego trudno jest kłamać. Każde stworzenie, na które może zadziałać zaklęcie, musi wykonać rzut obronny na Wolę w chwili rzucenia zaklęcia lub przy pierwszym wejściu w obszar. Jeśli opuści obszar i wróci, nadal obowiązuje wynik pierwszego rzutu. Stworzenia poddane działaniu zaklęcia zdają sobie z tego sprawę. Mogą więc uchylić się od odpowiedzi na pytania, na które zwykle odpowiedziałyby kłamstwem, albo udzielać wymijających, lecz prawdziwych odpowiedzi.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel otrzymuje karę statusową –2 do testów Oszustwa.</p>\n<p><strong>Porażka</strong> Cel nie może świadomie skłamać i otrzymuje karę statusową –2 do testów Oszustwa.</p>\n<p><strong>Krytyczna Porażka</strong> Cel nie może świadomie skłamać i otrzymuje karę statusową –4 do testów Oszustwa.</p>"
                 },
                 "Light": {
                     "name": "Światło",
@@ -9645,7 +9645,7 @@
                     "description": "<p>Przywołujesz obłok mgły. Wszystkie stworzenia we mgle zyskują stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}. Dla nich z kolei wszystkie stworzenia poza mgłą są Przysłonięte. Możesz Odwołać obłok.</p>"
                 },
                 "Gust of Wind (At Will)": {
-                    "name": "Podmuch Wiatru (Do woli)",
+                    "name": "Podmuch Wiatru (do woli)",
                     "description": "<p>Z twojej dłoni zrywa się gwałtowny wicher. Wieje od miejsca, w którym rzucasz zaklęcie, aż po przeciwległy koniec linii. Gasi niewielkie niemagiczne płomienie, rozwiewa mgłę i opary, miota przedmiotami o lekkiej lub znikomej Masie i przesuwa większe przedmioty. Stworzenia Duże lub mniejsze w obszarze zaklęcia muszą wykonać rzut obronny na Wytrwałość. Stworzenia Duże lub mniejsze, które później znajdą się w podmuchu, wykonują ten rzut w chwili wejścia w jego obszar.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie nie może poruszać się pod wiatr.</p>\n<p><strong>Porażka</strong> Wiatr powala stworzenie, które zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Jeśli stworzenie leciało, zamiast tego ponosi skutki krytycznej porażki.</p>\n<p><strong>Krytyczna Porażka</strong> Wiatr odrzuca stworzenie o 30 stóp zgodnie z kierunkiem podmuchu. Stworzenie zyskuje stan Przewrócony i otrzymuje 2k6 obrażeń obuchowych.</p>"
                 },
                 "Jaws": {
@@ -9745,7 +9745,7 @@
                     "description": "<p>Wysyłasz impuls, który wykrywa obecność magii. Dowiadujesz się jedynie, czy jest ona obecna. Możesz zignorować znaną ci magię, np. magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników.</p>\n<p>Magię iluzji wykrywasz tylko wtedy, gdy poziom jej efektu jest niższy od rangi twojego Wykrycia Magii. Przedmioty, które mają aurę iluzji, ale których wygląd nie wprowadza w błąd (np. mikstura niewidzialności), zazwyczaj wykrywasz normalnie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz szkołę magii, do której należy efekt o najwyższym poziomie wykryty w zasięgu zaklęcia. Jeśli kilka efektów jest równie silnych, MG wybiera ten, którego szkołę poznajesz.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz przybliżone położenie źródła magii o najwyższym poziomie. Podobnie jak w przypadku zmysłu nieprecyzyjnego możesz jedynie wskazać sześcian o boku 5 stóp, w którym znajduje się źródło. Jeśli jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Gust of Wind (At Will)": {
-                    "name": "Podmuch Wiatru (Do woli)",
+                    "name": "Podmuch Wiatru (do woli)",
                     "description": "<p>Z twojej dłoni zrywa się gwałtowny wicher. Wieje od miejsca, w którym rzucasz zaklęcie, aż po przeciwległy koniec linii. Gasi niewielkie niemagiczne płomienie, rozwiewa mgłę i opary, miota przedmiotami o lekkiej lub znikomej Masie i przesuwa większe przedmioty. Stworzenia Duże lub mniejsze w obszarze zaklęcia muszą wykonać rzut obronny na Wytrwałość. Stworzenia Duże lub mniejsze, które później znajdą się w podmuchu, wykonują ten rzut w chwili wejścia w jego obszar.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie nie może poruszać się pod wiatr.</p>\n<p><strong>Porażka</strong> Wiatr powala stworzenie, które zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Jeśli stworzenie leciało, zamiast tego ponosi skutki krytycznej porażki.</p>\n<p><strong>Krytyczna Porażka</strong> Wiatr odrzuca stworzenie o 30 stóp zgodnie z kierunkiem podmuchu. Stworzenie zyskuje stan Przewrócony i otrzymuje 2k6 obrażeń obuchowych.</p>"
                 },
                 "Mage Hand": {
@@ -9820,14 +9820,14 @@
                 },
                 "Wall of Ice (At Will)": {
                     "name": "Wall of Ice (At Will)",
-                    "description": "<p>You sculpt an ice barrier that blocks sight and, once shattered, freezes foes. You create either a 1-foot-thick wall of ice in a straight line up to 60 feet long and 10 feet high (the wall doesn't have to be vertical, but it must be anchored on both sides to a solid surface) or a 1-foot-thick, 10-foot radius hemisphere of ice. The ice that makes up the wall is opaque. If you wish, the wall can be of a smaller length, height, or radius.</p>\n<p>You must create the wall in an unbroken open space so its edges don't pass through any creatures or objects, or the spell is lost. Each 10-foot-by-10-foot section of the wall has AC 10, Hardness 10, and 40 Hit Points, and it's immune to critical hits, cold damage, and precision damage. A section also has weakness to fire 15; a section of the wall destroyed by fire melts, evaporating into water and steam. A section destroyed by means other than fire leaves behind a chilling mass of ice that is difficult terrain and deals 2d6 cold damage to any creature passing through it.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The Hit Points of each section of the wall increase by 10, and the cold damage dealt to creatures crossing a destroyed section increases by 1d6.</p>"
+                    "description": "<p>Tworzysz lodową barierę, która zasłania widok, a po rozbiciu mrozi wrogów. Możesz utworzyć prostą ścianę lodu grubości 1 stopy, długości do 60 stóp i wysokości 10 stóp. Nie musi stać pionowo, ale musi być zakotwiczona z obu stron w solidnym podłożu. Możesz też utworzyć lodową półkulę o grubości 1 stopy i promieniu 10 stóp. Lód jest nieprzezroczysty. Jeśli chcesz, możesz zmniejszyć długość, wysokość lub promień ściany.</p>\n<p>Musisz utworzyć ścianę w nieprzerwanej wolnej przestrzeni, tak aby jej krawędzie nie przecinały żadnych stworzeń ani przedmiotów. W przeciwnym razie zaklęcie przepada. Każdy odcinek o wymiarach 10 × 10 stóp ma KP 10, Twardość 10 i 40 PW oraz niewrażliwość na trafienia krytyczne, obrażenia od zimna i obrażenia precyzyjne. Ma też podatność 15 na ogień. Odcinek zniszczony ogniem topi się i zmienia w wodę oraz parę. Po odcinku zniszczonym w inny sposób pozostaje mroźna masa lodu, która stanowi trudny teren i zadaje 2k6 obrażeń od zimna każdemu przechodzącemu przez nią stworzeniu.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Liczba PW każdego odcinka ściany wzrasta o 10, a obrażenia od zimna zadawane stworzeniom przechodzącym przez zniszczony odcinek o 1k6.</p>"
                 },
                 "Obscuring Mist (At Will)": {
                     "name": "Spowijająca Mgła (do woli)",
                     "description": "<p>Przywołujesz obłok mgły. Wszystkie stworzenia we mgle zyskują stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}. Dla nich z kolei wszystkie stworzenia poza mgłą są Przysłonięte. Możesz Odwołać obłok.</p>"
                 },
                 "Gust of Wind (At Will)": {
-                    "name": "Podmuch Wiatru (Do woli)",
+                    "name": "Podmuch Wiatru (do woli)",
                     "description": "<p>Z twojej dłoni zrywa się gwałtowny wicher. Wieje od miejsca, w którym rzucasz zaklęcie, aż po przeciwległy koniec linii. Gasi niewielkie niemagiczne płomienie, rozwiewa mgłę i opary, miota przedmiotami o lekkiej lub znikomej Masie i przesuwa większe przedmioty. Stworzenia Duże lub mniejsze w obszarze zaklęcia muszą wykonać rzut obronny na Wytrwałość. Stworzenia Duże lub mniejsze, które później znajdą się w podmuchu, wykonują ten rzut w chwili wejścia w jego obszar.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie nie może poruszać się pod wiatr.</p>\n<p><strong>Porażka</strong> Wiatr powala stworzenie, które zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Jeśli stworzenie leciało, zamiast tego ponosi skutki krytycznej porażki.</p>\n<p><strong>Krytyczna Porażka</strong> Wiatr odrzuca stworzenie o 30 stóp zgodnie z kierunkiem podmuchu. Stworzenie zyskuje stan Przewrócony i otrzymuje 2k6 obrażeń obuchowych.</p>"
                 },
                 "Jaws": {
@@ -9912,15 +9912,15 @@
                     "description": "<p>Tworzysz nieprzezroczystą ścianę światła o jednej intensywnej barwie. Ściana jest prosta i pionowa, ma 60 stóp długości i 30 stóp wysokości. Jeśli miałaby przeciąć jakieś stworzenie, zaklęcie przepada. Po obu stronach ściana rzuca jasne światło na 20 stóp i słabe na kolejne 20 stóp. Możesz ignorować jej efekty.</p>\n<p>Rzuć 1k4, by ustalić kolor ściany. Każdy kolor inaczej oddziałuje na przedmioty, efekty i stworzenia próbujące przekroczyć ścianę. Chromatycznej Ścianie nie można przeciwdziałać na zwykłych zasadach. Każdemu kolorowi automatycznie przeciwdziała określone zaklęcie rzucone na ścianę, nawet jeśli ma niższą rangę od Chromatycznej Ściany.</p>\n<ol>\n<li><strong>Czerwona</strong> Ściana niszczy przelatującą przez nią amunicję do broni dystansowej, np. strzały i bełty. Każdemu, kto przez nią przechodzi, zadaje 20 obrażeń od ognia (podstawowy rzut obronny na Refleks). Czerwonej ścianie przeciwdziała Stożek Mrozu.</li>\n<li><strong>Pomarańczowa</strong> Ściana niszczy przelatującą przez nią broń miotaną. Każdemu, kto przez nią przechodzi, zadaje 25 obrażeń od kwasu (podstawowy rzut obronny na Refleks). Pomarańczowej ścianie przeciwdziała Podmuch Wiatru.</li>\n<li><strong>Żółta</strong> Ściana zatrzymuje efekty kwasu, zimna, elektryczności, ognia, mocy, dźwięku, witalności i pustki. Każdemu, kto przez nią przechodzi, zadaje 30 obrażeń od elektryczności (podstawowy rzut obronny na Refleks). Żółtej ścianie przeciwdziała Dezintegracja.</li>\n<li><strong>Zielona</strong> Ściana zatrzymuje toksyny, gazy i Zionięcia. Każdemu, kto przez nią przechodzi, zadaje 10 obrażeń od trucizny i nadaje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} na 1 minutę. Podstawowy rzut obronny na Wytrwałość pozwala zmniejszyć obrażenia, a w razie sukcesu zapobiega też uzyskaniu stanu Osłabiony. Zielonej ścianie przeciwdziała Przejście przez Ścianę.</li>\n</ol>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Czas trwania zaklęcia wydłuża się do 1 godziny. Rzuć 1k8, by ustalić kolor ściany. Wyniki 5–8 opisano poniżej. Czerwona, pomarańczowa, żółta lub zielona ściana zadaje dodatkowo 10 obrażeń.</p>\n<ol start=\"5\">\n<li><strong>Niebieska</strong> Ściana zatrzymuje efekty słuchowe, petryfikacji, dźwiękowe i wzrokowe. Na przechodzące przez nią stworzenia działa zaklęcie Ciało w Kamień. Niebieskiej ścianie przeciwdziała Magiczny Pocisk.</li>\n<li><strong>Indygo</strong> Ściana zatrzymuje efekty wróżbiarskie i mentalne. Na przechodzących przez nią działa zaklęcie Wypaczenie Umysłu. Ścianie w kolorze indygo przeciwdziała Palące Światło.</li>\n<li><strong>Fioletowa</strong> Nie można obierać za cel zaklęć niczego po drugiej stronie ściany (efekty obszarowe przechodzą normalnie). Przechodzące przez nią stworzenia muszą odnieść sukces w rzucie obronnym na Wolę albo zyskają stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} na 1 minutę. Przy krytycznej porażce zamiast tego trafiają na inny plan za sprawą efektu zaklęcia Przeniesienie Między Planami. Fioletowej ścianie przeciwdziała Rozproszenie Magii.</li>\n<li><strong>Ponów rzut.</strong> Stworzenia przechodzące przez ścianę otrzymują karę okolicznościową –2 do rzutów obronnych.</li>\n</ol>"
                 },
                 "Passwall": {
-                    "name": "Passwall",
-                    "description": "<p>You create a visible tunnel through the wall in the chosen area, replacing the area with empty space. If the wall is thicker than 10 feet, the tunnel ends 10 feet in. Even a small layer of metal in the wall prevents this spell from functioning. This spell doesn't reduce the integrity of the structure. When the spell ends, anyone inside the tunnel is shunted to the nearest exit.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The tunnel can be up to 20 feet deep. The areas of the wall that contain your tunnel's entrance appear completely normal (unless viewed with true seeing or a similar effect), despite the tunnel's existence. The tunnel's entrance functions as a solid wall, but you can specify a password or a trigger, allowing creatures to enter the tunnel freely.</p>"
+                    "name": "Przejście przez Ścianę",
+                    "description": "<p>W wybranym obszarze zastępujesz fragment ściany pustą przestrzenią, tworząc widoczny tunel. Jeśli ściana ma więcej niż 10 stóp grubości, tunel kończy się po 10 stopach. Nawet cienka warstwa metalu w ścianie uniemożliwia działanie zaklęcia. Zaklęcie nie osłabia konstrukcji. Po jego zakończeniu każde stworzenie w tunelu zostaje wypchnięte do najbliższego wyjścia.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Tunel może sięgać na głębokość 20 stóp. Fragmenty ściany kryjące wejście wyglądają zupełnie zwyczajnie, chyba że ktoś ogląda je za pomocą Prawdziwego Widzenia lub podobnego efektu. Wejście działa jak lita ściana, ale możesz ustalić hasło lub wyzwalacz pozwalający stworzeniom swobodnie wejść do tunelu.</p>"
                 },
                 "Tongues": {
                     "name": "Języki"
                 },
                 "Wall of Ice (At Will)": {
                     "name": "Wall of Ice (At Will)",
-                    "description": "<p>You sculpt an ice barrier that blocks sight and, once shattered, freezes foes. You create either a 1-foot-thick wall of ice in a straight line up to 60 feet long and 10 feet high (the wall doesn't have to be vertical, but it must be anchored on both sides to a solid surface) or a 1-foot-thick, 10-foot radius hemisphere of ice. The ice that makes up the wall is opaque. If you wish, the wall can be of a smaller length, height, or radius.</p>\n<p>You must create the wall in an unbroken open space so its edges don't pass through any creatures or objects, or the spell is lost. Each 10-foot-by-10-foot section of the wall has AC 10, Hardness 10, and 40 Hit Points, and it's immune to critical hits, cold damage, and precision damage. A section also has weakness to fire 15; a section of the wall destroyed by fire melts, evaporating into water and steam. A section destroyed by means other than fire leaves behind a chilling mass of ice that is difficult terrain and deals 2d6 cold damage to any creature passing through it.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The Hit Points of each section of the wall increase by 10, and the cold damage dealt to creatures crossing a destroyed section increases by 1d6.</p>"
+                    "description": "<p>Tworzysz lodową barierę, która zasłania widok, a po rozbiciu mrozi wrogów. Możesz utworzyć prostą ścianę lodu grubości 1 stopy, długości do 60 stóp i wysokości 10 stóp. Nie musi stać pionowo, ale musi być zakotwiczona z obu stron w solidnym podłożu. Możesz też utworzyć lodową półkulę o grubości 1 stopy i promieniu 10 stóp. Lód jest nieprzezroczysty. Jeśli chcesz, możesz zmniejszyć długość, wysokość lub promień ściany.</p>\n<p>Musisz utworzyć ścianę w nieprzerwanej wolnej przestrzeni, tak aby jej krawędzie nie przecinały żadnych stworzeń ani przedmiotów. W przeciwnym razie zaklęcie przepada. Każdy odcinek o wymiarach 10 × 10 stóp ma KP 10, Twardość 10 i 40 PW oraz niewrażliwość na trafienia krytyczne, obrażenia od zimna i obrażenia precyzyjne. Ma też podatność 15 na ogień. Odcinek zniszczony ogniem topi się i zmienia w wodę oraz parę. Po odcinku zniszczonym w inny sposób pozostaje mroźna masa lodu, która stanowi trudny teren i zadaje 2k6 obrażeń od zimna każdemu przechodzącemu przez nią stworzeniu.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Liczba PW każdego odcinka ściany wzrasta o 10, a obrażenia od zimna zadawane stworzeniom przechodzącym przez zniszczony odcinek o 1k6.</p>"
                 },
                 "Dimension Door": {
                     "name": "Drzwi Wymiarów",
@@ -9954,7 +9954,7 @@
                     "description": "<p>Wysyłasz impuls, który wykrywa obecność magii. Dowiadujesz się jedynie, czy jest ona obecna. Możesz zignorować znaną ci magię, np. magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników.</p>\n<p>Magię iluzji wykrywasz tylko wtedy, gdy poziom jej efektu jest niższy od rangi twojego Wykrycia Magii. Przedmioty, które mają aurę iluzji, ale których wygląd nie wprowadza w błąd (np. mikstura niewidzialności), zazwyczaj wykrywasz normalnie.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz szkołę magii, do której należy efekt o najwyższym poziomie wykryty w zasięgu zaklęcia. Jeśli kilka efektów jest równie silnych, MG wybiera ten, którego szkołę poznajesz.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz przybliżone położenie źródła magii o najwyższym poziomie. Podobnie jak w przypadku zmysłu nieprecyzyjnego możesz jedynie wskazać sześcian o boku 5 stóp, w którym znajduje się źródło. Jeśli jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Gust of Wind (At Will)": {
-                    "name": "Podmuch Wiatru (Do woli)",
+                    "name": "Podmuch Wiatru (do woli)",
                     "description": "<p>Z twojej dłoni zrywa się gwałtowny wicher. Wieje od miejsca, w którym rzucasz zaklęcie, aż po przeciwległy koniec linii. Gasi niewielkie niemagiczne płomienie, rozwiewa mgłę i opary, miota przedmiotami o lekkiej lub znikomej Masie i przesuwa większe przedmioty. Stworzenia Duże lub mniejsze w obszarze zaklęcia muszą wykonać rzut obronny na Wytrwałość. Stworzenia Duże lub mniejsze, które później znajdą się w podmuchu, wykonują ten rzut w chwili wejścia w jego obszar.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie nie może poruszać się pod wiatr.</p>\n<p><strong>Porażka</strong> Wiatr powala stworzenie, które zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Jeśli stworzenie leciało, zamiast tego ponosi skutki krytycznej porażki.</p>\n<p><strong>Krytyczna Porażka</strong> Wiatr odrzuca stworzenie o 30 stóp zgodnie z kierunkiem podmuchu. Stworzenie zyskuje stan Przewrócony i otrzymuje 2k6 obrażeń obuchowych.</p>"
                 },
                 "Mage Hand": {
@@ -10161,7 +10161,7 @@
                     "name": "Pazur"
                 },
                 "Tremorsense (Imprecise) 60 feet": {
-                    "name": "Wyczucie Drgań (Nieprecyzyjne) 60 stóp"
+                    "name": "Wyczucie Drgań (nieprecyzyjne) 60 stóp"
                 },
                 "Claw Frenzy": {
                     "name": "Claw Frenzy",
@@ -10215,7 +10215,7 @@
                     "description": "<p>Utrudniasz celowi teleportację i podróże między wymiarami. Kotwica Wymiarów próbuje przeciwdziałać każdemu efektowi teleportacji oraz każdemu efektowi, który przeniósłby cel na inny plan. Czas trwania zaklęcia zależy od wyniku rzutu obronnego celu na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Efekt trwa 1 minutę.</p>\n<p><strong>Porażka</strong> Efekt trwa 10 minut.</p>\n<p><strong>Krytyczna Porażka</strong> Efekt trwa 1 godzinę.</p>"
                 },
                 "Suggestion (At Will)": {
-                    "name": "Sugestia (Do woli)",
+                    "name": "Sugestia (do woli)",
                     "description": "<p>Trudno oprzeć się twoim słodkim słowom. Zaproponuj sposób działania, który wyda się celowi logiczny. Sugestia nie może prowadzić do samozniszczenia ani być w oczywisty sposób sprzeczna z interesem celu. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel. Cel zdaje sobie sprawę z próby przejęcia nad nim kontroli.</p>\n<p><strong>Sukces</strong> Zaklęcie nie wpływa na cel. Cel uważa, że to była zwykła rozmowa, i nie zdaje sobie sprawy z próby rzucenia na niego zaklęcia.</p>\n<p><strong>Porażka</strong> Cel natychmiast zaczyna stosować się do sugestii. Zaklęcie działa przez 1 minutę. Kończy się wcześniej, jeśli cel doprowadzi do końca konkretne zadanie lub jeśli dalsze działanie groziłoby samozniszczeniem albo innymi oczywistymi szkodami.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale podstawowy czas działania wynosi 1 godzinę.</p>\n<hr /><p><strong>Wzmocnienie (8. ranga)</strong> Możesz obrać za cel do 10 stworzeń.</p>"
                 },
                 "Fist": {
@@ -10225,7 +10225,7 @@
                     "name": "Rock Or Metal Debris"
                 },
                 "Tremorsense (Imprecise) 60 feet": {
-                    "name": "Wyczucie Drgań (Nieprecyzyjne) 60 stóp"
+                    "name": "Wyczucie Drgań (nieprecyzyjne) 60 stóp"
                 },
                 "Dune": {
                     "name": "Dune",

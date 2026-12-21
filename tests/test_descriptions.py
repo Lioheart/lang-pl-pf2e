@@ -158,11 +158,13 @@ class DescriptionTests(unittest.TestCase):
                     value = fields[path]
                     check_text((key, *path), text, value)
                     if path[-1] == "selfEffect":
-                        self.assertEqual(value, glossary["Efekty Bestiariusza"][text])
+                        # Szał Bolara pochodzi z pf2e.feat-effects, choć jest akcją BN.
+                        effects = "Efekty Atutów" if text == "Effect: Rage" else "Efekty Bestiariusza"
+                        self.assertEqual(value, glossary[effects][text])
                     for code in re.findall(r"@Localize\[([^\]]+)\]", text):
                         self.assertTrue(ui[tuple(code.split("."))].strip(), code)
                     # Imiona, nazwy własne i tytuł zawierający sam kod mogą zostać bez zmian.
-                    if path[-1] == "title" and text.startswith("@Localize["):
+                    if path[-1] == "title" and (text.startswith("@Localize[") or text == "TYPES.Item.effect"):
                         self.assertEqual(text, value)
                     elif path[-1] not in {"name", "tokenName"}:
                         self.assertNotEqual(text, value, path)
@@ -183,6 +185,32 @@ class DescriptionTests(unittest.TestCase):
         for actor in ("Aluum Enforcer", "Spiritbound Aluum"):
             shriek = entries[actor]["items"]["Soul Shriek"]
             self.assertIn(entries[actor]["name"].casefold(), plain(shriek["description"]).casefold())
+
+    def test_agents_of_edgewatch_abilities(self):
+        entries = read(ROOT / "lang/pl/compendium/pf2e.agents-of-edgewatch-bestiary.json")["entries"]
+        glossary = read(ROOT / "glossary.json")
+        # Warianty spotkań mają własne nazwy, ale żetony pomijają numer obszaru.
+        for actor, area in (("Black Whale Guard", "F3"), ("Water Elemental Vessel", "I2")):
+            variant = entries[f"{actor} ({area})"]
+            self.assertEqual(variant["tokenName"], entries[actor]["name"])
+            self.assertEqual(variant["name"], f"{entries[actor]['name']} ({area})")
+
+        # Dwie akcje Nakręcarki mają różne funkcje. Tylko druga nakręca konstrukty.
+        winder = entries["The Winder"]
+        actions = winder["items"]
+        winding = glossary["Bestiariusz – Słownik Zdolności Rodowych"]["(Clockwork Creature) Wind-Up"]
+        self.assertEqual(actions["Wind"]["name"], winding.split(") ", 1)[1])
+        self.assertNotEqual(actions["Wind Up"]["name"], actions["Wind"]["name"])
+        self.assertIn(actions["Wind"]["name"], winder["routine"])
+
+        # Tytuł reguły i podpis odsyłacza powinny wskazywać tę samą tabelę.
+        title = glossary["Tabele Losowe"]["Warpwaves"].replace("Fale ", "Fala ", 1)
+        for actor in ("Il'setsya Wyrmtouched", "Olansa Terimor"):
+            rules = [rule for item in entries[actor]["items"].values()
+                     for rule in item.get("rules", {}).values() if ".RollTable." in rule.get("text", "")]
+            self.assertEqual(len(rules), 1, actor)
+            self.assertEqual(rules[0]["title"], title)
+            self.assertIn("]{" + title + "}", rules[0]["text"])
 
     def test_repeated_bestiary_descriptions(self):
         # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.

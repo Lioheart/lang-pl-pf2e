@@ -104,7 +104,7 @@
                     "description": "<p>You amplify your voice, loud enough for you to be heard easily at a great distance. For the duration, your voice can be heard loudly and clearly by all listeners within 500 feet, even if other ambient noise would otherwise block the sound. Despite the volume, this doesn't make your voice jarring or distracting. This doesn't increase the range or area of other auditory or linguistic effects, and physical barriers such as walls and doors still block or muffle your voice as normal.</p>\n<p>Your loud voice makes it easier to Coerce others, and the acoustics assist in Performing at a large venue. You gain a +1 status bonus to checks to Coerce and auditory Performance checks to Perform at a large venue. You can Dismiss the spell.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.9yzlmYUdvdQshTDF]{Spell Effect: Bullhorn}</p>\n<hr />\n<p><strong>Heightened (5th)</strong> Your voice can be heard clearly up to 1,200 feet away.</p>\n<p><strong>Heightened (7th)</strong> Your voice can be heard clearly up to 1 mile away.</p>",
                     "heightening": {
                         "7": {
-                            "range": "1 mila (1,5 km)"
+                            "range": "1 mila"
                         }
                     }
                 },
@@ -165,7 +165,7 @@
             "name": "Deadly Workshop",
             "hpDetails": "to destroy the chains and disable the trap",
             "disable": "<p>@Check[thievery|dc:20|traits:action:disable-a-device] (expert) on the control panel on the raised platform deactivates the trap.</p>",
-            "reset": "<p>Pułapka dezaktywuje się i resetuje po 1 minucie.</p>",
+            "reset": "<p>Po 1 minucie pułapka wyłącza się i ponownie uzbraja.</p>",
             "routine": "<p>(1 action) The trap swings one slashing blade against every creature in the workshop as 1 action. The entire workshop is treated as difficult terrain because of the sheer number of slashing chains. This trap doesn't take a multiple attack penalty.</p>",
             "stealth": "<p>(expert) to notice the blades embedded in the chains and the complex system of pulleys connecting them</p>",
             "descriptionHazard": "<p>Swinging bladed chains whip through the entire workshop.</p>",
@@ -578,7 +578,7 @@
                     "description": "<p>Rozlega się ogłuszająca kakofonia, która zadaje 2k10 obrażeń dźwiękowych. Każde stworzenie musi wykonać rzut obronny na Wytrwałość.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} na 1 rundę.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia i zyskuje stan Ogłuchły na 1 minutę oraz stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 1}.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k10.</p>"
                 },
                 "Speak with Animals (Constant)": {
-                    "name": "Rozmowa ze Zwierzętami (Stałe)",
+                    "name": "Rozmowa ze Zwierzętami (stałe)",
                     "duration": "10 minut"
                 },
                 "Detect Alignment (Good Only) (At Will)": {
@@ -630,7 +630,7 @@
                     "description": "<p>Nakładasz na cel klątwę, przez którą sama jego obecność drażni i odpycha innych. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na cel.</p>\n<p><strong>Sukces</strong> Przez 10 minut przy każdym teście Oszustwa, Dyplomacji, Zastraszania lub Występów cel musi rzucić dwukrotnie i przyjąć gorszy wynik. Początkowe nastawienie napotykanych stworzeń do celu jest o jeden stopień gorsze (np. @UUID[Compendium.pf2e.conditionitems.Item.I1ffBVISxLr2gC4u]{Nieprzyjazny} zamiast @UUID[Compendium.pf2e.conditionitems.Item.fuG8dgthlDWfWjIA]{Obojętny}).</p>\n<p><strong>Porażka</strong> Jak przy sukcesie, ale efekt jest trwały.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale początkowe nastawienie napotykanych stworzeń do celu jest o dwa stopnie gorsze.</p>"
                 },
                 "Suggestion (At Will)": {
-                    "name": "Sugestia (Do woli)",
+                    "name": "Sugestia (do woli)",
                     "description": "<p>Trudno oprzeć się twoim słodkim słowom. Zaproponuj sposób działania, który wyda się celowi logiczny. Sugestia nie może prowadzić do samozniszczenia ani być w oczywisty sposób sprzeczna z interesem celu. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel. Cel zdaje sobie sprawę z próby przejęcia nad nim kontroli.</p>\n<p><strong>Sukces</strong> Zaklęcie nie wpływa na cel. Cel uważa, że to była zwykła rozmowa, i nie zdaje sobie sprawy z próby rzucenia na niego zaklęcia.</p>\n<p><strong>Porażka</strong> Cel natychmiast zaczyna stosować się do sugestii. Zaklęcie działa przez 1 minutę. Kończy się wcześniej, jeśli cel doprowadzi do końca konkretne zadanie lub jeśli dalsze działanie groziłoby samozniszczeniem albo innymi oczywistymi szkodami.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale podstawowy czas działania wynosi 1 godzinę.</p>\n<hr /><p><strong>Wzmocnienie (8. ranga)</strong> Możesz obrać za cel do 10 stworzeń.</p>"
                 },
                 "Misdirection (At Will) (Self Only)": {

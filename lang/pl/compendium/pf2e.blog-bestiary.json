@@ -46,8 +46,8 @@
                     "name": "Pierwotne Zaklęcia Wrodzone"
                 },
                 "Passwall": {
-                    "name": "Passwall",
-                    "description": "<p>You create a visible tunnel through the wall in the chosen area, replacing the area with empty space. If the wall is thicker than 10 feet, the tunnel ends 10 feet in. Even a small layer of metal in the wall prevents this spell from functioning. This spell doesn't reduce the integrity of the structure. When the spell ends, anyone inside the tunnel is shunted to the nearest exit.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The tunnel can be up to 20 feet deep. The areas of the wall that contain your tunnel's entrance appear completely normal (unless viewed with true seeing or a similar effect), despite the tunnel's existence. The tunnel's entrance functions as a solid wall, but you can specify a password or a trigger, allowing creatures to enter the tunnel freely.</p>"
+                    "name": "Przejście przez Ścianę",
+                    "description": "<p>W wybranym obszarze zastępujesz fragment ściany pustą przestrzenią, tworząc widoczny tunel. Jeśli ściana ma więcej niż 10 stóp grubości, tunel kończy się po 10 stopach. Nawet cienka warstwa metalu w ścianie uniemożliwia działanie zaklęcia. Zaklęcie nie osłabia konstrukcji. Po jego zakończeniu każde stworzenie w tunelu zostaje wypchnięte do najbliższego wyjścia.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Tunel może sięgać na głębokość 20 stóp. Fragmenty ściany kryjące wejście wyglądają zupełnie zwyczajnie, chyba że ktoś ogląda je za pomocą Prawdziwego Widzenia lub podobnego efektu. Wejście działa jak lita ściana, ale możesz ustalić hasło lub wyzwalacz pozwalający stworzeniom swobodnie wejść do tunelu.</p>"
                 },
                 "Glitterdust": {
                     "name": "Błyszczący Pył",
@@ -58,7 +58,7 @@
                     "description": "<p>Tworzysz iluzoryczny obraz nieruchomego obiektu. Cały obraz musi mieścić się w obszarze zaklęcia. Ruch w obrębie obrazu wygląda naturalnie, lecz sam obraz nie wydaje dźwięków ani nie ma zapachu. Woda w iluzorycznym wodospadzie będzie na przykład spadać bezgłośnie.</p>\n<p>Każde stworzenie, które dotknie obrazu lub użyje akcji Szukanie, by go zbadać, może spróbować przejrzeć iluzję.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Obraz wydaje odpowiednie dźwięki, ma naturalny zapach i jest wyczuwalny w dotyku. Zaklęcie zyskuje cechę „słuchowy”. Czas trwania wzrasta do 1 godziny.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Jak na 2. randze, lecz czas trwania jest nieograniczony.</p>"
                 },
                 "Speak with Animals (Constant)": {
-                    "name": "Rozmowa ze Zwierzętami (Stałe)",
+                    "name": "Rozmowa ze Zwierzętami (stałe)",
                     "duration": "10 minut"
                 },
                 "Dancing Lights": {
@@ -522,7 +522,7 @@
                     "name": "Tajemne Zaklęcia Wrodzone"
                 },
                 "Speak with Animals (Constant)": {
-                    "name": "Rozmowa ze Zwierzętami (Stałe)",
+                    "name": "Rozmowa ze Zwierzętami (stałe)",
                     "duration": "10 minut"
                 },
                 "Jaws": {
@@ -596,7 +596,7 @@
                     "description": "<p><strong>Wymagania</strong> Stworzenie jest dla zombie goblina  @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycone} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładnione}.</p>"
                 },
                 "Alchemical Rupture": {
-                    "name": "Rozerwanie Alchemiczne",
+                    "name": "Pęknięcie Komory Alchemicznej",
                     "description": "<p>Kiedy punkty wytrzymałości goblina zombie spadną do 0, urządzenie alchemiczne w jego brzuchu pęka. Rzuć 1k4 i sprawdź poniżej, jaki jest efekt:</p><table class=\"pf2e\"><thead><tr><th>[[/gmr 1d4 #Alchemical Rupture]]</th><th>Efekt alchemiczny</th></tr></thead><tbody><tr><td>1</td><td>stworzenia w @Template[emanation|distance:5] otrzymują obrażenia @Damage[1d3[persistent,acid]|options:area-damage]</td></tr><tr><td>2</td><td>stworzenia w promieniu 5 stóp otrzymują obrażenia @Damage[1d4[fire]|options:area-damage] (@Check[reflex|dc:16|basic|options:area-effect] rzut obronny)</td></tr><tr><td>3</td><td>stworzenia w promieniu 5 stóp otrzymują obrażenia @Damage[1d4[poison]|options:area-damage] (@Check[fortitude|dc:16|basic|options:area-effect] rzut obronny)</td></tr><tr><td>4</td><td>dym unosi się na wysokość 1,5 metra przez 1 rundę (stworzenia w tym obszarze są @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięte}, a wszystkie inne stworzenia są dla nich również przysłonięte)</td></tr></tbody></table>"
                 },
                 "Slow": {
@@ -626,7 +626,7 @@
                     "name": "Sztylet"
                 },
                 "Lesser Alchemist's Fire": {
-                    "name": "Ogień Alchemiczny Mniejszy"
+                    "name": "Ogień Alchemiczny (Mniejszy)"
                 },
                 "Lesser Acid Flask": {
                     "name": "Mniejsza Kolba Kwasu"
@@ -654,7 +654,7 @@
                 },
                 "Splint Mail": {
                     "name": "Zbroja Płytkowa",
-                    "description": "<p>Ten rodzaj zbroi to kolczuga wzmocniona elastycznymi, zazębiającymi się metalowymi płytkami, zwykle umieszczonymi na tułowiu, ramionach i nogach użytkownika. Pancerz tego typu wyposażony jest w wyściełaną zbroję (patrz wyżej) i parę rękawic.</p>"
+                    "description": "<p>Ta zbroja to kolczuga wzmocniona elastycznymi, zazębiającymi się metalowymi płytkami, które zwykle osłaniają tułów, ramiona i nogi. Do zbroi dołączono zakładaną pod spód przeszywalnicę (patrz wyżej) i parę rękawic.</p>"
                 },
                 "Hoof": {
                     "name": "Kopyto"
@@ -728,7 +728,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Stabilize": {
                     "name": "Stabilizacja",
@@ -782,11 +782,11 @@
                 },
                 "Dispel Magic": {
                     "name": "Rozproszenie Magii",
-                    "description": "<p>You unravel the magic behind a spell or effect. Attempt a counteract check against the target. If you succeed against a spell effect, you counteract it. If you succeed against a magic item, the item becomes a mundane item of its type for 10 minutes. This doesn't change the item's non-magical properties. If the target is an artifact or similar item, you automatically fail.</p>"
+                    "description": "<p>Rozplątujesz magiczne sploty podtrzymujące zaklęcie lub efekt. Wykonaj test przeciwdziałania przeciwko celowi. Przy sukcesie przeciwko efektowi zaklęcia skutecznie mu przeciwdziałasz. Jeśli test powiedzie się przeciwko magicznemu przedmiotowi, na 10 minut staje się on zwykłym przedmiotem swojego rodzaju. Jego niemagiczne właściwości pozostają bez zmian. Jeśli celem jest artefakt lub podobny przedmiot, automatycznie ponosisz porażkę.</p>"
                 },
                 "Illusory Creature": {
                     "name": "Iluzoryczne Stworzenie",
-                    "description": "<p>You create an illusory image of a Large or smaller creature. It generates the appropriate sounds, smells, and feels believable to the touch. If you and the image are ever farther than 500 feet apart, the spell ends.</p>\n<p>The image can't speak, but you can use your actions to speak through the creature, with the spell disguising your voice as appropriate. You might need to attempt a Deception or Performance check to mimic the creature, as determined by the GM. This is especially likely if you're trying to imitate a specific person and engage with someone that person knows.</p>\n<p>In combat, the illusion can use 2 actions per turn, which it uses when you Sustain the Spell. It uses your spell attack roll for attack rolls and your spell DC for its AC. Its saving throw modifiers are equal to your spell DC - 10. It is substantial enough that it can flank other creatures. If the image is hit by an attack or fails a save, the spell ends.</p>\n<p>The illusion can cause damage by making the target believe the illusion's attacks are real, but it cannot otherwise directly affect the physical world. If the illusory creature hits with a Strike, the target takes mental damage equal to 1d4 plus your spellcasting ability modifier. This is a mental effect. The illusion's Strikes are nonlethal. If the damage doesn't correspond to the image of the monster-for example, if an illusory Large dragon deals only 5 damage-the GM might allow the target to attempt a Perception check to disbelieve the spell as a free action. Any relevant resistances and weaknesses apply if the target thinks they do, as judged by the GM. For example, if the illusion wields a warhammer and attacks a creature resistant to bludgeoning damage, the creature would take less mental damage. However, illusory damage does not deactivate regeneration or trigger other effects that require a certain damage type. The GM should track illusory damage dealt by the illusion.</p>\n<p>Any creature that touches the image or uses the Seek action to examine it can attempt to disbelieve your illusion. When a creature disbelieves the illusion, it recovers from half the damage it had taken from it (if any) and doesn't take any further damage from it.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage of the image's Strikes increases by 1d4, and the maximum size of creature you can create increases by one (to a maximum of Gargantuan).</p>"
+                    "description": "<p>Tworzysz iluzję Dużego lub mniejszego stworzenia. Obraz wydaje odpowiednie dźwięki, ma właściwy zapach i jest przekonujący w dotyku. Jeśli odległość między tobą a obrazem przekroczy 500 stóp, zaklęcie wygasa.</p>\n<p>Obraz sam nie mówi, ale możesz poświęcić własne akcje, by przemówić jego ustami. Zaklęcie odpowiednio zmieni twój głos. MG może wymagać testu Oszustwa lub Występów, by naśladować stworzenie, zwłaszcza gdy podszywasz się pod konkretną osobę i rozmawiasz z jej znajomym.</p>\n<p>W walce iluzja może wykonać 2 akcje na turę. Wykonuje je, gdy Podtrzymujesz zaklęcie. Do swoich rzutów na atak iluzja używa twojego rzutu na atak zaklęciem. Jej KP jest równa twojemu ST zaklęć, a modyfikatory rzutów obronnych wynoszą tyle, ile twój ST zaklęć – 10. Iluzja jest na tyle namacalna, że może flankować inne stworzenia. Jeśli trafi ją atak lub nie zda rzutu obronnego, zaklęcie wygasa.</p>\n<p>Iluzja może zadawać obrażenia, przekonując cel, że jej ataki są prawdziwe. Poza tym nie może bezpośrednio wpływać na świat fizyczny. Gdy iluzoryczne stworzenie trafi Atakiem, cel otrzymuje obrażenia mentalne równe 1k4 plus modyfikator twojego atrybutu rzucania zaklęć. Jest to efekt mentalny. Ataki iluzji są nieśmiercionośne. Jeśli obrażenia nie odpowiadają wyglądowi potwora, np. iluzoryczny Duży smok zadaje tylko 5 obrażeń, MG może pozwolić celowi wykonać test Percepcji w ramach darmowej akcji, by przejrzeć iluzję. Uwzględnij odpowiednie odporności i podatności, jeśli zdaniem MG cel sądzi, że mają zastosowanie. Na przykład gdy iluzja atakuje młotem bojowym stworzenie odporne na obrażenia obuchowe, otrzymuje ono mniej obrażeń mentalnych. Iluzoryczne obrażenia nie wyłączają jednak regeneracji ani nie wywołują innych efektów wymagających określonego rodzaju obrażeń. MG powinien osobno zapisywać obrażenia zadane przez iluzję.</p>\n<p>Każde stworzenie, które dotknie iluzji lub użyje akcji Szukanie, by ją zbadać, może spróbować ją przejrzeć. Jeśli mu się uda, odzyskuje PW równe połowie otrzymanych od niej obrażeń i nie otrzymuje od niej dalszych obrażeń.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia zadawane przez Ataki iluzji wzrastają o 1k4. Możesz przedstawić stworzenie o jedną kategorię większe, maksymalnie Ogromne.</p>"
                 },
                 "Color Spray": {
                     "name": "Wachlarz Barw",
@@ -946,15 +946,15 @@
             "name": "Pr'rall",
             "items": {
                 "J8NSvH5EuQY6anjk": {
-                    "name": "Świątynny Miecz Uderzeń +1",
-                    "description": "<p>To ciężkie ostrze jest preferowane przez strażników miejsc kultu religijnego. Ma charakterystyczne ostrze w kształcie półksiężyca, które wydaje się być połączeniem sierpa i miecza. Często ma otwory wywiercone w ostrzu lub głowicy, dzięki czemu do broni można przymocować dzwonki lub inne święte drobiazgi jako pomoc w modlitwie lub medytacji.</p>"
+                    "name": "Świątynny Miecz +1 z Runą Uderzeń",
+                    "description": "<p>Ten ciężki miecz cenią strażnicy miejsc kultu. Charakterystyczna głownia w kształcie półksiężyca przypomina połączenie sierpa i miecza. W głowni lub głowicy rękojeści często wierci się otwory, by przytwierdzić do broni dzwoneczki lub inne drobne przedmioty kultu pomocne w modlitwie lub medytacji.</p>"
                 },
                 "GpZCmTxauX9RpNQO": {
                     "name": "Świątynny Miecz +1",
-                    "description": "<p>To ciężkie ostrze jest preferowane przez strażników miejsc kultu religijnego. Ma charakterystyczne ostrze w kształcie półksiężyca, które wydaje się być połączeniem sierpa i miecza. Często ma otwory wywiercone w ostrzu lub głowicy, dzięki czemu do broni można przymocować dzwonki lub inne święte drobiazgi jako pomoc w modlitwie lub medytacji.</p>"
+                    "description": "<p>Ten ciężki miecz cenią strażnicy miejsc kultu. Charakterystyczna głownia w kształcie półksiężyca przypomina połączenie sierpa i miecza. W głowni lub głowicy rękojeści często wierci się otwory, by przytwierdzić do broni dzwoneczki lub inne drobne przedmioty kultu pomocne w modlitwie lub medytacji.</p>"
                 },
                 "Mbp6WtHfMwW7RZE5": {
-                    "name": "Świątynny Miecz Uderzeń +1"
+                    "name": "Świątynny Miecz +1 z Runą Uderzeń"
                 },
                 "mwQwM7asul48nORT": {
                     "name": "Świątynny Miecz +1"
@@ -968,7 +968,7 @@
                     "description": "<p>Pr'rall może balansować na palcach, aby ostrożnie pokonywać przeszkody. Biegnie, a następnie wykonuje Krok lub wykonuje Krok, a następnie Biegnie, ignorując trudny teren podczas tego ruchu.</p>"
                 },
                 "Swift Sneak": {
-                    "name": "Błyskawiczne Skradanie",
+                    "name": "Błyskawiczne Skradanie się",
                     "description": "<p>Pr'rall porusza się z pełną prędkością podczas Skradania się.</p>"
                 },
                 "Double Slice": {
@@ -1068,7 +1068,7 @@
                     "description": "<p>Ruch wiewiórczego wichru nie wywołuje reakcji.</p>"
                 },
                 "Push 10 feet": {
-                    "name": "Pchnięcie 10 stóp"
+                    "name": "Popchnięcie o 10 stóp"
                 }
             }
         },
@@ -1126,11 +1126,11 @@
             "items": {
                 "7tbBugk6A0Qo30qZ": {
                     "name": "Ogień Alchemiczny (Mniejszy)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to połączenie lotnych cieczy, które zapalają się pod wpływem powietrza. Ogień alchemika zadaje 1k8 obrażeń od ognia, 1 trwałe obrażenie od ognia i 1 obrażenie od rozprysków ognia.</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to mieszanina lotnych cieczy, które zapalają się w kontakcie z powietrzem. Zadaje 1k8 obrażeń od ognia, 1 pkt. trwałych obrażeń od ognia i 1 pkt. obrażeń rozpryskowych od ognia.</p>"
                 },
                 "7cNLpFxybJh0J4uA": {
                     "name": "Ogień Alchemiczny (Mniejszy)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to połączenie lotnych cieczy, które zapalają się pod wpływem powietrza. Ogień alchemika zadaje 1k8 obrażeń od ognia, 1 trwałe obrażenie od ognia i 1 obrażenie od rozprysków ognia.</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to mieszanina lotnych cieczy, które zapalają się w kontakcie z powietrzem. Zadaje 1k8 obrażeń od ognia, 1 pkt. trwałych obrażeń od ognia i 1 pkt. obrażeń rozpryskowych od ognia.</p>"
                 },
                 "Thieves' Tools": {
                     "name": "Zestaw Narzędzi Złodzieja",
@@ -1143,7 +1143,7 @@
                     "name": "Krótki Łuk"
                 },
                 "Lesser Alchemist's Fire": {
-                    "name": "Ogień Alchemiczny Mniejszy"
+                    "name": "Ogień Alchemiczny (Mniejszy)"
                 },
                 "Mobility": {
                     "name": "Mobilność",

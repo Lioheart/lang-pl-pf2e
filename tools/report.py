@@ -11,7 +11,11 @@ else:
     from localize import ROOT, UI_FILES, leaves, read, unchanged_prose
 
 # Jedna lista dla indeksu nazw, wykazu postępu i kontroli powtórzeń.
-REVIEWED_BESTIARIES = ("abomination-vaults-bestiary", "age-of-ashes-bestiary")
+REVIEWED_BESTIARIES = (
+    "abomination-vaults-bestiary",
+    "age-of-ashes-bestiary",
+    "agents-of-edgewatch-bestiary",
+)
 
 # Osobne działy zachowują różne znaczenia tego samego angielskiego hasła.
 GLOSSARY_PACKS = (

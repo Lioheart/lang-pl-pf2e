@@ -114,7 +114,7 @@
                 },
                 "Wall of Stone": {
                     "name": "Ściana Kamieni",
-                    "description": "<p>You shape a wall of solid stone. You create a 1-inch-thick wall of stone up to 120 feet long, and 20 feet high. You can shape the wall's path, placing each 5 feet of the wall on the border between squares. The wall doesn't need to stand vertically, so you can use it to form a bridge or set of stairs, for example. You must conjure the wall in an unbroken open space so its edges don't pass through any creatures or objects, or the spell is lost. Each 5-foot-by-5-foot section of the wall has AC 10, Hardness 14, and 50 Hit Points, and it's immune to critical hits and precision damage. A destroyed section of the wall can be moved through, but the rubble created from it is difficult terrain.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The Hit Points of each section of the wall increase by 15.</p>"
+                    "description": "<p>Kształtujesz ścianę z litego kamienia o grubości 1 cala, długości do 120 stóp i wysokości 20 stóp. Możesz dowolnie wytyczyć jej przebieg, umieszczając każdy odcinek długości 5 stóp na granicy pól. Ściana nie musi stać pionowo, więc możesz utworzyć z niej na przykład most lub schody. Musisz ją utworzyć w nieprzerwanej wolnej przestrzeni, tak aby jej krawędzie nie przecinały żadnych stworzeń ani przedmiotów. W przeciwnym razie zaklęcie przepada. Każdy odcinek o wymiarach 5 × 5 stóp ma KP 10, Twardość 14 i 50 PW oraz niewrażliwość na trafienia krytyczne i obrażenia precyzyjne. Przez zniszczony odcinek można przejść, ale powstały gruz stanowi trudny teren.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Liczba PW każdego odcinka ściany wzrasta o 15.</p>"
                 },
                 "Weapon Storm": {
                     "name": "Burza Ostrzy",
@@ -324,7 +324,7 @@
                     "name": "Dishes"
                 },
                 "Slam": {
-                    "name": "Rozstrzaskanie"
+                    "name": "Uderzenie"
                 },
                 "Dish": {
                     "name": "Dish"
@@ -597,7 +597,7 @@
                     "name": "Pazur"
                 },
                 "dUKNUHl6zUilhtbR": {
-                    "name": "Wiedza Bardów",
+                    "name": "Wiedza Barda",
                     "description": "<p>Sphinxes are naturally curious, and their love of puzzles and mysteries leads them to gather information on a broad range of topics. Sphinxes have the @UUID[Compendium.pf2e.feats-srd.Item.uVXEZblPRuCyPRua]{Wiedza Bardów} bard feat, allowing them to Recall Knowledge on any topic.</p>"
                 },
                 "Aquatic Assault": {
@@ -613,7 +613,7 @@
                     "description": "<p>Once per day, Basiri can protect the necromantic wellspring by inscribing a magical sigil around the wellspring orrery. The first time a creature other than Basiri touches the orrery, that creature must succeed at a @Check[will|dc:41|traits:occult,spell,force,necromancy] save or be affected by @UUID[Compendium.pf2e.spells-srd.Item.PHVHBbdHeQRfjLmE]{Wybuch Dusz} (9th).</p>"
                 },
                 "NKBNpdXyOfdb8ITv": {
-                    "name": "Wiedza Bardów"
+                    "name": "Wiedza Barda"
                 }
             }
         },
@@ -796,7 +796,7 @@
                     "description": "<p>Buletta otrzymuje premię okolicznościową +1 do rzutów na atak i obrażenia zadawane szczękami w walce z określonym typem stworzeń, uznanym za jej ulubiony pokarm. O ile nie zaznaczono inaczej, ulubioną ofiarą buletty są niziołki. Elfy nigdy nie są ulubioną ofiarą buletty.</p>"
                 },
                 "Leaping Charge": {
-                    "name": "Skoczna Szarża",
+                    "name": "Szarża ze Skokiem",
                     "description": "<p>Buletta próbuje wykonać @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{Skok wzwyż} lub @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{Skok w dal}. Jeśli w szczytowym momencie skoku wzwyż lub na końcu skoku w dal znajduje się w sąsiedztwie wroga, może w tym momencie wykonać atak pazurami na wroga. Jeśli buletta skacze co najmniej 5 stóp w pionie lub co najmniej 20 stóp w poziomie, może wykonać dwa ataki pazurami zamiast jednego. Kara za wielokrotny atak buletty nie wzrasta, dopóki nie wykona on wszystkich ataków pazurami, które są częścią jego Skocznej Szarży.</p>"
                 },
                 "Powerful Jumper": {
@@ -940,7 +940,7 @@
         "Cleansing Hall": {
             "name": "Cleansing Hall",
             "disable": "<p>@Check[thievery|dc:48] (master) to deface the script without triggering, @Check[arcana|dc:47] (master) to redirect the magical energy, or @Check[religion|dc:46] (master) to quote Pharasmin prayers</p>",
-            "reset": "<p>Pułapka dezaktywuje się i resetuje po 1 minucie.</p>",
+            "reset": "<p>Po 1 minucie pułapka wyłącza się i ponownie uzbraja.</p>",
             "routine": "<p>(1 action) A wave of force flows down the hall from north to south, dealing @Damage[(3d10+20)[force]] damage to each creature in the corridor. Each creature must attempt a @Check[reflex|dc:40|basic]. On a failure, a creature is pushed back 5 feet (10 feet on a critical failure). If this movement would cause a creature to hit another creature, both creatures take @Damage[1d6[bludgeoning]] damage. If this movement would cause a creature to hit a force barrier, the creature takes @Damage[2d6[bludgeoning]] damage. Animals, plants, and worshippers of Pharasma are immune to this force damage.</p>",
             "stealth": "<p>(mistrz)</p>",
             "descriptionHazard": "<p>The hall's entry and exit seal with a force barrier, then waves of force surge through the hall.</p>",
@@ -1048,7 +1048,7 @@
                 },
                 "Fly": {
                     "name": "Lot",
-                    "description": "<p>The target can soar through the air, gaining a fly Speed equal to its Speed or 20 feet, whichever is greater.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The duration increases to 1 hour.</p>"
+                    "description": "<p>Cel może szybować w powietrzu, zyskując Szybkość lotu równą jego Szybkości lub 20 stóp, w zależności od tego, która wartość jest większa.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Czas trwania wzrasta do 1 godziny.</p>"
                 },
                 "Dream Message": {
                     "name": "Senna Wiadomość",
@@ -1069,7 +1069,7 @@
                 },
                 "See Invisibility": {
                     "name": "Widzenie Niewidzialności",
-                    "description": "<p>You can see @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny} creatures and objects. They appear to you as translucent shapes, and they are @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} to you.</p>\n<hr />\n<p><strong>Heightened (5th)</strong> The spell has a duration of 8 hours.</p>"
+                    "description": "<p>Widzisz stworzenia i przedmioty ze stanem @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}. Dostrzegasz ich półprzezroczyste zarysy, więc mają względem ciebie stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Czas trwania zaklęcia wynosi 8 godzin.</p>"
                 },
                 "Tree Shape": {
                     "name": "Tree Shape",
@@ -1250,7 +1250,7 @@
                 },
                 "Giant Scorpion Venom": {
                     "name": "Jad Olbrzymiego Skorpiona",
-                    "description": "<p>Scorpion venom is excruciating and its effects are somewhat debilitating.</p>\n<hr />\n<p><strong>Activate</strong> <span class=\"action-glyph\">2</span> Interact (Injury)</p>\n<p><strong>Saving Throw</strong> @Check[fortitude|dc:22]</p>\n<p><strong>Maximum Duration</strong> 6 rounds</p>\n<p><strong>Stage 1</strong> @Damage[1d10[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} (1 round)</p>\n<p><strong>Stage 2</strong> @Damage[2d10[poison]] damage and enfeebled 1 (1 round)</p>\n<p><strong>Stage 3</strong> @Damage[2d10[poison]] damage and enfeebled 2 (1 round)</p>"
+                    "description": "<p>Jad olbrzymiego skorpiona sprawia potworny ból i nieco osłabia ofiarę.</p>\n<hr />\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> Interakcja (zranienie)</p>\n<p><strong>Rzut obronny</strong> @Check[fortitude|dc:22]</p>\n<p><strong>Maksymalny czas trwania</strong> 6 rund</p>\n<p><strong>Etap 1</strong> @Damage[1d10[poison]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 runda)</p>\n<p><strong>Etap 2</strong> @Damage[2d10[poison]] obrażeń i Osłabiony 1 (1 runda)</p>\n<p><strong>Etap 3</strong> @Damage[2d10[poison]] obrażeń i Osłabiony 2 (1 runda)</p>"
                 },
                 "Assorted Jewelry": {
                     "name": "Assorted Jewelry"
@@ -1285,7 +1285,7 @@
                     "description": "<p>A rust hag's touch causes metal to rapidly rust and corrode. If the hag succeeds at a Strike with her claw, she deals @Damage[2d6[untyped]] damage (doubled on a critical hit) to a metal item the target is wearing or holding, ignoring its Hardness. If the hag hits an unattended metal item, the item takes this damage automatically. If a creature uses the Shield Block reaction with a metal shield against the hag's claw attack, the shield is automatically broken, but no other item is rusted on that attack. Objects made of skymetal, such as adamantine and orichalcum, are immune to rusting touch.</p>"
                 },
                 "Poison Lore": {
-                    "name": "Poison Lore"
+                    "name": "Wiedza o Truciznach"
                 }
             }
         },
@@ -1310,7 +1310,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Gut Lash": {
                     "name": "Gut Lash"
@@ -1513,7 +1513,7 @@
                 },
                 "Fly": {
                     "name": "Lot",
-                    "description": "<p>The target can soar through the air, gaining a fly Speed equal to its Speed or 20 feet, whichever is greater.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The duration increases to 1 hour.</p>"
+                    "description": "<p>Cel może szybować w powietrzu, zyskując Szybkość lotu równą jego Szybkości lub 20 stóp, w zależności od tego, która wartość jest większa.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Czas trwania wzrasta do 1 godziny.</p>"
                 },
                 "Resilient Sphere": {
                     "name": "Odporna Sfera",
@@ -1569,7 +1569,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "True Strike": {
                     "name": "Prawdziwy Atak",
@@ -2090,7 +2090,7 @@
                     "name": "Okultystyczne Zaklęcia Spontaniczne"
                 },
                 "Scrying": {
-                    "name": "Przepowiednia",
+                    "name": "Magiczna Obserwacja",
                     "description": "<p>Za pomocą magii szpiegujesz wybrane stworzenie. Magiczna Obserwacja działa jak @UUID[Compendium.pf2e.spells-srd.Item.zvKWclOZ7A53DObE]{Jasnowidzenie}, ale obraz jest mniej dokładny i nie wystarcza do użycia Teleportacji ani podobnych zaklęć. Zamiast w wybranym miejscu w promieniu 500 stóp oko pojawia się tuż nad celem. Możesz wskazać cel z imienia lub dotknąć jednej z jego rzeczy albo fragmentu jego ciała. Jeśli nie znasz celu osobiście, ST Magicznej Obserwacji jest niższy o 2. Jeśli nie znasz nawet tożsamości celu (na przykład masz tylko kieł nieznanego stworzenia znaleziony na miejscu zbrodni), ST jest niższy o 10. Efekt Magicznej Obserwacji zależy od wyniku rzutu obronnego celu na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie zawodzi, a cel zyskuje na nie tymczasową niewrażliwość na 1 tydzień. Cel widzi cię też przez chwilę i w przybliżeniu dowiaduje się, w jakim kierunku i jak daleko od niego się znajdujesz.</p>\n<p><strong>Sukces</strong> Zaklęcie zawodzi, a cel zyskuje na nie tymczasową niewrażliwość na 1 dzień.</p>\n<p><strong>Porażka</strong> Zaklęcie działa.</p>\n<p><strong>Krytyczna Porażka</strong> Zaklęcie działa, a gdy cel się porusza, oko podąża za nim, pokonując do 60 stóp na rundę.</p>"
                 },
                 "Rip the Spirit": {
@@ -2125,7 +2125,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Sigil": {
                     "name": "Znak",
@@ -2330,7 +2330,7 @@
                 },
                 "KE51uvHdZPBUiOMr": {
                     "name": "Brzytwa Bojowa",
-                    "description": "<p>Brzytwa bojowa to przerośnięta wersja narzędzia fryzjerskiego. Jest to krucha, ale niezwykle ostra broń, którą bardzo łatwo wsunąć do kieszeni lub rękawa.</p>"
+                    "description": "<p>Brzytwa bojowa to powiększona wersja narzędzia balwierza. Ta krucha, ale niezwykle ostra broń z łatwością mieści się w kieszeni lub rękawie.</p>"
                 },
                 "Black Onyx Gems": {
                     "name": "Black Onyx Gems"
@@ -2394,7 +2394,7 @@
                     "description": "<p>If the granite vulture's bonded vessel is destroyed, their spirit inhabits an inanimate skull-shaped receptacle. In this state, they're petrified and can take no actions other than to speak telepathically until they are Reconstituted. The spirit receptacle has 56 Hit Points (BT 14, Hardness 7).</p>"
                 },
                 "Inhabit Vessel": {
-                    "name": "Mieszkaniec Naczynia",
+                    "name": "Zasiedlenie Naczynia",
                     "description": "<p>The vulture touches and melds with their bonded vessel, bringing the statue to life. They can cease Inhabiting their Vessel by spending a single action, which has the concentrate trait. While Inhabiting the Vessel, they gain <strong>Immunities</strong> healing, nonlethal; <strong>Resistances</strong> physical 3 (except bludgeoning); and the following Strike.</p>"
                 },
                 "Spirit Body": {
@@ -2501,10 +2501,10 @@
                     }
                 },
                 "Shield Other": {
-                    "name": "Shield Other"
+                    "name": "Osłona Bliźniego"
                 },
                 "Speak with Animals (Constant)": {
-                    "name": "Rozmowa ze Zwierzętami (Stałe)",
+                    "name": "Rozmowa ze Zwierzętami (stałe)",
                     "duration": "10 minut"
                 },
                 "Jaws": {
@@ -2583,7 +2583,7 @@
                     "description": "<p>Stajesz się @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny} i tworzysz swoją iluzoryczną kopię. Gdy Podtrzymujesz zaklęcie, możesz w myślach pokierować jej działaniami w tej rundzie. Kopia zachowuje się, jakby dysponowała wszystkimi twoimi akcjami, choć nie może wpływać na otoczenie. Zarówno kopia, jak i twoja niewidzialność utrzymują się przez cały czas działania zaklęcia. Wrogie działanie nie kończy niewidzialności zapewnianej przez Zmylenie, podobnie jak w przypadku zaklęcia Niewidzialność 4. rangi. Stworzenie, które przejrzy iluzję, nie musi wiedzieć o twojej niewidzialności. Z kolei stworzenie, które widzi twoją niewidzialną postać, niekoniecznie wie, że kopia jest iluzją.</p>\n<p>Kiedy rzucasz zaklęcie, atakujesz lub w inny sposób wchodzisz w interakcję z innym stworzeniem, możesz w ramach tej akcji wykonać test Oszustwa przeciwko ST Percepcji obserwatorów, by przekonać ich, że akcję wykonała kopia. Nie zwiedziesz nikogo, kto wie, że kopia jest iluzją. Oszustwo zawodzi również wtedy, gdy jest oczywiste, że kopia nie mogła wykonać ataku. Możesz na przykład sprawić, że wystrzelony przez ciebie promień będzie wyglądał, jakby wyszedł z dłoni odpowiednio ustawionej kopii. Jeśli jednak zaatakujesz mieczem, gdy cel i kopia są po przeciwnych stronach pokoju, automatycznie ponosisz porażkę w teście Oszustwa.</p>"
                 },
                 "Scrying": {
-                    "name": "Przepowiednia",
+                    "name": "Magiczna Obserwacja",
                     "description": "<p>Za pomocą magii szpiegujesz wybrane stworzenie. Magiczna Obserwacja działa jak @UUID[Compendium.pf2e.spells-srd.Item.zvKWclOZ7A53DObE]{Jasnowidzenie}, ale obraz jest mniej dokładny i nie wystarcza do użycia Teleportacji ani podobnych zaklęć. Zamiast w wybranym miejscu w promieniu 500 stóp oko pojawia się tuż nad celem. Możesz wskazać cel z imienia lub dotknąć jednej z jego rzeczy albo fragmentu jego ciała. Jeśli nie znasz celu osobiście, ST Magicznej Obserwacji jest niższy o 2. Jeśli nie znasz nawet tożsamości celu (na przykład masz tylko kieł nieznanego stworzenia znaleziony na miejscu zbrodni), ST jest niższy o 10. Efekt Magicznej Obserwacji zależy od wyniku rzutu obronnego celu na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie zawodzi, a cel zyskuje na nie tymczasową niewrażliwość na 1 tydzień. Cel widzi cię też przez chwilę i w przybliżeniu dowiaduje się, w jakim kierunku i jak daleko od niego się znajdujesz.</p>\n<p><strong>Sukces</strong> Zaklęcie zawodzi, a cel zyskuje na nie tymczasową niewrażliwość na 1 dzień.</p>\n<p><strong>Porażka</strong> Zaklęcie działa.</p>\n<p><strong>Krytyczna Porażka</strong> Zaklęcie działa, a gdy cel się porusza, oko podąża za nim, pokonując do 60 stóp na rundę.</p>"
                 },
                 "Prying Eye": {
@@ -2596,7 +2596,7 @@
                 },
                 "Fly": {
                     "name": "Lot",
-                    "description": "<p>The target can soar through the air, gaining a fly Speed equal to its Speed or 20 feet, whichever is greater.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The duration increases to 1 hour.</p>"
+                    "description": "<p>Cel może szybować w powietrzu, zyskując Szybkość lotu równą jego Szybkości lub 20 stóp, w zależności od tego, która wartość jest większa.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Czas trwania wzrasta do 1 godziny.</p>"
                 },
                 "Modify Memory": {
                     "name": "Modyfikacja Pamięci",
@@ -2652,7 +2652,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Soothe": {
                     "name": "Ukojenie",
@@ -2725,7 +2725,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -2744,7 +2744,7 @@
             "name": "Hungering Growth",
             "items": {
                 "Slam": {
-                    "name": "Rozstrzaskanie"
+                    "name": "Uderzenie"
                 },
                 "Part of the Attic": {
                     "name": "Part of the Attic",
@@ -2802,7 +2802,7 @@
                 },
                 "Project Image": {
                     "name": "Projekcja Obrazu",
-                    "description": "<p>You project an illusory image of yourself. You must stay within range of the image, and if at any point you can't see the image, the spell ends. Whenever you Cast a Spell other than one whose area is an emanation, you can cause the spell effect to originate from either yourself or the image. Because the image is an illusion, it can't benefit from spells, though visual manifestations of the spell appear. The image has the same AC and saves as you. If it is hit by an attack or fails a save, the spell ends.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The maximum duration you can Sustain the Spell increases to 10 minutes.</p>"
+                    "description": "<p>Tworzysz iluzoryczny obraz siebie. Musisz pozostawać w jego zasięgu. Jeśli choć na chwilę stracisz obraz z oczu, zaklęcie się kończy. Ilekroć Rzucasz Zaklęcie, którego obszar nie jest emanacją, możesz sprawić, by jego efekt miał początek w tobie albo w obrazie. Jako iluzja obraz nie może czerpać korzyści z zaklęć, choć widać na nim ich wizualne przejawy. Obraz ma takie same KP i rzuty obronne jak ty. Jeśli trafi go atak lub nie zda rzutu obronnego, zaklęcie się kończy.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Maksymalny czas Podtrzymywania zaklęcia wydłuża się do 10 minut.</p>"
                 },
                 "Reverse Gravity": {
                     "name": "Odwrócenie Grawitacji",
@@ -2829,7 +2829,7 @@
                 },
                 "Fly": {
                     "name": "Lot",
-                    "description": "<p>The target can soar through the air, gaining a fly Speed equal to its Speed or 20 feet, whichever is greater.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The duration increases to 1 hour.</p>"
+                    "description": "<p>Cel może szybować w powietrzu, zyskując Szybkość lotu równą jego Szybkości lub 20 stóp, w zależności od tego, która wartość jest większa.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Czas trwania wzrasta do 1 godziny.</p>"
                 },
                 "Suggestion": {
                     "name": "Sugestia",
@@ -2875,7 +2875,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Shroud of Night": {
                     "name": "Całun Nocy",
@@ -2992,7 +2992,7 @@
                     "name": "Telepatia 100 stóp"
                 },
                 "hAQUQuH4rotLGV93": {
-                    "name": "Wiedza Bardów",
+                    "name": "Wiedza Barda",
                     "description": "<p>Intellect assemblages are created from the thoughts and memories of hundreds of individuals, providing them a near limitless collection of data to pull from. Intellect assemblages have access to Bardic Lore, a special Lore skill allowing them to Recall Knowledge on any topic.</p>"
                 },
                 "Thoughtsense 100 feet": {
@@ -3011,7 +3011,7 @@
                     "description": "<p>When the intellect assemblage gets a critical hit with a fist or memory shard Strike, the target is also @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} for [[/gmr 1d4 #Confusion Duration]]{1d4 rounds}, as the memories stored in the assemblage's thought shards overwhelm the target's psyche.</p>"
                 },
                 "Y2DI9Wc13k5UjDtg": {
-                    "name": "Wiedza Bardów"
+                    "name": "Wiedza Barda"
                 }
             }
         },
@@ -3166,7 +3166,7 @@
                 },
                 "Project Image": {
                     "name": "Projekcja Obrazu",
-                    "description": "<p>You project an illusory image of yourself. You must stay within range of the image, and if at any point you can't see the image, the spell ends. Whenever you Cast a Spell other than one whose area is an emanation, you can cause the spell effect to originate from either yourself or the image. Because the image is an illusion, it can't benefit from spells, though visual manifestations of the spell appear. The image has the same AC and saves as you. If it is hit by an attack or fails a save, the spell ends.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The maximum duration you can Sustain the Spell increases to 10 minutes.</p>"
+                    "description": "<p>Tworzysz iluzoryczny obraz siebie. Musisz pozostawać w jego zasięgu. Jeśli choć na chwilę stracisz obraz z oczu, zaklęcie się kończy. Ilekroć Rzucasz Zaklęcie, którego obszar nie jest emanacją, możesz sprawić, by jego efekt miał początek w tobie albo w obrazie. Jako iluzja obraz nie może czerpać korzyści z zaklęć, choć widać na nim ich wizualne przejawy. Obraz ma takie same KP i rzuty obronne jak ty. Jeśli trafi go atak lub nie zda rzutu obronnego, zaklęcie się kończy.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Maksymalny czas Podtrzymywania zaklęcia wydłuża się do 10 minut.</p>"
                 },
                 "Disintegrate": {
                     "name": "Dezintegracja",
@@ -3186,7 +3186,7 @@
                 },
                 "Fly": {
                     "name": "Lot",
-                    "description": "<p>The target can soar through the air, gaining a fly Speed equal to its Speed or 20 feet, whichever is greater.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The duration increases to 1 hour.</p>"
+                    "description": "<p>Cel może szybować w powietrzu, zyskując Szybkość lotu równą jego Szybkości lub 20 stóp, w zależności od tego, która wartość jest większa.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Czas trwania wzrasta do 1 godziny.</p>"
                 },
                 "Private Sanctum": {
                     "name": "Prywatne Sanktuarium",
@@ -3237,7 +3237,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "True Strike": {
                     "name": "Prawdziwy Atak",
@@ -3342,12 +3342,12 @@
                 },
                 "Shadow Siphon": {
                     "name": "Syfon Cienia",
-                    "description": "<p><strong>Trigger</strong> A spell or magical effect deals damage.</p>\n<hr />\n<p>Exchanging material energy with that of the Shadow Plane, you transform the triggering spell into a partially illusory version of itself. Attempt to counteract the target spell. If the attempt is successful, any creatures that would be damaged by the spell instead take only half as much damage, but the spell otherwise works as normal. Treat shadow siphon's counteract rank as 2 higher for this attempt.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Zaklęcie lub efekt magiczny zadaje obrażenia.</p>\n<hr />\n<p>Zastępujesz energię materialną energią Podświata, zmieniając wyzwalające zaklęcie w częściowo iluzoryczną wersję samego siebie. Spróbuj mu przeciwdziałać. Przy sukcesie wszystkie stworzenia, którym zaklęcie zadałoby obrażenia, otrzymują tylko ich połowę. Poza tym zaklęcie działa normalnie. Na potrzeby tej próby traktuj rangę przeciwdziałania Syfonu Cienia jako wyższą o 2.</p>"
                 },
                 "Shadow Walk": {
-                    "name": "Shadow Walk",
-                    "description": "<p>You access the Shadow Plane, using its warped nature to spread your travels. The targets enter the edge of the Shadow Plane where it borders the Material Plane. Targets can't see the Material Plane while on the Shadow Plane (although elements of that plane can sometimes be a hazy reflection of the Material Plane). While on the Shadow Plane, the targets are exposed to potential encounters with that plane's denizens. The shadows on the border between the planes bend space, speeding up your movement with respect to the Material Plane. Every 3 minutes the targets travel along this border, they move as far as they would through the Material Plane in 1 hour. At any point, a target can Dismiss the spell's effects, although this affects only that target. The shadow bending is inexact, so when the spell ends, the targets appear roughly 1 mile from their intended location on the Material Plane (though those who are traveling together and Dismiss the spell at the same point on the Plane of Shadow appear together).</p>",
-                    "target": "ty i do 9 dotkniętych chętnych istot"
+                    "name": "Wędrówka przez Cienie",
+                    "description": "<p>Otwierasz przejście do Podświata i wykorzystujesz jego wypaczoną naturę, by przyspieszyć podróż. Cele trafiają na skraj Podświata, gdzie graniczy on z Planem Materialnym. Z Podświata nie widać Planu Materialnego, choć niektóre elementy Podświata bywają jego mglistym odbiciem. Podczas podróży cele mogą natknąć się na mieszkańców Podświata. Cienie na granicy obu planów zakrzywiają przestrzeń, przyspieszając wasz ruch względem Planu Materialnego. W ciągu każdych 3 minut wędrówki wzdłuż tej granicy cele pokonują taką odległość, jaką na Planie Materialnym przebyłyby w 1 godzinę. Każdy cel może w dowolnej chwili Odwołać działanie zaklęcia na siebie. Zakrzywianie przestrzeni przez cienie jest niedokładne, więc po zakończeniu zaklęcia cele pojawiają się na Planie Materialnym w odległości około 1 mili od miejsca, do którego zmierzały. Cele podróżujące razem, które Odwołają zaklęcie w tym samym miejscu w Podświecie, pojawiają się razem.</p>",
+                    "target": "ty i maksymalnie 9 dotkniętych chętnych stworzeń"
                 },
                 "Tongues (Constant)": {
                     "name": "Języki (stałe)"
@@ -3362,7 +3362,7 @@
                 },
                 "Fly": {
                     "name": "Lot",
-                    "description": "<p>The target can soar through the air, gaining a fly Speed equal to its Speed or 20 feet, whichever is greater.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The duration increases to 1 hour.</p>"
+                    "description": "<p>Cel może szybować w powietrzu, zyskując Szybkość lotu równą jego Szybkości lub 20 stóp, w zależności od tego, która wartość jest większa.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Czas trwania wzrasta do 1 godziny.</p>"
                 },
                 "Telepathy": {
                     "name": "Telepatia",
@@ -3623,7 +3623,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Telekinetic Projectile": {
                     "name": "Telekinetyczny Pocisk",
@@ -3701,11 +3701,11 @@
                 },
                 "Wall of Stone": {
                     "name": "Ściana Kamieni",
-                    "description": "<p>You shape a wall of solid stone. You create a 1-inch-thick wall of stone up to 120 feet long, and 20 feet high. You can shape the wall's path, placing each 5 feet of the wall on the border between squares. The wall doesn't need to stand vertically, so you can use it to form a bridge or set of stairs, for example. You must conjure the wall in an unbroken open space so its edges don't pass through any creatures or objects, or the spell is lost. Each 5-foot-by-5-foot section of the wall has AC 10, Hardness 14, and 50 Hit Points, and it's immune to critical hits and precision damage. A destroyed section of the wall can be moved through, but the rubble created from it is difficult terrain.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The Hit Points of each section of the wall increase by 15.</p>"
+                    "description": "<p>Kształtujesz ścianę z litego kamienia o grubości 1 cala, długości do 120 stóp i wysokości 20 stóp. Możesz dowolnie wytyczyć jej przebieg, umieszczając każdy odcinek długości 5 stóp na granicy pól. Ściana nie musi stać pionowo, więc możesz utworzyć z niej na przykład most lub schody. Musisz ją utworzyć w nieprzerwanej wolnej przestrzeni, tak aby jej krawędzie nie przecinały żadnych stworzeń ani przedmiotów. W przeciwnym razie zaklęcie przepada. Każdy odcinek o wymiarach 5 × 5 stóp ma KP 10, Twardość 14 i 50 PW oraz niewrażliwość na trafienia krytyczne i obrażenia precyzyjne. Przez zniszczony odcinek można przejść, ale powstały gruz stanowi trudny teren.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Liczba PW każdego odcinka ściany wzrasta o 15.</p>"
                 },
                 "Stoneskin": {
-                    "name": "Stoneskin",
-                    "description": "<p>The target's skin hardens like stone. It gains resistance 5 to physical damage, except adamantine. Each time the target is hit by a bludgeoning, piercing, or slashing attack, stoneskin's duration decreases by 1 minute.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> The resistance increases to 10.</p>\n<p><strong>Heightened (8th)</strong> The resistance increases to 15.</p>\n<p><strong>Heightened (10th)</strong> The resistance increases to 20.</p>"
+                    "name": "Kamienna Skóra",
+                    "description": "<p>Skóra celu twardnieje niczym kamień. Cel zyskuje odporność 5 na obrażenia fizyczne z wyjątkiem zadawanych adamantyną. Każde trafienie celu atakiem obuchowym, kłutym lub ciętym skraca czas trwania Kamiennej Skóry o 1 minutę.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Odporność wzrasta do 10.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Odporność wzrasta do 15.</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Odporność wzrasta do 20.</p>"
                 },
                 "Dream Message": {
                     "name": "Senna Wiadomość",
@@ -3727,7 +3727,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "aXrZV98faef4piBX": {
                     "name": "Lekka Buława"
@@ -3902,7 +3902,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "True Strike": {
                     "name": "Prawdziwy Atak",
@@ -3922,7 +3922,7 @@
                     "name": "Bolas"
                 },
                 "DR7EKIvFEexu92yS": {
-                    "name": "Wiedza Bardów",
+                    "name": "Wiedza Barda",
                     "description": "<p>Lasheeli can use Bardic Lore to Recall Knowledge on any topic.</p>"
                 },
                 "Cautionary Tale": {
@@ -3938,7 +3938,7 @@
                     "description": "<p>If a reaction would disrupt Lasheeli's spellcasting, she attempts a @Check[flat|dc:15]; on a success, the spell isn't disrupted.</p>"
                 },
                 "CYgmnellsZOTsXPx": {
-                    "name": "Wiedza Bardów"
+                    "name": "Wiedza Barda"
                 },
                 "Holomog Lore": {
                     "name": "Holomog Lore"
@@ -3962,7 +3962,7 @@
                 },
                 "Unfathomable Song": {
                     "name": "Niezgłębiona Pieśń",
-                    "description": "<p>Fleeting notes of a strange and unnatural song fill the air, overtaking the mind. Each target must attempt a Will save when you cast the spell, and again the first time you Sustain this Spell each round. A creature needs to attempt only one save against the song each round, and you have to keep the same targets when you Sustain the Spell.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected, can't be affected on subsequent rounds, and is temporarily immune for 1 minute.</p>\n<p><strong>Success</strong> The target is unaffected this round, but it can be affected on subsequent rounds.</p>\n<p><strong>Failure</strong> Roll 1d4 on the table below.</p>\n<p><strong>Critical Failure</strong> Roll 1d4+1 on the table below.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Result</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>The target is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2}</td>\n</tr>\n<tr>\n<td>2</td>\n<td>The target is @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} for 1 round</td>\n</tr>\n<tr>\n<td>3</td>\n<td>The target is @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 4} for 1 round</td>\n</tr>\n<tr>\n<td>4</td>\n<td>The target is @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} for 1 round</td>\n</tr>\n<tr>\n<td>5</td>\n<td>The target is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony} for 1 round and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} for an unlimited duration</td>\n</tr>\n</tbody>\n</table>"
+                    "description": "<p>Ulotne dźwięki dziwnej, nienaturalnej pieśni wypełniają powietrze i opanowują umysły. Każdy cel musi wykonać rzut obronny na Wolę, gdy rzucasz zaklęcie, a następnie gdy po raz pierwszy w każdej rundzie je Podtrzymujesz. Każde stworzenie wykonuje tylko jeden rzut obronny przeciwko pieśni na rundę. Podtrzymując zaklęcie, musisz zachować te same cele.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Pieśń nie działa na cel w tej ani w kolejnych rundach. Cel zyskuje na nią tymczasową niewrażliwość na 1 minutę.</p>\n<p><strong>Sukces</strong> Pieśń nie działa na cel w tej rundzie, ale może na niego wpłynąć w kolejnych.</p>\n<p><strong>Porażka</strong> Rzuć 1k4 i sprawdź wynik w poniższej tabeli.</p>\n<p><strong>Krytyczna Porażka</strong> Rzuć 1k4+1 i sprawdź wynik w poniższej tabeli.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Wynik</th>\n<th>Efekt</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2}</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} na 1 rundę</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 4} na 1 rundę</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} na 1 rundę</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony} na 1 rundę i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} na czas nieograniczony</td>\n</tr>\n</tbody>\n</table>"
                 },
                 "Plane Shift (Self And Locked Soul Only, To The Boneyard Only)": {
                     "name": "Plane Shift (Self And Locked Soul Only, To The Boneyard Only)",
@@ -4004,8 +4004,8 @@
                     "description": "<p>Wystrzeliwujesz płomienny promień światła nasycony świętą energią. Wykonaj atak dystansowy zaklęciem. Promień zadaje 5k6 obrażeń od ognia. Jeśli celem jest czart lub nieumarły, zadajesz dodatkowo 5k6 obrażeń duchowych.</p>\n<p>Jeśli promień przechodzi przez obszar magicznej ciemności lub jego celem jest stworzenie objęte jej działaniem, <em>Palące Światło</em> próbuje przeciwdziałać ciemności. Aby ustalić, czy promień przechodzi przez obszar ciemności, poprowadź linię od siebie do celu zaklęcia.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje podwójne obrażenia od ognia, a jeśli jest czartem lub nieumarłym, również podwójne obrażenia duchowe.</p>\n<p><strong>Sukces</strong> Cel otrzymuje pełne obrażenia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia od ognia wzrastają o 2k6, a obrażenia duchowe zadawane czartom i nieumarłym wzrastają o 2k6.</p>\n<p>@Damage[((@item.level*2)-1)d6[spirit]]{Obrażenia duchowe zależne od rangi zaklęcia}</p>"
                 },
                 "Zone of Truth": {
-                    "name": "Zone of Truth",
-                    "description": "<p>You designate an area in which creatures are compelled to speak only truth. Creatures within or entering the area have difficulty lying. Each potentially affected creature must attempt a Will save when the spell is cast or when the creature first enters the area. It uses the results of this initial save if it leaves and reenters the area. Affected creatures are aware of this enchantment; therefore, they can avoid answering questions to which they would normally respond with a lie, or they can be evasive as long as they remain within the boundaries of the truth.</p>\n<hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes a -2 status penalty to Deception checks.</p>\n<p><strong>Failure</strong> The target can't speak any deliberate and intentional lies, and it takes a -2 status penalty to Deception checks.</p>\n<p><strong>Critical Failure</strong> The target can't speak any deliberate and intentional lies and takes a -4 status penalty to Deception checks.</p>"
+                    "name": "Strefa Prawdy",
+                    "description": "<p>Wyznaczasz obszar, w którym magia zmusza stworzenia do mówienia wyłącznie prawdy. Stworzeniom przebywającym w tym obszarze lub wchodzącym do niego trudno jest kłamać. Każde stworzenie, na które może zadziałać zaklęcie, musi wykonać rzut obronny na Wolę w chwili rzucenia zaklęcia lub przy pierwszym wejściu w obszar. Jeśli opuści obszar i wróci, nadal obowiązuje wynik pierwszego rzutu. Stworzenia poddane działaniu zaklęcia zdają sobie z tego sprawę. Mogą więc uchylić się od odpowiedzi na pytania, na które zwykle odpowiedziałyby kłamstwem, albo udzielać wymijających, lecz prawdziwych odpowiedzi.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel otrzymuje karę statusową –2 do testów Oszustwa.</p>\n<p><strong>Porażka</strong> Cel nie może świadomie skłamać i otrzymuje karę statusową –2 do testów Oszustwa.</p>\n<p><strong>Krytyczna Porażka</strong> Cel nie może świadomie skłamać i otrzymuje karę statusową –4 do testów Oszustwa.</p>"
                 },
                 "Calm Emotions": {
                     "name": "Uspokojenie Emocji",
@@ -4038,7 +4038,7 @@
                     "duration": "1 runda"
                 },
                 "Detect Alignment (Constant)": {
-                    "name": "Wykrycie Charakteru (Stałe)",
+                    "name": "Wykrycie Charakteru (stałe)",
                     "description": "<p>Twoje oczy rozbłyskują, gdy wyczuwasz aury charakteru. Wybierz chaos, zło, dobro lub praworządność. Wykrywasz aury odpowiadające wybranemu aspektowi charakteru. Dowiadujesz się jedynie, czy są obecne. Możesz pominąć stworzenia i efekty, o których wiesz, że mają taki charakter.</p>\n<p>Aurę charakteru mają tylko stworzenia na poziomie 6. lub wyższym. To ograniczenie nie dotyczy postaci rzucających zaklęcia boskie, nieumarłych ani istot ze Sfery Zewnętrznej.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Poznajesz położenie i siłę każdej aury.</p>"
                 },
                 "Detect Magic": {
@@ -4266,7 +4266,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Horn": {
                     "name": "Róg"
@@ -4466,7 +4466,7 @@
                     "name": "Długi Łuk Refleksyjny"
                 },
                 "Swift Sneak": {
-                    "name": "Błyskawiczne Skradanie",
+                    "name": "Błyskawiczne Skradanie się",
                     "description": "<p>The archer can move their full Speed while Sneaking.</p>"
                 },
                 "Spry Dodge": {
@@ -4633,7 +4633,7 @@
                 },
                 "Frost Vial (Moderate, Infused)": {
                     "name": "Frost Vial (Moderate, Infused)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">1</span> Atak</p>\n<hr />\n<p>Płynne odczynniki w tej fiolce szybko pochłaniają ciepło, gdy są wystawione na działanie powietrza. Fiolka z mrozem zadaje wymienione obrażenia od zimna i obrażenia od rozprysków zimna. W przypadku trafienia cel otrzymuje karę statusową do Szybkości do końca swojej następnej tury. Wiele rodzajów fiolek mrozu zapewnia także premię do rzutów ataku.</p>\n<p>Otrzymujesz premię +1 do rzutów ataku, bomba zadaje 2k6 obrażeń od zimna i 2 obrażenia od zimnego rozprysku, a cel otrzymuje karę –10 stóp.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.LdmzgBOTjCete4F7]{Efekt: Fiolka Mrozu}</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">1</span> Atak</p>\n<hr />\n<p>Płynne odczynniki w tej fiolce po zetknięciu z powietrzem gwałtownie pochłaniają ciepło. Fiolka mrozu zadaje podane obrażenia od zimna oraz obrażenia rozpryskowe od zimna. Przy trafieniu cel otrzymuje karę statusową do wszystkich Szybkości do końca swojej następnej tury. Wiele rodzajów fiolek mrozu zapewnia też premię z przedmiotu do rzutów na atak.</p>\n<p>Zyskujesz premię z przedmiotu +1 do rzutów na atak. Bomba zadaje 2k6 obrażeń od zimna oraz 2 pkt. obrażeń rozpryskowych od zimna, a kara dla celu wynosi –10 stóp.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.LdmzgBOTjCete4F7]{Efekt: Fiolka Mrozu}</p>"
                 },
                 "Alchemist's Tools": {
                     "name": "Zestaw Narzędzi Alchemika",
@@ -4692,7 +4692,7 @@
                     "description": "<p>Pesgahi jumps up to half his Speed. This movement doesn't trigger reactions.</p>"
                 },
                 "Poison Lore": {
-                    "name": "Poison Lore"
+                    "name": "Wiedza o Truciznach"
                 }
             }
         },
@@ -4793,7 +4793,7 @@
                 },
                 "Fly": {
                     "name": "Lot",
-                    "description": "<p>The target can soar through the air, gaining a fly Speed equal to its Speed or 20 feet, whichever is greater.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The duration increases to 1 hour.</p>"
+                    "description": "<p>Cel może szybować w powietrzu, zyskując Szybkość lotu równą jego Szybkości lub 20 stóp, w zależności od tego, która wartość jest większa.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Czas trwania wzrasta do 1 godziny.</p>"
                 },
                 "Harm": {
                     "name": "Krzywda",
@@ -4859,7 +4859,7 @@
                 },
                 "Fly": {
                     "name": "Lot",
-                    "description": "<p>The target can soar through the air, gaining a fly Speed equal to its Speed or 20 feet, whichever is greater.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The duration increases to 1 hour.</p>"
+                    "description": "<p>Cel może szybować w powietrzu, zyskując Szybkość lotu równą jego Szybkości lub 20 stóp, w zależności od tego, która wartość jest większa.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Czas trwania wzrasta do 1 godziny.</p>"
                 },
                 "Harm": {
                     "name": "Krzywda",
@@ -4917,7 +4917,7 @@
                 },
                 "Fly": {
                     "name": "Lot",
-                    "description": "<p>The target can soar through the air, gaining a fly Speed equal to its Speed or 20 feet, whichever is greater.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The duration increases to 1 hour.</p>"
+                    "description": "<p>Cel może szybować w powietrzu, zyskując Szybkość lotu równą jego Szybkości lub 20 stóp, w zależności od tego, która wartość jest większa.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Czas trwania wzrasta do 1 godziny.</p>"
                 },
                 "Harm": {
                     "name": "Krzywda",
@@ -4939,7 +4939,7 @@
                 },
                 "Skeleton Key": {
                     "name": "Klucz Szkieletowy",
-                    "description": "<p>A grinning skull tops the bow of this macabre key. This key can be used in place of thieves' tools when attempting to Pick a Lock, and it grants a +1 item bonus to the Thievery check.</p>\n<p>If the <em>skeleton key</em> becomes broken due to a critical failure on the check, it works as normal thieves' tools and loses its benefits until repaired.</p>\n<p><strong>Activate</strong> <span class=\"action-glyph\">F</span> Interact</p>\n<p><strong>Frequency</strong> once per day</p>\n<p><strong>Trigger</strong> You attempt to Pick a Lock but haven't rolled yet</p>\n<hr />\n<p><strong>Effect</strong> The key casts @UUID[Compendium.pf2e.spells-srd.Item.6Ot4N22t5tPD51BO]{Pukanie} on the lock you're trying to pick.</p>",
+                    "description": "<p>Uchwyt tego makabrycznego klucza wieńczy wyszczerzona czaszka. W ramach akcji Otwieranie Zamków możesz użyć tego klucza zamiast zestawu narzędzi złodzieja. Zapewnia ci on premię z przedmiotu +1 do testu Złodziejstwa.</p>\n<p>Jeśli wskutek krytycznej porażki w tym teście <em>klucz szkieletowy</em> się popsuje, do czasu naprawy działa jak zwykły zestaw narzędzi złodzieja i nie zapewnia dodatkowych korzyści.</p>\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">F</span> Interakcja</p>\n<p><strong>Częstotliwość</strong> raz dziennie</p>\n<p><strong>Wyzwalacz</strong> Próbujesz otworzyć zamek w ramach akcji Otwieranie Zamków, ale jeszcze nie wykonałeś rzutu.</p>\n<hr />\n<p><strong>Efekt</strong> Klucz rzuca zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.6Ot4N22t5tPD51BO]{Pukanie} na zamek, który próbujesz otworzyć.</p>",
                     "gmNote": "<p>Also the key to area <strong>F10</strong></p>"
                 },
                 "Soul Focus Gem": {
@@ -5037,7 +5037,7 @@
                 },
                 "Fly": {
                     "name": "Lot",
-                    "description": "<p>The target can soar through the air, gaining a fly Speed equal to its Speed or 20 feet, whichever is greater.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The duration increases to 1 hour.</p>"
+                    "description": "<p>Cel może szybować w powietrzu, zyskując Szybkość lotu równą jego Szybkości lub 20 stóp, w zależności od tego, która wartość jest większa.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Czas trwania wzrasta do 1 godziny.</p>"
                 },
                 "Harm": {
                     "name": "Krzywda",
@@ -5135,11 +5135,11 @@
                 },
                 "Fly": {
                     "name": "Lot",
-                    "description": "<p>The target can soar through the air, gaining a fly Speed equal to its Speed or 20 feet, whichever is greater.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The duration increases to 1 hour.</p>"
+                    "description": "<p>Cel może szybować w powietrzu, zyskując Szybkość lotu równą jego Szybkości lub 20 stóp, w zależności od tego, która wartość jest większa.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Czas trwania wzrasta do 1 godziny.</p>"
                 },
                 "Stoneskin": {
-                    "name": "Stoneskin",
-                    "description": "<p>The target's skin hardens like stone. It gains resistance 5 to physical damage, except adamantine. Each time the target is hit by a bludgeoning, piercing, or slashing attack, stoneskin's duration decreases by 1 minute.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> The resistance increases to 10.</p>\n<p><strong>Heightened (8th)</strong> The resistance increases to 15.</p>\n<p><strong>Heightened (10th)</strong> The resistance increases to 20.</p>"
+                    "name": "Kamienna Skóra",
+                    "description": "<p>Skóra celu twardnieje niczym kamień. Cel zyskuje odporność 5 na obrażenia fizyczne z wyjątkiem zadawanych adamantyną. Każde trafienie celu atakiem obuchowym, kłutym lub ciętym skraca czas trwania Kamiennej Skóry o 1 minutę.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Odporność wzrasta do 10.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Odporność wzrasta do 15.</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Odporność wzrasta do 20.</p>"
                 },
                 "Haste": {
                     "name": "Przyspieszenie",
@@ -5188,7 +5188,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "XBdKeJgKD1XZu54c": {
                     "name": "Sztylet"
@@ -5213,7 +5213,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Jaws": {
                     "name": "Szczęki"
@@ -5314,7 +5314,7 @@
                 },
                 "Fly": {
                     "name": "Lot",
-                    "description": "<p>The target can soar through the air, gaining a fly Speed equal to its Speed or 20 feet, whichever is greater.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The duration increases to 1 hour.</p>"
+                    "description": "<p>Cel może szybować w powietrzu, zyskując Szybkość lotu równą jego Szybkości lub 20 stóp, w zależności od tego, która wartość jest większa.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Czas trwania wzrasta do 1 godziny.</p>"
                 },
                 "Haste": {
                     "name": "Przyspieszenie",
@@ -5322,7 +5322,7 @@
                 },
                 "Shrink Item": {
                     "name": "Pomniejsz Przedmiot",
-                    "description": "<p>You shrink the target to roughly the size of a coin. This reduces it to negligible Bulk. You can Dismiss the spell, and the spell ends if you toss the object onto a solid surface. The object can't be used to attack or cause damage during the process of it returning to normal size. If there isn't room for the object to return to normal size when the spell ends, the spell's duration continues until the object is in a location large enough to accommodate its normal size.</p>"
+                    "description": "<p>Zmniejszasz cel mniej więcej do rozmiaru monety. Jego Masa staje się znikoma. Możesz Odwołać zaklęcie. Kończy się ono także, gdy rzucisz przedmiot na twardą powierzchnię. Gdy przedmiot odzyskuje zwykły rozmiar, nie można nim atakować ani zadawać obrażeń. Jeśli w chwili zakończenia zaklęcia brakuje miejsca na powrót do zwykłego rozmiaru, zaklęcie trwa, dopóki przedmiot nie znajdzie się w odpowiednio przestronnym miejscu.</p>"
                 },
                 "Hideous Laughter": {
                     "name": "Upiorny Śmiech",
@@ -5370,7 +5370,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Telekinetic Projectile": {
                     "name": "Telekinetyczny Pocisk",
@@ -5477,7 +5477,7 @@
                 },
                 "See Invisibility": {
                     "name": "Widzenie Niewidzialności",
-                    "description": "<p>You can see @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny} creatures and objects. They appear to you as translucent shapes, and they are @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} to you.</p>\n<hr />\n<p><strong>Heightened (5th)</strong> The spell has a duration of 8 hours.</p>"
+                    "description": "<p>Widzisz stworzenia i przedmioty ze stanem @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}. Dostrzegasz ich półprzezroczyste zarysy, więc mają względem ciebie stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Czas trwania zaklęcia wynosi 8 godzin.</p>"
                 },
                 "Alarm": {
                     "name": "Alarm",
@@ -5856,7 +5856,7 @@
                 },
                 "Death's Call": {
                     "name": "Zew Śmierci",
-                    "description": "<p><strong>Trigger</strong> A living creature within 20 feet of you dies, or an undead creature within 20 feet of you is destroyed.</p>\n<hr />\n<p>Seeing another pass from this world to the next invigorates you. You gain temporary Hit Points equal to the triggering creature's level plus your spellcasting ability modifier. If the triggering creature was undead, double the number of temporary Hit Points you gain. These last for the duration of the spell, and the spell ends if all the temporary Hit Points are depleted earlier.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> W promieniu 20 stóp od ciebie umiera żywe stworzenie lub w promieniu 20 stóp od ciebie zostaje zniszczony nieumarły.</p>\n<hr />\n<p>Widok kogoś, kto odchodzi w zaświaty, dodaje ci sił. Zyskujesz tymczasowe PW w liczbie równej sumie poziomu stworzenia, które wywołało reakcję, i twojego modyfikatora atrybutu rzucania zaklęć. Jeśli stworzenie było nieumarłym, podwój tę liczbę. Tymczasowe PW utrzymują się przez czas trwania zaklęcia. Jeśli stracisz je wszystkie wcześniej, zaklęcie wygasa.</p>"
                 },
                 "Disrupt Undead": {
                     "name": "Zakłócenie Nieumarłych",
@@ -5993,7 +5993,7 @@
                 },
                 "Dispel Magic (At will)": {
                     "name": "Dispel Magic (At will)",
-                    "description": "<p>You unravel the magic behind a spell or effect. Attempt a counteract check against the target. If you succeed against a spell effect, you counteract it. If you succeed against a magic item, the item becomes a mundane item of its type for 10 minutes. This doesn't change the item's non-magical properties. If the target is an artifact or similar item, you automatically fail.</p>"
+                    "description": "<p>Rozplątujesz magiczne sploty podtrzymujące zaklęcie lub efekt. Wykonaj test przeciwdziałania przeciwko celowi. Przy sukcesie przeciwko efektowi zaklęcia skutecznie mu przeciwdziałasz. Jeśli test powiedzie się przeciwko magicznemu przedmiotowi, na 10 minut staje się on zwykłym przedmiotem swojego rodzaju. Jego niemagiczne właściwości pozostają bez zmian. Jeśli celem jest artefakt lub podobny przedmiot, automatycznie ponosisz porażkę.</p>"
                 },
                 "Darkness": {
                     "name": "Ciemność",
@@ -6272,11 +6272,11 @@
                 },
                 "Fly": {
                     "name": "Lot",
-                    "description": "<p>The target can soar through the air, gaining a fly Speed equal to its Speed or 20 feet, whichever is greater.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The duration increases to 1 hour.</p>"
+                    "description": "<p>Cel może szybować w powietrzu, zyskując Szybkość lotu równą jego Szybkości lub 20 stóp, w zależności od tego, która wartość jest większa.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Czas trwania wzrasta do 1 godziny.</p>"
                 },
                 "Stoneskin": {
-                    "name": "Stoneskin",
-                    "description": "<p>The target's skin hardens like stone. It gains resistance 5 to physical damage, except adamantine. Each time the target is hit by a bludgeoning, piercing, or slashing attack, stoneskin's duration decreases by 1 minute.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> The resistance increases to 10.</p>\n<p><strong>Heightened (8th)</strong> The resistance increases to 15.</p>\n<p><strong>Heightened (10th)</strong> The resistance increases to 20.</p>"
+                    "name": "Kamienna Skóra",
+                    "description": "<p>Skóra celu twardnieje niczym kamień. Cel zyskuje odporność 5 na obrażenia fizyczne z wyjątkiem zadawanych adamantyną. Każde trafienie celu atakiem obuchowym, kłutym lub ciętym skraca czas trwania Kamiennej Skóry o 1 minutę.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Odporność wzrasta do 10.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Odporność wzrasta do 15.</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Odporność wzrasta do 20.</p>"
                 },
                 "Haste": {
                     "name": "Przyspieszenie",
@@ -6325,7 +6325,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "XBdKeJgKD1XZu54c": {
                     "name": "Sztylet"
@@ -6461,7 +6461,7 @@
                 },
                 "Zealous Conviction": {
                     "name": "Gorliwe Przekonanie",
-                    "description": "<p>You bypass your targets' rational minds, instilling them with unshakable conviction and zeal. The targets each gain 12 temporary Hit Points and a +2 status bonus to Will saves against mental effects, as their faith overrides the signals from their own bodies and minds. If you tell a target to do something, it must comply with your request, though if it would normally find the task repugnant, it can attempt a Will save at the end of its turn each round due to the cognitive dissonance. On a success, it ends the spell's effects on itself entirely.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.nemThuhp3praALY6]{Spell Effect: Zealous Conviction}</p>"
+                    "description": "<p>Omijasz racjonalny osąd celów, wpajając im niezachwianą pewność i zapał. Wiara zagłusza sygnały płynące z ich ciał i umysłów. Każdy cel zyskuje 12 tymczasowych PW i premię statusową +2 do rzutów obronnych na Wolę przeciwko efektom mentalnym. Jeśli polecisz celowi coś zrobić, musi cię posłuchać. Jeśli jednak zadanie normalnie budziłoby jego odrazę, wewnętrzny konflikt pozwala mu na koniec swojej tury w każdej rundzie wykonać rzut obronny na Wolę. Przy sukcesie zaklęcie całkowicie przestaje na niego działać.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.nemThuhp3praALY6]{Efekt Zaklęcia: Gorliwe Przekonanie}</p>"
                 },
                 "Tongues": {
                     "name": "Języki"
@@ -6539,7 +6539,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Small Bag of Ash Containing a Black Onyx Gem": {
                     "name": "Small Bag of Ash Containing a Black Onyx Gem"
@@ -6764,7 +6764,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Sigil": {
                     "name": "Znak",
@@ -7129,9 +7129,9 @@
                     "name": "Pierwotne Zaklęcia Wrodzone"
                 },
                 "Shadow Walk": {
-                    "name": "Shadow Walk",
-                    "description": "<p>You access the Shadow Plane, using its warped nature to spread your travels. The targets enter the edge of the Shadow Plane where it borders the Material Plane. Targets can't see the Material Plane while on the Shadow Plane (although elements of that plane can sometimes be a hazy reflection of the Material Plane). While on the Shadow Plane, the targets are exposed to potential encounters with that plane's denizens. The shadows on the border between the planes bend space, speeding up your movement with respect to the Material Plane. Every 3 minutes the targets travel along this border, they move as far as they would through the Material Plane in 1 hour. At any point, a target can Dismiss the spell's effects, although this affects only that target. The shadow bending is inexact, so when the spell ends, the targets appear roughly 1 mile from their intended location on the Material Plane (though those who are traveling together and Dismiss the spell at the same point on the Plane of Shadow appear together).</p>",
-                    "target": "ty i do 9 dotkniętych chętnych istot"
+                    "name": "Wędrówka przez Cienie",
+                    "description": "<p>Otwierasz przejście do Podświata i wykorzystujesz jego wypaczoną naturę, by przyspieszyć podróż. Cele trafiają na skraj Podświata, gdzie graniczy on z Planem Materialnym. Z Podświata nie widać Planu Materialnego, choć niektóre elementy Podświata bywają jego mglistym odbiciem. Podczas podróży cele mogą natknąć się na mieszkańców Podświata. Cienie na granicy obu planów zakrzywiają przestrzeń, przyspieszając wasz ruch względem Planu Materialnego. W ciągu każdych 3 minut wędrówki wzdłuż tej granicy cele pokonują taką odległość, jaką na Planie Materialnym przebyłyby w 1 godzinę. Każdy cel może w dowolnej chwili Odwołać działanie zaklęcia na siebie. Zakrzywianie przestrzeni przez cienie jest niedokładne, więc po zakończeniu zaklęcia cele pojawiają się na Planie Materialnym w odległości około 1 mili od miejsca, do którego zmierzały. Cele podróżujące razem, które Odwołają zaklęcie w tym samym miejscu w Podświecie, pojawiają się razem.</p>",
+                    "target": "ty i maksymalnie 9 dotkniętych chętnych stworzeń"
                 },
                 "Darkness (At Will)": {
                     "name": "Ciemność (do woli)",
@@ -7303,11 +7303,11 @@
                 },
                 "Fly": {
                     "name": "Lot",
-                    "description": "<p>The target can soar through the air, gaining a fly Speed equal to its Speed or 20 feet, whichever is greater.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The duration increases to 1 hour.</p>"
+                    "description": "<p>Cel może szybować w powietrzu, zyskując Szybkość lotu równą jego Szybkości lub 20 stóp, w zależności od tego, która wartość jest większa.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Czas trwania wzrasta do 1 godziny.</p>"
                 },
                 "Stoneskin": {
-                    "name": "Stoneskin",
-                    "description": "<p>The target's skin hardens like stone. It gains resistance 5 to physical damage, except adamantine. Each time the target is hit by a bludgeoning, piercing, or slashing attack, stoneskin's duration decreases by 1 minute.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> The resistance increases to 10.</p>\n<p><strong>Heightened (8th)</strong> The resistance increases to 15.</p>\n<p><strong>Heightened (10th)</strong> The resistance increases to 20.</p>"
+                    "name": "Kamienna Skóra",
+                    "description": "<p>Skóra celu twardnieje niczym kamień. Cel zyskuje odporność 5 na obrażenia fizyczne z wyjątkiem zadawanych adamantyną. Każde trafienie celu atakiem obuchowym, kłutym lub ciętym skraca czas trwania Kamiennej Skóry o 1 minutę.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Odporność wzrasta do 10.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Odporność wzrasta do 15.</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Odporność wzrasta do 20.</p>"
                 },
                 "Haste": {
                     "name": "Przyspieszenie",
@@ -7356,7 +7356,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "XBdKeJgKD1XZu54c": {
                     "name": "Sztylet"
@@ -7532,7 +7532,7 @@
                 },
                 "Wall of Ice": {
                     "name": "Ściana Lodu",
-                    "description": "<p>You sculpt an ice barrier that blocks sight and, once shattered, freezes foes. You create either a 1-foot-thick wall of ice in a straight line up to 60 feet long and 10 feet high (the wall doesn't have to be vertical, but it must be anchored on both sides to a solid surface) or a 1-foot-thick, 10-foot radius hemisphere of ice. The ice that makes up the wall is opaque. If you wish, the wall can be of a smaller length, height, or radius.</p>\n<p>You must create the wall in an unbroken open space so its edges don't pass through any creatures or objects, or the spell is lost. Each 10-foot-by-10-foot section of the wall has AC 10, Hardness 10, and 40 Hit Points, and it's immune to critical hits, cold damage, and precision damage. A section also has weakness to fire 15; a section of the wall destroyed by fire melts, evaporating into water and steam. A section destroyed by means other than fire leaves behind a chilling mass of ice that is difficult terrain and deals 2d6 cold damage to any creature passing through it.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The Hit Points of each section of the wall increase by 10, and the cold damage dealt to creatures crossing a destroyed section increases by 1d6.</p>"
+                    "description": "<p>Tworzysz lodową barierę, która zasłania widok, a po rozbiciu mrozi wrogów. Możesz utworzyć prostą ścianę lodu grubości 1 stopy, długości do 60 stóp i wysokości 10 stóp. Nie musi stać pionowo, ale musi być zakotwiczona z obu stron w solidnym podłożu. Możesz też utworzyć lodową półkulę o grubości 1 stopy i promieniu 10 stóp. Lód jest nieprzezroczysty. Jeśli chcesz, możesz zmniejszyć długość, wysokość lub promień ściany.</p>\n<p>Musisz utworzyć ścianę w nieprzerwanej wolnej przestrzeni, tak aby jej krawędzie nie przecinały żadnych stworzeń ani przedmiotów. W przeciwnym razie zaklęcie przepada. Każdy odcinek o wymiarach 10 × 10 stóp ma KP 10, Twardość 10 i 40 PW oraz niewrażliwość na trafienia krytyczne, obrażenia od zimna i obrażenia precyzyjne. Ma też podatność 15 na ogień. Odcinek zniszczony ogniem topi się i zmienia w wodę oraz parę. Po odcinku zniszczonym w inny sposób pozostaje mroźna masa lodu, która stanowi trudny teren i zadaje 2k6 obrażeń od zimna każdemu przechodzącemu przez nią stworzeniu.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Liczba PW każdego odcinka ściany wzrasta o 10, a obrażenia od zimna zadawane stworzeniom przechodzącym przez zniszczony odcinek o 1k6.</p>"
                 },
                 "Dimension Door": {
                     "name": "Drzwi Wymiarów",
@@ -7540,7 +7540,7 @@
                 },
                 "Fly": {
                     "name": "Lot",
-                    "description": "<p>The target can soar through the air, gaining a fly Speed equal to its Speed or 20 feet, whichever is greater.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The duration increases to 1 hour.</p>"
+                    "description": "<p>Cel może szybować w powietrzu, zyskując Szybkość lotu równą jego Szybkości lub 20 stóp, w zależności od tego, która wartość jest większa.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Czas trwania wzrasta do 1 godziny.</p>"
                 },
                 "Mind Reading": {
                     "name": "Czytanie Umysłu",
@@ -7656,7 +7656,7 @@
                 },
                 "Spectral Hand": {
                     "name": "Widmowa Dłoń",
-                    "description": "<p>You create a semicorporeal hand out of your essence that delivers touch spells for you. Whenever you Cast a Spell with a range of touch, you can have the hand crawl to a target within range along the ground, touch it, and then crawl back to you. When making a melee spell attack with the hand, you use your normal bonuses. The hand can move as far as it needs to within range. The hand has your AC and saves, but any damage to the hand destroys it and causes you to take 1d6 damage.</p>"
+                    "description": "<p>Z własnej esencji tworzysz półcielesną dłoń, która przekazuje w twoim imieniu zaklęcia dotykowe. Ilekroć Rzucasz Zaklęcie o zasięgu dotyku, możesz polecić dłoni, by podpełzła po ziemi do celu w zasięgu, dotknęła go, po czym przypełzła z powrotem do ciebie. Wykonując za pośrednictwem dłoni atak wręcz zaklęciem, korzystasz ze swoich zwykłych premii. Dłoń może pokonać dowolną odległość w granicach zasięgu zaklęcia. Ma taką samą KP i takie same rzuty obronne jak ty, ale dowolne obrażenia niszczą ją i sprawiają, że otrzymujesz 1k6 obrażeń.</p>"
                 },
                 "Chill Touch": {
                     "name": "Lodowaty Dotyk",
@@ -7682,7 +7682,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "True Strike": {
                     "name": "Prawdziwy Atak",
@@ -7833,7 +7833,7 @@
                 },
                 "Zealous Conviction": {
                     "name": "Gorliwe Przekonanie",
-                    "description": "<p>You bypass your targets' rational minds, instilling them with unshakable conviction and zeal. The targets each gain 12 temporary Hit Points and a +2 status bonus to Will saves against mental effects, as their faith overrides the signals from their own bodies and minds. If you tell a target to do something, it must comply with your request, though if it would normally find the task repugnant, it can attempt a Will save at the end of its turn each round due to the cognitive dissonance. On a success, it ends the spell's effects on itself entirely.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.nemThuhp3praALY6]{Spell Effect: Zealous Conviction}</p>"
+                    "description": "<p>Omijasz racjonalny osąd celów, wpajając im niezachwianą pewność i zapał. Wiara zagłusza sygnały płynące z ich ciał i umysłów. Każdy cel zyskuje 12 tymczasowych PW i premię statusową +2 do rzutów obronnych na Wolę przeciwko efektom mentalnym. Jeśli polecisz celowi coś zrobić, musi cię posłuchać. Jeśli jednak zadanie normalnie budziłoby jego odrazę, wewnętrzny konflikt pozwala mu na koniec swojej tury w każdej rundzie wykonać rzut obronny na Wolę. Przy sukcesie zaklęcie całkowicie przestaje na niego działać.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.nemThuhp3praALY6]{Efekt Zaklęcia: Gorliwe Przekonanie}</p>"
                 },
                 "Prying Eye": {
                     "name": "Wścibskie Oko",
@@ -7846,7 +7846,7 @@
                     "name": "Discern Lies (Constant)"
                 },
                 "Slam": {
-                    "name": "Rozstrzaskanie"
+                    "name": "Uderzenie"
                 },
                 "Tongue of Flame": {
                     "name": "Język Ognia"
@@ -7898,7 +7898,7 @@
                     "description": "<p>Nakładasz na cel klątwę, przez którą sama jego obecność drażni i odpycha innych. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na cel.</p>\n<p><strong>Sukces</strong> Przez 10 minut przy każdym teście Oszustwa, Dyplomacji, Zastraszania lub Występów cel musi rzucić dwukrotnie i przyjąć gorszy wynik. Początkowe nastawienie napotykanych stworzeń do celu jest o jeden stopień gorsze (np. @UUID[Compendium.pf2e.conditionitems.Item.I1ffBVISxLr2gC4u]{Nieprzyjazny} zamiast @UUID[Compendium.pf2e.conditionitems.Item.fuG8dgthlDWfWjIA]{Obojętny}).</p>\n<p><strong>Porażka</strong> Jak przy sukcesie, ale efekt jest trwały.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale początkowe nastawienie napotykanych stworzeń do celu jest o dwa stopnie gorsze.</p>"
                 },
                 "Suggestion (At Will)": {
-                    "name": "Sugestia (Do woli)",
+                    "name": "Sugestia (do woli)",
                     "description": "<p>Trudno oprzeć się twoim słodkim słowom. Zaproponuj sposób działania, który wyda się celowi logiczny. Sugestia nie może prowadzić do samozniszczenia ani być w oczywisty sposób sprzeczna z interesem celu. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel. Cel zdaje sobie sprawę z próby przejęcia nad nim kontroli.</p>\n<p><strong>Sukces</strong> Zaklęcie nie wpływa na cel. Cel uważa, że to była zwykła rozmowa, i nie zdaje sobie sprawy z próby rzucenia na niego zaklęcia.</p>\n<p><strong>Porażka</strong> Cel natychmiast zaczyna stosować się do sugestii. Zaklęcie działa przez 1 minutę. Kończy się wcześniej, jeśli cel doprowadzi do końca konkretne zadanie lub jeśli dalsze działanie groziłoby samozniszczeniem albo innymi oczywistymi szkodami.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale podstawowy czas działania wynosi 1 godzinę.</p>\n<hr /><p><strong>Wzmocnienie (8. ranga)</strong> Możesz obrać za cel do 10 stworzeń.</p>"
                 },
                 "Misdirection (At Will; Self Only)": {
@@ -7962,7 +7962,7 @@
                 },
                 "Shadow Siphon": {
                     "name": "Syfon Cienia",
-                    "description": "<p><strong>Trigger</strong> A spell or magical effect deals damage.</p>\n<hr />\n<p>Exchanging material energy with that of the Shadow Plane, you transform the triggering spell into a partially illusory version of itself. Attempt to counteract the target spell. If the attempt is successful, any creatures that would be damaged by the spell instead take only half as much damage, but the spell otherwise works as normal. Treat shadow siphon's counteract rank as 2 higher for this attempt.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Zaklęcie lub efekt magiczny zadaje obrażenia.</p>\n<hr />\n<p>Zastępujesz energię materialną energią Podświata, zmieniając wyzwalające zaklęcie w częściowo iluzoryczną wersję samego siebie. Spróbuj mu przeciwdziałać. Przy sukcesie wszystkie stworzenia, którym zaklęcie zadałoby obrażenia, otrzymują tylko ich połowę. Poza tym zaklęcie działa normalnie. Na potrzeby tej próby traktuj rangę przeciwdziałania Syfonu Cienia jako wyższą o 2.</p>"
                 },
                 "Blink": {
                     "name": "Migotanie",
@@ -7985,7 +7985,7 @@
                 },
                 "Spectral Hand": {
                     "name": "Widmowa Dłoń",
-                    "description": "<p>You create a semicorporeal hand out of your essence that delivers touch spells for you. Whenever you Cast a Spell with a range of touch, you can have the hand crawl to a target within range along the ground, touch it, and then crawl back to you. When making a melee spell attack with the hand, you use your normal bonuses. The hand can move as far as it needs to within range. The hand has your AC and saves, but any damage to the hand destroys it and causes you to take 1d6 damage.</p>"
+                    "description": "<p>Z własnej esencji tworzysz półcielesną dłoń, która przekazuje w twoim imieniu zaklęcia dotykowe. Ilekroć Rzucasz Zaklęcie o zasięgu dotyku, możesz polecić dłoni, by podpełzła po ziemi do celu w zasięgu, dotknęła go, po czym przypełzła z powrotem do ciebie. Wykonując za pośrednictwem dłoni atak wręcz zaklęciem, korzystasz ze swoich zwykłych premii. Dłoń może pokonać dowolną odległość w granicach zasięgu zaklęcia. Ma taką samą KP i takie same rzuty obronne jak ty, ale dowolne obrażenia niszczą ją i sprawiają, że otrzymujesz 1k6 obrażeń.</p>"
                 },
                 "Electric Arc": {
                     "name": "Łuk Elektryczny",
@@ -8002,11 +8002,11 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Wand of Manifold Missiles (3rd-Rank Spell)": {
-                    "name": "Różdżka Pocisków Manewrujących (Zaklęcie 3. Rangi)",
-                    "description": "<p>This wand features a carved dragon's head at its top and a polished metal sphere set in its midsection.</p>\n<p><strong>Activate</strong> Cast a Spell</p>\n<p><strong>Frequency</strong> Once per day, plus overcharge</p>\n<hr />\n<p><strong>Effect</strong> You cast @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} at 3rd rank.</p>\n<p>After you cast the spell, an additional missile or missiles are released from the wand at the start of each of your turns, as though you cast the 1-action version of <em>magic missile</em>. Choose targets each time. This lasts for 1 minute, until you're no longer wielding the wand, or until you try to activate the wand again.</p>\n<p><strong>Craft Requirements</strong> Supply a casting of <em>magic missile</em> of the appropriate rank.</p>"
+                    "name": "Różdżka Wielokrotnych Pocisków (Zaklęcie 3. Rangi)",
+                    "description": "<p>Różdżkę wieńczy rzeźbiona głowa smoka, a pośrodku jej trzonu osadzono wypolerowaną metalową kulę.</p>\n<p><strong>Aktywacja</strong> Rzuć Zaklęcie</p>\n<p><strong>Częstotliwość</strong> raz dziennie oraz po przeciążeniu</p>\n<hr />\n<p><strong>Efekt</strong> Rzucasz zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} 3. rangi.</p>\n<p>Na początku każdej z twoich kolejnych tur z różdżki wylatuje dodatkowy pocisk lub kilka pocisków, tak jak przy rzuceniu <em>magicznego pocisku</em> za 1 akcję. Za każdym razem wybierasz cele na nowo. Efekt trwa 1 minutę lub do chwili, gdy przestaniesz władać różdżką albo spróbujesz ją ponownie aktywować.</p>\n<p><strong>Wymagania przy wytwarzaniu</strong> Zapewnij jedno rzucenie zaklęcia <em>Magiczny Pocisk</em> odpowiedniej rangi.</p>"
                 },
                 "Jaws": {
                     "name": "Szczęki"
@@ -8027,7 +8027,7 @@
                     "description": "<p><strong>Requirements</strong> The ghast is adjacent to the corpse of a creature that died within the last hour.</p>\n<hr />\n<p><strong>Effect</strong> The ghast devours a chunk of the corpse and regains @Damage[6d6[healing]] Hit Points.</p>\n<p>It can regain Hit Points from any given corpse only once.</p>"
                 },
                 "Drain Wand": {
-                    "name": "Drain Wand",
+                    "name": "Wyczerpanie Różdżki",
                     "description": "<p><strong>Frequency</strong> once per day</p>\n<p><strong>Requirements</strong> Yulthruk hasn't acted yet on his turn</p>\n<hr />\n<p><strong>Effect</strong> On his turn Yulthruk can Cast a Spell he's prepared and already cast this day without spending a spell slot. Yulthruk must still meet the spell's other requirements.</p>"
                 },
                 "Ghast Fever": {
@@ -8092,7 +8092,7 @@
                 },
                 "Silence": {
                     "name": "Wyciszenie",
-                    "description": "<p>The target makes no sound, preventing creatures from noticing it using hearing or other senses alone. The target can't use sonic attacks, nor can it use actions with the auditory trait. This prevents it from casting spells that include verbal components.</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The spell effect emanates from the touched creature, silencing all sound in or passing through a 10- foot radius and preventing any auditory and sonic effects in the affected area. While within the radius, creatures are subject to the same effects as the target. Depending upon the position of the effect, a creature might notice the lack of sound reaching it (blocking off the noise coming from a party, for example).</p>"
+                    "description": "<p>Cel nie wydaje żadnych dźwięków, więc nie da się go wykryć za pomocą samego słuchu lub innych zmysłów. Nie może używać ataków dźwiękowych ani akcji z cechą „słuchowy”. Uniemożliwia mu to rzucanie zaklęć ze składnikami werbalnymi.</p>\n<hr />\n<p><strong>Wzmocnienie (4. ranga)</strong> Efekt zaklęcia emanuje z dotkniętego stworzenia. W promieniu 10 stóp wycisza wszystkie dźwięki powstające na tym obszarze lub przechodzące przez niego i uniemożliwia działanie wszelkich efektów słuchowych i dźwiękowych. Stworzenia w tym promieniu podlegają tym samym ograniczeniom co cel. Zależnie od położenia obszaru stworzenie może zauważyć, że pewne dźwięki do niego nie docierają, na przykład gdy zaklęcie tłumi odgłosy wydawane przez drużynę.</p>"
                 },
                 "Command": {
                     "name": "Rozkaz",
@@ -8121,7 +8121,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Touch of Undeath": {
                     "name": "Dotyk Nieśmierci",
@@ -8132,7 +8132,7 @@
                     "description": "<p>Sewn from several long strips of luxurious brown and black silk, this cloak grants you a +2 item bonus to Stealth checks as well as to Acrobatics checks to Maneuver in Flight. You can also use your feet to hang from any surface that can support your weight, without requiring any check, though you still must attempt Athletics checks to Climb in order to move around while inverted.</p>\n<hr />\n<p><strong>Activate</strong> <span class=\"action-glyph\">2</span> command, Interact</p>\n<p><strong>Frequency</strong> once per day</p>\n<hr />\n<p><strong>Effect</strong> You can either transform the cloak into bat-like wings that grant you a fly Speed of 30 feet for 10 minutes, or have the cloak turn you into a bat by casting a 4th-rank @UUID[Compendium.pf2e.spells-srd.Item.gfPjmG6Fe6D3MFjl]{Postać Szkodnika} spell on you.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.ioGzmVSmMGXWWBYb]{Effect: Cloak of the Bat}</p>",
                     "rules": {
                         "0": {
-                            "label": "Cloak of the Bat, Maneuver in Flight"
+                            "label": "Płaszcz Nietoperza, Manewr w locie"
                         }
                     }
                 },
@@ -8173,7 +8173,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Claw": {
                     "name": "Szczypce"
@@ -8209,7 +8209,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Jaws": {
                     "name": "Szczęki"
@@ -8234,7 +8234,7 @@
             "items": {
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "Jaws": {
                     "name": "Szczęki"
@@ -8272,11 +8272,11 @@
                 },
                 "Fly": {
                     "name": "Lot",
-                    "description": "<p>The target can soar through the air, gaining a fly Speed equal to its Speed or 20 feet, whichever is greater.</p>\n<hr />\n<p><strong>Heightened (7th)</strong> The duration increases to 1 hour.</p>"
+                    "description": "<p>Cel może szybować w powietrzu, zyskując Szybkość lotu równą jego Szybkości lub 20 stóp, w zależności od tego, która wartość jest większa.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Czas trwania wzrasta do 1 godziny.</p>"
                 },
                 "Stoneskin": {
-                    "name": "Stoneskin",
-                    "description": "<p>The target's skin hardens like stone. It gains resistance 5 to physical damage, except adamantine. Each time the target is hit by a bludgeoning, piercing, or slashing attack, stoneskin's duration decreases by 1 minute.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> The resistance increases to 10.</p>\n<p><strong>Heightened (8th)</strong> The resistance increases to 15.</p>\n<p><strong>Heightened (10th)</strong> The resistance increases to 20.</p>"
+                    "name": "Kamienna Skóra",
+                    "description": "<p>Skóra celu twardnieje niczym kamień. Cel zyskuje odporność 5 na obrażenia fizyczne z wyjątkiem zadawanych adamantyną. Każde trafienie celu atakiem obuchowym, kłutym lub ciętym skraca czas trwania Kamiennej Skóry o 1 minutę.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Odporność wzrasta do 10.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Odporność wzrasta do 15.</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Odporność wzrasta do 20.</p>"
                 },
                 "Haste": {
                     "name": "Przyspieszenie",
@@ -8325,11 +8325,11 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Slowed": {
                     "name": "Spowolniony",
-                    "description": "<p>Masz mniej akcji. Spowolnienie zawsze zawiera wartość. Gdy otrzymujesz swoje akcje na początku swojej tury, zmniejsz liczbę otrzymanych akcji o wartość Spowolnienia. Ponieważ Spowolnienie działa na początku twojej tury, nie tracisz natychmiast akcji, jeśli zostaniesz Spowolniony podczas swojej tury.</p>"
+                    "description": "<p>Masz do dyspozycji mniej akcji. Stan Spowolniony zawsze ma określoną wartość. Gdy odzyskujesz akcje, zmniejsz ich liczbę o wartość tego stanu. Akcje odzyskujesz na początku swojej tury, więc jeśli staniesz się Spowolniony w jej trakcie, nie tracisz akcji od razu.</p>"
                 },
                 "XBdKeJgKD1XZu54c": {
                     "name": "Sztylet"

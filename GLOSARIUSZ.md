@@ -551,6 +551,24 @@ Przy przenoszeniu tłumaczenia do innego bestiariusza porównaj cały angielski 
 
 W nazwach wyposażenia zachowaj oznaczenia w nawiasach kwadratowych. `[Infused]` wskazuje przedmiot nasycony, a `[Applied to 4 Bolts]` oznacza, że truciznę naniesiono na cztery bełty.
 
+## Agenci Edgewatch
+
+[Indeks EN → PL](glossary.json) obejmuje 184 nazwy z [bestiariusza Agentów Edgewatch](lang/pl/compendium/pf2e.agents-of-edgewatch-bestiary.json). Tytuł przygody jest zgodny z nazwą folderu w kompendium przeszłości postaci.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Black Whale / Black Whale Guard | Czarny Wieloryb / Strażnik Czarnego Wieloryba | Na karcie wariantu zachowaj oznaczenie (F3). Na żetonie wystarczy nazwa strażnika. |
+| Blackfingers / Father Skinsaw / Gray Master / Reaper of Reputation | Czarne Palce / Ojciec Skóropruj / Szary Mistrz / Żniwiarz Reputacji | To przydomki Norgorbera. W nazwach wyznawców stosuj formy „Akolita Czarnych Palców” i „Krawiec Skóropruja”. |
+| Blackfinger Blight / Blackfinger’s Prayer | Plaga Czarnych Palców / Modlitwa Czarnych Palców | Plaga to trucizna. Modlitwa to pułapka, która ją uwalnia. |
+| Rumormonger / Inkmaster | Plotkarz / Mistrz Atramentu | Mechaniczne Ramiona pomijają obie postacie przy wyborze celu. |
+| The Winder / Wind Up / Wind | Nakręcarka / Uruchomienie Mechanizmu / Nakręcanie | Pierwsza zdolność rozpoczyna spotkanie, druga aktywuje lub podtrzymuje działanie mechanicznych stworzeń. Pisane z łącznikiem *Wind-Up* na kartach samych konstruktów to Nakręcanie. |
+| Maelstrom / Cane of the Maelstrom | Zamęt / Laska Zamętu | Zachowaj też formę „Wiedza o Zamęcie”. |
+| Warpwave / Warpwaves | Fala Wypaczenia / Fale Wypaczenia | W opisie trafienia stosuj liczbę pojedynczą. Liczba mnoga to tytuł [tabeli losowej](lang/pl/compendium/pf2e.rollable-tables.json). |
+| Shock | Wstrząs Elektryczny | Tak nazywa się atak błędnego ognika. W ekwipunku *Shock* oznacza Runę Porażenia. |
+| The Rabbit Prince / Blade of the Rabbit Prince | Książę Królików / Ostrze Króliczego Księcia | Imię odpowiada nazwie karty Harrow. Miecz zachowuje nazwę z kompendium ekwipunku. |
+
+W nazwie `[Two Actions] Strumień Wody` zachowaj angielskie oznaczenie liczby akcji. W poleceniach rzutów można tłumaczyć podpis po `#`, np. `#Recharge Quill Cannon` na `#Odnowienie Działa na Kolce`.
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |

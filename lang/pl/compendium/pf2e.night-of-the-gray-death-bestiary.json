@@ -96,7 +96,7 @@
                     "description": "<p>A chakanaj knows when a creature within 30 feet lies unless that creature critically succeeds on its Perception check to lie to the chakanaj. This ability doesn't reveal the truth.</p>"
                 },
                 "Easy to Call": {
-                    "name": "Łatwy do Przywołania",
+                    "name": "Łatwe Przyzwanie",
                     "description": "<p>A sahkil's level is considered 2 lower for the purpose of being conjured by the @UUID[Compendium.pf2e.spells-srd.Item.2ykmAVKrsAWcazcC]{Wiążący Krąg} ritual (and potentially other rituals, at the GM's discretion), but is always free to attack or leave instead of negotiate unless the primary caster's check is a critical success.</p>"
                 },
                 "Retaliate": {
@@ -116,7 +116,7 @@
                     "description": "<p><strong>Requirements</strong> The chakanaj is Bonded with a Host</p>\n<hr />\n<p><strong>Effect</strong> the chakanaj removes itself from its host, peeling off the host's body and enters an adjacent space.</p>"
                 },
                 "Skip Between": {
-                    "name": "Zaskok",
+                    "name": "Przeskok między Planami",
                     "description": "<p>Chakanaj przemieszcza się z Planu Materialnego na Plan Eteryczny lub odwrotnie, z efektami @UUID[Compendium.pf2e.spells-srd.Item.D2nPKbIS67m9199U]{Eterycznego Wypadu}, z tym wyjątkiem, że efekt ma nieograniczony czas trwania i może zostać Odwołany. Przywołany sahkil nie może używać Zaskoku.</p>"
                 }
             }
@@ -165,7 +165,7 @@
                 },
                 "Project Image": {
                     "name": "Projekcja Obrazu",
-                    "description": "<p>You project an illusory image of yourself. You must stay within range of the image, and if at any point you can't see the image, the spell ends. Whenever you Cast a Spell other than one whose area is an emanation, you can cause the spell effect to originate from either yourself or the image. Because the image is an illusion, it can't benefit from spells, though visual manifestations of the spell appear. The image has the same AC and saves as you. If it is hit by an attack or fails a save, the spell ends.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The maximum duration you can Sustain the Spell increases to 10 minutes.</p>"
+                    "description": "<p>Tworzysz iluzoryczny obraz siebie. Musisz pozostawać w jego zasięgu. Jeśli choć na chwilę stracisz obraz z oczu, zaklęcie się kończy. Ilekroć Rzucasz Zaklęcie, którego obszar nie jest emanacją, możesz sprawić, by jego efekt miał początek w tobie albo w obrazie. Jako iluzja obraz nie może czerpać korzyści z zaklęć, choć widać na nim ich wizualne przejawy. Obraz ma takie same KP i rzuty obronne jak ty. Jeśli trafi go atak lub nie zda rzutu obronnego, zaklęcie się kończy.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Maksymalny czas Podtrzymywania zaklęcia wydłuża się do 10 minut.</p>"
                 },
                 "Warp Mind": {
                     "name": "Wypaczenie Umysłu",
@@ -176,8 +176,8 @@
                     "description": "<p>Drastycznie ograniczasz zdolności umysłowe celu. Cel musi wykonać rzut obronny na Wolę. Skutki klątwy można usunąć tylko za pomocą zaklęcia Zdjęcie Klątwy lub innego efektu wymierzonego w klątwy.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 2} na 1 rundę.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 4} na czas nieograniczony.</p>\n<p><strong>Krytyczna Porażka</strong> Intelekt celu na stałe spada poniżej poziomu intelektu zwierzęcia. Traktuj modyfikatory Charyzmy, Inteligencji i Mądrości celu tak, jakby wynosiły –5. Cel traci wszystkie zdolności klasowe wymagające sprawności umysłowej, w tym zdolność rzucania jakichkolwiek zaklęć. Jeśli celem jest BG, staje się on BN pod kontrolą MG.</p>"
                 },
                 "Scrying": {
-                    "name": "Przepowiednia",
-                    "description": "<p>You magically spy on a creature of your choice. Scrying works like @UUID[Compendium.pf2e.spells-srd.Item.zvKWclOZ7A53DObE]{Jasnowidzenie}, except that the image you receive is less precise, insuficient for teleport and similar spells. Instead of creating an eye in a set location within 500 feet, you instead create an eye that manifests just above the target. You can choose a target either by name or by touching one of its possessions or a piece of its body. If you haven't met the target in person, scrying's DC is 2 lower, and if you are unaware of the target's identity (perhaps because you found an unknown creature's fang at a crime scene), the DC is instead 10 lower. The effect of scrying depends on the target's Will save.</p>\n<hr />\n<p><strong>Critical Success</strong> The spell fails and the target is temporarily immune for 1 week. The target also gains a glimpse of you and learns its rough distance and direction from you.</p>\n<p><strong>Success</strong> The spell fails and the target is temporarily immune for 1 day.</p>\n<p><strong>Failure</strong> The spell succeeds.</p>\n<p><strong>Critical Failure</strong> The spell succeeds, and the eye follows the target if it moves, traveling up to 60 feet per round.</p>"
+                    "name": "Magiczna Obserwacja",
+                    "description": "<p>Za pomocą magii szpiegujesz wybrane stworzenie. Magiczna Obserwacja działa jak @UUID[Compendium.pf2e.spells-srd.Item.zvKWclOZ7A53DObE]{Jasnowidzenie}, ale obraz jest mniej dokładny i nie wystarcza do użycia Teleportacji ani podobnych zaklęć. Zamiast w wybranym miejscu w promieniu 500 stóp oko pojawia się tuż nad celem. Możesz wskazać cel z imienia lub dotknąć jednej z jego rzeczy albo fragmentu jego ciała. Jeśli nie znasz celu osobiście, ST Magicznej Obserwacji jest niższy o 2. Jeśli nie znasz nawet tożsamości celu (na przykład masz tylko kieł nieznanego stworzenia znaleziony na miejscu zbrodni), ST jest niższy o 10. Efekt Magicznej Obserwacji zależy od wyniku rzutu obronnego celu na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie zawodzi, a cel zyskuje na nie tymczasową niewrażliwość na 1 tydzień. Cel widzi cię też przez chwilę i w przybliżeniu dowiaduje się, w jakim kierunku i jak daleko od niego się znajdujesz.</p>\n<p><strong>Sukces</strong> Zaklęcie zawodzi, a cel zyskuje na nie tymczasową niewrażliwość na 1 dzień.</p>\n<p><strong>Porażka</strong> Zaklęcie działa.</p>\n<p><strong>Krytyczna Porażka</strong> Zaklęcie działa, a gdy cel się porusza, oko podąża za nim, pokonując do 60 stóp na rundę.</p>"
                 },
                 "True Seeing (Constant)": {
                     "name": "Prawdziwe Widzenie (stałe)",
@@ -185,7 +185,7 @@
                 },
                 "Zealous Conviction": {
                     "name": "Gorliwe Przekonanie",
-                    "description": "<p>You bypass your targets' rational minds, instilling them with unshakable conviction and zeal. The targets each gain 12 temporary Hit Points and a +2 status bonus to Will saves against mental effects, as their faith overrides the signals from their own bodies and minds. If you tell a target to do something, it must comply with your request, though if it would normally find the task repugnant, it can attempt a Will save at the end of its turn each round due to the cognitive dissonance. On a success, it ends the spell's effects on itself entirely.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.nemThuhp3praALY6]{Spell Effect: Zealous Conviction}</p>"
+                    "description": "<p>Omijasz racjonalny osąd celów, wpajając im niezachwianą pewność i zapał. Wiara zagłusza sygnały płynące z ich ciał i umysłów. Każdy cel zyskuje 12 tymczasowych PW i premię statusową +2 do rzutów obronnych na Wolę przeciwko efektom mentalnym. Jeśli polecisz celowi coś zrobić, musi cię posłuchać. Jeśli jednak zadanie normalnie budziłoby jego odrazę, wewnętrzny konflikt pozwala mu na koniec swojej tury w każdej rundzie wykonać rzut obronny na Wolę. Przy sukcesie zaklęcie całkowicie przestaje na niego działać.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.nemThuhp3praALY6]{Efekt Zaklęcia: Gorliwe Przekonanie}</p>"
                 },
                 "Mind Probe": {
                     "name": "Sondowanie Umysłu",
@@ -257,7 +257,7 @@
                 },
                 "Shield": {
                     "name": "Tarcza",
-                    "description": "<p>You raise a magical shield of force. This counts as using the Raise a Shield action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.</p>\n<p>While the spell is in effect, you can use the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą} reaction with your magic shield. The shield has Hardness 5. After you use Shield Block, the spell ends and you can't cast it again for 10 minutes. Unlike a normal Shield Block, you can use the spell's reaction against the @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} spell.</p>\n<p>Heightening the spell increases the shield's Hardness.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Spell Effect: Shield}</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The shield has Hardness 10.</p>\n<p><strong>Heightened (5th)</strong> The shield has Hardness 15.</p>\n<p><strong>Heightened (7th)</strong> The shield has Hardness 20.</p>\n<p><strong>Heightened (9th)</strong> The shield has Hardness 25.</p>"
+                    "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Telekinetic Projectile": {
                     "name": "Telekinetyczny Pocisk",
@@ -513,11 +513,11 @@
                     "description": "<p>Harmed by acid (@Damage[9d10[untyped]], @Damage[3d8[untyped]] from areas or persistent damage); healed by electricity (area @Damage[3d8[healing]] HP); slowed by fire</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.GolemAntimagic]</p>"
                 },
                 "Vulnerable to Neutralize Poison": {
-                    "name": "Vulnerable to Neutralize Poison",
-                    "description": "<p>Casting @UUID[Compendium.pf2e.spells-srd.Item.SUKaxVZW2TlM8lu0]{Zmycie Dolegliwości} on the golem deactivates its Breath Weapon for 1 minute.</p>"
+                    "name": "Podatność na Neutralizację Trucizny",
+                    "description": "<p>Rzucenie na golema zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.SUKaxVZW2TlM8lu0]{Usunięcie Dolegliwości} uniemożliwia mu używanie Zionięcia przez 1 minutę.</p>"
                 },
                 "Vulnerable to Rust": {
-                    "name": "Vulnerable to Rust",
+                    "name": "Podatność na Rdzę",
                     "description": "<p>Magical rusting effects, like a rust monster's antennae, affect the guillotine golem normally.</p>"
                 },
                 "Breath Weapon": {
@@ -559,7 +559,7 @@
                 },
                 "Elixir of Life (Moderate)": {
                     "name": "Eliksir Życia (Średni)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<hr />\n<p>Eliksiry życia przyspieszają naturalne procesy leczenia i system odpornościowy żywych istot. Po wypiciu tego eliksiru odzyskujesz @Damage[(5d6+12)[healing]] Punktów Wytrzymałości i zyskuje premię +2 do rzutów obronnych przeciwko chorobom i truciznom na 10 minut.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lPRuIRbu0rHBkoKY]{Efekt: Eliksir Życia}</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p>Eliksir życia przyspiesza naturalne procesy gojenia i wzmacnia układ odpornościowy żywego stworzenia. Po wypiciu eliksiru odzyskujesz @Damage[(5d6+12)[healing]] PW i zyskujesz premię z przedmiotu +2 do rzutów obronnych przeciwko chorobom i truciznom na 10 minut.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lPRuIRbu0rHBkoKY]{Efekt: Eliksir Życia}</p>"
                 },
                 "Beak": {
                     "name": "Dziób"
@@ -640,11 +640,11 @@
                     "name": "Boskie Zaklęcia Wrodzone"
                 },
                 "Mask of Terror (Self Only)": {
-                    "name": "Mask of Terror (Self Only)"
+                    "name": "Maska Terroru (tylko na siebie)"
                 },
                 "Dominate": {
                     "name": "Dominacja",
-                    "description": "<p>You take command of the target, forcing it to obey your orders. If you issue an obviously self-destructive order, the target doesn't act until you issue a new order. The effect depends on its Will save.</p>\n<hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1} as it fights off your commands.</p>\n<p><strong>Failure</strong> The target follows your orders but can attempt a Will save at the end of each of its turns. On a success, the spell ends.</p>\n<p><strong>Critical Failure</strong> As a failure, but the target receives a new save only if you give it a new order that is against its nature, such as killing its allies.</p>\n<hr /><p><strong>Heightened (10th)</strong> The duration is unlimited.</p>"
+                    "description": "<p>Przejmujesz kontrolę nad celem, zmuszając go do wykonywania twoich rozkazów. Jeśli wydasz rozkaz, którego wykonanie byłoby dla celu oczywistym aktem samozniszczenia, cel nie podejmie żadnych działań, dopóki nie wydasz nowego rozkazu. Efekt zależy od wyniku rzutu obronnego celu na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Opierając się twoim rozkazom, cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 1}.</p>\n<p><strong>Porażka</strong> Cel wykonuje twoje rozkazy, ale na koniec każdej swojej tury może wykonać rzut obronny na Wolę. Przy sukcesie zaklęcie wygasa.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, lecz cel może ponowić rzut obronny tylko wtedy, gdy wydasz mu nowy rozkaz sprzeczny z jego naturą, np. każesz mu zabić sojuszników.</p>\n<hr /><p><strong>Wzmocnienie (10. ranga)</strong> Czas trwania jest nieograniczony.</p>"
                 },
                 "Tongues (Constant)": {
                     "name": "Języki (stałe)"
@@ -662,7 +662,7 @@
                     "duration": "do następnych codziennych przygotowań"
                 },
                 "Suggestion (At Will)": {
-                    "name": "Sugestia (Do woli)",
+                    "name": "Sugestia (do woli)",
                     "description": "<p>Trudno oprzeć się twoim słodkim słowom. Zaproponuj sposób działania, który wyda się celowi logiczny. Sugestia nie może prowadzić do samozniszczenia ani być w oczywisty sposób sprzeczna z interesem celu. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel. Cel zdaje sobie sprawę z próby przejęcia nad nim kontroli.</p>\n<p><strong>Sukces</strong> Zaklęcie nie wpływa na cel. Cel uważa, że to była zwykła rozmowa, i nie zdaje sobie sprawy z próby rzucenia na niego zaklęcia.</p>\n<p><strong>Porażka</strong> Cel natychmiast zaczyna stosować się do sugestii. Zaklęcie działa przez 1 minutę. Kończy się wcześniej, jeśli cel doprowadzi do końca konkretne zadanie lub jeśli dalsze działanie groziłoby samozniszczeniem albo innymi oczywistymi szkodami.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale podstawowy czas działania wynosi 1 godzinę.</p>\n<hr /><p><strong>Wzmocnienie (8. ranga)</strong> Możesz obrać za cel do 10 stworzeń.</p>"
                 },
                 "Detect Magic": {
@@ -696,7 +696,7 @@
                     }
                 },
                 "Easy to Call": {
-                    "name": "Łatwy do Przywołania",
+                    "name": "Łatwe Przyzwanie",
                     "description": "<p>A sahkil's level is considered 2 lower for the purpose of being conjured by the @UUID[Compendium.pf2e.spells-srd.Item.2ykmAVKrsAWcazcC]{Wiążący Krąg} ritual (and potentially other rituals, at the GM's discretion), but it is always free to attack or leave instead of negotiate unless the primary caster's check is a critical success.</p>"
                 },
                 "Entangling Train": {
@@ -708,7 +708,7 @@
                     "description": "<p>A creature affected by betrayal toxin hears whispers of incessant doubt in their head and can't treat any creature as their ally</p>\n<p><strong>Saving Throw</strong> @Check[fortitude|dc:28]</p>\n<p><strong>Maximum Duration</strong> 6 rounds</p>\n<p><strong>Stage 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} (1 round)</p>\n<p><strong>Stage 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2} (1 round)</p>"
                 },
                 "Skip Between": {
-                    "name": "Zaskok",
+                    "name": "Przeskok między Planami",
                     "description": "<p>Sahkil przemieszcza się z Planu Materialnego na Plan Eteryczny lub odwrotnie, z efektami @UUID[Compendium.pf2e.spells-srd.Item.D2nPKbIS67m9199U]{Eterycznego Wypadu}, z tym wyjątkiem, że efekt ma nieograniczony czas trwania i może zostać Odwołany.</p>\n<p>Przywołany sahkil nie może używać Zaskoku.</p>"
                 }
             }
@@ -783,7 +783,7 @@
                 },
                 "Nature's Enmity": {
                     "name": "Wrogość Natury",
-                    "description": "<p>Animals and plants in the area turn against the targets. Each target suffers from the following effects as long as it remains in the area.</p>\n<ul>\n<li>Vegetation springs up from every surface, giving each target a –10-foot circumstance penalty to its Speed any time it's adjacent to the plants.</li>\n<li>Aggressive animals attack unpredictably. At the start of its turn, each target rolls a @Check[flat|dc:8]. On a failure, it's attacked by swarming creatures that deal 2d10 slashing damage. The target attempts a basic Reflex save, and it is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} for 1 round on any outcome other than a critical success.</li>\n<li>The target loses any connection to nature or natural creatures. The target has to succeed at a @Check[flat|dc:5] when casting any primal spell or the spell fails. Furthermore, animal or plant creatures become hostile to it, even one with a strong bond to the target, such as an animal companion.</li>\n</ul>\n<p>The GM might decide that you can't subject some creatures, such as an emissary of a nature deity, to the ire of nature.</p>"
+                    "description": "<p>Zwierzęta i rośliny w obszarze zwracają się przeciwko celom. Każdy cel podlega poniższym efektom, dopóki pozostaje w obszarze.</p>\n<ul>\n<li>Ze wszystkich powierzchni wyrasta roślinność. Gdy cel sąsiaduje z roślinami, otrzymuje karę okolicznościową –10 stóp do Szybkości.</li>\n<li>Agresywne zwierzęta niespodziewanie atakują. Na początku swojej tury każdy cel wykonuje @Check[flat|dc:8]. W razie porażki rzuca się na niego chmara stworzeń, zadając mu 2k10 obrażeń ciętych. Cel wykonuje podstawowy rzut obronny na Refleks i przy każdym wyniku oprócz krytycznego sukcesu zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} na 1 rundę.</li>\n<li>Cel traci wszelką więź z naturą i jej stworzeniami. Przy rzucaniu każdego zaklęcia pierwotnego musi zdać @Check[flat|dc:5]. W przeciwnym razie zaklęcie się nie udaje. Ponadto wrogie stają się wobec niego wszystkie stworzenia z cechą „zwierzę” lub „roślina”, nawet tak silnie z nim związane jak zwierzęcy towarzysz.</li>\n</ul>\n<p>MG może uznać, że niektórych stworzeń, na przykład wysłannika bóstwa natury, nie możesz narazić na gniew natury.</p>"
                 },
                 "Baleful Polymorph (Aquatic Animals Only)": {
                     "name": "Baleful Polymorph (Aquatic Animals Only)",
@@ -809,7 +809,7 @@
                     "description": "<p>Przywołujesz obłok mgły. Wszystkie stworzenia we mgle zyskują stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}. Dla nich z kolei wszystkie stworzenia poza mgłą są Przysłonięte. Możesz Odwołać obłok.</p>"
                 },
                 "Water Walk (Constant)": {
-                    "name": "Spacer po Wodzie (Stałe)"
+                    "name": "Spacer po Wodzie (stałe)"
                 },
                 "Charm (At Will)": {
                     "name": "Zauroczenie (do woli)"
@@ -858,7 +858,7 @@
                     "description": "<p>W promieniu 60 stóp widzisz wszystko takim, jakie jest naprawdę. MG wykonuje ukryty test przeciwdziałania przeciwko każdej iluzji lub przemianie w obszarze wyłącznie po to, by ustalić, czy ją przejrzysz. Na przykład sukces w teście przeciwko zaklęciu polimorfii pozwala ci zobaczyć prawdziwą postać stworzenia, ale nie kończy zaklęcia.</p>"
                 },
                 "Nightmare (At Will)": {
-                    "name": "Nightmare (At Will)"
+                    "name": "Koszmar (do woli)"
                 },
                 "Earthbind (At Will)": {
                     "name": "Wiązanie Ziemią (Do woli)",
@@ -878,7 +878,7 @@
                     "name": "Telepatia 100 stóp"
                 },
                 "Easy to Call": {
-                    "name": "Łatwy do Przywołania",
+                    "name": "Łatwe Przyzwanie",
                     "description": "<p>A sahkil's level is considered 2 lower for the purpose of being conjured by the @UUID[Compendium.pf2e.spells-srd.Item.2ykmAVKrsAWcazcC]{Wiążący Krąg} ritual (and potentially other rituals, at the GM's discretion), but is always free to attack or leave instead of negotiate unless the primary caster's check is a critical success.</p>"
                 },
                 "Focused Force": {
@@ -902,7 +902,7 @@
                     "description": "<p>A creature struck by the tumblak's fist or impacted by Claustrophobic Nightmares must succeed on a @Check[will|dc:44|options:inflicts:immobilized,inflicts:off-guard] save or feel itself confined on all sides. The creature is @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} and @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} until it [[/act escape dc=44]]{Escapes}.</p>"
                 },
                 "Skip Between": {
-                    "name": "Zaskok",
+                    "name": "Przeskok między Planami",
                     "description": "<p>Tumblak przemieszcza się z Planu Materialnego na Plan Eteryczny lub odwrotnie, z efektami @UUID[Compendium.pf2e.spells-srd.Item.D2nPKbIS67m9199U]{Eterycznego Wypadu}, z tym wyjątkiem, że efekt ma nieograniczony czas trwania i może zostać Odwołany. Przywołany sahkil nie może używać Zaskoku.</p>"
                 },
                 "Grave Lore": {
@@ -946,7 +946,7 @@
                 },
                 "Zealous Conviction": {
                     "name": "Gorliwe Przekonanie",
-                    "description": "<p>You bypass your targets' rational minds, instilling them with unshakable conviction and zeal. The targets each gain 12 temporary Hit Points and a +2 status bonus to Will saves against mental effects, as their faith overrides the signals from their own bodies and minds. If you tell a target to do something, it must comply with your request, though if it would normally find the task repugnant, it can attempt a Will save at the end of its turn each round due to the cognitive dissonance. On a success, it ends the spell's effects on itself entirely.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.nemThuhp3praALY6]{Spell Effect: Zealous Conviction}</p>"
+                    "description": "<p>Omijasz racjonalny osąd celów, wpajając im niezachwianą pewność i zapał. Wiara zagłusza sygnały płynące z ich ciał i umysłów. Każdy cel zyskuje 12 tymczasowych PW i premię statusową +2 do rzutów obronnych na Wolę przeciwko efektom mentalnym. Jeśli polecisz celowi coś zrobić, musi cię posłuchać. Jeśli jednak zadanie normalnie budziłoby jego odrazę, wewnętrzny konflikt pozwala mu na koniec swojej tury w każdej rundzie wykonać rzut obronny na Wolę. Przy sukcesie zaklęcie całkowicie przestaje na niego działać.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.nemThuhp3praALY6]{Efekt Zaklęcia: Gorliwe Przekonanie}</p>"
                 },
                 "Drop Dead": {
                     "name": "Padnij Trupem",
@@ -970,13 +970,13 @@
                     "duration": "1 dzień"
                 },
                 "Neutralize Poison": {
-                    "name": "Neutralize Poison",
-                    "description": "<p>You pour healing magic through the target in an attempt to cure one poison afflicting it. Attempt a counteract check against the poison.</p>",
+                    "name": "Neutralizacja Trucizny",
+                    "description": "<p>Kierujesz strumień leczniczej magii przez ciało celu, by zneutralizować jedną z działających na niego trucizn. Wykonaj test przeciwdziałania tej truciźnie.</p>",
                     "target": "1 stworzenie"
                 },
                 "Zone of Truth": {
-                    "name": "Zone of Truth",
-                    "description": "<p>You designate an area in which creatures are compelled to speak only truth. Creatures within or entering the area have difficulty lying. Each potentially affected creature must attempt a Will save when the spell is cast or when the creature first enters the area. It uses the results of this initial save if it leaves and reenters the area. Affected creatures are aware of this enchantment; therefore, they can avoid answering questions to which they would normally respond with a lie, or they can be evasive as long as they remain within the boundaries of the truth.</p>\n<hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes a -2 status penalty to Deception checks.</p>\n<p><strong>Failure</strong> The target can't speak any deliberate and intentional lies, and it takes a -2 status penalty to Deception checks.</p>\n<p><strong>Critical Failure</strong> The target can't speak any deliberate and intentional lies and takes a -4 status penalty to Deception checks.</p>"
+                    "name": "Strefa Prawdy",
+                    "description": "<p>Wyznaczasz obszar, w którym magia zmusza stworzenia do mówienia wyłącznie prawdy. Stworzeniom przebywającym w tym obszarze lub wchodzącym do niego trudno jest kłamać. Każde stworzenie, na które może zadziałać zaklęcie, musi wykonać rzut obronny na Wolę w chwili rzucenia zaklęcia lub przy pierwszym wejściu w obszar. Jeśli opuści obszar i wróci, nadal obowiązuje wynik pierwszego rzutu. Stworzenia poddane działaniu zaklęcia zdają sobie z tego sprawę. Mogą więc uchylić się od odpowiedzi na pytania, na które zwykle odpowiedziałyby kłamstwem, albo udzielać wymijających, lecz prawdziwych odpowiedzi.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel otrzymuje karę statusową –2 do testów Oszustwa.</p>\n<p><strong>Porażka</strong> Cel nie może świadomie skłamać i otrzymuje karę statusową –2 do testów Oszustwa.</p>\n<p><strong>Krytyczna Porażka</strong> Cel nie może świadomie skłamać i otrzymuje karę statusową –4 do testów Oszustwa.</p>"
                 },
                 "Calm Emotions": {
                     "name": "Uspokojenie Emocji",
@@ -988,7 +988,7 @@
                 },
                 "Bane": {
                     "name": "Zguba",
-                    "description": "<p>You fill the minds of your enemies with doubt.</p>\n<p>Enemies in the area must succeed at a Will save or take a -1 status penalty to attack rolls as long as they are in the area.</p>\n<p>Once per turn, starting the turn after you cast bane, you can use a single action, which has the concentrate trait, to increase the emanation's radius by 5 feet and force enemies in the area that weren't yet affected to attempt another saving throw.</p>\n<p>Bane can counteract bless.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.UTLp7omqsiC36bso]{Spell Effect: Bane}</p>"
+                    "description": "<p>Zasiewasz wątpliwości w umysłach wrogów.</p>\n<p>Każdy wróg w obszarze musi odnieść sukces w rzucie obronnym na Wolę. W przeciwnym razie otrzymuje karę statusową –1 do rzutów na atak, dopóki pozostaje w obszarze.</p>\n<p>Począwszy od tury następującej po rzuceniu Zguby, raz na turę możesz poświęcić jedną akcję z cechą „koncentracja”, by zwiększyć promień emanacji o 5 stóp i zmusić wrogów w obszarze, na których zaklęcie dotąd nie zadziałało, do ponownego wykonania rzutu obronnego.</p>\n<p>Zguba może przeciwdziałać zaklęciu Błogosławieństwo.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.UTLp7omqsiC36bso]{Efekt Zaklęcia: Zguba}</p>"
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
