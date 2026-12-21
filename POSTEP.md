@@ -13,7 +13,7 @@ Zaznaczone pliki przeszły pełną redakcję z oryginałem. Pozostałe zawieraj�
 
 - [x] [`pf2e._packs-folders.json`](lang/pl/compendium/pf2e._packs-folders.json)
 
-## Kompendia systemu (26 z 100)
+## Kompendia systemu (27 z 100)
 
 - [x] [`pf2e.action-macros.json`](lang/pl/compendium/pf2e.action-macros.json)
 - [x] [`pf2e.actionspf2e.json`](lang/pl/compendium/pf2e.actionspf2e.json)
@@ -41,7 +41,7 @@ Zaznaczone pliki przeszły pełną redakcję z oryginałem. Pozostałe zawieraj�
 - [x] [`pf2e.other-effects.json`](lang/pl/compendium/pf2e.other-effects.json)
 - [x] [`pf2e.paizo-pregens.json`](lang/pl/compendium/pf2e.paizo-pregens.json)
 - [x] [`pf2e.pathfinder-society-boons.json`](lang/pl/compendium/pf2e.pathfinder-society-boons.json)
-- [ ] [`pf2e.pf2e-macros.json`](lang/pl/compendium/pf2e.pf2e-macros.json)
+- [x] [`pf2e.pf2e-macros.json`](lang/pl/compendium/pf2e.pf2e-macros.json)
 - [ ] [`pf2e.rollable-tables.json`](lang/pl/compendium/pf2e.rollable-tables.json)
 - [ ] [`pf2e.spell-effects.json`](lang/pl/compendium/pf2e.spell-effects.json)
 - [ ] [`pf2e.spells-srd.json`](lang/pl/compendium/pf2e.spells-srd.json)

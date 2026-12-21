@@ -312,6 +312,18 @@ Nazwy wszystkich 53 efektów zawiera dział „Inne Efekty” w [glosariuszu EN 
 | Rune / Invocation | Runa / Przywołanie |
 | Necromancer / Runesmith | Nekromanta / Kowal Run |
 
+## Makra PF2e
+
+[Makra PF2e](lang/pl/compendium/pf2e.pf2e-macros.json) i [Makra Akcji](lang/pl/compendium/pf2e.action-macros.json) to osobne kompendia. W obu tłumaczymy nazwę kompendium i pola `name`. Klucze wpisów pozostają angielskie, a kod makr pochodzi z systemu.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Generate Check Prompt | Wygeneruj prośbę o test | Tak brzmi polecenie w generatorze próśb o test na karcie drużyny. |
+| Perception for Selected Tokens | Test Percepcji dla zaznaczonych tokenów | Makro wykonuje ukryty test Percepcji dla każdego zaznaczonego stworzenia. |
+| Stealth for Selected Tokens | Test Ukrycia dla zaznaczonych tokenów | Ukrycie to umiejętność. Skradanie się to akcja korzystająca z tej umiejętności. |
+| Rest for the Night / Take a Breather | Nocny odpoczynek / Złap Oddech | Pierwsza nazwa pochodzi z karty postaci, druga z kompendium akcji. |
+| Travel Duration / XP | Czas podróży / PD | Pierwsze makro otwiera kalkulator czasu podróży, drugie oblicza PD za starcie. |
+
 ## Akcje z przygód
 
 | EN | PL | Kontekst |

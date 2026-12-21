@@ -7,6 +7,33 @@ from tools.report import REVIEWED, stats
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_pf2e_macros(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.pf2e-macros.json")
+            for locale in ("en", "pl")
+        ]
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        glossary = read(ROOT / "glossary.json")
+        ui = read(ROOT / "lang/pl/pl.json")["PF2E"]
+        checks = read(ROOT / "lang/pl/action-pl.json")["PF2E"]["ActionsCheck"]
+        expected = {
+            "Earn Income": glossary["Akcje"]["Earn Income"],
+            "Generate Check Prompt": ui["Actor"]["Party"]["CheckPrompt"]["Submit"],
+            "Perception for Selected Tokens": checks["perception"] + " dla zaznaczonych tokenów",
+            "Rest for the Night": ui["Actor"]["Character"]["Rest"]["Label"],
+            "Stealth for Selected Tokens": checks["stealth"] + " dla zaznaczonych tokenów",
+            "Take a Breather": glossary["Akcje"]["Take a Breather"],
+            "Toggle Compendium Browser": ui["Keybinding"]["OpenCompendiumBrowser"]["Label"],
+            "Travel Duration": ui["TravelSpeed"]["TravelDuration"],
+            "Treat Wounds": glossary["Akcje"]["Treat Wounds"],
+            "XP": ui["Encounter"]["XP"],
+        }
+        self.assertEqual(translated["label"], "Makra PF2e")
+        self.assertEqual(glossary[translated["label"]], expected)
+        for key, entry in source["entries"].items():
+            with self.subTest(macro=key):
+                self.assertEqual(translated["entries"][key], {"name": expected[entry["name"]]})
+
     def test_pathfinder_society_boons(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.pathfinder-society-boons.json")
