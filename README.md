@@ -112,6 +112,17 @@ W wydaniu PF2e 8.7.2 trzy opisy zwykłego sukcesu odsyłają omyłkowo do tego s
 
 W opisie taktyki **Skrwawiona, lecz Niezłomna** użyto nazwy „Manewr” zgodnej z kartą armii i regułą `maneuver-check`. W taktyce **Strzelec Wyborowy** modyfikator –2 nazwano karą statusową zgodnie z wartością w regule i dalszą częścią opisu. W atucie **Wolność i Sprawiedliwość** zachowano podane w opisie ograniczenie premii do testów opartych na Lojalności. Sama reguła systemu wymienia tylko dwie aktywności. Tłumaczenie pozostawia mechanikę systemu bez zmian.
 
+### Efekty zaklęć
+
+W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.
+
+W **Kwasowym Chwycie** i wariancie **Przebiegu Dolegliwości** utrudniającym rzut obronny angielskie opisy nazywają ujemne modyfikatory premiami. W przekładzie są to kary statusowe zgodne z zaklęciami i ich regułami (odpowiednio –10 stóp i –2).
+
+W dwóch innych efektach PF2e 8.7.2 opis i automatyzacja podają różne wyniki. Polski tekst zachowuje treść opisu. Tłumaczenie nie zmienia działania reguł.
+
+- **Kły Węża** według opisu zadają obrażenia kłute. Reguła ataku ustawia obrażenia cięte.
+- **Krzepiąca Uwertura** według opisu zmienia porażkę w sukces. Do stopnia Mistrza włącznie reguła poprawia sukces do krytycznego sukcesu. Na stopniu Legendy opis i reguła przewidują automatyczny krytyczny sukces.
+
 ### Tabele losowe
 
 W [69 tabelach losowych](lang/pl/compendium/pf2e.rollable-tables.json) sprawdzono 1465 wyników. Nazwy 1077 wyników powiązanych z dokumentami porównano z ekwipunkiem, kartami krytycznymi, bóstwami i zaklęciami. Podpisy 52 kart z Talii Punktów Bohaterstwa odpowiadają tytułom stron w [dzienniku](lang/pl/compendium/pf2e.journals.json). [Glosariusz](GLOSARIUSZ.md#tabele-losowe) opisuje zasady zapisu wyników.

@@ -326,6 +326,19 @@ Nazwy wszystkich 53 efektów zawiera dział „Inne Efekty” w [glosariuszu EN 
 | Rune / Invocation | Runa / Przywołanie |
 | Necromancer / Runesmith | Nekromanta / Kowal Run |
 
+## Efekty zaklęć
+
+Nazwy efektów znajdują się w dziale „Efekty Zaklęć” w [indeksie EN → PL](glossary.json). W polu `name` zachowaj rodzaj wpisu i ewentualny wariant. Podpis łącza do zaklęcia powinien zawierać samą nazwę zaklęcia.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Granted by | Źródło efektu | Jeśli uzyskanie efektu wymaga spełnienia warunku, opisz go w zdaniu. Dar Nimfy trzeba trzymać. |
+| Boost Eidolon / Reinforce Eidolon | Doładowanie Eidolona / Wzmocnienie Eidolona | Pierwsze zaklęcie zwiększa obrażenia. Drugie daje premię do KP i rzutów obronnych oraz odporność na obrażenia. |
+| Courageous Anthem / Rallying Anthem | Hymn Odwagi / Jednoczący Hymn | W etykietach reguł Inspiracji do Bohaterstwa użyj nazwy hymnu, który wzmacnia Kompozycja Fortissimo. |
+| Battle form / Reach | Postać bojowa / Zasięg wręcz | Przy atakach dystansowych odróżniaj zasięg od przyrostu zasięgu. |
+| Grab / Grapple / Grabbed | Złapanie / Chwytanie / Pochwycony | Kolejno zdolność stworzenia, akcja Atletyki i stan. |
+| Unblinking Flame / Untwisting Iron | Niegasnący Płomień / Nieskręcalne Żelazo | Stosuj nazwy Szkół Doskonałości z interfejsu także w nazwach zaklęć qi. |
+
 ## Makra PF2e
 
 [Makra PF2e](lang/pl/compendium/pf2e.pf2e-macros.json) i [Makra Akcji](lang/pl/compendium/pf2e.action-macros.json) to osobne kompendia. W obu tłumaczymy nazwę kompendium i pola `name`. Klucze wpisów pozostają angielskie, a kod makr pochodzi z systemu.

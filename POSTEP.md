@@ -13,7 +13,7 @@ Zaznaczone pliki przeszły pełną redakcję z oryginałem. Pozostałe zawieraj�
 
 - [x] [`pf2e._packs-folders.json`](lang/pl/compendium/pf2e._packs-folders.json)
 
-## Kompendia systemu (28 z 100)
+## Kompendia systemu (29 z 100)
 
 - [x] [`pf2e.action-macros.json`](lang/pl/compendium/pf2e.action-macros.json)
 - [x] [`pf2e.actionspf2e.json`](lang/pl/compendium/pf2e.actionspf2e.json)
@@ -43,7 +43,7 @@ Zaznaczone pliki przeszły pełną redakcję z oryginałem. Pozostałe zawieraj�
 - [x] [`pf2e.pathfinder-society-boons.json`](lang/pl/compendium/pf2e.pathfinder-society-boons.json)
 - [x] [`pf2e.pf2e-macros.json`](lang/pl/compendium/pf2e.pf2e-macros.json)
 - [x] [`pf2e.rollable-tables.json`](lang/pl/compendium/pf2e.rollable-tables.json)
-- [ ] [`pf2e.spell-effects.json`](lang/pl/compendium/pf2e.spell-effects.json)
+- [x] [`pf2e.spell-effects.json`](lang/pl/compendium/pf2e.spell-effects.json)
 - [ ] [`pf2e.spells-srd.json`](lang/pl/compendium/pf2e.spells-srd.json)
 - [ ] [`pf2e.vehicles.json`](lang/pl/compendium/pf2e.vehicles.json)
 - [ ] [`pf2e.bestiary-ability-glossary-srd.json`](lang/pl/compendium/pf2e.bestiary-ability-glossary-srd.json)

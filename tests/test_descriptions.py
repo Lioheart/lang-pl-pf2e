@@ -7,6 +7,67 @@ from tools.report import REVIEWED, stats
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_spell_effects(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.spell-effects.json")
+            for locale in ("en", "pl")
+        ]
+        glossary = read(ROOT / "glossary.json")
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        prefixes = {"Spell Effect": "Efekt Zaklęcia", "Effect": "Efekt", "Aura": "Aura"}
+        for key, entry in source["entries"].items():
+            with self.subTest(effect=key):
+                local = translated["entries"][key]
+                self.assertEqual(local["name"], glossary[translated["label"]][entry["name"]])
+                kind, title = entry["name"].split(": ", 1)
+                prefix, name = local["name"].split(": ", 1)
+                self.assertEqual(prefix, prefixes[kind])
+                if title in glossary["Zaklęcia"]:
+                    self.assertEqual(name, glossary["Zaklęcia"][title])
+                fields = dict(leaves(local))
+                for path, text in leaves(entry):
+                    value = fields[path]
+                    check_text((key, *path), text, value)
+                    self.assertEqual(TOKEN.findall(text), TOKEN.findall(value))
+                    if text == value:
+                        self.assertTrue(text.startswith(("@Localize[", "TYPES.Item.")))
+                    if path == ("description",):
+                        self.assertEqual(list(issues(text, value)), [])
+                    if path[0] == "badges" and (match := re.fullmatch(r"(\d+) ft\.", text)):
+                        self.assertEqual(value, match[1] + " stóp")
+                if title in ("Cinder Gaze", "Touch of the Moon"):
+                    headings = re.findall(r"<strong>([^<]+)</strong>", local["description"])
+                    self.assertEqual(local["badges"], headings)
+
+    def test_spell_effect_links(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.spell-effects.json")["entries"]
+            for locale in ("en", "pl")
+        ]
+        glossary = read(ROOT / "glossary.json")
+        ui = read(ROOT / "lang/pl/pl.json")["PF2E"]
+        targets = {
+            "spells-srd": glossary["Zaklęcia"], "spell-effects": glossary["Efekty Zaklęć"],
+            "equipment-srd": glossary["Ekwipunek"], "conditionitems": glossary["Stany"],
+            "actionspf2e": glossary["Akcje"], "feats-srd": glossary["Atuty"],
+            "bestiary-ability-glossary-srd": {"Grab": ui["AttackEffectGrab"], "Push": ui["AttackEffectPush"]},
+        }
+        link = re.compile(r"@UUID\[Compendium\.pf2e\.([\w-]+)\.Item\.(\w+)\]\{([^}]+)\}")
+        for key, entry in source.items():
+            with self.subTest(effect=key):
+                original = link.findall(entry["description"])
+                local = link.findall(translated[key]["description"])
+                self.assertEqual(len(original), entry["description"].count("@UUID["))
+                for (pack, uid, caption), (target, item, label) in zip(original, local, strict=True):
+                    self.assertEqual((target, item), (pack, uid))
+                    title = re.sub(r" \d+$", "", caption) if pack == "conditionitems" else caption
+                    expected = targets[pack][title] + caption[len(title):]
+                    if title == "Coerce":
+                        self.assertIn(label, (expected, "Przymuszenia"))
+                    else:
+                        self.assertEqual(label, expected)
+
     def test_rollable_tables(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.rollable-tables.json")
