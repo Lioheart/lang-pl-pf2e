@@ -199,6 +199,18 @@ Test powtórzeń porównuje pełne opisy ze sprawdzonych bestiariuszy z wpisami 
 - W opisie **Sługi ze Zwierzęcą Czaszką** uwzględniono Atak dziobem z karty kucharza. W oryginalnym wyliczeniu występują tylko rogi i szczęki.
 - W opisie **Pożyczonej Skóry** imię Alisendry zapisano tak jak na karcie i w nazwie jej wachlarza. W notatkach MG pamiątki rodu Arudora zachowują układ akapitów z bestiariusza.
 
+### Battlecry!
+
+[Bestiariusz Battlecry!](lang/pl/compendium/pf2e.battlecry-bestiary.json) obejmuje 55 oddziałów, 50 notatek i 386 osadzonych wpisów, w tym 272 opisy. Sprawdzono 118 odsyłaczy UUID, 63 odwołania do interfejsu i 9 podpisów rzutów po `#`. Dwa niezmienione tytuły reguł zawierają wyłącznie zmienną `{item|name}` i ikonę akcji. [Glosariusz](GLOSARIUSZ.md#battlecry) opisuje nazwy oddziałów i warianty ich akcji.
+
+W PF2e 8.7.2 występują rozbieżności, które mogą mieć znaczenie podczas gry.
+
+- **Gąszcz Dezullonów** ma na karcie 270 PW, a w opisie Obrony Oddziału 180 PW. **Tłum Szkieletów** ma odpowiednio 90 i 240 PW. Zachowano wartości i progi z poszczególnych pól oryginału.
+- W **Skoordynowanych Manewrach** mnichów polecenie `[[/act reposition]]` występuje dwa razy. Tekst wymienia także Przewracanie, ale oba przyciski uruchamiają Przemieszczenie. Zachowano oryginalne polecenia.
+- W **Oddziale Konnym** jeźdźców z Qadiry i xulgathów opis dotyczy właściciela zdolności. Źródło wspomina w obu miejscach Burzę Walkirii. W **Salwie z Proc** za pociski chwytają zwiadowcy boggardów zgodnie z kartą oddziału.
+- W **Chwytających Żuwaczkach** mrówek opis wskazuje Szał Żuwaczek zgodnie z wymaganiami akcji. W oryginale zdolność odsyła w tym miejscu do samej siebie.
+- **Pospiesznie Zastawione Pułapki** koboldów nakładają karę statusową –5 stóp do Szybkości podczas krwawienia. Rodzaj kary odpowiada regule `FlatModifier` w [efekcie pułapek](lang/pl/compendium/pf2e.bestiary-effects.json). W angielskim opisie akcji widnieje *enhancement penalty*.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

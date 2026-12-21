@@ -25,7 +25,7 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 
 | Plik | Dokumenty | Nazwy EN = PL | Opisy EN = PL | Opisy do przeglądu | Wszystkie pola EN = PL |
 |---|---:|---:|---:|---:|---:|
-| **Razem** | 30413 | 6498 / 30413 | 991 / 23180 | 985 | 46753 / 199230 |
+| **Razem** | 30413 | 6498 / 30413 | 991 / 23180 | 985 | 46672 / 199230 |
 | [`pf2e.abomination-vaults-bestiary`](lang/pl/compendium/pf2e.abomination-vaults-bestiary.json) | 112 | 41 / 112 | 0 / 15 | 0 | 56 / 2576 |
 | [`pf2e.action-macros`](lang/pl/compendium/pf2e.action-macros.json) | 71 | 0 / 71 | 0 / 0 | 0 | 0 / 72 |
 | [`pf2e.actionspf2e`](lang/pl/compendium/pf2e.actionspf2e.json) | 592 | 0 / 592 | 0 / 592 | 0 | 35 / 1416 |
@@ -36,7 +36,7 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 | [`pf2e.ancestryfeatures`](lang/pl/compendium/pf2e.ancestryfeatures.json) | 56 | 0 / 56 | 0 / 56 | 0 | 21 / 154 |
 | [`pf2e.backgrounds`](lang/pl/compendium/pf2e.backgrounds.json) | 547 | 2 / 547 | 0 / 547 | 0 | 4 / 1581 |
 | [`pf2e.bastion-of-blasphemies-bestiary`](lang/pl/compendium/pf2e.bastion-of-blasphemies-bestiary.json) | 90 | 39 / 90 | 0 / 22 | 0 | 43 / 1312 |
-| [`pf2e.battlecry-bestiary`](lang/pl/compendium/pf2e.battlecry-bestiary.json) | 55 | 0 / 55 | 0 / 0 | 0 | 36 / 909 |
+| [`pf2e.battlecry-bestiary`](lang/pl/compendium/pf2e.battlecry-bestiary.json) | 55 | 0 / 55 | 0 / 0 | 0 | 2 / 909 |
 | [`pf2e.bestiary-ability-glossary-srd`](lang/pl/compendium/pf2e.bestiary-ability-glossary-srd.json) | 55 | 1 / 55 | 3 / 11 | 0 | 4 / 67 |
 | [`pf2e.bestiary-effects`](lang/pl/compendium/pf2e.bestiary-effects.json) | 720 | 0 / 720 | 0 / 713 | 0 | 13 / 1485 |
 | [`pf2e.bestiary-family-ability-glossary`](lang/pl/compendium/pf2e.bestiary-family-ability-glossary.json) | 487 | 0 / 487 | 0 / 487 | 0 | 10 / 1060 |
@@ -51,7 +51,7 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 | [`pf2e.conditionitems`](lang/pl/compendium/pf2e.conditionitems.json) | 43 | 0 / 43 | 0 / 42 | 0 | 0 / 86 |
 | [`pf2e.criticaldeck`](lang/pl/compendium/pf2e.criticaldeck.json) | 106 | 0 / 106 | 0 / 0 | 0 | 0 / 319 |
 | [`pf2e.crown-of-the-kobold-king-bestiary`](lang/pl/compendium/pf2e.crown-of-the-kobold-king-bestiary.json) | 42 | 39 / 42 | 14 / 15 | 14 | 226 / 546 |
-| [`pf2e.curtain-call-bestiary`](lang/pl/compendium/pf2e.curtain-call-bestiary.json) | 74 | 72 / 74 | 12 / 13 | 13 | 672 / 1399 |
+| [`pf2e.curtain-call-bestiary`](lang/pl/compendium/pf2e.curtain-call-bestiary.json) | 74 | 72 / 74 | 12 / 13 | 13 | 671 / 1399 |
 | [`pf2e.dawn-of-the-frogs`](lang/pl/compendium/pf2e.dawn-of-the-frogs.json) | 18 | 17 / 18 | 1 / 1 | 1 | 74 / 187 |
 | [`pf2e.deities`](lang/pl/compendium/pf2e.deities.json) | 483 | 383 / 483 | 0 / 483 | 0 | 383 / 1002 |
 | [`pf2e.equipment-effects`](lang/pl/compendium/pf2e.equipment-effects.json) | 773 | 0 / 773 | 0 / 773 | 0 | 0 / 1590 |
@@ -73,10 +73,10 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 | [`pf2e.journals`](lang/pl/compendium/pf2e.journals.json) | 7 | 0 / 7 | 0 / 0 | 0 | 43 / 1082 |
 | [`pf2e.kingmaker-bestiary`](lang/pl/compendium/pf2e.kingmaker-bestiary.json) | 254 | 73 / 254 | 0 / 66 | 0 | 359 / 5815 |
 | [`pf2e.kingmaker-features`](lang/pl/compendium/pf2e.kingmaker-features.json) | 132 | 0 / 132 | 0 / 132 | 0 | 0 / 294 |
-| [`pf2e.lost-omens-bestiary`](lang/pl/compendium/pf2e.lost-omens-bestiary.json) | 410 | 380 / 410 | 8 / 8 | 8 | 5113 / 10327 |
+| [`pf2e.lost-omens-bestiary`](lang/pl/compendium/pf2e.lost-omens-bestiary.json) | 410 | 380 / 410 | 8 / 8 | 8 | 5090 / 10327 |
 | [`pf2e.malevolence-bestiary`](lang/pl/compendium/pf2e.malevolence-bestiary.json) | 20 | 19 / 20 | 8 / 8 | 8 | 153 / 275 |
 | [`pf2e.menace-under-otari-bestiary`](lang/pl/compendium/pf2e.menace-under-otari-bestiary.json) | 92 | 16 / 92 | 0 / 5 | 0 | 169 / 909 |
-| [`pf2e.myth-speaker-bestiary`](lang/pl/compendium/pf2e.myth-speaker-bestiary.json) | 82 | 78 / 82 | 13 / 13 | 13 | 564 / 1072 |
+| [`pf2e.myth-speaker-bestiary`](lang/pl/compendium/pf2e.myth-speaker-bestiary.json) | 82 | 78 / 82 | 13 / 13 | 13 | 563 / 1072 |
 | [`pf2e.night-of-the-gray-death-bestiary`](lang/pl/compendium/pf2e.night-of-the-gray-death-bestiary.json) | 17 | 16 / 17 | 2 / 2 | 2 | 178 / 480 |
 | [`pf2e.npc-gallery`](lang/pl/compendium/pf2e.npc-gallery.json) | 6 | 0 / 6 | 0 / 0 | 0 | 9 / 141 |
 | [`pf2e.one-shot-bestiary`](lang/pl/compendium/pf2e.one-shot-bestiary.json) | 36 | 28 / 36 | 5 / 8 | 5 | 175 / 554 |
@@ -87,9 +87,9 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 | [`pf2e.pathfinder-bestiary-3`](lang/pl/compendium/pf2e.pathfinder-bestiary-3.json) | 157 | 126 / 157 | 0 / 0 | 0 | 1167 / 2835 |
 | [`pf2e.pathfinder-bestiary`](lang/pl/compendium/pf2e.pathfinder-bestiary.json) | 165 | 93 / 165 | 0 / 0 | 0 | 889 / 4698 |
 | [`pf2e.pathfinder-dark-archive`](lang/pl/compendium/pf2e.pathfinder-dark-archive.json) | 31 | 29 / 31 | 20 / 20 | 20 | 201 / 305 |
-| [`pf2e.pathfinder-monster-core-2`](lang/pl/compendium/pf2e.pathfinder-monster-core-2.json) | 446 | 340 / 446 | 0 / 1 | 0 | 3359 / 7392 |
-| [`pf2e.pathfinder-monster-core`](lang/pl/compendium/pf2e.pathfinder-monster-core.json) | 492 | 103 / 492 | 0 / 0 | 0 | 308 / 7755 |
-| [`pf2e.pathfinder-npc-core`](lang/pl/compendium/pf2e.pathfinder-npc-core.json) | 271 | 36 / 271 | 0 / 0 | 0 | 441 / 4236 |
+| [`pf2e.pathfinder-monster-core-2`](lang/pl/compendium/pf2e.pathfinder-monster-core-2.json) | 446 | 340 / 446 | 0 / 1 | 0 | 3353 / 7392 |
+| [`pf2e.pathfinder-monster-core`](lang/pl/compendium/pf2e.pathfinder-monster-core.json) | 492 | 103 / 492 | 0 / 0 | 0 | 298 / 7755 |
+| [`pf2e.pathfinder-npc-core`](lang/pl/compendium/pf2e.pathfinder-npc-core.json) | 271 | 36 / 271 | 0 / 0 | 0 | 439 / 4236 |
 | [`pf2e.pathfinder-society-boons`](lang/pl/compendium/pf2e.pathfinder-society-boons.json) | 157 | 0 / 157 | 0 / 157 | 0 | 0 / 364 |
 | [`pf2e.pf2e-macros`](lang/pl/compendium/pf2e.pf2e-macros.json) | 10 | 0 / 10 | 0 / 0 | 0 | 0 / 11 |
 | [`pf2e.pfs-introductions-bestiary`](lang/pl/compendium/pf2e.pfs-introductions-bestiary.json) | 13 | 12 / 13 | 7 / 9 | 7 | 63 / 128 |
@@ -113,7 +113,7 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 | [`pf2e.sky-kings-tomb-bestiary`](lang/pl/compendium/pf2e.sky-kings-tomb-bestiary.json) | 106 | 102 / 106 | 20 / 21 | 20 | 687 / 1744 |
 | [`pf2e.spell-effects`](lang/pl/compendium/pf2e.spell-effects.json) | 553 | 0 / 553 | 0 / 553 | 0 | 2 / 1166 |
 | [`pf2e.spells-srd`](lang/pl/compendium/pf2e.spells-srd.json) | 2036 | 6 / 2036 | 0 / 2033 | 0 | 9 / 7597 |
-| [`pf2e.spore-war-bestiary`](lang/pl/compendium/pf2e.spore-war-bestiary.json) | 78 | 76 / 78 | 15 / 16 | 15 | 685 / 1441 |
+| [`pf2e.spore-war-bestiary`](lang/pl/compendium/pf2e.spore-war-bestiary.json) | 78 | 76 / 78 | 15 / 16 | 15 | 683 / 1441 |
 | [`pf2e.stolen-fate-bestiary`](lang/pl/compendium/pf2e.stolen-fate-bestiary.json) | 97 | 79 / 97 | 10 / 10 | 10 | 792 / 2727 |
 | [`pf2e.strength-of-thousands-bestiary`](lang/pl/compendium/pf2e.strength-of-thousands-bestiary.json) | 159 | 158 / 159 | 12 / 13 | 13 | 1276 / 3517 |
 | [`pf2e.the-dead-gods-hand-bestiary`](lang/pl/compendium/pf2e.the-dead-gods-hand-bestiary.json) | 40 | 37 / 40 | 10 / 11 | 10 | 268 / 508 |
@@ -125,4 +125,4 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 | [`pf2e.vaultlines-bestiary`](lang/pl/compendium/pf2e.vaultlines-bestiary.json) | 112 | 109 / 112 | 33 / 34 | 33 | 891 / 1629 |
 | [`pf2e.vehicles`](lang/pl/compendium/pf2e.vehicles.json) | 100 | 6 / 100 | 0 / 69 | 0 | 143 / 935 |
 | [`pf2e.war-of-immortals-bestiary`](lang/pl/compendium/pf2e.war-of-immortals-bestiary.json) | 16 | 15 / 16 | 5 / 5 | 5 | 185 / 368 |
-| [`pf2e.wardens-of-wildwood-bestiary`](lang/pl/compendium/pf2e.wardens-of-wildwood-bestiary.json) | 90 | 86 / 90 | 16 / 17 | 16 | 653 / 1377 |
+| [`pf2e.wardens-of-wildwood-bestiary`](lang/pl/compendium/pf2e.wardens-of-wildwood-bestiary.json) | 90 | 86 / 90 | 16 / 17 | 16 | 651 / 1377 |

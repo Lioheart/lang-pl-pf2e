@@ -414,7 +414,7 @@
                     "name": "Szybkie Leczenie 2 (Podczas dotykania ognia)"
                 },
                 "Flame Breath": {
-                    "name": "Zionięcie Płomienia",
+                    "name": "Zionięcie Ogniem",
                     "description": "<p>The animated flame breathes flames in a @Template[cone|distance:15] that deals @Damage[2d4[fire]|options:area-damage] damage to each creature within the area (@Check[reflex|dc:17|basic|options:area-effect] save). Creatures that fail the save also take @Damage[1d4[persistent,fire]] damage.</p>\n<p>The animated flame can't use Flame Breath again for [[/gmr 1d4 #Recharge Flame Breath]]{1d4 rounds}.</p>"
                 }
             }
@@ -2963,7 +2963,7 @@
                     "name": "Szybkie Leczenie 2 (na otwartej przestrzeni)"
                 },
                 "Sirocco Breath": {
-                    "name": "Zionięcie Ciętego Powietrza",
+                    "name": "Zionięcie Sirocco",
                     "description": "<p>The air scamp creates cutting winds in a @Template[cone|distance:15] that deal @Damage[(2d6+4)[slashing]|options:area-damage] damage to each creature within the area (@Check[reflex|dc:19|basic|options:area-effect] save). A creature that fails its save is also pushed back 10 feet.</p>\n<p>The air scamp can't use Sirocco Breath again for [[/gmr 1d4 #Recharge Sirocco Breath]]{1d4 rounds}.</p>"
                 }
             }
@@ -3002,7 +3002,7 @@
                     "name": "Szybkie Leczenie 2 (Podczas dotykania ognia)"
                 },
                 "Flame Breath": {
-                    "name": "Zionięcie Płomienia",
+                    "name": "Zionięcie Ogniem",
                     "description": "<p>The animated flame breathes flames in a @Template[cone|distance:15] that deals @Damage[(2d4+4)[fire]|options:area-damage] damage to each creature within the area (@Check[reflex|dc:19|basic|options:area-effect] save). Creatures that fail the save also take @Damage[1d4[persistent,fire]] damage.</p>\n<p>The animated flame can't use Flame Breath again for [[/gmr 1d4 #Recharge Flame Breath]]{1d4 rounds}.</p>"
                 }
             }
@@ -3099,7 +3099,7 @@
                     "name": "Tajemne Zaklęcia Wrodzone"
                 },
                 "Oaken Resilience (Self Only)": {
-                    "name": "Dębowa Odporność (Tylko na siebie)"
+                    "name": "Dębowa Odporność (tylko na siebie)"
                 },
                 "Claw": {
                     "name": "Pazur"
@@ -6057,11 +6057,11 @@
                     "description": "<p><strong>Wyzwalacz</strong> Wartość Punktów Wytrzymałości zmory zostaje zredukowana do 0.</p>\n<hr />\n<p><strong>Efekt</strong> Zmora wykonuje atak, zanim zostanie zniszczona. Ten atak może zadać niszczącą złośliwość, ale podsycana złośliwość nie ma zastosowania.</p>"
                 },
                 "Fueled by Spite": {
-                    "name": "Podsycana Złośliwość",
+                    "name": "Siła ze Złośliwości",
                     "description": "<p>Za każdym razem, gdy istota traci Punkty Wytrzymałości z powodu klątwy niszczącej złośliwości zadanej przez zmorę, zmora zyskuje 3 tymczasowe Punkty Wytrzymałości.</p>"
                 },
                 "Corrupting Spite": {
-                    "name": "Niszcząca Złośliwość",
+                    "name": "Niszczycielska Złośliwość",
                     "description": "<p>Ataki bez broni i związaną bronią zadają klątwę, która sprawia, że istota staje się podatna na zepsucie i złośliwość. Jeśli zmora zadaje niszczącą złośliwość istocie już nią dotkniętej, ofiara wykonuje kolejny rzut obronny, ignorując jego wynik, jeśli jest lepszy niż porażka.</p>\n<p>Żywy humanoid, który umrze pod wpływem klątwy, powstaje jako zmora po [[/gmr 1d4 #Wight Spawn Timer]]{1k4 rundach}, kontrolowany przez zmorę, która go zabiła. Odrodzona zmora nie może zadawać niszczącej złośliwości i jest @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarna 2}. Jeśli jego twórca umrze lub po około miesiącu istnienia, nowa zmora staje się autonomiczna i zmienia się w normalną zmorę.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:17];</p>\n<hr />\n<p><strong>Etap 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 1} (1 runda)</p>\n<p><strong>Etap 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 2} i nie traktuje żadnych stworzeń jako sojuszników (1 runda)</p>\n<p><strong>Etap 3</strong> Jak etap 2, z wyjątkiem @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 3} (1 runda)</p>\n<p><strong>Etap 4</strong> Jak etap 2, z wyjątkiem @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 4} (1 runda).</p>"
                 }
             }
@@ -7976,7 +7976,7 @@
             "descriptionHazard": "<p>A portion of Manaket's sewer system is under construction and has been left covered by only a few planks of wood since the Godsrain. After two weeks of wear, they're ready to collapse.</p>",
             "items": {
                 "Break Through": {
-                    "name": "Przebicie",
+                    "name": "Przełamanie",
                     "description": "<p><strong>Trigger</strong> One or more PCs fail to spot the hazard and step onto the weakened boards</p><hr /><p><strong>Effect</strong> The boards give way, dropping the PCs 5 feet into the open septic tank. The PCs can attempt to @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycenie Krawędzi}; those who fail and fall into the tank become @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} and cannot reduce this condition until after the Ambush! in Kassi's lab.</p>\n<p>Triggering this hazard also accrues 1 AP for the party.</p>"
                 }
             }
@@ -8660,7 +8660,7 @@
                     "name": "Szybkie Leczenie 2 (na otwartej przestrzeni)"
                 },
                 "Sirocco Breath": {
-                    "name": "Zionięcie Ciętego Powietrza",
+                    "name": "Zionięcie Sirocco",
                     "description": "<p>The air scamp creates cutting winds in a @Template[cone|distance:15] that deal @Damage[(2d6-4)[slashing]|options:area-damage] damage to each creature within the area (@Check[reflex|dc:15|basic|options:area-effect] save). A creature that fails its save is also pushed back 10 feet.</p>\n<p>The air scamp can't use Sirocco Breath again for [[/gmr 1d4 #Recharge Sirocco Breath]]{1d4 rounds}.</p>"
                 }
             }
@@ -8699,7 +8699,7 @@
                     "name": "Szybkie Leczenie 2 (Podczas dotykania ognia)"
                 },
                 "Flame Breath": {
-                    "name": "Zionięcie Płomienia",
+                    "name": "Zionięcie Ogniem",
                     "description": "<p>The animated flame breathes flames in a @Template[cone|distance:15] that deals @Damage[(2d4-4)[fire]|options:area-damage] damage to each creature within the area (@Check[reflex|dc:15|basic|options:area-effect] save). Creatures that fail the save also take @Damage[1d4[persistent,fire]] damage.</p>\n<p>The animated flame can't use Flame Breath again for [[/gmr 1d4 #Recharge Flame Breath]]{1d4 rounds}.</p>"
                 }
             }
@@ -8803,7 +8803,7 @@
                     "name": "Tajemne Zaklęcia Wrodzone"
                 },
                 "Oaken Resilience (Self Only)": {
-                    "name": "Dębowa Odporność (Tylko na siebie)"
+                    "name": "Dębowa Odporność (tylko na siebie)"
                 },
                 "Claw": {
                     "name": "Pazur"
@@ -9051,7 +9051,7 @@
                     "name": "Tajemne Zaklęcia Wrodzone"
                 },
                 "Oaken Resilience (Self Only)": {
-                    "name": "Dębowa Odporność (Tylko na siebie)"
+                    "name": "Dębowa Odporność (tylko na siebie)"
                 },
                 "Claw": {
                     "name": "Pazur"

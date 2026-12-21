@@ -141,7 +141,8 @@ class DescriptionTests(unittest.TestCase):
         self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
         self.assertEqual(set(names), {entry["name"] for entry in source["entries"].values()})
         self.assertEqual(len(names), len(set(names.values())))
-        for key, title in source["folders"].items():
+        self.assertEqual(list(source), list(translated))
+        for key, title in source.get("folders", {}).items():
             local_title = translated["folders"][key]
             self.assertNotEqual(title, local_title)
             check_text((pack, "folders", key), title, local_title)
@@ -165,9 +166,10 @@ class DescriptionTests(unittest.TestCase):
                     for code in re.findall(r"@Localize\[([^\]]+)\]", text):
                         self.assertTrue(ui[tuple(code.split("."))].strip(), code)
                     # Imiona, nazwy własne i tytuł zawierający sam kod mogą zostać bez zmian.
-                    if path[-1] == "title" and (text.startswith("@Localize[") or text in {
-                        "TYPES.Item.effect", '{item|name} <span class="action-glyph">R</span>'
-                    }):
+                    if path[-1] == "title" and (
+                        text.startswith("@Localize[") or text == "TYPES.Item.effect" or
+                        re.fullmatch(r"""{item\|name} <span class=(["'])(?:action-glyph|pf2-icon)\1>[1-3FR]</span>""", text)
+                    ):
                         self.assertEqual(text, value)
                     elif path[-1] not in {"name", "tokenName"}:
                         self.assertNotEqual(text, value, path)
@@ -234,6 +236,33 @@ class DescriptionTests(unittest.TestCase):
                 # W bestiariuszu treść efektu zaczyna się w akapicie aktywacji.
                 note = equipment[key]["gmNote"].replace("</p><p><strong>Efekt</strong>", "")
                 self.assertEqual(card["gmNote"], note)
+
+    def test_battlecry_troops(self):
+        troops = read(ROOT / "lang/pl/compendium/pf2e.battlecry-bestiary.json")["entries"]
+        for name, troop in troops.items():
+            with self.subTest(troop=name):
+                items = troop["items"]
+                self.assertIn("Troop Movement", items)
+                self.assertIn("Troop Defenses", items)
+                for item in items.values():
+                    if "selfEffect" in item:
+                        self.assertEqual(item["selfEffect"].split(" (")[0], "Efekt: " + item["name"])
+                    # Interfejs PF2e sam dodaje pełną etykietę podstawowego rzutu.
+                    self.assertNotRegex(item.get("description", ""), r"(?i)rzut obronny @Check\[[^\]]+\|basic\b")
+
+        for name in ("Qadiran Camel Corps", "Xulgath Dinosaur Cavalry"):
+            self.assertNotIn("walkirii", troops[name]["items"]["Mounted Troop"]["description"].casefold())
+
+        # Wariant z karabinami zawiera instrukcję podmiany akcji z karty kuszników.
+        crossbows = troops["Dwarf Longshot Squad"]
+        rifles = troops["Dwarf Longshot Squad (Guns)"]
+        note = rifles["publicNotes"]
+        self.assertTrue(note.startswith(crossbows["publicNotes"]))
+        for item in ("Bolts from the Blue", "Hampering Fusillade"):
+            self.assertIn(crossbows["items"][item]["name"], note)
+        for item in ("Bullets from the Blue", "Bullet Smog"):
+            self.assertIn(rifles["items"][item]["name"], note)
+        self.assertTrue(note.endswith(rifles["items"]["Bullet Smog"]["description"].removeprefix("<p>")))
 
     def test_repeated_bestiary_descriptions(self):
         # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.

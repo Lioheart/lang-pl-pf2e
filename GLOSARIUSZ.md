@@ -586,6 +586,24 @@ W nazwie `[Two Actions] Strumień Wody` zachowaj angielskie oznaczenie liczby ak
 | Noxious Needler / Blood Siphon / Siphon Blood | Jadowity Igielnik / Odsysacz Krwi / Wysysanie Krwi | Odsysacz to narzędzie, którym igielnik atakuje. Wysysanie Krwi to jego akcja. |
 | Drink Blood / Blood Drain | Picie Krwi / Wyssanie Krwi | U wampira stosuj nazwę ze słownika zdolności rodowych. Śmietniskowiec korzysta z Wyssania Krwi. |
 
+## Battlecry!
+
+[Indeks EN → PL](glossary.json) zawiera nazwy wszystkich 55 oddziałów z [bestiariusza Battlecry!](lang/pl/compendium/pf2e.battlecry-bestiary.json). W nazwie kompendium zachowano tytuł podręcznika.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Troop / Segment / Thresholds | Oddział / segment / progi | Progi PW określają, kiedy oddział traci segmenty. W opisach ataków sprawdź, czy po utracie segmentów zmniejsza się obszar, czy spadają obrażenia. |
+| Troop Defenses / Troop Movement | Obrona Oddziału / Ruch Oddziału | Obie nazwy pochodzą ze słownika zdolności bestiariusza. |
+| Mounted Troop | Oddział Konny | Wspólna nazwa zdolności jeźdźców na żabach, stawonogach, wielbłądach i dinozaurach. |
+| Bolts from the Blue / Bullets from the Blue | Bełty z Jasnego Nieba / Kule z Jasnego Nieba | Pierwsza akcja należy do kuszników, druga do strzelców z karabinami. W drugim wariancie Dym Prochowy zastępuje Hamującą Salwę. |
+| Mandible Frenzy / Grasping Mandibles | Szał Żuwaczek / Chwytające Żuwaczki | Armia Olbrzymich Mrówek może chwytać po ataku za jedną lub dwie akcje. |
+| Root | Zakorzenienie / Korzeń | Dezullon używa Zakorzenienia, by upodobnić się do zwykłego dzbanecznika. Atak wręcz częścią rośliny to Korzeń. |
+| Scamp / Fire Scamp | Chochlik / Chochlik Ognia | Chochliki rozróżniamy według żywiołu, tak jak w dziennikach. Chochliki ognia tworzą Pożogę Chochlików. |
+| Drake / Drake Flight | Smoczydło / Klucz Smoczydeł | Smoczydła w jednym kluczu mogą należeć do różnych gatunków. |
+| Wight / Wight Battalion | Zmora / Batalion Zmór | W Niszczycielskiej Złośliwości odsyłacz prowadzi do karty Zmory w Monster Core. W interfejsie nazwa cechy `PF2E.TraitWight` brzmi „Zjawa”. |
+
+W PF2e 8.7.2 polecenie `@Check[reflex|dc:21|basic]` wyświetla „Podstawowy rzut obronny (Refleks)”. W tekście obok polecenia wystarczy podać, kto wykonuje rzut. W podpisach rzutów odnawiających zionięcia odmieniaj nazwę zdolności, np. `[[/gmr 1d4 #Odnowienie Zionięcia Piekielnym Ogniem]]{1k4 rund}`.
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |
