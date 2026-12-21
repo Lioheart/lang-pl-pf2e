@@ -58,6 +58,19 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
             for (const [field, path] of Object.entries(catalog.mapping ?? {})) {
                 if (typeof path === "string") check(field, helpers.getProperty(actual, path), entry[field]);
             }
+            if (id === "pf2e.spells-srd") {
+                for (const field of ["heightening", "spellVariants"]) {
+                    if (!entry[field]) continue;
+                    const { path, mapping } = catalog.mapping[field];
+                    const variants = helpers.getProperty(actual, path);
+                    for (const [key, variant] of Object.entries(entry[field])) {
+                        assert.ok(variants?.[key], `${doc.name}.${field}.${key}`);
+                        for (const [name, expected] of Object.entries(variant)) {
+                            check(`${field}.${key}.${name}`, helpers.getProperty(variants[key], mapping[name]), expected);
+                        }
+                    }
+                }
+            }
             for (const field of ["items", "pages", "results"]) {
                 if (!doc[field]) continue;
                 check(field + ".length", actual[field].length, doc[field].length);

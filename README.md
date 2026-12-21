@@ -112,6 +112,18 @@ W wydaniu PF2e 8.7.2 trzy opisy zwykłego sukcesu odsyłają omyłkowo do tego s
 
 W opisie taktyki **Skrwawiona, lecz Niezłomna** użyto nazwy „Manewr” zgodnej z kartą armii i regułą `maneuver-check`. W taktyce **Strzelec Wyborowy** modyfikator –2 nazwano karą statusową zgodnie z wartością w regule i dalszą częścią opisu. W atucie **Wolność i Sprawiedliwość** zachowano podane w opisie ograniczenie premii do testów opartych na Lojalności. Sama reguła systemu wymienia tylko dwie aktywności. Tłumaczenie pozostawia mechanikę systemu bez zmian.
 
+### Zaklęcia i rytuały
+
+W [kompendium zaklęć](lang/pl/compendium/pf2e.spells-srd.json) sprawdzono 2036 wpisów, w tym 2033 opisy, 5 notatek MG i 138 wariantów. Trzy wpisy zawierają notatkę MG bez publicznego opisu. Spośród wariantów 119 ma własną nazwę, 18 zmienia wyłącznie cel, a jeden zmienia tylko czas rzucania. [Glosariusz](GLOSARIUSZ.md#zaklęcia-i-rytuały) opisuje zapis wzmocnień, wariantów i testów rytuałów.
+
+W kilku miejscach angielski opis w PF2e 8.7.2 jest niespójny. W tłumaczeniu przyjęto następujące odczytania.
+
+- W **Poniżających Przechwałkach** dodatni modyfikator +1 jest premią statusową, zgodnie z opisem wzmocnienia. We **Wspólnym Posiłku** i **Uderzeniu Gromu** ujemne modyfikatory do testów i rzutu obronnego są karami okolicznościowymi.
+- W **Komunikacji z Corazalem** i **Boskim Spojrzeniu** opis sukcesu odsyła do samego siebie. Przyjęto efekt krytycznego sukcesu z ograniczeniem podanym przy zwykłym sukcesie.
+- We **Wzmocnieniu Eidolona** odporność wynosi połowę rangi zaklęcia, co najmniej 1. W **Oddechu Zimy** gość wybiera jedno z wymienionych zaklęć. Oryginał zapowiada pięć, ale wymienia cztery.
+- W **Zawieszonej Zemście** ostatni wyzwalacz występuje w oryginale dwukrotnie. W przekładzie występuje raz, na liście wyzwalaczy.
+- W **Oczyszczającym Impulsie** opis wzmocnienia 8. rangi podaje 2k8 trwałych obrażeń od witalności. Wbudowana formuła `@Damage` przy wartości `@item.level` co najmniej 5 wybiera 1k8. Zachowano oryginalną formułę i wartość z opisu. Tłumaczenie nie zmienia mechaniki systemu.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

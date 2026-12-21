@@ -326,6 +326,22 @@ Nazwy wszystkich 53 efektów zawiera dział „Inne Efekty” w [glosariuszu EN 
 | Rune / Invocation | Runa / Przywołanie |
 | Necromancer / Runesmith | Nekromanta / Kowal Run |
 
+## Zaklęcia i rytuały
+
+Nazwy zaklęć i rytuałów są w dziale „Zaklęcia” w [indeksie EN → PL](glossary.json). W polu `spellVariants` zachowaj zakres danych każdego wariantu. W „Leczeniu” i „Krzywdzie” wariant obszarowy zawiera wyłącznie pole celu. Warianty dla żywych i nieumarłych mają własne nazwy.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Heightened (4th) / Heightened (+2) | Wzmocnienie (4.) / Wzmocnienie (+2) | Pierwszy zapis oznacza efekt od 4. rangi. Drugi określa zmianę co dwie rangi. |
+| Primary Check / Secondary Checks | Test główny / testy pomocnicze | Przy umiejętności zachowaj wymagany stopień biegłości, np. „Występy (Ekspert)”. |
+| Basic Fortitude save | Podstawowy rzut obronny na Wytrwałość | Przy rzucie na Refleks lub Wolę również zachowaj określenie „podstawowy”, jeśli występuje w źródle. |
+| Sustain / Dismiss | Podtrzymanie / Odwołanie | W zdaniu np. „gdy po raz pierwszy w danej rundzie Podtrzymujesz zaklęcie” lub „możesz Odwołać zaklęcie”. |
+| Heal / Harm | Leczenie / Krzywda | Warianty opisuj jako „wobec żywych” lub „wobec nieumarłych”. Każdy wariant ma własny zestaw celów. |
+| Runic Body / Runic Weapon | Runiczne Ciało / Runiczna Broń | Używaj nazw z ekwipunku. Na 6. randze działa Większa Runa Uderzeń, na 9. Potężniejsza Runa Uderzeń. |
+| Truespeech / Snare Hopping | Uniwersalna Mowa / Przeniesienie Sideł | Zarówno zaklęcie, jak i zapewniający je atut noszą tę samą nazwę. Uniwersalna Mowa pozwala rozumieć języki i się nimi posługiwać. |
+| Slashing Gust / Spirit Blast | Tnący Powiew / Wybuch Dusz | Tnący Powiew zadaje obrażenia cięte. Wybuch Dusz zadaje obrażenia duchowe. |
+| Summon / Summoned | Przywołanie / Przywołany | Pierwsza cecha dotyczy zaklęcia i zasad jego wzmacniania. Drugą ma przywołane stworzenie. W nazwach zaklęć z tej rodziny stosuj „Przyzwanie”, np. „Przyzwanie Olbrzyma”. |
+
 ## Efekty zaklęć
 
 Nazwy efektów znajdują się w dziale „Efekty Zaklęć” w [indeksie EN → PL](glossary.json). W polu `name` zachowaj rodzaj wpisu i ewentualny wariant. Podpis łącza do zaklęcia powinien zawierać samą nazwę zaklęcia.

@@ -25,7 +25,7 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 
 | Plik | Dokumenty | Nazwy EN = PL | Opisy EN = PL | Opisy do przeglądu | Wszystkie pola EN = PL |
 |---|---:|---:|---:|---:|---:|
-| **Razem** | 30413 | 6750 / 30413 | 1077 / 23180 | 1071 | 57720 / 199230 |
+| **Razem** | 30413 | 6750 / 30413 | 1077 / 23180 | 1071 | 57705 / 199230 |
 | [`pf2e.abomination-vaults-bestiary`](lang/pl/compendium/pf2e.abomination-vaults-bestiary.json) | 112 | 41 / 112 | 0 / 15 | 0 | 387 / 2576 |
 | [`pf2e.action-macros`](lang/pl/compendium/pf2e.action-macros.json) | 71 | 0 / 71 | 0 / 0 | 0 | 0 / 72 |
 | [`pf2e.actionspf2e`](lang/pl/compendium/pf2e.actionspf2e.json) | 592 | 0 / 592 | 0 / 592 | 0 | 35 / 1416 |
@@ -112,7 +112,7 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 | [`pf2e.shadows-at-sundown-bestiary`](lang/pl/compendium/pf2e.shadows-at-sundown-bestiary.json) | 18 | 18 / 18 | 5 / 5 | 5 | 191 / 434 |
 | [`pf2e.sky-kings-tomb-bestiary`](lang/pl/compendium/pf2e.sky-kings-tomb-bestiary.json) | 106 | 102 / 106 | 20 / 21 | 20 | 785 / 1744 |
 | [`pf2e.spell-effects`](lang/pl/compendium/pf2e.spell-effects.json) | 553 | 0 / 553 | 0 / 553 | 0 | 2 / 1166 |
-| [`pf2e.spells-srd`](lang/pl/compendium/pf2e.spells-srd.json) | 2036 | 6 / 2036 | 0 / 2033 | 0 | 24 / 7597 |
+| [`pf2e.spells-srd`](lang/pl/compendium/pf2e.spells-srd.json) | 2036 | 6 / 2036 | 0 / 2033 | 0 | 9 / 7597 |
 | [`pf2e.spore-war-bestiary`](lang/pl/compendium/pf2e.spore-war-bestiary.json) | 78 | 76 / 78 | 15 / 16 | 15 | 698 / 1441 |
 | [`pf2e.stolen-fate-bestiary`](lang/pl/compendium/pf2e.stolen-fate-bestiary.json) | 97 | 79 / 97 | 10 / 10 | 10 | 1260 / 2727 |
 | [`pf2e.strength-of-thousands-bestiary`](lang/pl/compendium/pf2e.strength-of-thousands-bestiary.json) | 159 | 158 / 159 | 12 / 13 | 13 | 1748 / 3517 |

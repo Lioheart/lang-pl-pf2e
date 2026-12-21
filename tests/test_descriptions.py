@@ -7,6 +7,69 @@ from tools.report import REVIEWED, stats
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_spells(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.spells-srd.json")
+            for locale in ("en", "pl")
+        ]
+        glossary = read(ROOT / "glossary.json")
+        spells = translated["entries"]
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        self.assertEqual(len(spells), len({entry["name"] for entry in spells.values()}))
+        shared = glossary["Atuty"].keys() & spells.keys()
+        for key in shared:
+            self.assertEqual(spells[key]["name"], glossary["Atuty"][key], key)
+        unchanged_names = {"Alarm", "Allegro", "Déjà Vu", "Geas", "Lament", "Shillelagh"}
+        for key, entry in source["entries"].items():
+            with self.subTest(spell=key):
+                local = spells[key]
+                self.assertEqual(local["name"], glossary[translated["label"]][entry["name"]])
+                fields = dict(leaves(local))
+                for path, text in leaves(entry):
+                    value = fields[path]
+                    check_text((key, *path), text, value)
+                    self.assertTrue(value.strip(), path)
+                    if text == value:
+                        self.assertTrue((path == ("name",) and text in unchanged_names)
+                                        or (path == ("target",) and text == "1 portal"), path)
+                    else:
+                        self.assertEqual(list(issues(text, value)), [], path)
+                    if path[0] == "spellVariants" and path[-1] == "name" and text.startswith(entry["name"]):
+                        self.assertTrue(value.startswith(local["name"]), path)
+                    if path[-1] in ("description", "gmNote"):
+                        self.assertNotRegex(value, r"\}\w|\w<(?:em|strong)>|</(?:em|strong)>\w")
+
+    def test_spell_links_and_rules(self):
+        source, spells = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.spells-srd.json")["entries"]
+            for locale in ("en", "pl")
+        ]
+        effects = read(ROOT / "glossary.json")["Efekty Zaklęć"]
+        link = re.compile(r"@UUID\[Compendium\.pf2e\.(spell-effects|conditionitems)\.Item\.(\w+)\]\{([^}]+)\}")
+        for key, entry in source.items():
+            original = link.findall(entry.get("description", ""))
+            local = link.findall(spells[key].get("description", ""))
+            for (pack, uid, caption), (target, item, label) in zip(original, local, strict=True):
+                self.assertEqual((pack, uid), (target, item), key)
+                if pack == "conditionitems":
+                    self.assertEqual(re.findall(r"\d+", caption), re.findall(r"\d+", label), key)
+                elif caption in effects:
+                    self.assertEqual(label, effects[caption], key)
+                else:
+                    # Te zaklęcia wyświetlają nazwę postaci albo modyfikator zamiast tytułu efektu.
+                    self.assertIn(key, {"Dinosaur Form", "Element Embodied", "Take its Course"})
+        self.assertIn("Atak lub Bieg", spells["Haste"]["description"])
+        self.assertIn("2k4 obrażeń ciętych", spells["Slashing Gust"]["description"])
+        self.assertIn("1 godzina", spells["Reed Whistle"]["duration"])
+        self.assertIn("{premię statusową +2}", spells["Take its Course"]["description"])
+        self.assertIn("{karę statusową –2}", spells["Take its Course"]["description"])
+        for key in ("Harm", "Heal"):
+            variants = spells[key]["spellVariants"].values()
+            self.assertEqual({variant["name"] for variant in variants if "name" in variant},
+                             {spells[key]["name"] + suffix for suffix in (" (wobec żywych)", " (wobec nieumarłych)")})
+            self.assertIn({"target": "wszystkie żywe i nieumarłe stworzenia"}, variants)
+
     def test_spell_effects(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.spell-effects.json")
