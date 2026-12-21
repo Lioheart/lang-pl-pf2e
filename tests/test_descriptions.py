@@ -7,6 +7,46 @@ from tools.report import REVIEWED, stats
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_vehicles(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.vehicles.json")
+            for locale in ("en", "pl")
+        ]
+        glossary = read(ROOT / "glossary.json")
+        vehicles = translated["entries"]
+        self.assertEqual(source["mapping"], translated["mapping"])
+        self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
+        self.assertEqual(len(vehicles), len({entry["name"] for entry in vehicles.values()}))
+        same_names = {"Atakebune", "Baochuan", "Bunta", "Djong", "Helepolis", "Karakoa", "Smog"}
+        item_names = {}
+        for key, entry in source["entries"].items():
+            with self.subTest(vehicle=key):
+                local = vehicles[key]
+                self.assertEqual(local["name"], glossary["Pojazdy"][entry["name"]])
+                fields = dict(leaves(local))
+                for path, text in leaves(entry):
+                    value = fields[path]
+                    check_text((key, *path), text, value)
+                    if text == value:
+                        self.assertTrue((path[-1] == "name" and text in same_names)
+                                        or (path == ("passengers",) and text.isdecimal())
+                                        or (path == ("crew",) and text == "1 pilot"), path)
+                    else:
+                        self.assertEqual(list(issues(text, value)), [], path)
+                    if path == ("pilotingCheck",):
+                        self.assertEqual(re.findall(r"\d+", text), re.findall(r"\d+", value))
+                        self.assertNotIn("DC", value)
+                        self.assertEqual(value.count("("), value.count(")"))
+                    if path[0] == "items" and path[-1] == "name":
+                        self.assertEqual(item_names.setdefault(text, value), value, text)
+        bubble = vehicles["Shadow Chaser"]["items"]["Air Bubble"]
+        self.assertEqual(bubble["name"], glossary["Zaklęcia"]["Air Bubble"])
+        self.assertEqual(bubble["selfEffect"], "Efekt: " + bubble["name"])
+        self.assertEqual(item_names["Raise Ramparts"], glossary["Akcje z Przygód"]["Raise Ramparts"])
+        self.assertEqual(item_names["Wind-Up"], item_names["Wind Up"])
+        self.assertEqual(item_names["Swallow"], "Połknięcie")
+        self.assertIn("[as rowed]", vehicles["Velocipede"]["speed"])
+
     def test_spells(self):
         source, translated = [
             read(ROOT / "lang" / locale / "compendium/pf2e.spells-srd.json")

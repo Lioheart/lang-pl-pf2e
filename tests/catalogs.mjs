@@ -82,6 +82,7 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
                     check(field + ".name", target?.name, expected.name);
                     check(field + ".text", target?.text?.content, expected.text);
                     check(field + ".description", field === "items" ? target?.system?.description?.value : target?.description, expected.description);
+                    if (field === "items") check("items.selfEffect", target?.system?.selfEffect?.name, expected.selfEffect);
                 }
             }
         }

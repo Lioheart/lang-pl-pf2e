@@ -25,7 +25,7 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 
 | Plik | Dokumenty | Nazwy EN = PL | Opisy EN = PL | Opisy do przeglądu | Wszystkie pola EN = PL |
 |---|---:|---:|---:|---:|---:|
-| **Razem** | 30413 | 6750 / 30413 | 1077 / 23180 | 1071 | 57705 / 199230 |
+| **Razem** | 30413 | 6750 / 30413 | 1077 / 23180 | 1071 | 57701 / 199230 |
 | [`pf2e.abomination-vaults-bestiary`](lang/pl/compendium/pf2e.abomination-vaults-bestiary.json) | 112 | 41 / 112 | 0 / 15 | 0 | 387 / 2576 |
 | [`pf2e.action-macros`](lang/pl/compendium/pf2e.action-macros.json) | 71 | 0 / 71 | 0 / 0 | 0 | 0 / 72 |
 | [`pf2e.actionspf2e`](lang/pl/compendium/pf2e.actionspf2e.json) | 592 | 0 / 592 | 0 / 592 | 0 | 35 / 1416 |
@@ -123,6 +123,6 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 | [`pf2e.troubles-in-grayce-bestiary`](lang/pl/compendium/pf2e.troubles-in-grayce-bestiary.json) | 53 | 52 / 53 | 25 / 26 | 25 | 319 / 538 |
 | [`pf2e.troubles-in-otari-bestiary`](lang/pl/compendium/pf2e.troubles-in-otari-bestiary.json) | 18 | 4 / 18 | 0 / 6 | 0 | 24 / 229 |
 | [`pf2e.vaultlines-bestiary`](lang/pl/compendium/pf2e.vaultlines-bestiary.json) | 112 | 109 / 112 | 33 / 34 | 33 | 900 / 1629 |
-| [`pf2e.vehicles`](lang/pl/compendium/pf2e.vehicles.json) | 100 | 6 / 100 | 0 / 69 | 0 | 147 / 935 |
+| [`pf2e.vehicles`](lang/pl/compendium/pf2e.vehicles.json) | 100 | 6 / 100 | 0 / 69 | 0 | 143 / 935 |
 | [`pf2e.war-of-immortals-bestiary`](lang/pl/compendium/pf2e.war-of-immortals-bestiary.json) | 16 | 15 / 16 | 5 / 5 | 5 | 189 / 368 |
 | [`pf2e.wardens-of-wildwood-bestiary`](lang/pl/compendium/pf2e.wardens-of-wildwood-bestiary.json) | 90 | 86 / 90 | 16 / 17 | 16 | 671 / 1377 |

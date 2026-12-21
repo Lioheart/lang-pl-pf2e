@@ -124,6 +124,14 @@ W kilku miejscach angielski opis w PF2e 8.7.2 jest niespójny. W tłumaczeniu pr
 - W **Zawieszonej Zemście** ostatni wyzwalacz występuje w oryginale dwukrotnie. W przekładzie występuje raz, na liście wyzwalaczy.
 - W **Oczyszczającym Impulsie** opis wzmocnienia 8. rangi podaje 2k8 trwałych obrażeń od witalności. Wbudowana formuła `@Damage` przy wartości `@item.level` co najmniej 5 wybiera 1k8. Zachowano oryginalną formułę i wartość z opisu. Tłumaczenie nie zmienia mechaniki systemu.
 
+### Pojazdy
+
+W [kompendium pojazdów](lang/pl/compendium/pf2e.vehicles.json) sprawdzono 100 pojazdów i 184 przypisane im zdolności. Źródło zawiera 69 opisów pojazdów i 182 opisy zdolności. W przypadku jednostek **Baochuan** i **Karakoa** całą regułę podatności na ogień podano w nazwie zdolności. [Glosariusz](GLOSARIUSZ.md#pojazdy) opisuje nazwy akcji, specjalizacje Wiedzy i terminy z kart pojazdów.
+
+- W PF2e 8.7.2 **Wóz Medyczny** nie ma pola testu Pilotażu. Przy **Tytanicznym Miażdżycielu** podano ST 34 dla Wiedzy o Prowadzeniu Pojazdów, a przy Rzemiośle nie podano ST. Nie dopisano brakujących wartości.
+- W zapisie Szybkości **Smoka Oblężniczego** odczytano `40 fly 120 feet` jako 40 stóp na lądzie i 120 stóp w locie. Przy **Welocypedzie** zasady wiosłowania opisano po polsku przed oryginalnym dopiskiem `[as rowed]`.
+- **Obrona Pryzmatyczna** Złotego Mostu Vonthosa przyznaje odporność 20 na wybrany rodzaj obrażeń. Ostatnie zdanie oryginału nazywa ten sam efekt niewrażliwością. W przekładzie zachowano odporność 20 do następnej aktywacji.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

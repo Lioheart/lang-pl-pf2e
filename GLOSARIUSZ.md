@@ -453,6 +453,22 @@ W polu `prerequisites` zachowaj kolejność wymagań. W polu `selfEffect` użyj 
 | Spiritsense | Wyczuwanie duchów | Zmysł nieprecyzyjny uzyskiwany m.in. dzięki Wzrokowi Dusz. |
 | Counteract / Counteract Check | Przeciwdziałanie / Test przeciwdziałania | Tej samej terminologii używaj w podpisach rzutów po `#`. |
 
+## Pojazdy
+
+W [kompendium pojazdów](lang/pl/compendium/pf2e.vehicles.json) nazwa na karcie i nazwa żetonu mogą się różnić. Na przykład „Podniebny Rydwan (Lekki)” ma żeton „Lekki Podniebny Rydwan”.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Pilot / Crew / Passengers | Pilot / Załoga / Pasażerowie | Pilot kieruje pojazdem. Osobno podaj liczbę pozostałych członków załogi, np. wioślarzy. |
+| Piloting Check | Test Pilotażu | Przy każdej umiejętności zachowaj jej ST. W zaprzęgu ST Natury może zależeć od stworzeń pociągowych. |
+| Driving Lore / Piloting Lore / Sailing Lore | Wiedza o Prowadzeniu Pojazdów / Wiedza o Pilotażu / Wiedza o Żeglarstwie | To trzy różne specjalizacje. Na przykład Kołowiec Amfibijny pozwala użyć Wiedzy o Prowadzeniu Pojazdów lub Wiedzy o Żeglarstwie. |
+| Drive / Take Control / Stop / Run Over | Prowadzenie / Przejęcie Kontroli / Zatrzymanie / Przejeżdżanie | Nazwy z [kompendium akcji](lang/pl/compendium/pf2e.actionspf2e.json). |
+| Collision DC / Collision Damage | ST Kolizji / Obrażenia Kolizyjne | Na karcie używamy etykiet interfejsu. W opisie akcji piszemy „obrażenia od zderzenia”. |
+| Sluggish / Maneuverable | Ociężałość / Zwrotność | Wpływają na zasady skręcania pojazdu. |
+| Wind-Up / Standby | Nakręcanie / Tryb czuwania | Rozróżniaj czas nakręcania i czas działania mechanizmu. |
+| Weapon Mount / Space | Stanowisko na Broń / Wymiary | Stanowisko może być puste. Wymiary podawaj w kolejności długość, szerokość, wysokość. |
+| Swallow / Portable | Połknięcie / Przenośny | Pierwsza zdolność dotyczy paszczy jaskiniowego pełzacza, druga przenoszenia welocypedu. |
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |
