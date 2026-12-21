@@ -190,6 +190,15 @@ W źródłach PF2e 8.7.2 warto zwrócić uwagę na kilka różnic między opisam
 
 Test powtórzeń porównuje pełne opisy ze sprawdzonych bestiariuszy z wpisami we wszystkich zbiorach BN o identycznym angielskim tekście. Obejmuje też notatki i pola zagrożeń. W [wykazie postępu](POSTEP.md) zaznaczamy plik dopiero po redakcji całego zbioru.
 
+### Bastion Bluźnierstw
+
+[Bestiariusz Bastionu Bluźnierstw](lang/pl/compendium/pf2e.bastion-of-blasphemies-bestiary.json) obejmuje 68 postaci i stworzeń oraz 22 zagrożenia. Sprawdzono 614 osadzonych wpisów, w tym 340 opisów, a także 480 odsyłaczy UUID i 23 podpisy rzutów po `#`. [Glosariusz](GLOSARIUSZ.md#bastion-bluźnierstw) wyjaśnia m.in. różnicę między widmem, duchem a nawiedzeniem.
+
+- **Voldrak** ma w oryginale PF2e 8.7.2 pusty ST rzutu na Wolę w Przerażającej Obecności. Zachowano oryginalną komendę `@Check[will|dc:|options:area-effect,inflicts:frightened]`. Przy stole ST musi ustalić MG.
+- **Shirail Animender** ma trzy listy boskich zaklęć wrodzonych. W opisie Rzucania Zaklęć zastosowano tradycję boską także przy ST, choć w jednym zdaniu oryginału pojawia się tradycja okultystyczna.
+- W opisie **Sługi ze Zwierzęcą Czaszką** uwzględniono Atak dziobem z karty kucharza. W oryginalnym wyliczeniu występują tylko rogi i szczęki.
+- W opisie **Pożyczonej Skóry** imię Alisendry zapisano tak jak na karcie i w nazwie jej wachlarza. W notatkach MG pamiątki rodu Arudora zachowują układ akapitów z bestiariusza.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

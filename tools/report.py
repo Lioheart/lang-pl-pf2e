@@ -15,6 +15,7 @@ REVIEWED_BESTIARIES = (
     "abomination-vaults-bestiary",
     "age-of-ashes-bestiary",
     "agents-of-edgewatch-bestiary",
+    "bastion-of-blasphemies-bestiary",
 )
 
 # Osobne działy zachowują różne znaczenia tego samego angielskiego hasła.

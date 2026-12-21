@@ -487,8 +487,8 @@
         },
         "Ghost": {
             "name": "Duch",
-            "publicNotes": "<p>Duch plebejusz to zwykła osoba, która wierzy, że zginęła niesprawiedliwie.</p>\n<hr />\n<p>Kiedy niektórzy śmiertelnicy umierają w tragicznych okolicznościach lub bez zakończenia, ich dusze mogą pozostać i nawiedzać miejsce, które było dla nich ważne w życiu.</p>",
-            "hpDetails": "przywracanie, leczenie pustką",
+            "publicNotes": "<p>Duch człowieka z ludu to zjawa zwykłej osoby przekonanej, że spotkała ją niesprawiedliwa śmierć.</p>\n<hr />\n<p>Gdy śmiertelników spotyka tragiczna śmierć lub gdy odchodzą, nie załatwiwszy ważnych dla siebie spraw, ich dusze czasem pozostają na świecie i nawiedzają miejsca, które za życia wiele dla nich znaczyły.</p>",
+            "hpDetails": "odrodzenie, leczenie pustką",
             "items": {
                 "Ghostly Hand": {
                     "name": "Widmowa Ręka"
@@ -499,7 +499,7 @@
                 },
                 "Rejuvenation": {
                     "name": "Odrodzenie",
-                    "description": "<p>Naprawienie niesprawiedliwości, która doprowadziła do śmierci zwykłego człowieka, pozwala mu przejść do życia pozagrobowego.</p>\n<hr />\n<p>Kiedy duch zostaje zniszczony, formuje się ponownie po [[/br 2d4 #days]]{2k4 dniach} w obrębie miejsca, z którym jest związany, w pełni wyleczony. Duch może zostać trwale zniszczony tylko wtedy, gdy ktoś określi powód jego istnienia i naprawi to, co uniemożliwia duchowi odpoczynek.</p>"
+                    "description": "<p>Naprawienie krzywdy, która doprowadziła do śmierci tej osoby z ludu, pozwala jej duszy odejść w zaświaty.</p>\n<hr />\n<p>Zniszczony duch odradza się po [[/br 2d4 #dni]]{2k4 dniach} w miejscu, z którym jest związany. Odzyskuje przy tym pełnię sił. Można go trwale zniszczyć tylko wtedy, gdy ktoś ustali przyczynę jego istnienia i naprawi to, co nie pozwala duchowi zaznać spokoju.</p>"
                 },
                 "Void Healing": {
                     "name": "Leczenie Pustką"
@@ -652,7 +652,7 @@
                     "description": "<p><strong>Frequency</strong> once per round</p><hr /><p><strong>Effect</strong> Gurglegut barks out a command to a single mountain oni in area <strong>D1</strong>. That oni can use a reaction to attempt a melee Strike against an adjacent foe.</p>"
                 },
                 "Spit Fire": {
-                    "name": "Spit Fire",
+                    "name": "Plunięcie Ogniem",
                     "description": "<p><strong>Frequency</strong> once per day</p>\n<hr />\n<p><strong>Effect</strong> Gurglegut drinks the contents of his jug of rice wine (consuming one of the gulps contained in his jug), then spews it out across the flaming tip of a bolt in his crossbow, filling a @Template[cone|distance:20] with a blast of fire that inflicts @Damage[10d8[fire]|options:area-damage] damage (@Check[reflex|dc:32|basic|options:area-effect] save) to all creatures in the area.</p>"
                 },
                 "Alcohol Lore": {
@@ -1070,7 +1070,7 @@
                 },
                 "Prestidigitation": {
                     "name": "Kuglarstwo",
-                    "description": "<p>The simplest magic does your bidding. You can perform simple magical effects for as long as you Sustain the spell. Each time you Sustain the spell, you can choose one of four options.</p>\n<ul>\n<li><strong>Cook</strong> Cool, warm, or flavor 1 pound of nonliving material.</li>\n<li><strong>Lift</strong> Slowly lift an unattended object of light Bulk or less 1 foot off the ground.</li>\n<li><strong>Make</strong> Create a temporary object of negligible Bulk, made of congealed magical substance. The object looks crude and artificial and is extremely fragile-it can't be used as a tool, weapon, or locus or cost for a spell.</li>\n<li><strong>Tidy</strong> Color, clean, or soil an object of light Bulk or less. You can affect an object of 1 Bulk with 10 rounds of concentration, and a larger object a 1 minute per Bulk.</li>\n</ul>\n<p><em>Prestidigitation</em> can't deal damage or cause adverse conditions. Any actual change to an object (beyond what is noted above) persists only as long as you Sustain the spell.</p>"
+                    "description": "<p>Najprostsza magia jest na twoje usługi. Dopóki Podtrzymujesz zaklęcie, możesz wywoływać proste efekty magiczne. Przy każdym Podtrzymaniu wybierz jedną z czterech możliwości.</p>\n<ul>\n<li><strong>Gotowanie</strong> Ochłodź, ogrzej lub przypraw 1 funt nieożywionej materii.</li>\n<li><strong>Unoszenie</strong> Powoli unieś na wysokość 1 stopy nad podłoże przedmiot o lekkiej lub znikomej Masie, którego nikt nie trzyma ani nie nosi.</li>\n<li><strong>Tworzenie</strong> Z zastygłej magicznej substancji stwórz tymczasowy przedmiot o znikomej Masie. Wygląda topornie i sztucznie, a przy tym jest wyjątkowo kruchy. Nie może służyć jako narzędzie, broń ani lokus zaklęcia. Nie możesz też użyć go do pokrycia kosztu zaklęcia.</li>\n<li><strong>Porządki</strong> Zmień kolor przedmiotu o lekkiej lub znikomej Masie, wyczyść go albo zabrudź. Oddziaływanie na przedmiot o Masie 1 wymaga 10 rund koncentracji, a na cięższy przedmiot – 1 minuty na każdą jednostkę Masy.</li>\n</ul>\n<p><em>Kuglarstwo</em> nie może zadawać obrażeń ani wywoływać niekorzystnych stanów. Poza wymienionymi wyżej wyjątkami wszelkie faktyczne zmiany w przedmiocie utrzymują się tylko tak długo, jak długo Podtrzymujesz zaklęcie.</p>"
                 },
                 "pJ0uK52j5EXZwNhb": {
                     "name": "Krótki Miecz"
@@ -1237,7 +1237,7 @@
                     "description": "<p>Whenever the drakauthix takes at least 10 slashing damage, it releases a cloud of brown spores in a @Template[emanation|distance:20] that persists for 1 minute (or until dispersed by a strong wind). All creatures within the spores become @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}, and all creatures outside the spores become concealed to creatures within it. Within this cloud of spores, the drakauthix's sporesight becomes a precise sense. The spore cloud does not move with the drakauthix nor is it displaced by its movement.</p>"
                 },
                 "Reel In": {
-                    "name": "Wkręcenie",
+                    "name": "Przyciągnięcie Zdobyczy",
                     "description": "<p>Drakauthix przyciąga do siebie wszystkie istoty, które posiada @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycone} na 15 stóp.</p>"
                 },
                 "Spore Tendrils": {
@@ -1914,7 +1914,7 @@
         "Phantom Boar": {
             "name": "Widmowy Dzik",
             "publicNotes": "<p>Według większości teologów typowa trajektoria dusz przechodzących do zaświatów jest dość prosta. Kiedy śmiertelnik umiera, jego dusza wchodzi do Rzeki Dusz i ostatecznie dociera do Cmentarzyska, gdzie zostaje osądzona przez Pharasmę. Osądzona dusza przenosi się do odpowiedniej domeny ostatecznego odpoczynku - Nieba, Piekła, Abaddona i tak dalej - gdzie staje się petentem.</p>\n<p>Komplikacje pojawiają się jednak, gdy dusza w kolejce do osądu przedwcześnie opuszcza Rzekę Dusz i zostaje przeniesiona do Planu Eterycznego. Czy to w wyniku działania nikczemnych intruzów, takich jak nocne wiedźmy, złośliwej magii planarnej, czy nawet przeznaczenia, dusze te zostają wytrącone z naturalnego porządku życia i śmierci i pozostają w swego rodzaju czyśćcu. W przeciwieństwie do petentów, te eteryczne zjawy zachowują wspomnienia z życia przed śmiercią i w przeciwieństwie do duchów, takich jak upiory, zjawy nie są zabarwione złymi wpływami niedożywienia - przynajmniej nie na początku, choć groźba zepsucia wisi nad egzystencją zjawy. Niektórzy w końcu ulegają temu losowi, podczas gdy inni ostatecznie dołączają do Rzeki Dusz. Do tego czasu te błąkające się dusze są swego rodzaju same dla siebie - bez prawdziwego domu, planu lub celu.</p>\n<p>Wiele widm nie chce pozostać w swoim dziwnym stanie czyśćca, albo dlatego, że chcą kontynuować swoją podróż przez Rzekę Dusz, albo dlatego, że obawiają się zepsucia nieśmiertelności. Aby zakończyć naturalny cykl duchowy i zostać osądzonym, aby móc kontynuować życie pozagrobowe, zjawa musi po prostu znaleźć drogę powrotną do Rzeki Dusz. Takie zadanie nie jest jednak łatwe - mgliste opary Planu Eterycznego mogą wprawić w zakłopotanie nawet najbardziej doświadczonego podróżnika, a liczne drapieżniki grasują po królestwie w poszukiwaniu zbłąkanych dusz, które mogą związać lub pożreć.</p>",
-            "blurb": "Wariant fantomu",
+            "blurb": "Wariant widma",
             "items": {
                 "Occult Innate Spells": {
                     "name": "Okultystyczne Zaklęcia Wrodzone"
@@ -1928,7 +1928,7 @@
                 },
                 "Susceptible to Death": {
                     "name": "Podatność na Śmierć",
-                    "description": "<p>Chociaż fantomy nie są żywe, nie są też nieumarłymi i są wyjątkowo podatne na skutki śmierci.</p>\n<p>Fantom, którego Punkty Wytrzymałości zostały zredukowane do 0 w wyniku efektu śmierci (np. w wyniku zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.Z9OrRXKgAPv6Hn5l]{Egzekucja}) zostaje natychmiast przeniesiony do Rzeki Dusz, gdzie jego dusza powraca na zwykłą ścieżkę do zaświatów.</p>"
+                    "description": "<p>Widma nie są ani żywe, ani nieumarłe. Są szczególnie podatne na efekty śmierci.</p>\n<p>Gdy w wyniku efektu śmierci (np. zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.Z9OrRXKgAPv6Hn5l]{Egzekucja}) PW widma spadną do 0, widmo zostaje natychmiast porwane do Rzeki Dusz, gdzie jego dusza podejmuje zwykłą wędrówkę w zaświaty.</p>"
                 },
                 "Vulnerable to Kindness": {
                     "name": "Wrażliwy na Życzliwość",
@@ -1943,7 +1943,7 @@
         "Phantom Gecko": {
             "name": "Widmowy Gekon",
             "publicNotes": "<p>Według większości teologów typowa trajektoria dusz przechodzących do zaświatów jest dość prosta. Kiedy śmiertelnik umiera, jego dusza wchodzi do Rzeki Dusz i ostatecznie dociera do Cmentarzyska, gdzie zostaje osądzona przez Pharasmę. Osądzona dusza przenosi się do odpowiedniej domeny ostatecznego odpoczynku - Nieba, Piekła, Abaddona i tak dalej - gdzie staje się petentem.</p>\n<p>Komplikacje pojawiają się jednak, gdy dusza w kolejce do osądu przedwcześnie opuszcza Rzekę Dusz i zostaje przeniesiona do Planu Eterycznego. Czy to w wyniku działania nikczemnych intruzów, takich jak nocne wiedźmy, złośliwej magii planarnej, czy nawet przeznaczenia, dusze te zostają wytrącone z naturalnego porządku życia i śmierci i pozostają w swego rodzaju czyśćcu. W przeciwieństwie do petentów, te eteryczne zjawy zachowują wspomnienia z życia przed śmiercią i w przeciwieństwie do duchów, takich jak upiory, zjawy nie są zabarwione złymi wpływami niedożywienia - przynajmniej nie na początku, choć groźba zepsucia wisi nad egzystencją zjawy. Niektórzy w końcu ulegają temu losowi, podczas gdy inni ostatecznie dołączają do Rzeki Dusz. Do tego czasu te błąkające się dusze są swego rodzaju same dla siebie - bez prawdziwego domu, planu lub celu.</p>\n<p>Wiele widm nie chce pozostać w swoim dziwnym stanie czyśćca, albo dlatego, że chcą kontynuować swoją podróż przez Rzekę Dusz, albo dlatego, że obawiają się zepsucia nieśmiertelności. Aby zakończyć naturalny cykl duchowy i zostać osądzonym, aby móc kontynuować życie pozagrobowe, zjawa musi po prostu znaleźć drogę powrotną do Rzeki Dusz. Takie zadanie nie jest jednak łatwe - mgliste opary Planu Eterycznego mogą wprawić w zakłopotanie nawet najbardziej doświadczonego podróżnika, a liczne drapieżniki grasują po królestwie w poszukiwaniu zbłąkanych dusz, które mogą związać lub pożreć.</p>",
-            "blurb": "Wariant fantomu",
+            "blurb": "Wariant widma",
             "items": {
                 "Occult Innate Spells": {
                     "name": "Okultystyczne Zaklęcia Wrodzone"
@@ -1962,14 +1962,14 @@
                 },
                 "Susceptible to Death": {
                     "name": "Podatność na Śmierć",
-                    "description": "<p>Chociaż fantomy nie są żywe, nie są też nieumarłymi i są wyjątkowo podatne na skutki śmierci.</p>\n<p>Fantom, którego Punkty Wytrzymałości zostały zredukowane do 0 w wyniku efektu śmierci (np. w wyniku zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.Z9OrRXKgAPv6Hn5l]{Egzekucja}) zostaje natychmiast przeniesiony do Rzeki Dusz, gdzie jego dusza powraca na zwykłą ścieżkę do zaświatów.</p>"
+                    "description": "<p>Widma nie są ani żywe, ani nieumarłe. Są szczególnie podatne na efekty śmierci.</p>\n<p>Gdy w wyniku efektu śmierci (np. zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.Z9OrRXKgAPv6Hn5l]{Egzekucja}) PW widma spadną do 0, widmo zostaje natychmiast porwane do Rzeki Dusz, gdzie jego dusza podejmuje zwykłą wędrówkę w zaświaty.</p>"
                 }
             }
         },
         "Phantom Raven": {
             "name": "Widmowy Kruk",
             "publicNotes": "<p>Według większości teologów typowa trajektoria dusz przechodzących do zaświatów jest dość prosta. Kiedy śmiertelnik umiera, jego dusza wchodzi do Rzeki Dusz i ostatecznie dociera do Cmentarzyska, gdzie zostaje osądzona przez Pharasmę. Osądzona dusza przenosi się do odpowiedniej domeny ostatecznego odpoczynku - Nieba, Piekła, Abaddona i tak dalej - gdzie staje się petentem.</p>\n<p>Komplikacje pojawiają się jednak, gdy dusza w kolejce do osądu przedwcześnie opuszcza Rzekę Dusz i zostaje przeniesiona do Planu Eterycznego. Czy to w wyniku działania nikczemnych intruzów, takich jak nocne wiedźmy, złośliwej magii planarnej, czy nawet przeznaczenia, dusze te zostają wytrącone z naturalnego porządku życia i śmierci i pozostają w swego rodzaju czyśćcu. W przeciwieństwie do petentów, te eteryczne zjawy zachowują wspomnienia z życia przed śmiercią i w przeciwieństwie do duchów, takich jak upiory, zjawy nie są zabarwione złymi wpływami niedożywienia - przynajmniej nie na początku, choć groźba zepsucia wisi nad egzystencją zjawy. Niektórzy w końcu ulegają temu losowi, podczas gdy inni ostatecznie dołączają do Rzeki Dusz. Do tego czasu te błąkające się dusze są swego rodzaju same dla siebie - bez prawdziwego domu, planu lub celu.</p>\n<p>Wiele widm nie chce pozostać w swoim dziwnym stanie czyśćca, albo dlatego, że chcą kontynuować swoją podróż przez Rzekę Dusz, albo dlatego, że obawiają się zepsucia nieśmiertelności. Aby zakończyć naturalny cykl duchowy i zostać osądzonym, aby móc kontynuować życie pozagrobowe, zjawa musi po prostu znaleźć drogę powrotną do Rzeki Dusz. Takie zadanie nie jest jednak łatwe - mgliste opary Planu Eterycznego mogą wprawić w zakłopotanie nawet najbardziej doświadczonego podróżnika, a liczne drapieżniki grasują po królestwie w poszukiwaniu zbłąkanych dusz, które mogą związać lub pożreć.</p>",
-            "blurb": "Wariant fantomu",
+            "blurb": "Wariant widma",
             "items": {
                 "Occult Innate Spells": {
                     "name": "Okultystyczne Zaklęcia Wrodzone"
@@ -1983,7 +1983,7 @@
                 },
                 "Susceptible to Death": {
                     "name": "Podatność na Śmierć",
-                    "description": "<p>Chociaż fantomy nie są żywe, nie są też nieumarłymi i są wyjątkowo podatne na skutki śmierci.</p>\n<p>Fantom, którego Punkty Wytrzymałości zostały zredukowane do 0 w wyniku efektu śmierci (np. w wyniku zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.Z9OrRXKgAPv6Hn5l]{Egzekucja}) zostaje natychmiast przeniesiony do Rzeki Dusz, gdzie jego dusza powraca na zwykłą ścieżkę do zaświatów.</p>"
+                    "description": "<p>Widma nie są ani żywe, ani nieumarłe. Są szczególnie podatne na efekty śmierci.</p>\n<p>Gdy w wyniku efektu śmierci (np. zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.Z9OrRXKgAPv6Hn5l]{Egzekucja}) PW widma spadną do 0, widmo zostaje natychmiast porwane do Rzeki Dusz, gdzie jego dusza podejmuje zwykłą wędrówkę w zaświaty.</p>"
                 },
                 "Vulnerable to Kindness": {
                     "name": "Wrażliwy na Życzliwość",
@@ -1994,7 +1994,7 @@
         "Phantom Wolf": {
             "name": "Widmowy Wilk",
             "publicNotes": "<p>Według większości teologów typowa trajektoria dusz przechodzących do zaświatów jest dość prosta. Kiedy śmiertelnik umiera, jego dusza wchodzi do Rzeki Dusz i ostatecznie dociera do Cmentarzyska, gdzie zostaje osądzona przez Pharasmę. Osądzona dusza przenosi się do odpowiedniej domeny ostatecznego odpoczynku - Nieba, Piekła, Abaddona i tak dalej - gdzie staje się petentem.</p>\n<p>Komplikacje pojawiają się jednak, gdy dusza w kolejce do osądu przedwcześnie opuszcza Rzekę Dusz i zostaje przeniesiona do Planu Eterycznego. Czy to w wyniku działania nikczemnych intruzów, takich jak nocne wiedźmy, złośliwej magii planarnej, czy nawet przeznaczenia, dusze te zostają wytrącone z naturalnego porządku życia i śmierci i pozostają w swego rodzaju czyśćcu. W przeciwieństwie do petentów, te eteryczne zjawy zachowują wspomnienia z życia przed śmiercią i w przeciwieństwie do duchów, takich jak upiory, zjawy nie są zabarwione złymi wpływami niedożywienia - przynajmniej nie na początku, choć groźba zepsucia wisi nad egzystencją zjawy. Niektórzy w końcu ulegają temu losowi, podczas gdy inni ostatecznie dołączają do Rzeki Dusz. Do tego czasu te błąkające się dusze są swego rodzaju same dla siebie - bez prawdziwego domu, planu lub celu.</p>\n<p>Wiele widm nie chce pozostać w swoim dziwnym stanie czyśćca, albo dlatego, że chcą kontynuować swoją podróż przez Rzekę Dusz, albo dlatego, że obawiają się zepsucia nieśmiertelności. Aby zakończyć naturalny cykl duchowy i zostać osądzonym, aby móc kontynuować życie pozagrobowe, zjawa musi po prostu znaleźć drogę powrotną do Rzeki Dusz. Takie zadanie nie jest jednak łatwe - mgliste opary Planu Eterycznego mogą wprawić w zakłopotanie nawet najbardziej doświadczonego podróżnika, a liczne drapieżniki grasują po królestwie w poszukiwaniu zbłąkanych dusz, które mogą związać lub pożreć.</p>",
-            "blurb": "Wariant fantomu",
+            "blurb": "Wariant widma",
             "items": {
                 "Occult Innate Spells": {
                     "name": "Okultystyczne Zaklęcia Wrodzone"
@@ -2013,7 +2013,7 @@
                 },
                 "Susceptible to Death": {
                     "name": "Podatność na Śmierć",
-                    "description": "<p>Chociaż fantomy nie są żywe, nie są też nieumarłymi i są wyjątkowo podatne na skutki śmierci.</p>\n<p>Fantom, którego Punkty Wytrzymałości zostały zredukowane do 0 w wyniku efektu śmierci (np. w wyniku zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.Z9OrRXKgAPv6Hn5l]{Egzekucja}) zostaje natychmiast przeniesiony do Rzeki Dusz, gdzie jego dusza powraca na zwykłą ścieżkę do zaświatów.</p>"
+                    "description": "<p>Widma nie są ani żywe, ani nieumarłe. Są szczególnie podatne na efekty śmierci.</p>\n<p>Gdy w wyniku efektu śmierci (np. zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.Z9OrRXKgAPv6Hn5l]{Egzekucja}) PW widma spadną do 0, widmo zostaje natychmiast porwane do Rzeki Dusz, gdzie jego dusza podejmuje zwykłą wędrówkę w zaświaty.</p>"
                 },
                 "Vulnerable to Kindness": {
                     "name": "Wrażliwy na Życzliwość",
@@ -2076,13 +2076,13 @@
             "name": "Ren Mei Li",
             "publicNotes": "<p>Appearing as beautiful, well-dressed humans, jorogumo lurk in the high mountains and prey on travelers. These evil creatures can fully change into a giant spider or sprout spider legs from their backs, and they often keep giant spiders as pets. Jorogumo usually eat their prey, but some humanoids meet an even more gruesome fate as living incubators for jorogumo eggs. Though most jorogumos are solitary creatures, some have taken up worship of Norgorber and serve as valuable allies to thieves' guilds following that god's guise as the Gray Master.</p>",
             "blurb": "Female jorogumo",
-            "languagesDetails": "prawdomówność",
+            "languagesDetails": "uniwersalna mowa",
             "items": {
                 "Occult Innate Spells": {
                     "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Truespeech (Constant)": {
-                    "name": "Prawdomówność (Stałe)"
+                    "name": "Uniwersalna Mowa (stałe)"
                 },
                 "Speak with Animals (Constant)": {
                     "name": "Rozmowa ze Zwierzętami (stałe)"
@@ -2125,7 +2125,7 @@
         "Rin": {
             "name": "Rin",
             "blurb": "Female kitsune ghost",
-            "hpDetails": "przywracanie, leczenie pustką",
+            "hpDetails": "odrodzenie, leczenie pustką",
             "items": {
                 "Burning Touch": {
                     "name": "Burning Touch"
@@ -2193,7 +2193,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p>\n<p><strong>Trigger</strong> The shimmerthief casts @UUID[Compendium.pf2e.spells-srd.Item.4GE2ZdODgIQtg51c]{Ciemność} as a 2nd-rank spell</p>\n<hr />\n<p><strong>Effect</strong> The duration of the shimmerthief's <em>darkness</em> increases to 24 hours.</p>"
                 },
                 "Unnerving Shriek": {
-                    "name": "Unnerving Shriek",
+                    "name": "Niepokojący Wrzask",
                     "description": "<p>The shimmerthief releases an unearthly wail, forcing creatures within 60 feet to attempt a @Check[will|dc:24] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2}.</p>\n<p><strong>Critical Failure</strong> The creature is frightened 2 and @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Ucieczka} for as long as it remains frightened.</p>"
                 }
             }
@@ -2203,7 +2203,7 @@
             "publicNotes": "<p>Nawet nieśmiertelni, tacy jak kami, nie mają niewrażliwości na śmierć. Gdy kami lub równie potężna istota odmawia wezwania Cmentarzyska, wzywany jest shinigami, który sprowadza te uparte dusze na ziemię. Dokładni i szybcy shinigami są znani z tego, że wydają wyrok śmierci skutecznie i beznamiętnie.</p>\n<h2>Strażnicy Cyklu</h2>\n<p>Shinigami są odpowiedzialni za badanie i radzenie sobie z powszechnymi zjawiskami, które zakłócają naturalny przepływ życia. Mogą otrzymać zadanie rozwiązania problemu lub zostać poproszeni o czekanie, obserwowanie i zapewnienie minimalnej pomocy. Podczas gdy większość shinigami potrafi zachować bezstronność podczas tak długiego czuwania, niektórzy są dalecy od braku emocji i ostatecznie wahają się w kierunku miłosierdzia lub okrucieństwa.</p>",
             "hpDetails": "szybkie leczenie 40",
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
-            "languagesDetails": "prawdomówność",
+            "languagesDetails": "uniwersalna mowa",
             "items": {
                 "Divine Innate Spells": {
                     "name": "Boskie Zaklęcia Wrodzone"
@@ -2212,7 +2212,7 @@
                     "name": "Prawdziwe Widzenie (Stałe)"
                 },
                 "Truespeech (Constant)": {
-                    "name": "Prawdomówność (Stałe)"
+                    "name": "Uniwersalna Mowa (stałe)"
                 },
                 "wAAzxHS2JeAzvRIH": {
                     "name": "Sakiewka z czterema klejnotami"
@@ -2265,7 +2265,7 @@
                     "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Blood Vendetta (At Will)": {
-                    "name": "Blood Vendetta (At Will)"
+                    "name": "Krwawa Wendetta (do woli)"
                 },
                 "Claw": {
                     "name": "Pazur"
@@ -2973,7 +2973,7 @@
                 },
                 "Read Aura": {
                     "name": "Wyczuwanie Aury",
-                    "description": "<p>You focus on the target object, opening your mind to perceive magical auras. When the casting is complete, you know whether that item is magical. You or anyone you advise about the aura gains a +2 circumstance bonus to @UUID[Compendium.pf2e.actionspf2e.Item.eReSHVEPCsdkSL4G]{Identyfikacja Magii} on the item. If the object is illusory, you detect this only if the effect's rank is lower than the rank of your <em>read aura</em> spell.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You can target up to 10 objects.</p>\n<p><strong>Heightened (6th)</strong> You can target any number of objects.</p>"
+                    "description": "<p>Skupiasz uwagę na wybranym przedmiocie i otwierasz umysł na magiczne aury. Gdy skończysz rzucać zaklęcie, wiesz, czy przedmiot jest magiczny. Ty i każdy, kogo poinformujesz o aurze, zyskujecie premię okolicznościową +2 do @UUID[Compendium.pf2e.actionspf2e.Item.eReSHVEPCsdkSL4G]{Identyfikacji Magii} tego przedmiotu. Jeśli przedmiot jest iluzją, wykrywasz to tylko wtedy, gdy ranga efektu jest niższa od rangi twojego zaklęcia <em>Wyczuwanie Aury</em>.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Możesz obrać za cel do 10 przedmiotów.</p>\n<p><strong>Wzmocnienie (6. ranga)</strong> Możesz obrać za cel dowolną liczbę przedmiotów.</p>"
                 },
                 "Stabilize": {
                     "name": "Stabilizacja",

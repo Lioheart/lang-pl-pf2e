@@ -201,8 +201,8 @@
                     "name": "Pazur"
                 },
                 "Change of Luck": {
-                    "name": "Change of Luck",
-                    "description": "<p><strong>Frequency</strong> once per day</p>\n<p><strong>Trigger</strong> A creature within 30 feet of the bone croupier attempts a check but hasn't rolled the check yet</p>\n<hr />\n<p><strong>Effect</strong> The bone croupier pulls on the threads of luck that bind all things. The target rolls twice, and then the bone croupier decides which result applies. If the bone croupier chooses the lower roll, this is a misfortune effect; if the bone croupier chooses the higher roll, it's a fortune effect; if they're the same, the croupier decides which trait to apply. If this ability is expended, the bone croupier rolls [[/br 2d6 #Recharge Change of Luck]] at the start of each of their turns, recharging the ability if the sum is 7 or 11.</p>"
+                    "name": "Zmiana Szczęścia",
+                    "description": "<p><strong>Częstotliwość</strong> raz dziennie</p>\n<p><strong>Wyzwalacz</strong> Stworzenie w promieniu 30 stóp od kościanego krupiera przystępuje do testu, ale jeszcze nie wykonało rzutu.</p>\n<hr />\n<p><strong>Efekt</strong> Kościany krupier pociąga za nici losu, które splatają ze sobą wszystkie rzeczy. Cel rzuca dwukrotnie, po czym kościany krupier wybiera, który wynik zastosować. Jeśli wybierze niższy wynik, jest to efekt pecha, a jeśli wyższy, efekt szczęścia. W razie remisu krupier decyduje, którą cechę zastosować. Po wykorzystaniu tej zdolności kościany krupier rzuca [[/br 2d6 #Odnowienie Zmiany Szczęścia]] na początku każdej swojej tury. Zdolność odnawia się, jeśli suma oczek wynosi 7 lub 11.</p>"
                 },
                 "Roll the Bones": {
                     "name": "Roll the Bones",
@@ -282,13 +282,13 @@
                     "description": "<p>Kierujesz energią pustki, by ranić żywych lub leczyć nieumarłych. Jeśli celem jest żywe stworzenie, zadajesz mu 1k8 obrażeń od pustki. Może ono wykonać podstawowy rzut obronny na Wytrwałość. Jeśli celem jest nieumarły, który się na to zgadza, przywracasz mu tyle samo PW. Od liczby akcji poświęconych na rzucenie zaklęcia zależą jego cele, zasięg, obszar i inne parametry.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatyczny)</strong> Zaklęcie ma zasięg dotykowy.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(werbalny, somatyczny)</strong> Zasięg zaklęcia wynosi 30 stóp. Jeśli leczysz nieumarłego, zwiększ liczbę przywracanych PW o 8.</p>\n<p><span class=\"action-glyph\">3</span> <strong>(materialny, werbalny, somatyczny)</strong> Rozpraszasz energię pustki w emanacji o promieniu 30 stóp. Zaklęcie obejmuje wszystkie żywe i nieumarłe stworzenia w tym obszarze.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Liczba przywracanych PW lub zadawane obrażenia wzrastają o 1k8. W wersji za 2 akcje liczba dodatkowo przywracanych PW wzrasta o 8.</p>"
                 },
                 "Scything Blade": {
-                    "name": "Scything Blade"
+                    "name": "Sierpowate Ostrze"
                 },
                 "Pallid Touch": {
-                    "name": "Pallid Touch"
+                    "name": "Blady Dotyk"
                 },
                 "Share Blessings": {
-                    "name": "Share Blessings",
+                    "name": "Dzielenie się Błogosławieństwami",
                     "description": "<p>When the child of Urgathoa is destroyed, they explode in a blast of infectious rot. All creatures in a @Template[emanation|distance:10] are exposed to pallid plague.</p>"
                 },
                 "Pallid Plague": {
@@ -386,7 +386,7 @@
                 "acrobatics": {
                     "special": {
                         "0": {
-                            "label": "do manewrowania w locie"
+                            "label": "do Manewru w locie"
                         }
                     }
                 },
@@ -439,13 +439,13 @@
                     "description": "<p>Your target's mind tumbles down a deep well of dread, dwelling so intently on deep-seated fears that it's painful. The target takes @Damage[4d6[mental]] damage with a Will saving throw.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes half damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}.</p>\n<p><strong>Failure</strong> The target takes full damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2}.</p>\n<p><strong>Critical Failure</strong> The target takes double damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 3}.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> Increase the damage by @Damage[2d6[mental]].</p>"
                 },
                 "Incorporeal Wheel": {
-                    "name": "Incorporeal Wheel"
+                    "name": "Bezcielesne Koło"
                 },
                 "Lifesense 60 feet": {
                     "name": "Wyczucie Życia 60 stóp"
                 },
                 "Aura of Doom": {
-                    "name": "Aura of Doom",
+                    "name": "Aura Potępienia",
                     "description": "<p>30 feet. A living creature that enters the area must succeed at a @Check[will|dc:31] save or gain the @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Doomed 1} condition. A critical failure increases this condition to @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Doomed 2}. Regardless of the result of the saving throw, the creature is temporarily immune to this death coach's aura of doom for 1 minute.</p>"
                 },
                 "Collect Soul": {
@@ -924,7 +924,7 @@
                 "acrobatics": {
                     "special": {
                         "0": {
-                            "label": "do manewrowania w locie"
+                            "label": "do Manewru w locie"
                         }
                     }
                 }
@@ -951,16 +951,16 @@
                     "name": "Flet"
                 },
                 "Stamping Foot": {
-                    "name": "Stamping Foot"
+                    "name": "Tupnięcie"
                 },
                 "Fiddlestick": {
                     "name": "Fiddlestick"
                 },
                 "Dissonant Chord": {
-                    "name": "Dissonant Chord"
+                    "name": "Dysonansowy Akord"
                 },
                 "Rhapsodic Flourish": {
-                    "name": "Rhapsodic Flourish",
+                    "name": "Rapsodyczny Popis",
                     "description": "<p><strong>Trigger</strong> The fiddling bones would roll a saving throw against an auditory or sonic effect</p>\n<hr />\n<p><strong>Effect</strong> The fiddling bones performs a refrain that deflects sonic vibrations. They roll a @Check[performance] check in place of the triggering saving throw. Sonic feedback rebounds from the effect, dealing @Damage[1d6[sonic]] damage to the source of the triggering effect if the Performance check succeeded or @Damage[2d6[sonic]] damage to the fiddling bones on a failure.</p>"
                 },
                 "Dance with Death": {
@@ -1045,7 +1045,7 @@
                     "name": "Temporal Fracturing Ray"
                 },
                 "Lifesense (Imprecise) 60 feet": {
-                    "name": "Wyczucie Życia (Nieprecyzyjny) 60 stóp"
+                    "name": "Wyczucie Życia (nieprecyzyjne) 60 stóp"
                 },
                 "Terrible Foresight": {
                     "name": "Terrible Foresight",
@@ -1878,7 +1878,7 @@
                 "athletics": {
                     "special": {
                         "0": {
-                            "label": "do pływania"
+                            "label": "do Pływania"
                         }
                     }
                 }

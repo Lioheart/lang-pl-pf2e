@@ -569,6 +569,23 @@ W nazwach wyposażenia zachowaj oznaczenia w nawiasach kwadratowych. `[Infused]`
 
 W nazwie `[Two Actions] Strumień Wody` zachowaj angielskie oznaczenie liczby akcji. W poleceniach rzutów można tłumaczyć podpis po `#`, np. `#Recharge Quill Cannon` na `#Odnowienie Działa na Kolce`.
 
+## Bastion Bluźnierstw
+
+[Indeks EN → PL](glossary.json) obejmuje 90 nazw z [bestiariusza Bastionu Bluźnierstw](lang/pl/compendium/pf2e.bastion-of-blasphemies-bestiary.json). Nazwy i notatki MG dotyczące siedmiu pamiątek rodu Arudora są zgodne z [kompendium ekwipunku](lang/pl/compendium/pf2e.equipment-srd.json).
+
+| EN | PL | Użycie |
+|---|---|---|
+| Bastion of Blasphemies / Bastardhall | Bastion Bluźnierstw / Bastardhall | Pierwsza nazwa to tytuł przygody. Zamek zachowuje nazwę Bastardhall także w zwrotach „klątwa Bastardhall” i „Wiedza o Bastardhall”. |
+| Phantom / Ghost / Haunt | Widmo / Duch / Nawiedzenie | Widmo jest duszą, która opuściła Rzekę Dusz przed osądem. Duch jest nieumarłym. Nawiedzenie to rodzaj zagrożenia. |
+| Servitor Phantom / Phantom Knight | Służebne Widmo / Widmowy Rycerz | Karta służebnego widma podaje w nawiasie jego dawne zajęcie. Na żetonie wystarczy „Służebne Widmo”. |
+| Bound to Bastardhall / Bound Even in Death | Więź z Bastardhall / Więź Silniejsza niż Śmierć | Pierwsza zdolność ogranicza wędrówki między planami. Druga opisuje los widma, gdy jego PW spadną do 0. |
+| Soulheart / Vile Remnant / Fearcutter | Serce Duszy / Plugawa Pozostałość / Pogromca Strachu | Zachowaj nazwy z ekwipunku także w opisach Brensena, Pomyłki i Eragayla. |
+| Death Coach / Black Coach | Kareta Śmierci / Czarna Kareta | Pierwsze określenie opisuje postać Velicarna, drugie to nazwa karety. Na żetonach obu postaci widnieje „Velicarn”. |
+| Soul Glutton | Duszożerca | To stworzenie z Abaddonu. Nazwa „Pożeracz Dusz” występuje już w słowniku zdolności rodowych w haśle *Ravener*. |
+| Middenworm / Midden Fever | Śmietniskowiec / Gorączka Śmietniskowa | Nazwa stworzenia pojawia się też w nazwie zagrożenia „Plaga Śmietniskowców”. |
+| Noxious Needler / Blood Siphon / Siphon Blood | Jadowity Igielnik / Odsysacz Krwi / Wysysanie Krwi | Odsysacz to narzędzie, którym igielnik atakuje. Wysysanie Krwi to jego akcja. |
+| Drink Blood / Blood Drain | Picie Krwi / Wyssanie Krwi | U wampira stosuj nazwę ze słownika zdolności rodowych. Śmietniskowiec korzysta z Wyssania Krwi. |
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |

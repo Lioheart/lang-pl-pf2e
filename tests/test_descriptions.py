@@ -158,17 +158,22 @@ class DescriptionTests(unittest.TestCase):
                     value = fields[path]
                     check_text((key, *path), text, value)
                     if path[-1] == "selfEffect":
-                        # Szał Bolara pochodzi z pf2e.feat-effects, choć jest akcją BN.
-                        effects = "Efekty Atutów" if text == "Effect: Rage" else "Efekty Bestiariusza"
+                        # Szał Bolara i Szepty Słabości Caydserrisa odsyłają do pf2e.feat-effects.
+                        effects = ("Efekty Atutów" if text in {"Effect: Rage", "Effect: Whispers of Weakness"}
+                                   else "Efekty Bestiariusza")
                         self.assertEqual(value, glossary[effects][text])
                     for code in re.findall(r"@Localize\[([^\]]+)\]", text):
                         self.assertTrue(ui[tuple(code.split("."))].strip(), code)
                     # Imiona, nazwy własne i tytuł zawierający sam kod mogą zostać bez zmian.
-                    if path[-1] == "title" and (text.startswith("@Localize[") or text == "TYPES.Item.effect"):
+                    if path[-1] == "title" and (text.startswith("@Localize[") or text in {
+                        "TYPES.Item.effect", '{item|name} <span class="action-glyph">R</span>'
+                    }):
                         self.assertEqual(text, value)
                     elif path[-1] not in {"name", "tokenName"}:
                         self.assertNotEqual(text, value, path)
                         self.assertEqual(list(issues(text, value)), [], path)
+                    for en, pl in zip(ROLL_LABEL.findall(text), ROLL_LABEL.findall(value), strict=True):
+                        self.assertNotEqual(en, pl, path)
                     self.assertEqual(re.findall(r"\[[^\[\]]*\]", TOKEN.sub("", text)),
                                      re.findall(r"\[[^\[\]]*\]", TOKEN.sub("", value)))
 
@@ -211,6 +216,24 @@ class DescriptionTests(unittest.TestCase):
             self.assertEqual(len(rules), 1, actor)
             self.assertEqual(rules[0]["title"], title)
             self.assertIn("]{" + title + "}", rules[0]["text"])
+
+    def test_bastion_of_blasphemies_mementos(self):
+        root = ROOT / "lang/pl/compendium"
+        actors = read(root / "pf2e.bastion-of-blasphemies-bestiary.json")["entries"]
+        equipment = read(root / "pf2e.equipment-srd.json")["entries"]
+        mementos = {
+            "Alisendra": "Fan", "Augsten": "Cudgel", "Dazerien": "Thumbscrew",
+            "Irrokcis": "Medallion", "Jinnivere": "Riding Crop", "Raudltz": "Telescope",
+            "Ryhasphinea": "Hourglass",
+        }
+        for owner, item in mementos.items():
+            with self.subTest(owner=owner):
+                key = f"{owner}'s {item}"
+                card = actors[f"{owner} Arudora"]["items"][key]
+                self.assertEqual(card["name"], equipment[key]["name"])
+                # W bestiariuszu treść efektu zaczyna się w akapicie aktywacji.
+                note = equipment[key]["gmNote"].replace("</p><p><strong>Efekt</strong>", "")
+                self.assertEqual(card["gmNote"], note)
 
     def test_repeated_bestiary_descriptions(self):
         # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.
