@@ -559,12 +559,12 @@
                     "name": "Kosa"
                 },
                 "Denounce Heretic": {
-                    "name": "Denounce Heretic",
-                    "description": "<p><strong>Trigger</strong> A creature within 60 feet who the deathless acolyte can see and who doesn't worship Urgathoa casts a divine spell</p>\n<hr />\n<p><strong>Effect</strong> The deathless acolyte attempts to counteract the triggering spell using their spell attack modifier and a counteract rank of 2. If the deathless acolyte fails to counteract the spell, the caster is temporarily immune to further uses of Denounce Heretic for 24 hours.</p>"
+                    "name": "Napiętnowanie Heretyka",
+                    "description": "<p><strong>Wyzwalacz</strong> Nieśmiertelny akolita widzi w odległości do 60 stóp, jak stworzenie, które nie czci Urgathoi, rzuca zaklęcie boskie.</p>\n<hr />\n<p><strong>Efekt</strong> Nieśmiertelny akolita próbuje przeciwdziałać zaklęciu, które wyzwoliło reakcję. Używa swojego modyfikatora ataku zaklęciem i rangi przeciwdziałania 2. Jeśli próba przeciwdziałania zaklęciu się nie powiedzie, rzucający zyskuje na 24 godziny tymczasową niewrażliwość na kolejne użycia Napiętnowania Heretyka.</p>"
                 },
                 "Field of Undeath": {
-                    "name": "Field of Undeath",
-                    "description": "<p>20 feet. Allies within the aura who have void healing gain fast healing 2. When a creature within the aura would receive vitality healing, it must succeed at a @Check[flat|dc:5] or receive no healing from the effect.</p>"
+                    "name": "Pole Nieumarłości",
+                    "description": "<p>20 stóp. Sojusznicy z leczeniem pustką znajdujący się w aurze zyskują szybkie leczenie 2. Gdy stworzenie w aurze miałoby zostać uleczone energią witalności, musi wykonać @Check[flat|dc:5]. W razie porażki efekt nie przywraca mu żadnych PW.</p>"
                 },
                 "Void Healing": {
                     "name": "Leczenie Pustką"
@@ -1320,7 +1320,7 @@
                     "name": "Leczenie Pustką"
                 },
                 "Pallid Plague": {
-                    "name": "Pallid Plague",
+                    "name": "Blada Zaraza",
                     "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:27]</p><hr /><p><strong>Stage 1</strong> carrier (3 days)</p>\n<p><strong>Stage 2</strong> @Damage[3d8[void]] damage and @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Doomed 1} (1 day)</p>\n<p><strong>Stage 3</strong> @Damage[3d8[void]] damage, doomed 1, and @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1} (1 day)</p>\n<p><strong>Stage 4</strong> @Damage[4d8[void]] damage, @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Doomed 2}, and drained 1 (1 day)</p>\n<p><strong>Stage 5</strong> @Damage[4d8[void]] damage, @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Doomed 3}, and @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 2} (1 day)</p>\n<p><strong>Stage 6</strong> dead.</p>\n<p>A creature that dies while infected with pallid plague rises as a @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.DBTbqI9QQRtlJwWh]{Wight}.</p>"
                 },
                 "Reap": {
@@ -1328,7 +1328,7 @@
                     "description": "<p>Illcayna makes a Reaper's Sigh Strike and compares the attack roll result to the ACs of two foes who must both be within her melee reach. Roll damage only once, and apply it to each creature hit. Reap counts as two attacks for Illcayna's multiple attack penalty.</p>"
                 },
                 "Wake the Dead": {
-                    "name": "Wake the Dead",
+                    "name": "Przebudzenie Zmarłych",
                     "description": "<p><strong>Frequency</strong> once per minute</p>\n<p><strong>Requirements</strong> Illcayna is adjacent to a creature that died within the last minute</p><hr /><p><strong>Effect</strong> Illcayna animates the dead with a touch of her hand. The creature must succeed at a @Check[will|dc:29] save or arise as a @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.DBTbqI9QQRtlJwWh]{Wight}. These wights automatically become loyal to Illcayna and independently act in her interest and follow her command until destroyed.</p>"
                 },
                 "Urgathoa Lore": {

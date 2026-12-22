@@ -170,7 +170,7 @@
                     "description": "<p>The aghash fixes their gaze on one creature they can see within 20 feet. The creature must attempt a @Check[will|dc:21|options:damaging-effect,inflicts:frightened,inflicts:stunned] save.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes @Damage[2d6[mental]] damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}.</p>\n<p><strong>Failure</strong> The creature takes @Damage[4d6[mental]] damage and becomes either @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2} or @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1} (the aghash's choice).</p>\n<p><strong>Critical Failure</strong> The creature takes @Damage[8d6[mental]] damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2} and @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 2}.</p>"
                 },
                 "Sandstorm": {
-                    "name": "Sandstorm",
+                    "name": "Burza Piaskowa",
                     "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> The aghash creates a temporary sandstorm in a @Template[emanation|distance:30] that lasts for 1 minute.</p>\n<p>Creatures within the emanation take a –4 circumstance penalty to Perception checks and must succeed at a @Check[fortitude|dc:18|options:area-effect] save. On a failure, they're forced to hold their breath or else they start suffocating. A creature within the sandstorm at the end of its turn takes @Damage[1d6[slashing]|options:area-damage] damage.</p>\n<p>Divs are immune to all effects of an aghash's sandstorm.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.f8rncEs06bqcn3LZ]{Effect: Sandstorm}</p>"
                 }
             }
@@ -740,7 +740,7 @@
                     "name": "Wiązanie Ziemią (do woli)"
                 },
                 "Speak with Plants (Constant)": {
-                    "name": "Rozmowa z Roślinami (Stałe)"
+                    "name": "Rozmowa z Roślinami (stałe)"
                 },
                 "Branch": {
                     "name": "Konar"
@@ -786,7 +786,7 @@
                     "name": "Pierwotne Zaklęcia Wrodzone"
                 },
                 "Speak with Plants (Constant)": {
-                    "name": "Rozmowa z Roślinami (Stałe)"
+                    "name": "Rozmowa z Roślinami (stałe)"
                 },
                 "Branch": {
                     "name": "Konar"
@@ -1296,7 +1296,7 @@
                     "description": "<p>The berberoka drinks a prolific amount from an adjacent water source. If the water source is equal to or greater in volume than themself, the berberoka consumes up to 1,500 gallons of water per minute and becomes waterlogged. They can release water at the same rate. While waterlogged, the berberoka can use Spray Water, their size grows to Gargantuan, and their Speed is reduced to 15 feet.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.UxNq9uo1GpDYTi5Z]{Effect: Waterlogged}</p>"
                 },
                 "Greater Constrict": {
-                    "name": "Większe Zaciśnięcie",
+                    "name": "Większe Zaciskanie",
                     "description": "<p>@Damage[(2d12+12)[bludgeoning]], @Check[fortitude|dc:33|basic|options:inflicts:unconscious]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.GreaterConstrict]</p>"
                 },
                 "Spray Water": {
@@ -4372,10 +4372,10 @@
                     "name": "Rozmowa ze Zwierzętami (do woli)"
                 },
                 "Charm (Animals Only)": {
-                    "name": "Zauroczenie (Tylko zwierzęta)"
+                    "name": "Zauroczenie (tylko zwierzęta)"
                 },
                 "Command (Animals Only)": {
-                    "name": "Command (Animals Only)"
+                    "name": "Rozkaz (tylko zwierzęta)"
                 },
                 "uzSokZ7zvyPVK5hP": {
                     "name": "Widły"
@@ -4479,7 +4479,7 @@
                     "name": "Kopyto"
                 },
                 "Earth Glide": {
-                    "name": "Ziemny Ślizg",
+                    "name": "Przenikanie przez Ziemię",
                     "description": "<p>An earthen destrier can @UUID[Compendium.pf2e.actionspf2e.Item.H6v1VgowHaKHnVlG]{Przekopywanie} through earthen matter, including rock. When it does so, it moves at its full burrow Speed, leaving no tunnels or signs of its passing.</p>"
                 },
                 "Lancing Charge": {
@@ -5762,7 +5762,7 @@
                     "name": "+2 okoliczności do wszystkich Rzutów Obronnych przeciwko Chorobie"
                 },
                 "Feign Death": {
-                    "name": "Feign Death",
+                    "name": "Udawanie Śmierci",
                     "description": "<p><strong>Trigger</strong> The opossum is reduced below 15 HP</p>\n<hr />\n<p><strong>Effect</strong> The opossum collapses. It is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} and can use actions that require only its mind, but any other action ends the ruse.</p>\n<p>A successful DC 18 Perception check to [[/act seek dc=18]] or Medicine check to [[/act recall-knowledge skill=medicine dc=18]] is required to determine that the animal is not, in fact, dead.</p>"
                 },
                 "Revived Retaliation": {
@@ -6003,7 +6003,7 @@
                     "description": "<p>A blow from a granite glyptodont's tail Strike hardens the flesh of the creature struck. The target must succeed at a @Check[fortitude|dc:26|options:inflicts:slowed,inflicts:petrified] save or become @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} (@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 2} on a critical failure). Further failed saves against calcification increase the value of the slowed condition. Once a creature's actions are reduced to 0 by calcification, that creature becomes @UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{Spetryfikowany}. If the creature isn't petrified, the slowed conditions end once 1 minute passes without the creature failing a save against calcification.</p>\n<p>Every 24 hours after it was petrified, the creature can attempt a @Check[fortitude|dc:26] save to recover. On a success, it becomes flesh again but is slowed 1 for the next 24 hours. On a critical success, the creature recovers and isn't slowed. On a failure, the creature remains petrified but can try again in 24 hours. On a critical failure, the petrification is permanent, and the creature can't attempt any more saves.</p>"
                 },
                 "Earth Glide": {
-                    "name": "Ziemny Ślizg",
+                    "name": "Przenikanie przez Ziemię",
                     "description": "<p>A granite glyptodont can @UUID[Compendium.pf2e.actionspf2e.Item.H6v1VgowHaKHnVlG]{Przekopywanie} through earthen matter, including rock. When it does so, it moves at its full burrow Speed, leaving no tunnels or signs of its passing.</p>"
                 }
             }
@@ -7996,7 +7996,7 @@
                     "name": "+2 okoliczności do wszystkich Rzutów Obronnych przeciwko Chorobie"
                 },
                 "Feign Death": {
-                    "name": "Feign Death",
+                    "name": "Udawanie Śmierci",
                     "description": "<p><strong>Trigger</strong> The khravgodon is reduced below 70 HP</p><hr /><p><strong>Effect</strong> The khravgodon collapses. It is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} and can use actions that require only its mind, but any other action ends the ruse.</p>\n<p>A successful DC 18 Perception check to [[/act seek dc=18]] or Medicine check to [[/act recall-knowledge skill=medicine dc=18]] is required to determine that the animal is not, in fact, dead.</p>"
                 },
                 "Revived Retaliation": {
@@ -8203,7 +8203,7 @@
                     "name": "Boskie Zaklęcia Wrodzone"
                 },
                 "Speak with Plants (Constant)": {
-                    "name": "Rozmowa z Roślinami (Stałe)"
+                    "name": "Rozmowa z Roślinami (stałe)"
                 },
                 "xWTcQ8XKIEj6Q4gP": {
                     "name": "Duchowa Lina"
@@ -8520,7 +8520,7 @@
                     "name": "Szczęki"
                 },
                 "Earth Glide": {
-                    "name": "Ziemny Ślizg",
+                    "name": "Przenikanie przez Ziemię",
                     "description": "<p>A living boulder can @UUID[Compendium.pf2e.actionspf2e.Item.H6v1VgowHaKHnVlG]{Przekopywanie} through earthen matter, including rock. When it does so, it moves at its full burrow Speed, leaving no tunnels or signs of its passing.</p>"
                 },
                 "Rolling Charge": {
@@ -9837,7 +9837,7 @@
                     "description": "<p>Wyczarowujesz tłuszcz. Wybierz obszar albo cel.</p>\n<ul>\n<li><strong>Obszar</strong> <strong>[4 contiguous 5-foot squares]</strong> Tłuszcz pokrywa całe stałe podłoże na czterech przylegających do siebie polach o boku pięciu stóp. Każde stworzenie stojące na śliskiej powierzchni musi odnieść sukces w rzucie obronnym na Refleks lub teście Akrobatyki przeciwko twojemu ST zaklęć. W przeciwnym razie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Stworzenie, które w czasie działania zaklęcia używa akcji, by wejść na tłustą powierzchnię, musi wykonać rzut obronny na Refleks albo test Akrobatyki w ramach @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Balansowania}. Przy Kroku lub Czołganiu się nie musi wykonywać testu ani rzutu obronnego.</li>\n<li><strong>Cel</strong> <strong>[1 object of Bulk 1 or less]</strong> Wybierz jeden przedmiot o Masie nieprzekraczającej jednej jednostki. Jeśli rzucisz zaklęcie na przedmiot, którego nikt nie trzyma ani nie nosi, każdy, kto próbuje go podnieść, musi w tym celu odnieść sukces w teście Akrobatyki lub rzucie obronnym na Refleks przeciwko twojemu ST zaklęć. Jeśli ktoś ma przedmiot przy sobie, musi wykonać test Akrobatyki lub rzut obronny na Refleks. Przy porażce stworzenie trzymające przedmiot lub władające nim otrzymuje karę okolicznościową –2 do wszystkich testów związanych z jego użyciem. Przy krytycznej porażce wypuszcza przedmiot, który ląduje na sąsiednim polu wybranym przez MG. Jeśli rzucisz to zaklęcie na przedmiot noszony na ciele, noszące go stworzenie zyskuje premię okolicznościową +2 do rzutów obronnych na Wytrwałość przeciwko próbom Chwytania go.</li>\n</ul>"
                 },
                 "Tusk": {
-                    "name": "Tusk"
+                    "name": "Cios"
                 },
                 "Telepathy 60 feet": {
                     "name": "Telepatia 60 stóp"
@@ -12617,7 +12617,7 @@
                     "description": "<p>When the sand sentry critically hits with a fist Strike, the target is @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} for 1 round.</p>"
                 },
                 "Earth Glide": {
-                    "name": "Ziemny Ślizg",
+                    "name": "Przenikanie przez Ziemię",
                     "description": "<p>A sand sentry can @UUID[Compendium.pf2e.actionspf2e.Item.H6v1VgowHaKHnVlG]{Przekopywanie} through earthen matter, including rock. When it does so, it moves at its full burrow Speed, leaving no tunnels or signs of its passing.</p>"
                 }
             }
@@ -14684,7 +14684,7 @@
                 "athletics": {
                     "special": {
                         "0": {
-                            "label": "do rozbrojenia"
+                            "label": "do Rozbrojenia"
                         }
                     }
                 }
@@ -15940,7 +15940,7 @@
                     "name": "Telepatia 100 stóp"
                 },
                 "Consecration Vulnerability": {
-                    "name": "Consecration Vulnerability",
+                    "name": "Podatność na Konsekrację",
                     "description": "<p>Dedicated to the desecration of graves, an urglid takes @Damage[(3d6+6)[mental]] damage each round they're within the area of an effect with the consecration trait. In addition, the demon's weakness to holy increases to 30 for 1 round the first time they take damage from @UUID[Compendium.pf2e.equipment-srd.Item.z9T4c1hXwOotsMCp]{Woda Święcona} each turn.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.92D7H9SiMSK3rNlM]{Effect: Consecration Vulnerability}</p>"
                 },
                 "Constant Spells": {
@@ -15950,7 +15950,7 @@
                     "name": "Premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii"
                 },
                 "Earth Glide": {
-                    "name": "Ziemny Ślizg",
+                    "name": "Przenikanie przez Ziemię",
                     "description": "<p>The urglid can @UUID[Compendium.pf2e.actionspf2e.Item.H6v1VgowHaKHnVlG]{Przekopywanie} through any earthen matter, including rock. When they do so, the urglid moves at their full burrow Speed, leaving no tunnels or signs of its passing unless they choose to do so.</p>"
                 },
                 "Gravechoke": {
@@ -16354,7 +16354,7 @@
                     "description": "<p>You call forth the target's soul and attempt to incarnate it into a brand-new body. As the soul won't be returning to the original body, only a small portion of the creature's remains are required. These remains must have been part of the original body at the time of death, and the target must have died within the past week. If Pharasma has decided that the target's time has come or the target's soul is trapped or doesn't wish to return, this ritual automatically fails, but you discover this after you succeed at the Religion check and can end the ritual without paying the cost.</p>\n<p>If the ritual is successful, the target's new body has a random ancestry. Roll [[/r 1d20]]. On a result of 1 through 14, the new body is one of a common ancestry, while on a 15 through 20 they become a member of an uncommon or rare ancestry. The GM chooses possible ancestries based on those found in the region and randomly determines the ancestry. For instance, the GM could roll 1d8 to choose a common ancestry from Player Core. The target replaces their ancestry Hit Points, size, Speeds, attribute boosts and flaws, traits, and special abilities with those of their new ancestry. The target loses their heritage and ancestry feats, selecting replacements from their new ancestry. The target's background, class features, and languages remain unaltered.</p><hr /><p><strong>Critical Success</strong> You reincarnate the target into a new adult body. This new body has full HP and has the same spells prepared as the original did when it died.</p>\n<p><strong>Success</strong> As critical success, except the new body has 1 HP and no spells prepared. The soul takes some time to adjust to their new body, leaving them @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2}, @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 2}, and @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} for 1 week; these conditions can't be removed or reduced by any means until the week has passed.</p>\n<p><strong>Failure</strong> You fail to reincarnate the target.</p>\n<p><strong>Critical Failure</strong> The target's soul becomes trapped in an unintelligent animal creature of the GM's choosing, with a level no greater than half the target's level. While trapped, the target has an Intelligence score of 1 (–5 modifier) and can't use any of their own abilities.</p><hr /><p><strong>Heightened (4th)</strong> The maximum level of the target increases to 10. The cost is the target's level (minimum 1) × 40 gp.</p>\n<p><strong>Heightened (5th)</strong> The maximum level of the target increases to 12. The cost is the target's level (minimum 1) × 75 gp.</p>\n<p><strong>Heightened (6th)</strong> The maximum level of the target increases to 14. The cost is the target's level (minimum 1) × 125 gp. The target must have died within the past month.</p>\n<p><strong>Heightened (7th)</strong> The maximum level of the target increases to 16. The cost is the target's level (minimum 1) × 200 gp. The target must have died within the past month.</p>\n<p><strong>Heightened (8th)</strong> The maximum level of the target increases to 18. The cost is the target's level (minimum 1) × 300 gp. The target must have died within the past year.</p>\n<p><strong>Heightened (9th)</strong> The maximum level of the target increases to 20. The cost is the target's level (minimum 1) × 600 gp. The target must have died within the past decade.</p>"
                 },
                 "Speak with Plants (Constant)": {
-                    "name": "Rozmowa z Roślinami (Stałe)"
+                    "name": "Rozmowa z Roślinami (stałe)"
                 },
                 "Consecrate": {
                     "name": "Konsekracja",
@@ -17676,7 +17676,7 @@
                     "name": "Premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii"
                 },
                 "Greater Constrict": {
-                    "name": "Większe Zaciśnięcie",
+                    "name": "Większe Zaciskanie",
                     "description": "<p>@Damage[(1d10+10)[bludgeoning],1d8[electricity]], @Check[fortitude|dc:32|basic|options:inflicts:unconscious]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.GreaterConstrict]</p>"
                 },
                 "Instrument of Retribution": {

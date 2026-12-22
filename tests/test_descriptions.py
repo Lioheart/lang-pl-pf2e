@@ -322,6 +322,39 @@ class DescriptionTests(unittest.TestCase):
             variants = {v["name"] for v in spell["spellVariants"].values()}
             self.assertEqual(variants, {f"{spell['name']} (przeciwko żywym)", f"{spell['name']} (leczenie)"})
 
+    def test_book_of_the_dead_abilities(self):
+        root = ROOT / "lang/pl/compendium"
+        entries = read(root / "pf2e.book-of-the-dead-bestiary.json")["entries"]
+        families = read(ROOT / "glossary.json")["Bestiariusz – Słownik Zdolności Rodowych"]
+        for family, actors, abilities in (
+            ("Siabrae", ("Siabrae",),
+             ("Blight Mastery", "Earth Glide", "Miasma", "Rejuvenation", "Stony Shards")),
+            ("Vampire, Jiang-Shi, Basic", ("Minister Of Tumult", "Provincial Jiang-shi"),
+             ("Drain Qi", "Jiang-Shi Vulnerabilities", "One More Breath", "Rigor Mortis", "Warped Fulu")),
+            ("Vampire, Vetalarana, Manipulator", ("Vetalarana Manipulator",),
+             ("Control Comatose", "Drain Thoughts", "Paralyzing Claws")),
+        ):
+            for actor in actors:
+                for ability in abilities:
+                    with self.subTest(actor=actor, ability=ability):
+                        expected = families[f"({family}) {ability}"].split(") ", 1)[1]
+                        self.assertEqual(entries[actor]["items"][ability]["name"], expected)
+
+        bastion = read(root / "pf2e.bastion-of-blasphemies-bestiary.json")["entries"]
+        change = entries["Bone Croupier"]["items"]["Change of Luck"]
+        self.assertEqual(change, bastion["Mister Moxie"]["items"]["Change of Luck"])
+        self.assertIn("#Odnowienie Zmiany Szczęścia]]", change["description"])
+        skin = entries["Ecorche"]["items"]["Wear Skin"]
+        self.assertEqual(skin["selfEffect"], f"Efekt: {skin['name']}")
+
+        # Podpisy odsyłaczy do innych kart z tej samej księgi.
+        for ability in ("Pallid Plague", "Wake the Dead"):
+            text = entries["Child of Urgathoa"]["items"][ability]["description"]
+            self.assertIn("{" + entries["Zombie Lord"]["name"] + "}", text)
+        creation = entries["Harlo Krant"]["items"]["Create Zombies"]["description"]
+        for zombie in ("Husk Zombie", "Zombie Snake"):
+            self.assertIn("{" + entries[zombie]["name"] + "}", creation)
+
     def test_repeated_bestiary_descriptions(self):
         # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.
         root = ROOT / "lang"

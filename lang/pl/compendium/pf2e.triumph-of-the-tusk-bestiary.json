@@ -396,7 +396,7 @@
             "publicNotes": "<p>The wild animals that have adapted to the harsh environs of Belkzen are either fierce enough to scare off predators, tough enough to survive attacks, or smart enough to avoid trouble. Bristle boars are all three. Many orcs admire the bristle boar, viewing them as living symbols of the toughness Belkzen demands from its inhabitants. With their spiny manes, sharp tusks, keen noses, and irascible nature, the creatures are both intimidating and dangerous.</p>\n<p>Hunters throughout the Inner Sea region know that taking down a wild boar can prove deadly for the unprepared. Bristle boars—the name given to both male and female specimen—are even more challenging to kill. Further, their meat is sinewy, so few hunters even bother with the animals. For those who fell the beasts, the boars' spined hides often serve as trophies of the hunter's skill.</p>\n<p>Bristle boars are not as reliant on the Deluge as other animals in Belkzen. Though they're certainly found in the green areas that spring up during the annual flooding, sounders of bristle boars can survive even in desolate areas like the Dirt Sea, grubbing for sustenance where few others can. The Cleft Head Hold maintains a small herd of tamed bristle boars.</p>\n<p>The orcs have learned that, with the right trainer, the clever animals make excellent companions. Aside from their utility in battle, the boars are often used to sniff out the rare yellow truffles that grow throughout the hold.</p>\n<p>A typical bristle boar stands 4 feet tall and weighs roughly 200 pounds.</p><h2>Stuck Treasure</h2><p>Although they don't seek out shiny objects like some animals, bristle boars who evade hunters often escape with weapons embedded in their thick hides. The Empty Hand orcs tell of a famous bristle boar dubbed \"Silverspear\" after the silvery spear stuck in its hide. Stories claim the boar's spear is imbued with powerful magic, and while many warriors have hunted Silverspear to claim its weapon, so far none have succeeded.</p>",
             "items": {
                 "Tusk": {
-                    "name": "Tusk"
+                    "name": "Cios"
                 },
                 "Spine": {
                     "name": "Kolec"
@@ -441,7 +441,7 @@
                     "description": "<p>Bugark can use Reactive Strike when a creature within his reach uses a concentrate action, in addition to its normal trigger. He can disrupt triggering concentrate actions, and it disrupts actions on any hit, not just a critical hit.</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.ReactiveStrike]</p>"
                 },
                 "Frozen Breath": {
-                    "name": "Frozen Breath",
+                    "name": "Mroźne Zionięcie",
                     "description": "<p>Bugark exhales a @Template[type:cone|distance:60] of razor-sharp ice that deals @Damage[6d6[cold],5d6[slashing]|options:area-damage]{6d6 cold damage and 5d6 slashing} damage (@Check[reflex|dc:30|basic|options:area-effect] save). Bugark can't use Frozen Breath again for [[/gmr 1d4 #Recharge Frozen Breath]]{1d4 rounds}.</p>"
                 },
                 "Intimidating Strike": {
@@ -693,7 +693,7 @@
                     "name": "Kopyto"
                 },
                 "Tusk": {
-                    "name": "Tusk"
+                    "name": "Cios"
                 },
                 "Squealed Outrage": {
                     "name": "Squealed Outrage",
@@ -1051,7 +1051,7 @@
         "Locus of Death": {
             "name": "Locus of Death",
             "disable": "<p>@Check[nature|dc:27] (master) to infuse the locus with life force, @Check[occultism|dc:30] or @Check[religion|dc:30] (expert) to counteract the locus's energies, @Check[thievery|dc:35] (master) to extricate the orb from the altar</p>",
-            "reset": "<p>The haunt deactivates 1 minute after all living creatures leave the area. After 1 hour, the haunt reactivates.</p>",
+            "reset": "<p>Nawiedzenie ustaje 1 minutę po tym, jak wszystkie żywe stworzenia opuszczą obszar. Po 1 godzinie powraca.</p>",
             "routine": "<p>(1 action; death, emotion, fear, mental) One living creature in the haunt's location (determined randomly) is targeted by a 4th-rank @UUID[Compendium.pf2e.spells-srd.Item.Jmxru8zMdYMRuO5n]{Wizja Śmierci} (@Check[will|dc:32|traits:death,emotion,fear,mental]). A creature that critically fails their save doesn't physically flee but instead can't attempt to disable the hazard until they're no longer frightened. Once all creatures have been affected, the haunt deactivates.</p>",
             "stealth": "<p>(ekspert)</p>",
             "descriptionHazard": "<p>A magical orb inflicts terrible visions of gruesome ends on anyone who approaches.</p>",
@@ -1073,7 +1073,7 @@
         "Locus of Destruction": {
             "name": "Locus of Destruction",
             "disable": "<p>@Check[crafting|dc:27] (master) to reconfigure the locus, @Check[occultism|dc:30] or @Check[religion|dc:30] (expert) to counteract the locus's energies, @Check[thievery|dc:35] (master) to extricate the orb from the altar</p>",
-            "reset": "<p>The haunt deactivates 1 minute after all living creatures leave the area. After 1 hour, the haunt reactivates.</p>",
+            "reset": "<p>Nawiedzenie ustaje 1 minutę po tym, jak wszystkie żywe stworzenia opuszczą obszar. Po 1 godzinie powraca.</p>",
             "routine": "<p>(1 action; mental) The destructive impulses grow stronger. Affected creatures must attempt a @Check[will|dc:32|options:inflicts:confused|traits:mental] save; creatures who fail or critically fail can't attempt to disable the haunt that turn.</p><hr><p><strong>Critical Success</strong> The creature is unaffected and temporarily immune for 1 minute.</p><p><strong>Success</strong> The creature is unaffected this round.</p><p><strong>Failure</strong> The creature becomes @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} for 1 round, targeting both creatures and objects.</p><p><strong>Critical Failure</strong> As failure but the confusion lasts for 1 minute.</p>",
             "stealth": "<p>(ekspert)</p>",
             "descriptionHazard": "<p>A magical orb drives intruders to commit acts of mindless destruction.</p>",
@@ -1103,7 +1103,7 @@
         "Locus of Pain": {
             "name": "Locus of Pain",
             "disable": "<p>@Check[medicine|dc:27] (master) to soothe the locus's pain, @Check[occultism|dc:30] or @Check[religion|dc:30] to counteract the locus's energies, @Check[thievery|dc:35] (master) to extricate the orb from the altar</p>",
-            "reset": "<p>The haunt deactivates 1 minute after all living creatures leave the area. After 1 hour, the haunt reactivates.</p>",
+            "reset": "<p>Nawiedzenie ustaje 1 minutę po tym, jak wszystkie żywe stworzenia opuszczą obszar. Po 1 godzinie powraca.</p>",
             "routine": "<p>(1 action; mental, nonlethal) Creatures affected by the haunt's agony lash are wracked with pain, as 4th-rank @UUID[Compendium.pf2e.spells-srd.Item.R8bqnYiThB6MYTxD]{Fantomowy Ból} (@Check[will|dc:32|traits:mental,nonlethal]). If a creature falls @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} due to the haunt, they don't continue taking damage.</p>",
             "stealth": "<p>(ekspert)</p>",
             "descriptionHazard": "<p>An arcane orb sits upon a sinister altar, filling creatures in the area with unimaginable pain.</p>",
@@ -1938,7 +1938,7 @@
         },
         "Skeletal Drummer": {
             "name": "Skeletal Drummer",
-            "publicNotes": "<p>To some, music is more than a hobby-it's an obsession. Every musician who lived and died for their craft runs the risk of returning as a fiddling bones, as do musicians who died before completing their magnum opus or receiving the accolades they believe they deserved. Driven to prove themselves even in undeath, fiddling bones often challenge famous performers to music duels.</p>",
+            "publicNotes": "<p>Dla niektórych muzyka z czasem przeradza się z pasji w obsesję. Każdy muzyk, który żył i umarł dla swojej sztuki, może powrócić jako kościany skrzypek. To samo grozi muzykom, którzy zmarli, zanim ukończyli dzieło życia lub zdobyli uznanie, na jakie we własnym mniemaniu zasłużyli. Pragnąc dowieść swej wartości nawet po śmierci, kościani skrzypkowie często wyzywają słynnych wykonawców na muzyczne pojedynki.</p>",
             "blurb": "Wariant szkieletu skrzypka",
             "hpDetails": "leczenie pustką",
             "items": {
@@ -1959,7 +1959,7 @@
                     "description": "<p><strong>Trigger</strong> The skeletal drummer would roll a saving throw against an auditory or sonic effect</p><hr /><p><strong>Effect</strong> The skeletal drummer performs a refrain that deflects sonic vibrations. They roll a @Check[performance] check in place of the triggering saving throw. Sonic feedback rebounds from the effect, dealing @Damage[1d6[sonic]] damage to the source of the triggering effect if the Performance check succeeded or @Damage[2d6[sonic]] damage to the skeletal drummer on a failure.</p>"
                 },
                 "Destructive Finale": {
-                    "name": "Destructive Finale",
+                    "name": "Niszczycielski Finał",
                     "description": "<p><strong>Requirements</strong> March to War is in effect</p><hr /><p><strong>Effect</strong> The skeletal drummer performs a boisterous finale. They choose a @Template[type:cone|distance:30] or @Template[type:emanation|distance:15], and they deal @Damage[4d6[sonic]|options:area-damage] damage to all creatures in that area (@Check[reflex|dc:21|basic|options:area-effect] save). March to War immediately ends, and the skeletal drummer can't use March to War or Destructive Finale for [[/gmr 1d4 #Recharge Destructive Finale]]{1d4 rounds}.</p>"
                 },
                 "March to War": {
@@ -2495,7 +2495,7 @@
                     "name": "Kopyto"
                 },
                 "Tusk": {
-                    "name": "Tusk"
+                    "name": "Cios"
                 },
                 "Squealed Outrage": {
                     "name": "Squealed Outrage",
@@ -2612,7 +2612,7 @@
         "Wraithwell": {
             "name": "Wraithwell",
             "disable": "<p>@Check[religion|dc:27] to negate the forces of undeath (master), @Check[occultism|dc:30] (expert) to channel vital energy, @Check[thievery|dc:35] (master) to extricate the orb from the altar</p>",
-            "reset": "<p>The haunt deactivates 1 minute after all living creatures leave the area. After 1 hour, the haunt reactivates.</p>",
+            "reset": "<p>Nawiedzenie ustaje 1 minutę po tym, jak wszystkie żywe stworzenia opuszczą obszar. Po 1 godzinie powraca.</p>",
             "routine": "<p>(1 action; void) The wraiths attack all living creatures in the area, dealing @Damage[(3d10+14)[void]] damage (@Check[fortitude|dc:32|basic] save). Creatures who fail their saves are @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1} (@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 2} on a critical failure) or increase their drained value by 1 (2 on a critical failure), up to a maximum of @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 4}.</p>",
             "stealth": "<p>(ekspert)</p>",
             "descriptionHazard": "<p>An orb of undeath draws creatures closer to a cursed existence.</p>",

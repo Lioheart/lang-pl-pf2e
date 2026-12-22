@@ -71,7 +71,7 @@
             "publicNotes": "<p>The anancus is an ancient species of elephant with unusually long tusks and a trunk shorter than its more modern cousins.</p>",
             "items": {
                 "Tusk": {
-                    "name": "Tusk"
+                    "name": "Cios"
                 },
                 "Foot": {
                     "name": "Stopa"
@@ -343,7 +343,7 @@
         "Bebilith": {
             "name": "Bebilith",
             "publicNotes": "<p>While demons control much of the Abyss, even they are hunted in the wilder regions of this horrific plane. The most notorious of these predators-though not the deadliest-is the bebilith. These fiends resemble elephant-sized spiders with glowing eyes, barbed chitin, and a fanged maw dripping caustic fluid.</p>\n<p>Many demons and planar travelers have underestimated bebiliths' devious intellects, believing them to be little more than oversized vermin. Bebiliths take advantage of this, ambushing foes with unexpected tactics. While they lash out at any creatures they encounter, they take great pleasure in chewing on demonic flesh. Qlippoth are the only creatures bebiliths never consume.</p>",
-            "languagesDetails": "(nie może mówić w żadnym języku), telepatia 100 stóp",
+            "languagesDetails": "(nie mówi w żadnym języku), telepatia 100 stóp",
             "items": {
                 "Divine Innate Spells": {
                     "name": "Boskie Zaklęcia Wrodzone"
@@ -489,7 +489,7 @@
                     "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:36]</p>\n<p><strong>Maximum Duration</strong> 6 rounds</p>\n<p><strong>Stage 1</strong> @Damage[2d12[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} (1 round)</p>\n<p><strong>Stage 2</strong> @Damage[3d12[poison]] damage, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2}, and @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} (1 round)</p>\n<p><strong>Stage 3</strong> @Damage[4d12[poison]] damage, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 4}, and @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 2} (1 round)</p>"
                 },
                 "Greater Constrict": {
-                    "name": "Większe Zaciśnięcie",
+                    "name": "Większe Zaciskanie",
                     "description": "<p>@Damage[(2d12+12)[bludgeoning]], @Check[fortitude|dc:36|basic|options:inflicts:unconscious]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.GreaterConstrict]</p>"
                 },
                 "Rapid Stinging": {
@@ -531,7 +531,7 @@
                     "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Blink (Constant)": {
-                    "name": "Blink (Constant)",
+                    "name": "Migotanie (stałe)",
                     "description": "<p>Błyskawicznie przenosisz się z Planu Materialnego na Plan Eteryczny i z powrotem. Zyskujesz odporność 5 na wszystkie obrażenia poza obrażeniami od mocy. Możesz Podtrzymać zaklęcie, by zniknąć i pojawić się ponownie w odległości 10 stóp w losowym kierunku ustalonym przez MG. Ten ruch nie wyzwala reakcji. Na koniec swojej tury znikasz i pojawiasz się ponownie w ten sam sposób.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Odporność wzrasta o 3.</p>"
                 },
                 "Dimension Door": {
@@ -582,17 +582,17 @@
                     "description": "<p>Każde stworzenie na obszarze zaklęcia ogarnia senność i może ono zasnąć. Stworzenie, które wskutek tego zaklęcia zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}, nie zyskuje stanu @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} ani nie wypuszcza tego, co trzyma. Udany test Percepcji nadal może je obudzić, co ogranicza przydatność zaklęcia w walce.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje karę statusową –1 do testów Percepcji na 1 rundę.</p>\n<p><strong>Porażka</strong> Stworzenie zyskuje stan Nieprzytomny. Jeśli po 1 minucie nadal ma ten stan, automatycznie się budzi.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie zyskuje stan Nieprzytomny. Jeśli po 1 godzinie nadal ma ten stan, automatycznie się budzi.</p>\n<hr />\n<p><strong>Wzmocnienie (4. ranga)</strong> Przy porażce stworzenia zyskują stan Nieprzytomny na 1 rundę, a przy krytycznej porażce na 1 minutę. Zyskują też stan Przewrócony, wypuszczają to, co trzymają, i nie mogą wykonywać testów Percepcji w celu przebudzenia się. Po upływie tego czasu śpią dalej zwykłym snem, zamiast automatycznie się obudzić.</p>"
                 },
                 "Speak with Plants (Constant)": {
-                    "name": "Rozmowa z Roślinami (Stałe)",
+                    "name": "Rozmowa z Roślinami (stałe)",
                     "description": "<p>Możesz zadawać pytania roślinom, a one mogą ci odpowiadać. Zachowują jednak swoje zwykłe nastawienie i inteligencję. Większość zwyczajnych roślin postrzega świat na swój sposób. Nie rozróżniają szczegółów wyglądu stworzeń i nic nie wiedzą o świecie poza najbliższym otoczeniem. Przebiegłe roślinne potwory bywają małomówne i odpowiadają wymijająco, a te mniej inteligentne często wygadują niedorzeczności.</p>",
                     "duration": "10 minut"
                 },
                 "Wall of Thorns": {
                     "name": "Ściana Cierni",
-                    "description": "<p>Over the course of a minute, you cause a thick wall of thorny brambles to grow from the ground. You create a 5-foot-thick wall of brambles and thorns in a straight line up to 60 feet long and 10 feet high. You must create the wall in an unbroken open space so its edges don't pass through any creatures or objects, or the spell is lost. The wall stands vertically. If you wish, the wall can be of a shorter length or height. Everything on each side of the wall has cover from creatures on the opposite side, and the wall's spaces are difficult terrain. For every move action a creature uses to enter at least one of the wall's spaces, that creature takes 3d4 piercing damage.</p>\n<p>Each 5-foot-by-5-foot section of the wall has AC 10, Hardness 10, and 20 Hit Points. It's immune to critical hits and precision damage. A destroyed section can be moved through freely.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The Hit Points of each section of the wall increase by 5, and the piercing damage increases by 1d4.</p>"
+                    "description": "<p>W ciągu minuty sprawiasz, że z ziemi wyrasta gęsta ściana ciernistych krzewów. Biegnie w linii prostej i ma 5 stóp grubości, do 60 stóp długości oraz 10 stóp wysokości. Musisz ją utworzyć w nieprzerwanej wolnej przestrzeni, tak aby jej krawędzie nie przecinały żadnych stworzeń ani przedmiotów. W przeciwnym razie zaklęcie przepada. Ściana stoi pionowo. Jeśli chcesz, może być krótsza lub niższa. Wszystko po obu stronach ściany ma osłonę przed stworzeniami po przeciwnej stronie. Pola zajęte przez ścianę stanowią trudny teren. Za każdą akcję ruchu, w ramach której stworzenie wchodzi na co najmniej jedno z tych pól, otrzymuje ono 3k4 obrażeń kłutych.</p>\n<p>Każdy odcinek o wymiarach 5 × 5 stóp ma KP 10, Twardość 10 i 20 PW oraz niewrażliwość na trafienia krytyczne i obrażenia precyzyjne. Przez zniszczony odcinek można swobodnie przechodzić.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Liczba PW każdego odcinka ściany wzrasta o 5, a obrażenia kłute o 1k4.</p>"
                 },
                 "Entangle": {
                     "name": "Splątanie",
-                    "description": "<p>Plants in the area entangle creatures. The area counts as difficult terrain. Each round that a creature starts its turn in the area, it must attempt a Reflex save. On a failure, it takes a –10-foot circumstance penalty to its Speeds until it leaves the area, and on a critical failure, it is also @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} for 1 round. Creatures can attempt to Escape at entangle's DC to remove these effects.</p>"
+                    "description": "<p>Rośliny w obszarze oplatają stworzenia. Cały obszar staje się trudnym terenem. W każdej rundzie stworzenie rozpoczynające turę w obszarze musi wykonać rzut obronny na Refleks. W razie porażki otrzymuje karę okolicznościową –10 stóp do wszystkich Szybkości, dopóki nie opuści obszaru. W razie krytycznej porażki zyskuje również stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} na 1 rundę. Aby usunąć te efekty, stworzenie może spróbować się Uwolnić przeciwko ST Oplątania.</p>"
                 },
                 "Dancing Lights": {
                     "name": "Tańczące Światła",
@@ -1629,7 +1629,7 @@
                     "description": "<p>Żabohemot wykonuje do czterech Ataków mackami, każdy wymierzony w inny cel. Wliczają się one do kary za wielokrotny atak, ale kara za wielokrotny atak wzrasta dopiero po wykonaniu wszystkich ataków.</p>"
                 },
                 "Greater Constrict": {
-                    "name": "Większe Zaciśnięcie",
+                    "name": "Większe Zaciskanie",
                     "description": "<p>@Damage[(3d6+12)[bludgeoning]], @Check[fortitude|dc:33|basic|options:inflicts:unconscious]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.GreaterConstrict]</p>"
                 },
                 "Retract Tongue": {
@@ -2084,7 +2084,7 @@
                 },
                 "Frightful Presence": {
                     "name": "Przerażająca Obecność",
-                    "description": "<p>60 feet. @Check[will|dc:38|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
+                    "description": "<p>60 stóp. Rzut obronny @Check[will|dc:38|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
                 },
                 "Unstoppable": {
                     "name": "Unstoppable",
@@ -2114,11 +2114,11 @@
                 },
                 "Wall of Thorns": {
                     "name": "Ściana Cierni",
-                    "description": "<p>Over the course of a minute, you cause a thick wall of thorny brambles to grow from the ground. You create a 5-foot-thick wall of brambles and thorns in a straight line up to 60 feet long and 10 feet high. You must create the wall in an unbroken open space so its edges don't pass through any creatures or objects, or the spell is lost. The wall stands vertically. If you wish, the wall can be of a shorter length or height. Everything on each side of the wall has cover from creatures on the opposite side, and the wall's spaces are difficult terrain. For every move action a creature uses to enter at least one of the wall's spaces, that creature takes 3d4 piercing damage.</p>\n<p>Each 5-foot-by-5-foot section of the wall has AC 10, Hardness 10, and 20 Hit Points. It's immune to critical hits and precision damage. A destroyed section can be moved through freely.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The Hit Points of each section of the wall increase by 5, and the piercing damage increases by 1d4.</p>"
+                    "description": "<p>W ciągu minuty sprawiasz, że z ziemi wyrasta gęsta ściana ciernistych krzewów. Biegnie w linii prostej i ma 5 stóp grubości, do 60 stóp długości oraz 10 stóp wysokości. Musisz ją utworzyć w nieprzerwanej wolnej przestrzeni, tak aby jej krawędzie nie przecinały żadnych stworzeń ani przedmiotów. W przeciwnym razie zaklęcie przepada. Ściana stoi pionowo. Jeśli chcesz, może być krótsza lub niższa. Wszystko po obu stronach ściany ma osłonę przed stworzeniami po przeciwnej stronie. Pola zajęte przez ścianę stanowią trudny teren. Za każdą akcję ruchu, w ramach której stworzenie wchodzi na co najmniej jedno z tych pól, otrzymuje ono 3k4 obrażeń kłutych.</p>\n<p>Każdy odcinek o wymiarach 5 × 5 stóp ma KP 10, Twardość 10 i 20 PW oraz niewrażliwość na trafienia krytyczne i obrażenia precyzyjne. Przez zniszczony odcinek można swobodnie przechodzić.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Liczba PW każdego odcinka ściany wzrasta o 5, a obrażenia kłute o 1k4.</p>"
                 },
                 "Entangle": {
                     "name": "Splątanie",
-                    "description": "<p>Plants in the area entangle creatures. The area counts as difficult terrain. Each round that a creature starts its turn in the area, it must attempt a Reflex save. On a failure, it takes a –10-foot circumstance penalty to its Speeds until it leaves the area, and on a critical failure, it is also @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} for 1 round. Creatures can attempt to Escape at entangle's DC to remove these effects.</p>"
+                    "description": "<p>Rośliny w obszarze oplatają stworzenia. Cały obszar staje się trudnym terenem. W każdej rundzie stworzenie rozpoczynające turę w obszarze musi wykonać rzut obronny na Refleks. W razie porażki otrzymuje karę okolicznościową –10 stóp do wszystkich Szybkości, dopóki nie opuści obszaru. W razie krytycznej porażki zyskuje również stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} na 1 rundę. Aby usunąć te efekty, stworzenie może spróbować się Uwolnić przeciwko ST Oplątania.</p>"
                 },
                 "Pass Without Trace": {
                     "name": "Przejście bez Śladu",
@@ -2479,7 +2479,7 @@
         "Intellect Devourer": {
             "name": "Pożeracz Intelektu",
             "publicNotes": "<p>Intellect devourers serve as advance scouts and infiltrators for the powerful force of alien beings called the Dominion of the Black. These monsters roam the Darklands, from which they mount secret invasions of the world above. When an intellect devourer infiltrates a society, its first priority is to acquire a body. It might first seek out a graveyard for a fresh corpse, as this is easier than fighting and killing someone. When the aberration compresses itself into the host's brain cavity, its real body goes dull to sensation as it connects to the nervous system of its host. If found out, an intellect devourer might quickly inhabit a new body to make its escape, preferably something inconspicuous such as a domestic animal.</p>",
-            "languagesDetails": "(nie może mówić w żadnym języku), telepatia 100 stóp",
+            "languagesDetails": "(nie mówi w żadnym języku), telepatia 100 stóp",
             "items": {
                 "Occult Innate Spells": {
                     "name": "Okultystyczne Zaklęcia Wrodzone"
@@ -2619,7 +2619,7 @@
                 },
                 "Entangle (At will)": {
                     "name": "Entangle (At will)",
-                    "description": "<p>Plants in the area entangle creatures. The area counts as difficult terrain. Each round that a creature starts its turn in the area, it must attempt a Reflex save. On a failure, it takes a –10-foot circumstance penalty to its Speeds until it leaves the area, and on a critical failure, it is also @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} for 1 round. Creatures can attempt to Escape at entangle's DC to remove these effects.</p>"
+                    "description": "<p>Rośliny w obszarze oplatają stworzenia. Cały obszar staje się trudnym terenem. W każdej rundzie stworzenie rozpoczynające turę w obszarze musi wykonać rzut obronny na Refleks. W razie porażki otrzymuje karę okolicznościową –10 stóp do wszystkich Szybkości, dopóki nie opuści obszaru. W razie krytycznej porażki zyskuje również stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} na 1 rundę. Aby usunąć te efekty, stworzenie może spróbować się Uwolnić przeciwko ST Oplątania.</p>"
                 },
                 "Hallucinatory Terrain": {
                     "name": "Hallucinatory Terrain",
@@ -2646,7 +2646,7 @@
                     "description": "<p>An isqulug can precisely sense any creature infected with isqulugia within 30 feet, and knows the current stage of the disease.</p>"
                 },
                 "Regeneration 10 (Deactivated by Cold)": {
-                    "name": "Regeneration 10 (Deactivated by Cold)"
+                    "name": "Regeneracja 10 (wyłączana przez zimno)"
                 },
                 "Expel Infestation": {
                     "name": "Expel Infestation",
@@ -3117,7 +3117,7 @@
             "publicNotes": "<p>Not to be confused with the larger mammoth, mastodons are primeval elephants who dwell predominantly in temperate forests. There, they travel in close-knit social groups and feed on the forest vegetation.</p>",
             "items": {
                 "Tusk": {
-                    "name": "Tusk"
+                    "name": "Cios"
                 },
                 "Trunk": {
                     "name": "Trąba"
@@ -5716,7 +5716,7 @@
                     "description": "<p>The umonlee breathes a cone of extremely cold air that damages its prey and can freeze them to the ground. Its breath deals @Damage[12d8[cold]|options:area-damage] damage to creatures in the @Template[cone|distance:50] (@Check[reflex|dc:38|options:area-effect,damaging-effect] save).</p>\n<p>The umonlee can't use Freezing Breath again for [[/gmr 1d4 #Recharge Freezing Breath]]{1d4 rounds}.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage and is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 round.</p>\n<p><strong>Failure</strong> The creature takes full damage and is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 round. If the creature is standing on the ground, it's @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} as thick ice forms around it, and it can't recover from being slowed. The creature remains immobilized and slowed 1 until it manages to [[/act escape dc=36]] or deal 30 damage to the ice, which has weakness 10 to fire.</p>\n<p><strong>Critical Failure</strong> As failure, except the creature takes double damage and the ice holding it in place requires 60 damage to break.</p>"
                 },
                 "Greater Constrict": {
-                    "name": "Większe Zaciśnięcie",
+                    "name": "Większe Zaciskanie",
                     "description": "<p>@Damage[(2d10+8)[bludgeoning]], @Check[fortitude|dc:36|basic|options:inflicts:unconscious]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.GreaterConstrict]</p>"
                 }
             }
@@ -5970,7 +5970,7 @@
                     "name": "Sztylet"
                 },
                 "Tusk": {
-                    "name": "Tusk"
+                    "name": "Cios"
                 },
                 "Claw": {
                     "name": "Pazur"
@@ -6179,7 +6179,7 @@
                 },
                 "Entangle": {
                     "name": "Splątanie",
-                    "description": "<p>Plants in the area entangle creatures. The area counts as difficult terrain. Each round that a creature starts its turn in the area, it must attempt a Reflex save. On a failure, it takes a –10-foot circumstance penalty to its Speeds until it leaves the area, and on a critical failure, it is also @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} for 1 round. Creatures can attempt to Escape at entangle's DC to remove these effects.</p>"
+                    "description": "<p>Rośliny w obszarze oplatają stworzenia. Cały obszar staje się trudnym terenem. W każdej rundzie stworzenie rozpoczynające turę w obszarze musi wykonać rzut obronny na Refleks. W razie porażki otrzymuje karę okolicznościową –10 stóp do wszystkich Szybkości, dopóki nie opuści obszaru. W razie krytycznej porażki zyskuje również stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} na 1 rundę. Aby usunąć te efekty, stworzenie może spróbować się Uwolnić przeciwko ST Oplątania.</p>"
                 },
                 "Pass Without Trace (Constant)": {
                     "name": "Przejście bez Śladu (Stałe)",
@@ -6595,7 +6595,7 @@
                 },
                 "Wall of Thorns": {
                     "name": "Ściana Cierni",
-                    "description": "<p>Over the course of a minute, you cause a thick wall of thorny brambles to grow from the ground. You create a 5-foot-thick wall of brambles and thorns in a straight line up to 60 feet long and 10 feet high. You must create the wall in an unbroken open space so its edges don't pass through any creatures or objects, or the spell is lost. The wall stands vertically. If you wish, the wall can be of a shorter length or height. Everything on each side of the wall has cover from creatures on the opposite side, and the wall's spaces are difficult terrain. For every move action a creature uses to enter at least one of the wall's spaces, that creature takes 3d4 piercing damage.</p>\n<p>Each 5-foot-by-5-foot section of the wall has AC 10, Hardness 10, and 20 Hit Points. It's immune to critical hits and precision damage. A destroyed section can be moved through freely.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The Hit Points of each section of the wall increase by 5, and the piercing damage increases by 1d4.</p>"
+                    "description": "<p>W ciągu minuty sprawiasz, że z ziemi wyrasta gęsta ściana ciernistych krzewów. Biegnie w linii prostej i ma 5 stóp grubości, do 60 stóp długości oraz 10 stóp wysokości. Musisz ją utworzyć w nieprzerwanej wolnej przestrzeni, tak aby jej krawędzie nie przecinały żadnych stworzeń ani przedmiotów. W przeciwnym razie zaklęcie przepada. Ściana stoi pionowo. Jeśli chcesz, może być krótsza lub niższa. Wszystko po obu stronach ściany ma osłonę przed stworzeniami po przeciwnej stronie. Pola zajęte przez ścianę stanowią trudny teren. Za każdą akcję ruchu, w ramach której stworzenie wchodzi na co najmniej jedno z tych pól, otrzymuje ono 3k4 obrażeń kłutych.</p>\n<p>Każdy odcinek o wymiarach 5 × 5 stóp ma KP 10, Twardość 10 i 20 PW oraz niewrażliwość na trafienia krytyczne i obrażenia precyzyjne. Przez zniszczony odcinek można swobodnie przechodzić.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Liczba PW każdego odcinka ściany wzrasta o 5, a obrażenia kłute o 1k4.</p>"
                 },
                 "Primal Call (doesn't require secondary casters)": {
                     "name": "Primal Call (doesn't require secondary casters)"
@@ -6613,7 +6613,7 @@
                     "description": "<p>Rośliny w obszarze stają się zdrowsze i obficiej owocują. Oprócz innych korzyści przynosi to większe plony w gospodarstwach, zależnie od wyniku rytuału. Jeśli odprawisz rytuał na obszarze objętym @UUID[Compendium.pf2e.spells-srd.Item.7yWXx3qC4eFNHhxD]{Plagą}, <em>wzrost roślin</em> próbuje przeciwdziałać <em>pladze</em> zamiast wywołać swój zwykły efekt.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Podwajasz plony w obszarze albo zwiększasz promień obszaru do 1 mili.</p>\n<p><strong>Sukces</strong> Zwiększasz plony w obszarze o jedną trzecią.</p>\n<p><strong>Porażka</strong> Rytuał nie przynosi żadnych efektów.</p>\n<p><strong>Krytyczna Porażka</strong> Roślinność na tym obszarze zmienia się w nieoczekiwany sposób. MG ustala skutki rytuału tak, by w miarę możliwości były przeciwieństwem tego, co chcesz osiągnąć. Na przykład zamiast obfitszych plonów twoje uprawy może dotknąć plaga.</p>"
                 },
                 "Speak with Plants (Constant)": {
-                    "name": "Rozmowa z Roślinami (Stałe)",
+                    "name": "Rozmowa z Roślinami (stałe)",
                     "description": "<p>Możesz zadawać pytania roślinom, a one mogą ci odpowiadać. Zachowują jednak swoje zwykłe nastawienie i inteligencję. Większość zwyczajnych roślin postrzega świat na swój sposób. Nie rozróżniają szczegółów wyglądu stworzeń i nic nie wiedzą o świecie poza najbliższym otoczeniem. Przebiegłe roślinne potwory bywają małomówne i odpowiadają wymijająco, a te mniej inteligentne często wygadują niedorzeczności.</p>",
                     "duration": "10 minut"
                 },

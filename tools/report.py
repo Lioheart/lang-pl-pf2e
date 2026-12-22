@@ -19,6 +19,7 @@ REVIEWED_BESTIARIES = (
     "battlecry-bestiary",
     "blog-bestiary",
     "blood-lords-bestiary",
+    "book-of-the-dead-bestiary",
 )
 
 # Osobne działy zachowują różne znaczenia tego samego angielskiego hasła.

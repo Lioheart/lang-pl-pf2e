@@ -232,6 +232,18 @@ W opisach **Tłuszczu** i **Niewidzialnego Sługi** zachowano oryginalną treś�
 - Na karcie **Urbulinex** Pożarcie Duszy odsyła do ST Zionięcia, ale w poleceniu rzutu ma ST 44. Oba warianty Żarłocznego Zionięcia mają ST 39. Przyciski zachowują wartości z oryginału.
 - W angielskim opisie Cienia Entropii **Umbraeksa** pojawia się nazwa innego stworzenia (`vanyver`). W przekładzie aura przyciąga ofiarę o 10 stóp w stronę swojego źródła.
 
+### Księga Umarłych
+
+[Bestiariusz Księgi Umarłych](lang/pl/compendium/pf2e.book-of-the-dead-bestiary.json) zawiera 79 stworzeń i 25 zagrożeń. Sprawdzono 797 osadzonych wpisów, 552 opisy i 77 notatek publicznych. Zachowano 622 odsyłacze UUID oraz 17 odwołań do interfejsu. Wszystkie 39 podpisów rzutów po `#` jest po polsku. [Glosariusz](GLOSARIUSZ.md#księga-umarłych) wyjaśnia m.in. różnice między odmianami zmór i zombie.
+
+W kilku zdolnościach PF2e 8.7.2 wymienia inne stworzenie niż właściciel karty. W przekładzie uwzględniono kontekst poszczególnych opisów.
+
+- **Cichy Łowca** widzi swoje odbicie w Odrazie do Siebie i ściga własnego mordercę w Nieśmiertelnej Wendecie. W obu opisach oryginał przechodzi od Cichego Łowcy do Bladego Nieznajomego.
+- **Zmora Tropicielka** i **Zmora Dowódczyni** zyskują dzięki Wyssaniu Życia odpowiednio 9 i 12 tymczasowych PW. W obu opisach angielski tekst wymienia Zmorę Łowczynię. Na karcie Tropicielki pierwsze zdanie o tworzeniu pomiotu mówi o łowczyni, a kolejne o tropicielce. W przekładzie ofiara powstaje jako pomiot Tropicielki.
+- **Wyschnięty** może użyć Nagłego Zrywu na początku własnej tury. W wyzwalaczu oryginał podaje nazwę Wysuszonego Zombie, a w efekcie wymienia Wyschniętego.
+
+W Ścianie Cierni na karcie **Siabrae** każdy odcinek ma wymiary 5 × 5 stóp zgodnie z tą wersją zaklęcia. W Tłuszczu na karcie **Szkieletu Maga** zachowano oryginalne `[4 contiguous 5-foot squares]` i `[1 object of Bulk 1 or less]`. Wymiary obszaru i limit Masy podano po polsku w treści zaklęcia.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

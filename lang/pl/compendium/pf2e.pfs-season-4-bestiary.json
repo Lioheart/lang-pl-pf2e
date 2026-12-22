@@ -2114,7 +2114,7 @@
                 },
                 "Stench": {
                     "name": "Smród",
-                    "description": "<p>10 stóp. Istota wchodząca w aurę lub rozpoczynająca swoją turę w aurze musi odnieść sukces w rzucie obronnym @Check[fortitude|dc:13|options:area-effect,inflicts:sickened,inflicts:slowed] lub będzie miała @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} (plus @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolnienie 1} tak długo, jak ma mdłości przy krytycznej porażce). Znajdując się w obrębie aury, istota otrzymuje karę okoliczności -2 do rzutów obronnych na chorobę i do pozbycia się mdłości. Istota, której uda się rzut obronny, staje się tymczasowo odporna przez 1 minutę.</p>"
+                    "description": "<p>10 stóp. Stworzenie wchodzące w aurę lub rozpoczynające w niej turę musi wykonać rzut obronny @Check[fortitude|dc:13|options:area-effect,inflicts:sickened,inflicts:slowed]. W razie porażki zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} (przy krytycznej porażce także @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1}, dopóki ma stan Mdłości). W obrębie aury dotknięte efektem stworzenia otrzymują karę okolicznościową –2 do rzutów obronnych przeciwko chorobom oraz rzutów obronnych pozwalających pozbyć się stanu Mdłości. Po udanym rzucie obronnym stworzenie zyskuje tymczasową niewrażliwość na 1 minutę.</p>"
                 },
                 "Feral Leap": {
                     "name": "Dziki Skok",
@@ -2819,13 +2819,13 @@
         "Elite Smokesight Deadeye Wight": {
             "name": "Elite Smokesight Deadeye Wight",
             "tokenName": "Smokesight Deadeye Wight",
-            "publicNotes": "<p>Dangers deep in the wilderness claim the life some lone scout or hunter. When they arise as wights, they renew their hunt with equal vigor, but all the living are now their prey. Hunter wights prefer to seek strategic ground, frequently taking residence atop hills or within abandoned watchtowers and keeps.</p>\n<hr />\n<p>Wights are undead beings of spite who primarily stalk places related to death.</p>",
+            "publicNotes": "<p>Niejeden samotny zwiadowca lub łowca ginie w ostępach dziczy. Ci, którzy powstają z martwych jako zmory, z dawnym zapałem wyruszają na łowy, lecz teraz ich zdobyczą są wszyscy żywi. Zmory łowczynie szukają miejsc dających przewagę taktyczną. Często obierają sobie siedziby na szczytach wzgórz lub w opuszczonych strażnicach i warowniach.</p>\n<hr />\n<p>Zmory to przepełnieni złością nieumarli, którzy czyhają na ofiary głównie w miejscach związanych ze śmiercią.</p>",
             "blurb": "Variant hunter wight",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Snare Kit": {
                     "name": "Zestaw do Tworzenia Sideł",
-                    "description": "<p>Ten zestaw zawiera narzędzia i materiały do tworzenia sideł. Zestaw sideł umożliwia tworzenie sideł przy użyciu umiejętności rzemiosła.</p>"
+                    "description": "<p>Ten zestaw zawiera narzędzia i materiały do tworzenia sideł. Pozwala ci Wytwarzać sidła za pomocą umiejętności Rzemiosło.</p>"
                 },
                 "Claw": {
                     "name": "Pazur"
@@ -2838,7 +2838,7 @@
                     "description": "<p>The deadeye wight ignores the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition from smoke.</p>"
                 },
                 "Final Snare": {
-                    "name": "Final Snare",
+                    "name": "Ostatnie Sidła",
                     "description": "<p><strong>Trigger</strong> The deadeye wight is reduced to 0 Hit Points</p>\n<hr />\n<p><strong>Effect</strong> The deadeye wight has rigged their own body with a snare, which they trigger before being destroyed. Slivers of bone launch at an adjacent creature, dealing @Damage[(4d8+4)[piercing]] damage (@Check[reflex|dc:27|basic]).</p>"
                 },
                 "Drain Life": {
@@ -2854,13 +2854,13 @@
         "Elite Smokesight Hunter Wight": {
             "name": "Elite Smokesight Hunter Wight",
             "tokenName": "Smokesight Hunter Wight",
-            "publicNotes": "<p>Dangers deep in the wilderness claim the life some lone scout or hunter. When they arise as wights, they renew their hunt with equal vigor, but all the living are now their prey. Hunter wights prefer to seek strategic ground, frequently taking residence atop hills or within abandoned watchtowers and keeps.</p>\n<hr />\n<p>Wights are undead beings of spite who primarily stalk places related to death.</p>",
+            "publicNotes": "<p>Niejeden samotny zwiadowca lub łowca ginie w ostępach dziczy. Ci, którzy powstają z martwych jako zmory, z dawnym zapałem wyruszają na łowy, lecz teraz ich zdobyczą są wszyscy żywi. Zmory łowczynie szukają miejsc dających przewagę taktyczną. Często obierają sobie siedziby na szczytach wzgórz lub w opuszczonych strażnicach i warowniach.</p>\n<hr />\n<p>Zmory to przepełnieni złością nieumarli, którzy czyhają na ofiary głównie w miejscach związanych ze śmiercią.</p>",
             "blurb": "Variant hunter wight",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Snare Kit": {
                     "name": "Zestaw do Tworzenia Sideł",
-                    "description": "<p>Ten zestaw zawiera narzędzia i materiały do tworzenia sideł. Zestaw sideł umożliwia tworzenie sideł przy użyciu umiejętności rzemiosła.</p>"
+                    "description": "<p>Ten zestaw zawiera narzędzia i materiały do tworzenia sideł. Pozwala ci Wytwarzać sidła za pomocą umiejętności Rzemiosło.</p>"
                 },
                 "Claw": {
                     "name": "Pazur"
@@ -2873,7 +2873,7 @@
                     "description": "<p>The hunter wight ignores the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition from smoke.</p>"
                 },
                 "Final Snare": {
-                    "name": "Final Snare",
+                    "name": "Ostatnie Sidła",
                     "description": "<p><strong>Trigger</strong> The hunter wight is reduced to 0 Hit Points</p>\n<hr />\n<p><strong>Effect</strong> The hunter wight has rigged their own body with a snare, which they trigger before being destroyed. Slivers of bone launch at an adjacent creature, dealing @Damage[(4d8+4)[piercing]] damage (@Check[reflex|dc:27|basic]).</p>"
                 },
                 "Drain Life": {
@@ -2881,15 +2881,15 @@
                     "description": "<p>When the hunter wight damages a living creature using an unarmed attack or their bound weapon, they gain 8 temporary Hit Points, and the creature must succeed at a @Check[fortitude|dc:24|options:inflicts:drained] save or become @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}. Further damage dealt by the hunter wight's unarmed and bound weapon attacks increases the value of the drained condition by 1 on a failed save, to a maximum of drained 4.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.LRIYUFQ7FE9H4RWD]{Effect: Drain Life}</p>"
                 },
                 "Spawn Hunter Wight": {
-                    "name": "Spawn Hunter Wight",
-                    "description": "<p>A living humanoid killed by a hunter wight's weapon or claw Strike rises as a hunter wight spawn after [[/gmr 1d4 #rounds]]{1d4 rounds}. This spawn is under the command of the hunter wight that killed them. They don't have drain life or spawn hunter wight and are @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} for as long as they're a hunter wight spawn. If the creator of the hunter wight spawn dies, the hunter wight spawn becomes a fully autonomous hunter wight; they regain their free will, gain drain life and spawn hunter wight, and are no longer clumsy</p>"
+                    "name": "Stworzenie Zmory Łowczyni",
+                    "description": "<p>Żywy humanoid zabity Atakiem bronią lub pazurami zmory łowczyni po upływie [[/gmr 1d4 #rundy]]{1k4 rund} powstaje jako pomiot zmory łowczyni. Pomiot podlega rozkazom zmory łowczyni, która go zabiła. Dopóki jest pomiotem, nie ma zdolności Wyssanie Życia ani Stworzenie Zmory Łowczyni i pozostaje w stanie @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2}. Gdy jego stwórczyni zginie, pomiot staje się w pełni samodzielną zmorą łowczynią. Odzyskuje wolną wolę, zyskuje zdolności Wyssanie Życia i Stworzenie Zmory Łowczyni oraz traci stan Niezdarny.</p>"
                 }
             }
         },
         "Elite Smokesight Prowler Wight": {
             "name": "Elite Smokesight Prowler Wight",
             "tokenName": "Smokesight Prowler Wight",
-            "publicNotes": "<p>Often found lurking in the dark, prowler wights wield subterfuge as their greatest weapon. They frequently feign death in old sewers, graveyards, and mausoleums, waiting for hapless victims to pass by before striking.</p>\n<hr />\n<p>Wights are undead beings of spite who primarily stalk places related to death.</p>",
+            "publicNotes": "<p>Zmory tropicielki często czają się w ciemności, a ich najgroźniejszą bronią jest podstęp. W starych kanałach, na cmentarzach i w mauzoleach często udają martwe, czekając z atakiem, aż obok przejdzie jakaś nieszczęsna ofiara.</p>\n<hr />\n<p>Zmory to przepełnieni złością nieumarli, którzy czyhają na ofiary głównie w miejscach związanych ze śmiercią.</p>",
             "hpDetails": "leczenie pustką",
             "skills": {
                 "deception": {
@@ -2913,30 +2913,30 @@
                 },
                 "Final Spite": {
                     "name": "Ostateczna Złośliwość",
-                    "description": "<p><strong>Trigger</strong> The prowler wight is reduced to 0 Hit Points</p>\n<hr />\n<p><strong>Effect</strong> The prowler wight makes a Strike before being destroyed. They don't gain any temporary HP from drain life on this Strike.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Liczba PW zmory tropicielki spada do 0.</p>\n<hr />\n<p><strong>Efekt</strong> Zmora tropicielka wykonuje Atak, zanim ulegnie zniszczeniu. Przy tym Ataku nie zyskuje tymczasowych PW z Wyssania Życia.</p>"
                 },
                 "Drain Life": {
                     "name": "Wyssanie Życia",
                     "description": "<p>When the hunter wight damages a living creature using an unarmed attack or their bound weapon, they gain 10 temporary Hit Points, and the creature must succeed at a @Check[fortitude|dc:27|options:inflicts:drained] save or become @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}. Further damage dealt by the hunter wight's unarmed and bound weapon attacks increases the value of the drained condition by 1 on a failed save, to a maximum of drained 4.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.LRIYUFQ7FE9H4RWD]{Effect: Drain Life}</p>"
                 },
                 "Feign Death": {
-                    "name": "Feign Death",
+                    "name": "Udawanie Śmierci",
                     "description": "<p>The prowler wight quenches the telltale red glow in their eye sockets, falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, and lies completely still. Until the next time they act, the prowler wight appears to be an ordinary corpse. They have an automatic result of 40 on Deception checks and DCs to pass as an ordinary corpse.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>The prowler wight deals an additional 2d6 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} creatures.</p>"
+                    "description": "<p>Zmora tropicielka zadaje dodatkowe 2k6 obrażeń precyzyjnych stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
                 },
                 "Spawn Prowler Wight": {
-                    "name": "Spawn Prowler Wight",
-                    "description": "<p>A living humanoid killed by a prowler wight's weapon or claw Strike rises as a hunter wight spawn after [[/gmr 1d4 #rounds]]{1d4 rounds}. This spawn is under the command of the prowler wight that killed them. They don't have drain life or spawn prowler wight and are @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} for as long as they're a prowler wight spawn. If the creator of the prowler wight spawn dies, the prowler wight spawn becomes a fully autonomous prowler wight; they regain their free will, gain drain life and spawn prowler wight, and are no longer clumsy</p>"
+                    "name": "Stworzenie Zmory Tropicielki",
+                    "description": "<p>Żywy humanoid zabity Atakiem bronią lub pazurami zmory tropicielki po upływie [[/gmr 1d4 #rundy]]{1k4 rund} powstaje jako jej pomiot. Pomiot podlega rozkazom zmory tropicielki, która go zabiła. Dopóki jest pomiotem, nie ma zdolności Wyssanie Życia ani Stworzenie Zmory Tropicielki i pozostaje w stanie @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2}. Gdy jego stwórczyni zginie, pomiot staje się w pełni samodzielną zmorą tropicielką. Odzyskuje wolną wolę, zyskuje zdolności Wyssanie Życia i Stworzenie Zmory Tropicielki oraz traci stan Niezdarny.</p>"
                 }
             }
         },
         "Elite Smokesight Stalker Wight": {
             "name": "Elite Smokesight Stalker Wight",
             "tokenName": "Smokesight Stalker Wight",
-            "publicNotes": "<p>Often found lurking in the dark, prowler wights wield subterfuge as their greatest weapon. They frequently feign death in old sewers, graveyards, and mausoleums, waiting for hapless victims to pass by before striking.</p>\n<hr />\n<p>Wights are undead beings of spite who primarily stalk places related to death.</p>",
+            "publicNotes": "<p>Zmory tropicielki często czają się w ciemności, a ich najgroźniejszą bronią jest podstęp. W starych kanałach, na cmentarzach i w mauzoleach często udają martwe, czekając z atakiem, aż obok przejdzie jakaś nieszczęsna ofiara.</p>\n<hr />\n<p>Zmory to przepełnieni złością nieumarli, którzy czyhają na ofiary głównie w miejscach związanych ze śmiercią.</p>",
             "blurb": "Variant prowler wight",
             "hpDetails": "leczenie pustką",
             "skills": {
@@ -2968,7 +2968,7 @@
                     "description": "<p>When the stalker wight damages a living creature using an unarmed attack or their bound weapon, they gain 8 temporary Hit Points, and the creature must succeed at a @Check[fortitude|dc:24|options:inflicts:drained] save or become @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}. Further damage dealt by the stalker wight's unarmed and bound weapon attacks increases the value of the drained condition by 1 on a failed save, to a maximum of drained 4.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.LRIYUFQ7FE9H4RWD]{Effect: Drain Life}</p>"
                 },
                 "Feign Death": {
-                    "name": "Feign Death",
+                    "name": "Udawanie Śmierci",
                     "description": "<p>The stalker wight quenches the telltale red glow in their eye sockets, falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, and lies completely still. Until the next time they act, the prowler wight appears to be an ordinary corpse. They have an automatic result of 37 on Deception checks and DCs to pass as an ordinary corpse.</p>"
                 },
                 "Sneak Attack": {
@@ -2984,7 +2984,7 @@
         "Elite Smokesight Wight Captain": {
             "name": "Elite Smokesight Wight Captain",
             "tokenName": "Smokesight Wight Captain",
-            "publicNotes": "<p>When the beloved leader of a military unit is raised as a wight, sometimes the spirits of their comrades return with them, creating a gestalt being of impeccable tactical acumen.</p>\n<hr />\n<p>Wights are undead beings of spite who primarily stalk places related to death.</p>",
+            "publicNotes": "<p>Gdy uwielbiany przez żołnierzy dowódca oddziału powstaje z martwych jako zmora, czasem wracają z nim duchy towarzyszy broni. Wspólnie tworzą jedną istotę obdarzoną niezawodnym zmysłem taktycznym.</p>\n<hr />\n<p>Zmory to przepełnieni złością nieumarli, którzy czyhają na ofiary głównie w miejscach związanych ze śmiercią.</p>",
             "blurb": "Variant wight commander",
             "acDetails": "(33 with shield raised)",
             "hpDetails": "leczenie pustką",
@@ -3026,7 +3026,7 @@
                     "description": "<p><strong>Trigger</strong> The wight captain is reduced to 0 Hit Points</p><hr /><p><strong>Effect</strong> The wight captain blows a battered war horn before being destroyed. The unnerving blast summons reinforcements, raising [[/r 1d4 #Corpses]]{1d4 corpses} in a @Template[emanation|distance:200] as @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.DBTbqI9QQRtlJwWh]{Wights}.</p>"
                 },
                 "Coordinated Strike": {
-                    "name": "Coordinated Strike",
+                    "name": "Skoordynowany Atak",
                     "description": "<p>The wight captain flanks with an ally as long as the target is within both their reaches, even if commander and ally aren't on opposite sides.</p>"
                 },
                 "Drain Life": {
@@ -3034,12 +3034,12 @@
                     "description": "<p>When the wight captain damages a living creature using an unarmed attack or their bound weapon, they gain 11 temporary Hit Points, and the creature must succeed at a @Check[fortitude|dc:28|options:inflicts:drained] save or become @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}. Further damage dealt by the hunter wight's unarmed and bound weapon attacks increases the value of the drained condition by 1 on a failed save, to a maximum of drained 4.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.LRIYUFQ7FE9H4RWD]{Effect: Drain Life}</p>"
                 },
                 "Spawn Wight Soldier": {
-                    "name": "Spawn Wight Soldier",
+                    "name": "Stworzenie Zmory Żołnierza",
                     "description": "<p>A living humanoid killed by a wight captain's weapon or claw Strike rises as a stalker wight after [[/gmr 1d4 #rounds]]{1d4 rounds}. This spawn is under the command of the wight commander that killed them. They don't have drain life or spawn stalker wight and are @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} for as long as they're a wight spawn. If the creator of the stalker wight spawn dies, the wight spawn becomes a fully autonomous stalker wight; they regain their free will, gain drain life and spawn stalker wight, and are no longer clumsy.</p>"
                 },
                 "Tactical Direction": {
-                    "name": "Tactical Direction",
-                    "description": "<p>Each wight ally in a @Template[emanation|distance:30] gains the @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.hFtNbo1LKYCoDy2O]{Attack of Opportunity} reaction until the end of their next turn.</p>"
+                    "name": "Rozkazy Taktyczne",
+                    "description": "<p>Każda sojusznicza zmora na obszarze @Template[emanation|distance:30] zyskuje reakcję @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.hFtNbo1LKYCoDy2O]{Atak Okazyjny} do końca swojej następnej tury.</p>"
                 },
                 "Warfare Lore": {
                     "name": "Wiedza o Wojskowości"
@@ -3049,7 +3049,7 @@
         "Elite Smokesight Wight Commander": {
             "name": "Elite Smokesight Wight Commander",
             "tokenName": "Smokesight Wight Commander",
-            "publicNotes": "<p>When the beloved leader of a military unit is raised as a wight, sometimes the spirits of their comrades return with them, creating a gestalt being of impeccable tactical acumen.</p>\n<hr />\n<p>Wights are undead beings of spite who primarily stalk places related to death.</p>",
+            "publicNotes": "<p>Gdy uwielbiany przez żołnierzy dowódca oddziału powstaje z martwych jako zmora, czasem wracają z nim duchy towarzyszy broni. Wspólnie tworzą jedną istotę obdarzoną niezawodnym zmysłem taktycznym.</p>\n<hr />\n<p>Zmory to przepełnieni złością nieumarli, którzy czyhają na ofiary głównie w miejscach związanych ze śmiercią.</p>",
             "acDetails": "(35 with shield raised)",
             "hpDetails": "leczenie pustką",
             "languagesDetails": "języki",
@@ -3087,23 +3087,23 @@
                 },
                 "Final Spite": {
                     "name": "Ostateczna Złośliwość",
-                    "description": "<p><strong>Trigger</strong> The wight commander is reduced to 0 Hit Points</p><hr /><p><strong>Effect</strong> The wight commander blows a battered war horn before being destroyed. The unnerving blast summons reinforcements, raising [[/r 1d4 #Corpses]]{1d4 corpses} in a @Template[emanation|distance:200] as @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.DBTbqI9QQRtlJwWh]{Wights}.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Liczba PW zmory dowódczyni spada do 0.</p><hr /><p><strong>Efekt</strong> Zanim zmora dowódczyni ulegnie zniszczeniu, dmie w wysłużony róg wojenny. Niepokojący dźwięk przyzywa posiłki. Z [[/r 1d4 #Zwłoki]]{1k4 zwłok} na obszarze @Template[emanation|distance:200] powstają @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.DBTbqI9QQRtlJwWh]{zmory}.</p>"
                 },
                 "Coordinated Strike": {
-                    "name": "Coordinated Strike",
-                    "description": "<p>The wight commander flanks with an ally as long as the target is within both their reaches, even if commander and ally aren't on opposite sides.</p>"
+                    "name": "Skoordynowany Atak",
+                    "description": "<p>Zmora dowódczyni flankuje cel z sojusznikiem, o ile cel jest w zasięgu obojga, nawet jeśli dowódczyni i jej sojusznik nie stoją po przeciwnych stronach celu.</p>"
                 },
                 "Drain Life": {
                     "name": "Wyssanie Życia",
                     "description": "<p>When the hunter wight damages a living creature using an unarmed attack or their bound weapon, they gain 13 temporary Hit Points, and the creature must succeed at a @Check[fortitude|dc:31|options:inflicts:drained] save or become @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}. Further damage dealt by the hunter wight's unarmed and bound weapon attacks increases the value of the drained condition by 1 on a failed save, to a maximum of drained 4.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.LRIYUFQ7FE9H4RWD]{Effect: Drain Life}</p>"
                 },
                 "Spawn Wight Soldier": {
-                    "name": "Spawn Wight Soldier",
-                    "description": "<p>A living humanoid killed by a wight commander's weapon or claw Strike rises as a wight of the commander's level or lower, most often a hunter wight or prowler wight, after [[/gmr 1d4 #rounds]]{1d4 rounds}. This spawn is under the command of the wight commander that killed them. They don't have drain life or spawn wight soldier and are @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} for as long as they're a wight spawn. If the creator of the wight spawn dies, the wight spawn becomes a fully autonomous wight; they regain their free will, gain drain life and spawn wight soldier, and are no longer clumsy.</p>"
+                    "name": "Stworzenie Zmory Żołnierza",
+                    "description": "<p>Żywy humanoid zabity Atakiem bronią lub pazurami zmory dowódczyni po upływie [[/gmr 1d4 #rundy]]{1k4 rund} powstaje jako zmora o poziomie równym poziomowi dowódczyni lub niższym, najczęściej zmora łowczyni albo zmora tropicielka. Pomiot podlega rozkazom zmory dowódczyni, która go zabiła. Dopóki pozostaje pomiotem zmory, nie ma zdolności Wyssanie Życia ani Stworzenie Zmory Żołnierza i ma stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2}. Gdy jego stwórczyni zginie, pomiot staje się w pełni samodzielną zmorą. Odzyskuje wolną wolę, zyskuje zdolności Wyssanie Życia i Stworzenie Zmory Żołnierza oraz traci stan Niezdarny.</p>"
                 },
                 "Tactical Direction": {
-                    "name": "Tactical Direction",
-                    "description": "<p>Each wight ally in a @Template[emanation|distance:30] gains the @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.hFtNbo1LKYCoDy2O]{Attack of Opportunity} reaction until the end of their next turn.</p>"
+                    "name": "Rozkazy Taktyczne",
+                    "description": "<p>Każda sojusznicza zmora na obszarze @Template[emanation|distance:30] zyskuje reakcję @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.hFtNbo1LKYCoDy2O]{Atak Okazyjny} do końca swojej następnej tury.</p>"
                 },
                 "Warfare Lore": {
                     "name": "Wiedza o Wojskowości"
@@ -4565,7 +4565,7 @@
                     "name": "Wyczucie Drgań 30 stóp"
                 },
                 "Earth Glide": {
-                    "name": "Ziemny Ślizg",
+                    "name": "Przenikanie przez Ziemię",
                     "description": "<p>A living boulder can @UUID[Compendium.pf2e.actionspf2e.Item.H6v1VgowHaKHnVlG]{Przekopywanie} through earthen matter, including rock. When it does so, it moves at its full burrow Speed, leaving no tunnels or signs of its passing.</p>"
                 },
                 "Rolling Charge": {
@@ -5340,7 +5340,7 @@
                 },
                 "Snare Kit": {
                     "name": "Zestaw do Tworzenia Sideł",
-                    "description": "<p>Ten zestaw zawiera narzędzia i materiały do tworzenia sideł. Zestaw sideł umożliwia tworzenie sideł przy użyciu umiejętności rzemiosła.</p>"
+                    "description": "<p>Ten zestaw zawiera narzędzia i materiały do tworzenia sideł. Pozwala ci Wytwarzać sidła za pomocą umiejętności Rzemiosło.</p>"
                 },
                 "yM3snMjrKoj8gXaq": {
                     "name": "Maczuga"
@@ -5744,7 +5744,7 @@
         "Seldrick Dralston (1-2)": {
             "name": "Seldrick Dralston (1-2)",
             "tokenName": "Seldrick Dralston",
-            "publicNotes": "<p>Nieśmiertelni akolici zazwyczaj powstają, gdy bóstwo lub jego herold poświęca niewielką ilość mocy, aby przywrócić do życia niskiego rangą kapłana. Niektórzy kapłani są na tyle potężni za życia, że mogą powrócić z własnej woli, choć w znacznie osłabionej postaci.</p>\n<hr />\n<p>Nieśmiertelni akolici są osobliwością wśród nieumarłych, ponieważ nie zostali przemienieni z własnej woli ani, ściśle rzecz biorąc, wbrew swojej woli. Stworzenie nieśmiertelnego akolity jest aktem bezpośredniej interwencji bóstwa, zazwyczaj jako dwuznaczna nagroda i klątwa przyznana wiernemu kapłanowi, który nie zdołał wypełnić boskiego zadania z powodu okoliczności niezależnych od niego.</p>",
+            "publicNotes": "<p>Nieśmiertelny akolita powstaje zwykle wtedy, gdy bóstwo lub jego herold poświęca odrobinę mocy, by przywrócić światu kapłana niskiej rangi. Niektórzy kapłani już za życia dysponują mocą wystarczającą, by powrócić o własnych siłach, choć znacznie osłabieni.</p>\n<hr />\n<p>Nieśmiertelni akolici to osobliwość wśród nieumarłych. Nie decydują się na przemianę dobrowolnie, choć trudno też powiedzieć, by następowała wbrew ich woli. Powstanie nieśmiertelnego akolity jest wynikiem bezpośredniej interwencji bóstwa. Zwykle to zarazem nagroda i klątwa dla wiernego kapłana, któremu okoliczności od niego niezależne przeszkodziły w wypełnieniu boskiego nakazu.</p>",
             "blurb": "Variant deathless acolyte",
             "hpDetails": "leczenie pustką",
             "items": {
@@ -5796,19 +5796,19 @@
                     "name": "Sztylet"
                 },
                 "Denounce Heretic": {
-                    "name": "Denounce Heretic",
+                    "name": "Napiętnowanie Heretyka",
                     "description": "<p><strong>Trigger</strong> A creature within 60 feet who Seldrick Dralston can see and who doesn't follow the Whispering Way casts a divine spell</p>\n<hr />\n<p><strong>Effect</strong> Seldrick attempts to counteract the triggering spell using their spell attack modifier and a counteract rank of 1. If Seldrick fails to counteract the spell, the caster is temporarily immune to further uses of Denounce Heretic for 24 hours.</p>"
                 },
                 "Field of Undeath": {
-                    "name": "Field of Undeath",
-                    "description": "<p>20 feet. Allies within the aura who have void healing gain fast healing 2. When a creature within the aura would receive vitality healing, it must succeed at a @Check[flat|dc:5] or receive no healing from the effect.</p>"
+                    "name": "Pole Nieumarłości",
+                    "description": "<p>20 stóp. Sojusznicy z leczeniem pustką znajdujący się w aurze zyskują szybkie leczenie 2. Gdy stworzenie w aurze miałoby zostać uleczone energią witalności, musi wykonać @Check[flat|dc:5]. W razie porażki efekt nie przywraca mu żadnych PW.</p>"
                 }
             }
         },
         "Seldrick Dralston (3-4)": {
             "name": "Seldrick Dralston (3-4)",
             "tokenName": "Seldrick Dralston",
-            "publicNotes": "<p>Nieśmiertelni akolici zazwyczaj powstają, gdy bóstwo lub jego herold poświęca niewielką ilość mocy, aby przywrócić do życia niskiego rangą kapłana. Niektórzy kapłani są na tyle potężni za życia, że mogą powrócić z własnej woli, choć w znacznie osłabionej postaci.</p>\n<hr />\n<p>Nieśmiertelni akolici są osobliwością wśród nieumarłych, ponieważ nie zostali przemienieni z własnej woli ani, ściśle rzecz biorąc, wbrew swojej woli. Stworzenie nieśmiertelnego akolity jest aktem bezpośredniej interwencji bóstwa, zazwyczaj jako dwuznaczna nagroda i klątwa przyznana wiernemu kapłanowi, który nie zdołał wypełnić boskiego zadania z powodu okoliczności niezależnych od niego.</p>",
+            "publicNotes": "<p>Nieśmiertelny akolita powstaje zwykle wtedy, gdy bóstwo lub jego herold poświęca odrobinę mocy, by przywrócić światu kapłana niskiej rangi. Niektórzy kapłani już za życia dysponują mocą wystarczającą, by powrócić o własnych siłach, choć znacznie osłabieni.</p>\n<hr />\n<p>Nieśmiertelni akolici to osobliwość wśród nieumarłych. Nie decydują się na przemianę dobrowolnie, choć trudno też powiedzieć, by następowała wbrew ich woli. Powstanie nieśmiertelnego akolity jest wynikiem bezpośredniej interwencji bóstwa. Zwykle to zarazem nagroda i klątwa dla wiernego kapłana, któremu okoliczności od niego niezależne przeszkodziły w wypełnieniu boskiego nakazu.</p>",
             "blurb": "Variant deathless acolyte",
             "hpDetails": "leczenie pustką",
             "items": {
@@ -5864,11 +5864,11 @@
                     "name": "Sztylet"
                 },
                 "Denounce Heretic": {
-                    "name": "Denounce Heretic",
+                    "name": "Napiętnowanie Heretyka",
                     "description": "<p><strong>Trigger</strong> A creature within 60 feet who Seldrick Dralston can see and who doesn't follow the Whispering Way casts a divine spell</p>\n<hr />\n<p><strong>Effect</strong> Seldrick attempts to counteract the triggering spell using their spell attack modifier and a counteract rank of 2. If Seldrick fails to counteract the spell, the caster is temporarily immune to further uses of Denounce Heretic for 24 hours.</p>"
                 },
                 "Field of Undeath": {
-                    "name": "Field of Undeath",
+                    "name": "Pole Nieumarłości",
                     "description": "<p>20 feet. Allies within the aura who have void healing gain fast healing 3. When a creature within the aura would receive vitality healing, it must succeed at a @Check[flat|dc:5] or receive no healing from the effect.</p>"
                 }
             }
@@ -6131,7 +6131,7 @@
         },
         "Skeletal Pathfinder": {
             "name": "Skeletal Pathfinder",
-            "publicNotes": "<p>These soldiers continue to follow orders in death, still wielding the armaments they spent a lifetime learning how to use. While frequently made from the bones of humans or dwarves, other types of humanoids are quite common, such as bugbears, hobgoblins, and orcs. Often, these soldiers wield the weapons most common among their people instead of those listed here.</p>\n<hr />\n<p>Among the ranks of the dead, none are so numerous, nor so varied, as the skeleton. While most are almost entirely made from bone, some maintain a few scraps of flesh to aid them in movement, such as wing membranes.</p>",
+            "publicNotes": "<p>Ci żołnierze nawet po śmierci wykonują rozkazy, wciąż władając orężem, którym przez całe życie uczyli się posługiwać. Często tworzy się ich z kości ludzi i krasnoludów, ale powszechnie spotyka się też szkielety innych humanoidów, choćby strachunów, hobgoblinów i orków. Zamiast wymienionej tutaj broni żołnierze ci często dzierżą oręż typowy dla ich ludu.</p>\n<hr />\n<p>W szeregach umarłych nie ma istot liczniejszych ani bardziej różnorodnych niż szkielety. Większość składa się niemal wyłącznie z kości, ale niektóre zachowały strzępy tkanek ułatwiających poruszanie się, choćby błony skrzydeł.</p>",
             "blurb": "Variant skeletal soldier",
             "hpDetails": "leczenie pustką",
             "items": {
@@ -6153,7 +6153,7 @@
                     "name": "Długi Łuk"
                 },
                 "Set Defense": {
-                    "name": "Set Defense",
+                    "name": "Przygotowanie Obrony",
                     "description": "<p>The skeletal pathfinder sets its glaive (or other reach weapon) to defend the area around it. It gains the @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.hFtNbo1LKYCoDy2O]{Attack of Opportunity} reaction for that weapon only. This lasts until the skeleton takes an action with the move or attack trait or is destroyed.</p>"
                 }
             }
@@ -6218,13 +6218,13 @@
         },
         "Smokesight Deadeye Wight": {
             "name": "Smokesight Deadeye Wight",
-            "publicNotes": "<p>Dangers deep in the wilderness claim the life some lone scout or hunter. When they arise as wights, they renew their hunt with equal vigor, but all the living are now their prey. Hunter wights prefer to seek strategic ground, frequently taking residence atop hills or within abandoned watchtowers and keeps.</p>\n<hr />\n<p>Wights are undead beings of spite who primarily stalk places related to death.</p>",
+            "publicNotes": "<p>Niejeden samotny zwiadowca lub łowca ginie w ostępach dziczy. Ci, którzy powstają z martwych jako zmory, z dawnym zapałem wyruszają na łowy, lecz teraz ich zdobyczą są wszyscy żywi. Zmory łowczynie szukają miejsc dających przewagę taktyczną. Często obierają sobie siedziby na szczytach wzgórz lub w opuszczonych strażnicach i warowniach.</p>\n<hr />\n<p>Zmory to przepełnieni złością nieumarli, którzy czyhają na ofiary głównie w miejscach związanych ze śmiercią.</p>",
             "blurb": "Variant hunter wight",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Snare Kit": {
                     "name": "Zestaw do Tworzenia Sideł",
-                    "description": "<p>Ten zestaw zawiera narzędzia i materiały do tworzenia sideł. Zestaw sideł umożliwia tworzenie sideł przy użyciu umiejętności rzemiosła.</p>"
+                    "description": "<p>Ten zestaw zawiera narzędzia i materiały do tworzenia sideł. Pozwala ci Wytwarzać sidła za pomocą umiejętności Rzemiosło.</p>"
                 },
                 "Claw": {
                     "name": "Pazur"
@@ -6237,7 +6237,7 @@
                     "description": "<p>The deadeye wight ignores the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition from smoke.</p>"
                 },
                 "Final Snare": {
-                    "name": "Final Snare",
+                    "name": "Ostatnie Sidła",
                     "description": "<p><strong>Trigger</strong> The deadeye wight is reduced to 0 Hit Points</p>\n<hr />\n<p><strong>Effect</strong> The deadeye wight has rigged their own body with a snare, which they trigger before being destroyed. Slivers of bone launch at an adjacent creature, dealing @Damage[4d8[piercing]] damage (@Check[reflex|dc:25|basic]).</p>"
                 },
                 "Drain Life": {
@@ -6252,13 +6252,13 @@
         },
         "Smokesight Hunter Wight": {
             "name": "Smokesight Hunter Wight",
-            "publicNotes": "<p>Dangers deep in the wilderness claim the life some lone scout or hunter. When they arise as wights, they renew their hunt with equal vigor, but all the living are now their prey. Hunter wights prefer to seek strategic ground, frequently taking residence atop hills or within abandoned watchtowers and keeps.</p>\n<hr />\n<p>Wights are undead beings of spite who primarily stalk places related to death.</p>",
+            "publicNotes": "<p>Niejeden samotny zwiadowca lub łowca ginie w ostępach dziczy. Ci, którzy powstają z martwych jako zmory, z dawnym zapałem wyruszają na łowy, lecz teraz ich zdobyczą są wszyscy żywi. Zmory łowczynie szukają miejsc dających przewagę taktyczną. Często obierają sobie siedziby na szczytach wzgórz lub w opuszczonych strażnicach i warowniach.</p>\n<hr />\n<p>Zmory to przepełnieni złością nieumarli, którzy czyhają na ofiary głównie w miejscach związanych ze śmiercią.</p>",
             "blurb": "Variant hunter wight",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Snare Kit": {
                     "name": "Zestaw do Tworzenia Sideł",
-                    "description": "<p>Ten zestaw zawiera narzędzia i materiały do tworzenia sideł. Zestaw sideł umożliwia tworzenie sideł przy użyciu umiejętności rzemiosła.</p>"
+                    "description": "<p>Ten zestaw zawiera narzędzia i materiały do tworzenia sideł. Pozwala ci Wytwarzać sidła za pomocą umiejętności Rzemiosło.</p>"
                 },
                 "Claw": {
                     "name": "Pazur"
@@ -6271,22 +6271,22 @@
                     "description": "<p>The hunter wight ignores the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition from smoke.</p>"
                 },
                 "Final Snare": {
-                    "name": "Final Snare",
-                    "description": "<p><strong>Trigger</strong> The hunter wight is reduced to 0 Hit Points</p>\n<hr />\n<p><strong>Effect</strong> The hunter wight has rigged their own body with a snare, which they trigger before being destroyed. Slivers of bone launch at an adjacent creature, dealing @Damage[4d8[piercing]] damage (@Check[reflex|dc:25|basic]).</p>"
+                    "name": "Ostatnie Sidła",
+                    "description": "<p><strong>Wyzwalacz</strong> PW zmory łowczyni spadają do 0.</p>\n<hr />\n<p><strong>Efekt</strong> Zmora łowczyni założyła na własnym ciele sidła, które uruchamia tuż przed zniszczeniem. Odłamki kości wystrzeliwują w stronę sąsiadującego stworzenia i zadają mu @Damage[4d8[piercing]] obrażeń (@Check[reflex|dc:25|basic]).</p>"
                 },
                 "Drain Life": {
                     "name": "Wyssanie Życia",
-                    "description": "<p>When the hunter wight damages a living creature using an unarmed attack or their bound weapon, they gain 7 temporary Hit Points, and the creature must succeed at a @Check[fortitude|dc:22|options:inflicts:drained] save or become @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}. Further damage dealt by the hunter wight's unarmed and bound weapon attacks increases the value of the drained condition by 1 on a failed save, to a maximum of drained 4.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.LRIYUFQ7FE9H4RWD]{Effect: Drain Life}</p>"
+                    "description": "<p>Gdy zmora łowczyni zada żywemu stworzeniu obrażenia atakiem bez broni lub związaną z nią bronią, zyskuje 7 tymczasowych PW, a stworzenie musi wykonać rzut obronny @Check[fortitude|dc:22|options:inflicts:drained]. W razie porażki zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 1}. Ilekroć zmora łowczyni ponownie zada stworzeniu obrażenia takim atakiem, porażka w rzucie obronnym zwiększa wartość stanu Wysączony o 1, maksymalnie do stanu Wysączony 4.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.LRIYUFQ7FE9H4RWD]{Efekt: Wyssanie Życia}</p>"
                 },
                 "Spawn Hunter Wight": {
-                    "name": "Spawn Hunter Wight",
-                    "description": "<p>A living humanoid killed by a hunter wight's weapon or claw Strike rises as a hunter wight spawn after [[/gmr 1d4 #rounds]]{1d4 rounds}. This spawn is under the command of the hunter wight that killed them. They don't have drain life or spawn hunter wight and are @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} for as long as they're a hunter wight spawn. If the creator of the hunter wight spawn dies, the hunter wight spawn becomes a fully autonomous hunter wight; they regain their free will, gain drain life and spawn hunter wight, and are no longer clumsy</p>"
+                    "name": "Stworzenie Zmory Łowczyni",
+                    "description": "<p>Żywy humanoid zabity Atakiem bronią lub pazurami zmory łowczyni po upływie [[/gmr 1d4 #rundy]]{1k4 rund} powstaje jako pomiot zmory łowczyni. Pomiot podlega rozkazom zmory łowczyni, która go zabiła. Dopóki jest pomiotem, nie ma zdolności Wyssanie Życia ani Stworzenie Zmory Łowczyni i pozostaje w stanie @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2}. Gdy jego stwórczyni zginie, pomiot staje się w pełni samodzielną zmorą łowczynią. Odzyskuje wolną wolę, zyskuje zdolności Wyssanie Życia i Stworzenie Zmory Łowczyni oraz traci stan Niezdarny.</p>"
                 }
             }
         },
         "Smokesight Prowler Wight": {
             "name": "Smokesight Prowler Wight",
-            "publicNotes": "<p>Often found lurking in the dark, prowler wights wield subterfuge as their greatest weapon. They frequently feign death in old sewers, graveyards, and mausoleums, waiting for hapless victims to pass by before striking.</p>\n<hr />\n<p>Wights are undead beings of spite who primarily stalk places related to death.</p>",
+            "publicNotes": "<p>Zmory tropicielki często czają się w ciemności, a ich najgroźniejszą bronią jest podstęp. W starych kanałach, na cmentarzach i w mauzoleach często udają martwe, czekając z atakiem, aż obok przejdzie jakaś nieszczęsna ofiara.</p>\n<hr />\n<p>Zmory to przepełnieni złością nieumarli, którzy czyhają na ofiary głównie w miejscach związanych ze śmiercią.</p>",
             "hpDetails": "leczenie pustką",
             "skills": {
                 "deception": {
@@ -6310,29 +6310,29 @@
                 },
                 "Final Spite": {
                     "name": "Ostateczna Złośliwość",
-                    "description": "<p><strong>Trigger</strong> The prowler wight is reduced to 0 Hit Points</p>\n<hr />\n<p><strong>Effect</strong> The prowler wight makes a Strike before being destroyed. They don't gain any temporary HP from drain life on this Strike.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Liczba PW zmory tropicielki spada do 0.</p>\n<hr />\n<p><strong>Efekt</strong> Zmora tropicielka wykonuje Atak, zanim ulegnie zniszczeniu. Przy tym Ataku nie zyskuje tymczasowych PW z Wyssania Życia.</p>"
                 },
                 "Drain Life": {
                     "name": "Wyssanie Życia",
-                    "description": "<p>When the hunter wight damages a living creature using an unarmed attack or their bound weapon, they gain 9 temporary Hit Points, and the creature must succeed at a @Check[fortitude|dc:25|options:inflicts:drained] save or become @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}. Further damage dealt by the hunter wight's unarmed and bound weapon attacks increases the value of the drained condition by 1 on a failed save, to a maximum of drained 4.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.LRIYUFQ7FE9H4RWD]{Effect: Drain Life}</p>"
+                    "description": "<p>Gdy zmora tropicielka zada żywemu stworzeniu obrażenia atakiem bez broni lub związaną z nią bronią, zyskuje 9 tymczasowych PW, a stworzenie musi wykonać rzut obronny @Check[fortitude|dc:25|options:inflicts:drained]. W razie porażki zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 1}. Ilekroć zmora tropicielka ponownie zada stworzeniu obrażenia takim atakiem, porażka w rzucie obronnym zwiększa wartość stanu Wysączony o 1, maksymalnie do stanu Wysączony 4.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.LRIYUFQ7FE9H4RWD]{Efekt: Wyssanie Życia}</p>"
                 },
                 "Feign Death": {
-                    "name": "Feign Death",
-                    "description": "<p>The prowler wight quenches the telltale red glow in their eye sockets, falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, and lies completely still. Until the next time they act, the prowler wight appears to be an ordinary corpse. They have an automatic result of 38 on Deception checks and DCs to pass as an ordinary corpse.</p>"
+                    "name": "Udawanie Śmierci",
+                    "description": "<p>Zmora tropicielka gasi zdradziecki czerwony blask w oczodołach, pada na ziemię ze stanem @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} i leży w całkowitym bezruchu. Dopóki ponownie nie podejmie działania, wygląda jak zwykłe zwłoki. Udając zwykłe zwłoki, automatycznie uzyskuje wynik 38 w testach Oszustwa i takie samo ST Oszustwa.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>The prowler wight deals an additional 2d6 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} creatures.</p>"
+                    "description": "<p>Zmora tropicielka zadaje dodatkowe 2k6 obrażeń precyzyjnych stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
                 },
                 "Spawn Prowler Wight": {
-                    "name": "Spawn Prowler Wight",
-                    "description": "<p>A living humanoid killed by a prowler wight's weapon or claw Strike rises as a hunter wight spawn after [[/gmr 1d4 #rounds]]{1d4 rounds}. This spawn is under the command of the prowler wight that killed them. They don't have drain life or spawn prowler wight and are @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} for as long as they're a prowler wight spawn. If the creator of the prowler wight spawn dies, the prowler wight spawn becomes a fully autonomous prowler wight; they regain their free will, gain drain life and spawn prowler wight, and are no longer clumsy</p>"
+                    "name": "Stworzenie Zmory Tropicielki",
+                    "description": "<p>Żywy humanoid zabity Atakiem bronią lub pazurami zmory tropicielki po upływie [[/gmr 1d4 #rundy]]{1k4 rund} powstaje jako jej pomiot. Pomiot podlega rozkazom zmory tropicielki, która go zabiła. Dopóki jest pomiotem, nie ma zdolności Wyssanie Życia ani Stworzenie Zmory Tropicielki i pozostaje w stanie @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2}. Gdy jego stwórczyni zginie, pomiot staje się w pełni samodzielną zmorą tropicielką. Odzyskuje wolną wolę, zyskuje zdolności Wyssanie Życia i Stworzenie Zmory Tropicielki oraz traci stan Niezdarny.</p>"
                 }
             }
         },
         "Smokesight Stalker Wight": {
             "name": "Smokesight Stalker Wight",
-            "publicNotes": "<p>Often found lurking in the dark, prowler wights wield subterfuge as their greatest weapon. They frequently feign death in old sewers, graveyards, and mausoleums, waiting for hapless victims to pass by before striking.</p>\n<hr />\n<p>Wights are undead beings of spite who primarily stalk places related to death.</p>",
+            "publicNotes": "<p>Zmory tropicielki często czają się w ciemności, a ich najgroźniejszą bronią jest podstęp. W starych kanałach, na cmentarzach i w mauzoleach często udają martwe, czekając z atakiem, aż obok przejdzie jakaś nieszczęsna ofiara.</p>\n<hr />\n<p>Zmory to przepełnieni złością nieumarli, którzy czyhają na ofiary głównie w miejscach związanych ze śmiercią.</p>",
             "blurb": "Variant prowler wight",
             "hpDetails": "leczenie pustką",
             "skills": {
@@ -6364,7 +6364,7 @@
                     "description": "<p>When the stalker wight damages a living creature using an unarmed attack or their bound weapon, they gain 7 temporary Hit Points, and the creature must succeed at a @Check[fortitude|dc:22|options:inflicts:drained] save or become @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}. Further damage dealt by the stalker wight's unarmed and bound weapon attacks increases the value of the drained condition by 1 on a failed save, to a maximum of drained 4.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.LRIYUFQ7FE9H4RWD]{Effect: Drain Life}</p>"
                 },
                 "Feign Death": {
-                    "name": "Feign Death",
+                    "name": "Udawanie Śmierci",
                     "description": "<p>The stalker wight quenches the telltale red glow in their eye sockets, falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, and lies completely still. Until the next time they act, the prowler wight appears to be an ordinary corpse. They have an automatic result of 35 on Deception checks and DCs to pass as an ordinary corpse.</p>"
                 },
                 "Sneak Attack": {
@@ -6379,7 +6379,7 @@
         },
         "Smokesight Wight Captain": {
             "name": "Smokesight Wight Captain",
-            "publicNotes": "<p>When the beloved leader of a military unit is raised as a wight, sometimes the spirits of their comrades return with them, creating a gestalt being of impeccable tactical acumen.</p>\n<hr />\n<p>Wights are undead beings of spite who primarily stalk places related to death.</p>",
+            "publicNotes": "<p>Gdy uwielbiany przez żołnierzy dowódca oddziału powstaje z martwych jako zmora, czasem wracają z nim duchy towarzyszy broni. Wspólnie tworzą jedną istotę obdarzoną niezawodnym zmysłem taktycznym.</p>\n<hr />\n<p>Zmory to przepełnieni złością nieumarli, którzy czyhają na ofiary głównie w miejscach związanych ze śmiercią.</p>",
             "blurb": "Variant wight commander",
             "acDetails": "(31 with shield raised)",
             "hpDetails": "leczenie pustką",
@@ -6421,7 +6421,7 @@
                     "description": "<p><strong>Trigger</strong> The wight captain is reduced to 0 Hit Points</p><hr /><p><strong>Effect</strong> The wight captain blows a battered war horn before being destroyed. The unnerving blast summons reinforcements, raising [[/r 1d4 #Corpses]]{1d4 corpses} in a @Template[emanation|distance:200] as @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.DBTbqI9QQRtlJwWh]{Wights}.</p>"
                 },
                 "Coordinated Strike": {
-                    "name": "Coordinated Strike",
+                    "name": "Skoordynowany Atak",
                     "description": "<p>The wight captain flanks with an ally as long as the target is within both their reaches, even if commander and ally aren't on opposite sides.</p>"
                 },
                 "Drain Life": {
@@ -6429,12 +6429,12 @@
                     "description": "<p>When the wight captain damages a living creature using an unarmed attack or their bound weapon, they gain 10 temporary Hit Points, and the creature must succeed at a @Check[fortitude|dc:26|options:inflicts:drained] save or become @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}. Further damage dealt by the hunter wight's unarmed and bound weapon attacks increases the value of the drained condition by 1 on a failed save, to a maximum of drained 4.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.LRIYUFQ7FE9H4RWD]{Effect: Drain Life}</p>"
                 },
                 "Spawn Wight Soldier": {
-                    "name": "Spawn Wight Soldier",
+                    "name": "Stworzenie Zmory Żołnierza",
                     "description": "<p>A living humanoid killed by a wight captain's weapon or claw Strike rises as a stalker wight after [[/gmr 1d4 #rounds]]{1d4 rounds}. This spawn is under the command of the wight commander that killed them. They don't have drain life or spawn stalker wight and are @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} for as long as they're a wight spawn. If the creator of the stalker wight spawn dies, the wight spawn becomes a fully autonomous stalker wight; they regain their free will, gain drain life and spawn stalker wight, and are no longer clumsy.</p>"
                 },
                 "Tactical Direction": {
-                    "name": "Tactical Direction",
-                    "description": "<p>Each wight ally in a @Template[emanation|distance:30] gains the @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.hFtNbo1LKYCoDy2O]{Attack of Opportunity} reaction until the end of their next turn.</p>"
+                    "name": "Rozkazy Taktyczne",
+                    "description": "<p>Każda sojusznicza zmora na obszarze @Template[emanation|distance:30] zyskuje reakcję @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.hFtNbo1LKYCoDy2O]{Atak Okazyjny} do końca swojej następnej tury.</p>"
                 },
                 "Warfare Lore": {
                     "name": "Wiedza o Wojskowości"
@@ -6443,7 +6443,7 @@
         },
         "Smokesight Wight Commander": {
             "name": "Smokesight Wight Commander",
-            "publicNotes": "<p>When the beloved leader of a military unit is raised as a wight, sometimes the spirits of their comrades return with them, creating a gestalt being of impeccable tactical acumen.</p>\n<hr />\n<p>Wights are undead beings of spite who primarily stalk places related to death.</p>",
+            "publicNotes": "<p>Gdy uwielbiany przez żołnierzy dowódca oddziału powstaje z martwych jako zmora, czasem wracają z nim duchy towarzyszy broni. Wspólnie tworzą jedną istotę obdarzoną niezawodnym zmysłem taktycznym.</p>\n<hr />\n<p>Zmory to przepełnieni złością nieumarli, którzy czyhają na ofiary głównie w miejscach związanych ze śmiercią.</p>",
             "acDetails": "(34 z podniesioną tarczą)",
             "hpDetails": "leczenie pustką",
             "languagesDetails": "języki",
@@ -6473,7 +6473,7 @@
                     "name": "Pazur"
                 },
                 "+26 to Initiative": {
-                    "name": "+26 to Initiative"
+                    "name": "+26 do inicjatywy"
                 },
                 "Smoke Vision": {
                     "name": "Widzenie przez Dym",
@@ -6481,23 +6481,23 @@
                 },
                 "Final Spite": {
                     "name": "Ostateczna Złośliwość",
-                    "description": "<p><strong>Trigger</strong> The wight commander is reduced to 0 Hit Points</p><hr /><p><strong>Effect</strong> The wight commander blows a battered war horn before being destroyed. The unnerving blast summons reinforcements, raising [[/r 1d4 #Corpses]]{1d4 corpses} in a @Template[emanation|distance:200] as @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.DBTbqI9QQRtlJwWh]{Wights}.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Liczba PW zmory dowódczyni spada do 0.</p><hr /><p><strong>Efekt</strong> Zanim zmora dowódczyni ulegnie zniszczeniu, dmie w wysłużony róg wojenny. Niepokojący dźwięk przyzywa posiłki. Z [[/r 1d4 #Zwłoki]]{1k4 zwłok} na obszarze @Template[emanation|distance:200] powstają @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.DBTbqI9QQRtlJwWh]{zmory}.</p>"
                 },
                 "Coordinated Strike": {
-                    "name": "Coordinated Strike",
-                    "description": "<p>The wight commander flanks with an ally as long as the target is within both their reaches, even if commander and ally aren't on opposite sides.</p>"
+                    "name": "Skoordynowany Atak",
+                    "description": "<p>Zmora dowódczyni flankuje cel z sojusznikiem, o ile cel jest w zasięgu obojga, nawet jeśli dowódczyni i jej sojusznik nie stoją po przeciwnych stronach celu.</p>"
                 },
                 "Drain Life": {
                     "name": "Wyssanie Życia",
-                    "description": "<p>When the hunter wight damages a living creature using an unarmed attack or their bound weapon, they gain 12 temporary Hit Points, and the creature must succeed at a @Check[fortitude|dc:29|options:inflicts:drained] save or become @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}. Further damage dealt by the hunter wight's unarmed and bound weapon attacks increases the value of the drained condition by 1 on a failed save, to a maximum of drained 4.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.LRIYUFQ7FE9H4RWD]{Effect: Drain Life}</p>"
+                    "description": "<p>Gdy zmora dowódczyni zada żywemu stworzeniu obrażenia atakiem bez broni lub związaną z nią bronią, zyskuje 12 tymczasowych PW, a stworzenie musi wykonać rzut obronny @Check[fortitude|dc:29|options:inflicts:drained]. W razie porażki zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 1}. Ilekroć zmora dowódczyni ponownie zada stworzeniu obrażenia takim atakiem, porażka w rzucie obronnym zwiększa wartość stanu Wysączony o 1, maksymalnie do stanu Wysączony 4.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.LRIYUFQ7FE9H4RWD]{Efekt: Wyssanie Życia}</p>"
                 },
                 "Spawn Wight Soldier": {
-                    "name": "Spawn Wight Soldier",
-                    "description": "<p>A living humanoid killed by a wight commander's weapon or claw Strike rises as a wight of the commander's level or lower, most often a hunter wight or prowler wight, after [[/gmr 1d4 #rounds]]{1d4 rounds}. This spawn is under the command of the wight commander that killed them. They don't have drain life or spawn wight soldier and are @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} for as long as they're a wight spawn. If the creator of the wight spawn dies, the wight spawn becomes a fully autonomous wight; they regain their free will, gain drain life and spawn wight soldier, and are no longer clumsy.</p>"
+                    "name": "Stworzenie Zmory Żołnierza",
+                    "description": "<p>Żywy humanoid zabity Atakiem bronią lub pazurami zmory dowódczyni po upływie [[/gmr 1d4 #rundy]]{1k4 rund} powstaje jako zmora o poziomie równym poziomowi dowódczyni lub niższym, najczęściej zmora łowczyni albo zmora tropicielka. Pomiot podlega rozkazom zmory dowódczyni, która go zabiła. Dopóki pozostaje pomiotem zmory, nie ma zdolności Wyssanie Życia ani Stworzenie Zmory Żołnierza i ma stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2}. Gdy jego stwórczyni zginie, pomiot staje się w pełni samodzielną zmorą. Odzyskuje wolną wolę, zyskuje zdolności Wyssanie Życia i Stworzenie Zmory Żołnierza oraz traci stan Niezdarny.</p>"
                 },
                 "Tactical Direction": {
-                    "name": "Tactical Direction",
-                    "description": "<p>Each wight ally in a @Template[emanation|distance:30] gains the @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.hFtNbo1LKYCoDy2O]{Attack of Opportunity} reaction until the end of their next turn.</p>"
+                    "name": "Rozkazy Taktyczne",
+                    "description": "<p>Każda sojusznicza zmora na obszarze @Template[emanation|distance:30] zyskuje reakcję @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.hFtNbo1LKYCoDy2O]{Atak Okazyjny} do końca swojej następnej tury.</p>"
                 },
                 "Warfare Lore": {
                     "name": "Wiedza o Wojskowości"
@@ -6783,7 +6783,7 @@
                 },
                 "Déjà Vu": {
                     "name": "Déjà Vu",
-                    "description": "<p>You loop a thought process in the target's mind, forcing it to repeat the same actions over again. The target must attempt a Will save. If the target fails, whatever actions the target uses on its next turn, it must repeat on its following turn. The actions must be repeated in the same order and as close to the same specifics as possible. For example, if the target makes an attack, it must repeat the attack against the same creature, if possible, and if the target moves, it must move the same distance and direction, if possible, on its next turn.</p>\n<p>If the target can't repeat an action, such as @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Casting a Spell} that has been exhausted or needing to target a creature that has died, it can act as it chooses for that action but becomes @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} until the end of its turn.</p>"
+                    "description": "<p>Zamykasz umysł celu w pętli, zmuszając go do powtarzania tych samych działań. Cel musi wykonać rzut obronny na Wolę. Przy porażce wszystkie akcje wykonane w swojej następnej turze musi w kolejnej turze powtórzyć w tej samej kolejności i jak najdokładniej. Na przykład w miarę możliwości musi ponownie zaatakować to samo stworzenie, a jeśli się przemieścił, pokonać tę samą odległość w tym samym kierunku.</p>\n<p>Jeśli cel nie może powtórzyć jakiejś akcji (np. nie może ponownie @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Rzucić Zaklęcia}, które już zużył, albo zginęło stworzenie, które musiałby obrać za cel), może wykorzystać tę jedną akcję wedle uznania. Zyskuje jednak stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} do końca swojej tury.</p>"
                 },
                 "Guidance": {
                     "name": "Wskazówki",
@@ -6847,7 +6847,7 @@
                 },
                 "Déjà Vu": {
                     "name": "Déjà Vu",
-                    "description": "<p>You loop a thought process in the target's mind, forcing it to repeat the same actions over again. The target must attempt a Will save. If the target fails, whatever actions the target uses on its next turn, it must repeat on its following turn. The actions must be repeated in the same order and as close to the same specifics as possible. For example, if the target makes an attack, it must repeat the attack against the same creature, if possible, and if the target moves, it must move the same distance and direction, if possible, on its next turn.</p>\n<p>If the target can't repeat an action, such as @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Casting a Spell} that has been exhausted or needing to target a creature that has died, it can act as it chooses for that action but becomes @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} until the end of its turn.</p>"
+                    "description": "<p>Zamykasz umysł celu w pętli, zmuszając go do powtarzania tych samych działań. Cel musi wykonać rzut obronny na Wolę. Przy porażce wszystkie akcje wykonane w swojej następnej turze musi w kolejnej turze powtórzyć w tej samej kolejności i jak najdokładniej. Na przykład w miarę możliwości musi ponownie zaatakować to samo stworzenie, a jeśli się przemieścił, pokonać tę samą odległość w tym samym kierunku.</p>\n<p>Jeśli cel nie może powtórzyć jakiejś akcji (np. nie może ponownie @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Rzucić Zaklęcia}, które już zużył, albo zginęło stworzenie, które musiałby obrać za cel), może wykorzystać tę jedną akcję wedle uznania. Zyskuje jednak stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} do końca swojej tury.</p>"
                 },
                 "Guidance": {
                     "name": "Wskazówki",
@@ -7376,7 +7376,7 @@
         },
         "Undead Nathatel": {
             "name": "Undead Nathatel",
-            "publicNotes": "<p>Rarely, the bones of a spellcaster can be used to create a skeleton that retains a limited ability to cast spells. These spells are almost always offensive in nature, and the skeletal mage uses them with reckless abandon. Skeletal mages are often misidentified as liches, and while not nearly as cunning or deadly, they still pose a significant threat to their foes.</p>\n<hr />\n<p>Among the ranks of the dead, none are so numerous, nor so varied, as the skeleton. While most are almost entirely made from bone, some maintain a few scraps of flesh to aid them in movement, such as wing membranes.</p>",
+            "publicNotes": "<p>Z rzadka z kości czarującego można stworzyć szkielet, który w ograniczonym stopniu zachowuje zdolność rzucania zaklęć. Niemal zawsze są to zaklęcia ofensywne, a szkielet maga szafuje nimi bez opamiętania. Szkielety magów często bierze się za lisze. Choć pod względem przebiegłości i zabójczej skuteczności daleko im do liszów, nadal stanowią poważne zagrożenie dla przeciwników.</p>\n<hr />\n<p>W szeregach umarłych nie ma istot liczniejszych ani bardziej różnorodnych niż szkielety. Większość składa się niemal wyłącznie z kości, ale niektóre zachowały strzępy tkanek ułatwiających poruszanie się, choćby błony skrzydeł.</p>",
             "blurb": "Variant skeletal mage",
             "hpDetails": "leczenie pustką",
             "sensesDetails": "wyczucie magii (nieprecyzyjne) 30 stóp",

@@ -300,7 +300,7 @@
                     "description": "<p>On a critical hit with a claw Strike, the crystalline sentinel inflicts @Damage[2d6[persistent,bleed]] damage.</p>"
                 },
                 "Earth Glide": {
-                    "name": "Ziemny Ślizg",
+                    "name": "Przenikanie przez Ziemię",
                     "description": "<p>The xorn can Burrow through any earthen matter, including rock. When it does so, the xorn moves at its full burrow Speed, leaving no tunnels or signs of its passing.</p>"
                 },
                 "Sneak Attack": {
@@ -499,7 +499,7 @@
         },
         "Blood-Pear Tree": {
             "name": "Blood-Pear Tree",
-            "publicNotes": "<p>Corpseroots are rotten, undead trees that grow bright-red poisonous fruit and spread blight to surrounding plants, transforming healthy trees into new corpseroots. These cunning killers drain the life from creatures through their root systems, posing as dead trees until their victims come within reach.</p>\n<p>Corpseroots most commonly form from rotten husks of trees that died from supernatural blights, making them common threats in the Fangwood and Fierani forests. The most powerful are ancient trees used as shrines and sacrificial altars, their roots absorbing the blood, flesh, and terror of those condemned under their boughs. Some of these ancient corpseroots still command the respect and devotion of the cults that inadvertently created them.</p>",
+            "publicNotes": "<p>Trupokorzenie to spróchniałe, nieumarłe drzewa, które rodzą jaskrawoczerwone trujące owoce i szerzą zarazę wśród okolicznych roślin, przemieniając zdrowe drzewa w kolejne trupokorzenie. Ci przebiegli zabójcy udają martwe drzewa, dopóki ofiara nie znajdzie się w ich zasięgu. Wtedy wysysają z niej życie za pośrednictwem korzeni.</p>\n<p>Trupokorzenie najczęściej powstają z próchniejących pni drzew obumarłych wskutek nadnaturalnych zaraz, dlatego często zagrażają wędrowcom w Kłolesie i Lesie Fierani. Najpotężniejsze z nich to prastare drzewa, które służyły za miejsca kultu i ołtarze ofiarne, a ich korzenie wchłaniały krew, ciało i przerażenie skazańców ginących pod ich konarami. Niektóre z tych wiekowych trupokorzeni wciąż cieszą się szacunkiem i oddaniem kultystów, którzy nieświadomie powołali je do istnienia.</p>",
             "blurb": "Variant corpseroot",
             "hpDetails": "leczenie pustką",
             "languagesDetails": "(nie mówi w żadnym języku)",
@@ -518,11 +518,11 @@
                     "description": "<p>The Blood-Pear Tree takes 15 additional damage from axes.</p>"
                 },
                 "Plant": {
-                    "name": "Roślina",
-                    "description": "<p>When it isn't in danger, the corpseroot spends 1 minute rooting to the earth, becoming planted in place. While the corpseroot is planted and immobile, creatures must actively @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukanie} and succeed at a @Check[perception|dc:36] check (@Check[perception|dc:40] in forests) to detect the corpseroot's true nature.</p>"
+                    "name": "Zakorzenienie",
+                    "description": "<p>Gdy trupokorzeniowi nic nie grozi, poświęca 1 minutę, by zapuścić korzenie i osadzić się w ziemi. Dopóki jest zakorzeniony i pozostaje nieruchomy, stworzenia muszą aktywnie korzystać z akcji @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukanie} i odnieść sukces w teście @Check[perception|dc:36] (w lesie @Check[perception|dc:40]), by rozpoznać jego prawdziwą naturę.</p>"
                 },
                 "Take Root": {
-                    "name": "Zakorzenienie",
+                    "name": "Wrośnięcie",
                     "description": "<p><strong>Frequency</strong> once per round</p>\n<p><strong>Requirements</strong> The Blood-Pear Tree has a creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}</p>\n<hr />\n<p><strong>Effect</strong> The Blood-Pear Tree buries its roots into the creature, dealing @Damage[(2d6+17)[piercing]] damage (@Check[fortitude|dc:38|basic] save). On a failure, the creature is @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} (or increases the value by 1 if already enfeebled), and the corpseroot regains @Damage[15[healing]] HP. If this would make a creature @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 5}, the creature dies.</p>"
                 }
             }
@@ -631,7 +631,7 @@
                     "description": "<p>On a critical hit with a claw Strike, the crystalline sentinel inflicts @Damage[2d6[persistent,bleed]] damage.</p>"
                 },
                 "Earth Glide": {
-                    "name": "Ziemny Ślizg",
+                    "name": "Przenikanie przez Ziemię",
                     "description": "<p>The xorn can Burrow through any earthen matter, including rock. When it does so, the xorn moves at its full burrow Speed, leaving no tunnels or signs of its passing.</p>"
                 },
                 "Geology Lore": {
@@ -2004,9 +2004,9 @@
             "name": "Kannijo",
             "publicNotes": "<p>W kulturze nag, nieprzyjemna i niechlujna naga-duch zajmuje pogardzaną pozycję, podobną do tej, jaką wiedźmy zajmują w kulturach humanoidów. Te zniedołężniałe istoty prowadzą życie w samotności, szukane tylko przez tych, którzy są na tyle głupi lub odważni, by sądzić, że mogą skorzystać z mocy nagi-ducha bez ponoszenia wysokiej ceny — dla większości, którzy okazują taką pychę, ceną jest ich własne życie.</p>\n<p>Nagi-duchy wyszukują opuszczone ruiny i miejsca od dawna związane ze śmiercią i zepsuciem. Te złowieszcze, wężowate istoty można znaleźć na opuszczonych cmentarzach, w rozsypujących się fortecach, gnijących bagnach i spustoszonych lasach. Choć mogą niewiele wiedzieć o rzeczywistej historii takich miejsc, nagi mimo to przyciągają psychiczne pozostałości złych czynów i udręczonych duchów, które nadal kryją się w ziemi i kamieniach.</p>\n<p>Mimo swojego odrażającego wyglądu i traktowania jako wyrzutków przez inne nagi, nagi-duchy czują głęboką dumę ze swoich zdolności, a nawet ze swojego pustelniczego stylu życia. Postrzegają siebie jako związane z większą siłą, której tajemnice są ujawniane tylko tym, którzy potrafią odrzucić więzy i moralność \"cywilizowanego\" społeczeństwa. Niemniej jednak nagi-duchy chętnie przyjmują cześć innych stworzeń, które są gotowe ulegać ich kapryśnym zachciankom. Często tworzą wokół siebie kulty, wykorzystując swoje uroki i rytuały do zniewalania umysłów kilku kluczowych osób, które szerzą plugawy wpływ nag w całej społeczności.</p>\n<hr />\n<p>Nagi są rozpoznawalne dzięki swoim wężowym ciałom i dziwnym, humanoidalnym głowom. Wszystkie nagi posiadają magiczne zdolności i wielką inteligencję, które wykorzystują do realizacji swoich własnych celów.</p>",
             "blurb": "Male spirit naga jiangi‑shi vampire",
-            "hpDetails": "fast healing 10, void healing, one more breath",
-            "speedsDetails": "rigor mortis",
-            "sensesDetails": "Wyczucie oddechu (precyzyjne) 60 stóp",
+            "hpDetails": "szybkie leczenie 10, leczenie pustką, jeszcze jeden oddech",
+            "speedsDetails": "stężenie pośmiertne",
+            "sensesDetails": "wyczucie oddechu (precyzyjne) 60 stóp",
             "items": {
                 "Occult Spontaneous Spells": {
                     "name": "Okultystyczne Zaklęcia Spontaniczne"
@@ -2097,7 +2097,7 @@
                     "name": "Kły"
                 },
                 "Breathsense (Precise) 60 feet": {
-                    "name": "Wyczucie oddechu (precyzyjne) 60 stóp"
+                    "name": "Wyczucie Oddechu (Precyzyjne) 60 stóp"
                 },
                 "Coven": {
                     "name": "Sabat",
@@ -2111,13 +2111,13 @@
                     "description": "<p>Unlike the typical jiang-shi, Kannijo's @UUID[Compendium.pf2e.bestiary-family-ability-glossary.Item.hwrZQSADT36TjDdv]{Warped Fulu} has been replaced by a card from the Deck of Destiny—a replacement that has largely gone unnoticed by the vampire. Kannijo is immune to spells cast from a magic item without expending a spell slot, such as from a scroll or wand, and also gains the passive abilities granted from <em>@UUID[Compendium.pf2e.equipment-srd.Item.RCtvSgzBCsyaztOj]{Ukąszenie Węża}</em> (but not its activation ability). A creature can @UUID[Compendium.pf2e.actionspf2e.Item.RDXXE7wMrSPCLv5k]{Kradzież} <em>The Snakebite</em> to remove it (DC 33). This immediately ends Kannijo's immunity to these effects, negates the card's passive effects, and removes Kannijo's fast healing. Kannijo can no longer use <em>The Snakebite</em> as its fulu, but can create a replacement warped fulu by spending 1 uninterrupted hour inscribing a strip of paper (or similar) with a writing instrument.</p>"
                 },
                 "Jiang-Shi Vulnerabilities": {
-                    "name": "Podatności Jiang-Shi"
+                    "name": "Słabości Jiang-Shi"
                 },
                 "One More Breath": {
                     "name": "Jeszcze Jeden Oddech"
                 },
                 "Drain Qi": {
-                    "name": "Wyssanie Qi",
+                    "name": "Wysączenie Qi",
                     "description": "<p><strong>Requirements</strong> A @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}, @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}, @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}, or willing creature is within the jiang-shi's reach</p>\n<hr />\n<p><strong>Effect</strong> The jiang-shi drains the victim's life energy, or qi, through their breath. This requires an @Check[athletics|defense:fortitude] check against the victim's Fortitude DC if the victim is grabbed and is automatic for any of the other conditions. The victim is @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1} and the jiang-shi regains @Damage[18[healing]] HP, gaining any excess as temporary Hit Points. Draining qi from a creature that's already drained doesn't restore any HP to the jiang-shi but increases the victim's drained condition value by 1, killing the victim when it reaches drained 5. If the victim has the ability to cast ki spells, it can spend 1 Focus Point to avoid becoming drained. This protects it only from the current attack, not from subsequent attempts to Drain Qi.</p>\n<p>A victim's drained condition value decreases by 1 every week. If the creature restricts their diet to glutinous rice for at least 1 day and spends 10 minutes dancing, jogging, or otherwise engaging in vigorous physical activity by succeeding at a @Check[athletics|dc:25] check, it reduces its drained condition by 1.</p>"
                 },
                 "Manipulate the Green": {
@@ -3186,7 +3186,7 @@
                     "name": "Języki (stałe)"
                 },
                 "Speak with Plants (Constant)": {
-                    "name": "Rozmowa z Roślinami (Stałe)",
+                    "name": "Rozmowa z Roślinami (stałe)",
                     "description": "<p>You can ask questions of and receive answers from plants and fungi, but the spell doesn't make them more friendly or intelligent than normal. Most normal plants and fungi have a distinctive view of the world around them, so they don't recognize details about creatures or know anything about the world beyond their immediate vicinity. Cunning plant or fungus monsters are likely to be terse and evasive, while less intelligent ones often make inane comments.</p>",
                     "duration": "10 minut"
                 },
@@ -4875,7 +4875,7 @@
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko witalności",
             "skills": {
                 "crafting": {
-                    "note": "can craft magic items"
+                    "note": "może wytwarzać magiczne przedmioty"
                 }
             },
             "items": {
@@ -5257,7 +5257,7 @@
                 },
                 "Wind Jump": {
                     "name": "Wietrzny Skok",
-                    "description": "<p>You gain a fly Speed equal to your Speed. You must end your turn on solid ground, or you fall.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> At the end of your turn, you can attempt a @Check[acrobatics|dc:30] check to find purchase in midair. If you succeed, you don't fall.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.5MI2c9IgxfSeGZQo]{Spell Effect: Wind Jump}</p>"
+                    "description": "<p>Zyskujesz Szybkość lotu równą twojej Szybkości. Musisz zakończyć turę na stałym podłożu, inaczej spadasz.</p>\n<hr />\n<p><strong>Wzmocnienie (6.)</strong> Na koniec swojej tury możesz wykonać test @Check[acrobatics|dc:30], aby znaleźć oparcie w powietrzu. Przy sukcesie nie spadasz.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.5MI2c9IgxfSeGZQo]{Efekt Zaklęcia: Wietrzny Skok}</p>"
                 },
                 "Abundant Step": {
                     "name": "Abundant Step"
@@ -5276,7 +5276,7 @@
                     "description": "<p>Trudno oprzeć się twoim słodkim słowom. Zaproponuj sposób działania, który wyda się celowi logiczny. Sugestia nie może prowadzić do samozniszczenia ani być w oczywisty sposób sprzeczna z interesem celu. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel. Cel zdaje sobie sprawę z próby przejęcia nad nim kontroli.</p>\n<p><strong>Sukces</strong> Zaklęcie nie wpływa na cel. Cel uważa, że to była zwykła rozmowa, i nie zdaje sobie sprawy z próby rzucenia na niego zaklęcia.</p>\n<p><strong>Porażka</strong> Cel natychmiast zaczyna stosować się do sugestii. Zaklęcie działa przez 1 minutę. Kończy się wcześniej, jeśli cel doprowadzi do końca konkretne zadanie lub jeśli dalsze działanie groziłoby samozniszczeniem albo innymi oczywistymi szkodami.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale podstawowy czas działania wynosi 1 godzinę.</p>\n<hr /><p><strong>Wzmocnienie (8. ranga)</strong> Możesz obrać za cel do 10 stworzeń.</p>"
                 },
                 "Ki Blast": {
-                    "name": "Ki Blast",
+                    "name": "Wybuch Ki",
                     "description": "<p>You unleash your ki as a powerful blast of force that deals 2d6 force damage.</p>\n<p>If you use 2 actions to cast ki blast, increase the size of the cone to 30 feet and the damage to 3d6.</p>\n<p>If you use 3 actions to cast ki blast, increase the size of the cone to 60 feet and the damage to 4d6.</p>\n<p>Each creature in the area must attempt a Fortitude saving throw.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is pushed 5 feet.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is pushed 10 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d6, or by 2d6 if you use 2 or 3 actions.</p>"
                 },
                 "Wholeness of Body": {
@@ -5291,12 +5291,12 @@
                     "description": "<p>Tuż obok ciebie pojawia się dysk z magicznej mocy. Ma 2 stopy średnicy i podąża 5 stóp za tobą, unosząc się tuż nad ziemią. Może przewozić przedmioty o łącznej Masie do 5, o ile mieszczą się na nim i da się je stabilnie ułożyć. Gdy zaklęcie się kończy, wszystkie przedmioty leżące na dysku spadają na ziemię.</p>\n<p>Zaklęcie kończy się, jeśli jakieś stworzenie spróbuje podróżować na dysku, jeśli dysk zostanie przeciążony, jeśli ktoś spróbuje go podnieść lub zmusić do uniesienia się wyżej nad ziemię albo jeśli oddalisz się od niego na więcej niż 30 stóp.</p>"
                 },
                 "Ki Rush": {
-                    "name": "Ki Rush",
-                    "description": "<p>Accelerated by your ki, you move with such speed you become a blur. Move two times: two Strides, two Steps, or one Stride and one Step (in either order).</p>\n<p>You gain the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition during this movement and until the start of your next turn.</p>"
+                    "name": "Pęd Ki",
+                    "description": "<p>Dzięki ki poruszasz się tak szybko, że twoja sylwetka się rozmywa. Przemieść się dwa razy, wykonując dwa Biegi, dwa Kroki lub jeden Bieg i jeden Krok w dowolnej kolejności.</p>\n<p>Na czas tego ruchu i do początku swojej następnej tury zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>"
                 },
                 "Ki Strike": {
                     "name": "Uderzenie Ki",
-                    "description": "<p>You focus your ki into magical attacks. Make an unarmed Strike or Flurry of Blows (this doesn't change the limit on using only one flourish per turn).</p>\n<p>You gain a +1 status bonus to your attack rolls with the Strikes, and the Strikes deal 1d6 extra damage. This damage can be any of the following types of your choice, chosen each time you Strike: force, lawful (only if you're lawful), negative, or positive.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Spell Effect: Ki Strike}</p>\n<hr />\n<p><strong>Heightened (+4)</strong> The extra damage increases by 1d6.</p>"
+                    "description": "<p>Skupiasz ki, by nadać swoim atakom magiczną moc. Wykonaj Atak bez broni lub Grad Ciosów (nadal możesz użyć tylko jednej akcji z cechą rozmach na turę).</p>\n<p>Zyskujesz premię statusową +1 do rzutów na atak w ramach tej akcji, a każdy z tych Ataków zadaje dodatkowo 1k6 obrażeń. Przy każdym Ataku zdecyduj, czy zadajesz dodatkowe obrażenia od mocy, praworządne (tylko jeśli masz praworządny charakter), negatywne czy pozytywne.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Efekt Zaklęcia: Wewnętrzny Wstrząs}</p>\n<hr />\n<p><strong>Wzmocnienie (+4)</strong> Dodatkowe obrażenia wzrastają o 1k6.</p>"
                 },
                 "Unseen Servant (At Will)": {
                     "name": "Unseen Servant (At Will)",

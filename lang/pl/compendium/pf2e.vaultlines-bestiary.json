@@ -382,7 +382,7 @@
                     "name": "Sztylet"
                 },
                 "Final Words": {
-                    "name": "Final Words",
+                    "name": "Ostatnie Słowa",
                     "description": "<p>When Azotixo dies, he explodes in a burst of psychic energy. All creatures in a @Template[type:emanation|distance:10] take @Damage[12d6[mental]|options:area-damage] damage (@Check[will|dc:27|basic|options:area-effect] save). His possessions are left in a pile where he died.</p>"
                 },
                 "Leave in the Dark": {
@@ -618,7 +618,7 @@
                     "description": "<p>An explosion of razor-sharp splinters deals @Damage[24d6[piercing]|options:area-damage|traits:item:frequency:limited] damage in a @Template[burst|distance:30] within 120 feet, with a @Check[reflex|dc:44|basic|options:area-effect] save. The vault keeper can't use Crystal Burst again for [[/gmr 1d4 #Recharge Crystal Burst]]{1d4 rounds}.</p>"
                 },
                 "Earth Glide": {
-                    "name": "Ziemny Ślizg",
+                    "name": "Przenikanie przez Ziemię",
                     "description": "<p>The vault builder can Burrow through any earthen matter, including rock. When they do so, the vault builder moves at their full burrow Speed, leaving no tunnels or signs of their passing.</p>"
                 },
                 "Repair Ley Pylon": {
@@ -709,7 +709,7 @@
                     "description": "<p>The corundumite fires a beam of freezing blue light in a @Template[type:line|distance:60]. Any creature in the area takes @Damage[6d10[cold]|options:area-damage] damage and must attempt a @Check[reflex|dc:38|options:area-effect,damaging-effect,inflicts:immobilized,inflicts:petrified] save. The corundumite can't use Cold Ray on its next turn.</p><hr /><p><strong>Critical Success</strong> No effect.</p>\n<p><strong>Success</strong> Half damage.</p>\n<p><strong>Failure</strong> Full damage and @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} for 1 round.</p>\n<p><strong>Critical Failure</strong> Full damage and @UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{Spetryfikowany} for 1 round. While petrified, the creature is transformed into solid ice instead of stone and gains weakness 5 to fire.</p>"
                 },
                 "Earth Glide": {
-                    "name": "Ziemny Ślizg",
+                    "name": "Przenikanie przez Ziemię",
                     "description": "<p>The corundumite can Burrow through any earthen matter, including rock. When it does so, the corundumite moves at its full burrow Speed, leaving no tunnels or signs of its passing.</p>"
                 },
                 "Fire Ray": {
@@ -1511,7 +1511,7 @@
                     "description": "<p><strong>Requirements</strong> The knucklehead has a creature @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony} in its head hand</p>\n<p><strong>Frequency</strong> once per round</p><hr /><p><strong>Effect</strong> The knucklehead squeezes the creature, gnawing hungrily through both armor and flesh. The creature takes @Damage[(2d10+10)[bludgeoning]] damage, and if the creature is wearing armor with Hardness 14 or lower, the armor is @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{Popsuty}. If the creature isn't wearing armor or if its armor is already broken, the creature instead takes an additional @Damage[2d10[piercing]] damage, and the knucklehead regains Hit Points equal to the amount of piercing damage dealt.</p>"
                 },
                 "Ground Slam": {
-                    "name": "Ground Slam",
+                    "name": "Uderzenie o Ziemię",
                     "description": "<p>The knucklehead slams the ground with an arm hand. The ground in a @Template[type:emanation|distance:10] becomes difficult terrain. If the knucklehead has a creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony} in its arm hand, that creature takes @Damage[(2d10+10)[bludgeoning]|options:area-damage] damage. Other creatures in the area take @Damage[3d10[bludgeoning]|options:area-damage] damage with a basic @Check[reflex|dc:30|options:area-effect,inflicts:prone] save. A creature that fails the save also falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
                 },
                 "Shattering Punch": {
@@ -2769,32 +2769,32 @@
             "languagesDetails": "nie mówi w żadnym języku, telepatia 100 stóp",
             "items": {
                 "Nerve Ending": {
-                    "name": "Nerve Ending"
+                    "name": "Zakończenie Nerwowe"
                 },
                 "Telepathy 100 feet": {
                     "name": "Telepatia 100 stóp"
                 },
                 "Thoughtsense 60 feet": {
                     "name": "Wyczucie Myśli 60 stóp",
-                    "description": "<p>The raw nerve senses all non-mindless creatures at the listed range.</p>"
+                    "description": "<p>Obnażony nerw wyczuwa wszystkie stworzenia w podanym zasięgu, które nie mają cechy „bezmyślny”.</p>"
                 },
                 "Void Healing": {
                     "name": "Leczenie Pustką"
                 },
                 "Accelerating Inquest": {
-                    "name": "Accelerating Inquest",
-                    "description": "<p>The raw nerve mentally probes a creature within 100 feet, attempting an @Check[occultism|against:will] check against the creature's Will DC. On a success, the raw nerve can Step, and gains a +2 circumstance bonus to AC against that creature until the start of the raw nerve's next turn.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.daNNIj1yrIL3Q4ys]{Effect: Accelerating Inquest}</p>"
+                    "name": "Przyspieszone Dochodzenie",
+                    "description": "<p>Obnażony nerw sonduje umysł stworzenia w promieniu 100 stóp, wykonując test @Check[occultism|against:will] przeciwko ST Woli tego stworzenia. W razie sukcesu obnażony nerw może wykonać Krok i do początku swojej następnej tury zyskuje premię okolicznościową +2 do KP przeciwko temu stworzeniu.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.daNNIj1yrIL3Q4ys]{Efekt: Przyspieszone Dochodzenie}</p>"
                 },
                 "Float": {
                     "name": "Dryfowanie",
-                    "description": "<p>A raw nerve floats a few inches from the ground. As such, it can ignore difficult terrain.</p>"
+                    "description": "<p>Obnażony nerw unosi się kilka cali nad ziemią. Dzięki temu może ignorować trudny teren.</p>"
                 },
                 "Involuntary Reaction": {
-                    "name": "Involuntary Reaction",
+                    "name": "Mimowolna Reakcja",
                     "description": "<p>A creature struck by a raw nerve's nerve ending strike must succeed at a @Check[reflex|dc:34] saving throw or be unable to use reactions until the start of its next turn.</p>"
                 },
                 "Synaptic Overload": {
-                    "name": "Synaptic Overload",
+                    "name": "Przeciążenie Synaps",
                     "description": "<p>The raw nerve releases a burst of mental energy in a @Template[cone|distance:30], dealing @Damage[6d12[mental]|options:area-damage] damage to each creature in the cone (@Check[will|dc:31|options:area-effect,damaging-effect,inflicts:stunned] save).</p><hr /><p><strong>Critical Success</strong> The creature takes no damage.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 2}</p>"
                 },
                 "Fleshwarping Lore": {
@@ -2830,18 +2830,18 @@
                     "name": "Regeneration 10 (Deactivated by Mental)"
                 },
                 "Endless Suffering": {
-                    "name": "Endless Suffering",
+                    "name": "Niekończące się Cierpienie",
                     "description": "<p>The type of torture that killed a tormented determines the effect of their Tortured Gaze. The damage type listed in parentheses deactivates their regeneration and is their damage weakness.</p>\n<p><strong>Lost in a Maze</strong> (mental) The tormented lost themselves in the confusing depths of the Ghostfang Coils. For 1 minute, the target is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1} and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1}.</p>"
                 },
                 "Tortured Gaze": {
-                    "name": "Tortured Gaze",
+                    "name": "Spojrzenie Udręki",
                     "description": "<p>30 feet, or 60 feet if the tormented is at 125 HP or lower.</p>\n<p>The psychic agony of a tormented spills into the world around them, creating murderous hallucinations replicating the tormented's last moments. A non-undead creature that ends its turn in the aura must succeed at a @Check[will|dc:32|options:area-effect] save or be @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1} and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} for 1 minute. While it has a condition from Tortured Gaze, a creature can't gain a new condition from the aura.</p>"
                 },
                 "Void Healing": {
                     "name": "Leczenie Pustką"
                 },
                 "Scream in Agony": {
-                    "name": "Scream in Agony",
+                    "name": "Krzyk Agonii",
                     "description": "<p>Each creature in the tormented's Tortured Gaze aura takes @Damage[14d6[mental]|options:area-effect,inflicts:sickened] damage (@Check[will|dc:34|basic] save). A creature that fails is also @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (or @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical failure). The tormented can't Scream in Agony again for [[/gmr 1d4 #Recharge Scream in Agony]]{1d4 rounds} but recharges the ability whenever they take damage from an attacker's critical hit or their own critical failure on a saving throw.</p>"
                 }
             }
@@ -3453,7 +3453,7 @@
                     "description": "<p>Yig ignores the first 20 points of Hardness possessed by any object he Strikes with a melee attack.</p>"
                 },
                 "Greater Constrict": {
-                    "name": "Większe Zaciśnięcie",
+                    "name": "Większe Zaciskanie",
                     "description": "<p>@Damage[(4d6+20)[bludgeoning]], @Check[fortitude|dc:46|basic|options:inflicts:unconscious]</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.GreaterConstrict]</p>"
                 },
                 "Rend": {
@@ -3500,16 +3500,16 @@
                     "name": "Leczenie Pustką"
                 },
                 "Frightful Battle Cry": {
-                    "name": "Frightful Battle Cry",
-                    "description": "<p>The last guards unleash a soul-shaking bellow in unison. All creatures in a @Template[cone|distance:60] take @Damage[7d6[sonic]|options:area-damage] damage (@Check[will|dc:42|basic|options:area-effect,inflicts:frightened]). Any creature that fails its save is also @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 3} (or @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 4} on a critical failure).</p>\n<p>If the troop occupies 8 or fewer squares, this area decreases to a @Template[cone|distance:30].</p>"
+                    "name": "Przerażający Okrzyk Bojowy",
+                    "description": "<p>Ostatni strażnicy zgodnie wydają okrzyk, który wstrząsa duszą. Wszystkie stworzenia na obszarze @Template[cone|distance:60] otrzymują @Damage[7d6[sonic]|options:area-damage] obrażeń (@Check[will|dc:42|basic|options:area-effect,inflicts:frightened]). Stworzenie, które poniesie porażkę w tym rzucie, zyskuje także stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 3} (w razie krytycznej porażki stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 4}).</p>\n<p>Jeśli oddział zajmuje 8 lub mniej pól, obszar zmniejsza się do @Template[cone|distance:30].</p>"
                 },
                 "Ghostly Fangs": {
                     "name": "Ghostly Fangs",
                     "description": "<p><span class=\"action-glyph\">1</span> to <span class=\"action-glyph\">3</span></p><hr /><p><strong>Frequency</strong> once per round</p><hr /><p><strong>Effect</strong> Yig's faithful strike out with sacred punching daggers against each enemy within 5 feet (@Check[reflex|dc:40|basic|options:area-effect] save). The damage depends on the number of actions.</p>\n<p><span class=\"action-glyph\">1</span> @Damage[(1d8+2)[slashing],1d8[void]|options:area-effect] damage</p>\n<p><span class=\"action-glyph\">2</span> @Damage[(2d8+14)[slashing],2d8[void]|options:area-effect] damage</p>\n<p><span class=\"action-glyph\">3</span> @Damage[(3d8+14)[slashing],3d8[void]|options:area-effect] damage</p>"
                 },
                 "Spectral Charge": {
-                    "name": "Spectral Charge",
-                    "description": "<p>The last guards charge, swarming through their foes. The troop Flies up to double its Speed, dealing @Damage[4d8[void]] damage to each creature whose space it moves through (@Check[reflex|dc:40|basic|options:inflicts:drained]). Any creature that fails its save is also @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1} (or @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 2} on a critical failure). The troop can affect each creature only once in a single use of Spectral Charge.</p>"
+                    "name": "Widmowa Szarża",
+                    "description": "<p>Ostatni strażnicy szarżują, tłumnie przenikając przez wrogów. Oddział wykonuje akcję Latanie na odległość do dwukrotności swojej Szybkości, zadając @Damage[4d8[void]] obrażeń każdemu stworzeniu, przez którego przestrzeń przelatuje (@Check[reflex|dc:40|basic|options:inflicts:drained]). Stworzenie, które poniesie porażkę w tym rzucie, zyskuje także stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 1} (w razie krytycznej porażki stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 2}). Podczas jednego użycia Widmowej Szarży oddział może objąć efektem każde stworzenie tylko raz.</p>"
                 }
             }
         },
@@ -3572,7 +3572,7 @@
                     "description": "<p>100 feet.</p>\n<p>The warsworn automatically controls unattended weapons in the aura, which levitate around the warsworn. The warsworn can telekinetically wield these weapons to make melee Strikes with a reach of 100 feet. These strikes deal five of the weapon's damage dice +15 and use the weapon's damage type.</p>"
                 },
                 "Greater Constrict": {
-                    "name": "Większe Zaciśnięcie",
+                    "name": "Większe Zaciskanie",
                     "description": "<p>@Damage[(5d10+11)[bludgeoning]], @Check[fortitude|dc:42|basic|options:inflicts:unconscious]</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.GreaterConstrict]</p>"
                 },
                 "Plummet": {

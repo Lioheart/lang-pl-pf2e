@@ -868,7 +868,7 @@
                     "name": "Warping Ray"
                 },
                 "Regeneration 10 (Deactivated by Piercing)": {
-                    "name": "Regeneration 10 (Deactivated by Piercing)"
+                    "name": "Regeneracja 10 (wyłączana przez obrażenia kłute)"
                 },
                 "Destabilizing Field": {
                     "name": "Destabilizing Field",
@@ -1114,7 +1114,7 @@
         },
         "Gray Master": {
             "name": "Gray Master",
-            "publicNotes": "<p>A geist is an ever-shifting mass of black sack cloth, teeth, and mouths, folding in and out of itself and cackling like a thousand frenzied and doomed souls. Created when a haunt kills an evil person, a geist rises from a soul trapped on the plane of their demise, now connected to the dark energy radiating from haunts everywhere. They wander the world, looking for solace and never finding it. In frustration, they turn their malice back onto the living, antagonizing any nearby creatures, hoping to fatally lure their victims into the clutches of a haunt to be turned into another geist and share the torment.</p>\n<p>Geists are occasionally mistaken for other incorporeal undead, such as wraiths and ghosts, but their proximity to haunts is one of the surest ways to determine the nature of the undead being encountered.</p>",
+            "publicNotes": "<p>Geist to nieustannie zmieniający kształt kłąb czarnego workowego płótna, zębów i paszcz. Wywija się na nice i chichocze niczym tysiąc oszalałych, potępionych dusz. Geist powstaje, gdy wskutek nawiedzenia ginie ktoś niegodziwy. Dusza ofiary zostaje uwięziona na planie, na którym dosięgła ją śmierć, i nawiązuje więź z mroczną energią promieniującą ze wszystkich nawiedzeń. Geisty błąkają się po świecie, na próżno szukając ukojenia. W rozgoryczeniu obracają swą złość przeciw żywym i nękają wszystkie istoty w pobliżu. Liczą na to, że zwabią ofiary w śmiertelne sidła nawiedzenia, by te również stały się geistami i dzieliły z nimi mękę.</p>\n<p>Geisty bywają mylone z innymi bezcielesnymi nieumarłymi, choćby upiorami i duchami. Jedną z najpewniejszych wskazówek, że napotkany nieumarły to geist, jest bliskość miejsca nawiedzenia.</p>",
             "blurb": "Male variant geist",
             "hpDetails": "leczenie pustką",
             "languagesDetails": "Uniwersalna Mowa",
@@ -2053,7 +2053,7 @@
         },
         "Niallana": {
             "name": "Niallana",
-            "publicNotes": "<p>When a person is betrayed and killed in a way that their voice was silenced (such as through strangulation by a lover or close confidante), they might come back as a silent stalker. A silent stalker is a horrifying, twisted likeness of the person they were in life, with one obvious difference: the silent stalker has no mouth, simply a smooth patch of flesh where a mouth should be. Sound is suppressed in an area around a silent stalker, but once someone notices the quiet, it's often too late.</p>\n<hr />\n<p>A revenant is a vengeful undead who stalks the one who killed them in life. They're relentless in the pursuit of their murderer, seeking a final justice.</p>",
+            "publicNotes": "<p>Ofiara zdrady, którą zabito w sposób odbierający jej głos, może powrócić jako cichy łowca. Taki los może na przykład spotkać kogoś, kogo udusił kochanek lub bliski powiernik. Cichy łowca jest przerażającym, zniekształconym odbiciem siebie sprzed śmierci. Jedna różnica rzuca się w oczy od razu. W miejscu ust ma tylko gładką skórę. Obecność łowcy tłumi pobliskie dźwięki, lecz kiedy ktoś zwróci uwagę na ciszę, często jest już za późno.</p>\n<hr />\n<p>Ożywieniec to mściwy nieumarły, który tropi swego zabójcę. Nie ustaje w pościgu za mordercą, pragnąc ostatecznie wymierzyć mu sprawiedliwość.</p>",
             "blurb": "Variant silent stalker",
             "hpDetails": "leczenie pustką",
             "sensesDetails": "wyczucie mordercy",
@@ -2068,15 +2068,15 @@
                 },
                 "Sense Murderer": {
                     "name": "Wyczucie Mordercy",
-                    "description": "<p>A silent stalker knows the direction of their murderer (as long as both are on the same plane), but not the distance.</p>"
+                    "description": "<p>Dopóki cichy łowca i jego morderca znajdują się na tym samym planie, łowca wie, w którym kierunku jest morderca, ale nie zna dzielącej ich odległości.</p>"
                 },
                 "Silent Aura": {
-                    "name": "Silent Aura",
-                    "description": "<p>10 feet. A silent stalker makes no sound, preventing creatures from noticing them using hearing or a similar sense alone. This silence stops all sound within it or passing through. The silent stalker and all creatures in the aura can't use sonic attacks or actions that have the auditory trait; this prevents creatures from casting spells with verbal components or activating items with command components.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.YKCsmlMgI0aS7joO]{Effect: Silent Aura}</p>"
+                    "name": "Aura Ciszy",
+                    "description": "<p>10 stóp. Cichy łowca nie wydaje żadnych odgłosów, więc nie można go zauważyć za pomocą samego słuchu lub podobnego zmysłu. Cisza tłumi wszystkie dźwięki powstające w aurze lub przez nią przechodzące. Cichy łowca i wszystkie stworzenia w aurze nie mogą używać ataków dźwiękowych ani akcji z cechą „słuchowy”. Uniemożliwia im to rzucanie zaklęć ze składnikami werbalnymi oraz aktywowanie przedmiotów wymagających wypowiedzenia komendy.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.YKCsmlMgI0aS7joO]{Efekt: Aura Ciszy}</p>"
                 },
                 "Undying Vendetta": {
                     "name": "Nieśmiertelna Wendeta",
-                    "description": "<p>If the silent stalker's murderer dies, the pale stranger is immediately destroyed. A pale stranger that can't sense their murderer must attempt a @Check[flat|dc:11] once every 24 hours to avoid becoming @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} and @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}; they immediately rise again once they can sense their murderer. A murderer who becomes undead does not trigger the silent stalker's destruction until the murderer is finally destroyed. The silent stalker gains a +2 status bonus to checks and DCs against their murderer.</p>"
+                    "description": "<p>Śmierć mordercy natychmiast niszczy cichego łowcę. Cichy łowca, który nie wyczuwa swojego mordercy, musi raz na 24 godziny wykonać @Check[flat|dc:11], by uniknąć stanów @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} i @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Wstaje natychmiast, gdy znów wyczuje mordercę. Jeśli morderca stanie się nieumarłym, cichy łowca ulegnie zniszczeniu dopiero wtedy, gdy sam morderca zostanie ostatecznie zniszczony. Cichy łowca zyskuje premię statusową +2 do testów i ST przeciwko swojemu mordercy.</p>"
                 },
                 "Constrict": {
                     "name": "Zaciskanie",

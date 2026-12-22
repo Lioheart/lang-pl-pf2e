@@ -242,7 +242,7 @@
         },
         "Corpse Sugi": {
             "name": "Corpse Sugi",
-            "publicNotes": "<p>Corpseroots are rotten, undead trees that grow bright-red poisonous fruit and spread blight to surrounding plants, transforming healthy trees into new corpseroots. These cunning killers drain the life from creatures through their root systems, posing as dead trees until their victims come within reach.</p>\n<p>Corpseroots most commonly form from rotten husks of trees that died from supernatural blights, making them common threats in the Fangwood and Fierani forests. The most powerful are ancient trees used as shrines and sacrificial altars, their roots absorbing the blood, flesh, and terror of those condemned under their boughs. Some of these ancient corpseroots still command the respect and devotion of the cults that inadvertently created them.</p>",
+            "publicNotes": "<p>Trupokorzenie to spróchniałe, nieumarłe drzewa, które rodzą jaskrawoczerwone trujące owoce i szerzą zarazę wśród okolicznych roślin, przemieniając zdrowe drzewa w kolejne trupokorzenie. Ci przebiegli zabójcy udają martwe drzewa, dopóki ofiara nie znajdzie się w ich zasięgu. Wtedy wysysają z niej życie za pośrednictwem korzeni.</p>\n<p>Trupokorzenie najczęściej powstają z próchniejących pni drzew obumarłych wskutek nadnaturalnych zaraz, dlatego często zagrażają wędrowcom w Kłolesie i Lesie Fierani. Najpotężniejsze z nich to prastare drzewa, które służyły za miejsca kultu i ołtarze ofiarne, a ich korzenie wchłaniały krew, ciało i przerażenie skazańców ginących pod ich konarami. Niektóre z tych wiekowych trupokorzeni wciąż cieszą się szacunkiem i oddaniem kultystów, którzy nieświadomie powołali je do istnienia.</p>",
             "blurb": "Variant corpseroot",
             "hpDetails": "leczenie pustką",
             "languagesDetails": "(nie mówi w żadnym języku)",
@@ -254,7 +254,7 @@
                     "name": "Korzeń"
                 },
                 "Rotten Fruit": {
-                    "name": "Rotten Fruit"
+                    "name": "Zgniły Owoc"
                 },
                 "Sugi Tree": {
                     "name": "Sugi Tree",
@@ -272,7 +272,7 @@
                     "name": "Leczenie Pustką"
                 },
                 "Take Root": {
-                    "name": "Zakorzenienie",
+                    "name": "Wrośnięcie",
                     "description": "<p><strong>Frequency</strong> once per round</p>\n<p><strong>Requirements</strong> The corpse sugi has a creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}</p><hr /><p><strong>Effect</strong> The corpse sugi buries its roots into the creature, dealing @Damage[(1d6+13)[piercing]] damage and draining the target's life force (@Check[fortitude|dc:32|basic] save). On a failure, the creature is @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1} (or increases the value by 1 if already drained), and the corpse sugi regains 10 HP. If this would make a creature @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 5}, the creature dies.</p>"
                 },
                 "Grab": {
@@ -540,7 +540,7 @@
             "descriptionHazard": "<p>Kłębowisko utopionych duchów próbuje wciągnąć kogoś do wody, by do nich dołączył.</p>",
             "items": {
                 "Ghostly Grasp": {
-                    "name": "Chwyt Ducha",
+                    "name": "Widmowy Chwyt",
                     "description": "<p><strong>Wyzwalacz</strong> Stworzenie próbuje przepłynąć jezioro, pływając lub pilotując łódź.</p>\n<hr />\n<p><strong>Efekt</strong> Upiorne ramiona sięgają w górę i chwytają stworzenie lub łódź, powodując karę -2 do testu Atletyki lub Pilotażu, który wywołał nawiedzenie. Następnie nawiedzenie rzuca inicjatywą.</p>"
                 }
             }
@@ -839,11 +839,11 @@
         },
         "Hong Meigui": {
             "name": "Hong Meigui",
-            "publicNotes": "<p>Jiang-shi are terrifying hopping vampires from Tian Xia. Though similar to other vampires—they are undead, drain vital energy from the living, and can be slain only in specific ways—jiang-shi feast upon the breath of the living, also known as qi or ki, instead of blood. While they possess unique powers, including their magic-deflecting paper fulus, extraordinary jumping ability, and immunity to sunlight, jiang-shi also possess unique vulnerabilities, such as the inability to see living creatures save through breathsense, a revulsion to bells and mirrors, and near-stupefying melancholia. Thankfully, most jiang-shi can't create vampiric spawn.</p>\n<p>Roused rudely from their nightmarish slumber, the provincial jiang-shi roams the villages and graveyards around their domain searching for sustenance to slake their hunger.</p>",
+            "publicNotes": "<p>Jiang-shi to przerażające skaczące wampiry z Tian Xia. Podobnie jak inne wampiry są nieumarłymi, wysysają z żywych energię życiową i można je zgładzić tylko na określone sposoby. Zamiast krwią jiang-shi żywią się jednak oddechem żywych, zwanym też qi lub ki. Mają niezwykłe moce, do których należą papierowe fulu odbijające magię, nadzwyczajna skoczność i niewrażliwość na światło słoneczne. Mają też osobliwe słabości. Dostrzegają żywe istoty tylko dzięki wyczuciu oddechu, czują odrazę do dzwonów i luster oraz popadają w niemal obezwładniającą melancholię. Na szczęście większość jiang-shi nie potrafi tworzyć wampirzych pomiotów.</p>\n<p>Gwałtownie wyrwany ze snu pełnego koszmarów prowincjonalny jiang-shi przemierza wioski i cmentarze w okolicy swoich włości w poszukiwaniu strawy, którą mógłby zaspokoić głód.</p>",
             "blurb": "Female jiang-shi vampire",
             "hpDetails": "fast healing 10, one more breath, void healing",
-            "speedsDetails": "rigor mortis",
-            "sensesDetails": "Wyczucie oddechu (precyzyjne) 60 stóp",
+            "speedsDetails": "stężenie pośmiertne",
+            "sensesDetails": "wyczucie oddechu (precyzyjne) 60 stóp",
             "items": {
                 "Occult Innate Spells": {
                     "name": "Okultystyczne Zaklęcia Wrodzone"
@@ -859,25 +859,25 @@
                     "name": "Urumi"
                 },
                 "Breathsense (Precise) 60 feet": {
-                    "name": "Wyczucie oddechu (precyzyjne) 60 stóp",
+                    "name": "Wyczucie Oddechu (Precyzyjne) 60 stóp",
                     "description": "<p>Hong Meigui can't perceive living creatures beyond 5 feet except with breathsense; a living creature that holds its breath is @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny} to her as long as it holds its breath.</p>"
                 },
                 "Fast Healing 10": {
                     "name": "Szybkie Leczenie 10"
                 },
                 "Jiang-Shi Vulnerabilities": {
-                    "name": "Podatności Jiang-Shi"
+                    "name": "Słabości Jiang-Shi"
                 },
                 "One More Breath": {
                     "name": "Jeszcze Jeden Oddech",
                     "description": "<p>Hong Meigui isn't destroyed at 0 HP; instead, she falls @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} and awakens in 1 minute with 1 Hit Point. Scattering at least 1 Bulk of glutinous rice or hen eggs on her while she's unconscious in this way destroys her permanently, as will any attack from a weapon made of duskwood or peachwood.</p>"
                 },
                 "Warped Fulu": {
-                    "name": "Spaczone Fulu",
+                    "name": "Wypaczone Fulu",
                     "description": "<p>The corrupted fulu attached to Hong Meigui's brow makes her immune to spells cast from a magic item without expending a spell slot, such as from a scroll or wand. A creature can @UUID[Compendium.pf2e.actionspf2e.Item.RDXXE7wMrSPCLv5k]{Kradzież} the warped fulu, rolling against her Perception DC of 30. This ends her immunity to these effects. If a creature then destroys the warped fulu with an Interact action, Hong Meigui also loses her fast healing. She can create a replacement warped fulu by spending 1 uninterrupted hour inscribing a strip of paper with a writing instrument.</p>"
                 },
                 "Drain Qi": {
-                    "name": "Wyssanie Qi",
+                    "name": "Wysączenie Qi",
                     "description": "<p><strong>Requirements</strong> A @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}, @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}, @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}, or willing creature is within Hong Meigui's reach</p><hr /><p><strong>Effect</strong> Hong Meigui drains the victim's life energy through their breath. This requires an Athletics check against the victim's Fortitude DC if the victim is grabbed and is automatic for any of the other conditions. The victim is @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1} and Hong Meigui regains 12 HP, gaining any excess as temporary HP. Draining qi from a creature that's already drained doesn't restore any HP but increases the victim's drained condition value by 1, killing them if they reach @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 5}. If the victim has the ability to cast qi spells, they can spend 1 Focus Point to avoid becoming drained by the current attack.</p>\n<p>This drained condition value decreases by 1 every week. Once per day, if the victim restricts their diet to glutinous rice for the day and spends 10 minutes engaging in vigorous physical activity by succeeding at a @Check[athletics|dc:25] check, they reduce their drained condition by 1.</p>"
                 },
                 "Rigor Mortis": {
@@ -1496,7 +1496,7 @@
                     "description": "<p><strong>Requirements</strong> The monk of Kugaptee is adjacent to a living creature that's @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}, @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony}, @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony}, or @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}</p><hr /><p><strong>Effect</strong> The monk of Kugaptee leans over and sucks the breath from the target, who must attempt a @Check[fortitude|dc:22] save. Regardless of the result, the creature is exposed to scarlet apoxia and its breath reeks of rotting wildflowers for 1 minute.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature can't speak for 1 minute.</p>\n<p><strong>Failure</strong> The creature becomes @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} and can't speak for 1 minute.</p>\n<p><strong>Critical Failure</strong> As failure, plus the creature falls unconscious and begins suffocating.</p>"
                 },
                 "Stunning Flurry": {
-                    "name": "Oszałamiająca Nawałnica",
+                    "name": "Ogłuszająca Nawałnica",
                     "description": "<p><strong>Frequency</strong> once per round</p><hr /><p><strong>Effect</strong> The monk of Kugaptee makes two fist Strikes. If both hit the same creature, combine their damage for the purposes of resistances and weaknesses, and the target must succeed at a @Check[fortitude|dc:22|options:inflicts:stunned|traits:incapacitation] save or be @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1} (or @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 3} on a critical failure); this save has the incapacitation trait.</p>"
                 }
             }
@@ -1920,7 +1920,7 @@
                     "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Tusk": {
-                    "name": "Tusk"
+                    "name": "Cios"
                 },
                 "Walk the Ethereal Line": {
                     "name": "Spacer po Eterycznej Linie",
@@ -2293,7 +2293,7 @@
         },
         "Shrine Caretaker": {
             "name": "Shrine Caretaker",
-            "publicNotes": "<p>Istoty, których życie kończy się w płomieniach, mogą powrócić jako nieumarli zwani spalonymi. Nadal płonące nawet po śmierci, są pochłaniane przez wieczną udrękę, która popycha je do lekkomyślnej przemocy.</p>\n<p>Chociaż spaleni nie mogą już naprawdę ucierpieć od ognia, przeżywają ostatnie chwile swojej śmierci w nieskończonej agonii, paląc się w niekończącym się bólu. Wielu spalonych próbuje ugasić się w jeziorach lub rzekach, wierząc, że płomienie otaczające ich postacie są źródłem ich bólu. Jednak woda jest bardziej przeszkodą niż pomocą, a zanurzenie się w niej tylko potęguje ich agonię.</p>\n<p>Nie posiadając już zdolności komunikowania się w inny sposób niż poprzez bolesne jęki, spaleni zachowują jednak zmysły i pamięć. Rzadko jednak próbują działać zgodnie z przeszłością, ponieważ ból zagłusza myśli o przyjaźni, rodzinie i zemście. Z czasem spaleni są zmuszeni dzielić swój ból z innymi, ponieważ w momencie, gdy ich płomienie zapalają się na innym żywym stworzeniu, odczuwają jedyną, chwilową ulgę. Ta ulga często prowadzi spalony do konfliktu z żywymi istotami, chociaż te, które atakują duże osady, rzadko przeżywają długo.</p>\n<p>Niektóre spalają się w postaci tych, którzy zginęli w wyniku samozapłonu, nagle stając się tak gorący, że wybuchają płomieniami. Ten tajemniczy proces nie jest w pełni zrozumiały, choć niektórzy uczeni przypisują go zmianom mocy w Planie Ognia, powodującym powstanie w Planie Materialnym gorących punktów wystarczająco silnych, by zabić. Znacznie rzadziej spaleni pojawiają się w obszarach o szczególnie intensywnych magicznych płomieniach, takich jak kuźnie używane do tworzenia magicznej broni, kiedy ogień podpala stworzenia, które spłoną i w ciągu kilku chwil przechodzą w stan nieśmiertelności.</p>\n<p>Niezależnie od źródła pożaru, przerażająca śmierć, która ich spotkała, prześladuje ich w zaświatach. Ich zwęglone, poczerniałe ciała płonące w płomieniach są ciągłym przypomnieniem ostatnich chwil życia pełnych bólu. Smród palonego ciała zwiastuje ich obecność, a każdy z nich pozostawia po sobie czarny dym.</p>",
+            "publicNotes": "<p>Istoty, które zginęły w płomieniach, mogą powrócić jako nieumarli zwani spalonymi. Nawet po śmierci wciąż płoną, a nieustanna męka popycha ich do ślepej przemocy.</p>\n<p>Choć ogień nie może już wyrządzić spalonym prawdziwej krzywdy, wciąż na nowo przeżywają oni ostatnie chwile życia, a palący ból nigdy nie ustaje. Wielu spalonych próbuje ugasić się w jeziorach lub rzekach w przekonaniu, że źródłem bólu są płomienie spowijające ich ciała. Woda przynosi im jednak więcej szkody niż pożytku. Zanurzenie się w niej tylko potęguje cierpienie.</p>\n<p>Spaleni potrafią już tylko wyć z bólu, zachowują jednak świadomość i wspomnienia. Rzadko kierują się tym, co przeżyli, gdyż ból zagłusza myśli o przyjaciołach, rodzinie i zemście. Z czasem narasta w nich przymus dzielenia się cierpieniem z innymi, bo gdy ich ogień obejmuje inną żywą istotę, przez krótką chwilę czują ulgę. W poszukiwaniu tej ulgi spaleni często ścierają się z żywymi, choć ci, którzy napadają na duże osady, rzadko uchodzą cało.</p>\n<p>Niektórzy spaleni powstają z ofiar samozapłonu, których ciała nagle rozgrzały się tak bardzo, że stanęły w płomieniach. To tajemnicze zjawisko wciąż pozostaje słabo poznane, choć niektórzy uczeni przypisują je wahaniom mocy na Planie Ognia, wskutek których na Planie Materialnym pojawiają się ogniska zabójczego gorąca. Znacznie rzadziej spaleni powstają w pobliżu wyjątkowo silnych magicznych płomieni, choćby w kuźniach, gdzie wykuwa się magiczną broń. Gdy taki ogień dosięgnie jakiejś istoty, wystarczy kilka chwil, by spłonęła żywcem i powstała jako nieumarły.</p>\n<p>Niezależnie od tego, co wznieciło ogień, wspomnienie straszliwej śmierci prześladuje spalonych także w zaświatach. Sczerniałe, zwęglone ciała wciąż ogarnięte płomieniami nieustannie przypominają im o ostatnich chwilach męki. Ich nadejście zwiastuje odór palącego się ciała, a każdy spalony pozostawia za sobą smugę czarnego dymu.</p>",
             "blurb": "Variant combusted",
             "hpDetails": "leczenie pustką",
             "languagesDetails": "(nie mówi w żadnym języku)",
@@ -2302,11 +2302,11 @@
                     "name": "Ognista Pięść"
                 },
                 "Fire Mote": {
-                    "name": "Ognisty Pył"
+                    "name": "Ognista Iskra"
                 },
                 "Intense Heat": {
                     "name": "Intensywny Żar",
-                    "description": "<p>5 feet. @Damage[2d6[fire]|options:area-damage], @Check[reflex|dc:17|basic|options:area-effect]</p>"
+                    "description": "<p>5 stóp. @Damage[2d6[fire]|options:area-damage] obrażeń, @Check[reflex|dc:17|basic|options:area-effect]</p>"
                 },
                 "Void Healing": {
                     "name": "Leczenie Pustką"
@@ -2316,7 +2316,7 @@
                     "description": "<p>When a shrine caretaker is dealt damage by a water effect, the undead is wracked by pain, becoming @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}. Water can't douse the shrine caretaker's flames. A shrine caretaker who emerges into the rainstorm functions as if @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} as long as they remain in the downpour. They can't lower this sickened condition on their own, but it ends automatically if they end their turn in shelter (such as areas <strong>C3b</strong> or <strong>C3d</strong>).</p>"
                 },
                 "Blazing Howl": {
-                    "name": "Płonące Wycie",
+                    "name": "Płomienny Skowyt",
                     "description": "<p>The shrine caretaker screams in agony, causing creatures in a @Template[type:emanation|distance:15] to burst into flame, which deals @Damage[4d6[fire]] damage to each creature in the area (@Check[will|dc:17|basic] save). A creature that critically fails its save is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}; this frightened condition is an emotion, fear, and mental effect.</p>\n<p>The caretaker can't use Blazing Howl again for [[/br 1d4 #Recharge Blazing Howl]]{1d4 rounds}.</p>"
                 }
             }
@@ -2533,22 +2533,22 @@
         },
         "Taunting Monk's Skull": {
             "name": "Taunting Monk's Skull",
-            "publicNotes": "<p>Niektóre z tych postaci są wskrzeszane z niemal nienaruszoną świadomością. Te sprytne nieumarłe stworzenia często prowokują swoje ofiary do głupich pościgów lub samookaleczeń.</p>\n<hr />\n<p>Ścięte głowy to bezcielesne, unoszące się w powietrzu głowy przemienione w nieumarłych. Ze względu na niskie koszty stworzenia i nieograniczone możliwości dostosowania są one naturalnymi kandydatami do roli „sług” nekromantów. W każdej kryjówce zajmowanej od dłuższego czasu przez praktykujących nekromantów często można spotkać kilka unoszących się w powietrzu głów, z których każda wykazuje zupełnie inne cechy, a nawet stopień zaawansowania w zakresie swojej stworzenia.</p>",
+            "publicNotes": "<p>Niektórzy ścięci po ożywieniu zachowują niemal pełną sprawność umysłową. Ci sprytni nieumarli często prowokują swoje ofiary, by te nierozważnie rzuciły się za nimi w pogoń lub zrobiły sobie krzywdę.</p>\n<hr />\n<p>Ścięci to odcięte głowy, które po przemianie w nieumarłych unoszą się w powietrzu. Niewiele kosztują, a możliwości ich modyfikowania są nieograniczone, doskonale więc nadają się na sługusów, na których nekromanta może ćwiczyć swój fach. W każdej kryjówce, którą od dłuższego czasu zajmują praktykujący nekromanci, można się natknąć na kilka krążących w powietrzu głów. Każda ma zupełnie inne właściwości, a po niektórych widać nawet, że ich twórcom brakowało jeszcze wprawy.</p>",
             "blurb": "Variant taunting skull",
             "hpDetails": "leczenie pustką",
-            "languagesDetails": "jakikolwiek język używany za życia",
+            "languagesDetails": "dowolny język używany za życia",
             "skills": {
                 "acrobatics": {
                     "special": {
                         "0": {
-                            "label": "do manewrowania w locie"
+                            "label": "do Manewru w locie"
                         }
                     }
                 },
                 "intimidation": {
                     "special": {
                         "0": {
-                            "label": "do demoralizacji"
+                            "label": "do Demoralizacji"
                         }
                     }
                 }
@@ -2561,7 +2561,7 @@
                     "name": "Ectoplasmic Spit"
                 },
                 "Bite Back": {
-                    "name": "Odgryź",
+                    "name": "Odgryzienie się",
                     "description": "<p><strong>Trigger</strong> The skull is attacked by a creature within their reach</p><hr /><p><strong>Effect</strong> The skull makes a jaws Strike against that creature.</p>"
                 },
                 "Void Healing": {
@@ -2650,7 +2650,7 @@
                     "description": "<p><strong>Requirements</strong> The monk of Kugaptee is adjacent to a living creature that's @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}, @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony}, @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony}, or @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}</p><hr /><p><strong>Effect</strong> The monk of Kugaptee leans over and sucks the breath from the target, who must attempt a @Check[fortitude|dc:22] save. Regardless of the result, the creature is exposed to scarlet apoxia and its breath reeks of rotting wildflowers for 1 minute.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature can't speak for 1 minute.</p>\n<p><strong>Failure</strong> The creature becomes @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} and can't speak for 1 minute.</p>\n<p><strong>Critical Failure</strong> As failure, plus the creature falls unconscious and begins suffocating.</p>"
                 },
                 "Stunning Flurry": {
-                    "name": "Oszałamiająca Nawałnica",
+                    "name": "Ogłuszająca Nawałnica",
                     "description": "<p><strong>Frequency</strong> once per round</p><hr /><p><strong>Effect</strong> The monk of Kugaptee makes two fist Strikes. If both hit the same creature, combine their damage for the purposes of resistances and weaknesses, and the target must succeed at a @Check[fortitude|dc:22|options:inflicts:stunned|traits:incapacitation] save or be @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1} (or @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 3} on a critical failure); this save has the incapacitation trait.</p>"
                 }
             }
@@ -2822,7 +2822,7 @@
         },
         "Willowshore Waldgeist": {
             "name": "Willowshore Waldgeist",
-            "publicNotes": "<p>Waldgeists act as avatars of nature that seek vengeance for environmental abuse, such as pollution and deforestation. These undead spirits of destroyed trees form at the site of their destruction or in a nearby woodland, if the original location was entirely razed. They become guardians of the forest, possessing power over the plants within its boundaries. Waldgeists show no mercy to anyone caught damaging their bonded woodland, attacking loggers, fey, travelers, and invasive species with equal prejudice.</p>\n<hr />\n<p>When disaster befalls the natural world, a different kind of undead may rise, entirely unlike risen humanoids. Most plants, fish, insects, and other animals don't possess a psychology complex enough to experience the emotional catharsis required to return as undead without intervention from an outside force. Mass extinction can serve as that outside force.</p>\n<p>Humanoids clear-cutting an entire forest or a seaside community wiping out a species critical to their ecosystem can spawn a verdorite. The collective spiritual energy and emotional distress of a dying biome powers these undead, formed as conglomerates or representatives.</p>",
+            "publicNotes": "<p>Waldgeisty to wcielenia natury, które mszczą się za szkody wyrządzone środowisku, takie jak zanieczyszczenia i wycinka lasów. Te nieumarłe duchy zniszczonych drzew powstają w miejscu ich zagłady lub w pobliskim lesie, jeśli pierwotne siedlisko doszczętnie zrównano z ziemią. Stają się strażnikami lasu i zyskują władzę nad roślinami w jego granicach. Waldgeisty nie mają litości dla nikogo, kogo przyłapią na niszczeniu lasu, z którym łączy je więź. Z równą zaciekłością atakują drwali, fey, podróżnych i przedstawicieli gatunków inwazyjnych.</p>\n<hr />\n<p>Gdy świat przyrody dotyka kataklizm, może powstać szczególny rodzaj nieumarłych, zupełnie niepodobnych do powstałych z martwych humanoidów. Psychika większości roślin, ryb, owadów i innych zwierząt jest zbyt prosta, by mogły doznać wstrząsu emocjonalnego niezbędnego do powrotu w postaci nieumarłych bez udziału siły zewnętrznej. Taką siłą może być masowe wymieranie.</p>\n<p>Werdoryt może powstać, gdy humanoidy wytną w pień cały las lub nadmorska społeczność wytępi gatunek kluczowy dla miejscowego ekosystemu. Ci nieumarli czerpią moc ze wspólnej energii duchowej i cierpienia wszystkich istot ginącego biomu. Jedni powstają z połączenia wielu organizmów, inni uosabiają całą zbiorowość.</p>",
             "blurb": "Variant waldgeist",
             "hpDetails": "leczenie pustką",
             "languagesDetails": "rozmowa z roślinami",
@@ -2831,10 +2831,10 @@
                     "name": "Pierwotne Zaklęcia Wrodzone"
                 },
                 "Speak with Plants (Constant)": {
-                    "name": "Rozmowa z Roślinami (Stałe)"
+                    "name": "Rozmowa z Roślinami (stałe)"
                 },
                 "Lignifying Hand": {
-                    "name": "Lignifying Hand"
+                    "name": "Dłoń Zdrewnienia"
                 },
                 "Fleeting Existence": {
                     "name": "Fleeting Existence",
@@ -2877,7 +2877,7 @@
         },
         "Xin Yue": {
             "name": "Xin Yue",
-            "publicNotes": "<p>Nieśmiertelni akolici zazwyczaj powstają, gdy bóstwo lub jego herold poświęca niewielką ilość mocy, aby przywrócić do życia niskiego rangą kapłana. Niektórzy kapłani są na tyle potężni za życia, że mogą powrócić z własnej woli, choć w znacznie osłabionej postaci.</p>\n<hr />\n<p>Nieśmiertelni akolici są osobliwością wśród nieumarłych, ponieważ nie zostali przemienieni z własnej woli ani, ściśle rzecz biorąc, wbrew swojej woli. Stworzenie nieśmiertelnego akolity jest aktem bezpośredniej interwencji bóstwa, zazwyczaj jako dwuznaczna nagroda i klątwa przyznana wiernemu kapłanowi, który nie zdołał wypełnić boskiego zadania z powodu okoliczności niezależnych od niego.</p>",
+            "publicNotes": "<p>Nieśmiertelny akolita powstaje zwykle wtedy, gdy bóstwo lub jego herold poświęca odrobinę mocy, by przywrócić światu kapłana niskiej rangi. Niektórzy kapłani już za życia dysponują mocą wystarczającą, by powrócić o własnych siłach, choć znacznie osłabieni.</p>\n<hr />\n<p>Nieśmiertelni akolici to osobliwość wśród nieumarłych. Nie decydują się na przemianę dobrowolnie, choć trudno też powiedzieć, by następowała wbrew ich woli. Powstanie nieśmiertelnego akolity jest wynikiem bezpośredniej interwencji bóstwa. Zwykle to zarazem nagroda i klątwa dla wiernego kapłana, któremu okoliczności od niego niezależne przeszkodziły w wypełnieniu boskiego nakazu.</p>",
             "blurb": "Żeńska wersja nieśmiertelnej akolitki Kugaptee",
             "hpDetails": "leczenie pustką",
             "items": {
@@ -2888,7 +2888,7 @@
                     "name": "Krótki Miecz"
                 },
                 "Chastise Heretic": {
-                    "name": "Karanie Heretyków",
+                    "name": "Skarcenie Heretyka",
                     "description": "<p><strong>Trigger</strong> A creature within 60 feet that Xin Yue can see casts a divine spell</p><hr /><p><strong>Effect</strong> Xin Yue attempts to counteract the triggering spell using her spell attack modifier with a counteract rank of 4. If the spell is counteracted, the caster takes @Damage[1d10[persistent,mental]] damage. If Xin Yue fails to counteract the spell, the caster is temporarily immune to further uses of this ability for 24 hours.</p>"
                 },
                 "Field of Past Regrets": {

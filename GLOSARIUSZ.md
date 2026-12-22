@@ -634,6 +634,23 @@ Nazwy 191 kart z [Krwawych Lordów](lang/pl/compendium/pf2e.blood-lords-bestiary
 | Choking Tethers / Shadow Tether | Duszące Pętle / Pętla Cienia | Pierwsza nazwa oznacza całą pułapkę. Każda Pętla Cienia ma 2 akcje i może używać Zaciskania. |
 | Collapse | Zawalenie / Osunięcie Stosu | Zawalają się most i skarbiec. Osunięcie Stosu dotyczy Chwiejnego Stosu Kości. Zdolność szkieletów zachowuje nazwę „Rozpadanie się”. |
 
+## Księga Umarłych
+
+Nazwy 104 kart z [Księgi Umarłych](lang/pl/compendium/pf2e.book-of-the-dead-bestiary.json) znajdziesz w dziale „Bestiariusz – Księga Umarłych” w [indeksie EN → PL](glossary.json).
+
+| EN | PL | Użycie |
+|---|---|---|
+| Ghul / Ghoul | Ghul (Nieumarły Dżin) / Ghul | Dopisek przy pierwszej nazwie pochodzi z polskiej nazwy cechy `PF2E.TraitGhul`. Lacedon to wodny ghul z rodziny `Ghoul`. |
+| Hunter Wight / Prowler Wight / Wight Commander | Zmora Łowczyni / Zmora Tropicielka / Zmora Dowódczyni | Nazwy nawiązują do Zmory z Monster Core i Batalionu Zmór z Battlecry! Dowódczyni może stworzyć pomiot obu odmian. |
+| Husk Zombie / Withered | Wysuszony Zombie / Wyschnięty | Pierwszego konserwuje nekromanta. Po kilku latach jego ciało wysycha jeszcze bardziej i powstaje Wyschnięty. |
+| Bone Croupier / Change of Luck / Roll the Bones | Kościany Krupier / Zmiana Szczęścia / Rzut Kośćmi | Zmianę Szczęścia ma też Pan Moxie z Bastionu Bluźnierstw. Podpis rzutu odnawiającego tę zdolność brzmi `#Odnowienie Zmiany Szczęścia`. |
+| Tormented / Tortured Gaze / Scream in Agony | Zamęczony / Spojrzenie Udręki / Krzyk Agonii | Każdy z sześciu wariantów ma na żetonie nazwę „Zamęczony”. Pełna nazwa karty wskazuje rodzaj tortur. |
+| Squeeze / Compression / Constrict | Zaciśnięcie Dłoni / Ściśnięcie / Zaciskanie | Zaciśnięcie Dłoni to reakcja Ektoplazmatycznego Chwytu. Ściśnięcie pomaga przechodzić przez ciasne miejsca. Akcja `Squeeze` w opisie ruchu to „Przeciskanie się”. |
+| Fiddling Bones / Fiddle / Fiddlestick | Kościany Skrzypek / Skrzypce / Smyczek | Skrzypce są instrumentem w ekwipunku, a Smyczek jest nazwą ataku. |
+| Verdorite / Welcome the Blighted Soul | werdoryt / Powitanie Skażonej Duszy | Werdoryty powstają wskutek zagłady ekosystemu. Powitanie Skażonej Duszy to rytuał opisany w notatce o siabrae. |
+
+W opisach dawnych zaklęć mnicha zachowaj pisownię „ki”, np. „Wybuch Ki”. Wysączenie Qi to zdolność jiang-shi. W karcie Mumii Iroriego starsze Uderzenie Ki odsyła do obecnego efektu Wewnętrznego Wstrząsu.
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |

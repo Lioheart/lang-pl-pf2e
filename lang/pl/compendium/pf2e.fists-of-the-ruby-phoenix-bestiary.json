@@ -81,19 +81,19 @@
                     "name": "Zaklęcia Skupienia"
                 },
                 "Ki Blast": {
-                    "name": "Ki Blast",
+                    "name": "Wybuch Ki",
                     "description": "<p>You unleash your ki as a powerful blast of force that deals 2d6 force damage.</p>\n<p>If you use 2 actions to cast ki blast, increase the size of the cone to 30 feet and the damage to @Damage[3d6[force]].</p>\n<p>If you use 3 actions to cast ki blast, increase the size of the cone to 60 feet and the damage to @Damage[4d6[force]].</p>\n<p>Each creature in the area must attempt a Fortitude saving throw.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is pushed 5 feet.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is pushed 10 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d6, or by [[/r 2d6]] if you use 2 or 3 actions.</p>"
                 },
                 "Wholeness of Body": {
                     "name": "Wholeness of Body"
                 },
                 "Ki Rush": {
-                    "name": "Ki Rush",
-                    "description": "<p>Accelerated by your ki, you move with such speed you become a blur. Move two times: two Strides, two Steps, or one Stride and one Step (in either order).</p>\n<p>You gain the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition during this movement and until the start of your next turn.</p>"
+                    "name": "Pęd Ki",
+                    "description": "<p>Dzięki ki poruszasz się tak szybko, że twoja sylwetka się rozmywa. Przemieść się dwa razy, wykonując dwa Biegi, dwa Kroki lub jeden Bieg i jeden Krok w dowolnej kolejności.</p>\n<p>Na czas tego ruchu i do początku swojej następnej tury zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>"
                 },
                 "Ki Strike": {
                     "name": "Uderzenie Ki",
-                    "description": "<p>You focus your ki into magical attacks. Make an unarmed Strike or Flurry of Blows (this doesn't change the limit on using only one flourish per turn).</p>\n<p>You gain a +1 status bonus to your attack rolls with the Strikes, and the Strikes deal 1d6 extra damage. This damage can be any of the following types of your choice, chosen each time you Strike: force, lawful (only if you're lawful), negative, or positive.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Spell Effect: Ki Strike}</p>\n<hr />\n<p><strong>Heightened (+4)</strong> The extra damage increases by 1d6.</p>"
+                    "description": "<p>Skupiasz ki, by nadać swoim atakom magiczną moc. Wykonaj Atak bez broni lub Grad Ciosów (nadal możesz użyć tylko jednej akcji z cechą rozmach na turę).</p>\n<p>Zyskujesz premię statusową +1 do rzutów na atak w ramach tej akcji, a każdy z tych Ataków zadaje dodatkowo 1k6 obrażeń. Przy każdym Ataku zdecyduj, czy zadajesz dodatkowe obrażenia od mocy, praworządne (tylko jeśli masz praworządny charakter), negatywne czy pozytywne.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Efekt Zaklęcia: Wewnętrzny Wstrząs}</p>\n<hr />\n<p><strong>Wzmocnienie (+4)</strong> Dodatkowe obrażenia wzrastają o 1k6.</p>"
                 },
                 "Sal Blossom": {
                     "name": "Sal Blossom"
@@ -140,7 +140,7 @@
                     "description": "<p><strong>Requirements</strong> Abbot Tsujon's khakkhara holds a glowing orb from Absorb Worldly Influence</p>\n<hr />\n<p><strong>Effect</strong> Abbot Tsujon strikes her prayer staff once upon the ground, releasing the energy she captured in it along with the jingling of its rings. She blasts a wave of force in a 30- foot emanation, dealing @Damage[2d6[force]] damage per level of the ability she counteracted (@Check[reflex|dc:40|basic] save). If the ability she counteracted usually deals energy damage, she can choose to deal this type of damage instead (for instance, if she used Absorb Worldly Influence to counteract a fireball, she could deal either fire or force damage).</p>"
                 },
                 "Stunning Flurry": {
-                    "name": "Oszałamiająca Nawałnica",
+                    "name": "Ogłuszająca Nawałnica",
                     "description": "<p><strong>Frequency</strong> once per round</p><hr /><p><strong>Effect</strong> Abbot Tsujon makes two Strikes, each of which must be an unarmed Strike or crying temple bell Strike. If both hit the same creature, combine their damage for the purpose of resistances and weaknesses. If either Strike hits and deals damage, the target must succeed at a @Check[fortitude|dc:39|options:inflicts:stunned|traits:incapacitation] save or be @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1} (or @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 3} on a critical failure); this save has the incapacitation trait.</p>"
                 }
             }
@@ -483,7 +483,7 @@
                 },
                 "Wind Jump": {
                     "name": "Wietrzny Skok",
-                    "description": "<p>You gain a fly Speed equal to your Speed. You must end your turn on solid ground, or you fall.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> At the end of your turn, you can attempt a @Check[acrobatics|dc:30] check to find purchase in midair. If you succeed, you don't fall.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.5MI2c9IgxfSeGZQo]{Spell Effect: Wind Jump}</p>"
+                    "description": "<p>Zyskujesz Szybkość lotu równą twojej Szybkości. Musisz zakończyć turę na stałym podłożu, inaczej spadasz.</p>\n<hr />\n<p><strong>Wzmocnienie (6.)</strong> Na koniec swojej tury możesz wykonać test @Check[acrobatics|dc:30], aby znaleźć oparcie w powietrzu. Przy sukcesie nie spadasz.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.5MI2c9IgxfSeGZQo]{Efekt Zaklęcia: Wietrzny Skok}</p>"
                 },
                 "+2 Greater Striking Flaming Handwraps of Mighty Blows": {
                     "name": "+2 Greater Striking Flaming Handwraps of Mighty Blows"
@@ -522,7 +522,7 @@
                 },
                 "Wind Jump": {
                     "name": "Wietrzny Skok",
-                    "description": "<p>You gain a fly Speed equal to your Speed. You must end your turn on solid ground, or you fall.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> At the end of your turn, you can attempt a @Check[acrobatics|dc:30] check to find purchase in midair. If you succeed, you don't fall.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.5MI2c9IgxfSeGZQo]{Spell Effect: Wind Jump}</p>"
+                    "description": "<p>Zyskujesz Szybkość lotu równą twojej Szybkości. Musisz zakończyć turę na stałym podłożu, inaczej spadasz.</p>\n<hr />\n<p><strong>Wzmocnienie (6.)</strong> Na koniec swojej tury możesz wykonać test @Check[acrobatics|dc:30], aby znaleźć oparcie w powietrzu. Przy sukcesie nie spadasz.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.5MI2c9IgxfSeGZQo]{Efekt Zaklęcia: Wietrzny Skok}</p>"
                 },
                 "+2 Greater Striking Frost Handwraps of Mighty Blows": {
                     "name": "+2 Greater Striking Frost Handwraps of Mighty Blows"
@@ -561,7 +561,7 @@
                 },
                 "Wind Jump": {
                     "name": "Wietrzny Skok",
-                    "description": "<p>You gain a fly Speed equal to your Speed. You must end your turn on solid ground, or you fall.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> At the end of your turn, you can attempt a @Check[acrobatics|dc:30] check to find purchase in midair. If you succeed, you don't fall.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.5MI2c9IgxfSeGZQo]{Spell Effect: Wind Jump}</p>"
+                    "description": "<p>Zyskujesz Szybkość lotu równą twojej Szybkości. Musisz zakończyć turę na stałym podłożu, inaczej spadasz.</p>\n<hr />\n<p><strong>Wzmocnienie (6.)</strong> Na koniec swojej tury możesz wykonać test @Check[acrobatics|dc:30], aby znaleźć oparcie w powietrzu. Przy sukcesie nie spadasz.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.5MI2c9IgxfSeGZQo]{Efekt Zaklęcia: Wietrzny Skok}</p>"
                 },
                 "+2 Greater Striking Shock Handwraps of Mighty Blows": {
                     "name": "+2 Greater Striking Shock Handwraps of Mighty Blows"
@@ -600,7 +600,7 @@
                 },
                 "Wind Jump": {
                     "name": "Wietrzny Skok",
-                    "description": "<p>You gain a fly Speed equal to your Speed. You must end your turn on solid ground, or you fall.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> At the end of your turn, you can attempt a @Check[acrobatics|dc:30] check to find purchase in midair. If you succeed, you don't fall.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.5MI2c9IgxfSeGZQo]{Spell Effect: Wind Jump}</p>"
+                    "description": "<p>Zyskujesz Szybkość lotu równą twojej Szybkości. Musisz zakończyć turę na stałym podłożu, inaczej spadasz.</p>\n<hr />\n<p><strong>Wzmocnienie (6.)</strong> Na koniec swojej tury możesz wykonać test @Check[acrobatics|dc:30], aby znaleźć oparcie w powietrzu. Przy sukcesie nie spadasz.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.5MI2c9IgxfSeGZQo]{Efekt Zaklęcia: Wietrzny Skok}</p>"
                 },
                 "+2 Greater Striking Corrosive Handwraps of Mighty Blows": {
                     "name": "+2 Greater Striking Corrosive Handwraps of Mighty Blows"
@@ -1044,7 +1044,7 @@
                     "duration": "10 minut"
                 },
                 "Speak with Plants (Constant)": {
-                    "name": "Rozmowa z Roślinami (Stałe)",
+                    "name": "Rozmowa z Roślinami (stałe)",
                     "description": "<p>Możesz zadawać pytania roślinom, a one mogą ci odpowiadać. Zachowują jednak swoje zwykłe nastawienie i inteligencję. Większość zwyczajnych roślin postrzega świat na swój sposób. Nie rozróżniają szczegółów wyglądu stworzeń i nic nie wiedzą o świecie poza najbliższym otoczeniem. Przebiegłe roślinne potwory bywają małomówne i odpowiadają wymijająco, a te mniej inteligentne często wygadują niedorzeczności.</p>",
                     "duration": "10 minut"
                 },
@@ -1560,23 +1560,23 @@
                     "name": "Abundant Step"
                 },
                 "Ki Blast": {
-                    "name": "Ki Blast",
+                    "name": "Wybuch Ki",
                     "description": "<p>You unleash your ki as a powerful blast of force that deals 2d6 force damage.</p>\n<p>If you use 2 actions to cast ki blast, increase the size of the cone to 30 feet and the damage to @Damage[3d6[force]].</p>\n<p>If you use 3 actions to cast ki blast, increase the size of the cone to 60 feet and the damage to @Damage[4d6[force]].</p>\n<p>Each creature in the area must attempt a Fortitude saving throw.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is pushed 5 feet.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is pushed 10 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d6, or by [[/r 2d6]] if you use 2 or 3 actions.</p>"
                 },
                 "Ki Rush": {
-                    "name": "Ki Rush",
-                    "description": "<p>Accelerated by your ki, you move with such speed you become a blur. Move two times: two Strides, two Steps, or one Stride and one Step (in either order).</p>\n<p>You gain the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition during this movement and until the start of your next turn.</p>"
+                    "name": "Pęd Ki",
+                    "description": "<p>Dzięki ki poruszasz się tak szybko, że twoja sylwetka się rozmywa. Przemieść się dwa razy, wykonując dwa Biegi, dwa Kroki lub jeden Bieg i jeden Krok w dowolnej kolejności.</p>\n<p>Na czas tego ruchu i do początku swojej następnej tury zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>"
                 },
                 "Wholeness of Body": {
                     "name": "Wholeness of Body"
                 },
                 "Wind Jump": {
                     "name": "Wietrzny Skok",
-                    "description": "<p>You gain a fly Speed equal to your Speed. You must end your turn on solid ground, or you fall.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> At the end of your turn, you can attempt a @Check[acrobatics|dc:30] check to find purchase in midair. If you succeed, you don't fall.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.5MI2c9IgxfSeGZQo]{Spell Effect: Wind Jump}</p>"
+                    "description": "<p>Zyskujesz Szybkość lotu równą twojej Szybkości. Musisz zakończyć turę na stałym podłożu, inaczej spadasz.</p>\n<hr />\n<p><strong>Wzmocnienie (6.)</strong> Na koniec swojej tury możesz wykonać test @Check[acrobatics|dc:30], aby znaleźć oparcie w powietrzu. Przy sukcesie nie spadasz.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.5MI2c9IgxfSeGZQo]{Efekt Zaklęcia: Wietrzny Skok}</p>"
                 },
                 "Ki Strike": {
                     "name": "Uderzenie Ki",
-                    "description": "<p>You focus your ki into magical attacks. Make an unarmed Strike or Flurry of Blows (this doesn't change the limit on using only one flourish per turn).</p>\n<p>You gain a +1 status bonus to your attack rolls with the Strikes, and the Strikes deal 1d6 extra damage. This damage can be any of the following types of your choice, chosen each time you Strike: force, lawful (only if you're lawful), negative, or positive.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Spell Effect: Ki Strike}</p>\n<hr />\n<p><strong>Heightened (+4)</strong> The extra damage increases by 1d6.</p>"
+                    "description": "<p>Skupiasz ki, by nadać swoim atakom magiczną moc. Wykonaj Atak bez broni lub Grad Ciosów (nadal możesz użyć tylko jednej akcji z cechą rozmach na turę).</p>\n<p>Zyskujesz premię statusową +1 do rzutów na atak w ramach tej akcji, a każdy z tych Ataków zadaje dodatkowo 1k6 obrażeń. Przy każdym Ataku zdecyduj, czy zadajesz dodatkowe obrażenia od mocy, praworządne (tylko jeśli masz praworządny charakter), negatywne czy pozytywne.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Efekt Zaklęcia: Wewnętrzny Wstrząs}</p>\n<hr />\n<p><strong>Wzmocnienie (+4)</strong> Dodatkowe obrażenia wzrastają o 1k6.</p>"
                 },
                 "+1 Striking Handwraps of Mighty Blows": {
                     "name": "Owijki Potężnych Ciosów +1 z Runą Uderzeń"
@@ -1623,23 +1623,23 @@
                     "name": "Abundant Step"
                 },
                 "Ki Blast": {
-                    "name": "Ki Blast",
+                    "name": "Wybuch Ki",
                     "description": "<p>You unleash your ki as a powerful blast of force that deals 2d6 force damage.</p>\n<p>If you use 2 actions to cast ki blast, increase the size of the cone to 30 feet and the damage to @Damage[3d6[force]].</p>\n<p>If you use 3 actions to cast ki blast, increase the size of the cone to 60 feet and the damage to @Damage[4d6[force]].</p>\n<p>Each creature in the area must attempt a Fortitude saving throw.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is pushed 5 feet.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is pushed 10 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d6, or by [[/r 2d6]] if you use 2 or 3 actions.</p>"
                 },
                 "Ki Rush": {
-                    "name": "Ki Rush",
-                    "description": "<p>Accelerated by your ki, you move with such speed you become a blur. Move two times: two Strides, two Steps, or one Stride and one Step (in either order).</p>\n<p>You gain the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition during this movement and until the start of your next turn.</p>"
+                    "name": "Pęd Ki",
+                    "description": "<p>Dzięki ki poruszasz się tak szybko, że twoja sylwetka się rozmywa. Przemieść się dwa razy, wykonując dwa Biegi, dwa Kroki lub jeden Bieg i jeden Krok w dowolnej kolejności.</p>\n<p>Na czas tego ruchu i do początku swojej następnej tury zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>"
                 },
                 "Wholeness of Body": {
                     "name": "Wholeness of Body"
                 },
                 "Wind Jump": {
                     "name": "Wietrzny Skok",
-                    "description": "<p>You gain a fly Speed equal to your Speed. You must end your turn on solid ground, or you fall.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> At the end of your turn, you can attempt a @Check[acrobatics|dc:30] check to find purchase in midair. If you succeed, you don't fall.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.5MI2c9IgxfSeGZQo]{Spell Effect: Wind Jump}</p>"
+                    "description": "<p>Zyskujesz Szybkość lotu równą twojej Szybkości. Musisz zakończyć turę na stałym podłożu, inaczej spadasz.</p>\n<hr />\n<p><strong>Wzmocnienie (6.)</strong> Na koniec swojej tury możesz wykonać test @Check[acrobatics|dc:30], aby znaleźć oparcie w powietrzu. Przy sukcesie nie spadasz.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.5MI2c9IgxfSeGZQo]{Efekt Zaklęcia: Wietrzny Skok}</p>"
                 },
                 "Ki Strike": {
                     "name": "Uderzenie Ki",
-                    "description": "<p>You focus your ki into magical attacks. Make an unarmed Strike or Flurry of Blows (this doesn't change the limit on using only one flourish per turn).</p>\n<p>You gain a +1 status bonus to your attack rolls with the Strikes, and the Strikes deal 1d6 extra damage. This damage can be any of the following types of your choice, chosen each time you Strike: force, lawful (only if you're lawful), negative, or positive.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Spell Effect: Ki Strike}</p>\n<hr />\n<p><strong>Heightened (+4)</strong> The extra damage increases by 1d6.</p>"
+                    "description": "<p>Skupiasz ki, by nadać swoim atakom magiczną moc. Wykonaj Atak bez broni lub Grad Ciosów (nadal możesz użyć tylko jednej akcji z cechą rozmach na turę).</p>\n<p>Zyskujesz premię statusową +1 do rzutów na atak w ramach tej akcji, a każdy z tych Ataków zadaje dodatkowo 1k6 obrażeń. Przy każdym Ataku zdecyduj, czy zadajesz dodatkowe obrażenia od mocy, praworządne (tylko jeśli masz praworządny charakter), negatywne czy pozytywne.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Efekt Zaklęcia: Wewnętrzny Wstrząs}</p>\n<hr />\n<p><strong>Wzmocnienie (+4)</strong> Dodatkowe obrażenia wzrastają o 1k6.</p>"
                 },
                 "+1 Striking Handwraps of Mighty Blows": {
                     "name": "Owijki Potężnych Ciosów +1 z Runą Uderzeń"
@@ -1686,12 +1686,12 @@
                     "name": "Abundant Step"
                 },
                 "Ki Blast": {
-                    "name": "Ki Blast",
+                    "name": "Wybuch Ki",
                     "description": "<p>You unleash your ki as a powerful blast of force that deals 2d6 force damage.</p>\n<p>If you use 2 actions to cast ki blast, increase the size of the cone to 30 feet and the damage to @Damage[3d6[force]].</p>\n<p>If you use 3 actions to cast ki blast, increase the size of the cone to 60 feet and the damage to @Damage[4d6[force]].</p>\n<p>Each creature in the area must attempt a Fortitude saving throw.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is pushed 5 feet.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is pushed 10 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d6, or by [[/r 2d6]] if you use 2 or 3 actions.</p>"
                 },
                 "Ki Rush": {
-                    "name": "Ki Rush",
-                    "description": "<p>Accelerated by your ki, you move with such speed you become a blur. Move two times: two Strides, two Steps, or one Stride and one Step (in either order).</p>\n<p>You gain the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition during this movement and until the start of your next turn.</p>"
+                    "name": "Pęd Ki",
+                    "description": "<p>Dzięki ki poruszasz się tak szybko, że twoja sylwetka się rozmywa. Przemieść się dwa razy, wykonując dwa Biegi, dwa Kroki lub jeden Bieg i jeden Krok w dowolnej kolejności.</p>\n<p>Na czas tego ruchu i do początku swojej następnej tury zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>"
                 },
                 "Wholeness of Body": {
                     "name": "Wholeness of Body"
@@ -1702,7 +1702,7 @@
                 },
                 "Ki Strike": {
                     "name": "Uderzenie Ki",
-                    "description": "<p>You focus your ki into magical attacks. Make an unarmed Strike or Flurry of Blows (this doesn't change the limit on using only one flourish per turn).</p>\n<p>You gain a +1 status bonus to your attack rolls with the Strikes, and the Strikes deal 1d6 extra damage. This damage can be any of the following types of your choice, chosen each time you Strike: force, lawful (only if you're lawful), negative, or positive.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Spell Effect: Ki Strike}</p>\n<hr />\n<p><strong>Heightened (+4)</strong> The extra damage increases by 1d6.</p>"
+                    "description": "<p>Skupiasz ki, by nadać swoim atakom magiczną moc. Wykonaj Atak bez broni lub Grad Ciosów (nadal możesz użyć tylko jednej akcji z cechą rozmach na turę).</p>\n<p>Zyskujesz premię statusową +1 do rzutów na atak w ramach tej akcji, a każdy z tych Ataków zadaje dodatkowo 1k6 obrażeń. Przy każdym Ataku zdecyduj, czy zadajesz dodatkowe obrażenia od mocy, praworządne (tylko jeśli masz praworządny charakter), negatywne czy pozytywne.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Efekt Zaklęcia: Wewnętrzny Wstrząs}</p>\n<hr />\n<p><strong>Wzmocnienie (+4)</strong> Dodatkowe obrażenia wzrastają o 1k6.</p>"
                 },
                 "+1 Striking Handwraps of Mighty Blows": {
                     "name": "Owijki Potężnych Ciosów +1 z Runą Uderzeń"
@@ -1749,12 +1749,12 @@
                     "name": "Abundant Step"
                 },
                 "Ki Blast": {
-                    "name": "Ki Blast",
+                    "name": "Wybuch Ki",
                     "description": "<p>You unleash your ki as a powerful blast of force that deals 2d6 force damage.</p>\n<p>If you use 2 actions to cast ki blast, increase the size of the cone to 30 feet and the damage to @Damage[3d6[force]].</p>\n<p>If you use 3 actions to cast ki blast, increase the size of the cone to 60 feet and the damage to @Damage[4d6[force]].</p>\n<p>Each creature in the area must attempt a Fortitude saving throw.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is pushed 5 feet.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is pushed 10 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d6, or by [[/r 2d6]] if you use 2 or 3 actions.</p>"
                 },
                 "Ki Rush": {
-                    "name": "Ki Rush",
-                    "description": "<p>Accelerated by your ki, you move with such speed you become a blur. Move two times: two Strides, two Steps, or one Stride and one Step (in either order).</p>\n<p>You gain the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition during this movement and until the start of your next turn.</p>"
+                    "name": "Pęd Ki",
+                    "description": "<p>Dzięki ki poruszasz się tak szybko, że twoja sylwetka się rozmywa. Przemieść się dwa razy, wykonując dwa Biegi, dwa Kroki lub jeden Bieg i jeden Krok w dowolnej kolejności.</p>\n<p>Na czas tego ruchu i do początku swojej następnej tury zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>"
                 },
                 "Wholeness of Body": {
                     "name": "Wholeness of Body"
@@ -1765,7 +1765,7 @@
                 },
                 "Ki Strike": {
                     "name": "Uderzenie Ki",
-                    "description": "<p>You focus your ki into magical attacks. Make an unarmed Strike or Flurry of Blows (this doesn't change the limit on using only one flourish per turn).</p>\n<p>You gain a +1 status bonus to your attack rolls with the Strikes, and the Strikes deal 1d6 extra damage. This damage can be any of the following types of your choice, chosen each time you Strike: force, lawful (only if you're lawful), negative, or positive.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Spell Effect: Ki Strike}</p>\n<hr />\n<p><strong>Heightened (+4)</strong> The extra damage increases by 1d6.</p>"
+                    "description": "<p>Skupiasz ki, by nadać swoim atakom magiczną moc. Wykonaj Atak bez broni lub Grad Ciosów (nadal możesz użyć tylko jednej akcji z cechą rozmach na turę).</p>\n<p>Zyskujesz premię statusową +1 do rzutów na atak w ramach tej akcji, a każdy z tych Ataków zadaje dodatkowo 1k6 obrażeń. Przy każdym Ataku zdecyduj, czy zadajesz dodatkowe obrażenia od mocy, praworządne (tylko jeśli masz praworządny charakter), negatywne czy pozytywne.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Efekt Zaklęcia: Wewnętrzny Wstrząs}</p>\n<hr />\n<p><strong>Wzmocnienie (+4)</strong> Dodatkowe obrażenia wzrastają o 1k6.</p>"
                 },
                 "+1 Striking Handwraps of Mighty Blows": {
                     "name": "Owijki Potężnych Ciosów +1 z Runą Uderzeń"
@@ -1812,12 +1812,12 @@
                     "name": "Abundant Step"
                 },
                 "Ki Blast": {
-                    "name": "Ki Blast",
+                    "name": "Wybuch Ki",
                     "description": "<p>You unleash your ki as a powerful blast of force that deals 2d6 force damage.</p>\n<p>If you use 2 actions to cast ki blast, increase the size of the cone to 30 feet and the damage to @Damage[3d6[force]].</p>\n<p>If you use 3 actions to cast ki blast, increase the size of the cone to 60 feet and the damage to @Damage[4d6[force]].</p>\n<p>Each creature in the area must attempt a Fortitude saving throw.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is pushed 5 feet.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is pushed 10 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d6, or by [[/r 2d6]] if you use 2 or 3 actions.</p>"
                 },
                 "Ki Rush": {
-                    "name": "Ki Rush",
-                    "description": "<p>Accelerated by your ki, you move with such speed you become a blur. Move two times: two Strides, two Steps, or one Stride and one Step (in either order).</p>\n<p>You gain the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition during this movement and until the start of your next turn.</p>"
+                    "name": "Pęd Ki",
+                    "description": "<p>Dzięki ki poruszasz się tak szybko, że twoja sylwetka się rozmywa. Przemieść się dwa razy, wykonując dwa Biegi, dwa Kroki lub jeden Bieg i jeden Krok w dowolnej kolejności.</p>\n<p>Na czas tego ruchu i do początku swojej następnej tury zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>"
                 },
                 "Wholeness of Body": {
                     "name": "Wholeness of Body"
@@ -1828,7 +1828,7 @@
                 },
                 "Ki Strike": {
                     "name": "Uderzenie Ki",
-                    "description": "<p>You focus your ki into magical attacks. Make an unarmed Strike or Flurry of Blows (this doesn't change the limit on using only one flourish per turn).</p>\n<p>You gain a +1 status bonus to your attack rolls with the Strikes, and the Strikes deal 1d6 extra damage. This damage can be any of the following types of your choice, chosen each time you Strike: force, lawful (only if you're lawful), negative, or positive.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Spell Effect: Ki Strike}</p>\n<hr />\n<p><strong>Heightened (+4)</strong> The extra damage increases by 1d6.</p>"
+                    "description": "<p>Skupiasz ki, by nadać swoim atakom magiczną moc. Wykonaj Atak bez broni lub Grad Ciosów (nadal możesz użyć tylko jednej akcji z cechą rozmach na turę).</p>\n<p>Zyskujesz premię statusową +1 do rzutów na atak w ramach tej akcji, a każdy z tych Ataków zadaje dodatkowo 1k6 obrażeń. Przy każdym Ataku zdecyduj, czy zadajesz dodatkowe obrażenia od mocy, praworządne (tylko jeśli masz praworządny charakter), negatywne czy pozytywne.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Efekt Zaklęcia: Wewnętrzny Wstrząs}</p>\n<hr />\n<p><strong>Wzmocnienie (+4)</strong> Dodatkowe obrażenia wzrastają o 1k6.</p>"
                 },
                 "+1 Striking Handwraps of Mighty Blows": {
                     "name": "Owijki Potężnych Ciosów +1 z Runą Uderzeń"
@@ -1875,12 +1875,12 @@
                     "name": "Abundant Step"
                 },
                 "Ki Blast": {
-                    "name": "Ki Blast",
+                    "name": "Wybuch Ki",
                     "description": "<p>You unleash your ki as a powerful blast of force that deals 2d6 force damage.</p>\n<p>If you use 2 actions to cast ki blast, increase the size of the cone to 30 feet and the damage to @Damage[3d6[force]].</p>\n<p>If you use 3 actions to cast ki blast, increase the size of the cone to 60 feet and the damage to @Damage[4d6[force]].</p>\n<p>Each creature in the area must attempt a Fortitude saving throw.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is pushed 5 feet.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is pushed 10 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d6, or by [[/r 2d6]] if you use 2 or 3 actions.</p>"
                 },
                 "Ki Rush": {
-                    "name": "Ki Rush",
-                    "description": "<p>Accelerated by your ki, you move with such speed you become a blur. Move two times: two Strides, two Steps, or one Stride and one Step (in either order).</p>\n<p>You gain the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition during this movement and until the start of your next turn.</p>"
+                    "name": "Pęd Ki",
+                    "description": "<p>Dzięki ki poruszasz się tak szybko, że twoja sylwetka się rozmywa. Przemieść się dwa razy, wykonując dwa Biegi, dwa Kroki lub jeden Bieg i jeden Krok w dowolnej kolejności.</p>\n<p>Na czas tego ruchu i do początku swojej następnej tury zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>"
                 },
                 "Wholeness of Body": {
                     "name": "Wholeness of Body"
@@ -1891,7 +1891,7 @@
                 },
                 "Ki Strike": {
                     "name": "Uderzenie Ki",
-                    "description": "<p>You focus your ki into magical attacks. Make an unarmed Strike or Flurry of Blows (this doesn't change the limit on using only one flourish per turn).</p>\n<p>You gain a +1 status bonus to your attack rolls with the Strikes, and the Strikes deal 1d6 extra damage. This damage can be any of the following types of your choice, chosen each time you Strike: force, lawful (only if you're lawful), negative, or positive.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Spell Effect: Ki Strike}</p>\n<hr />\n<p><strong>Heightened (+4)</strong> The extra damage increases by 1d6.</p>"
+                    "description": "<p>Skupiasz ki, by nadać swoim atakom magiczną moc. Wykonaj Atak bez broni lub Grad Ciosów (nadal możesz użyć tylko jednej akcji z cechą rozmach na turę).</p>\n<p>Zyskujesz premię statusową +1 do rzutów na atak w ramach tej akcji, a każdy z tych Ataków zadaje dodatkowo 1k6 obrażeń. Przy każdym Ataku zdecyduj, czy zadajesz dodatkowe obrażenia od mocy, praworządne (tylko jeśli masz praworządny charakter), negatywne czy pozytywne.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Efekt Zaklęcia: Wewnętrzny Wstrząs}</p>\n<hr />\n<p><strong>Wzmocnienie (+4)</strong> Dodatkowe obrażenia wzrastają o 1k6.</p>"
                 },
                 "+1 Striking Handwraps of Mighty Blows": {
                     "name": "Owijki Potężnych Ciosów +1 z Runą Uderzeń"
@@ -1938,12 +1938,12 @@
                     "name": "Abundant Step"
                 },
                 "Ki Blast": {
-                    "name": "Ki Blast",
+                    "name": "Wybuch Ki",
                     "description": "<p>You unleash your ki as a powerful blast of force that deals 2d6 force damage.</p>\n<p>If you use 2 actions to cast ki blast, increase the size of the cone to 30 feet and the damage to @Damage[3d6[force]].</p>\n<p>If you use 3 actions to cast ki blast, increase the size of the cone to 60 feet and the damage to @Damage[4d6[force]].</p>\n<p>Each creature in the area must attempt a Fortitude saving throw.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is pushed 5 feet.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is pushed 10 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d6, or by [[/r 2d6]] if you use 2 or 3 actions.</p>"
                 },
                 "Ki Rush": {
-                    "name": "Ki Rush",
-                    "description": "<p>Accelerated by your ki, you move with such speed you become a blur. Move two times: two Strides, two Steps, or one Stride and one Step (in either order).</p>\n<p>You gain the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition during this movement and until the start of your next turn.</p>"
+                    "name": "Pęd Ki",
+                    "description": "<p>Dzięki ki poruszasz się tak szybko, że twoja sylwetka się rozmywa. Przemieść się dwa razy, wykonując dwa Biegi, dwa Kroki lub jeden Bieg i jeden Krok w dowolnej kolejności.</p>\n<p>Na czas tego ruchu i do początku swojej następnej tury zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>"
                 },
                 "Wholeness of Body": {
                     "name": "Wholeness of Body"
@@ -1954,7 +1954,7 @@
                 },
                 "Ki Strike": {
                     "name": "Uderzenie Ki",
-                    "description": "<p>You focus your ki into magical attacks. Make an unarmed Strike or Flurry of Blows (this doesn't change the limit on using only one flourish per turn).</p>\n<p>You gain a +1 status bonus to your attack rolls with the Strikes, and the Strikes deal 1d6 extra damage. This damage can be any of the following types of your choice, chosen each time you Strike: force, lawful (only if you're lawful), negative, or positive.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Spell Effect: Ki Strike}</p>\n<hr />\n<p><strong>Heightened (+4)</strong> The extra damage increases by 1d6.</p>"
+                    "description": "<p>Skupiasz ki, by nadać swoim atakom magiczną moc. Wykonaj Atak bez broni lub Grad Ciosów (nadal możesz użyć tylko jednej akcji z cechą rozmach na turę).</p>\n<p>Zyskujesz premię statusową +1 do rzutów na atak w ramach tej akcji, a każdy z tych Ataków zadaje dodatkowo 1k6 obrażeń. Przy każdym Ataku zdecyduj, czy zadajesz dodatkowe obrażenia od mocy, praworządne (tylko jeśli masz praworządny charakter), negatywne czy pozytywne.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Efekt Zaklęcia: Wewnętrzny Wstrząs}</p>\n<hr />\n<p><strong>Wzmocnienie (+4)</strong> Dodatkowe obrażenia wzrastają o 1k6.</p>"
                 },
                 "+1 Striking Handwraps of Mighty Blows": {
                     "name": "Owijki Potężnych Ciosów +1 z Runą Uderzeń"
@@ -2001,12 +2001,12 @@
                     "name": "Abundant Step"
                 },
                 "Ki Blast": {
-                    "name": "Ki Blast",
+                    "name": "Wybuch Ki",
                     "description": "<p>You unleash your ki as a powerful blast of force that deals 2d6 force damage.</p>\n<p>If you use 2 actions to cast ki blast, increase the size of the cone to 30 feet and the damage to @Damage[3d6[force]].</p>\n<p>If you use 3 actions to cast ki blast, increase the size of the cone to 60 feet and the damage to @Damage[4d6[force]].</p>\n<p>Each creature in the area must attempt a Fortitude saving throw.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is pushed 5 feet.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is pushed 10 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d6, or by [[/r 2d6]] if you use 2 or 3 actions.</p>"
                 },
                 "Ki Rush": {
-                    "name": "Ki Rush",
-                    "description": "<p>Accelerated by your ki, you move with such speed you become a blur. Move two times: two Strides, two Steps, or one Stride and one Step (in either order).</p>\n<p>You gain the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition during this movement and until the start of your next turn.</p>"
+                    "name": "Pęd Ki",
+                    "description": "<p>Dzięki ki poruszasz się tak szybko, że twoja sylwetka się rozmywa. Przemieść się dwa razy, wykonując dwa Biegi, dwa Kroki lub jeden Bieg i jeden Krok w dowolnej kolejności.</p>\n<p>Na czas tego ruchu i do początku swojej następnej tury zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>"
                 },
                 "Wholeness of Body": {
                     "name": "Wholeness of Body"
@@ -2017,7 +2017,7 @@
                 },
                 "Ki Strike": {
                     "name": "Uderzenie Ki",
-                    "description": "<p>You focus your ki into magical attacks. Make an unarmed Strike or Flurry of Blows (this doesn't change the limit on using only one flourish per turn).</p>\n<p>You gain a +1 status bonus to your attack rolls with the Strikes, and the Strikes deal 1d6 extra damage. This damage can be any of the following types of your choice, chosen each time you Strike: force, lawful (only if you're lawful), negative, or positive.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Spell Effect: Ki Strike}</p>\n<hr />\n<p><strong>Heightened (+4)</strong> The extra damage increases by 1d6.</p>"
+                    "description": "<p>Skupiasz ki, by nadać swoim atakom magiczną moc. Wykonaj Atak bez broni lub Grad Ciosów (nadal możesz użyć tylko jednej akcji z cechą rozmach na turę).</p>\n<p>Zyskujesz premię statusową +1 do rzutów na atak w ramach tej akcji, a każdy z tych Ataków zadaje dodatkowo 1k6 obrażeń. Przy każdym Ataku zdecyduj, czy zadajesz dodatkowe obrażenia od mocy, praworządne (tylko jeśli masz praworządny charakter), negatywne czy pozytywne.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Efekt Zaklęcia: Wewnętrzny Wstrząs}</p>\n<hr />\n<p><strong>Wzmocnienie (+4)</strong> Dodatkowe obrażenia wzrastają o 1k6.</p>"
                 },
                 "+1 Striking Handwraps of Mighty Blows": {
                     "name": "Owijki Potężnych Ciosów +1 z Runą Uderzeń"
@@ -2614,7 +2614,7 @@
                 },
                 "Synaptic Pulse": {
                     "name": "Synaptyczny Impuls",
-                    "description": "<p>You emit a pulsating mental blast that penetrates the minds of all enemies in the area. Each creature in the area must attempt a Will save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 2}.</p>\n<p><strong>Critical Failure</strong> The creature is Stunned for 1 round.</p>"
+                    "description": "<p>Wyzwalasz pulsującą falę energii mentalnej, która przenika umysły wszystkich wrogów w obszarze. Każde stworzenie w tym obszarze musi wykonać rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 1}.</p>\n<p><strong>Porażka</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie zyskuje stan Ogłuszony na 1 rundę.</p>"
                 },
                 "Mind Reading": {
                     "name": "Czytanie Umysłu",
@@ -3157,15 +3157,15 @@
                 },
                 "Wind Jump": {
                     "name": "Wietrzny Skok",
-                    "description": "<p>You gain a fly Speed equal to your Speed. You must end your turn on solid ground, or you fall.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> At the end of your turn, you can attempt a @Check[acrobatics|dc:30] check to find purchase in midair. If you succeed, you don't fall.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.5MI2c9IgxfSeGZQo]{Spell Effect: Wind Jump}</p>"
+                    "description": "<p>Zyskujesz Szybkość lotu równą twojej Szybkości. Musisz zakończyć turę na stałym podłożu, inaczej spadasz.</p>\n<hr />\n<p><strong>Wzmocnienie (6.)</strong> Na koniec swojej tury możesz wykonać test @Check[acrobatics|dc:30], aby znaleźć oparcie w powietrzu. Przy sukcesie nie spadasz.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.5MI2c9IgxfSeGZQo]{Efekt Zaklęcia: Wietrzny Skok}</p>"
                 },
                 "Ki Rush": {
-                    "name": "Ki Rush",
-                    "description": "<p>Accelerated by your ki, you move with such speed you become a blur. Move two times: two Strides, two Steps, or one Stride and one Step (in either order).</p>\n<p>You gain the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition during this movement and until the start of your next turn.</p>"
+                    "name": "Pęd Ki",
+                    "description": "<p>Dzięki ki poruszasz się tak szybko, że twoja sylwetka się rozmywa. Przemieść się dwa razy, wykonując dwa Biegi, dwa Kroki lub jeden Bieg i jeden Krok w dowolnej kolejności.</p>\n<p>Na czas tego ruchu i do początku swojej następnej tury zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>"
                 },
                 "Ki Strike": {
                     "name": "Uderzenie Ki",
-                    "description": "<p>You focus your ki into magical attacks. Make an unarmed Strike or Flurry of Blows (this doesn't change the limit on using only one flourish per turn).</p>\n<p>You gain a +1 status bonus to your attack rolls with the Strikes, and the Strikes deal 1d6 extra damage. This damage can be any of the following types of your choice, chosen each time you Strike: force, lawful (only if you're lawful), negative, or positive.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Spell Effect: Ki Strike}</p>\n<hr />\n<p><strong>Heightened (+4)</strong> The extra damage increases by 1d6.</p>"
+                    "description": "<p>Skupiasz ki, by nadać swoim atakom magiczną moc. Wykonaj Atak bez broni lub Grad Ciosów (nadal możesz użyć tylko jednej akcji z cechą rozmach na turę).</p>\n<p>Zyskujesz premię statusową +1 do rzutów na atak w ramach tej akcji, a każdy z tych Ataków zadaje dodatkowo 1k6 obrażeń. Przy każdym Ataku zdecyduj, czy zadajesz dodatkowe obrażenia od mocy, praworządne (tylko jeśli masz praworządny charakter), negatywne czy pozytywne.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Efekt Zaklęcia: Wewnętrzny Wstrząs}</p>\n<hr />\n<p><strong>Wzmocnienie (+4)</strong> Dodatkowe obrażenia wzrastają o 1k6.</p>"
                 },
                 "+2 Greater Striking Greater Corrosive Handwraps of Mighty Blows": {
                     "name": "+2 Greater Striking Greater Corrosive Handwraps of Mighty Blows"
@@ -3223,12 +3223,12 @@
                     "name": "Abundant Step"
                 },
                 "Ki Blast": {
-                    "name": "Ki Blast",
+                    "name": "Wybuch Ki",
                     "description": "<p>You unleash your ki as a powerful blast of force that deals 2d6 force damage.</p>\n<p>If you use 2 actions to cast ki blast, increase the size of the cone to 30 feet and the damage to @Damage[3d6[force]].</p>\n<p>If you use 3 actions to cast ki blast, increase the size of the cone to 60 feet and the damage to @Damage[4d6[force]].</p>\n<p>Each creature in the area must attempt a Fortitude saving throw.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is pushed 5 feet.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is pushed 10 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d6, or by [[/r 2d6]] if you use 2 or 3 actions.</p>"
                 },
                 "Ki Rush": {
-                    "name": "Ki Rush",
-                    "description": "<p>Accelerated by your ki, you move with such speed you become a blur. Move two times: two Strides, two Steps, or one Stride and one Step (in either order).</p>\n<p>You gain the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition during this movement and until the start of your next turn.</p>"
+                    "name": "Pęd Ki",
+                    "description": "<p>Dzięki ki poruszasz się tak szybko, że twoja sylwetka się rozmywa. Przemieść się dwa razy, wykonując dwa Biegi, dwa Kroki lub jeden Bieg i jeden Krok w dowolnej kolejności.</p>\n<p>Na czas tego ruchu i do początku swojej następnej tury zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>"
                 },
                 "Wholeness of Body": {
                     "name": "Wholeness of Body"
@@ -3239,7 +3239,7 @@
                 },
                 "Ki Strike": {
                     "name": "Uderzenie Ki",
-                    "description": "<p>You focus your ki into magical attacks. Make an unarmed Strike or Flurry of Blows (this doesn't change the limit on using only one flourish per turn).</p>\n<p>You gain a +1 status bonus to your attack rolls with the Strikes, and the Strikes deal 1d6 extra damage. This damage can be any of the following types of your choice, chosen each time you Strike: force, lawful (only if you're lawful), negative, or positive.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Spell Effect: Ki Strike}</p>\n<hr />\n<p><strong>Heightened (+4)</strong> The extra damage increases by 1d6.</p>"
+                    "description": "<p>Skupiasz ki, by nadać swoim atakom magiczną moc. Wykonaj Atak bez broni lub Grad Ciosów (nadal możesz użyć tylko jednej akcji z cechą rozmach na turę).</p>\n<p>Zyskujesz premię statusową +1 do rzutów na atak w ramach tej akcji, a każdy z tych Ataków zadaje dodatkowo 1k6 obrażeń. Przy każdym Ataku zdecyduj, czy zadajesz dodatkowe obrażenia od mocy, praworządne (tylko jeśli masz praworządny charakter), negatywne czy pozytywne.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Efekt Zaklęcia: Wewnętrzny Wstrząs}</p>\n<hr />\n<p><strong>Wzmocnienie (+4)</strong> Dodatkowe obrażenia wzrastają o 1k6.</p>"
                 },
                 "+1 Striking Handwraps of Mighty Blows": {
                     "name": "Owijki Potężnych Ciosów +1 z Runą Uderzeń"
@@ -3281,12 +3281,12 @@
                     "name": "Abundant Step"
                 },
                 "Ki Blast": {
-                    "name": "Ki Blast",
+                    "name": "Wybuch Ki",
                     "description": "<p>You unleash your ki as a powerful blast of force that deals 2d6 force damage.</p>\n<p>If you use 2 actions to cast ki blast, increase the size of the cone to 30 feet and the damage to @Damage[3d6[force]].</p>\n<p>If you use 3 actions to cast ki blast, increase the size of the cone to 60 feet and the damage to @Damage[4d6[force]].</p>\n<p>Each creature in the area must attempt a Fortitude saving throw.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is pushed 5 feet.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is pushed 10 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d6, or by [[/r 2d6]] if you use 2 or 3 actions.</p>"
                 },
                 "Ki Rush": {
-                    "name": "Ki Rush",
-                    "description": "<p>Accelerated by your ki, you move with such speed you become a blur. Move two times: two Strides, two Steps, or one Stride and one Step (in either order).</p>\n<p>You gain the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition during this movement and until the start of your next turn.</p>"
+                    "name": "Pęd Ki",
+                    "description": "<p>Dzięki ki poruszasz się tak szybko, że twoja sylwetka się rozmywa. Przemieść się dwa razy, wykonując dwa Biegi, dwa Kroki lub jeden Bieg i jeden Krok w dowolnej kolejności.</p>\n<p>Na czas tego ruchu i do początku swojej następnej tury zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>"
                 },
                 "Wholeness of Body": {
                     "name": "Wholeness of Body"
@@ -3297,7 +3297,7 @@
                 },
                 "Ki Strike": {
                     "name": "Uderzenie Ki",
-                    "description": "<p>You focus your ki into magical attacks. Make an unarmed Strike or Flurry of Blows (this doesn't change the limit on using only one flourish per turn).</p>\n<p>You gain a +1 status bonus to your attack rolls with the Strikes, and the Strikes deal 1d6 extra damage. This damage can be any of the following types of your choice, chosen each time you Strike: force, lawful (only if you're lawful), negative, or positive.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Spell Effect: Ki Strike}</p>\n<hr />\n<p><strong>Heightened (+4)</strong> The extra damage increases by 1d6.</p>"
+                    "description": "<p>Skupiasz ki, by nadać swoim atakom magiczną moc. Wykonaj Atak bez broni lub Grad Ciosów (nadal możesz użyć tylko jednej akcji z cechą rozmach na turę).</p>\n<p>Zyskujesz premię statusową +1 do rzutów na atak w ramach tej akcji, a każdy z tych Ataków zadaje dodatkowo 1k6 obrażeń. Przy każdym Ataku zdecyduj, czy zadajesz dodatkowe obrażenia od mocy, praworządne (tylko jeśli masz praworządny charakter), negatywne czy pozytywne.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Efekt Zaklęcia: Wewnętrzny Wstrząs}</p>\n<hr />\n<p><strong>Wzmocnienie (+4)</strong> Dodatkowe obrażenia wzrastają o 1k6.</p>"
                 },
                 "+1 Striking Handwraps of Mighty Blows": {
                     "name": "Owijki Potężnych Ciosów +1 z Runą Uderzeń"
@@ -3599,7 +3599,7 @@
                 },
                 "Synaptic Pulse": {
                     "name": "Synaptyczny Impuls",
-                    "description": "<p>You emit a pulsating mental blast that penetrates the minds of all enemies in the area. Each creature in the area must attempt a Will save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 2}.</p>\n<p><strong>Critical Failure</strong> The creature is Stunned for 1 round.</p>"
+                    "description": "<p>Wyzwalasz pulsującą falę energii mentalnej, która przenika umysły wszystkich wrogów w obszarze. Każde stworzenie w tym obszarze musi wykonać rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 1}.</p>\n<p><strong>Porażka</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie zyskuje stan Ogłuszony na 1 rundę.</p>"
                 },
                 "Remove Curse": {
                     "name": "Zdjęcie Klątwy",
@@ -4459,12 +4459,12 @@
                     "name": "Wholeness of Body"
                 },
                 "Ki Rush": {
-                    "name": "Ki Rush",
-                    "description": "<p>Accelerated by your ki, you move with such speed you become a blur. Move two times: two Strides, two Steps, or one Stride and one Step (in either order).</p>\n<p>You gain the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition during this movement and until the start of your next turn.</p>"
+                    "name": "Pęd Ki",
+                    "description": "<p>Dzięki ki poruszasz się tak szybko, że twoja sylwetka się rozmywa. Przemieść się dwa razy, wykonując dwa Biegi, dwa Kroki lub jeden Bieg i jeden Krok w dowolnej kolejności.</p>\n<p>Na czas tego ruchu i do początku swojej następnej tury zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>"
                 },
                 "Ki Strike": {
                     "name": "Uderzenie Ki",
-                    "description": "<p>You focus your ki into magical attacks. Make an unarmed Strike or Flurry of Blows (this doesn't change the limit on using only one flourish per turn).</p>\n<p>You gain a +1 status bonus to your attack rolls with the Strikes, and the Strikes deal 1d6 extra damage. This damage can be any of the following types of your choice, chosen each time you Strike: force, lawful (only if you're lawful), negative, or positive.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Spell Effect: Ki Strike}</p>\n<hr />\n<p><strong>Heightened (+4)</strong> The extra damage increases by 1d6.</p>"
+                    "description": "<p>Skupiasz ki, by nadać swoim atakom magiczną moc. Wykonaj Atak bez broni lub Grad Ciosów (nadal możesz użyć tylko jednej akcji z cechą rozmach na turę).</p>\n<p>Zyskujesz premię statusową +1 do rzutów na atak w ramach tej akcji, a każdy z tych Ataków zadaje dodatkowo 1k6 obrażeń. Przy każdym Ataku zdecyduj, czy zadajesz dodatkowe obrażenia od mocy, praworządne (tylko jeśli masz praworządny charakter), negatywne czy pozytywne.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Efekt Zaklęcia: Wewnętrzny Wstrząs}</p>\n<hr />\n<p><strong>Wzmocnienie (+4)</strong> Dodatkowe obrażenia wzrastają o 1k6.</p>"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -5275,7 +5275,7 @@
                 },
                 "Tangling Creepers": {
                     "name": "Splątane Pnącza",
-                    "description": "<p>Dense, twitching creepers sprout from every surface and fill any bodies of water in the area. Any creature moving on the land, or Climbing or Swimming within the creepers, takes a -10- foot circumstance penalty to its Speeds while in the area. Once per round, you can make a vine lash out from any square within the expanse of creepers by using a single action, which has the concentrate trait. This vine has a 15-foot reach. Make a melee spell attack roll against the target; on a success, the vine pulls the target into the creepers and makes it @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} for 1 round or until the creature Escapes (against your spell DC), whichever comes first.</p>"
+                    "description": "<p>Z każdej powierzchni wyrastają gęste, wijące się pnącza. Wypełniają też wszystkie zbiorniki wodne w obszarze. Każde stworzenie poruszające się po lądzie, wspinające się lub pływające wśród pnączy otrzymuje w obszarze karę okolicznościową –10 stóp do wszystkich Szybkości. Raz na rundę możesz użyć pojedynczej akcji z cechą koncentracja, aby z dowolnego pola porośniętego pnączami wystrzeliła wić o zasięgu 15 stóp. Wykonaj rzut na atak wręcz zaklęciem przeciwko celowi. Przy sukcesie wić wciąga cel między pnącza i nakłada na niego stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} na 1 rundę lub do chwili, gdy cel zdoła się Uwolnić (przeciwko twojemu ST zaklęć), zależnie od tego, co nastąpi wcześniej.</p>"
                 },
                 "Elemental Blast (air)": {
                     "name": "Elemental Blast (air)",
@@ -5306,7 +5306,7 @@
                 },
                 "Wall of Thorns": {
                     "name": "Ściana Cierni",
-                    "description": "<p>Over the course of a minute, you cause a thick wall of thorny brambles to grow from the ground. You create a 5-foot-thick wall of brambles and thorns in a straight line up to 60 feet long and 10 feet high. You must create the wall in an unbroken open space so its edges don't pass through any creatures or objects, or the spell is lost. The wall stands vertically. If you wish, the wall can be of a shorter length or height. Everything on each side of the wall has cover from creatures on the opposite side, and the wall's spaces are difficult terrain. For every move action a creature uses to enter at least one of the wall's spaces, that creature takes 3d4 piercing damage.</p>\n<p>Each 5-foot-by-5-foot section of the wall has AC 10, Hardness 10, and 20 Hit Points. It's immune to critical hits and precision damage. A destroyed section can be moved through freely.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The Hit Points of each section of the wall increase by 5, and the piercing damage increases by 1d4.</p>"
+                    "description": "<p>W ciągu minuty sprawiasz, że z ziemi wyrasta gęsta ściana ciernistych krzewów. Biegnie w linii prostej i ma 5 stóp grubości, do 60 stóp długości oraz 10 stóp wysokości. Musisz ją utworzyć w nieprzerwanej wolnej przestrzeni, tak aby jej krawędzie nie przecinały żadnych stworzeń ani przedmiotów. W przeciwnym razie zaklęcie przepada. Ściana stoi pionowo. Jeśli chcesz, może być krótsza lub niższa. Wszystko po obu stronach ściany ma osłonę przed stworzeniami po przeciwnej stronie. Pola zajęte przez ścianę stanowią trudny teren. Za każdą akcję ruchu, w ramach której stworzenie wchodzi na co najmniej jedno z tych pól, otrzymuje ono 3k4 obrażeń kłutych.</p>\n<p>Każdy odcinek o wymiarach 5 × 5 stóp ma KP 10, Twardość 10 i 20 PW oraz niewrażliwość na trafienia krytyczne i obrażenia precyzyjne. Przez zniszczony odcinek można swobodnie przechodzić.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Liczba PW każdego odcinka ściany wzrasta o 5, a obrażenia kłute o 1k4.</p>"
                 },
                 "Wall of Wind": {
                     "name": "Ściana Wiatru",
@@ -6187,7 +6187,7 @@
                 },
                 "Entangle (At Will)": {
                     "name": "Entangle (At Will)",
-                    "description": "<p>Plants in the area entangle creatures. The area counts as difficult terrain. Each round that a creature starts its turn in the area, it must attempt a Reflex save. On a failure, it takes a –10-foot circumstance penalty to its Speeds until it leaves the area, and on a critical failure, it is also @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} for 1 round. Creatures can attempt to Escape at entangle's DC to remove these effects.</p>"
+                    "description": "<p>Rośliny w obszarze oplatają stworzenia. Cały obszar staje się trudnym terenem. W każdej rundzie stworzenie rozpoczynające turę w obszarze musi wykonać rzut obronny na Refleks. W razie porażki otrzymuje karę okolicznościową –10 stóp do wszystkich Szybkości, dopóki nie opuści obszaru. W razie krytycznej porażki zyskuje również stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} na 1 rundę. Aby usunąć te efekty, stworzenie może spróbować się Uwolnić przeciwko ST Oplątania.</p>"
                 },
                 "Invisibility (at will, self only)": {
                     "name": "Niewidzialność (do woli, tylko na siebie)",
@@ -6425,12 +6425,12 @@
                     "name": "Zaklęcia Skupienia"
                 },
                 "Ki Blast": {
-                    "name": "Ki Blast",
-                    "description": "<p>You unleash your ki as a powerful blast of force that deals 2d6 force damage.</p>\n<p>If you use 2 actions to cast ki blast, increase the size of the cone to @Template[cone|distance:30]{30 feet} and the damage to @Damage[3d6[force]]{3d6}.</p>\n<p>If you use 3 actions to cast ki blast, increase the size of the cone to @Template[cone|distance:60]{60 feet} and the damage to @Damage[4d6[force]]{4d6}.</p>\n<p>Each creature in the area must attempt a Fortitude saving throw.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is pushed 5 feet.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is pushed 10 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d6, or by [[/r 2d6]] if you use 2 or 3 actions.</p>"
+                    "name": "Wybuch Ki",
+                    "description": "<p>Uwalniasz ki w potężnym wybuchu, który zadaje 2k6 obrażeń od mocy.</p>\n<p>Jeśli poświęcisz 2 akcje na rzucenie Wybuchu Ki, długość stożka wzrasta do @Template[cone|distance:30]{30 stóp}, a obrażenia do @Damage[3d6[force]]{3k6}.</p>\n<p>Jeśli poświęcisz 3 akcje na rzucenie Wybuchu Ki, długość stożka wzrasta do @Template[cone|distance:60]{60 stóp}, a obrażenia do @Damage[4d6[force]]{4k6}.</p>\n<p>Każde stworzenie w obszarze musi wykonać rzut obronny na Wytrwałość.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia i zostaje odepchnięte o 5 stóp.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia i zostaje odepchnięte o 10 stóp.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k6, a jeśli używasz 2 lub 3 akcji, o [[/r 2d6]].</p>"
                 },
                 "Ki Strike": {
                     "name": "Uderzenie Ki",
-                    "description": "<p>You focus your ki into magical attacks. Make an unarmed Strike or Flurry of Blows (this doesn't change the limit on using only one flourish per turn).</p>\n<p>You gain a +1 status bonus to your attack rolls with the Strikes, and the Strikes deal 1d6 extra damage. This damage can be any of the following types of your choice, chosen each time you Strike: force, lawful (only if you're lawful), negative, or positive.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Spell Effect: Ki Strike}</p>\n<hr />\n<p><strong>Heightened (+4)</strong> The extra damage increases by 1d6.</p>"
+                    "description": "<p>Skupiasz ki, by nadać swoim atakom magiczną moc. Wykonaj Atak bez broni lub Grad Ciosów (nadal możesz użyć tylko jednej akcji z cechą rozmach na turę).</p>\n<p>Zyskujesz premię statusową +1 do rzutów na atak w ramach tej akcji, a każdy z tych Ataków zadaje dodatkowo 1k6 obrażeń. Przy każdym Ataku zdecyduj, czy zadajesz dodatkowe obrażenia od mocy, praworządne (tylko jeśli masz praworządny charakter), negatywne czy pozytywne.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Efekt Zaklęcia: Wewnętrzny Wstrząs}</p>\n<hr />\n<p><strong>Wzmocnienie (+4)</strong> Dodatkowe obrażenia wzrastają o 1k6.</p>"
                 },
                 "Lay on Hands": {
                     "name": "Nałożenie Rąk",
@@ -6487,12 +6487,12 @@
                     "name": "Zaklęcia Skupienia"
                 },
                 "Ki Blast": {
-                    "name": "Ki Blast",
+                    "name": "Wybuch Ki",
                     "description": "<p>You unleash your ki as a powerful blast of force that deals 2d6 force damage.</p>\n<p>If you use 2 actions to cast ki blast, increase the size of the cone to 30 feet and the damage to @Damage[3d6[force]].</p>\n<p>If you use 3 actions to cast ki blast, increase the size of the cone to 60 feet and the damage to @Damage[4d6[force]].</p>\n<p>Each creature in the area must attempt a Fortitude saving throw.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is pushed 5 feet.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is pushed 10 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d6, or by [[/r 2d6]] if you use 2 or 3 actions.</p>"
                 },
                 "Ki Strike": {
                     "name": "Uderzenie Ki",
-                    "description": "<p>You focus your ki into magical attacks. Make an unarmed Strike or Flurry of Blows (this doesn't change the limit on using only one flourish per turn).</p>\n<p>You gain a +1 status bonus to your attack rolls with the Strikes, and the Strikes deal 1d6 extra damage. This damage can be any of the following types of your choice, chosen each time you Strike: force, lawful (only if you're lawful), negative, or positive.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Spell Effect: Ki Strike}</p>\n<hr />\n<p><strong>Heightened (+4)</strong> The extra damage increases by 1d6.</p>"
+                    "description": "<p>Skupiasz ki, by nadać swoim atakom magiczną moc. Wykonaj Atak bez broni lub Grad Ciosów (nadal możesz użyć tylko jednej akcji z cechą rozmach na turę).</p>\n<p>Zyskujesz premię statusową +1 do rzutów na atak w ramach tej akcji, a każdy z tych Ataków zadaje dodatkowo 1k6 obrażeń. Przy każdym Ataku zdecyduj, czy zadajesz dodatkowe obrażenia od mocy, praworządne (tylko jeśli masz praworządny charakter), negatywne czy pozytywne.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Efekt Zaklęcia: Wewnętrzny Wstrząs}</p>\n<hr />\n<p><strong>Wzmocnienie (+4)</strong> Dodatkowe obrażenia wzrastają o 1k6.</p>"
                 },
                 "Lay on Hands": {
                     "name": "Nałożenie Rąk",
@@ -7337,7 +7337,7 @@
                 },
                 "Synaptic Pulse": {
                     "name": "Synaptyczny Impuls",
-                    "description": "<p>You emit a pulsating mental blast that penetrates the minds of all enemies in the area. Each creature in the area must attempt a Will save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 2}.</p>\n<p><strong>Critical Failure</strong> The creature is Stunned for 1 round.</p>"
+                    "description": "<p>Wyzwalasz pulsującą falę energii mentalnej, która przenika umysły wszystkich wrogów w obszarze. Każde stworzenie w tym obszarze musi wykonać rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 1}.</p>\n<p><strong>Porażka</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie zyskuje stan Ogłuszony na 1 rundę.</p>"
                 },
                 "Remove Curse": {
                     "name": "Zdjęcie Klątwy",
