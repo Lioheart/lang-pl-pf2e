@@ -1,6 +1,6 @@
 # Postęp tłumaczenia PF2e 8.7.2
 
-Zaznaczone pliki (**47 z 105**) przeszły pełną redakcję z oryginałem. Pozostałe zawierają już polskie teksty i czekają na zakończenie redakcji. [Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.
+Zaznaczone pliki (**48 z 105**) przeszły pełną redakcję z oryginałem. Pozostałe zawierają już polskie teksty i czekają na zakończenie redakcji. [Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.
 
 ## Interfejs (4 z 4)
 
@@ -13,7 +13,7 @@ Zaznaczone pliki (**47 z 105**) przeszły pełną redakcję z oryginałem. Pozos
 
 - [x] [`pf2e._packs-folders.json`](lang/pl/compendium/pf2e._packs-folders.json)
 
-## Kompendia systemu (42 z 100)
+## Kompendia systemu (43 z 100)
 
 - [x] [`pf2e.action-macros.json`](lang/pl/compendium/pf2e.action-macros.json)
 - [x] [`pf2e.actionspf2e.json`](lang/pl/compendium/pf2e.actionspf2e.json)
@@ -50,7 +50,7 @@ Zaznaczone pliki (**47 z 105**) przeszły pełną redakcję z oryginałem. Pozos
 - [x] [`pf2e.bestiary-effects.json`](lang/pl/compendium/pf2e.bestiary-effects.json)
 - [x] [`pf2e.bestiary-family-ability-glossary.json`](lang/pl/compendium/pf2e.bestiary-family-ability-glossary.json)
 
-### Bestiariusze i zbiory BN (8 z 66)
+### Bestiariusze i zbiory BN (9 z 66)
 
 W plikach czekających na redakcję ujednolicono już część powtarzających się nazw i opisów.
 
@@ -62,7 +62,7 @@ W plikach czekających na redakcję ujednolicono już część powtarzających s
 - [x] [`pf2e.blog-bestiary.json`](lang/pl/compendium/pf2e.blog-bestiary.json)
 - [x] [`pf2e.blood-lords-bestiary.json`](lang/pl/compendium/pf2e.blood-lords-bestiary.json)
 - [x] [`pf2e.book-of-the-dead-bestiary.json`](lang/pl/compendium/pf2e.book-of-the-dead-bestiary.json)
-- [ ] [`pf2e.claws-of-the-tyrant-bestiary.json`](lang/pl/compendium/pf2e.claws-of-the-tyrant-bestiary.json)
+- [x] [`pf2e.claws-of-the-tyrant-bestiary.json`](lang/pl/compendium/pf2e.claws-of-the-tyrant-bestiary.json)
 - [ ] [`pf2e.crown-of-the-kobold-king-bestiary.json`](lang/pl/compendium/pf2e.crown-of-the-kobold-king-bestiary.json)
 - [ ] [`pf2e.curtain-call-bestiary.json`](lang/pl/compendium/pf2e.curtain-call-bestiary.json)
 - [ ] [`pf2e.dawn-of-the-frogs.json`](lang/pl/compendium/pf2e.dawn-of-the-frogs.json)

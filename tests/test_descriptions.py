@@ -159,9 +159,10 @@ class DescriptionTests(unittest.TestCase):
                     value = fields[path]
                     check_text((key, *path), text, value)
                     if path[-1] == "selfEffect":
-                        # Szał Bolara i Szepty Słabości Caydserrisa odsyłają do pf2e.feat-effects.
-                        effects = ("Efekty Atutów" if text in {"Effect: Rage", "Effect: Whispers of Weakness"}
-                                   else "Efekty Bestiariusza")
+                        # Niektóre zdolności BN odsyłają do efektów atutów postaci.
+                        effects = ("Efekty Atutów" if text in {
+                            "Effect: Rage", "Effect: Whispers of Weakness", "Effect: Hunt Prey"
+                        } else "Efekty Bestiariusza")
                         self.assertEqual(value, glossary[effects][text])
                     for code in re.findall(r"@Localize\[([^\]]+)\]", text):
                         self.assertTrue(ui[tuple(code.split("."))].strip(), code)
@@ -354,6 +355,31 @@ class DescriptionTests(unittest.TestCase):
         creation = entries["Harlo Krant"]["items"]["Create Zombies"]["description"]
         for zombie in ("Husk Zombie", "Zombie Snake"):
             self.assertIn("{" + entries[zombie]["name"] + "}", creation)
+
+    def test_claws_of_the_tyrant_abilities(self):
+        root = ROOT / "lang/pl/compendium"
+        entries = read(root / "pf2e.claws-of-the-tyrant-bestiary.json")["entries"]
+        families = read(ROOT / "glossary.json")["Bestiariusz – Słownik Zdolności Rodowych"]
+
+        # Klucz PF2e różni się pisownią od nazwiska w opisie i w Krwawych Lordach.
+        seldeg = entries["Seldeg Bhedlis"]
+        previous = read(root / "pf2e.blood-lords-bestiary.json")["entries"]["Seldeg Bheldis"]
+        self.assertEqual(seldeg["name"], previous["name"])
+        self.assertIn(seldeg["name"], seldeg["items"]["Devastating Blast"]["description"])
+        self.assertIn(seldeg["name"], entries["Twist of Fate"]["reset"])
+        for ability in ("Rejuvenation", "Devastating Blast", "Graveknight's Curse",
+                        "Phantom Mount", "Sacrilegious Aura", "Ruinous Weapons", "Weapon Master"):
+            expected = families[f"(Graveknight) {ability}"].split(") ", 1)[1]
+            self.assertEqual(seldeg["items"][ability]["name"], expected)
+
+        lich = read(root / "pf2e.book-of-the-dead-bestiary.json")["entries"]["Runecarved Lich"]
+        for ability in ("Stored Items", "Spellstealing Counter", "Consult the Text",
+                        "Drain Spell Tome", "Summon Weapon"):
+            self.assertEqual(entries["Brumesgarth"]["items"][ability]["name"], lich["items"][ability]["name"])
+        for deity in ("Arazni", "Iomedae"):
+            warden = entries[f"Divine Warden of {deity}"]["items"]
+            for ability in ("Divine Destruction", "Faithful Weapon", "Instrument of Faith"):
+                self.assertEqual(warden[ability]["name"], families[f"(Divine Warden) {ability}"].split(") ", 1)[1])
 
     def test_repeated_bestiary_descriptions(self):
         # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.

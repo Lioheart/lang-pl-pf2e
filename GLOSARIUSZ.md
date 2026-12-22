@@ -651,6 +651,21 @@ Nazwy 104 kart z [Księgi Umarłych](lang/pl/compendium/pf2e.book-of-the-dead-be
 
 W opisach dawnych zaklęć mnicha zachowaj pisownię „ki”, np. „Wybuch Ki”. Wysączenie Qi to zdolność jiang-shi. W karcie Mumii Iroriego starsze Uderzenie Ki odsyła do obecnego efektu Wewnętrznego Wstrząsu.
 
+## Szpony Tyrana
+
+Nazwy 42 kart ze [Szponów Tyrana](lang/pl/compendium/pf2e.claws-of-the-tyrant-bestiary.json) znajdziesz w dziale „Bestiariusz – Szpony Tyrana” w [indeksie EN → PL](glossary.json).
+
+| EN | PL | Użycie |
+|---|---|---|
+| Chained Norn / Followers of Fate | Spętana Norna / Wyznawcy Losu | Norny strzegą nici losu. Magdh należy do Najstarszych Pierwszego Świata. |
+| Cleansing Suite / Deadbolts | Komnata Oczyszczenia / Rygle | Rygle zamykają drzwi. Każda z trzech run zapewnia zagrożeniu jedną akcję. |
+| Collapsing Bridge / Decrepit Bridge | Walący się Most / Zbutwiały Most | Pierwszy zapada się od uszkodzonego odcinka. Na drugim Niebezpieczne Kołysanie może wywołać Zawalenie. |
+| Hunt Prey / Hunt Will | Naznaczona Ofiara / Łowiecka Determinacja | Arsiella i Omelia naznaczają ofiarę. Gnijący Rumak wybiera żywe stworzenie o najwyższym modyfikatorze Woli. |
+| Splinter Officer / Splintersense | Oficer o Rozszczepionej Duszy / Wyczucie Odłamków Duszy | Dzięki odłamkom własnej duszy oficer wie, gdzie znajdują się podlegli mu nieumarli. |
+| Raised Cavalry / Claws and Jaws | Ożywiona Kawaleria / Pazury i Szczęki | W każdym wariancie ataku należy osobno uwzględnić obrażenia kłute, cięte i od pustki. |
+| Undead Murder / Swarming Hunger | Stado Nieumarłych Wron / Głód Stada | Słowo `murder` oznacza tu stado wron. W opisie ataku występują dzioby i szpony. |
+| Twist of Fate / Reorder Reality | Zrządzenie Losu / Przekształcenie Rzeczywistości | Ponowne zasilenie rytuału przez Seldega wyzwala reakcję zagrożenia. |
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |

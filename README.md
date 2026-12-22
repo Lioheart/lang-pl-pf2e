@@ -244,6 +244,14 @@ W kilku zdolnościach PF2e 8.7.2 wymienia inne stworzenie niż właściciel kart
 
 W Ścianie Cierni na karcie **Siabrae** każdy odcinek ma wymiary 5 × 5 stóp zgodnie z tą wersją zaklęcia. W Tłuszczu na karcie **Szkieletu Maga** zachowano oryginalne `[4 contiguous 5-foot squares]` i `[1 object of Bulk 1 or less]`. Wymiary obszaru i limit Masy podano po polsku w treści zaklęcia.
 
+### Szpony Tyrana
+
+[Bestiariusz Szponów Tyrana](lang/pl/compendium/pf2e.claws-of-the-tyrant-bestiary.json) zawiera 27 kart postaci i stworzeń oraz 15 zagrożeń. Sprawdzono 269 osadzonych wpisów, w tym 146 opisów, oraz 11 notatek publicznych. Zachowano 158 odsyłaczy UUID i 8 odwołań do interfejsu. Wszystkie 12 podpisów rzutów po `#` przetłumaczono na polski.
+
+W PF2e 8.7.2 klucz karty ma pisownię `Seldeg Bhedlis`. Pozostał bez zmian, aby Babele rozpoznawało kartę. W wyświetlanej nazwie i tekstach użyto pisowni **Seldeg Bheldis**, zgodnej z opisem Niszczycielskiego Wybuchu i z kartą w [Krwawych Lordach](lang/pl/compendium/pf2e.blood-lords-bestiary.json).
+
+Nazwy zdolności Brumesgartha pochodzą z karty Lisza Pokrytego Runami w [Księdze Umarłych](lang/pl/compendium/pf2e.book-of-the-dead-bestiary.json). Opisy zachowują parametry z przygody. [Glosariusz](GLOSARIUSZ.md#szpony-tyrana) wyjaśnia m.in. różnice między oboma mostami i sposobami wyboru ofiary.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.
