@@ -276,6 +276,19 @@ W źródłach PF2e 8.7.2 warto zwrócić uwagę na trzy karty.
 
 [Glosariusz](GLOSARIUSZ.md#wezwanie-zza-kurtyny) zestawia nazwy masek Norgorbera, żetonów kapłanów i zdolności Nemezis.
 
+### Wieczór z Pathfinderem
+
+[Bestiariusz Wieczoru z Pathfinderem](lang/pl/compendium/pf2e.dawn-of-the-frogs.json) zawiera „Świt Żab” i „Smoczą Koronę”. Sprawdzono 17 kart postaci i stworzeń, jedną pułapkę oraz osiem nazw folderów. Karty zawierają 85 osadzonych wpisów, w tym 40 opisów, oraz pięć notatek publicznych. Zachowano wszystkie 30 odsyłaczy UUID, odwołanie do interfejsu i obie komendy rzutów z polskimi etykietami po `#`.
+
+Przy korzystaniu z kart w PF2e 8.7.2 warto pamiętać o kilku różnicach.
+
+- **Złapanie Językiem** ma trzy warianty. Żeby odciąć język, trzeba trafić strażnika ze „Świtu Żab” w język o KP 12 i zadać 1 obrażenie cięte. U strażnika ze „Smoczej Korony” progi wynoszą odpowiednio 13 i 2, a u Zungur 15 i 3. Strażnik ze „Smoczej Korony” po utracie języka nie może go użyć do końca przygody.
+- **Dwukieł** ma bazową Wytrwałość +10. Zdolność daje mu +2 przeciwko Chwytaniu. W podsumowaniu na karcie widnieje łączna wartość +12.
+- **Pułapka z Ukrytą Kuszą** ma w źródle reakcję o nazwie `Spear`. W polskiej wersji nosi ona nazwę „Wystrzał z Kuszy”, zgodnie z opisem i atakiem pułapki. Klucz Babele pozostał bez zmian.
+- **Poppy** ma w źródle drugi atak o nazwie `New Attack` bez opisu. W przekładzie widnieje „Nowy Atak”. Karta określa obrażenia obuchowe i cechę „zwinny”, lecz nie wskazuje, czym Poppy uderza.
+
+[Glosariusz](GLOSARIUSZ.md#wieczór-z-pathfinderem) zawiera nazwy zdolności boggardów, siorbaków i grzechotworów.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

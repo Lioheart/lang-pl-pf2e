@@ -23,6 +23,7 @@ REVIEWED_BESTIARIES = (
     "claws-of-the-tyrant-bestiary",
     "crown-of-the-kobold-king-bestiary",
     "curtain-call-bestiary",
+    "dawn-of-the-frogs",
 )
 
 # Osobne działy zachowują różne znaczenia tego samego angielskiego hasła.

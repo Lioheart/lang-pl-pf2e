@@ -697,6 +697,21 @@ Nazwy 74 kart z [Wezwania zza Kurtyny](lang/pl/compendium/pf2e.curtain-call-best
 | Mocking Puppets / Puppet Attack | Szydercze Marionetki / Atak Marionetek | Nazwa akcji darmowej występuje też w opisie przebiegu tury nawiedzenia. |
 | Skull Peeler / Tanglebones / Shanty Chanter | Czaszkołup / Kościosplot / Szantysta | Księżniczka Słodziutka to czaszkołup, a Brzytwokość to kościosplot. Szantyści to nadmorskie fey. |
 
+## Wieczór z Pathfinderem
+
+Nazwy 18 kart z [Wieczoru z Pathfinderem](lang/pl/compendium/pf2e.dawn-of-the-frogs.json) znajdziesz w dziale „Bestiariusz – Wieczór z Pathfinderem” w [indeksie EN → PL](glossary.json). Plik zawiera dwie przygody, każdą w trzech częściach.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Dawn of the Frogs / The Dragon's Crown | Świt Żab / Smocza Korona | W nazwie drugiego strażnika dopisek „Smocza Korona” wskazuje przygodę. Oba żetony noszą nazwę „Strażnik Boggardów”. |
+| Swamp Passage / Tongue Grab | Przejście przez Bagna / Złapanie Językiem | Język nadaje stan Pochwycony. Ofiara może się poruszać w jego zasięgu. Tak samo działa Złapanie Językiem Belmazog w Erze Popiołów. |
+| Warning Croak / Terrifying Croak / Destructive Croak | Rechot Ostrzegawczy / Przerażający Rechot / Niszczycielski Rechot | Pierwszy ostrzega sojuszników, drugi budzi strach, a trzeci zadaje obrażenia dźwiękowe. Zungur ma też Rechot Skupienia. |
+| Sinspawn / Sin Scent / Sinful Bite | Grzechotwór / Węch Grzechu / Grzeszne Ugryzienie | Słownictwo z karty roju grzechotworów w „Battlecry!” stosuje się też do Clabberfanga. |
+| Slurk / Two Tusk / Entangling Slime | Siorbak / Dwukieł / Pętający Śluz | Siorbaki tresuje Kapmek z Korony Króla Koboldów. Strumień Śluzu Dwukła nakłada efekt Pętający Śluz. |
+| Poppet / Pincushion | Kukiełka / Poduszeczka na Igły | U kukiełek to reakcja na obrażenia kłute. Na karcie Khasprickle’a ta sama nazwa angielska oznacza serię ataków kolcami. |
+| Swarming | Wspólna Przestrzeń | Zdolność szczuroludzi pozwala dwóm sojusznikom zajmować jedno pole. W ekwipunku `Swarming` oznacza Runę Roju. |
+| Goblin Breath / Coiled Strike | Goblińskie Zionięcie / Atak ze Splotu | Król Stankus może wykonać tę reakcję, gdy jest zwinięty w pierścienie. Podpis rzutu `#Odnowienie Goblińskiego Zionięcia` określa czas do ponownego użycia zionięcia. |
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |

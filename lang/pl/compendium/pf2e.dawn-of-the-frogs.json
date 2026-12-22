@@ -1,5 +1,5 @@
 {
-    "label": "Wieczór z Pathfinderem",
+    "label": "Bestiariusz – Wieczór z Pathfinderem",
     "mapping": {
         "name": "name",
         "tokenName": "prototypeToken.name",
@@ -30,31 +30,31 @@
         }
     },
     "folders": {
-        "Adventure 1: Mystery at the Old Mill": "Adventure 1: Mystery at the Old Mill",
-        "Adventure 1: Shingle Scramble": "Adventure 1: Shingle Scramble",
-        "Adventure 2: Swamp Stalkers": "Adventure 2: Swamp Stalkers",
-        "Adventure 2: The Old Korvosa Slum Crawl": "Adventure 2: The Old Korvosa Slum Crawl",
-        "Adventure 3: A Dirge for Dunmire": "Adventure 3: A Dirge for Dunmire",
-        "Adventure 3: Down with King Stankus!": "Adventure 3: Down with King Stankus!",
-        "Dawn of the Frogs": "Dawn of the Frogs",
-        "The Dragon's Crown": "The Dragon's Crown"
+        "Adventure 1: Mystery at the Old Mill": "Przygoda 1 – Tajemnica starego młyna",
+        "Adventure 1: Shingle Scramble": "Przygoda 1 – Gonitwa po dachach",
+        "Adventure 2: Swamp Stalkers": "Przygoda 2 – Łowcy z bagien",
+        "Adventure 2: The Old Korvosa Slum Crawl": "Przygoda 2 – Przez slumsy Starej Korvosy",
+        "Adventure 3: A Dirge for Dunmire": "Przygoda 3 – Lament nad Dunmire",
+        "Adventure 3: Down with King Stankus!": "Przygoda 3 – Precz z królem Stankusem!",
+        "Dawn of the Frogs": "Świt Żab",
+        "The Dragon's Crown": "Smocza Korona"
     },
     "entries": {
         "Angry Raven": {
-            "name": "Angry Raven",
+            "name": "Rozgniewany Kruk",
             "items": {
                 "Beak": {
                     "name": "Dziób"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>A raven's melee Strikes deal an additional 1d4 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} creatures.</p>"
+                    "description": "<p>Ataki wręcz kruka zadają stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dodatkowe 1k4 obrażeń precyzyjnych.</p>"
                 }
             }
         },
         "Boggard Guard": {
-            "name": "Boggard Guard",
-            "publicNotes": "<p>Boggards are aggressive humanoid amphibians who thrive in swamps, marshes, and even some rain forests. Boggards hatch from eggs into tadpoles, fiercely competing for food and even consuming their siblings in that struggle. Over 3 years, the surviving boggards develop arms, legs, and lungs while learning the rudiments of hunting, crafts, and warfare—everything needed to survive in their might-makes-right society. At the top of most boggard hierarchies lords a hulking swampseer imbued with sinister divine magic.</p>",
+            "name": "Strażnik Boggardów",
+            "publicNotes": "<p>Boggardy to agresywne humanoidalne płazy, które doskonale czują się na bagnach i mokradłach, a nawet w niektórych lasach deszczowych. Z jaj wylęgają się kijanki, które tak zaciekle rywalizują o pokarm, że pożerają nawet własne rodzeństwo. U kijanek, które przeżyją, w ciągu 3 lat rozwijają się ręce, nogi i płuca. W tym czasie młode boggardy poznają podstawy łowiectwa, rzemiosła i sztuki wojennej. Wszystko to jest im potrzebne do przetrwania w społeczności, w której rządzi prawo silniejszego. Na czele większości takich społeczności stoi potężnie zbudowany bagnowidz władający złowrogą boską magią.</p>",
             "speedsDetails": "przejście przez bagna",
             "skills": {
                 "stealth": {
@@ -76,23 +76,23 @@
                     "name": "Proca"
                 },
                 "Warning Croak": {
-                    "name": "Warning Croak",
-                    "description": "<p><strong>Trigger</strong> The boggard guard spots a foe before combat begins</p><hr /><p><strong>Effect</strong> The boggard guard lets loose a cry of warning that other boggards immediately recognize. Boggards within 50 feet get a +2 circumstance bonus on initiative checks made in the next minute and a +2 circumstance bonus on Perception to notice hiding creatures. The boggard then rolls initiative.</p>"
+                    "name": "Rechot Ostrzegawczy",
+                    "description": "<p><strong>Wyzwalacz</strong> Strażnik boggardów dostrzega wroga przed rozpoczęciem walki.</p><hr /><p><strong>Efekt</strong> Strażnik wydaje ostrzegawczy rechot, który inne boggardy natychmiast rozpoznają. Boggardy w promieniu 50 stóp zyskują premię okolicznościową +2 do testów inicjatywy wykonywanych w ciągu następnej minuty oraz premię okolicznościową +2 do testów Percepcji na zauważenie ukrywających się stworzeń. Następnie strażnik rzuca na inicjatywę.</p>"
                 },
                 "Swamp Passage": {
                     "name": "Przejście przez Bagna",
-                    "description": "<p>Boggard Zwiadowca ignoruje trudny teren spowodowany cechami terenu bagiennego.</p>"
+                    "description": "<p>Boggard ignoruje trudny teren wynikający z ukształtowania bagien.</p>"
                 },
                 "Tongue Grab": {
                     "name": "Złapanie Językiem",
-                    "description": "<p>If the boggard guard hits a creature with their tongue, that creature becomes @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} by the boggard. Unlike with a normal Grab, the creature is not @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony}, but it can't move beyond the reach of the boggard's tongue. The DC to [[/act escape dc=15]] is 15, or a creature can sever the tongue by hitting AC 12 and dealing at least 1 slashing damage. Though this doesn't deal any damage to the boggard, it prevents them from using their tongue Strike again until they regrow their tongue, which takes a week.</p>"
+                    "description": "<p>Jeśli strażnik boggardów trafi stworzenie językiem, stworzenie to zyskuje wobec niego stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}. Ta odmiana Złapania nie nadaje stanu @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony}. Stworzenie może się poruszać, ale nie może wyjść poza zasięg języka boggarda. ST akcji [[/act escape dc=15]] wynosi 15. Stworzenie może też odciąć język, jeśli trafi go atakiem przeciwko KP 12 i zada co najmniej 1 obrażenie cięte. Boggard nie otrzymuje przy tym obrażeń, ale nie może wykonywać Ataków językiem, dopóki ten nie odrośnie, co trwa tydzień.</p>"
                 }
             }
         },
         "Boggard Guard (The Dragon's Crown)": {
-            "name": "Boggard Guard (The Dragon's Crown)",
-            "tokenName": "Boggard Guard",
-            "publicNotes": "<p>Boggards are aggressive humanoid amphibians who thrive in swamps, marshes, and even some rain forests. Boggards hatch from eggs into tadpoles, fiercely competing for food and even consuming their siblings in that struggle. Over 3 years, the surviving boggards develop arms, legs, and lungs while learning the rudiments of hunting, crafts, and warfare—everything needed to survive in their might-makes-right society. At the top of most boggard hierarchies lords a hulking swampseer imbued with sinister divine magic.</p>",
+            "name": "Strażnik Boggardów (Smocza Korona)",
+            "tokenName": "Strażnik Boggardów",
+            "publicNotes": "<p>Boggardy to agresywne humanoidalne płazy, które doskonale czują się na bagnach i mokradłach, a nawet w niektórych lasach deszczowych. Z jaj wylęgają się kijanki, które tak zaciekle rywalizują o pokarm, że pożerają nawet własne rodzeństwo. U kijanek, które przeżyją, w ciągu 3 lat rozwijają się ręce, nogi i płuca. W tym czasie młode boggardy poznają podstawy łowiectwa, rzemiosła i sztuki wojennej. Wszystko to jest im potrzebne do przetrwania w społeczności, w której rządzi prawo silniejszego. Na czele większości takich społeczności stoi potężnie zbudowany bagnowidz władający złowrogą boską magią.</p>",
             "speedsDetails": "przejście przez bagna",
             "skills": {
                 "stealth": {
@@ -115,22 +115,22 @@
                 },
                 "Swamp Passage": {
                     "name": "Przejście przez Bagna",
-                    "description": "<p>Boggard Zwiadowca ignoruje trudny teren spowodowany cechami terenu bagiennego.</p>"
+                    "description": "<p>Boggard ignoruje trudny teren wynikający z ukształtowania bagien.</p>"
                 },
                 "Terrifying Croak": {
                     "name": "Przerażający Rechot",
-                    "description": "<p>The boggard guard unleashes a terrifying croak. Any non-boggard within 30 feet becomes @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1} unless they succeed at a @Check[will|dc:17] save. Those who critically succeed are temporarily immune for 1 minute.</p>"
+                    "description": "<p>Strażnik boggardów wydaje przerażający rechot. Każde stworzenie w promieniu 30 stóp z wyjątkiem boggardów zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}, chyba że odniesie sukces w rzucie obronnym @Check[will|dc:17]. Przy krytycznym sukcesie przez 1 minutę jest niewrażliwe na ten rechot.</p>"
                 },
                 "Tongue Grab": {
                     "name": "Złapanie Językiem",
-                    "description": "<p>If the boggard guard hits a creature with their tongue, that creature becomes @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} by the boggard. Unlike with a normal Grab, the creature is not @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony}, but it can't move beyond the reach of the boggard's tongue. A creature can sever the tongue by hitting AC 13 and dealing at least @Damage[2[slashing]] damage. Though this doesn't deal any damage to the boggard, it prevents them from using their tongue Strike again in this adventure.</p>"
+                    "description": "<p>Jeśli strażnik boggardów trafi stworzenie językiem, stworzenie to zyskuje wobec niego stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}. Ta odmiana Złapania nie nadaje stanu @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony}. Stworzenie może się poruszać, ale nie może wyjść poza zasięg języka boggarda. Stworzenie może odciąć język, jeśli trafi go atakiem przeciwko KP 13 i zada co najmniej @Damage[2[slashing]] obrażenia. Boggard nie otrzymuje przy tym obrażeń, ale do końca tej przygody nie może już wykonywać Ataków językiem.</p>"
                 }
             }
         },
         "Clabberfang": {
             "name": "Clabberfang",
-            "blurb": "Greedy male sinspawn",
-            "sensesDetails": "darkvision, sin scent (imprecise) 30 feet",
+            "blurb": "Chciwy grzechotwór, samiec",
+            "sensesDetails": "widzenie w ciemności, węch grzechu (nieprecyzyjny) 30 stóp",
             "items": {
                 "RaM7kAcSZtY0k9Qv": {
                     "name": "Glewia"
@@ -142,15 +142,15 @@
                     "name": "Szczęki"
                 },
                 "+4 Status to All Saves vs. Mental": {
-                    "name": "+4 Statusu do wszystkich Rzutów Obronnych przeciwko Mentalnym"
+                    "name": "Premia statusowa +4 do wszystkich rzutów obronnych przeciwko efektom mentalnym"
                 },
                 "Sin Scent (Imprecise) 30 feet": {
-                    "name": "Zmysł Grzechu (Nieprecyzyjne) 30 stóp",
-                    "description": "<p>A sinspawn can smell creatures that reflect its sin as the scent ability. The GM determines which creatures are appropriately sinful.</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.Scent]</p>"
+                    "name": "Węch Grzechu (nieprecyzyjny) 30 stóp",
+                    "description": "<p>Grzechotwór wyczuwa węchem stworzenia, w których przejawia się uosabiany przez niego grzech. Działa to jak zdolność Zmysł Węchu. MG decyduje, które stworzenia są dostatecznie grzeszne.</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.Scent]</p>"
                 },
                 "Sinful Bite": {
                     "name": "Grzeszne Ugryzienie",
-                    "description": "<p>A creature hit by Clabberfang's jaws must attempt a @Check[will|dc:18] save as it is assailed by sinful thoughts.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2}.</p>\n<p><strong>Critical Failure</strong> The creature is sickened 2 and is @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} for 1 minute.</p>"
+                    "description": "<p>Stworzenie trafione szczękami Clabberfanga musi wykonać rzut obronny @Check[will|dc:18], gdyż nachodzą je grzeszne myśli.</p><hr /><p><strong>Krytyczny Sukces</strong> Efekt nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}.</p>\n<p><strong>Porażka</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie zyskuje stan Mdłości 2, a ponadto na 1 minutę otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2}.</p>"
                 }
             }
         },
@@ -161,17 +161,17 @@
                     "name": "Żuchwy"
                 },
                 "Avoid the Swat": {
-                    "name": "Unikanie Ciosu",
-                    "description": "<p><strong>Wyzwalacz</strong> Olbrzymia mucha zostaje zaatakowana w zwarciu lub na dystans przez napastnika, którego widzi</p><hr /><p><strong>Efekt</strong> Olbrzymia mucha otrzymuje premię okolicznościową +2 do KP w przypadku ataku wywołującego efekt. Jeśli atak nie trafi, olbrzymia mucha może wzbić się w powietrze z szybkością odpowiadającą jej szybkości lotu.</p>"
+                    "name": "Unik przed Pacnięciem",
+                    "description": "<p><strong>Wyzwalacz</strong> Widoczny dla olbrzymiej muchy napastnik obiera ją za cel ataku wręcz lub dystansowego.</p><hr /><p><strong>Efekt</strong> Olbrzymia mucha zyskuje premię okolicznościową +2 do KP przeciwko temu atakowi. Jeśli napastnik chybi, mucha może przelecieć odległość nieprzekraczającą jej Szybkości lotu.</p>"
                 },
                 "Stinging Bite": {
-                    "name": "Bolesne Ukąszenie",
-                    "description": "<p>Ugryzienie olbrzymiej muchy bagiennej powoduje przedostanie się drażniącej toksyny do rany. Bohater, który zostanie ugryziony przez olbrzymią muchę bagienną, musi wykonać rzut obronny @Check[fortitude|dc:16|options:inflicts:sickened]. W przypadku porażki dostaje @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}, a w przypadku krytycznej porażki @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}.</p>"
+                    "name": "Piekące Ukąszenie",
+                    "description": "<p>Gdy olbrzymia mucha bagienna kąsa, do rany dostaje się drażniąca toksyna. Ukąszony przez nią BG musi wykonać rzut obronny @Check[fortitude|dc:16|options:inflicts:sickened]. W razie porażki zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}, a przy krytycznej porażce @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}.</p>"
                 }
             }
         },
         "Goblin Poppet": {
-            "name": "Goblin Poppet",
+            "name": "Goblińska Kukiełka",
             "items": {
                 "KeT3UDLAymLYiZkV": {
                     "name": "Kundlociach"
@@ -183,14 +183,14 @@
                     "name": "Pięść"
                 },
                 "Pincushion": {
-                    "name": "Pincushion",
-                    "description": "<p><strong>Trigger</strong> The goblin poppet would take piercing damage</p><hr /><p><strong>Effect</strong> The goblin poppet directs the weapon to a soft part of its body, gaining resistance 5 against the triggering piercing damage.</p>"
+                    "name": "Poduszeczka na Igły",
+                    "description": "<p><strong>Wyzwalacz</strong> Goblińska kukiełka ma otrzymać obrażenia kłute.</p><hr /><p><strong>Efekt</strong> Goblińska kukiełka tak kieruje ciosem, by broń trafiła w miękką część jej ciała. Zyskuje odporność 5 na obrażenia kłute, które wyzwoliły reakcję.</p>"
                 }
             }
         },
         "Gorst Mundalew": {
             "name": "Gorst Mundalew",
-            "blurb": "Surly male human drunkard",
+            "blurb": "Człowiek, gburowaty pijak",
             "items": {
                 "RrvCLWQzyouMAgak": {
                     "name": "Cynowy Kubek"
@@ -203,7 +203,7 @@
                 },
                 "Drunken Flailing": {
                     "name": "Pijackie Wymachy",
-                    "description": "<p><strong>Frequency</strong> once per round</p><hr /><p><strong>Effect</strong> The charmed drunkard attempts two fist Strikes, each against a different creature within reach. The multiple attack penalty applies to each Strike as normal.</p>"
+                    "description": "<p><strong>Częstotliwość</strong> raz na rundę</p><hr /><p><strong>Efekt</strong> Zauroczony pijak wykonuje dwa Ataki pięścią, każdy przeciwko innemu stworzeniu w zasięgu. Do obu Ataków stosuje się karę za wielokrotny atak na zwykłych zasadach.</p>"
                 },
                 "Alcohol Lore": {
                     "name": "Wiedza o Alkoholach"
@@ -211,15 +211,15 @@
             }
         },
         "Hidden Crossbow Trap": {
-            "name": "Hidden Crossbow Trap",
-            "hpDetails": "(BT 12)",
-            "disable": "<p>@Check[thievery|dc:17] (trained) to deactivate the pressure plate on the floor</p>",
+            "name": "Pułapka z Ukrytą Kuszą",
+            "hpDetails": "(PU 12)",
+            "disable": "<p>@Check[thievery|dc:17] (trening), aby unieszkodliwić płytę naciskową w posadzce.</p>",
             "stealth": "<p>(trening)</p>",
-            "descriptionHazard": "<p>A crossbow hidden inside the frog skull connects to a floor tile in the center of the chamber.</p>",
+            "descriptionHazard": "<p>Kusza ukryta wewnątrz żabiej czaszki jest połączona z płytą w posadzce na środku komnaty.</p>",
             "items": {
                 "Spear": {
-                    "name": "Włócznia",
-                    "description": "<p><strong>Trigger</strong> Pressure is applied to the floor tile</p><hr /><p><strong>Effect</strong> The trap shoots a crossbow bolt, making an attack against the creature or object on the floor tile.</p>"
+                    "name": "Wystrzał z Kuszy",
+                    "description": "<p><strong>Wyzwalacz</strong> Coś naciska na płytę w posadzce.</p><hr /><p><strong>Efekt</strong> Pułapka wystrzeliwuje z kuszy bełt, wykonując atak przeciwko stworzeniu lub przedmiotowi na płycie.</p>"
                 },
                 "Crossbow": {
                     "name": "Kusza"
@@ -227,65 +227,65 @@
             }
         },
         "Jigsaw Shark": {
-            "name": "Jigsaw Shark",
-            "sensesDetails": "blood scent, scent (imprecise) 100 feet",
+            "name": "Rekin Piłozęby",
+            "sensesDetails": "wyczuwanie krwi, węch (nieprecyzyjny) 100 stóp",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
                 },
                 "Blood Scent": {
                     "name": "Wyczuwanie Krwi",
-                    "description": "<p>Rekin może wyczuć krew w wodzie z odległości do 1 mili.</p>"
+                    "description": "<p>Rekin wyczuwa krew w wodzie z odległości do 1 mili.</p>"
                 }
             }
         },
         "King Stankus": {
-            "name": "King Stankus",
+            "name": "Król Stankus",
             "tokenName": "BN",
-            "blurb": "Variant goblin snake",
+            "blurb": "Wariant goblińskiego węża",
             "items": {
                 "Fangs": {
                     "name": "Kły"
                 },
                 "Coiled Strike": {
-                    "name": "Coiled Strike",
-                    "description": "<p><strong>Trigger</strong> A creature within King Stankus's reach uses a manipulate action or a move action, makes a ranged attack, or leaves a square during a move action it's using</p>\n<p><strong>Requirements</strong> King Stankus is Coiled</p><hr /><p><strong>Effect</strong> King Stankus attempts a fangs Strike against the triggering creature. If the attack is a critical hit and the trigger was a manipulate action, King Stankus disrupts that action. This Strike doesn't count toward King Stankus's multiple attack penalty, and his multiple attack penalty doesn't apply to this Strike.</p>"
+                    "name": "Atak ze Splotu",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie w zasięgu króla Stankusa wykonuje akcję z cechą „manipulacja” lub „ruch”, wykonuje atak dystansowy albo opuszcza pole podczas wykonywania akcji z cechą „ruch”.</p>\n<p><strong>Wymagania</strong> Król Stankus jest zwinięty w pierścienie.</p><hr /><p><strong>Efekt</strong> Król Stankus wykonuje Atak kłami przeciwko stworzeniu, które wyzwoliło reakcję. Jeśli trafi krytycznie, a reakcję wyzwoliła akcja z cechą „manipulacja”, król Stankus przerywa tę akcję. Ten Atak nie wlicza się do kary za wielokrotny atak króla Stankusa i kara ta nie ma do niego zastosowania.</p>"
                 },
                 "Coil": {
                     "name": "Zwinięcie się",
-                    "description": "<p>King Stankus uses an action to coil himself, increasing his reach with his fangs from 5 to 10 feet. After King Stankus Strikes with his fangs, he becomes uncoiled.</p>"
+                    "description": "<p>Król Stankus poświęca akcję, aby zwinąć ciało w ciasne pierścienie. Zasięg jego kłów zwiększa się z 5 do 10 stóp. Po Ataku kłami król Stankus rozprostowuje ciało.</p>"
                 },
                 "Goblin Breath": {
-                    "name": "Goblin Breath",
-                    "description": "<p>King Stankus belches a cloud of nauseating vapor in a @Template[type:cone|distance:15]. Non-goblin creatures within the cloud must succeed at a @Check[fortitude|dc:20] save or become @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}. On a critical failure, a creature is also @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for as long as it is sickened. (See the Pusk Spells sidebar on page 28 for rules on the slowed condition.) Creatures that successfully save are immune to Goblin Breath for 24 hours. King Stankus can't use Goblin Breath again for [[/gmr 1d4 #Recharge Goblin Breath]]{1d4 rounds}.</p>"
+                    "name": "Goblińskie Zionięcie",
+                    "description": "<p>Król Stankus beka, wypełniając obszar @Template[type:cone|distance:15] chmurą mdlących oparów. Każde stworzenie w chmurze, które nie jest goblinem, musi wykonać rzut obronny @Check[fortitude|dc:20]. W razie porażki zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Przy krytycznej porażce ma też stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1}, dopóki utrzymują się Mdłości. Zasady stanu Spowolniony znajdziesz w ramce „Zaklęcia puska” na stronie 28. Stworzenia, które odniosą sukces w rzucie obronnym, są niewrażliwe na Goblińskie Zionięcie przez 24 godziny. Król Stankus nie może ponownie użyć Goblińskiego Zionięcia przez [[/gmr 1d4 #Odnowienie Goblińskiego Zionięcia]]{1k4 rund}.</p>"
                 }
             }
         },
         "Leather Cap": {
-            "name": "Leather Cap",
-            "blurb": "Nonbinary fungus leshy",
-            "languagesDetails": "can talk to fungus",
+            "name": "Skórzany Kapelusz",
+            "blurb": "Grzybowy leszy, osoba niebinarna",
+            "languagesDetails": "potrafi rozmawiać z grzybami",
             "items": {
                 "Fist": {
                     "name": "Pięść"
                 },
                 "Spore Pod": {
-                    "name": "Strąk Zarodników"
+                    "name": "Zarodnia"
                 },
                 "Spore Cloud": {
                     "name": "Chmura Zarodników",
-                    "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> Leather Cap unleashes a faintly purple cloud of sparkling spores that irritates the eyes and throats of all non-fungus creatures exposed to it. Each creature within @Template[emanation|distance:15]{15 feet} of Leather Cap must succeed at a @Check[fortitude|dc:16|options:area-effect,damaging-effect,inflicts:sickened] save or take @Damage[1d6[poison]|options:area-damage] damage and become @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}.</p>"
+                    "description": "<p><strong>Częstotliwość</strong> raz dziennie</p><hr /><p><strong>Efekt</strong> Skórzany Kapelusz uwalnia jasnofioletową chmurę skrzących się zarodników. Drażnią one oczy i gardła wszystkich stworzeń w chmurze z wyjątkiem grzybów. Każde stworzenie w promieniu @Template[emanation|distance:15]{15 stóp} od Skórzanego Kapelusza musi wykonać rzut obronny @Check[fortitude|dc:16|options:area-effect,damaging-effect,inflicts:sickened]. W razie porażki otrzymuje @Damage[1d6[poison]|options:area-damage] obrażeń i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}.</p>"
                 },
                 "Spores": {
                     "name": "Zarodniki",
-                    "description": "<p>A creature that takes damage from Leather Cap's spore pod Strike must attempt a @Check[fortitude|dc:16|options:inflicts:sickened] save to avoid becoming @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} from the spores that burst around them.</p>"
+                    "description": "<p>Gdy Skórzany Kapelusz zada stworzeniu obrażenia Atakiem zarodnią, wokół ofiary wybucha obłok zarodników. Stworzenie musi odnieść sukces w rzucie obronnym @Check[fortitude|dc:16|options:inflicts:sickened], by uniknąć stanu @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}.</p>"
                 }
             }
         },
         "Poppy": {
             "name": "Poppy",
             "tokenName": "BN",
-            "blurb": "“Pet” blackboil alligator",
+            "blurb": "„Domowa” samica aligatora czarnobrodawkowego",
             "skills": {
                 "stealth": {
                     "special": {
@@ -304,17 +304,17 @@
                 },
                 "Deep Breath": {
                     "name": "Głęboki Wdech",
-                    "description": "<p>Poppy can hold her breath for about 2 hours.</p>"
+                    "description": "<p>Poppy może wstrzymać oddech na około 2 godziny.</p>"
                 },
                 "Death Roll": {
                     "name": "Śmiertelny Obrót",
-                    "description": "<p><strong>Requirements</strong> Poppy has a creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}</p><hr /><p><strong>Effect</strong> Poppy tucks her legs and rolls rapidly, twisting her victim. She makes a jaws Strike with a +2 circumstance bonus to the attack roll against the grabbed or restrained creature. If it hits, she also knocks the creature @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. If it fails, she releases the creature.</p>"
+                    "description": "<p><strong>Wymagania</strong> Poppy trzyma stworzenie w stanie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}.</p><hr /><p><strong>Efekt</strong> Poppy podkurcza łapy i gwałtownie obraca się wokół własnej osi, wykręcając ciało ofiary. Wykonuje Atak szczękami przeciwko pochwyconemu lub obezwładnionemu stworzeniu z premią okolicznościową +2 do rzutu na atak. Jeśli trafi, stworzenie dodatkowo zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Jeśli chybi, wypuszcza stworzenie.</p>"
                 }
             }
         },
         "Ratfolk Ambusher": {
-            "name": "Ratfolk Ambusher",
-            "speedsDetails": "tłoczenie się",
+            "name": "Szczuroludzki Łowca z Zasadzki",
+            "speedsDetails": "wspólna przestrzeń",
             "items": {
                 "ErU4hC1rNgRBB2in": {
                     "name": "Sztylet"
@@ -330,43 +330,43 @@
                 },
                 "Ambush Tactics": {
                     "name": "Taktyka Zasadzki",
-                    "description": "<p>On the first round of combat, if a ratfolk ambusher rolls Stealth for initiative, creatures that haven't acted are @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} to the ratfolk ambusher.</p>"
+                    "description": "<p>Jeśli szczuroludź rzuca na inicjatywę z użyciem Ukrycia, w pierwszej rundzie walki stworzenia, które jeszcze nie działały, mają wobec niego stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>A ratfolk ambusher's Strikes deal 1 extra precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} creatures.</p>"
+                    "description": "<p>Ataki szczuroludzia zadają stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dodatkowo 1 obrażenie precyzyjne.</p>"
                 },
                 "Swarming": {
                     "name": "Wspólna Przestrzeń",
-                    "description": "<p>A ratfolk ambusher fights well with their allies and doesn't mind getting up close and personal in combat. As a result, a ratfolk ambusher can end their movement in the same square as an ally that also has this ability. Only two such creatures can share the same space.</p>"
+                    "description": "<p>Szczuroludź świetnie współdziała z sojusznikami i nawet w największym ścisku sprawnie walczy u ich boku. Może zakończyć ruch na polu zajmowanym przez sojusznika, który również ma tę zdolność. Tę samą przestrzeń mogą zajmować najwyżej dwa takie stworzenia.</p>"
                 }
             }
         },
         "Swamp Beetle": {
-            "name": "Swamp Beetle",
+            "name": "Bagienny Chrząszcz",
             "items": {
                 "Mandibles": {
                     "name": "Żuchwy"
                 },
                 "Swamp Spit": {
-                    "name": "Swamp Spit"
+                    "name": "Bagienna Plwocina"
                 },
                 "Splatter": {
                     "name": "Rozprysk",
-                    "description": "<p>When a swamp beetle dies, it splatters everyone next to it with foul-smelling acid. PCs next to the swamp beetle take @Damage[1[acid]|options:area-damage] damage. The other beetles are immune to this damage.</p>"
+                    "description": "<p>Ginąc, bagienny chrząszcz obryzguje wszystkich wokół cuchnącym kwasem. Każdy BG na polu sąsiadującym z chrząszczem otrzymuje @Damage[1[acid]|options:area-damage] obrażeń. Pozostałe chrząszcze są niewrażliwe na te obrażenia.</p>"
                 }
             }
         },
         "Two Tusk": {
-            "name": "Two Tusk",
-            "publicNotes": "<p>Siorbak to lepka żaba z kłami, którą można znaleźć w podziemnych legowiskach i jaskiniach. Ma dwa masywne kły, których używa do rozszarpywania zdobyczy i walki z innymi siorbakami. Dzięki naturalnej zdolności siorbaka do wspinania się po ścianach i przywierania do sufitów, nieostrożni odkrywcy jaskiń mogą łatwo skończyć na złym końcu tych potężnych kłów z kości słoniowej.</p>\n<p>Siorbaki wydzielają z bladobiałej skóry dwa bardzo różne rodzaje cuchnących wydzielin. Z dużych krost na grzbiecie siorbaka kapie lepki śluz przypominający żywicę, który szybko twardnieje pod wpływem powietrza. Napinając skórę, siorbak może rozerwać te krosty w kierunku intruzów, pokrywając wrogów lepką mazią i poważnie ograniczając ich zdolność do wytrzymania innych ataków potwora, w tym efektów jego innej wydzieliny. Gruczoły wzdłuż brzusznej strony siorbaka wydzielają niesamowicie śliski i cuchnący tłuszcz, który chroni siorbaka przed unieruchamiającym działaniem jego własnego śluzu na plecach, ale ma również dodatkową zaletę, czyniąc go niezwykle trudnym do uchwycenia i schwytania. Najlepszym sposobem na odkrycie, czy siorbak jest w pobliżu, jest poszukiwanie twardych grudek takiego smaru, które gromadzą się i wysychają w rogach jaskiń i wśród stosów skał, gdzie siorbaki odpoczywają między posiłkami.</p>\n<p>Uważa się, że siorbaki są potomkami nieudanej krasnoludzkiej próby udomowienia i wyhodowania dużych podziemnych żab jako pożywienia i zwierząt roboczych. Pomimo tej pozornej porażki, inni żyjący pod ziemią często zaprzyjaźniają się ze siorbakami. Lepkie żabie bestie okazały się niezwykle pożądane przez koboldy (strona 210), które teraz udomowiły i wytrenowały siorbaki jako potężne wierzchowce i strażników. Podczas gdy inne stworzenia, w szczególności boggardy, czasami trenują siorbaki, aby służyły jako strażnicy, koboldy pozostają tymi, którzy najczęściej wykorzystują te stworzenia. Kobold dosiadający siorbaka często ukrywa się na górnych półkach jaskiń, wykorzystując przewagę wysokości i zaskoczenia do nękania wrogów atakami dystansowymi. Koboldowi jeźdźcy również wykorzystują zdolność siorbaka do wspinaczki i atakują wrogów ze ścian jaskini.</p>",
-            "blurb": "Particularly enormous swamp slurk",
-            "allSavesBonus": "+12 to fortitude saves vs. Grapple",
+            "name": "Dwukieł",
+            "publicNotes": "<p>Siorbak to lepka, żabopodobna bestia, która zamieszkuje podziemne kryjówki i jaskinie. Ma dwa potężne ciosy, którymi przebija ofiary i walczy z innymi siorbakami. Sprawnie wspina się po ścianach i bez trudu utrzymuje się na sklepieniu jaskini. Nieostrożny grotołaz może więc znienacka nadziać się na te imponujące ciosy z kości słoniowej.</p>\n<p>Blada, niemal biała skóra siorbaka wydziela dwie zupełnie różne, lecz równie cuchnące substancje. Z wielkich krost na grzbiecie sączy się lepki, żywiczny śluz, który szybko twardnieje na powietrzu. Napinając skórę, siorbak może rozerwać krosty i obryzgać intruzów lepką mazią. Oblepionym wrogom znacznie trudniej oprzeć się pozostałym atakom potwora, w tym działaniu drugiej wydzieliny. Gruczoły na brzuchu siorbaka wydzielają niezwykle śliski, cuchnący tłuszcz. Dzięki niemu siorbak nie grzęźnie we własnym śluzie, a przy tym bardzo trudno go pochwycić i utrzymać w uścisku. Aby sprawdzić, czy w pobliżu żyje siorbak, najlepiej poszukać twardych grudek tego tłuszczu. Gromadzi się on i zasycha w zakamarkach jaskiń i wśród stert kamieni, gdzie siorbaki odpoczywają między posiłkami.</p>\n<p>Podobno siorbaki wywodzą się od wielkich podziemnych żab, które krasnoludy bez powodzenia próbowały udomowić i hodować na mięso oraz do pracy. Mimo tej porażki inni mieszkańcy podziemi często zaprzyjaźniają się z siorbakami. Szczególnym powodzeniem cieszą się te lepkie bestie wśród koboldów (strona 210), które oswajają je i szkolą na potężne wierzchowce i strażników. Inne stworzenia, zwłaszcza boggardy, też czasem tresują siorbaki do pilnowania swoich siedzib, lecz to koboldy najczęściej korzystają z ich pomocy. Kobold dosiadający siorbaka często czai się na wysokiej półce skalnej w jaskini. Wykorzystując przewagę wysokości i element zaskoczenia, nęka stamtąd wrogów atakami dystansowymi. Koboldzi jeźdźcy wykorzystują też zdolność siorbaków do wspinaczki, by szarżować na przeciwników wprost ze ścian jaskini.</p>",
+            "blurb": "Wyjątkowo wielki siorbak bagienny",
+            "allSavesBonus": "+12 do rzutów obronnych na Wytrwałość przeciwko Chwytaniu",
             "skills": {
                 "acrobatics": {
                     "special": {
                         "0": {
-                            "label": "do uwolnienia"
+                            "label": "do Uwolnienia"
                         }
                     }
                 }
@@ -376,25 +376,25 @@
                     "name": "Ciosy"
                 },
                 "Slime Squirt": {
-                    "name": "Tryśnięcie Wydzieliną"
+                    "name": "Strumień Śluzu"
                 },
                 "+2 to Fortitude Saves vs. Grapple": {
-                    "name": "+2 to Fortitude Saves vs. Grapple"
+                    "name": "+2 do rzutów obronnych na Wytrwałość przeciwko Chwytaniu"
                 },
                 "Belly Grease": {
-                    "name": "Tłuszcz Brzuszny",
-                    "description": "<p>Two Tusk extrudes a slippery grease from his ventral glands to coat the barge under him and in a @Template[emanation|distance:5], turning the affected area into uneven ground for 10 minutes, after which it dries to a putrid crust. The DC to [[/act balance dc=18]] across the grease is 18.</p>"
+                    "name": "Śliski Tłuszcz",
+                    "description": "<p>Z gruczołów na brzuchu Dwukła sączy się śliski tłuszcz. Rozlewa się po pokładzie barki pod siorbakiem i wokół niego na obszarze @Template[emanation|distance:5]. Przez 10 minut ta część pokładu jest nierównym podłożem. Po tym czasie tłuszcz zasycha, tworząc cuchnącą skorupę. ST akcji [[/act balance dc=18]] na zatłuszczonej powierzchni wynosi 18.</p>"
                 },
                 "Entangling Slime": {
                     "name": "Pętający Śluz",
-                    "description": "<p>A creature struck by Two Tusk's slime squirt becomes @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} and takes a –5-foot penalty to Speed for 1 hour or until the slime is removed. A PC can use an Interact action to splash swamp water on themself to wash away the stuff and remove this penalty.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.jQmfZcPD6xVYx5nb]{Effect: Entangling Slime}</p>"
+                    "description": "<p>Stworzenie trafione Strumieniem Śluzu Dwukła zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} i otrzymuje karę –5 stóp do Szybkości na 1 godzinę lub do usunięcia śluzu. BG może wykonać Interakcję, aby oblać się wodą z bagna, zmyć śluz i pozbyć się kary.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.jQmfZcPD6xVYx5nb]{Efekt: Pętający Śluz}</p>"
                 }
             }
         },
         "Velour": {
             "name": "Velour",
             "publicNotes": "<p>Chochliki to czarty biegłe we wkradaniu się w cudze łaski i sprowadzaniu innych na złą drogę. Mimo maleńkiej postury potrafią niepostrzeżenie nakłaniać osoby o słabej woli do coraz podlejszych czynów. Chochlik często przystaje na służbę u śmiertelnika i udaje potulnego, lojalnego sługę, latami knując, jak doprowadzić do śmierci pana lub potępienia jego duszy. Chochliki rodzą się bezpośrednio z samych Planów Zewnętrznych. Ponieważ nie powstają z dusz śmiertelników, służą poza hierarchiami czartów i mają swobodę w rozwijaniu swoich szczególnych talentów. Choć mierzą zaledwie 2 stopy wzrostu, potrafią walczyć zaciekle. Kiedy szala zwycięstwa przechyla się na ich niekorzyść, odlatują poza zasięg przeciwnika i stają się niewidzialne, by umknąć.</p>",
-            "blurb": "Obnoxious male imp",
+            "blurb": "Nieznośny chochlik, samiec",
             "sensesDetails": "widzenie w ciemności",
             "languagesDetails": "Telepatia (dotyk)",
             "items": {
@@ -421,33 +421,33 @@
                 },
                 "Imp Venom": {
                     "name": "Jad Chochlika",
-                    "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:17]</p><hr /><p><strong>Maximum Duration</strong> 6 rounds</p>\n<p><strong>Stage 1</strong> @Damage[1d6[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} (1 round)</p>\n<p><strong>Stage 2</strong> @Damage[1d6[poison]] damage, clumsy 1, and @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} (1 round)</p>"
+                    "description": "<p><strong>Rzut obronny</strong> @Check[fortitude|dc:17]</p><hr /><p><strong>Maksymalny czas trwania</strong> 6 rund</p>\n<p><strong>Etap 1</strong> @Damage[1d6[poison]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} (1 runda)</p>\n<p><strong>Etap 2</strong> @Damage[1d6[poison]] obrażeń, Niezdarny 1 i @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} (1 runda)</p>"
                 },
                 "Teasing Taunt": {
-                    "name": "Teasing Taunt",
-                    "description": "<p>Velour teases and insults a character within 30 feet. That PC must attempt a @Check[will|dc:18] save to avoid becoming @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} until the start of Velour's next turn as a result of the taunting.</p>"
+                    "name": "Złośliwe Docinki",
+                    "description": "<p>Velour zasypuje drwinami i obelgami jednego BG w promieniu 30 stóp. BG musi wykonać rzut obronny @Check[will|dc:18]. W razie porażki zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do początku następnej tury Veloura.</p>"
                 }
             }
         },
         "Young Monitor Lizard": {
-            "name": "Young Monitor Lizard",
+            "name": "Młody Waran",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
                 },
                 "Lurching Charge": {
                     "name": "Gwałtowna Szarża",
-                    "description": "<p>The young monitor lizard Strides twice and then makes a jaws Strike. If it moves at least 20 feet from where it started, it gets a +2 circumstance bonus on the attack roll.</p>"
+                    "description": "<p>Młody waran wykonuje dwa Biegi, a następnie Atak szczękami. Jeśli oddali się od miejsca, z którego ruszył, o co najmniej 20 stóp, zyskuje premię okolicznościową +2 do rzutu na atak.</p>"
                 },
                 "Young Monitor Lizard Venom": {
-                    "name": "Young Monitor Lizard Venom",
-                    "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:15]</p>\n<p><strong>Maximum Duration</strong> 4 rounds</p>\n<p><strong>Stage 1</strong> @Damage[1d4[poison]] damage</p>\n<p><strong>Stage 2</strong> @Damage[1d6[poison]] damage</p>"
+                    "name": "Jad Młodego Warana",
+                    "description": "<p><strong>Rzut obronny</strong> @Check[fortitude|dc:15]</p>\n<p><strong>Maksymalny czas trwania</strong> 4 rundy</p>\n<p><strong>Etap 1</strong> @Damage[1d4[poison]] obrażeń</p>\n<p><strong>Etap 2</strong> @Damage[1d6[poison]] obrażeń</p>"
                 }
             }
         },
         "Zungur": {
             "name": "Zungur",
-            "publicNotes": "<p>Boggards are aggressive humanoid amphibians who thrive in swamps, marshes, and even some rain forests. Boggards hatch from eggs into tadpoles, fiercely competing for food and even consuming their siblings in that struggle. Over 3 years, the surviving boggards develop arms, legs, and lungs while learning the rudiments of hunting, crafts, and warfare—everything needed to survive in their might-makes-right society. At the top of most boggard hierarchies lords a hulking swampseer imbued with sinister divine magic.</p>",
+            "publicNotes": "<p>Boggardy to agresywne humanoidalne płazy, które doskonale czują się na bagnach i mokradłach, a nawet w niektórych lasach deszczowych. Z jaj wylęgają się kijanki, które tak zaciekle rywalizują o pokarm, że pożerają nawet własne rodzeństwo. U kijanek, które przeżyją, w ciągu 3 lat rozwijają się ręce, nogi i płuca. W tym czasie młode boggardy poznają podstawy łowiectwa, rzemiosła i sztuki wojennej. Wszystko to jest im potrzebne do przetrwania w społeczności, w której rządzi prawo silniejszego. Na czele większości takich społeczności stoi potężnie zbudowany bagnowidz władający złowrogą boską magią.</p>",
             "speedsDetails": "przejście przez bagna",
             "skills": {
                 "stealth": {
@@ -463,8 +463,8 @@
                     "name": "Pierwotne Zaklęcia Przygotowane"
                 },
                 "Wand of Heal (Rank 1)": {
-                    "name": "Różdżka z Zaklęciem Leczenie (Ranga 1)",
-                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Leczenie}</p><hr /><p>This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.</p>\n<p><strong>Activate</strong> Cast a Spell</p>\n<p><strong>Frequency</strong> once per day, plus overcharge</p>\n<hr />\n<p><strong>Effect</strong> You Cast the Spell at the indicated rank.</p>\n<p><strong>Craft Requirements</strong> Supply a casting of the spell at the listed rank.</p>\n<hr />\n<p><em>Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.</em></p>"
+                    "name": "Różdżka Leczenia (1. ranga)",
+                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Leczenie}</p><hr /><p>Ta pałeczka ma około stopy długości i zawiera jedno zaklęcie. Jej wygląd zwykle nawiązuje do zaklęcia, które w niej zamknięto.</p>\n<p><strong>Aktywacja</strong> Rzuć Zaklęcie</p>\n<p><strong>Częstotliwość</strong> raz dziennie oraz po przeciążeniu</p>\n<hr />\n<p><strong>Efekt</strong> Rzucasz zaklęcie wskazanej rangi.</p>\n<p><strong>Wymagania przy wytwarzaniu</strong> Zapewnij jedno rzucenie zaklęcia wskazanej rangi.</p>\n<hr />\n<p><em>Aby utworzyć zwój lub różdżkę z wybranym zaklęciem, przeciągnij to zaklęcie z kompendium lub przeglądarki kompendiów do ekwipunku postaci gracza, BN lub aktora typu Łup.</em></p>"
                 },
                 "Pouch": {
                     "name": "Woreczek"
@@ -479,24 +479,24 @@
                     "name": "Trójząb"
                 },
                 "Focusing Drone": {
-                    "name": "Focusing Drone",
-                    "description": "<p><strong>Trigger</strong> Zungur attempts a Will saving throw</p><hr /><p><strong>Effect</strong> Zungur reflexively groans in a series of low, rhythmic croaking sounds to help her focus her mind on her faith in the frog goddess Gogunta. She rolls a @Check[performance] check. She can use the higher result between her Performance check and her Will saving throw to resolve the effects against the attack that triggered her Will saving throw.</p>"
+                    "name": "Rechot Skupienia",
+                    "description": "<p><strong>Wyzwalacz</strong> Zungur wykonuje rzut obronny na Wolę.</p><hr /><p><strong>Efekt</strong> Zungur odruchowo zaczyna nisko, rytmicznie rechotać. Pomaga jej to skupić myśli na żabiej bogini Goguncie, którą czci. Wykonuje test @Check[performance]. Przy rozpatrywaniu skutków ataku, który wymusił rzut obronny na Wolę, Zungur może użyć wyższego z dwóch wyników – testu Występów albo rzutu obronnego na Wolę.</p>"
                 },
                 "Destructive Croak": {
                     "name": "Niszczycielski Rechot",
-                    "description": "<p>Zungur utters a powerful croak that deals @Damage[4d6[sonic]|options:area-damage] damage to any non-boggard within a @Template[type:emanation|distance:15]. Any creature with the frightened condition takes additional sonic damage equal to twice the value of its frightened condition. Zungur can't use Destructive Croak again for [[/gmr 1d4 #Recharge Destructive Croak]]{1d4 rounds}.</p>"
+                    "description": "<p>Zungur wydaje potężny rechot, który zadaje @Damage[4d6[sonic]|options:area-damage] obrażeń wszystkim stworzeniom na obszarze @Template[type:emanation|distance:15] z wyjątkiem boggardów. Każde stworzenie ze stanem Przestraszony otrzymuje dodatkowe obrażenia dźwiękowe równe dwukrotności wartości tego stanu. Zungur nie może ponownie użyć Niszczycielskiego Rechotu przez [[/gmr 1d4 #Odnowienie Niszczycielskiego Rechotu]]{1k4 rund}.</p>"
                 },
                 "Swamp Passage": {
                     "name": "Przejście przez Bagna",
-                    "description": "<p>Boggard wojownik ignoruje trudny teren spowodowany cechami terenu bagiennego.</p>"
+                    "description": "<p>Boggard ignoruje trudny teren wynikający z ukształtowania bagien.</p>"
                 },
                 "Terrifying Croak": {
                     "name": "Przerażający Rechot",
-                    "description": "<p>Boggard wojownik wydaje z siebie przerażający rechot. Każdy, kto nie jest boggardem i znajduje się w zasięgu @Template[emanation|distance:30]{30 stóp} staje się @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}, chyba że powiedzie mu się rzut obronny @Check[will|dc:19|options:inflicts:frightened]; ci, którzy odniosą krytyczny sukces są tymczasowo niewrażliwi przez 1 minutę.</p>"
+                    "description": "<p>Zungur wydaje przerażający rechot. Każde stworzenie w promieniu @Template[emanation|distance:30]{30 stóp} z wyjątkiem boggardów zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}, chyba że odniesie sukces w rzucie obronnym @Check[will|dc:19|options:inflicts:frightened]. Przy krytycznym sukcesie przez 1 minutę jest niewrażliwe na ten rechot.</p>"
                 },
                 "Tongue Grab": {
                     "name": "Złapanie Językiem",
-                    "description": "<p>Jeśli boggard wojownik trafi stworzenie swoim językiem, stworzenie to zostanie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Chwycone} przez boggarda. W przeciwieństwie do zwykłego chwytu, stworzenie nie jest @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomione}, ale nie może wyjść poza zasięg języka boggarda. Istota może odciąć język, trafiając w KP 15 i zadając co najmniej 3 obrażenia cięte. Choć nie zadaje to żadnych obrażeń boggardowi, uniemożliwia mu użycie Ataku Językiem do czasu odrośnięcia języka, co zajmuje tydzień.</p>"
+                    "description": "<p>Jeśli boggard trafi stworzenie językiem, stworzenie to zyskuje wobec niego stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}. Ta odmiana Złapania nie nadaje stanu @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony}. Stworzenie może się poruszać, ale nie może wyjść poza zasięg języka boggarda. Stworzenie może odciąć język, jeśli trafi go atakiem przeciwko KP 15 i zada co najmniej 3 obrażenia cięte. Boggard nie otrzymuje przy tym obrażeń, ale nie może wykonywać Ataków językiem, dopóki ten nie odrośnie, co trwa tydzień.</p>"
                 }
             }
         }

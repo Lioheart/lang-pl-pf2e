@@ -443,6 +443,41 @@ class DescriptionTests(unittest.TestCase):
         puppets = entries["Mocking Puppets"]
         self.assertIn(puppets["items"]["Puppet Attack"]["name"], puppets["routine"])
 
+    def test_dawn_of_the_frogs_abilities(self):
+        root = ROOT / "lang/pl/compendium"
+        pack = read(root / "pf2e.dawn-of-the-frogs.json")
+        entries = pack["entries"]
+        belmazog = read(root / "pf2e.age-of-ashes-bestiary.json")["entries"]["Belmazog"]["items"]
+
+        # W obu przygodach żeton strażnika nosi tę samą nazwę, ale zasady chwytu są różne.
+        guard = entries["Boggard Guard"]
+        crown = entries["Boggard Guard (The Dragon's Crown)"]
+        self.assertEqual(crown["tokenName"], guard["name"])
+        adventure = pack["folders"]["The Dragon's Crown"]
+        self.assertEqual(crown["name"], f"{guard['name']} ({adventure})")
+        zungur = entries["Zungur"]["items"]
+        for items, ac in ((guard["items"], 12), (crown["items"], 13), (zungur, 15)):
+            grab = items["Tongue Grab"]
+            self.assertEqual(grab["name"], belmazog["Tongue Grab"]["name"])
+            self.assertIn(f"KP {ac}", grab["description"])
+        self.assertIn("[[/act escape dc=15]]", guard["items"]["Tongue Grab"]["description"])
+        self.assertIn("@Damage[2[slashing]]", crown["items"]["Tongue Grab"]["description"])
+        for items in (crown["items"], zungur):
+            self.assertEqual(items["Terrifying Croak"]["name"], belmazog["Terrifying Croak"]["name"])
+
+        # +12 to łączny wynik. Zdolność dodaje +2 do bazowej Wytrwałości +10.
+        slurk = entries["Two Tusk"]
+        self.assertTrue(slurk["allSavesBonus"].startswith("+12 "))
+        self.assertTrue(slurk["items"]["+2 to Fortitude Saves vs. Grapple"]["name"].startswith("+2 "))
+        slime = slurk["items"]["Entangling Slime"]
+        effect = read(root / "pf2e.bestiary-effects.json")["entries"]["Effect: Entangling Slime"]
+        self.assertEqual(effect["name"], f"Efekt: {slime['name']}")
+        self.assertIn("{" + effect["name"] + "}", slime["description"])
+
+        breath = entries["King Stankus"]["items"]["Goblin Breath"]
+        self.assertIn("#Odnowienie Goblińskiego Zionięcia]]", breath["description"])
+        self.assertIn("#Odnowienie Niszczycielskiego Rechotu]]", zungur["Destructive Croak"]["description"])
+
     def test_repeated_bestiary_descriptions(self):
         # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.
         root = ROOT / "lang"
