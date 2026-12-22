@@ -62,11 +62,11 @@
                     "description": "<p>Odpierasz efekty, które mogłyby utrudnić lub spowolnić ruch stworzenia. Przez czas działania zaklęcia cel ignoruje efekty nakładające na niego karę okolicznościową do Szybkości. Gdy wykonuje akcję @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Uwolnienie}, by wyzwolić się spod wpływu efektu nadającego mu stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony}, @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, automatycznie odnosi sukces, chyba że jest to efekt magiczny o randze wyższej od rangi <em>swobody ruchu</em>.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.CdAyAiMGESvgNQtz]{Efekt Zaklęcia: Nieskrępowany Ruch}</p>"
                 },
                 "Earthbind (At Will)": {
-                    "name": "Wiązanie Ziemią (Do woli)",
+                    "name": "Wiązanie Ziemią (do woli)",
                     "description": "<p>Wykorzystujesz ciężar ziemi, by utrudnić celowi lot. Efekty zależą od wyniku jego rzutu obronnego na Wytrwałość. Jeśli stworzenie bezpiecznie dotrze do ziemi, nie otrzyma obrażeń od upadku.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Cel bezpiecznie opada o maksymalnie 120 stóp.</p>\n<p><strong>Porażka</strong> Cel bezpiecznie opada o maksymalnie 120 stóp. Jeśli uderzy w ziemię, przez 1 rundę nie może wykonywać akcji Latanie, lewitować ani w żaden inny sposób odrywać się od ziemi.</p>\n<p><strong>Krytyczna Porażka</strong> Cel bezpiecznie opada o maksymalnie 120 stóp. Jeśli uderzy w ziemię, przez 1 minutę nie może wykonywać akcji Latanie, lewitować ani w żaden inny sposób odrywać się od ziemi.</p>"
                 },
                 "Death Knell (At Will)": {
-                    "name": "Death Knell (At Will)"
+                    "name": "Dzwon Śmierci (do woli)"
                 },
                 "Speak with Animals (Constant)": {
                     "name": "Rozmowa ze Zwierzętami (stałe)",
@@ -279,7 +279,7 @@
                 },
                 "Antidote (Lesser)": {
                     "name": "Antidotum (Mniejsze)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<hr />\n<p>Antidotum chroni przed toksynami. Po wypiciu antidotum zyskujesz premię +2 do rzutów obronnych Wytrwałości przeciwko truciznom na 6 godzin.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.TjBxxlTvb6tJP1jS]{Efekt: Antidotum}</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p>Antidotum chroni przed toksynami. Po jego wypiciu na 6 godzin zyskujesz premię z przedmiotu +2 do rzutów obronnych na Wytrwałość przeciwko truciznom.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.TjBxxlTvb6tJP1jS]{Efekt: Antidotum}</p>"
                 },
                 "Elixir of Life (Lesser)": {
                     "name": "Eliksir Życia (Mniejszy)",
@@ -370,7 +370,7 @@
                 },
                 "Remove Curse (At Will) (See Undo Curse)": {
                     "name": "Remove Curse (At Will) (See Undo Curse)",
-                    "description": "<p>Your touch grants a reprieve to a cursed creature. You attempt to counteract one curse afflicting the target. If the curse comes from a cursed item or other external source, a success indicates that the target creature can rid itself of the cursed item, but it doesn't remove the curse from the item.</p>",
+                    "description": "<p>Twoim dotykiem niesiesz ulgę przeklętemu stworzeniu. Próbujesz przeciwdziałać jednej z ciążących na celu klątw. Jeśli jej źródłem jest przeklęty przedmiot lub inny czynnik zewnętrzny, sukces pozwala celowi pozbyć się przeklętego przedmiotu. Sam przedmiot nadal jest przeklęty.</p>",
                     "target": "1 stworzenie",
                     "time": "10 minut"
                 },
@@ -575,7 +575,7 @@
                 },
                 "Dirge of Doom": {
                     "name": "Lament Zagłady",
-                    "description": "<p>Foes within the area are @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}. They can't reduce their Frightened value below 1 while they remain in the area.</p>"
+                    "description": "<p>Wrogowie w obszarze zyskują stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}. Dopóki w nim pozostają, nie mogą obniżyć wartości tego stanu poniżej 1.</p>"
                 },
                 "Vampiric Touch": {
                     "name": "Wampiryczny Dotyk"
@@ -701,7 +701,7 @@
         "Stalker Summoning Rune": {
             "name": "Stalker Summoning Rune",
             "disable": "<p>@Check[acrobatics|dc:25|name:Approach Rune] to approach without triggering the trap followed by @Check[arcana|dc:25|name:Erase Rune] (expert) or @Check[thievery|dc:27|name:Erase Rune|traits:action:disable-a-device] (expert) to erase the rune, or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (4th rank; counteract DC 25) to counteract the rune</p>",
-            "reset": "<p>The trap resets after 24 hours.</p>",
+            "reset": "<p>Pułapka uzbraja się ponownie po 24 godzinach.</p>",
             "stealth": "<p>(ekspert)</p>",
             "descriptionHazard": "<p>The sand conceals a rune that summons an invisible stalker into this yard.</p>",
             "items": {

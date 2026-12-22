@@ -222,6 +222,16 @@ W dwóch opisach w PF2e 8.7.2 brakuje nazw zdolności. W polskiej wersji uzupeł
 
 W opisach **Tłuszczu** i **Niewidzialnego Sługi** zachowano oryginalną treść nawiasów kwadratowych, w tym `[4 contiguous 5-foot squares]` i `[No Alignment]`. W księdze zaklęć Morlibinta podpisy odsyłaczy odpowiadają obecnym nazwom zaklęć, a lista przygotowanych zaklęć zachowuje starsze nazwy z karty.
 
+### Krwawi Lordowie
+
+[Bestiariusz Krwawych Lordów](lang/pl/compendium/pf2e.blood-lords-bestiary.json) obejmuje 135 kart stworzeń i 56 zagrożeń z sześciu ksiąg. Sprawdzono 1761 osadzonych wpisów, w tym 1226 opisów, a także 73 notatki publiczne i cztery notatki MG przy przedmiotach. Zachowano 1163 odsyłacze UUID i 32 odwołania do interfejsu. Wszystkie 50 podpisów rzutów po `#` jest po polsku.
+
+[Glosariusz](GLOSARIUSZ.md#krwawi-lordowie) opisuje warianty Dotyku Zepsucia i starsze nazwy zdolności wampirów. W PF2e 8.7.2 warto zwrócić uwagę na trzy karty.
+
+- W Klątwie Grobu **Grobowej Jędzy** pierwszy akapit wyklucza zdjęcie klątwy przez zwrot przedmiotów. Ma ona ustać z woli jędzy albo po jej śmierci. Ostatnie zdanie dopuszcza zdjęcie klątwy przez zwrot przedmiotów na miejsce. Przekład zachowuje oba zapisy.
+- Na karcie **Urbulinex** Pożarcie Duszy odsyła do ST Zionięcia, ale w poleceniu rzutu ma ST 44. Oba warianty Żarłocznego Zionięcia mają ST 39. Przyciski zachowują wartości z oryginału.
+- W angielskim opisie Cienia Entropii **Umbraeksa** pojawia się nazwa innego stworzenia (`vanyver`). W przekładzie aura przyciąga ofiarę o 10 stóp w stronę swojego źródła.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

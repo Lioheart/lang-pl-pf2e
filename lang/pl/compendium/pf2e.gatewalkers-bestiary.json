@@ -138,7 +138,7 @@
                     "name": "Lob Amoeba"
                 },
                 "Lifesense 100 feet": {
-                    "name": "Lifesense 100 feet"
+                    "name": "Wyczucie Życia 100 stóp"
                 },
                 "Reflective Shell": {
                     "name": "Reflective Shell",
@@ -206,7 +206,7 @@
         },
         "Apothecary's Cabinet": {
             "name": "Apothecary's Cabinet",
-            "acDetails": "(20 kiedy popsuty); pancerz konstruktu",
+            "acDetails": "(20 w stanie Popsuty), pancerz konstruktu",
             "items": {
                 "Drawer": {
                     "name": "Drawer"
@@ -249,7 +249,7 @@
                     "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:19]</p>\n<p><strong>Maximum Duration</strong> 6 rounds</p>\n<p><strong>Stage 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Zafascynowany} by the arctic bloom (1 round)</p>\n<p><strong>Stage 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.9qGBRpbX9NEwtAAr]{Kontrolowany} by the arctic bloom (1 round)</p>"
                 },
                 "Feed": {
-                    "name": "Pokarm",
+                    "name": "Żerowanie",
                     "description": "<p>The arctic bloom draws nutrients from a living creature it has swallowed, regaining @Damage[(3d8+24)[healing]] HP. The swallowed creature takes @Damage[(2d12+8)[bludgeoning]] damage.</p>"
                 },
                 "Paralyzing Poison": {
@@ -1084,7 +1084,7 @@
             "descriptionHazard": "<p>The frayed ropes on both sides of this bridge snap when enough weight is put on the bridge's center.</p>",
             "items": {
                 "Collapse": {
-                    "name": "Rozpadanie się",
+                    "name": "Zawalenie",
                     "description": "<p><strong>Trigger</strong> A Medium or larger creature steps onto the middle of the bridge (any of the squares marked \"T\" on the map)</p>\n<hr />\n<p><strong>Effect</strong> The ropes on both sides of the bridge snap simultaneously, causing the bridge to collapse. Any creature on the bridge falls to the forest floor 50 feet below and takes @Damage[25[bludgeoning]|options:fall-damage]. A creature within 10 feet of one end of the bridge can attempt a @Check[reflex|dc:18] saving throw to Grab a Ledge along the side of either <strong>A8</strong> or <strong>A13</strong>.</p>\n<p>If one side of the bridge has been disabled by resecuring the ropes, a character on any section of the bridge can attempt a @Check[reflex|dc:18] save to hang onto the bridge as one side of it falls. The dangling bridge thereafter functions as a ladder connecting either area <strong>A8</strong> or <strong>A13</strong> (whichever was secured) to the forest floor.</p>"
                 }
             }
@@ -1514,7 +1514,7 @@
             "name": "Leiko",
             "publicNotes": "<p>Shae are wispy, tenebrous creatures native to the Plane of Shadow. Their amorphous bodies appear in constant states of flux. They cast no shadows of their own, instead gaining and losing umbral energy to nearby shadows that shrink and grow alongside them.</p>\n<p>Most shae wear clothing spun from shadows that shift with them, though diplomats sometimes don more conventional garments while entertaining outsiders. Their most distinctive apparel are their white stone masks, which shae don only when they must put on a discernible \"face\" for interacting with humanoids and similar creatures. They do so begrudgingly, as they consider themselves superior to humanoids, but donning their masks allows them to be more easily understood and thus keeps their interactions with their lessers as brief as possible.</p>\n<p>The dynamic between a shae and humanoids shifts when humanoids come to worship a shae, however. A mortal who shows a shae their due deference is worth keeping around, so many shae collect cults of personality or expansive entourages. Even getting a meeting with such a self-important shae can present a challenge that requires one to deal with many layers of hangers-on who insist on vetting the newcomer before wasting the shae's precious time.</p>\n<p>According to shae lore, they've transcended the material world and now embody a cosmological equilibrium of reality and illusion. Their claims to metaphysical ascendance and knowledge of the secrets of shadows entice many mortal supplicants to join shae courts and cults. In the shae language, their name means \"unbound,\" in accordance with their belief that their ephemeral nature makes them free of the moral and social strictures that bind other sentient creatures, and they essentially make a virtue of capriciousness. Shae feel little obligation to follow through with oaths or obey laws, so sealing a compact with a mortal means little to them.</p>",
             "blurb": "Female shae experimenter",
-            "speedsDetails": "swift steps, tenebral form",
+            "speedsDetails": "szybkie kroki, mroczna postać",
             "items": {
                 "Occult Innate Spells": {
                     "name": "Okultystyczne Zaklęcia Wrodzone"
@@ -1533,7 +1533,7 @@
                     "name": "Sztylet"
                 },
                 "Shadow Shift": {
-                    "name": "Shadow Shift",
+                    "name": "Przenikanie Cienia",
                     "description": "<p>Beingmade partially of shadow themselves, shae are @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} in dim light or darkness even to creatures that can see clearly in those light levels.</p>"
                 },
                 "Counterattack": {
@@ -1541,7 +1541,7 @@
                     "description": "<p><strong>Trigger</strong> Leiko is targeted by an attack from an adjacent creature that misses due to Leiko being @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}</p>\n<p><strong>Requirements</strong> Leiko is aware of the attack</p><hr /><p><strong>Effect</strong> Leiko makes a Strike against the attacker.</p>"
                 },
                 "Slip": {
-                    "name": "Slip",
+                    "name": "Wymknięcie się",
                     "description": "<p><strong>Trigger</strong> A creature moves adjacent to Leiko</p><hr /><p><strong>Effect</strong> Leiko teleports to a clear space adjacent to another creature she can see within 30 feet.</p>"
                 },
                 "Bide": {
@@ -1549,11 +1549,11 @@
                     "description": "<p>Leiko prepares to take action against her foes, watching her opponent and waiting for the right opportunity to respond. Leiko gains a second reaction until the start of her next turn, though she still can't use more than one reaction on the same triggering action.</p>"
                 },
                 "Swift Steps": {
-                    "name": "Swift Steps",
+                    "name": "Szybkie Kroki",
                     "description": "<p>Leiko's movement doesn't trigger reactions.</p>"
                 },
                 "Tenebral Form": {
-                    "name": "Tenebral Form",
+                    "name": "Mroczna Postać",
                     "description": "<p>Leiko can Fly at full Speed in @UUID[Compendium.pf2e.spells-srd.Item.V8wXOsoejQhe6CyG]{Lotna Postać}.</p>"
                 },
                 "Netherworld Lore": {
@@ -1808,8 +1808,8 @@
                     "duration": "10 minut"
                 },
                 "Tree Shape": {
-                    "name": "Tree Shape",
-                    "description": "<p>You transform into a Large tree. Perception checks don't reveal your true nature, but a successful Nature or Survival check against your spell DC reveals that you appear to be a tree that is strangely new to the area. While in tree form, you can observe everything around you, but you can't act other than to end the spell, and your turn, by using a single action, which has the concentrate trait. As a tree, your AC is 20, and only status bonuses, status penalties, circumstance bonuses, and circumstance penalties affect you. Any successes and critical successes you roll on Reflex saves are failures.</p>",
+                    "name": "Postać Drzewa",
+                    "description": "<p>Przemieniasz się w Duże drzewo. Testy Percepcji nie ujawnią twojej prawdziwej natury, ale udany test Natury lub Przetrwania przeciwko twojemu ST zaklęć pozwala zauważyć, że to drzewo pojawiło się w okolicy zaskakująco niedawno. W postaci drzewa widzisz wszystko wokół siebie. Jedyne, co możesz zrobić, to zakończyć zaklęcie, a wraz z nim swoją turę, za pomocą pojedynczej akcji z cechą koncentracji. Jako drzewo masz KP 20 i działają na ciebie tylko premie i kary statusowe oraz okolicznościowe. Każdy sukces i krytyczny sukces w rzucie obronnym na Refleks traktujesz jako porażkę.</p>",
                     "duration": "8 godzin"
                 },
                 "Detect Magic": {
@@ -2292,7 +2292,7 @@
             "blurb": "Male fetchling engineer",
             "items": {
                 "Wizard Prepared Spells": {
-                    "name": "Przygotowywane Zaklęcia Czarodzieja"
+                    "name": "Przygotowane Zaklęcia Czarodzieja"
                 },
                 "Occult Innate Spells": {
                     "name": "Okultystyczne Zaklęcia Wrodzone"
@@ -2453,7 +2453,7 @@
                 },
                 "Illusory Disguise": {
                     "name": "Iluzoryczne Przebranie",
-                    "description": "<p>You create an illusion that causes you to appear as another creature of the same body shape, and with roughly similar height (within 6 inches) and weight (within 50 pounds), as yourself. The disguise is typically good enough to hide your identity, but not to impersonate a specific individual. The spell doesn't change your voice, scent, or mannerisms. You can change the appearance of your clothing and worn items, such as making your armor look like a dress. Held items are unaffected, and any worn item you remove returns to its true appearance.</p>\n<p>Casting illusory disguise counts as setting up a disguise for the @UUID[Compendium.pf2e.action-macros.Macro.k5nW4jGyXD0Oq9LR]{Impersonate: Deception} use of Deception; it ignores any circumstance penalties you might take for disguising yourself as a dissimilar creature, it gives you a +4 status bonus to Deception checks to prevent others from seeing through your disguise, and you add your level even if you're untrained. You can Dismiss this spell.</p>\n<hr />\n<p><strong>Heightened (2nd)</strong> The spell also disguises your voice and scent, and it gains the auditory and olfactory traits.</p>\n<p><strong>Heightened (3rd)</strong> You can appear as any creature of the same size, even a specific individual. You must have seen an individual to take on their appearance. The spell also disguises your voice and scent, and it gains the auditory and olfactory traits.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3Ktyd5F9lOPo4myk]{Spell Effect: Illusory Disguise}</p>"
+                    "description": "<p>Tworzysz iluzję, dzięki której wyglądasz jak inne stworzenie o takiej samej budowie ciała, podobnym wzroście i podobnej wadze. Różnica wzrostu nie może przekraczać 6 cali, a wagi – 50 funtów. Przebranie zwykle wystarcza do ukrycia twojej tożsamości, ale nie do podszycia się pod konkretną osobę. Zaklęcie nie zmienia twojego głosu, zapachu ani sposobu bycia. Możesz zmienić wygląd ubrania i noszonych przedmiotów, na przykład sprawić, by pancerz wyglądał jak suknia. Zaklęcie nie wpływa na przedmioty trzymane w dłoniach. Wszystko, co zdejmiesz, odzyskuje prawdziwy wygląd.</p>\n<p>Rzucenie Iluzorycznego Przebrania liczy się jako przygotowanie przebrania na potrzeby akcji @UUID[Compendium.pf2e.action-macros.Macro.k5nW4jGyXD0Oq9LR]{Naśladowanie: Oszustwo} z użyciem Oszustwa. Pomijasz wszelkie kary okolicznościowe za upodabnianie się do odmiennego od ciebie stworzenia. Do testów Oszustwa mających zapobiec przejrzeniu twojego przebrania zyskujesz premię statusową +4 i dodajesz swój poziom, nawet jeśli nie masz treningu. Możesz Odwołać to zaklęcie.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Zaklęcie zmienia też twój głos i zapach oraz zyskuje cechy „słuchowy” i „zapachowy”.</p>\n<p><strong>Wzmocnienie (3. ranga)</strong> Możesz przybrać wygląd dowolnego stworzenia twojego rozmiaru, nawet konkretnej osoby, o ile zdarzyło ci się ją wcześniej widzieć. Zaklęcie zmienia też twój głos i zapach oraz zyskuje cechy „słuchowy” i „zapachowy”.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3Ktyd5F9lOPo4myk]{Efekt Zaklęcia: Iluzoryczne Przebranie}</p>"
                 },
                 "Inspire Courage": {
                     "name": "Natchnienie Odwagą"
@@ -2464,7 +2464,7 @@
                 },
                 "Magic Aura": {
                     "name": "Magiczna Aura",
-                    "description": "<p>You alter the appearance of an item's magic aura. You can choose to have the target's aura appear as that of common magic item of twice magic aura's level or lower, or to have it register as being under the effects of a spell of your choice of magic aura's level or lower. If the target is magical, you can instead choose to have it appear as entirely non-magical. A caster using @UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]{Wykrycie Magii} or @UUID[Compendium.pf2e.spells-srd.Item.OhD2Z6rIGGD5ocZA]{Wyczuwanie Aury} of an equal or higher spell rank can attempt to disbelieve the illusion from magic aura. Magic aura doesn't mask the aura of spells that are 9th rank or higher or of items that are 19th level or higher.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> You can target a creature instead of an object. When you do, you can either conceal the auras of all magic items it has or have that creature's aura appear as if it were under the effect of a spell you know.</p>",
+                    "description": "<p>Zmieniasz wygląd magicznej aury przedmiotu. Aura celu może przypominać aurę powszechnego przedmiotu magicznego o poziomie nieprzekraczającym dwukrotności rangi Magicznej Aury. Możesz też sprawić, by cel zdawał się podlegać działaniu wybranego przez ciebie zaklęcia o randze nie wyższej od rangi Magicznej Aury. Jeśli cel jest magiczny, możesz zamiast tego sprawić, by wydawał się zupełnie niemagiczny. Ktoś, kto używa @UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]{Wykrycia Magii} lub @UUID[Compendium.pf2e.spells-srd.Item.OhD2Z6rIGGD5ocZA]{Wyczuwania Aury} o tej samej lub wyższej randze, może spróbować przejrzeć iluzję stworzoną przez Magiczną Aurę. Magiczna Aura nie maskuje aur zaklęć co najmniej 9. rangi ani przedmiotów co najmniej 19. poziomu.</p>\n<hr />\n<p><strong>Wzmocnienie (3.)</strong> Możesz obrać za cel stworzenie zamiast przedmiotu. Wówczas możesz ukryć aury wszystkich jego magicznych przedmiotów albo sprawić, by aura stworzenia wyglądała tak, jakby działało na nie znane ci zaklęcie.</p>",
                     "duration": "do twoich następnych codziennych przygotowań",
                     "target": "1 przedmiot o Masie do 3"
                 },
@@ -2559,7 +2559,7 @@
                     "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:19]</p>\n<p><strong>Maximum Duration</strong> 6 rounds</p>\n<p><strong>Stage 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Zafascynowany} by the yaiafineti (1 round)</p>\n<p><strong>Stage 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.9qGBRpbX9NEwtAAr]{Kontrolowany} by the yaiafineti (1 round)</p>"
                 },
                 "Feed": {
-                    "name": "Pokarm",
+                    "name": "Żerowanie",
                     "description": "<p>The yaiafineti draws nutrients from a living creature it has swallowed, regaining @Damage[(3d8+24)[healing]] HP. The swallowed creature takes @Damage[(2d12+8)[bludgeoning]].</p>"
                 },
                 "Paralyzing Poison": {

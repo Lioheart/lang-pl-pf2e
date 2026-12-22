@@ -88,8 +88,8 @@
                     "name": "Boskie Zaklęcia Wrodzone"
                 },
                 "Glibness": {
-                    "name": "Glibness",
-                    "description": "<p>Falsehoods pass your lips as smoothly as silk. You gain a +4 status bonus to Deception checks to Lie and against Perception checks to discern if you are telling the truth, and you add your level even if you're untrained. If the implausibility of your lies prompts a circumstance penalty or a DC increase, reduce that penalty or increase by half.</p>"
+                    "name": "Gładka Mowa",
+                    "description": "<p>Kłamstwa gładko spływają ci z ust. Zyskujesz premię statusową +4 do testów Oszustwa przy wykonywaniu akcji Kłamstwo oraz w konfrontacji z testami Percepcji mającymi rozstrzygnąć, czy mówisz prawdę. Dodajesz do tych testów swój poziom nawet bez wytrenowania. Jeśli niewiarygodność kłamstwa skutkuje karą okolicznościową lub podwyższeniem ST, zmniejsz tę karę lub wzrost ST o połowę.</p>"
                 },
                 "Simulacrum": {
                     "name": "Symulakrum",
@@ -640,7 +640,7 @@
                 },
                 "Lantern (Hooded)": {
                     "name": "Latarnia (Zakryta)",
-                    "description": "<p>Latarnia rzuca jasne światło i potrzebuje 0,5 litra oleju, aby działać przez 6 godzin. Latarnia punktowa emituje światło w stożku o długości 60 stóp (i przyćmione światło w kolejnych 60 stóp). Zakryta Latarnia rzuca światło w promieniu 30 stóp (i słabsze światło w promieniu kolejnych 30 stóp) i jest wyposażona w okiennice, które można zamknąć, aby zablokować światło. Zamknięcie lub otwarcie okiennic wymaga akcji Interakcji.</p>"
+                    "description": "<p>Latarnia daje jasne światło i zużywa 1 pintę oleju na 6 godzin świecenia. Latarnia kierunkowa rzuca jasne światło w stożku o długości 60 stóp, a na kolejnych 60 stopach daje słabe światło. Latarnia zakryta daje jasne światło w promieniu 30 stóp i słabe światło na kolejnych 30 stopach. Ma przesłony, które można zamknąć, by zasłonić światło. Otwarcie lub zamknięcie przesłon wymaga Interakcji.</p>"
                 },
                 "cBW0pTUJgpGbQTuZ": {
                     "name": "Długi Miecz"
@@ -885,13 +885,13 @@
                 },
                 "Misdirection (At Will, Self Only)": {
                     "name": "Misdirection (At Will, Self Only)",
-                    "description": "<p>You reshape the magic aura of one creature or object to resemble that of another. You designate one target as the primary target and the other as the secondary target. Effects that would detect auras on the primary target instead detect the same types of auras from the secondary target. A creature reading the aura can attempt to disbelieve the illusion. You can Dismiss the spell from up to a mile away.</p>",
+                    "description": "<p>Zmieniasz magiczną aurę stworzenia lub przedmiotu, by przypominała aurę innego stworzenia lub przedmiotu. Jeden z celów wyznaczasz jako główny, a drugi jako pomocniczy. Efekty, które wykryłyby aury celu głównego, wykrywają zamiast nich aury tego samego rodzaju pochodzące od celu pomocniczego. Stworzenie odczytujące aurę może spróbować przejrzeć iluzję. Możesz Odwołać zaklęcie z odległości do mili.</p>",
                     "duration": "do twoich następnych codziennych przygotowań",
                     "target": "na siebie",
                     "time": "1 minuta"
                 },
                 "Outcast's Curse (At Will)": {
-                    "name": "Klątwa Wygnańca (Do woli)",
+                    "name": "Klątwa Wygnańca (do woli)",
                     "description": "<p>Nakładasz na cel klątwę, przez którą sama jego obecność drażni i odpycha innych. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na cel.</p>\n<p><strong>Sukces</strong> Przez 10 minut przy każdym teście Oszustwa, Dyplomacji, Zastraszania lub Występów cel musi rzucić dwukrotnie i przyjąć gorszy wynik. Początkowe nastawienie napotykanych stworzeń do celu jest o jeden stopień gorsze (np. @UUID[Compendium.pf2e.conditionitems.Item.I1ffBVISxLr2gC4u]{Nieprzyjazny} zamiast @UUID[Compendium.pf2e.conditionitems.Item.fuG8dgthlDWfWjIA]{Obojętny}).</p>\n<p><strong>Porażka</strong> Jak przy sukcesie, ale efekt jest trwały.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale początkowe nastawienie napotykanych stworzeń do celu jest o dwa stopnie gorsze.</p>"
                 },
                 "Suggestion (At Will)": {
@@ -915,7 +915,7 @@
                     "name": "Telepatia 100 stóp"
                 },
                 "Hatred of Red": {
-                    "name": "Hatred of Red",
+                    "name": "Nienawiść do Czerwieni",
                     "description": "<p>Pairakas hate the color red. They won't wear the color or willingly enter any place painted red. Given a choice, they'll attack a creature wearing red first.</p>\n<p>If barred from expressing their displeasure toward the color by force or some magical effect, they take @Damage[2d6[mental]] damage at the end of their turn.</p>"
                 },
                 "Bubonic Plague": {
@@ -927,7 +927,7 @@
                     "description": "<p>The pairaka can take the appearance of any Small or Medium humanoid or animal. This doesn't change their Speed or their attack and damage modifiers with the Strikes, but it might change the damage type their strikes deal.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
                 },
                 "Tormenting Dreams": {
-                    "name": "Tormenting Dreams",
+                    "name": "Dręczące Sny",
                     "description": "<p><strong>Frequency</strong> once per day</p>\n<hr />\n<p><strong>Effect</strong> The pairaka torments a sleeping creature within 100 feet with visions of betrayals by loved ones and friends. The target must attempt a @Check[will|dc:25] save, with the effects of the @UUID[Compendium.pf2e.spells-srd.Item.Uqj344bezBq3ESdq]{Koszmar} spell.</p>"
                 }
             }
@@ -1035,7 +1035,7 @@
             "descriptionHazard": "<p>Ten niebezpiecznie niestabilny stos różnych towarów ma 7 stóp wysokości i 10 stóp szerokości.</p>",
             "items": {
                 "Collapse": {
-                    "name": "Rozpadanie się",
+                    "name": "Osunięcie Stosu",
                     "description": "<p><strong>Wyzwalacz</strong> Istota próbuje wspiąć się lub usunąć przedmiot ze ściany lub ściana doznaje silnego uderzenia.</p>\n<hr />\n<p><strong>Efekt</strong> Ściana zapada się, zadając @Damage[2d8[bludgeoning]] obrażenia istotom znajdującym się na niej lub w promieniu 10 stóp od niej. Istota, której powiedzie się rzut obronny @Check[reflex|dc:18|traits:damaging-effect], otrzymuje połowę obrażeń i stacza się z drogi w losowym kierunku. W przypadku sukcesu krytycznego, nie otrzymuje żadnych obrażeń i może wybrać kierunek.</p>"
                 }
             }
@@ -1275,7 +1275,7 @@
                     "description": "<p>Zikritrax recharges his Avalanche Breath whenever he scores a critical hit with a Strike.</p>"
                 },
                 "Rock Tunneler": {
-                    "name": "Tunel Skalny",
+                    "name": "Drążenie w Skale",
                     "description": "<p>Zikritrax can burrow through solid stone at a Speed of 20 feet. He can leave a tunnel if he desires, but he usually doesn't.</p>"
                 },
                 "Swallow Whole": {

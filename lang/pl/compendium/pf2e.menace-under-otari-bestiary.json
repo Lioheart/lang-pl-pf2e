@@ -552,7 +552,7 @@
                     "description": "<p>Jeśli gargulec leci, a jakaś istota porusza się na sąsiednie pole pod nim, gargulec może użyć swojej reakcji, aby wykonać Atak Pazurami przeciwko tej istocie.</p>"
                 },
                 "Statue": {
-                    "name": "Statua",
+                    "name": "Posąg",
                     "description": "<p>Do następnego użycia akcji, gargulec wydaje się być posągiem. Stworzenie musi odnieść sukces w @Check[perception|dc:32] aby dowiedzieć się, że posąg jest naprawdę stworzeniem.</p>"
                 }
             }
@@ -1711,7 +1711,7 @@
             "routine": "<p>Each turn, the walls use 1 action. Roll a [[/gmr 1d10 #Routine Result]]{d10} and look up the result on the following list to determine which action the walls uses that round.</p><p><strong>1–4 Single Target</strong> The walls lash out at a random hero in the room. Roll a [[/gmr 1d4 #Random Hero]]{d4} and count to the number you rolled, starting with the player on your left, to determine which hero gets attacked. The shadow lash is a ranged Strike with +10 to hit. On a hit, it deals @Damage[2d6[void]] damage (doubled on a critical hit as normal).</p><p><strong>5–7 Wall Barrage</strong> The shadow arms lunge out from their respective wall, assaulting any one near an active wall. This hits any creature within 10 feet of an active wall (within 10 feet of a shadow hand on the map), dealing @Damage[2d6[void]|options:area-damage] damage. Each hero must attempt a @Check[reflex|dc:15|basic|options:area-effect] save, taking no damage on a critical success, half damage on a success, full damage on a failure, and double damage on a critical failure.</p><p><strong>8–9 Split Assault</strong> The shadows lash out against one half of the room. Roll [[/gmr 1d20 #Even Western Half, Odd Eastern Half]]{any die}. If the result is even, they assault the western half; otherwise, they assault the eastern half. This deals @Damage[2d6[void]|options:area-damage] damage to each creature in that half of the room, and each hero must attempt a @Check[reflex|dc:15|basic|options:area-effect] save.</p><p><strong>10 Overwhelming Assault</strong> Like the split assault attack, but it targets everyone in the room.</p>",
             "items": {
                 "Shadow Lash": {
-                    "name": "Shadow Lash",
+                    "name": "Bicz Cienia",
                     "description": "<p><em>Note: This Strike can only be used with the <strong>Single Target</strong> result of the Shadow Walls' routine.</em></p>"
                 }
             }

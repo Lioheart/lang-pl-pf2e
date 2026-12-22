@@ -621,6 +621,19 @@ Nazwy 31 postaci i stworzeń z [bloga Paizo](lang/pl/compendium/pf2e.blog-bestia
 
 Na karcie Rt5rrmna zachowaj pisownię `b9000`, `g7ujik`, `Rt5rrmn Yyumn` i `Yidsfh`. Opis Yidsfh odwołuje się do dwóch Ataków g7ujik. Dodatkowy Pogłos pozwala użyć reakcji „Ale ja jestem uroczy!” jeszcze raz.
 
+## Krwawi Lordowie
+
+Nazwy 191 kart z [Krwawych Lordów](lang/pl/compendium/pf2e.blood-lords-bestiary.json) znajdziesz w dziale „Bestiariusz – Krwawi Lordowie” w [indeksie EN → PL](glossary.json). W starszych przygodach nazwa na karcie czasem różni się od nazwy zdolności lub efektu w obecnym kompendium.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Create Spawn | Stworzenie Sługi / Stworzenie Pomiotu | Wampir może przejąć kontrolę nad ofiarą Picia Krwi. Odpowiednikiem tej zdolności w słowniku rodowym jest `(Vampire, True) Create Servitor`. Ofiara charghara zachowuje wolną wolę. U niego stosuj „Stworzenie Pomiotu”. |
+| Touch of Corruption | Dotyk Zepsucia | Ghul Antypaladyn i Seldeg Bheldis mają warianty „przeciwko żywym” i „leczenie”. Odsyłacze w obu opisach prowadzą do efektu Dotyku Pustki. |
+| Soul Ward / Consume Soul / Ravenous Breath Weapon | Osłona Dusz / Pożarcie Duszy / Żarłoczne Zionięcie | Osłona Urbulinex ma własną pulę do 150 PW. Pożarcie Duszy i Żarłoczne Zionięcie mogą ją uzupełnić. |
+| Claw / Tentacle Transfer | Szczypce / Przekazanie do Macek | Chuul Zombie i chuul z Krypt Abominacji chwytają szczypcami. U Urbulinex `Claw` to Pazur. |
+| Choking Tethers / Shadow Tether | Duszące Pętle / Pętla Cienia | Pierwsza nazwa oznacza całą pułapkę. Każda Pętla Cienia ma 2 akcje i może używać Zaciskania. |
+| Collapse | Zawalenie / Osunięcie Stosu | Zawalają się most i skarbiec. Osunięcie Stosu dotyczy Chwiejnego Stosu Kości. Zdolność szkieletów zachowuje nazwę „Rozpadanie się”. |
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |

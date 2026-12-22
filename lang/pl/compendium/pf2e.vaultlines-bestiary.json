@@ -539,7 +539,7 @@
         "Cern": {
             "name": "Cern",
             "blurb": "Variant vault builder",
-            "speedsDetails": "ziemny ślizg",
+            "speedsDetails": "przenikanie przez ziemię",
             "languagesDetails": "telepatia 300 stóp",
             "items": {
                 "Arcane Prepared Spells": {
@@ -558,7 +558,7 @@
                     "name": "Translokacja (do woli)"
                 },
                 "Earthbind (At Will)": {
-                    "name": "Wiązanie Ziemią (Do woli)"
+                    "name": "Wiązanie Ziemią (do woli)"
                 },
                 "Shatter (At Will)": {
                     "name": "Strzaskanie (do woli)"
@@ -1026,9 +1026,9 @@
         },
         "Etumult": {
             "name": "Etumult",
-            "publicNotes": "<p>In ancient times, a cabal of primalists imbued an amalgam of beasts with both supernatural might and a hatred of magic itself, hoping to achieve a potent weapon for use against arcane spellcasters. Effective beyond expectation, the first leydroths broke free and turned on their creators. Worse, the leydroths bred true, and these reclusive predators have long outlived their original creators.</p>\n<p>Leydroths look like distorted, apelike felines with many-branching horns growing from the backs of their heads. Their thickly muscled limbs end in glowing claws.</p>",
+            "publicNotes": "<p>W zamierzchłych czasach tajne bractwo adeptów magii pierwotnej połączyło kilka bestii w jedną istotę i tchnęło w nią nadprzyrodzoną moc oraz nienawiść do samej magii. Bractwo liczyło, że zyska potężną broń przeciw czarującym władającym magią tajemną. Skuteczność tej broni przerosła wszelkie oczekiwania. Pierwsze leydrothy wyrwały się na wolność i zwróciły przeciw swoim twórcom. Co gorsza, potomstwo leydrothów dziedziczyło cechy rodziców. Twórcy tych stroniących od towarzystwa drapieżników od dawna już nie żyją, a leydrothy wciąż istnieją.</p>\n<p>Leydrothy przypominają pokraczne kotowate o małpich kształtach. Z tyłu głowy wyrastają im wielokrotnie rozgałęzione rogi, a potężnie umięśnione kończyny wieńczą jarzące się pazury.</p>",
             "blurb": "Variant leydroth",
-            "acDetails": "or 36 vs. non-magical",
+            "acDetails": "lub 36 przeciwko atakom niemagicznym",
             "allSavesBonus": "premia statusowa +2 do wszystkich rzutów obronnych przeciwko magii",
             "items": {
                 "Primal Innate Spells": {
@@ -1044,33 +1044,33 @@
                     "name": "Pazur"
                 },
                 "Horn Sweep": {
-                    "name": "Horn Sweep"
+                    "name": "Zamaszysty Cios Rogami"
                 },
                 "Magic Sense": {
                     "name": "Wyczucie Magii",
-                    "description": "<p>The leydroth detects the source and school of each source of magic within 60 feet as an imprecise sense.</p>"
+                    "description": "<p>Za pomocą zmysłu nieprecyzyjnego leydroth wykrywa każde źródło magii w promieniu 60 stóp i rozpoznaje jej szkołę.</p>"
                 },
                 "+2 Status to All Saves vs. Magic": {
                     "name": "Premia statusowa +2 do wszystkich rzutów obronnych przeciwko magii"
                 },
                 "36 AC vs. Non-Magical": {
-                    "name": "36 AC vs. Non-Magical"
+                    "name": "KP 36 przeciwko atakom niemagicznym"
                 },
                 "Menace to Magic": {
-                    "name": "Menace to Magic",
-                    "description": "<p><strong>Trigger</strong> A creature within 60 feet Casts a Spell</p>\n<hr />\n<p><strong>Effect</strong> The leydroth attempts an @Check[intimidation] check to counteract the triggering spell.</p>"
+                    "name": "Postrach Magii",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie w promieniu 60 stóp Rzuca Zaklęcie.</p>\n<hr />\n<p><strong>Efekt</strong> Leydroth wykonuje test @Check[intimidation], by przeciwdziałać temu zaklęciu.</p>"
                 },
                 "Dispelling Roar": {
-                    "name": "Dispelling Roar",
-                    "description": "<p>The leydroth unleashes a bestial roar that reverberates within a @Template[emanation|distance:30]. It rolls an Intimidation check and compares the result to the Will DC of each creature in the area, with the effects of @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralizacja}.</p>\n<p>It also uses this result to attempt to counteract each spell or magical effect in the area, plus one item or effect on each creature in the area, with the effects of @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii}.</p>\n<p>The leydroth can't use Dispelling Roar again for [[/gmr 1d4 #Recharge Dispelling Roar]]{1d4 rounds}.</p>"
+                    "name": "Rozpraszający Ryk",
+                    "description": "<p>Leydroth wydaje zwierzęcy ryk, który rozbrzmiewa na obszarze @Template[emanation|distance:30]. Wykonuje test Zastraszania i porównuje wynik ze ST Woli każdego stworzenia w tym obszarze, stosując efekty akcji @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralizacja}.</p>\n<p>Za pomocą tego samego wyniku próbuje też przeciwdziałać każdemu zaklęciu i efektowi magicznemu w obszarze, a także jednemu przedmiotowi lub efektowi na każdym stworzeniu w obszarze, zgodnie z zasadami zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii}.</p>\n<p>Leydroth nie może ponownie użyć Rozpraszającego Ryku przez [[/gmr 1d4 #Odnowienie Rozpraszającego Ryku]]{1k4 rund}.</p>"
                 },
                 "Dispelling Strike": {
                     "name": "Atak Rozpraszający",
-                    "description": "<p><strong>Frequency</strong> once per round</p>\n<p><strong>Trigger</strong> The leydroth hits a creature, object, or spell effect with a Strike</p>\n<hr />\n<p><strong>Effect</strong> The leydroth casts its innate @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii}, targeting one effect on the creature struck.</p>"
+                    "description": "<p><strong>Częstotliwość</strong> raz na rundę</p>\n<p><strong>Wyzwalacz</strong> Leydroth trafia Atakiem stworzenie, przedmiot lub efekt zaklęcia.</p>\n<hr />\n<p><strong>Efekt</strong> Leydroth rzuca swoje wrodzone zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii}, obierając za cel jeden efekt działający na trafione stworzenie.</p>"
                 },
                 "Spell Feedback": {
-                    "name": "Spell Feedback",
-                    "description": "<p>Any time a leydroth counteracts a spell or item, the spell's caster or the creature holding the item takes @Damage[8d6[mental]] damage (@Check[will|dc:38|basic] save).</p>"
+                    "name": "Sprzężenie Zwrotne Zaklęcia",
+                    "description": "<p>Za każdym razem, gdy leydroth skutecznie przeciwdziała zaklęciu lub przedmiotowi, rzucający zaklęcie lub stworzenie trzymające przedmiot otrzymuje @Damage[8d6[mental]] obrażeń (@Check[will|dc:38|basic]).</p>"
                 }
             }
         },
@@ -1933,11 +1933,11 @@
                     "description": "<p>When Nyssaveth deals void damage to a living creature with her jaws Strike, she gains 20 temporary Hit Points and the creature must succeed at a @Check[fortitude|dc:43|options:area-effect] save or become @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2}. Further damage dealt by her jaws Strike increases the enfeebled condition value by 2 on a failed save, to a maximum of @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 4}.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wBFtXxByOza6N9hs]{Effect: Drain Vigor}</p>"
                 },
                 "Ghost Bane": {
-                    "name": "Ghost Bane",
+                    "name": "Zguba Duchów",
                     "description": "<p>Nyssaveth's Strikes affect incorporeal creatures with the effects of a @UUID[Compendium.pf2e.equipment-srd.Item.JQdwHECogcTzdd8R]{Runa Niematerialnego Dotyku} property rune, and her jaws deal an additional 8d6 force damage to undead.</p>"
                 },
                 "Vicious Criticals": {
-                    "name": "Złośliwe Trafienia Krytyczne",
+                    "name": "Okrutne Trafienia Krytyczne",
                     "description": "<p>The ravener treats an attack roll as a critical hit on a roll of 19 or 20, as long as the attack roll was a success. Additionally, whenever the ravener makes a critical hit with one of their Strikes, the target must succeed on a @Check[fortitude|dc:42|options:inflicts:drained] save or gain the @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1} condition. If the target already has a drained value of greater than 0, their drained value instead increases by 1, to a maximum of drained 4. Whenever the ravener applies drain to a creature in this way, their soul ward gains @Damage[5[healing]]{5 Hit Points}.</p>"
                 },
                 "Void Breath": {
@@ -3417,7 +3417,7 @@
                     "description": "<p>A creature that initiates direct contact with Yig's thoughts (such as via a spell like @UUID[Compendium.pf2e.spells-srd.Item.9BnhadUO8FMLmeZ3]{Sondowanie Umysłu} or @UUID[Compendium.pf2e.spells-srd.Item.KHnhPHL4x1AQHfbC]{Czytanie Umysłu}, but not simply via telepathic conversation) must succeed at a @Check[will|dc:46|options:inflicts:confused,inflicts:stupefied] save or become @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2} and @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} for 1 minute (or for an unlimited duration on a critical failure).</p>"
                 },
                 "Immortal": {
-                    "name": "Immortal",
+                    "name": "Nieśmiertelność",
                     "description": "<p>Yig doesn't need to eat, drink, or breathe, nor does he age. If Yig is reduced to 0 HP, his body dies and decays normally, but he is reborn 3 months later or on the next equinox, whichever comes first, hatching from the egg of a venomous serpent (although not necessarily on the same planet). He spends the following year in the form of this venomous snake, after which he sheds his skin and emerges once again as Yig, repeating this cycle as often as necessary if he dies again as a snake during that year. Typically, Yig does not hold grudges against those who slew him, but this is not always the case.</p>"
                 },
                 "Mythic Resilience (Fortitude)": {

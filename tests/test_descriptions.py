@@ -295,6 +295,33 @@ class DescriptionTests(unittest.TestCase):
         self.assertEqual(wraps["rules"]["0"]["label"], wraps["rules"]["1"]["title"])
         self.assertEqual(monk["Greater Ghost Charge"]["name"], monk["Ghost Charge (Greater)"]["name"])
 
+    def test_blood_lords_abilities(self):
+        root = ROOT / "lang/pl/compendium"
+        entries = read(root / "pf2e.blood-lords-bestiary.json")["entries"]
+        families = read(ROOT / "glossary.json")["Bestiariusz – Słownik Zdolności Rodowych"]
+        ravener = entries["Urbulinex"]
+        for ability in ("Cowering Fear", "Discorporate", "Soul Ward", "Consume Soul", "Vicious Criticals"):
+            self.assertEqual(families[f"(Ravener) {ability}"].split(") ", 1)[1],
+                             ravener["items"][ability]["name"])
+        self.assertEqual(ravener["hpDetails"], ravener["items"]["Soul Ward"]["name"])
+        core = read(root / "pf2e.pathfinder-monster-core-2.json")["entries"]
+        husk = core["Ravener Husk"]["name"]
+        self.assertEqual(husk, "Powłoka Pożeracza Dusz")
+        self.assertIn("{" + husk.replace("Powłoka", "Powłoką") + "}",
+                      ravener["items"]["Soul Ward"]["description"])
+
+        vaults = read(root / "pf2e.abomination-vaults-bestiary.json")["entries"]
+        for ability in ("Claw", "Tentacle Transfer", "Tremorsense (Imprecise) 30 feet"):
+            self.assertEqual(entries["Zombie Chuul"]["items"][ability]["name"],
+                             vaults["Voidbracken Chuul"]["items"][ability]["name"])
+        self.assertNotEqual(entries["Zombie Chuul"]["items"]["Claw"]["name"],
+                            ravener["items"]["Claw"]["name"])
+
+        for actor in ("Ghoul Antipaladin", "Seldeg Bheldis"):
+            spell = entries[actor]["items"]["Touch of Corruption"]
+            variants = {v["name"] for v in spell["spellVariants"].values()}
+            self.assertEqual(variants, {f"{spell['name']} (przeciwko żywym)", f"{spell['name']} (leczenie)"})
+
     def test_repeated_bestiary_descriptions(self):
         # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.
         root = ROOT / "lang"

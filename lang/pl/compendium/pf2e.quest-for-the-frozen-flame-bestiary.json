@@ -234,7 +234,7 @@
                 },
                 "Padded Armor": {
                     "name": "Przeszywalnica",
-                    "description": "<p>Ta zbroja to po prostu warstwa ciężkiego, pikowanego materiału, ale czasami jest używana, ponieważ jest tak tania. Wyściełany pancerz jest łatwiejszy do uszkodzenia i zniszczenia niż inne rodzaje pancerzy. Ciężka zbroja jest dostarczana z wyściełanym pancerzem wliczonym w cenę, choć traci on cechę komfortu, gdy jest noszony pod ciężką zbroją. Możesz nosić tylko ten wyściełany pancerz lub podkład do spania, jeśli twój ciężki pancerz zostanie zniszczony lub gdy nie nosisz pełnego ciężkiego pancerza. Pozwala to zachować dostrojoną zbroję i korzystać z mocy run na powiązanej zbroi ciężkiej, ale nikt inny nie może nosić zbroi ciężkiej bez wyściełanego podkładu.</p>"
+                    "description": "<p>Ta prosta zbroja z grubej, pikowanej tkaniny znajduje nabywców dzięki niskiej cenie. Przeszywalnicę łatwiej uszkodzić lub zniszczyć niż inne rodzaje zbroi. Cena ciężkiej zbroi obejmuje zakładaną pod spód przeszywalnicę, która traci cechę „komfortowa”, gdy nosisz ją pod ciężką zbroją. Do snu możesz założyć samą przeszywalnicę, także tę służącą za podkład pod zbroję. Możesz ją też nosić, gdy ciężka zbroja ulegnie zniszczeniu lub z innego powodu nie zakładasz całego zestawu. Pozwala ci to zachować dostrojenie do zbroi i korzystać z mocy wszystkich run wyrytych na ciężkiej zbroi z tego zestawu. Bez przeszywalnicy nikt inny nie może nosić twojej ciężkiej zbroi.</p>"
                 },
                 "UIzEQKR9ybtGXVUY": {
                     "name": "Cargo Hook"
@@ -257,8 +257,8 @@
                     "name": "Tajemne Zaklęcia Skupienia"
                 },
                 "Enervation": {
-                    "name": "Podrażnienie",
-                    "description": "<p>Extending a finger, you fire a beam of void energy that weakens the life force of any creature it touches. Each living creature in the line must attempt a Fortitude save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes @Damage[(floor(@item.rank/2))d8[persistent,void]] damage.</p>\n<p><strong>Failure</strong> The creature takes @Damage[(floor(@item.rank/2)*2)d8[persistent,void]] damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}.</p>\n<p><strong>Critical Failure</strong> The creature takes @Damage[(floor(@item.rank/2)*2)d8[persistent,void]] damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 2} and @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Doomed 1}.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The persistent void damage increases by 1d8 on a success, or by 2d8 on a failure or critical failure.</p>"
+                    "name": "Wycieńczenie",
+                    "description": "<p>Wyciągając palec, wystrzeliwujesz wiązkę energii pustki, która osłabia moc życiową każdej istoty, której dotknie. Każda żywa istota znajdująca się na linii strzału musi wykonać rzut obronny na Wytrwałość.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje @Damage[(floor(@item.rank/2))d8[persistent,void]] trwałych obrażeń od pustki.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje @Damage[(floor(@item.rank/2)*2)d8[persistent,void]] trwałych obrażeń od pustki i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 1}.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje @Damage[(floor(@item.rank/2)*2)d8[persistent,void]] trwałych obrażeń od pustki i zyskuje stany @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 2} oraz @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Potępiony 1}.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Trwałe obrażenia od pustki wzrastają o 1k8 w przypadku sukcesu albo o 2k8 w przypadku porażki lub krytycznej porażki.</p>"
                 },
                 "Envenom Companion": {
                     "name": "Trujący Towarzysz",
@@ -277,8 +277,8 @@
                     "cost": "czarny onyks (patrz tabela 7-1)"
                 },
                 "Animate Dead": {
-                    "name": "Animate Dead",
-                    "description": "<p>Your magic dredges up a corpse or skeleton and fills it with necromantic life, and you force the dead to fight at your command. You summon a common creature that has the undead trait and whose level is -1; this creature gains the summoned trait. Heightening the spell increases the maximum level of creature you can summon.</p>\n<hr />\n<p><strong>Heightened (2nd)</strong> Level 1.</p>\n<p><strong>Heightened (3rd)</strong> Level 2.</p>\n<p><strong>Heightened (4th)</strong> Level 3.</p>\n<p><strong>Heightened (5th)</strong> Level 5.</p>\n<p><strong>Heightened (6th)</strong> Level 7.</p>\n<p><strong>Heightened (7th)</strong> Level 9.</p>\n<p><strong>Heightened (8th)</strong> Level 11.</p>\n<p><strong>Heightened (9th)</strong> Level 13.</p>\n<p><strong>Heightened (10th)</strong> Level 15.</p>"
+                    "name": "Ożywienie Umarłych",
+                    "description": "<p>Za pomocą magii wydobywasz z ziemi zwłoki lub szkielet, ożywiasz je mocą nekromancji i zmuszasz zmarłego do walki na twój rozkaz. Przyzywasz powszechne stworzenie poziomu –1 z cechą nieumarły. Zyskuje ono cechę przywołany. Wzmocnienie zaklęcia podnosi maksymalny poziom stworzenia, które możesz przyzwać.</p>\n<hr />\n<p><strong>Wzmocnienie (2.)</strong> Poziom 1.</p>\n<p><strong>Wzmocnienie (3.)</strong> Poziom 2.</p>\n<p><strong>Wzmocnienie (4.)</strong> Poziom 3.</p>\n<p><strong>Wzmocnienie (5.)</strong> Poziom 5.</p>\n<p><strong>Wzmocnienie (6.)</strong> Poziom 7.</p>\n<p><strong>Wzmocnienie (7.)</strong> Poziom 9.</p>\n<p><strong>Wzmocnienie (8.)</strong> Poziom 11.</p>\n<p><strong>Wzmocnienie (9.)</strong> Poziom 13.</p>\n<p><strong>Wzmocnienie (10.)</strong> Poziom 15.</p>"
                 },
                 "Boost Eidolon": {
                     "name": "Doładowanie Eidolona",
@@ -348,8 +348,8 @@
                     "name": "Boskie Zaklęcia Skupienia"
                 },
                 "Enervation": {
-                    "name": "Podrażnienie",
-                    "description": "<p>Extending a finger, you fire a beam of void energy that weakens the life force of any creature it touches. Each living creature in the line must attempt a Fortitude save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes @Damage[(floor(@item.rank/2))d8[persistent,void]] damage.</p>\n<p><strong>Failure</strong> The creature takes @Damage[(floor(@item.rank/2)*2)d8[persistent,void]] damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}.</p>\n<p><strong>Critical Failure</strong> The creature takes @Damage[(floor(@item.rank/2)*2)d8[persistent,void]] damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 2} and @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Doomed 1}.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The persistent void damage increases by 1d8 on a success, or by 2d8 on a failure or critical failure.</p>"
+                    "name": "Wycieńczenie",
+                    "description": "<p>Wyciągając palec, wystrzeliwujesz wiązkę energii pustki, która osłabia moc życiową każdej istoty, której dotknie. Każda żywa istota znajdująca się na linii strzału musi wykonać rzut obronny na Wytrwałość.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje @Damage[(floor(@item.rank/2))d8[persistent,void]] trwałych obrażeń od pustki.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje @Damage[(floor(@item.rank/2)*2)d8[persistent,void]] trwałych obrażeń od pustki i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 1}.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje @Damage[(floor(@item.rank/2)*2)d8[persistent,void]] trwałych obrażeń od pustki i zyskuje stany @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 2} oraz @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Potępiony 1}.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Trwałe obrażenia od pustki wzrastają o 1k8 w przypadku sukcesu albo o 2k8 w przypadku porażki lub krytycznej porażki.</p>"
                 },
                 "Drain Life": {
                     "name": "Wyssanie Życia",
@@ -534,7 +534,7 @@
             "items": {
                 "Padded Armor": {
                     "name": "Przeszywalnica",
-                    "description": "<p>Ta zbroja to po prostu warstwa ciężkiego, pikowanego materiału, ale czasami jest używana, ponieważ jest tak tania. Wyściełany pancerz jest łatwiejszy do uszkodzenia i zniszczenia niż inne rodzaje pancerzy. Ciężka zbroja jest dostarczana z wyściełanym pancerzem wliczonym w cenę, choć traci on cechę komfortu, gdy jest noszony pod ciężką zbroją. Możesz nosić tylko ten wyściełany pancerz lub podkład do spania, jeśli twój ciężki pancerz zostanie zniszczony lub gdy nie nosisz pełnego ciężkiego pancerza. Pozwala to zachować dostrojoną zbroję i korzystać z mocy run na powiązanej zbroi ciężkiej, ale nikt inny nie może nosić zbroi ciężkiej bez wyściełanego podkładu.</p>"
+                    "description": "<p>Ta prosta zbroja z grubej, pikowanej tkaniny znajduje nabywców dzięki niskiej cenie. Przeszywalnicę łatwiej uszkodzić lub zniszczyć niż inne rodzaje zbroi. Cena ciężkiej zbroi obejmuje zakładaną pod spód przeszywalnicę, która traci cechę „komfortowa”, gdy nosisz ją pod ciężką zbroją. Do snu możesz założyć samą przeszywalnicę, także tę służącą za podkład pod zbroję. Możesz ją też nosić, gdy ciężka zbroja ulegnie zniszczeniu lub z innego powodu nie zakładasz całego zestawu. Pozwala ci to zachować dostrojenie do zbroi i korzystać z mocy wszystkich run wyrytych na ciężkiej zbroi z tego zestawu. Bez przeszywalnicy nikt inny nie może nosić twojej ciężkiej zbroi.</p>"
                 },
                 "TB0ri9VyOKQ0khqx": {
                     "name": "Maczuga"
@@ -858,7 +858,7 @@
             "descriptionHazard": "Tunel się zawalił, zasypując przejście kamieniami.",
             "items": {
                 "Collapse": {
-                    "name": "Rozpadanie się",
+                    "name": "Zawalenie",
                     "description": "<p><strong>Wyzwalacz</strong> Stworzenie wkracza do niestabilnego tunelu</p><hr />\n<p><strong>Efekt</strong> Tunel zawala się, zadając stworzeniu, które wywołało to zdarzenie, oraz wszystkim stworzeniom w obszarze <strong>A2</strong> obrażenia w wysokości @Damage[(4d8+10)[bludgeoning]] (@Check[reflex|dc:21|basic]). W przypadku nieudanego rzutu obronnego istota, która wywołała zdarzenie, zostaje @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiona} ([[/act escape dc=21]]). Zawalenie się tunelu całkowicie blokuje tunel (obszar <strong>A2</strong>), uniemożliwiając przejście.</p>"
                 }
             }
@@ -1603,7 +1603,7 @@
                 },
                 "Blink Charge": {
                     "name": "Migająca Szarża",
-                    "description": "<p>You propel yourself through the fabric of space to deal a blow carrying the momentum of your teleportation. You teleport to an empty space adjacent to a creature you can see within range, then make a Strike against the creature with a weapon you're wielding. The Strike deals damage, plus an extra 2d8 force damage, depending on the result of your Strike.</p>\n<hr />\n<p><strong>Critical Success</strong> Double damage, plus after the Strike, you can teleport the target into an empty space up to 5 feet away from its current position. The new space must be on the ground if it started on the ground, in the air if it was flying, and so on.</p>\n<p><strong>Success</strong> The Strike deals full damage.</p>\n<p><strong>Failure</strong> The Strike deals no damage, but the target takes @Damage[1d8[force]] damage.</p>\n<p><strong>Critical Failure</strong> The Strike deals no damage, and you take 1d8 force damage.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The spell's range increases by 60 feet, and any force damage the spell deals is increased by @Damage[1d8[force]].</p>"
+                    "description": "<p>Przebijasz się przez osnowę przestrzeni, by wykorzystać pęd teleportacji do zadania ciosu. Teleportujesz się na wolne pole obok widocznego stworzenia w zasięgu, po czym wykonujesz przeciwko niemu Atak dzierżoną bronią. Zależnie od wyniku Atak zadaje zwykłe obrażenia oraz 2k8 dodatkowych obrażeń od mocy.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zadajesz podwójne obrażenia. Po Ataku możesz teleportować cel na wolne pole oddalone do 5 stóp od jego obecnej pozycji. Jeśli stał na ziemi, nowe pole musi być na ziemi, jeśli leciał – w powietrzu itd.</p>\n<p><strong>Sukces</strong> Atak zadaje pełne obrażenia.</p>\n<p><strong>Porażka</strong> Atak nie zadaje obrażeń, ale cel otrzymuje @Damage[1d8[force]] obrażeń.</p>\n<p><strong>Krytyczna Porażka</strong> Atak nie zadaje obrażeń, a ty otrzymujesz 1k8 obrażeń od mocy.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Zasięg zaklęcia wzrasta o 60 stóp, a wszystkie zadawane przez nie obrażenia od mocy wzrastają o @Damage[1d8[force]].</p>"
                 },
                 "Dimension Door": {
                     "name": "Drzwi Wymiarów",
@@ -1615,7 +1615,7 @@
                 },
                 "Weapon Storm": {
                     "name": "Burza Ostrzy",
-                    "description": "<p>You swing a weapon you're holding, and the weapon magically multiplies into duplicates that swipe at all creatures in either a @Template[cone|distance:30] or an @Template[emanation|distance:10]. This flurry deals four dice of damage to creatures in the area. This damage has the same type as the weapon and uses the same die size. Determine the die size as if you were attacking with the weapon; for instance, if you were wielding a two-hand weapon in both hands, you'd use its two-hand damage die.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The target takes half damage.</p>\n<p><strong>Failure</strong> The target takes full damage.</p>\n<p><strong>Critical Failure</strong> The target takes double damage and is subject to the weapon's critical specialization effect.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> Add another damage die.</p>"
+                    "description": "<p>Wykonujesz zamach trzymaną bronią. Magicznie powielone kopie broni tną wszystkie stworzenia w wybranym obszarze (@Template[cone|distance:30] lub @Template[emanation|distance:10]). Ta nawałnica zadaje cztery kości obrażeń tego samego typu i z użyciem tego samego rozmiaru kości co broń. Ustal rozmiar kości tak, jak przy ataku tą bronią. Jeśli na przykład trzymasz oburącz broń o cesze dwuręczna, użyj kości obrażeń wskazanej przez tę cechę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Cel otrzymuje pełne obrażenia.</p>\n<p><strong>Krytyczna Porażka</strong> Cel otrzymuje podwójne obrażenia i podlega efektowi specjalizacji krytycznej broni.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Dodaj jedną kość obrażeń.</p>"
                 },
                 "Earthbind": {
                     "name": "Wiązanie Ziemią",
@@ -1703,7 +1703,7 @@
                 },
                 "Wall of Wind": {
                     "name": "Ściana Wiatru",
-                    "description": "<p>You create a barrier of gusting winds that hinders anything moving through it. The wall of swirling winds is 5 feet thick, 60 feet long, and 30 feet high. The wall stands vertically, but you can shape its path. Though the wall of wind distorts the air, it does not hamper sight. The wall has the following effects.</p>\n<ul>\n<li>Ammunition from physical ranged attacks-such as arrows, bolts, sling bullets, and other objects of similar size-can't pass through the wall. Attacks with bigger ranged weapons, such as javelins, take a -2 circumstance penalty to their attack rolls if their paths pass through the wall. Massive ranged weapons and spell effects that don't create physical objects pass through the wall with no penalty.</li>\n<li>The wall is difficult terrain to creatures attempting to move overland through it. Gases, including creatures in gaseous form, can't pass through the wall.</li>\n<li>A creature that attempts to fly through the wall using a move action must attempt a Fortitude save.</li>\n</ul>\n<hr />\n<p><strong>Critical Success</strong> The creature can move through the wall normally this turn.</p>\n<p><strong>Success</strong> The flying creature can move through the wall this turn, but the wall is difficult terrain.</p>\n<p><strong>Failure</strong> The wall stops the movement of the flying creature, and any remaining movement from its current action is wasted.</p>\n<p><strong>Critical Failure</strong> As failure, and the creature is pushed 10 feet away from the wall.</p>"
+                    "description": "<p>Tworzysz barierę z porywistych wiatrów, która utrudnia przedostanie się na drugą stronę. Ściana wirującego powietrza ma 5 stóp grubości, 60 stóp długości i 30 stóp wysokości. Stoi pionowo, ale możesz dowolnie kształtować jej przebieg. Choć wprawia powietrze w ruch, nie ogranicza widoczności. Ściana wywołuje poniższe efekty.</p>\n<ul>\n<li>Amunicja używana w fizycznych atakach dystansowych, taka jak strzały, bełty, pociski do procy i podobnej wielkości przedmioty, nie może przeniknąć przez ścianę. Rzuty na atak większą bronią dystansową, taką jak oszczepy, otrzymują karę okolicznościową –2, jeśli tor lotu przecina ścianę. Masywna broń dystansowa i efekty zaklęć, które nie tworzą fizycznych przedmiotów, przechodzą przez ścianę bez kary.</li>\n<li>Dla stworzeń próbujących przejść przez ścianę po ziemi stanowi ona trudny teren. Gazy nie mogą przeniknąć przez ścianę. Dotyczy to również stworzeń pod wpływem zaklęcia Forma Gazowa.</li>\n<li>Stworzenie próbujące przelecieć przez ścianę w ramach akcji ruchu musi wykonać rzut obronny na Wytrwałość.</li>\n</ul>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Stworzenie może w tej turze normalnie przemieszczać się przez ścianę.</p>\n<p><strong>Sukces</strong> Latające stworzenie może w tej turze przemieszczać się przez ścianę, ale stanowi ona dla niego trudny teren.</p>\n<p><strong>Porażka</strong> Ściana zatrzymuje latające stworzenie. Przepada cały niewykorzystany ruch z bieżącej akcji.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, a ponadto stworzenie zostaje odepchnięte o 10 stóp od ściany.</p>"
                 },
                 "Endure Elements": {
                     "name": "Endure Elements",
@@ -2671,7 +2671,7 @@
                     "description": "<p>The blindheim can't vocalize and is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} until its neck injuries heal.</p>"
                 },
                 "Spotlight": {
-                    "name": "Spotlight",
+                    "name": "Światło Reflektorów",
                     "description": "<p>Bright light shines from the blindheim's eyes in a @Template[emanation|distance:30] (also creating dim light to 60 feet). Each creature in the bright light when the blindheim uses this action, or who enters it while the light continues, must attempt a @Check[fortitude|dc:18] save. It is then temporarily immune for 1 hour. This light remains until the blindheim dims its eyes by using this action again.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} for 1 round.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} for [[/gmr 1d4 #rounds]]{1d4 rounds}.</p>\n<p><strong>Critical Failure</strong> The creature is Blinded for 1 hour.</p>"
                 }
             }
@@ -3034,7 +3034,7 @@
                 },
                 "Slow": {
                     "name": "Spowolnienie",
-                    "description": "<p>Zombie jest na stałe @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} i nie może używać reakcji.</p>"
+                    "description": "<p>Zombie ma na stałe stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} i nie może używać reakcji.</p>"
                 },
                 "Dual Tusks": {
                     "name": "Podwójne Kły",
@@ -3068,7 +3068,7 @@
                 },
                 "Slow": {
                     "name": "Spowolnienie",
-                    "description": "<p>Zombie jest na stałe @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} i nie może używać reakcji.</p>"
+                    "description": "<p>Zombie ma na stałe stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} i nie może używać reakcji.</p>"
                 },
                 "Furious Charge": {
                     "name": "Wściekła Szarża",

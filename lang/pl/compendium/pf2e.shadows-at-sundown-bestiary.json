@@ -149,7 +149,7 @@
         "Aliriel": {
             "name": "Aliriel",
             "blurb": "Female human strigoi necromancer",
-            "hpDetails": "odbudowa trumny, szybkie leczenie 15, leczenie pustką",
+            "hpDetails": "odrodzenie w trumnie, szybkie leczenie 15, leczenie pustką",
             "items": {
                 "Wizard Spells Prepared": {
                     "name": "Zaklęcia Czarodzieja Przygotowywane"
@@ -772,8 +772,8 @@
                     "description": "<p>Utrudniasz celowi teleportację i podróże między wymiarami. Kotwica Wymiarów próbuje przeciwdziałać każdemu efektowi teleportacji oraz każdemu efektowi, który przeniósłby cel na inny plan. Czas trwania zaklęcia zależy od wyniku rzutu obronnego celu na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Efekt trwa 1 minutę.</p>\n<p><strong>Porażka</strong> Efekt trwa 10 minut.</p>\n<p><strong>Krytyczna Porażka</strong> Efekt trwa 1 godzinę.</p>"
                 },
                 "Remove Curse": {
-                    "name": "Remove Curse",
-                    "description": "<p>Your touch grants a reprieve to a cursed creature. You attempt to counteract one curse afflicting the target. If the curse comes from a cursed item or other external source, a success indicates that the target creature can rid itself of the cursed item, but it doesn't remove the curse from the item.</p>",
+                    "name": "Zdjęcie Klątwy",
+                    "description": "<p>Twoim dotykiem niesiesz ulgę przeklętemu stworzeniu. Próbujesz przeciwdziałać jednej z ciążących na celu klątw. Jeśli jej źródłem jest przeklęty przedmiot lub inny czynnik zewnętrzny, sukces pozwala celowi pozbyć się przeklętego przedmiotu. Sam przedmiot nadal jest przeklęty.</p>",
                     "target": "1 stworzenie",
                     "time": "10 minut"
                 },
@@ -790,8 +790,8 @@
                     "cost": "czarny onyks (patrz tabela 7-1)"
                 },
                 "Gentle Repose": {
-                    "name": "Gentle Repose",
-                    "description": "<p>The targeted corpse doesn't decay, nor can it be transformed into an undead. If the corpse is subject to a spell that requires the corpse to have died within a certain amount of time (for example, raise dead), do not count the duration of gentle repose against that time. This spell also prevents ordinary bugs and pests (such as maggots) from consuming the body.</p>\n<hr />\n<p><strong>Heightened (5th)</strong> The spell's duration is unlimited, but the spell takes one more action to cast and requires a material component and a cost (embalming fluid worth 6 gp).</p>"
+                    "name": "Łagodny Spoczynek",
+                    "description": "<p>Zwłoki będące celem zaklęcia nie rozkładają się i nie można ich przemienić w nieumarłego. Jeśli zostaną objęte zaklęciem, które wymaga, by od śmierci nie upłynęło więcej niż określony czas (na przykład Wskrzeszeniem Umarłych), pomiń przy obliczaniu tego czasu okres działania Łagodnego Spoczynku. Zaklęcie chroni też ciało przed zjedzeniem przez zwykłe owady i szkodniki, takie jak larwy much.</p>\n<hr />\n<p><strong>Wzmocnienie (5.)</strong> Zaklęcie trwa bez ograniczeń, ale do jego rzucenia potrzeba jednej dodatkowej akcji oraz składnika materialnego. Musisz też ponieść koszt w postaci płynu do balsamowania o wartości 6 sz.</p>"
                 },
                 "See Invisibility": {
                     "name": "Widzenie Niewidzialności",
@@ -870,7 +870,7 @@
                     "description": "<p>All strigoi possess the following weaknesses:</p><ul><li><p><strong>Revulsion</strong> Strigoi are uncomfortable near mirrors or sources of bright light. Only a strigoi's shadow reflects in a mirror, and this often compels them to cover or destroy mirrors in their presence rather than risk their true nature being displayed. A strigoi can't voluntarily come within 10 feet of a brandished mirror or source of bright light. To brandish a mirror or light source, a creature must Interact to do so for 1 round (similar to Raising a Shield). If the strigoi involuntarily comes within 10 feet of a brandished mirror or light source, they gain the @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Ucieczka} condition, running from the brandished object until they end an action beyond 10 feet. After 1 round of being exposed to the subject of their revulsion, a strigoi can attempt a @Check[will|dc:25] save as a single action, which has the concentrate trait. On a success, they overcome their revulsions for [[/gmr 1d6 #Overcome Revulsions Duration]]{1d6 rounds} (or 1 hour on a critical success). A strigoi can move normally around mirrors or bright light sources that are not brandished, although doing so causes them discomfort that can be noticed with a successful Perception check to [[/act sense-motive]].</p></li><li><p><strong>Sunlight</strong> When exposed to direct sunlight, a strigoi immediately becomes @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} and falls to the ground. They appear to be dead: they don't breathe, their body temperature matches their surroundings, and they don't react to pain or other stimuli. A successful @Check[perception|against:reflex] check against the strigoi's Reflex DC is enough to note one anomaly: the shadow cast by their \"dead\" body shifts and moves slightly, its edges twisting and active. Certain detection spells, senses like lifesense, and the \"corpse\" taking damage from vitality energy still function normally and could reveal the truth without a successful Perception check. Viewing the \"corpse\" in a mirror's reflection can also reveal the truth, for only the body's shadow reflects. While in sunlight and unconscious, the strigoi loses their resistance to physical damage. If the strigoi takes enough damage that they would be reduced to 0 Hit Points, their body quickly decomposes, and the strigoi is destroyed.</p></li><li><p><strong>Water Revulsion</strong> A strigoi cannot cross a significant source of running water (such as a creek, river, or waves on a seashore). A strigoi capable of flight can cross running water provided they approach no closer than 10 feet to the liquid's surface. If forced into running water against their will, the strigoi becomes @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 2} and gains the fleeing condition as long as they remain in the water. At the end of any turn in which the strigoi remains in running water, they must succeed at a @Check[flat|dc:5] or be destroyed.</p>\n</li></ul>"
                 },
                 "Create Spawn": {
-                    "name": "Stworzenie Pomiotu",
+                    "name": "Stworzenie Sługi",
                     "description": "<p>If a creature dies after being reduced to 0 HP by Drink Essence or Domain of Dusk, the vampire can turn this victim into a vampire by donating some of its own blood to the victim and burying the victim in earth for 3 nights.</p>\n<p>If the new vampire is lower level than its creator, it is under the creator's control. If a vampire controls too many spawn at once (as determined by the GM), strong-willed spawn can free themselves by succeeding at a @Check[will|against:will|name:Escape Thralldom] saving throw against the vampire's Will DC.</p>\n<p>A victim that is 8th level or higher becomes a strigoi servant, while a lower-level victim instead becomes a moroi vampire</p>"
                 },
                 "Dominate": {

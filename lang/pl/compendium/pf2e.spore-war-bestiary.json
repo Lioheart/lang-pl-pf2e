@@ -464,7 +464,7 @@
                     "description": "<p>A creature hit by the devasance's void hand strike must attempt a @Check[fortitude|dc:37] save.</p><hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes on the appearance of a rotted or nearly skeletal undead version of itself and becomes @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1} for 1 round. If the target assumes another shape through a polymorph effect, it continues to look undead in its new shape. This change in appearance persists for 10 minutes.</p>\n<p><strong>Failure</strong> As success, but with an unlimited duration. Healing effects on the target restore only half the Hit Points they normally would.</p>\n<p><strong>Critical Failure</strong> As failure, but @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 2}. If a living creature dies while under the effects of this curse, their soul is transformed into a devasance upon death. The creature cannot be restored to life, nor can its soul move on to the afterlife, until it is slain again as a devasance.</p>"
                 },
                 "Void Ray": {
-                    "name": "Void Ray",
+                    "name": "Promień Pustki",
                     "description": "<p>The devasance emits a ray of void energy from its chest in a @Template[type:line|distance:60]. Living creatures in this area take @Damage[7d6[void]|options:area-damage] damage (@Check[fortitude|dc:37|basic|options:area-effect,inflicts:enfeebled] save, plus @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} on a failure, or @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} on a critical failure; the condition has an unlimited duration in either case).</p>"
                 }
             }
@@ -1061,7 +1061,7 @@
                     "description": "<p>If an invidiak attempts to possess a creature and the creature rolls a critical success on its saving throw to resist @UUID[Compendium.pf2e.spells-srd.Item.wU6hNzK8Yfqdmc8m]{Opętanie}, or if an invidiak's <em>possession</em> of a creature is ended prematurely, such as via a successful @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii}, the invidiak takes @Damage[6d6[mental]] damage and cannot use <em>possession</em> for 24 hours.</p>"
                 },
                 "Share Pain": {
-                    "name": "Share Pain",
+                    "name": "Dzielenie Bólu",
                     "description": "<p><strong>Trigger</strong> A creature within 30 feet of the invidiak deals damage to the invidiak</p><hr /><p><strong>Effect</strong> An echo of the invidiak's pain lashes out at the triggering creature, dealing an amount of nonlethal mental damage equal to half the damage the invidiak took from the triggering attack (@Check[will|dc:25|basic] save). On a critical failure, the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}.</p>"
                 },
                 "Favored Host": {
@@ -1117,7 +1117,7 @@
             "name": "Irshandi",
             "blurb": "Variant female siabrae",
             "hpDetails": "leczenie pustką, odrodzenie",
-            "speedsDetails": "ziemny ślizg",
+            "speedsDetails": "przenikanie przez ziemię",
             "items": {
                 "Primal Prepared Spells": {
                     "name": "Pierwotne Zaklęcia Przygotowane"
@@ -1477,7 +1477,7 @@
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Whenever the troop Strides, they first Form Up as a free action to condense into a 20-foot-by-20-foot area (minus any missing squares), then moves up to their Speed. This works just like a Gargantuan creature moving; for instance, if any square of the troop enters difficult terrain, the extra movement cost applies to the whole troop.</p>"
+                    "description": "<p>Ilekroć oddział wykonuje Bieg, najpierw używa Ustawienia w Szyku w ramach darmowej akcji, by skupić się na obszarze o wymiarach 20 na 20 stóp (pomniejszonym o brakujące pola), po czym porusza się na odległość do swojej Szybkości. Obowiązują zasady ruchu Ogromnego stworzenia. Na przykład jeśli choć jedno pole oddziału wejdzie na trudny teren, dodatkowy koszt ruchu dotyczy całego oddziału.</p>"
                 },
                 "Troop Spellcasting": {
                     "name": "Rzucanie Zaklęć przez Oddział",
@@ -2186,7 +2186,7 @@
                     "name": "Nieskrępowany Ruch (stałe)"
                 },
                 "Earthbind (At Will)": {
-                    "name": "Wiązanie Ziemią (Do woli)"
+                    "name": "Wiązanie Ziemią (do woli)"
                 },
                 "Dispel Magic (At Will)": {
                     "name": "Rozproszenie Magii (do woli)"
@@ -2625,7 +2625,7 @@
                     "description": "<p>If the Python dies, he consumes souls stored within his scales and returns to life as if subject to a successful @UUID[Compendium.pf2e.spells-srd.Item.kqhPt9344UkcGVYO]{Wskrzeszenie} ritual in area <strong>C5</strong> of the Amaranthine Oubliette [[/gmr 1d10 #Days]] days later. The Python can't use Consuming Resurrection again for 9 years.</p>"
                 },
                 "Consume Soul": {
-                    "name": "Pochłonięcie Duszy",
+                    "name": "Pożarcie Duszy",
                     "description": "<p><strong>Frequency</strong> once per hour</p><hr /><p><strong>Effect</strong> The Python consumes a soul that is trapped in one of his scales or is adjacent to, then gains 150 temporary Hit Points for 1 hour. A soul consumed in this way can only be restored to life by a rank 10 spell, an artifact, or divine intervention.</p>"
                 },
                 "Fast Swallow": {
@@ -3047,7 +3047,7 @@
                     "description": "<p>If an invidiak attempts to possess a creature and the creature rolls a critical success on its saving throw to resist @UUID[Compendium.pf2e.spells-srd.Item.wU6hNzK8Yfqdmc8m]{Opętanie}, or if an invidiak's possession of a creature is ended prematurely, such as via a successful @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii}, the invidiak takes @Damage[9d6[mental]] damage and cannot use possession for 24 hours.</p>\n<p>See Iravalinn's Fight for Control reaction.</p>"
                 },
                 "Share Pain": {
-                    "name": "Share Pain",
+                    "name": "Dzielenie Bólu",
                     "description": "<p><strong>Trigger</strong> A creature within 30 feet of the invidiak deals damage to the invidiak</p><hr /><p><strong>Effect</strong> An echo of the invidiak's pain lashes out at the triggering creature, dealing an amount of nonlethal mental damage equal to half the damage the invidiak took from the triggering attack (@Check[will|dc:33|basic] save). On a critical failure, the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}.</p>"
                 },
                 "Favored Host": {
