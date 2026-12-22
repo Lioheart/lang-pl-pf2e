@@ -79,7 +79,7 @@
                 },
                 "Hunting Spider Venom": {
                     "name": "Jad Pająka Myśliwskiego",
-                    "description": "<p>Jad ten niszczy mechanizmy obronne celu, pomagając pająkowi w zdobyciu ofiary.</p>\n<hr />\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> Interkacja (Zranienie)</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:21]</p>\n<p><strong>Maksymalny Czas Trwania</strong> 6 rund</p>\n<p><strong>Etap 1</strong> @Damage[1d10[poison]] i @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} (1 runda)</p>\n<p><strong>Etap 2</strong> @Damage[1d12[poison]], @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} i odsłonięty (1 runda)</p>\n<p><strong>Etap 3</strong> obrażenia @Damage[2d6[poison]], niezdarny 2 i odsłonięty (1 runda)</p>"
+                    "description": "<p>Ten jad osłabia obronę ofiary, ułatwiając pająkowi schwytanie zdobyczy.</p>\n<hr />\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> Interakcja (zranienie)</p>\n<p><strong>Rzut obronny</strong> @Check[fortitude|dc:21]</p>\n<p><strong>Maksymalny czas trwania</strong> 6 rund</p>\n<p><strong>Etap 1</strong> @Damage[1d10[poison]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} (1 runda)</p>\n<p><strong>Etap 2</strong> @Damage[1d12[poison]] obrażeń, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} i Odsłonięty (1 runda)</p>\n<p><strong>Etap 3</strong> @Damage[2d6[poison]] obrażeń, Niezdarny 2 i Odsłonięty (1 runda)</p>"
                 },
                 "NX8lNLnQxqAbuWfi": {
                     "name": "Krótki Miecz"
@@ -332,8 +332,8 @@
                 },
                 "Delay Consequence": {
                     "name": "Opóźnienie Konsekwencji",
-                    "description": "<p><strong>Trigger</strong> A creature or object within range is hit by an attack.</p>\n<hr />\n<p>You transpose the moment that the target would be injured to later in its timestream. Roll damage normally, but do not reduce Hit Points or apply any other effects of the attack until the spell's duration has elapsed. When the spell ends, the target is immediately affected by the attack, taking damage and being affected by any additional effects. You can Dismiss this spell.</p>",
-                    "target": "wyzwalające stworzenie"
+                    "description": "<p><strong>Wyzwalacz</strong> Atak trafia stworzenie lub przedmiot w zasięgu.</p>\n<hr />\n<p>Przesuwasz w przyszłość chwilę, w której cel miałby ucierpieć. Wykonaj rzut na obrażenia jak zwykle, ale do końca działania zaklęcia nie odejmuj PW ani nie stosuj innych efektów ataku. Gdy zaklęcie się kończy, cel natychmiast otrzymuje obrażenia od ataku i podlega wszystkim jego dodatkowym efektom. Możesz Odwołać to zaklęcie.</p>",
+                    "target": "stworzenie wyzwalające reakcję"
                 },
                 "Harm": {
                     "name": "Krzywda",
@@ -554,11 +554,11 @@
                 },
                 "Three-Headed Strike": {
                     "name": "Atak Trzema Głowami",
-                    "description": "<p>Chimera wykonuje Atak smoczymi szczękami, lwimi szczękami i kozimi rogami, każdy z karą -2, celując w inne stworzenie. Te ataki liczą się jako jeden w kontekście kary za wielokrotny atak, a kara nie zwiększa się, dopóki chimera nie wykona wszystkich trzech ataków.</p>"
+                    "description": "<p>Chimera wykonuje po jednym Ataku smoczymi szczękami, lwimi szczękami i kozimi rogami, każdy z karą –2 i przeciwko innemu stworzeniu. Na potrzeby kary chimery za wielokrotny atak te Ataki liczą się jako jeden atak, a kara wzrasta dopiero po wykonaniu wszystkich trzech.</p>"
                 },
                 "Triple Opportunity": {
                     "name": "Potrójna Okazja",
-                    "description": "<p>Chimera zyskuje 2 dodatkowe reakcje w każdej rundzie, które może wykorzystać tylko do wykonania Ataków Okazyjnych. Musi użyć innej głowy do każdej reakcji i nie może użyć więcej niż jednej w odpowiedzi na tę samą akcję wyzwalającą. Jeśli straci jedną ze swoich głów, traci również jedną z tych dodatkowych reakcji.</p>"
+                    "description": "<p>Chimera zyskuje co rundę 2 dodatkowe reakcje, które może wykorzystać wyłącznie na Ataki Okazyjne. Do każdej reakcji musi użyć innej głowy. Na tę samą akcję wyzwalającą może zareagować tylko raz. Tracąc głowę, traci również jedną z tych dodatkowych reakcji.</p>"
                 }
             }
         },
@@ -1256,7 +1256,7 @@
                     "description": "<p>Znikąd pojawia się pnącze pokryte lepkim sokiem, które wystrzeliwuje z twojej dłoni i oplata cel. Wykonaj rzut na atak zaklęciem przeciw celowi.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Przez 1 rundę cel ma stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} i ponosi karę okolicznościową –10 stóp do wszystkich Szybkości. Może podjąć próbę Uwolnienia przeciw twojemu ST zaklęć, by usunąć karę i stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony}.</p>\n<p><strong>Sukces</strong> Przez 1 rundę cel ponosi karę okolicznościową –10 stóp do wszystkich Szybkości. Może podjąć próbę Uwolnienia przeciw twojemu ST zaklęć, by usunąć karę.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.TwtUIEyenrtAbeiX]{Efekt Zaklęcia: Oplątujące Pnącze}</p>\n<p><strong>Porażka</strong> Zaklęcie nie działa na cel.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Efekty utrzymują się przez 2 rundy.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Efekty utrzymują się przez 1 minutę.</p>"
                 },
                 "Wand of Heal (Level 1)": {
-                    "name": "Różdżka Leczenia (Ranga 1)",
+                    "name": "Różdżka Leczenia (ranga 1)",
                     "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Leczenie}</p><hr /><p>Ta pałeczka ma około stopy długości i zawiera jedno zaklęcie. Jej wygląd zwykle nawiązuje do zaklęcia, które w niej zamknięto.</p>\n<p><strong>Aktywacja</strong> Rzuć Zaklęcie</p>\n<p><strong>Częstotliwość</strong> raz dziennie oraz po przeciążeniu</p>\n<hr />\n<p><strong>Efekt</strong> Rzucasz zaklęcie na wskazanym poziomie.</p>\n<p><strong>Wymagania Wytwarzania</strong> Zapewnij rzucenie zaklęcia na podanym poziomie.</p>\n<hr />\n<p><em>Aby utworzyć zwój lub różdżkę z wybranym zaklęciem, przeciągnij to zaklęcie z kompendium lub przeglądarki kompendiów do ekwipunku postaci gracza, BN lub aktora typu Łup.</em></p>"
                 },
                 "Tk02ZQD8uRFjH5Bn": {
@@ -1604,7 +1604,7 @@
                     "description": "<p>The glass elephant is affected by the @UUID[Compendium.pf2e.spells-srd.Item.1xbFBQDRs0hT5xZ9]{Strzaskanie} spell as though it were an unattended object.</p>"
                 },
                 "Dual Tusks": {
-                    "name": "Podwójne Kły",
+                    "name": "Podwójne Uderzenie Ciosami",
                     "description": "<p>The glass elephant makes two tusk Strikes, each against a different creature. This counts as one attack for the elephant's multiple attack penalty, and the penalty doesn't increase until after both attacks.</p>"
                 },
                 "Trample": {
@@ -1923,7 +1923,7 @@
         "I": {
             "name": "I",
             "blurb": "Genderless alien entity of unknown provenance",
-            "languagesDetails": "nie może mówić w żadnym języku; telepatia 100 stóp",
+            "languagesDetails": "nie mówi w żadnym języku, telepatia 100 stóp",
             "items": {
                 "Primal Innate Spells": {
                     "name": "Pierwotne Zaklęcia Wrodzone"
@@ -1951,7 +1951,7 @@
                     "name": "Dziób"
                 },
                 "Tremorsense (Imprecise) 30 feet": {
-                    "name": "Wyczucie Drgań (Nieprecyzyjne) 30 stóp"
+                    "name": "Wyczucie Drgań (nieprecyzyjne) 30 stóp"
                 },
                 "Telepathy 100 feet": {
                     "name": "Telepatia 100 stóp"
@@ -2567,7 +2567,7 @@
                     "name": "Ogień Alchemiczny"
                 },
                 "Blaze of Glory": {
-                    "name": "Blaze of Glory",
+                    "name": "Blask Chwały",
                     "description": "<p><strong>Trigger</strong> The Powderkeg Punk takes fire damage</p>\n<p>The Powderkeg Punk @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralizes} the creature that dealt the fire damage. Demoralize loses the auditory trait and gains the visual trait, and the Powderkeg Punk doesn't take a penalty if the creature doesn't understand their language. The Powderkeg Punk can use this reaction even if the triggering damage reduced the Punk to 0 Hit Points.</p>"
                 },
                 "Bombing Run": {
@@ -2602,7 +2602,7 @@
                     "name": "Pistolet Skałkowy"
                 },
                 "Blaze of Glory": {
-                    "name": "Blaze of Glory",
+                    "name": "Blask Chwały",
                     "description": "<p><strong>Trigger</strong> The Powderkeg Punk takes fire damage</p>\n<p>The Powderkeg Punk @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralizes} the creature that dealt the fire damage. Demoralize loses the auditory trait and gains the visual trait, and the Powderkeg Punk doesn't take a penalty if the creature doesn't understand their language. The Powderkeg Punk can use this reaction even if the triggering damage reduced the Punk to 0 Hit Points.</p>"
                 },
                 "Gut Shot": {
@@ -2633,7 +2633,7 @@
                     "name": "Skrzydło"
                 },
                 "Tremorsense (Imprecise) 30 feet": {
-                    "name": "Wyczucie Drgań (Nieprecyzyjne) 30 stóp"
+                    "name": "Wyczucie Drgań (nieprecyzyjne) 30 stóp"
                 },
                 "Dirt Breath": {
                     "name": "Dirt Breath",
@@ -2734,7 +2734,7 @@
                     "name": "Skrzydło"
                 },
                 "Tremorsense (Imprecise) 30 feet": {
-                    "name": "Wyczucie Drgań (Nieprecyzyjne) 30 stóp"
+                    "name": "Wyczucie Drgań (nieprecyzyjne) 30 stóp"
                 },
                 "Dirt Breath": {
                     "name": "Dirt Breath",
@@ -2885,7 +2885,7 @@
                     "name": "Macka"
                 },
                 "Magic Sense (Imprecise) 30 feet": {
-                    "name": "Wyczucie Magii (Nieprecyzyjne) 30 stóp",
+                    "name": "Wyczucie Magii (nieprecyzyjne) 30 stóp",
                     "description": "<p>The scarecophagus detects the presence of magic items and spell effects within 30 feet as an imprecise sense.</p>"
                 },
                 "Despair": {
@@ -3294,7 +3294,7 @@
             "disable": "<p>@Check[thievery|dc:26|name:Disconnect the wire|traits:hazard,complex,mechanical,trap] (Trained) to disconnect the wire to the counterweight, preventing it from falling, or @Check[crafting|dc:20|name:Create a counteragent|traits:hazard,complex,mechanical,trap,alchemical,action:craft] (Alchemical Crafting) to create a counteragent to the sleeping gas</p>",
             "reset": "<p>The gas must be manually reloaded.</p>",
             "routine": "<p>(1 action) Each round on its initiative count, the trap pumps more sleeping gas into the room. Any breathing creature in the room is exposed to the toxin. If a creature acts before the trap on the first round, it has the option of holding its breath to postpone breathing in the poison-holding one's breath after the trap's first action has no effect, since the air in the creature's lungs is already tainted. The trap functions for 1 minute before all the gas is expended, after which it rapidly decays over the next minute. Opening the door to an adjacent room cuts the remaining time it takes for the gas to decay in half but exposes creatures in that room as well.</p>",
-            "stealth": "<p>(Ekspercki)</p>",
+            "stealth": "<p>(ekspert)</p>",
             "descriptionHazard": "<p>A mechanical sensor in the desk drawer releases a counterweight in the wall, which slams the door shut and opens the sleeping gas tank under the bed, allowing gas to fill the air-tight room with a hissing sound.</p>",
             "items": {
                 "Slam Door": {
@@ -3412,11 +3412,11 @@
                     "description": "<p>30 feet. The Claws of Time's eyes glow balefully, causing painful but bloodless wounds to rip open in the body of a creature that meets its awful gaze. When a creature ends its turn in the aura's emanation, it takes @Damage[6d6[slashing]] damage (@Check[fortitude|dc:29|basic] save).</p>\n<p>A creature that critically succeeds at its save is temporarily immune for 24 hours.</p>"
                 },
                 "Vulnerable to Curved Space": {
-                    "name": "Wrażliwy na Zakrzywioną Przestrzeń",
-                    "description": "<p>Gdy ogar Tindalosa nie znajduje się w pobliżu kąta strukturalnego o wartości 90º (lub ostrzejszego), jego odporność na obrażenia fizyczne zostaje zablokowana, a on sam dostaje @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Nie może wyleczyć się z tego stanu, ale za to kończy się automatycznie, gdy ogar ponownie znajdzie się w pobliżu odpowiedniego kąta.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.V60TWjo1G1r5ZtPM]{Efekt: Wrażliwy na Zakrzywioną Przestrzeń}</p>"
+                    "name": "Podatność na Zakrzywioną Przestrzeń",
+                    "description": "<p>Gdy ogar z Tindalos nie sąsiaduje z żadnym elementem konstrukcji tworzącym kąt 90° lub ostrzejszy, jego odporność na obrażenia fizyczne zostaje stłumiona i zyskuje on stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Nie może pozbyć się tych Mdłości, lecz stan ustępuje samoistnie, gdy ogar znów znajdzie się obok odpowiedniego kąta.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.V60TWjo1G1r5ZtPM]{Efekt: Podatność na Zakrzywioną Przestrzeń}</p>"
                 },
                 "Angled Entry": {
-                    "name": "Skrzywione Wejście",
+                    "name": "Przejście przez Kąt",
                     "description": "<p>The Claws of Time casts a 4th-rank @UUID[Compendium.pf2e.spells-srd.Item.VlNcjmYyu95vOUe8]{Translokacja} spell, but it must transport itself into a space adjacent to an angle of 90º (or more acute) in the structure or environment around it. This means the hound can use <em>dimension door</em> to appear adjacent to any wall or corner in the Cradle of Quartz except for the central geode (area <strong>D16</strong>).</p>\n<p>Once per day, the hound can use this ability to @UUID[Compendium.pf2e.spells-srd.Item.5bTt2CvYHPvaR7QQ]{Planarna Teleportacja} to or from the Dimension of Time, with the same restrictions on what angles next to which it can appear.</p>"
                 }
             }

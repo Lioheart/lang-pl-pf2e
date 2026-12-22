@@ -811,6 +811,54 @@ W [bestiariuszu przygody](lang/pl/compendium/pf2e.gatewalkers-bestiary.json) naz
 | Stargut Hydra / Skymetal Metamorphosis | Hydra Gwiezdnobrzucha / Metamorfoza Gwiezdnego Metalu | W podpisach siedmiu odsyłaczy wystarczą nazwy metali, np. „Adamantyna” i „Sykatyt”. |
 | Warden of Peaks and Skies / Warden's Crown | Strażniczka Szczytów i Niebios / Korona Strażnika | Nazwa postaci uwzględnia żeńskie zaimki w opisach zdolności. Korona Strażnika to wspólna zdolność czworga strażników. |
 
+## Bestiariusz – Kingmaker
+
+| EN | PL | Kontekst |
+| --- | --- | --- |
+| Stolen Lands / Lantern King | Skradzione Ziemie / Król Latarni | Nazwy w opisach postaci, rytuałów i armii. |
+| Bloom Cultist / Monstrous Bloom | Kultysta Wykwitu / Potworny Wykwit | Kult i rytuał rozprzestrzeniający Wykwit. |
+| Numerian Guthallah | Numeriański Guthallath | Pisownia gatunku zgodna z opisem ataku i nazwą Lawina Skalna Guthallatha. |
+| Battlefield Adaptability / Swift Recovery | Adaptacja na Polu Bitwy / Szybki Powrót do Sił | Taktyki armii. |
+| Raging Storm / Feet Fallen | Szalejąca Burza / Wysokość upadku w stopach | Reakcja i podpis rzutu w Burzy Nyrissy. |
+
+## Bestiariusz – Lost Omens
+
+| EN | PL | Kontekst |
+| --- | --- | --- |
+| Archdragon / Spellcaster | Arcysmok / czarujący | Wariant czarujący zachowuje na żetonie nazwę podstawowego wariantu smoka. |
+| Failed Prophet / Kallas Devil | Upadły Prorok / Diablica z Kallas | Nazwy zgodne ze słownikiem zdolności rodowych. |
+| Rune Dragon / Runic Breath | Smok Runiczny / Zionięcie Runami | Typ obrażeń zależy od Zmiennych Run. |
+| Eldritch Interference | Tajemnicze Zakłócenia | Nazwa zgodna z trzema efektami zależnymi od wyniku rzutu obronnego. |
+| Collapsing Structure / Shake Apart | Waląca się Budowla / Wstrząsy | Wariant związany z Ebeshrą. Wzrost ST płaskiego testu zmniejsza ryzyko zawalenia. |
+
+## Bestiariusz – Wrogość
+
+| EN | PL | Kontekst |
+| --- | --- | --- |
+| Malevolence / Haunting Vision | Wrogość / Dręcząca Wizja | Porażka daje Wrogość 1 postaci bez tego stanu. Krytyczna porażka zwiększa jego wartość o 1. |
+| Architect and Hunter / Shackled Memories | Architektka i Łowca / Okowy Wspomnień | Mira Xarwin więzi cel w replice domu z dzieciństwa. Marney strzela do tego samego celu. |
+| Spectral Hand / Haunting Touch | Widmowa Dłoń / Nawiedzający Dotyk | Treść reguły ataku odpowiada opisowi zdolności manifestacji. |
+| Hand Drill / Drill Deeper | Ręczny Świder / Głębsze Wiercenie | Nazwa narzędzia Nilsa jest zarazem nazwą jego ataku. |
+
+## Bestiariusz – Zestaw Nowicjusza
+
+| EN | PL | Kontekst |
+| --- | --- | --- |
+| Menace Under Otari / Secrets of the Unlit Star | Zagrożenie pod Otari / Sekrety Wygasłej Gwiazdy | Wygasła gwiazda i Planetarium Światła pojawiają się też w akcjach przygodowych. |
+| Maul | Rozszarpanie / Ciężki Młot | Lampart wykonuje dwa Ataki pazurami. Ork Dowódca walczy młotem. |
+| Reefclaw / Claw | Rafoskorpiak / Szczypce | Jadem rafoskorpiaka można się zatruć po trafieniu szczypcami. U lamparta Claw oznacza Pazur. |
+| Shadow Walls / Shadow Lash | Ściany Cienia / Bicz Cienia | Wynik 1–4 oznacza Pojedynczy Cel. Wynik 8–9 wymaga wylosowania połowy pomieszczenia. |
+
+## Bestiariusz – Piewca Mitów
+
+| EN | PL | Kontekst |
+| --- | --- | --- |
+| Hero-God / Hero-God Lore | Boski Bohater / Wiedza o Boskich Bohaterach | W Iblydos stosujemy termin z opisów bóstw. Szał Boskiej Bohaterki dotyczy Sophreisty. |
+| Granite Ox / Shaken Loose / Swatted Like Flies | Granitowy Wół / Strząśnięcie / Strąceni jak Muchy | Rzut na Refleks przy Strząśnięciu określa odległość do pokonania, by znaleźć się poza zasięgiem ogona. |
+| The Ketos / Tide Hunter | Ketos / Łowca Pływów | Każda macka ma 60 PW. Łowca Pływów to statek z osobną kartą pojazdu. |
+| Mammoth Squid / Giant Squid | Kałamarnica Kolosalna / Kałamarnica Olbrzymia | Opis pierwszej porównuje ją z mniejszym gatunkiem. |
+| Warshard Spear | Włócznia z Wojennego Odłamka | Pteios ma osobne wpisy broni oraz Ataków wręcz i dystansowego. |
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |

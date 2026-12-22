@@ -1,6 +1,6 @@
 # Postęp tłumaczenia PF2e 8.7.2
 
-Zaznaczone pliki (**59 z 105**) przeszły pełną redakcję z oryginałem. Pozostałe zawierają już polskie teksty i czekają na zakończenie redakcji. [Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.
+Zaznaczone pliki (**64 z 105**) przeszły pełną redakcję z oryginałem. Pozostałe zawierają już polskie teksty i czekają na zakończenie redakcji. [Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.
 
 ## Interfejs (4 z 4)
 
@@ -13,7 +13,7 @@ Zaznaczone pliki (**59 z 105**) przeszły pełną redakcję z oryginałem. Pozos
 
 - [x] [`pf2e._packs-folders.json`](lang/pl/compendium/pf2e._packs-folders.json)
 
-## Kompendia systemu (54 z 100)
+## Kompendia systemu (59 z 100)
 
 - [x] [`pf2e.action-macros.json`](lang/pl/compendium/pf2e.action-macros.json)
 - [x] [`pf2e.actionspf2e.json`](lang/pl/compendium/pf2e.actionspf2e.json)
@@ -50,7 +50,7 @@ Zaznaczone pliki (**59 z 105**) przeszły pełną redakcję z oryginałem. Pozos
 - [x] [`pf2e.bestiary-effects.json`](lang/pl/compendium/pf2e.bestiary-effects.json)
 - [x] [`pf2e.bestiary-family-ability-glossary.json`](lang/pl/compendium/pf2e.bestiary-family-ability-glossary.json)
 
-### Bestiariusze i zbiory BN (20 z 66)
+### Bestiariusze i zbiory BN (25 z 66)
 
 W plikach czekających na redakcję ujednolicono już część powtarzających się nazw i opisów.
 
@@ -74,11 +74,11 @@ W plikach czekających na redakcję ujednolicono już część powtarzających s
 - [x] [`pf2e.hellbreakers-bestiary.json`](lang/pl/compendium/pf2e.hellbreakers-bestiary.json)
 - [x] [`pf2e.hells-destiny-bestiary.json`](lang/pl/compendium/pf2e.hells-destiny-bestiary.json)
 - [x] [`pf2e.howl-of-the-wild-bestiary.json`](lang/pl/compendium/pf2e.howl-of-the-wild-bestiary.json)
-- [ ] [`pf2e.kingmaker-bestiary.json`](lang/pl/compendium/pf2e.kingmaker-bestiary.json)
-- [ ] [`pf2e.lost-omens-bestiary.json`](lang/pl/compendium/pf2e.lost-omens-bestiary.json)
-- [ ] [`pf2e.malevolence-bestiary.json`](lang/pl/compendium/pf2e.malevolence-bestiary.json)
-- [ ] [`pf2e.menace-under-otari-bestiary.json`](lang/pl/compendium/pf2e.menace-under-otari-bestiary.json)
-- [ ] [`pf2e.myth-speaker-bestiary.json`](lang/pl/compendium/pf2e.myth-speaker-bestiary.json)
+- [x] [`pf2e.kingmaker-bestiary.json`](lang/pl/compendium/pf2e.kingmaker-bestiary.json)
+- [x] [`pf2e.lost-omens-bestiary.json`](lang/pl/compendium/pf2e.lost-omens-bestiary.json)
+- [x] [`pf2e.malevolence-bestiary.json`](lang/pl/compendium/pf2e.malevolence-bestiary.json)
+- [x] [`pf2e.menace-under-otari-bestiary.json`](lang/pl/compendium/pf2e.menace-under-otari-bestiary.json)
+- [x] [`pf2e.myth-speaker-bestiary.json`](lang/pl/compendium/pf2e.myth-speaker-bestiary.json)
 - [ ] [`pf2e.night-of-the-gray-death-bestiary.json`](lang/pl/compendium/pf2e.night-of-the-gray-death-bestiary.json)
 - [ ] [`pf2e.npc-gallery.json`](lang/pl/compendium/pf2e.npc-gallery.json)
 - [ ] [`pf2e.one-shot-bestiary.json`](lang/pl/compendium/pf2e.one-shot-bestiary.json)

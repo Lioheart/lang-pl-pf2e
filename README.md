@@ -348,6 +348,26 @@ W PF2e 8.7.2 Kojące Źródło na karcie Strażniczki Szczytów i Niebios liczy 
 
 U Strażnika Lasów i Łąk Zmiana Kształtu wymienia rozmiary Malutki, Mały, Średni i Wielki. W tym samym opisie zasięg 5 stóp przypisano rozmiarom Średniemu i Dużemu. Zachowano obie listy ze źródła.
 
+### Bestiariusz – Kingmaker
+
+Katalog obejmuje również armie i karty towarzyszy na różnych poziomach. Starsze wersje zdolności zachowują zasady z tych kart. W PF2e 8.7.2 dwa opisy Połknięcia w Całości zawierają różnice między formułą a podpisem. U Rezathy formuła ma `2d10+8`, a podpis `2k10+10`. U Niodrhasta kwas w formule ma `3d12`, a w podpisie `2k12`. Zachowano obie wartości z wydania systemu.
+
+### Bestiariusz – Lost Omens
+
+Smoki i ich warianty czarujące mają oddzielne wpisy. Zachowano wspólne nazwy żetonów, różnice w ST i obrażeniach, notatki dla MG oraz przypisanie do folderów. Wariant Walącej się Budowli związany z Ebeshrą ma własne rzuty na liczbę celów i obrażenia.
+
+### Bestiariusz – Wrogość
+
+[Bestiariusz dworu Xarwin](lang/pl/compendium/pf2e.malevolence-bestiary.json) zawiera 12 postaci i 8 zagrożeń. Tabela widm ma 12 wyników. Dręcząca Wizja, Portrety Xarwinów i Nawiedzający Dotyk korzystają z nazwy stanu z [efektów kampanii](lang/pl/compendium/pf2e.campaign-effects.json).
+
+### Bestiariusz – Zestaw Nowicjusza
+
+W [Zagrożeniu pod Otari i Sekretach Wygasłej Gwiazdy](lang/pl/compendium/pf2e.menace-under-otari-bestiary.json) skrót „ZN” oznacza wariant z Zestawu Nowicjusza. Żetony zachowują wiek smoka i kolory koboldzich magów. Podniesienie Tarczy u hobgoblina i gnoma cienia korzysta z efektu ekwipunku.
+
+### Bestiariusz – Piewca Mitów
+
+[Trzy tomy Piewcy Mitów](lang/pl/compendium/pf2e.myth-speaker-bestiary.json) obejmują 68 postaci, 13 zagrożeń i statek Łowca Pływów. W opisie kary wymierzanej przez Amneriona przyjęto pisownię Bothrios zgodną z pozostałymi wzmiankami. W opisie Chóralnego Wycia Omorphosa w źródle brakuje orzeczenia. Premię +2 do rzutu obronnego odczytano jako wskazówkę, że efekt obejmuje też stworzenia niewrażliwe na wycie innych keribosów.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

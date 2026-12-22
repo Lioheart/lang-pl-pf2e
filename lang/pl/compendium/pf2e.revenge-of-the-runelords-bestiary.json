@@ -47,7 +47,7 @@
         "A Falling Star's Memories": {
             "name": "A Falling Star's Memories",
             "disable": "<p>@Check[arcana|dc:40] (master) to unweave the magic left in the wake of the Trinity Star's passage, @Check[thievery|dc:43] (expert) to etch temporary runes to siphon away the magic, or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (8th rank; counteract DC 33) to counteract the magic; three successes are required to disable the trap. Once the PCs are within the trap's overwhelming illusion, they can still attempt these checks to disable it, but the check DCs increase by 2.</p>",
-            "reset": "<p>Pułapka resetuje się automatycznie</p>",
+            "reset": "<p>Pułapka automatycznie uzbraja się ponownie.</p>",
             "routine": "<p><strong>A Voyage Through the Infinite</strong> (1 action) Every round on its turn, the trap inflicts all creatures in the shaft with the perception that they have been hurtling at an unimaginable speed through the vastness of space. The stars are so distant that no indication of movement can be observed or felt beyond that overwhelming mental conviction. At the same time, the creatures feel as if something unimaginably powerful and hungry is chasing them... and gaining on them. Any PC who looks over their shoulder sees that the stars are indeed winking out behind them, as if an immense black object were growing closer or as if the stars themselves were vanishing. While the PC's body is somehow protected by the vastness of space, their minds are not—each PC must attempt a @Check[will|dc:40] save.</p><hr><p><strong>Critical Success</strong> As success below, but the creature also realizes they're reliving the memories of Runelord Xanderghul—like him, they're escaping some sort of horrific fate and are hurtling toward Golarion. The next time this creature achieves a critical success against this trap, they suddenly see Golarion loom large, and as they witness their \"crash\" into the Throne of the Troll King, they suddenly wake, @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, in area <strong>C1</strong> at the heart Xin-Cyrusian. If any other PCs are still trapped in the Falling Star's Memories, a PC in Xin-Cyrusian knows instinctively that they can call out to those trapped PCs—each PC in Xin-Cyrusian who does so reduces the save DC against A Voyage Through the Infinite for those still trapped by 5.</p><p><strong>Success</strong> The creature realizes they're experiencing the path the Trinity Star took through the cosmos and becomes @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}.</p><p><strong>Failure</strong> The creature's grip on reality fades as they experience what seems like years or even decades of hurtling adrift through a vast expanse. The creature becomes @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} for 24 hours or increases the value of their stupefied condition by 1 if they're already stupefied.</p><p><strong>Critical Failure</strong> As failure, but @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2} (or increase the stupefied condition by 2).</p><hr><p><strong>Special</strong> If this trap would cause a creature's stupefied condition to exceed @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 5}, the creature instead \"crashes\" to the ground on the hilltop outside, about ten feet from the Throne of the Troll King. The creature takes @Damage[10d6[bludgeoning]] damage (@Check[reflex|dc:40|basic] save), and their stupefied condition now has an unlimited duration.</p>",
             "stealth": "<p>(ekspert)</p>",
             "descriptionHazard": "<p>The shaft walls vanish and are replaced by an endless field of stars in all direction, as if the viewer were suddenly lost in outer space.</p>",
@@ -186,7 +186,7 @@
                     "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Interplanar Teleport (At Will, Self Only)": {
-                    "name": "Planarna Teleportacja (Do woli, Tylko na siebie)"
+                    "name": "Planarna Teleportacja (do woli, tylko na siebie)"
                 },
                 "Wretched Claw": {
                     "name": "Wretched Claw"
@@ -234,7 +234,7 @@
                     "description": "<p>Time and entropy end all things, even the undead. When the ancient one's Strikes hit a creature with void healing, they deal vitality damage instead of void damage. The ancient one can't use their Strikes to restore Hit Points to living or undead creatures.</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> The ancient one regains an expended spell.</p>"
                 },
                 "Reroll": {
@@ -266,7 +266,7 @@
                     "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Interplanar Teleport (At Will, Self Only)": {
-                    "name": "Planarna Teleportacja (Do woli, Tylko na siebie)"
+                    "name": "Planarna Teleportacja (do woli, tylko na siebie)"
                 },
                 "Wretched Claw": {
                     "name": "Wretched Claw"
@@ -317,7 +317,7 @@
                     "description": "<p>Time and entropy end all things, even the undead. When the ancient one's Strikes hit a creature with void healing, they deal vitality damage instead of void damage. The ancient one can't use their Strikes to restore Hit Points to living or undead creatures.</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> The ancient one regains an expended spell.</p>"
                 },
                 "Reroll": {
@@ -568,7 +568,7 @@
                     "description": "<p><strong>Frequency</strong> once per round</p><hr /><p><strong>Effect</strong> Areelu engages a creature she has @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony} in an embrace or other act of passion, creating an opportunity for a cloud of locusts to enter the creature's body. The creature takes @Damage[5d6[persistent,bleed]] damage and is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} and @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} for as long as they remain sickened.</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> Areelu regains an expended spell slot.</p>"
                 },
                 "Reroll": {
@@ -647,7 +647,7 @@
                 },
                 "Punishing Winds": {
                     "name": "Karzące Wiatry",
-                    "description": "<p>Violent winds and a powerful downdraft fill the area, forming a cyclone. All flying creatures in the area descend 40 feet. The entire area is greater difficult terrain for Flying creatures, and difficult terrain for creatures on the ground or Climbing. Any creature that ends its turn Flying within the area descends 20 feet. Any creature pushed into a surface by this spell's winds takes bludgeoning damage as though it had fallen.</p>\n<p>The squares at the outside vertical edges of the cylinder prevent creatures from leaving. These squares are greater difficult terrain, and a creature attempting to push through must succeed at an Athletics check or Acrobatics check to Maneuver in Flight against your spell DC to get through. A creature that fails ends its current action but can try again.</p>"
+                    "description": "<p>Gwałtowne wiatry i potężny prąd zstępujący wypełniają obszar, tworząc cyklon. Wszystkie latające stworzenia w obszarze opadają o 40 stóp. Cały obszar stanowi bardzo trudny teren dla stworzeń w Locie i trudny teren dla stworzeń na ziemi lub w trakcie Wspinania. Stworzenie, które kończy turę w Locie w obszarze, opada o 20 stóp. Stworzenie ciśnięte przez wichry zaklęcia o jakąkolwiek powierzchnię otrzymuje obrażenia obuchowe jak przy upadku.</p>\n<p>Pola na zewnętrznych pionowych krawędziach walca utrudniają opuszczenie obszaru. Są bardzo trudnym terenem. Aby się przez nie przedrzeć, stworzenie musi zdać test Atletyki lub test Akrobatyki na Manewr w locie przeciwko twojemu ST zaklęć. W razie porażki jego bieżąca akcja się kończy, ale może spróbować ponownie.</p>"
                 },
                 "Dominate (Animals Only)": {
                     "name": "Dominacja (Tylko zwierzęta)"
@@ -703,7 +703,7 @@
                     "name": "Mityczna Moc"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> Baolen regains an expended spell.</p>"
                 },
                 "Retrocognitive Ink": {
@@ -728,7 +728,7 @@
                 },
                 "Control Water": {
                     "name": "Kontrolowanie Wody",
-                    "description": "<p>By imposing your will upon the water, you can raise or lower the level of water in the chosen area by 10 feet. Creatures that have the water trait and that are in the area when you Cast the Spell must attempt a Fortitude save, with the effects of the @UUID[Compendium.pf2e.spells-srd.Item.WsUwpfmhKrKwoIe3]{Spowolnienie} spell.</p>\n<p><strong>Area</strong> 50 feet long by 50 feet wide</p>"
+                    "description": "<p>Narzucasz wodzie swoją wolę i możesz podnieść lub obniżyć jej poziom na wybranym obszarze o 10 stóp. Stworzenia z cechą woda, które znajdują się na tym obszarze, gdy Rzucasz Zaklęcie, muszą wykonać rzut obronny na Wytrwałość. Skutki są takie jak przy zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.WsUwpfmhKrKwoIe3]{Spowolnienie}.</p>\n<p><strong>Obszar</strong> 50 stóp długości i 50 stóp szerokości</p>"
                 },
                 "Truespeech (Constant)": {
                     "name": "Uniwersalna Mowa (stałe)"
@@ -758,7 +758,7 @@
                 },
                 "Spell Effect: Hidden Mind": {
                     "name": "Efekt Zaklęcia: Ukryty Umysł",
-                    "description": "<p>Granted by @UUID[Compendium.pf2e.spells-srd.Item.C2w3YfBKjIRS07DP]{Ukryty Umysł}</p>\n<p>You gain a +4 status bonus to saves against mental effects.</p>"
+                    "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.spells-srd.Item.C2w3YfBKjIRS07DP]{Ukryty Umysł}</p>\n<p>Zyskujesz premię statusową +4 do rzutów obronnych przeciwko efektom mentalnym.</p>"
                 },
                 "Halberd": {
                     "name": "Halabarda"
@@ -800,7 +800,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> If Runelord Belimarius's next action is to cast a cantrip or spell of 8th rank or lower, reduce the number of actions to cast it by 1 (minimum 1 action).</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> Belimarius regains an expended spell.</p>"
                 },
                 "Sacrifice Warshard": {
@@ -922,7 +922,7 @@
                     "description": "<p>Huge, @Damage[(3d10+8)[slashing]], Rupture 35</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.SwallowWhole]</p>"
                 },
                 "Push 15 feet": {
-                    "name": "Pchnięcie 15 stóp"
+                    "name": "Popchnięcie o 15 stóp"
                 }
             }
         },
@@ -1137,7 +1137,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> If Dream Aethusa's next action is to cast a cantrip or a spell that is 6th-rank or lower, reduce the number of actions to cast it by 1 (minimum 1 action).</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> Dream Aethusa regains an expended spell.</p>"
                 },
                 "Remove a Condition": {
@@ -1211,15 +1211,15 @@
                 },
                 "Waterbound": {
                     "name": "Związany Wodą",
-                    "description": "<p>Kiedy tsunami żywiołów nie dotyka wody, jest @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} i nie może używać reakcji.</p>"
+                    "description": "<p>Gdy żywiołacze tsunami nie dotyka wody, ma stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} i nie może wykonywać reakcji.</p>"
                 },
                 "Vortex": {
                     "name": "Wir",
                     "description": "<p>50 stóp.</p>\n<p>Woda w obszarze, będąca połączona z wodnym ciałem tsunami żywiołów, stanowi trudny teren dla istot, próbujących Pływać, jeżeli nie posiadają one cechy wodny.</p>"
                 },
                 "Drench": {
-                    "name": "Zalanie",
-                    "description": "<p>Żywiołak gasi wszystkie ognie w zasięgu @Template[emanation|distance:20].</p>\n<p>Natychmiastowo gasi wszystkie niemagiczne ognie i próbuje przeciwdziałać magicznym ogniom ([[/r 1d20+20 #Drench]]{+20} modyfikator przeciwdziałania).</p>"
+                    "name": "Gaszenie",
+                    "description": "<p>Żywiołak gasi wszystkie ognie w obszarze @Template[emanation|distance:20].</p>\n<p>Niemagiczne ognie gasi automatycznie, a magicznym próbuje przeciwdziałać (modyfikator przeciwdziałania [[/r 1d20+20 #Gaszenie]]{+20}).</p>"
                 },
                 "Mindwarp Ink": {
                     "name": "Mindwarp Ink",
@@ -1288,7 +1288,7 @@
                     "description": "<p>90 feet. @Check[will|dc:30|options:area-effect,inflicts:frightened,inflicts:slowed]</p>\n<p>A creature that critically fails a saving throw against an eron's frightful presence is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} as long as they remain frightened.</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
                 },
                 "Mythic Resilience (Fortitude)": {
-                    "name": "Mythic Resilience (Fortitude)"
+                    "name": "Mityczna Wytrzymałość (Wytrwałość)"
                 },
                 "Reactive Beak": {
                     "name": "Reactive Beak",
@@ -1411,7 +1411,7 @@
                     "description": "<p>Przywódca trolli wydaje z siebie bestialski ryk. Każda istota niebędąca trollem w @Template[emanation|distance:100] musi wykonać rzut obronny @Check[will|dc:29]. Istota uzyskuje tymczasową niewrażliwość na 10 minut.</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Istota nie zostaje dotknięta.</p>\n<p><strong>Sukces</strong> Istota staje się @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszona 1}</p>\n<p><strong>Porażka</strong> Istota staje się @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszona 2}</p>\n<p><strong>Krytyczna porażka</strong> Istota staje się @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszona 3}</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> Gavergash regains an expended spell.</p>"
                 }
             }
@@ -1543,7 +1543,7 @@
                 },
                 "Volcanic Eruption": {
                     "name": "Erupcja Wulkaniczna",
-                    "description": "<p><strong>Area</strong> 5-foot radius, 80-foot-tall cylinder</p>\n<hr />\n<p>The ground opens up, spraying a column of lava high into the air in a vertical cylinder, dealing 14d6 fire damage to creatures in the area. The lava rapidly cools and encases creatures in the area. A creature encased in rock is @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} and takes a -10-foot status penalty to its Speeds. All normal terrain is difficult terrain to a flying creature, and such creatures immediately descend 20 feet the moment they're encased, but they don't take damage from this fall. A creature encased in rock can attempt to @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Uwolnienie} against your spell DC to end the effect. Otherwise, the creature remains encased until it takes a total of 50 damage, freeing it from the rock. Additionally, creatures in the area and those within 5 feet of the lava column automatically take @Damage[(@item.rank -4)d6[fire]] damage from the intense heat, regardless of the results of their saving throws.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8UqFvOCZqecPam4Y]{Spell Effect: Volcanic Eruption}</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is encased.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is encased.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage in the area increases by 2d6, and the damage from the intense heat increases by 1d6.</p>"
+                    "description": "<p><strong>Obszar</strong> Walec o promieniu 5 stóp i wysokości 80 stóp</p>\n<hr />\n<p>Ziemia się rozstępuje i wysoko w powietrze tryska pionowy słup lawy, zadając stworzeniom w obszarze 14k6 obrażeń od ognia. Lawa szybko stygnie, zamykając je w skalnej skorupie. Uwięzione w skale stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} oraz karę statusową –10 stóp do wszystkich Szybkości. Dla uwięzionego latającego stworzenia każdy zwykły teren jest trudnym terenem. W chwili uwięzienia stworzenie natychmiast opada o 20 stóp, ale nie otrzymuje obrażeń od tego upadku. Uwięzione w skale stworzenie może spróbować wykonać akcję @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Uwolnienie} przeciwko twojemu ST zaklęć, aby zakończyć efekt. W przeciwnym razie pozostaje uwięzione, dopóki nie otrzyma łącznie 50 obrażeń, które uwolnią je ze skały. Ponadto stworzenia w obszarze oraz w odległości do 5 stóp od słupa lawy automatycznie otrzymują @Damage[(@item.rank -4)d6[fire]] obrażeń od żaru, niezależnie od wyników rzutów obronnych.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8UqFvOCZqecPam4Y]{Efekt Zaklęcia: Erupcja Wulkaniczna}</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia i zostaje uwięzione w skale.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia i zostaje uwięzione w skale.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia w obszarze wzrastają o 2k6, a obrażenia od żaru o 1k6.</p>"
                 },
                 "Truespeech (Constant)": {
                     "name": "Uniwersalna Mowa (stałe)"
@@ -1558,7 +1558,7 @@
                     "name": "Haste (At Will, Self Only)"
                 },
                 "Acid Grip (At Will)": {
-                    "name": "Acid Grip (At Will)"
+                    "name": "Kwasowy Chwyt (do woli)"
                 },
                 "Environmental Endurance (Constant)": {
                     "name": "Wytrzymałość Środowiskowa (stałe)"
@@ -1582,7 +1582,7 @@
                     "description": "<p>The tolokand recovers from the @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}, @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony}, and @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony} conditions at the end of its turn. It's also immune to penalties to its Speeds and ignores difficult terrain and greater difficult terrain.</p>"
                 },
                 "Mythic Resilience (Fortitude)": {
-                    "name": "Mythic Resilience (Fortitude)"
+                    "name": "Mityczna Wytrzymałość (Wytrwałość)"
                 },
                 "Toxic Blood": {
                     "name": "Toksyczna Krew",
@@ -1596,7 +1596,7 @@
                     "name": "Mityczna Moc"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> The Jandelay tolokand regains an expended spell.</p>"
                 },
                 "Remove a Condition": {
@@ -1660,7 +1660,7 @@
         },
         "Kandirvek": {
             "name": "Kandirvek",
-            "publicNotes": "<p>Los na Golarionie jest zmienny. Nawet w obliczu złamania przepowiedni na świecie, istnieją sposoby, aby spojrzeć w najbliższą przyszłość lub uzyskać niejasne poczucie długoterminowych wydarzeń. Smoki wróżebne są zobowiązane do widzenia przyszłości - choć może być ona mglista - przez cały czas. Wizje przyszłości prześladują je jak cicha piosenka, która nigdy nie przestaje grać w ich umysłach. Podczas gdy wróżebny smok może skupić się na muzyce losu lub ją zignorować w dowolnym momencie, pieśń gra tak samo. Na pierwszy rzut oka wróżebne smoki przypominają wyglądem inne smoki okultystyczne, z wyjątkiem lustrzanej powłoki wewnętrznej ich skrzydeł. Skrzydła wróżebnego smoka oferują wgląd w przyszłość. Spojrzenia te są mętne i niejasne, ale generalnie poprawne, choćby tylko technicznie. Smoki wróżebne mają naturalny przymus dzielenia się przyszłością, którą widzą. Smoki te nie mają skrupułów co do tego, co pokazują wizje i dzielą się swoją wiedzą zarówno z niewinnymi wieśniakami, jak i nikczemnymi tyranami.</p>\n<hr />\n<p>Smoki występują w niezliczonych postaciach, a wiele z nich posiada magiczne zdolności lub powiązania z magią. Niektóre smoki czerpią większą moc z magii niż inne, pozwalając im manifestować zdolności lub zmieniać swoje ciała przy dłuższej ekspozycji na magię. Smoki te stają się potężniejsze wraz z wiekiem i wzmacniają swoje powiązania z magicznym pochodzeniem. Naukowcy debatują nad klasyfikacją tych smoków, przy czym niektórzy preferują nazwę magiczne smoki, a inni używają tradycyjnych smoków ze względu na ich związek z określonymi tradycjami magicznymi. Niezależnie od nazwy, smoki te mają wiele wspólnych cech: zdolność do wykorzystywania magicznych energii, zwiększoną siłę i przebiegłość wraz z wiekiem oraz skłonność do gromadzenia ogromnych ilości skarbów i bogactw.</p>",
+            "publicNotes": "<p>Los na Golarionie jest kapryśny. Choć proroctwa na tym świecie zawiodły, wciąż można zajrzeć w najbliższą przyszłość lub mgliście wyczuć odleglejsze wydarzenia. Smoki omenów są skazane na ciągłe oglądanie przyszłości, choćby i niejasnej. Wizje prześladują je niczym cicha pieśń, która nigdy nie milknie w ich głowach. Smok omenów może w każdej chwili wsłuchać się w muzykę losu lub ją zignorować, lecz pieśń brzmi nadal. Na pierwszy rzut oka smoki omenów przypominają inne smoki okultystyczne. Wyróżnia je lustrzana błona po wewnętrznej stronie skrzydeł. W skrzydłach można dostrzec przebłyski przyszłości, mgliste i niejasne, lecz zwykle trafne, choćby tylko w ścisłym znaczeniu słowa. Smoki omenów z natury czują przymus dzielenia się tym, co widzą. Bez względu na treść wizji bez skrupułów przekazują swą wiedzę zarówno niewinnym wieśniakom, jak i niegodziwym tyranom.</p>\n<hr />\n<p>Smoki przybierają niezliczone postacie. Wiele z nich ma magiczne zdolności lub związki z magią. Niektóre czerpią z magii więcej mocy niż inne i pod jej długotrwałym wpływem rozwijają nowe zdolności lub zmieniają budowę ciała. Z wiekiem, w miarę jak zacieśnia się ich więź z magicznymi źródłami własnego pochodzenia, rosną w siłę. Uczeni spierają się o klasyfikację tych smoków. Jedni wolą nazwę „smoki magiczne”, inni ze względu na ich związek z konkretnymi tradycjami magicznymi nazywają je „smokami tradycji”. Niezależnie od nazwy smoki te mają kilka cech wspólnych. Potrafią czerpać z magicznych energii, z wiekiem stają się potężniejsze i sprytniejsze, a przy tym chętnie gromadzą ogromne skarby i bogactwa.</p>",
             "blurb": "Variant male omen dragon",
             "allSavesBonus": "premia statusowa +2 do wszystkich rzutów obronnych przeciwko magii okultystycznej",
             "items": {
@@ -1690,14 +1690,14 @@
                 },
                 "Challenge Fate": {
                     "name": "Wyzwanie Losu",
-                    "description": "<p><strong>Wyzwalacz</strong> Smok jest celem ataku;</p>\n<hr />\n<p><strong>Efekt</strong> Los ten nie jest ustalony. Atakujący rzuca dwa razy atakiem wyzwalającym i wykorzystuje gorszy wynik.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Smok staje się celem ataku.</p>\n<hr />\n<p><strong>Efekt</strong> Los nie jest jeszcze przesądzony. Napastnik dwukrotnie rzuca na ten atak i przyjmuje gorszy wynik.</p>"
                 },
                 "Untethered to Fate": {
-                    "name": "Bez przywiązania do Losu",
-                    "description": "<p>Smok może zanegować wszelkie efekty fortuny lub nieszczęścia, które miałyby na niego wpływ; inne stworzenia pozostają pod normalnym wpływem.</p>"
+                    "name": "Niezależny od Losu",
+                    "description": "<p>Smok może wedle uznania zanegować każdy efekt szczęścia lub pecha, który miałby na niego wpłynąć. Na pozostałe stworzenia efekt działa normalnie.</p>"
                 },
                 "Destiny Breath": {
-                    "name": "Oddech Przeznaczenia",
+                    "name": "Zionięcie Przeznaczeniem",
                     "description": "<p>The dragon breathes a translucent mist of potentialities that overwhelms creatures with visions of possible features, dealing @Damage[13d6[mental]|options:area-damage] damage in a @Template[cone|distance:40] (@Check[will|dc:34|options:area-effect] save). A creature that fails its save is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 round (or @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 2} on a critical failure) as it struggles with the visions.</p>\n<p>The dragon can't use Destiny Breath again for [[/gmr 1d4 #Recharge Destiny Breath]]{1d4 rounds}.</p>"
                 },
                 "Draconic Frenzy": {
@@ -1706,15 +1706,15 @@
                 },
                 "Draconic Momentum": {
                     "name": "Smoczy Impet",
-                    "description": "<p>Smok doładowuje swój Oddech Przeznaczenia za każdym razem, gdy uzyska trafienie krytyczne atakiem.</p>"
+                    "description": "<p>Ilekroć smok trafi krytycznie Atakiem, odnawia Zionięcie Przeznaczeniem.</p>"
                 },
                 "Prophetic Wings": {
                     "name": "Prorocze Skrzydła",
                     "description": "<p>Smok lub dowolny sojusznik może zajrzeć w przyszłość przez skrzydła smoka, co wymaga 10 minut koncentracji. Rzuca to zaklęcie 6. rangi @UUID[Compendium.pf2e.spells-srd.Item.41TZEjhO6D1nWw2X]{Wróżenia}, z tą różnicą, że skrzydła mogą przewidywać wyniki do 1 miesiąca w przyszłość, a smok zawsze wypowiada kilka tajemniczych słów związanych z wynikiem przewidywania.</p>\n<p>Smok może użyć skrzydeł w ten sposób tylko raz na dzień, a dana istota może szukać przyszłości w skrzydłach tylko raz w tygodniu.</p>"
                 },
                 "Walk the Timelines": {
-                    "name": "Spacer po Liniach Czasu",
-                    "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p>\n<hr />\n<p><strong>Efekt</strong> Smok dzieli się na dwie wersje o różnych losach. Każda kopia Biegnie lub Leci z bieżącej przestrzeni smoka, a następnie wykonuje jedną akcję. Jeśli obie akcje są atakami, używają tej samej kary za wielokrotny atak i liczą się jako jeden atak do kary za wielokrotny atak smoka.</p>\n<p>Po wykonaniu obu akcji, smok wybiera jedną z dwóch lokacji jako miejsce docelowe, a druga wersja jego samego znika.</p>"
+                    "name": "Wędrówka po Liniach Czasu",
+                    "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p>\n<hr />\n<p><strong>Efekt</strong> Smok rozdziela się na dwie wersje siebie o różnych losach. Każda kopia wykonuje Bieg lub akcję Latania z obecnej przestrzeni smoka, po czym wykonuje jedną akcję. Jeśli obie akcje są atakami, stosuje się do nich tę samą karę za wielokrotny atak, a na potrzeby tej kary liczą się jako jeden atak.</p>\n<p>Po wykonaniu obu akcji smok wybiera jedno z dwóch miejsc jako rzeczywisty cel ruchu, a druga wersja znika.</p>"
                 },
                 "Fortune-Telling Lore": {
                     "name": "Wiedza o Wróżbiarstwie"
@@ -1786,7 +1786,7 @@
         },
         "Kraken Caller": {
             "name": "Kraken Caller",
-            "publicNotes": "<p>Zwiadowcy, zwykle młode sedaktusy, przemierzają ocean w poszukiwaniu zwierzęcych sług lub wychodzą na ląd, by polować. Zwiadowcy polujący na powierzchni zmuszają krokodyle i węże do służby, podczas gdy ci pod wodą preferują węgorze elektryczne i hipokampy.</p>\n<hr />\n<p>Sedaktusy to amfibie, rybopodobne humanoidy, które czają się w oceanach Golarionu i są znane z tego, że prowadzą swoich zwierzęcych sług na brzeg, aby pożerać osoby oddychające powietrzem. Kiedy cała wioska rybacka znika w ciągu jednej nocy, sedaktusy są pierwszymi podejrzanymi. Sedaktusy szczycą się tym, że są naturalnymi przywódcami, a ich ambicje ogranicza jedynie ścisłe przestrzeganie hierarchii. Pozycja sedaktusa zależy od siły zwierzęcych sług, których zmuszają do służby, a także od ich męstwa, które udowadniają podczas polowań i bitew z obcymi.</p>",
+            "publicNotes": "<p>Zwiadowcy, zwykle młode sedaktusy, przemierzają ocean w poszukiwaniu zwierząt na służbę lub wychodzą na brzeg, by polować. Polując na lądzie, zmuszają do służby krokodyle i węże, a pod wodą wolą węgorze elektryczne i hipokampy.</p>\n<hr />\n<p>Sedaktusy to podobne do ryb ziemnowodne humanoidy, które czają się w oceanach Golarionu. Słyną z tego, że wyprowadzają swoich zwierzęcych sług na ląd, by pożerać istoty oddychające powietrzem. Gdy w ciągu jednej nocy znika cała wioska rybacka, podejrzenie pada najpierw na sedaktusy. Uważają się za urodzonych przywódców, a ich ambicje ogranicza jedynie ścisłe przestrzeganie hierarchii. O pozycji sedaktusa decydują siła zwierząt, które zmusił do służby, oraz męstwo, jakim wykazał się na łowach i w walce z obcymi.</p>",
             "blurb": "Variant sedacthy",
             "languagesDetails": "Sea speech",
             "skills": {
@@ -1816,11 +1816,11 @@
                     "description": "<p>Sedaktusa mówiącego w języku thalassycznym rozumie każde zwierzę, które ma Szybkość pływania lub cechę ziemnowodny albo wodny. Jeśli sedaktus przez tydzień utrzymuje regularny kontakt z takim zwierzęciem, może sprawić, że na stałe stanie się ono pomocne.</p>"
                 },
                 "Wavesense (Imprecise) 30 feet": {
-                    "name": "Wyczucie Fal (Nieprecyzyjne) 30 stóp"
+                    "name": "Wyczucie Fal (nieprecyzyjne) 30 stóp"
                 },
                 "Shared Feast": {
                     "name": "Wspólne Ucztowanie",
-                    "description": "<p>Sedaktus wykonuje atak szczękami. Jeśli trafi, wybrany sojusznik może wydać reakcję, aby wykonać atak szczękami przeciwko temu samemu celowi. Sojusznicy z dziobami lub podobnymi atakami mogą użyć ich zamiast szczęk.</p>"
+                    "description": "<p>Sedaktus wykonuje Atak szczękami. Jeśli trafi, wybrany przez niego sojusznik może w ramach reakcji wykonać Atak szczękami przeciwko temu samemu celowi. Sojusznicy mogą użyć zamiast szczęk dzioba lub podobnego ataku.</p>"
                 }
             }
         },
@@ -1961,7 +1961,7 @@
                     "description": "<p>Lythazossa laments her cursed fate. Each living creature within 30 feet attempts a @Check[will|dc:42] save with the following results.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected and is temporarily immune to Calamitous Roar for 1 minute.</p>\n<p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> The creature becomes @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2}</p>\n<p><strong>Critical Failure</strong> The creature becomes @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 3}</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> Lythazossa can use Soul-Melting Breath again.</p>"
                 },
                 "Reroll": {
@@ -2021,7 +2021,7 @@
                     "description": "<p>Sedaktusa mówiącego w języku thalassycznym rozumie każde zwierzę, które ma Szybkość pływania lub cechę ziemnowodny albo wodny. Jeśli sedaktus przez tydzień utrzymuje regularny kontakt z takim zwierzęciem, może sprawić, że na stałe stanie się ono pomocne.</p>"
                 },
                 "Wavesense (Imprecise) 30 feet": {
-                    "name": "Wyczucie Fal (Nieprecyzyjne) 30 stóp"
+                    "name": "Wyczucie Fal (nieprecyzyjne) 30 stóp"
                 },
                 "Drain Bonded Item": {
                     "name": "Wysączenie Powiązanego Przedmiotu",
@@ -2414,7 +2414,7 @@
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> The pyroclastic mukradi ends one condition affecting them.</p>"
                 },
                 "Mythic Resilience (Fortitude)": {
-                    "name": "Mythic Resilience (Fortitude)"
+                    "name": "Mityczna Wytrzymałość (Wytrwałość)"
                 },
                 "Partitioned Anatomy": {
                     "name": "Segmentowana Anatomia",
@@ -2436,7 +2436,7 @@
                     "description": "<p>Mukradi wykonuje dwa ataki różnymi paszczami na ten sam cel. Jeśli oba trafią, cel otrzyma dodatkowe obrażenia @Damage[(2d12+13)[slashing]], z rzutem obronnym @Check[fortitude|dc:36|basic]. W przypadku krytycznej porażki, istota zostaje rozerwana na strzępy i umiera.</p>\n<p>Kara za wielokrotny atak mukradi wzrasta dopiero po wykonaniu wszystkich ataków.</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> The pyroclastic mukradi gains one additional use of Breathe Energy.</p>"
                 },
                 "Thrash": {
@@ -2569,7 +2569,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> If the risen runelord's next action is to cast a cantrip or spell that's 4th-rank or lower, reduce the number of actions to cast it by 1 (minimum 1 action).</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> The risen runelord regains an expended spell slot or can use Quickened Casting again.</p>"
                 },
                 "Steady Spellcasting": {
@@ -2615,7 +2615,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> If the risen runelord's next action is to cast a cantrip or spell that's 4th-rank or lower, reduce the number of actions to cast it by 1 (minimum 1 action).</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> The risen runelord regains an expended spell slot or can use Quickened Casting again.</p>"
                 },
                 "Steady Spellcasting": {
@@ -2673,7 +2673,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> If the risen runelord's next action is to cast a cantrip or spell that's 4th-rank or lower, reduce the number of actions to cast it by 1 (minimum 1 action).</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> The risen runelord regains an expended spell slot or can use Quickened Casting again.</p>"
                 },
                 "Steady Spellcasting": {
@@ -2731,7 +2731,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> If the risen runelord's next action is to cast a cantrip or spell that's 4th-rank or lower, reduce the number of actions to cast it by 1 (minimum 1 action).</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> The risen runelord regains an expended spell slot or can use Quickened Casting again.</p>"
                 },
                 "Steady Spellcasting": {
@@ -2785,7 +2785,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> If the risen runelord's next action is to cast a cantrip or spell that's 4th-rank or lower, reduce the number of actions to cast it by 1 (minimum 1 action).</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> The risen runelord regains an expended spell slot or can use Quickened Casting again.</p>"
                 },
                 "Steady Spellcasting": {
@@ -2839,7 +2839,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> If the risen runelord's next action is to cast a cantrip or spell that's 4th-rank or lower, reduce the number of actions to cast it by 1 (minimum 1 action).</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> The risen runelord regains an expended spell slot or can use Quickened Casting again.</p>"
                 },
                 "Steady Spellcasting": {
@@ -2885,7 +2885,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> If the risen runelord's next action is to cast a cantrip or spell that's 4th-rank or lower, reduce the number of actions to cast it by 1 (minimum 1 action).</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> The risen runelord regains an expended spell slot or can use Quickened Casting again.</p>"
                 },
                 "Steady Spellcasting": {
@@ -2914,7 +2914,7 @@
                     "description": "<p>A risen runelord may drink or eat for pleasure or entertainment, but they need not do so for nourishment and never suffer the effects of thirst or starvation.</p>"
                 },
                 "Mythic Resilience (Reflex and Will)": {
-                    "name": "Mythic Resilience (Reflex and Will)",
+                    "name": "Mityczna Wytrzymałość (Refleks i Wola)",
                     "description": "<p>The creature treats its saving throws with the associated save as one degree of success better than it rolled. This is not cumulative with other effects that change their degree of success, like the incapacitation trait (except for rolling a natural 1 or 20). Each time the monster gains mythic resilience, choose one save. The ability should apply to the creature's highest saves first.</p>"
                 },
                 "Undying Myth": {
@@ -2938,7 +2938,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> If the risen runelord's next action is to cast a cantrip or spell that's 4th-rank or lower, reduce the number of actions to cast it by 1 (minimum 1 action).</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> The risen runelord regains an expended spell slot or can use Quickened Casting again.</p>"
                 },
                 "Steady Spellcasting": {
@@ -2957,7 +2957,7 @@
                 },
                 "Massacre": {
                     "name": "Masakra",
-                    "description": "<p>You unleash a wave of death to snuff out the life force of those in its path. Each living creature of 17th level or lower in the line must attempt a Fortitude save. If the damage from massacre reduces a creature to 0 Hit Points, that creature dies instantly. If massacre doesn't kill even a single creature, the void energy hungrily turns backward toward you, dealing an additional 30 void damage to every living creature in the line (even those above 17th level) and 30 void damage to you.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes 9d6 void damage.</p>\n<p><strong>Failure</strong> The creature takes 100 void damage.</p>\n<p><strong>Critical Failure</strong> The creature dies.</p>\n<hr />\n<p><strong>Heightened (10th)</strong> The spell can affect living creatures up to 19th level. Increase the damage to 10d6 on a success, and to 115 on a failure.</p>"
+                    "description": "<p>Uwalniasz falę śmierci, by zgasić siłę życiową wszystkich na jej drodze. Każde żywe stworzenie na linii o poziomie nie wyższym niż 17. musi wykonać rzut obronny na Wytrwałość. Jeśli obrażenia od Masakry obniżą PW stworzenia do 0, natychmiast ono umiera. Jeśli Masakra nie zabije ani jednego stworzenia, nienasycona energia pustki zawraca ku tobie, zadając każdemu żywemu stworzeniu na linii (nawet powyżej 17. poziomu) dodatkowo 30 obrażeń od pustki, a tobie 30 obrażeń od pustki.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje 9k6 obrażeń od pustki.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje 100 obrażeń od pustki.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie umiera.</p>\n<hr />\n<p><strong>Wzmocnienie (10.)</strong> Zaklęcie może działać na żywe stworzenia do 19. poziomu. Obrażenia przy sukcesie wzrastają do 10k6, a przy porażce do 115.</p>"
                 },
                 "Wand of Falling Stars (Rank 9)": {
                     "name": "Wand of Falling Stars (Rank 9)",
@@ -2979,7 +2979,7 @@
                     "description": "<p>Whenever an attacker rolls a critical hit against Alaznist, the attacker must reroll the attack roll and take the new result.</p>"
                 },
                 "Mythic Resilience (Reflex and Will)": {
-                    "name": "Mythic Resilience (Reflex and Will)",
+                    "name": "Mityczna Wytrzymałość (Refleks i Wola)",
                     "description": "<p>The creature treats its saving throws with the associated save as one degree of success better than it rolled. This is not cumulative with other effects that change their degree of success, like the incapacitation trait (except for rolling a natural 1 or 20). Each time the monster gains mythic resilience, choose one save. The ability should apply to the creature's highest saves first.</p>"
                 },
                 "Undying Myth": {
@@ -3003,7 +3003,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> If Alaznist's next action is to cast a cantrip or spell that's 4th-rank or lower, reduce the number of actions to cast it by 1 (minimum 1 action).</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> Alaznist regains an expended spell slot or can use Quickened Casting again.</p>"
                 },
                 "Steady Spellcasting": {
@@ -3066,7 +3066,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> If the risen runelord's next action is to cast a cantrip or spell that's 4th-rank or lower, reduce the number of actions to cast it by 1 (minimum 1 action).</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> The risen runelord regains an expended spell slot or can use Quickened Casting again.</p>"
                 },
                 "Steady Spellcasting": {
@@ -3089,7 +3089,7 @@
                 },
                 "Phantasmal Calamity": {
                     "name": "Fantazmatyczna Klęska",
-                    "description": "<p>A vision of apocalyptic destruction fills the mind of each creature in the area. The vision deals 11d6 mental damage (basic Will save). On a critical failure, the creature must also succeed at a Reflex save or believe it's trapped (stuck in a fissure, adrift at sea, or some other fate in keeping with its vision). If it fails the second save, it's also @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony} for 1 minute. It can attempt a new Will save at the end of each of its turns, and on a success, it disbelieves the illusion and recovers from the Stunned condition.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "description": "<p>Umysł każdego stworzenia w obszarze wypełnia wizja apokaliptycznej zagłady. Wizja zadaje 11k6 obrażeń mentalnych (podstawowy rzut obronny na Wolę). Przy krytycznej porażce stworzenie musi dodatkowo zdać rzut obronny na Refleks, inaczej uwierzy, że znalazło się w pułapce, np. utknęło w rozpadlinie lub dryfuje po morzu, zależnie od treści wizji. Przy porażce w drugim rzucie obronnym zyskuje również stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony} na 1 minutę. Na koniec każdej swojej tury może ponowić rzut obronny na Wolę. Przy sukcesie przejrzy iluzję i utraci stan Ogłuszony.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Daze": {
                     "name": "Oszołomienie",
@@ -3107,7 +3107,7 @@
                     "description": "<p>A risen runelord may drink or eat for pleasure or entertainment, but they need not do so for nourishment and never suffer the effects of thirst or starvation.</p>"
                 },
                 "Mythic Resilience (Reflex and Will)": {
-                    "name": "Mythic Resilience (Reflex and Will)",
+                    "name": "Mityczna Wytrzymałość (Refleks i Wola)",
                     "description": "<p>The creature treats its saving throws with the associated save as one degree of success better than it rolled. This is not cumulative with other effects that change their degree of success, like the incapacitation trait (except for rolling a natural 1 or 20). Each time the monster gains mythic resilience, choose one save. The ability should apply to the creature's highest saves first.</p>"
                 },
                 "Undying Myth": {
@@ -3131,7 +3131,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> If the risen runelord's next action is to cast a cantrip or spell that's 4th-rank or lower, reduce the number of actions to cast it by 1 (minimum 1 action).</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> The risen runelord regains an expended spell slot or can use Quickened Casting again.</p>"
                 },
                 "Steady Spellcasting": {
@@ -3175,7 +3175,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> If the risen runelord's next action is to cast a cantrip or spell that's 4th-rank or lower, reduce the number of actions to cast it by 1 (minimum 1 action).</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> The risen runelord regains an expended spell slot or can use Quickened Casting again.</p>"
                 },
                 "Steady Spellcasting": {
@@ -3220,7 +3220,7 @@
                     "description": "<p>A risen runelord may drink or eat for pleasure or entertainment, but they need not do so for nourishment and never suffer the effects of thirst or starvation.</p>"
                 },
                 "Mythic Resilience (Reflex and Will)": {
-                    "name": "Mythic Resilience (Reflex and Will)"
+                    "name": "Mityczna Wytrzymałość (Refleks i Wola)"
                 },
                 "Vanishing Death": {
                     "name": "Vanishing Death",
@@ -3242,7 +3242,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> If the risen runelord's next action is to cast a cantrip or spell that's 4th-rank or lower, reduce the number of actions to cast it by 1 (minimum 1 action).</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> The risen runelord regains an expended spell slot or can use Quickened Casting again.</p>"
                 },
                 "Steady Spellcasting": {
@@ -3294,7 +3294,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> If the risen runelord's next action is to cast a cantrip or spell that's 4th-rank or lower, reduce the number of actions to cast it by 1 (minimum 1 action).</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> The risen runelord regains an expended spell slot or can use Quickened Casting again.</p>"
                 },
                 "Steady Spellcasting": {
@@ -3342,7 +3342,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> If the risen runelord's next action is to cast a cantrip or spell that's 4th-rank or lower, reduce the number of actions to cast it by 1 (minimum 1 action).</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> The risen runelord regains an expended spell slot or can use Quickened Casting again.</p>"
                 },
                 "Steady Spellcasting": {
@@ -3381,7 +3381,7 @@
                 },
                 "Phantasmal Calamity": {
                     "name": "Fantazmatyczna Klęska",
-                    "description": "<p>A vision of apocalyptic destruction fills the mind of each creature in the area. The vision deals 11d6 mental damage (basic Will save). On a critical failure, the creature must also succeed at a Reflex save or believe it's trapped (stuck in a fissure, adrift at sea, or some other fate in keeping with its vision). If it fails the second save, it's also @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony} for 1 minute. It can attempt a new Will save at the end of each of its turns, and on a success, it disbelieves the illusion and recovers from the Stunned condition.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "description": "<p>Umysł każdego stworzenia w obszarze wypełnia wizja apokaliptycznej zagłady. Wizja zadaje 11k6 obrażeń mentalnych (podstawowy rzut obronny na Wolę). Przy krytycznej porażce stworzenie musi dodatkowo zdać rzut obronny na Refleks, inaczej uwierzy, że znalazło się w pułapce, np. utknęło w rozpadlinie lub dryfuje po morzu, zależnie od treści wizji. Przy porażce w drugim rzucie obronnym zyskuje również stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony} na 1 minutę. Na koniec każdej swojej tury może ponowić rzut obronny na Wolę. Przy sukcesie przejrzy iluzję i utraci stan Ogłuszony.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Truesight (Constant)": {
                     "name": "Prawdziwe Widzenie (stałe)"
@@ -3442,7 +3442,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> If Xanderghul's next action is to cast a cantrip or spell that is 8th rank or lower, reduce the number of actions to cast it by 1 (minimum 1 action).</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> Xanderghul regains a previously cast spell.</p>"
                 },
                 "Reroll": {
@@ -3690,7 +3690,7 @@
                     "description": "<p>Time and entropy end all things, even the undead. When the ancient one's Strikes hit a creature with void healing, they deal vitality damage instead of void damage. The ancient one can't use their Strikes to restore Hit Points to living or undead creatures.</p>"
                 },
                 "Recharge": {
-                    "name": "Doładowanie",
+                    "name": "Odnowienie",
                     "description": "<p><strong>Cost</strong> 1 Mythic Point</p><hr /><p><strong>Effect</strong> The Ashen Man regains an expended spell.</p>"
                 },
                 "Reroll": {

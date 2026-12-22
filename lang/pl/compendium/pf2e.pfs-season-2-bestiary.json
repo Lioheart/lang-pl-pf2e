@@ -444,7 +444,7 @@
                     "name": "Szczęki"
                 },
                 "Tighten Coils": {
-                    "name": "Zacieśnić Uchwyt",
+                    "name": "Zacieśnienie Splotów",
                     "description": "<p><strong>Trigger</strong> A creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony} by the ball python attempts to @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Uwolnienie}.</p>\n<hr />\n<p><strong>Effect</strong> The DC of the Escape check is increased by 2.</p>"
                 },
                 "Constrict": {
@@ -851,7 +851,7 @@
                 "stealth": {
                     "special": {
                         "0": {
-                            "label": "w roślinności"
+                            "label": "wśród roślinności"
                         }
                     }
                 }
@@ -865,7 +865,7 @@
                 },
                 "Blood Scent (Imprecise) 30 feet": {
                     "name": "Blood Scent (Imprecise) 30 feet",
-                    "description": "<p>Mandragora może wyczuwać ukrwione istoty wykorzystując zmysł nieprecyzyjny w zasięgu 30 stóp, natomiast demony, fey i czarodziejów, w których żyłach płynie krew, wyczuwa w zasięgu 30 stóp, wykorzystując zmysł precyzyjny.</p>"
+                    "description": "<p>Mandragora wyczuwa węchem stworzenia mające krew. Jest to zmysł nieprecyzyjny o zasięgu 30 stóp. W przypadku demonów, fey i czarowników mających krew jest to zmysł precyzyjny o zasięgu 30 stóp.</p>"
                 },
                 "Blood Drain": {
                     "name": "Wyssanie Krwi",
@@ -971,21 +971,21 @@
         "Chained Drained Troll": {
             "name": "Chained Drained Troll",
             "blurb": "Variant troll",
-            "hpDetails": "regeneracja 20 (dezaktywowane przez kwas lub ogień)",
+            "hpDetails": "regeneracja 20 (wyłączana przez kwas lub ogień)",
             "speedsDetails": "Cannot Move",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
                 },
                 "Regeneration 20 (Deactivated by Acid or Fire)": {
-                    "name": "Regeneracja 20 (Dezaktywowane przez Kwas lub Ogień)"
+                    "name": "Regeneracja 20 (wyłączana przez kwas lub ogień)"
                 }
             }
         },
         "Chained Troll": {
             "name": "Chained Troll",
             "blurb": "Variant troll",
-            "hpDetails": "regeneracja 20 (dezaktywowane przez kwas lub ogień)",
+            "hpDetails": "regeneracja 20 (wyłączana przez kwas lub ogień)",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
@@ -994,7 +994,7 @@
                     "name": "Pazur"
                 },
                 "Regeneration 20 (Deactivated by Acid or Fire)": {
-                    "name": "Regeneracja 20 (Dezaktywowane przez Kwas lub Ogień)"
+                    "name": "Regeneracja 20 (wyłączana przez kwas lub ogień)"
                 },
                 "Rend": {
                     "name": "Rozrywanie",
@@ -1719,7 +1719,7 @@
         "Daughter Of Cocytus Enforcer": {
             "name": "Daughter Of Cocytus Enforcer",
             "acDetails": "22 przeciw pułapkom",
-            "allSavesBonus": "+1 okoliczności do wszystkich rzutów obronnych przeciwko pułapkom",
+            "allSavesBonus": "premia okolicznościowa +1 do wszystkich rzutów obronnych przeciwko pułapkom",
             "sensesDetails": "(+11 do wykrywania pułapek)",
             "skills": {
                 "thievery": {
@@ -1729,7 +1729,7 @@
             "items": {
                 "Climbing Kit": {
                     "name": "Zestaw Wspinaczkowy",
-                    "description": "<p>This satchel includes 50 feet of rope, pulleys, a dozen pitons, a hammer, a grappling hook, and one set of crampons. Climbing kits allow you to attach yourself to the wall you're Climbing, moving half as quickly as usual (minimum 5 feet) but letting you attempt a @Check[flat|dc:5] whenever you critically fail to prevent a fall. A single kit has only enough materials for one climber; each climber needs their own kit.</p>"
+                    "description": "<p>Torba zawiera 50 stóp liny, bloczki, tuzin haków wspinaczkowych, młotek, kotwiczkę i parę raków. Zestaw pozwala przypiąć się do ściany podczas Wspinania. Poruszasz się wówczas o połowę wolniej niż zwykle (minimum 5 stóp), ale przy każdej krytycznej porażce możesz wykonać @Check[flat|dc:5], by uniknąć upadku. Zestaw wystarcza dla jednej osoby, więc każdy wspinacz potrzebuje własnego.</p>"
                 },
                 "Thieves' Tools": {
                     "name": "Zestaw Narzędzi Złodzieja",
@@ -2014,7 +2014,7 @@
                     "name": "Pazur"
                 },
                 "Tremorsense (Imprecise) 30 feet": {
-                    "name": "Wyczucie Drgań (Nieprecyzyjne) 30 stóp"
+                    "name": "Wyczucie Drgań (nieprecyzyjne) 30 stóp"
                 },
                 "Lifesense 30 feet": {
                     "name": "Wyczucie Życia 30 stóp"
@@ -2433,7 +2433,7 @@
         "Elite Anatomical Model (3-4)": {
             "name": "Elite Anatomical Model (3-4)",
             "tokenName": "Anatomical Model",
-            "acDetails": "(19 kiedy popsuty); pancerz konstruktu",
+            "acDetails": "(19 przy stanie Popsuty), pancerz konstruktu",
             "items": {
                 "Slam": {
                     "name": "Uderzenie"
@@ -2541,8 +2541,8 @@
         },
         "Famished Mimic": {
             "name": "Famished Mimic",
-            "tokenName": "Mimic",
-            "publicNotes": "<p>Uważane za wynik nieudanego eksperymentu mającego na celu ożywienie przedmiotów lub złowrogiego stworzenia Alghollthu, mimiki to sprytne potwory, które mogą przybrać formę zwykłych przedmiotów. Mimiki są drapieżnikami z zasadzki i żarłocznymi zjadaczami, zaskakującymi swoje ofiary dzięki niesamowitej zdolności do naśladowania formy zwykłych mebli i różnych przedmiotów. Pozostają w ukryciu, dopóki niczego niepodejrzewający poszukiwacze przygód nie znajdą się w pobliżu, a następnie atakują z zasadzki.</p>\n<p>Mimicy posiadają złożone, obce umysły i choć często są okrutni i egoistyczni, od czasu do czasu lubią rozmawiać ze swoimi ofiarami. Z nieznanych powodów są szczególnie zainteresowani humanoidami. Mimicy mają silną niechęć do innych przedstawicieli swojego gatunku i zwykle żyją samotnie. Mimik może pozostać w swojej alternatywnej formie przez niezwykle długi okres czasu, czasami pozostając w przebraniu w komnacie lochu przez dziesięciolecia. Niezależnie od tego, jak długo czeka, mimik pozostaje czujny i gotowy do ataku w każdej chwili.</p>",
+            "tokenName": "Mimik",
+            "publicNotes": "<p>Mimiki to sprytne potwory, które potrafią przybierać postać zwykłych wytworów rzemiosła. Przypuszcza się, że powstały w wyniku nieudanego eksperymentu, którego celem było ożywienie przedmiotów, lub że są złowrogim dziełem alghollthu. Te żarłoczne drapieżniki polują z zasadzki. Zaskakują ofiary dzięki niezwykłej umiejętności naśladowania kształtów zwyczajnych mebli i rozmaitych sprzętów. W przebraniu czekają, aż w pobliżu pojawią się niczego niepodejrzewający poszukiwacze przygód, i wtedy znienacka atakują.</p>\n<p>Umysły mimików są złożone i obce. Choć mimiki często bywają okrutne i myślą tylko o sobie, od czasu do czasu lubią uciąć sobie pogawędkę z ofiarą. Z nieznanych powodów szczególnie interesują je humanoidy. Nie znoszą swoich pobratymców i zwykle żyją samotnie. Mimik potrafi bardzo długo pozostawać w przybranej postaci. Zdarza się, że całymi dziesięcioleciami tkwi w przebraniu w jednej z komnat lochu. Bez względu na to, jak długo czeka, wciąż zachowuje czujność, gotów zaatakować w każdej chwili.</p>",
             "blurb": "Variant mimic",
             "items": {
                 "Pseudopod": {
@@ -2553,11 +2553,11 @@
                     "description": "<p>The mimic is coated in an adhesive slime. Any creature that hits the mimic, is hit by the mimic, or otherwise touches the mimic must succeed at a @Check[reflex|dc:21|options:inflicts:grabbed] save or become @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} ([[/act escape dc=21]]). A weapon that hits the mimic is stuck to the mimic and can be removed with a successful @Check[athletics|dc:23] check (made as a single action).</p>\n<p>A mimic can have any number of objects or creatures stuck to it at a time. The mimic can release a stuck creature or object by using a single action, and the adhesive dissolves 1 minute after the mimic dies, releasing all stuck objects and creatures.</p>"
                 },
                 "Object Lesson": {
-                    "name": "Lekcja Przedmiotu",
+                    "name": "Poglądowa Lekcja",
                     "description": "<p><strong>Wyzwalacz</strong> Stworzenie dotyka mimika lub wchodzi z nim w fizyczną interakcję, podczas gdy mimik jest przekształcony przy użyciu Obiektu naśladującego.</p>\n<hr />\n<p><strong>Efekt</strong> Wyzwalająca istota zostaje automatycznie przyklejona przez klej mimika (nie otrzymuje rzutu obronnego). Następnie mimik wykonuje Atak nibynóżką przeciwko dowolnej istocie sąsiadującej z mimikiem.</p>\n<p>Lekcja Przedmiotu nie może być użyta ponownie, dopóki mimik nie ucieknie i nie przyjmie nowego przebrania.</p>"
                 },
                 "Mimic Object": {
-                    "name": "Obiekt Naśladujący",
+                    "name": "Naśladowanie Przedmiotu",
                     "description": "<p>The mimic assumes the shape of any Medium object. This doesn't change the mimic's texture or overall size but can alter its coloration and visual appearance. It has an automatic result of 26 on Deception checks and DCs to pass as the object that it's mimicking.</p>"
                 },
                 "Dwelling Lore (applies only to the dungeon it lives in)": {
@@ -3034,8 +3034,8 @@
                     "name": "Spontaneous Primal Spells"
                 },
                 "Endure Elements": {
-                    "name": "Endure Elements",
-                    "description": "<p>You shield the target against dangerous temperatures. Choose severe cold or heat. The target is protected from the temperature you chose (but not extreme cold or heat).</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The target is protected from severe cold and heat.</p>\n<p><strong>Heightened (5th)</strong> The target is protected from severe cold, severe heat, extreme cold, and extreme heat.</p>",
+                    "name": "Odporność na Żywioły",
+                    "description": "<p>Chronisz cel przed niebezpiecznymi temperaturami. Wybierz silne zimno lub gorąco. Cel jest chroniony przed wybraną temperaturą (ale nie przed ekstremalnym zimnem lub gorącem).</p>\n<hr />\n<p><strong>Wzmocnienie (3.)</strong> Cel jest chroniony przed silnym zimnem i silnym gorącem.</p>\n<p><strong>Wzmocnienie (5.)</strong> Cel jest chroniony przed silnym zimnem, silnym gorącem, ekstremalnym zimnem i ekstremalnym gorącem.</p>",
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
                 "Enlarge": {
@@ -3095,8 +3095,8 @@
                     "target": "1 stworzenie"
                 },
                 "Endure Elements": {
-                    "name": "Endure Elements",
-                    "description": "<p>You shield the target against dangerous temperatures. Choose severe cold or heat. The target is protected from the temperature you chose (but not extreme cold or heat).</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The target is protected from severe cold and heat.</p>\n<p><strong>Heightened (5th)</strong> The target is protected from severe cold, severe heat, extreme cold, and extreme heat.</p>",
+                    "name": "Odporność na Żywioły",
+                    "description": "<p>Chronisz cel przed niebezpiecznymi temperaturami. Wybierz silne zimno lub gorąco. Cel jest chroniony przed wybraną temperaturą (ale nie przed ekstremalnym zimnem lub gorącem).</p>\n<hr />\n<p><strong>Wzmocnienie (3.)</strong> Cel jest chroniony przed silnym zimnem i silnym gorącem.</p>\n<p><strong>Wzmocnienie (5.)</strong> Cel jest chroniony przed silnym zimnem, silnym gorącem, ekstremalnym zimnem i ekstremalnym gorącem.</p>",
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
                 "Enlarge": {
@@ -3252,7 +3252,7 @@
             "name": "Hunting Spider (PFS 2-18)",
             "tokenName": "Hunting Spider",
             "publicNotes": "<p>Pająki myśliwskie są najczęstszym rodzajem gigantycznych pająków, choć nie największym.</p>\n<hr />\n<p>Niewiele codziennych szkodników wzbudza tyle strachu, co niesławny pająk.</p>",
-            "sensesDetails": "wyczucie sieci",
+            "sensesDetails": "zmysł sieci",
             "items": {
                 "Fangs": {
                     "name": "Kły"
@@ -3352,7 +3352,7 @@
                     "description": "<p>Przyspieszasz rozkład na wybranym obszarze. Każde żywe stworzenie w tym obszarze otrzymuje @Damage[2d10[void]] obrażeń (podstawowy rzut obronny na Wytrwałość). Chore stworzenie ponosi karę okolicznościową –2 do tego rzutu. Możesz też sprawić, by zgniły wszystkie Małe i Malutkie rośliny w obszarze, które nie są stworzeniami. Usuwasz w ten sposób niemagiczne poszycie oraz powodowany przez nie trudny teren, osłonę i przysłonięcie. Zanim rośliny zwiędną, <em>Nagła Zaraza</em> próbuje przeciwdziałać wszystkim działającym na nie efektom magicznym.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k10.</p>"
                 },
                 "Tree Shape (At Will)": {
-                    "name": "Kształt Drzewa (Do woli)",
+                    "name": "Kształt Drzewa (do woli)",
                     "description": "<p>Przemieniasz się w Duże drzewo. Testy Percepcji nie ujawnią twojej prawdziwej natury, ale udany test Natury lub Przetrwania przeciwko twojemu ST zaklęć pozwala zauważyć, że to drzewo pojawiło się w okolicy zaskakująco niedawno. W postaci drzewa widzisz wszystko wokół siebie. Jedyne, co możesz zrobić, to zakończyć zaklęcie, a wraz z nim swoją turę, za pomocą pojedynczej akcji z cechą koncentracji. Jako drzewo masz KP 20 i działają na ciebie tylko premie i kary statusowe oraz okolicznościowe. Każdy sukces i krytyczny sukces w rzucie obronnym na Refleks traktujesz jako porażkę.</p>",
                     "duration": "8 godzin"
                 },
@@ -3415,7 +3415,7 @@
                     "description": "<p>Przyspieszasz rozkład na wybranym obszarze. Każde żywe stworzenie w tym obszarze otrzymuje @Damage[2d10[void]] obrażeń (podstawowy rzut obronny na Wytrwałość). Chore stworzenie ponosi karę okolicznościową –2 do tego rzutu. Możesz też sprawić, by zgniły wszystkie Małe i Malutkie rośliny w obszarze, które nie są stworzeniami. Usuwasz w ten sposób niemagiczne poszycie oraz powodowany przez nie trudny teren, osłonę i przysłonięcie. Zanim rośliny zwiędną, <em>Nagła Zaraza</em> próbuje przeciwdziałać wszystkim działającym na nie efektom magicznym.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k10.</p>"
                 },
                 "Tree Shape (At Will)": {
-                    "name": "Kształt Drzewa (Do woli)",
+                    "name": "Kształt Drzewa (do woli)",
                     "description": "<p>Przemieniasz się w Duże drzewo. Testy Percepcji nie ujawnią twojej prawdziwej natury, ale udany test Natury lub Przetrwania przeciwko twojemu ST zaklęć pozwala zauważyć, że to drzewo pojawiło się w okolicy zaskakująco niedawno. W postaci drzewa widzisz wszystko wokół siebie. Jedyne, co możesz zrobić, to zakończyć zaklęcie, a wraz z nim swoją turę, za pomocą pojedynczej akcji z cechą koncentracji. Jako drzewo masz KP 20 i działają na ciebie tylko premie i kary statusowe oraz okolicznościowe. Każdy sukces i krytyczny sukces w rzucie obronnym na Refleks traktujesz jako porażkę.</p>",
                     "duration": "8 godzin"
                 },
@@ -3529,7 +3529,7 @@
                 },
                 "Boar Charge": {
                     "name": "Szarża Dzika",
-                    "description": "<p>Dzik podbiega dwukrotnie, a następnie wykonuje Atak kłem. Dopóki porusza się na odległość co najmniej 20 stóp, otrzymuje premię +2 do rzutu ataku.</p>"
+                    "description": "<p>Dzik dwukrotnie wykonuje Bieg, a następnie Atak ciosem. Jeśli przebył co najmniej 20 stóp, zyskuje premię okolicznościową +2 do rzutu na atak.</p>"
                 }
             }
         },
@@ -3597,7 +3597,7 @@
         },
         "Kobold Warrior (PFS 2-11)": {
             "name": "Kobold Warrior (PFS 2-11)",
-            "tokenName": "Kobold Warrior",
+            "tokenName": "Kobold Wojownik",
             "publicNotes": "<p>The typical kobold trains with agile weaponry, favoring the light pick for its use in crafting new tunnels to expand their domains through underground reaches. Kobolds are capable of landing sneaky strikes against unsuspecting foes but are just as quick to scamper off to safety when they don't, as a group, outnumber their enemies at least two to one.</p>\n<hr />\n<p>Kobolds are small, reptilian humanoids who carry physical similarities to true dragons. They lurk in dark spaces, usually tunnels and mines beneath the earth, in either warrens of their own design or complexes discovered and colonized after the original builders have moved on. Though kobolds are far more pragmatic than they are courageous, they use every inch of their cunning to even the playing field between themselves and other, stronger creatures. They attack from the darkness and at range, and kobold artificers and engineers master the art of simple but effective traps, which they use to protect their lairs. Kobolds are skilled at working together by necessity, and they often set up ambushes or hit-and-run assaults that allow them to do the most damage possible without being harmed in return.</p>\n<p>Kobolds are diligent and hardworking creatures, though they often turn these virtues toward selfish ends. While some kobolds live in communal collectives that maintain neutral relations with the creatures around them, they can be easily swayed into serving malevolent powers or megalomaniac leaders. This is in part due to kobolds' innate pragmatism, as they would rather concede to servitude than risk being killed, but it is also in part due to a reverence for the power that kobolds generally lack. Dragons in particular are viewed with a deferential awe, and kobolds eagerly offer their services to such mighty and glorious creatures when they can. While kobolds may scheme against other leaders, especially those that control them via subjugation, dragons are usually viewed with adoration, no matter how brutal they might be to their kobold minions.</p>",
             "skills": {
                 "crafting": {
@@ -3620,7 +3620,7 @@
                 },
                 "Hurried Retreat": {
                     "name": "Pośpieszny Odwrót",
-                    "description": "<p><strong>Wymagania</strong> Wojownik kobold jest w bezpośrednim sąsiedztwie co najmniej jednego wroga.</p>\n<hr />\n<p><strong>Efekt</strong> Kobold wykonuje akcję Bieg na odległość równą swojej Szybkości plus 5 stóp i zyskuje okolicznościową premię +2 do KP przeciwko reakcjom wywołanym przez ten ruch. Musi zakończyć ten ruch w miejscu, które nie jest w sąsiedztwie żadnego wroga.</p>"
+                    "description": "<p><strong>Wymagania</strong> Kobold wojownik sąsiaduje z co najmniej jednym wrogiem.</p>\n<hr />\n<p><strong>Efekt</strong> Kobold wojownik wykonuje Bieg na odległość do swojej Szybkości powiększonej o 5 stóp i zyskuje premię okolicznościową +2 do KP przeciwko reakcjom wywołanym przez ten ruch. Musi zakończyć ruch na polu, które nie sąsiaduje z żadnym wrogiem.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
@@ -3655,7 +3655,7 @@
                 "stealth": {
                     "special": {
                         "0": {
-                            "label": "w roślinności"
+                            "label": "wśród roślinności"
                         }
                     }
                 }
@@ -3669,7 +3669,7 @@
                 },
                 "Blood Scent (Imprecise) 30 feet": {
                     "name": "Blood Scent (Imprecise) 30 feet",
-                    "description": "<p>Mandragora może wyczuwać ukrwione istoty wykorzystując zmysł nieprecyzyjny w zasięgu 30 stóp, natomiast demony, fey i czarodziejów, w których żyłach płynie krew, wyczuwa w zasięgu 30 stóp, wykorzystując zmysł precyzyjny.</p>"
+                    "description": "<p>Mandragora wyczuwa węchem stworzenia mające krew. Jest to zmysł nieprecyzyjny o zasięgu 30 stóp. W przypadku demonów, fey i czarowników mających krew jest to zmysł precyzyjny o zasięgu 30 stóp.</p>"
                 },
                 "Blood Drain": {
                     "name": "Wyssanie Krwi",
@@ -4067,7 +4067,7 @@
                     "description": "<p>Medium or smaller, claw, @Check[reflex|dc:25|basic] save.</p>\n<hr />\n<p>When Mishka tramples an enemy, he simply rolls over them. Creatures that fail their save are knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, though if they succeed at an Athletics check to Grapple, as a reaction, at the same DC as Rolling Thunder Trample, they grab hold of Mishka's fur and end Mishka's turn on his back.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>"
                 },
                 "Rush": {
-                    "name": "Pośpiech",
+                    "name": "Zryw",
                     "description": "<p>Mishka Strides and makes a Strike at the end of that movement. During the Stride, he gains a +10-foot circumstance bonus to his Speed.</p>"
                 }
             }
@@ -4094,7 +4094,7 @@
                     "description": "<p>Medium or smaller, claw, @Check[reflex|dc:28|basic] save.</p>\n<hr />\n<p>When Mishka tramples an enemy, he simply rolls over them. Creatures that fail their save are knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, though if they succeed at an Athletics check to Grapple, as a reaction, at the same DC as Rolling Thunder Trample, they grab hold of Mishka's fur and end Mishka's turn on his back.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>"
                 },
                 "Rush": {
-                    "name": "Pośpiech",
+                    "name": "Zryw",
                     "description": "<p>Mishka Strides and makes a Strike at the end of that movement. During the Stride, he gains a +10-foot circumstance bonus to his Speed.</p>"
                 }
             }
@@ -4449,8 +4449,8 @@
         "Ogre Spider (PFS 2-18)": {
             "name": "Ogre Spider (PFS 2-18)",
             "tokenName": "Ogre Spider",
-            "publicNotes": "<p>Te przerażające stworzenia rosną do rozmiarów słonia. Umiejscowienie ich oczu nad szerokimi żuwaczkami przywodzi na myśl szyderczy grymas ogra. Sami ogrowie uważają wygląd twarzy pająków ogrzych za jednocześnie zabawny i uroczy, jednak w większości przypadków próby trzymania tych pająków jako zwierząt domowych kończą się martwymi ogrami i dobrze najedzonymi pająkami.</p>",
-            "sensesDetails": "wyczucie sieci",
+            "publicNotes": "<p>Te przerażające stworzenia dorastają do rozmiarów słoni. Oczy osadzone nad szerokimi szczękoczułkami przywodzą na myśl wykrzywioną w szyderczym grymasie twarz ogra. Same ogry uważają oblicza ogrzych pająków za jednocześnie zabawne i urocze, lecz próby oswojenia ich zwykle kończą się śmiercią ogrów i sutym posiłkiem pająków.</p>",
+            "sensesDetails": "zmysł sieci",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
@@ -4725,7 +4725,7 @@
                     "name": "Trójząb"
                 },
                 "Wavesense (Imprecise) 60 feet": {
-                    "name": "Wyczucie Fal (Nieprecyzyjne) 60 stóp"
+                    "name": "Wyczucie Fal (nieprecyzyjne) 60 stóp"
                 },
                 "It's My Desire": {
                     "name": "It's My Desire",
@@ -4803,7 +4803,7 @@
                     "name": "Trójząb"
                 },
                 "Wavesense (Imprecise) 60 feet": {
-                    "name": "Wyczucie Fal (Nieprecyzyjne) 60 stóp"
+                    "name": "Wyczucie Fal (nieprecyzyjne) 60 stóp"
                 },
                 "It's My Desire": {
                     "name": "It's My Desire",
@@ -4990,7 +4990,7 @@
         "Quickling (PFS 2-00)": {
             "name": "Quickling (PFS 2-00)",
             "tokenName": "Quickling",
-            "publicNotes": "<p>Niewiele istot może dorównać szybkości quicklinga. Te złośliwe istoty z gatunku fey czerpią przyjemność z uderzania z oślepiającą szybkością i precyzją, wpadając, by dźgnąć i pociąć przeciwników, a następnie błyskawicznie wycofać się w osłonę z irytującą — a nawet przerażającą — zwinnością. Opowieści o ludziach nagle przewracających się, krwawiących z ran, które zdają się pojawiać spontanicznie, często są relacjami świadków ataków quicklingów.</p>\n<p>Quicklingi aktywnie nienawidzą \"powolnych tępaków\", których spotykają każdego dnia, czerpiąc radość z zadawania cierpienia i bólu istotom, które uważają za zbyt powolne, by mieć jakiekolwiek znaczenie. Choć są spokrewnione z łagodniejszymi istotami fey, takimi jak skrzaty i chochliki, quicklingi troszczą się jedynie o własną zabawę. Uważają swoje okrutne psoty za szczyt humoru i mają pełne przekonanie, że ich szybkość i niewidzialność uchronią je przed jakimkolwiek zagrożeniem. Czasami tworzą gangi liczące do tuzina osobników, jednak grupa ta zazwyczaj bardzo szybko pogrąża się w chaosie, ponieważ nieuchronnie wykonują coraz bardziej śmiertelne psoty na sobie nawzajem.</p>",
+            "publicNotes": "<p>Mało kto dorównuje szybkością quicklingowi. Te złośliwe stworzenia fey uwielbiają zadawać błyskawiczne, precyzyjne ciosy. Dopadają wrogów, dźgają ich i tną, po czym z irytującą, a wręcz przerażającą zwinnością znikają za osłoną. Opowieści o ludziach, którzy nagle padają na ziemię, krwawiąc z ran pojawiających się jakby znikąd, często pochodzą od świadków ataków quicklingów.</p>\n<p>Quicklingi szczerze nienawidzą „ociężałych tępaków”, których spotykają na co dzień. Z rozkoszą zadają ból i cierpienie tym, których uważają za zbyt powolnych, by się z nimi liczyć. Choć są spokrewnione z łagodniejszymi fey, takimi jak skrzaty i chochliki, dbają wyłącznie o własną rozrywkę. Okrutne psoty uważają za szczyt dowcipu i są święcie przekonane, że szybkość i niewidzialność chronią je przed każdym zagrożeniem. Czasem tworzą bandy liczące nawet tuzin osobników, jednak szybko wkrada się w nie chaos, gdy członkowie bandy zaczynają płatać sobie nawzajem coraz groźniejsze figle.</p>",
             "items": {
                 "Primal Innate Spells": {
                     "name": "Pierwotne Zaklęcia Wrodzone"
@@ -5011,24 +5011,24 @@
                     "name": "Krótki Miecz"
                 },
                 "Can't Catch Me": {
-                    "name": "Nie Możesz Mnie Złapać",
-                    "description": "<p><strong>Wyzwalacz</strong> Quickling jest celem ataku</p>\n<hr />\n<p><strong>Efekt</strong> Quickling odskakuje na bok, zyskując premię okolicznościową +2 do KP, a następnie wykonuje Bieg do połowy swojej prędkości po rozstrzygnięciu ataku.</p>"
+                    "name": "Nie Złapiesz Mnie",
+                    "description": "<p><strong>Wyzwalacz</strong> Quickling jest celem Ataku.</p>\n<hr />\n<p><strong>Efekt</strong> Quickling odskakuje na bok, zyskując premię okolicznościową +2 do KP. Po rozstrzygnięciu Ataku wykonuje Bieg na odległość do połowy swojej Szybkości.</p>"
                 },
                 "Slow Susceptibility": {
-                    "name": "Powolna Wrażliwość",
-                    "description": "<p>Quickling otrzymuje karę statusową -2 do rzutów obronnych przeciwko efektom, które powodują stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony}. Jeśli quickling kiedykolwiek stanie się spowolniony, traci swoją nadprzyrodzoną szybkość, nie może użyć Zniknięcia z Widoku i staje się @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} na czas trwania efektu spowolnienia. Nie może również zredukować tego stanu mdłości na czas trwania efektu spowolnienia.</p>"
+                    "name": "Podatność na Spowolnienie",
+                    "description": "<p>Quickling otrzymuje karę statusową –2 do rzutów obronnych przeciwko efektom nadającym stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony}. Gdy zyskuje stan Spowolniony, traci Nadprzyrodzoną Szybkość, nie może używać Zniknięcia z Oczu i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} na czas spowolnienia. Przez ten czas nie może też zmniejszyć wartości stanu Mdłości.</p>"
                 },
                 "Fade from View": {
-                    "name": "Zniknięcie z Widoku",
-                    "description": "<p><strong>Wymagania</strong> Quickling nie użył żadnych akcji ataku, manipulacji ani ruchu w poprzedniej rundzie</p>\n<hr />\n<p><strong>Efekt</strong> Quickling staje się @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}, dopóki nie użyje akcji ataku, manipulacji lub ruchu.</p>\n<p>Quickling nie może ponownie użyć Zniknięcia z Widoku przez [[/gmr 1d4 #Recharge Fade from View]]{1k4 rund}.</p>"
+                    "name": "Zniknięcie z Oczu",
+                    "description": "<p><strong>Wymagania</strong> W poprzedniej rundzie quickling nie wykonał żadnej akcji z cechą atak, manipulacja ani ruch.</p>\n<hr />\n<p><strong>Efekt</strong> Quickling zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}, dopóki nie wykona akcji z cechą atak, manipulacja lub ruch.</p>\n<p>Quickling nie może ponownie użyć Zniknięcia z Oczu przez [[/gmr 1d4 #Odnowienie Zniknięcia z Oczu]]{1k4 rund}.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
                     "description": "<p>The quickling's Strikes deal an extra 1d6 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} creatures.</p>"
                 },
                 "Supernatural Speed": {
-                    "name": "Nadprzyrodzona Prędkość",
-                    "description": "<p>Szybkość quicklinga, w połączeniu z niemal natychmiastowym przyspieszeniem i wyhamowaniem, pozwala mu poruszać się w zadziwiający sposób. Dopóki ma stałą powierzchnię, po której może się poruszać, może wykonywać Bieg na pełny zasięg zarówno w pionie, jak i w poziomie. Może nawet biegać po niestabilnych powierzchniach, takich jak woda, w taki sam sposób, chociaż niebezpieczne powierzchnie (kwas, lawa itp.) ranią go normalnie. Musi zakończyć ruch na poziomej powierzchni, która jest w stanie utrzymać jego ciężar, w przeciwnym razie spadnie.</p>"
+                    "name": "Nadprzyrodzona Szybkość",
+                    "description": "<p>Quickling porusza się w zdumiewający sposób dzięki swojej szybkości i zdolności niemal natychmiastowego przyspieszania i hamowania. Po twardym podłożu może wykonywać Bieg z pełną Szybkością zarówno w pionie, jak i w poziomie. Potrafi tak biegać nawet po niestabilnych powierzchniach, takich jak woda, choć niebezpieczne podłoże (kwas, lawa itp.) rani go jak zwykle. Jeśli nie zakończy ruchu na poziomej powierzchni, która utrzyma jego ciężar, spada.</p>"
                 }
             }
         },
@@ -5105,7 +5105,7 @@
                 },
                 "Phantom Pain": {
                     "name": "Fantomowy Ból",
-                    "description": "<p>Illusory pain wracks the target, dealing 2d4 mental damage and 1d4 persistent mental damage. The target must attempt a Will save.</p><hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes full initial damage but no persistent damage, and the spell ends immediately.</p>\n<p><strong>Failure</strong> The target takes full initial and persistent damage, and the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}. If the target recovers from being Sickened, the persistent damage ends and the spell ends.</p>\n<p><strong>Critical Failure</strong> As failure, but the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2}.</p><hr /><p><strong>Heightened (+1)</strong> The damage increases by 2d4 and the persistent damage by 1d4.</p>\n<p>@Damage[(@item.level)d4[persistent,mental]]{Leveled Persistent Mental Damage}</p>"
+                    "description": "<p>Iluzoryczny ból wstrząsa celem, zadając 2k4 obrażeń mentalnych i 1k4 trwałych obrażeń mentalnych. Cel musi wykonać rzut obronny na Wolę.</p><hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Cel otrzymuje pełne obrażenia początkowe, ale nie otrzymuje obrażeń trwałych, a zaklęcie natychmiast się kończy.</p>\n<p><strong>Porażka</strong> Cel otrzymuje pełne obrażenia początkowe i trwałe oraz zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Gdy Mdłości ustąpią, trwałe obrażenia i zaklęcie się kończą.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}.</p><hr /><p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k4, a obrażenia trwałe o 1k4.</p>\n<p>@Damage[(@item.level)d4[persistent,mental]]{Trwałe obrażenia mentalne zależne od poziomu}</p>"
                 },
                 "Produce Flame": {
                     "name": "Wywołanie Płomienia",
@@ -5351,7 +5351,7 @@
                 },
                 "Explosive Ammunition (Arrow)": {
                     "name": "Explosive Ammunition (Arrow)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p>Tę amunicję pokrywa ziarnista czarna sadza. Gdy aktywowana <em>amunicja wybuchowa</em> trafi w cel, pocisk wybucha w obszarze @Template[burst|distance:10], zadając @Damage[6d6[fire]|options:area-damage] obrażeń każdemu stworzeniu w tym obszarze, w tym także celowi. Każde z tych stworzeń musi wykonać podstawowy rzut obronny @Check[reflex|dc:25|basic|options:area-effect].</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p>Tę amunicję pokrywa ziarnista czarna sadza. Gdy aktywowana <em>amunicja wybuchowa</em> trafi w cel, pocisk wybucha w obszarze @Template[burst|distance:10], zadając @Damage[6d6[fire]|options:area-damage] obrażeń każdemu stworzeniu w tym obszarze, w tym także celowi. Każde z tych stworzeń musi wykonać @Check[reflex|dc:25|basic|options:area-effect].</p>"
                 },
                 "Bayonet": {
                     "name": "Bagnet",
@@ -5387,7 +5387,7 @@
                 },
                 "Explosive Ammunition (Arrow)": {
                     "name": "Explosive Ammunition (Arrow)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p>Tę amunicję pokrywa ziarnista czarna sadza. Gdy aktywowana <em>amunicja wybuchowa</em> trafi w cel, pocisk wybucha w obszarze @Template[burst|distance:10], zadając @Damage[6d6[fire]|options:area-damage] obrażeń każdemu stworzeniu w tym obszarze, w tym także celowi. Każde z tych stworzeń musi wykonać podstawowy rzut obronny @Check[reflex|dc:25|basic|options:area-effect].</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p>Tę amunicję pokrywa ziarnista czarna sadza. Gdy aktywowana <em>amunicja wybuchowa</em> trafi w cel, pocisk wybucha w obszarze @Template[burst|distance:10], zadając @Damage[6d6[fire]|options:area-damage] obrażeń każdemu stworzeniu w tym obszarze, w tym także celowi. Każde z tych stworzeń musi wykonać @Check[reflex|dc:25|basic|options:area-effect].</p>"
                 },
                 "Bayonet": {
                     "name": "Bagnet",
@@ -5498,7 +5498,7 @@
                     "name": "Pięść"
                 },
                 "Tremorsense (Imprecise) 30 feet": {
-                    "name": "Wyczucie Drgań (Nieprecyzyjne) 30 stóp"
+                    "name": "Wyczucie Drgań (nieprecyzyjne) 30 stóp"
                 },
                 "Fast Healing 2 (While Underground)": {
                     "name": "Szybkie Leczenie 2 (Pod ziemią)"
@@ -5711,7 +5711,7 @@
                 },
                 "Explosive Ammunition (Arrow)": {
                     "name": "Explosive Ammunition (Arrow)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p>Tę amunicję pokrywa ziarnista czarna sadza. Gdy aktywowana <em>amunicja wybuchowa</em> trafi w cel, pocisk wybucha w obszarze @Template[burst|distance:10], zadając @Damage[6d6[fire]|options:area-damage] obrażeń każdemu stworzeniu w tym obszarze, w tym także celowi. Każde z tych stworzeń musi wykonać podstawowy rzut obronny @Check[reflex|dc:25|basic|options:area-effect].</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p>Tę amunicję pokrywa ziarnista czarna sadza. Gdy aktywowana <em>amunicja wybuchowa</em> trafi w cel, pocisk wybucha w obszarze @Template[burst|distance:10], zadając @Damage[6d6[fire]|options:area-damage] obrażeń każdemu stworzeniu w tym obszarze, w tym także celowi. Każde z tych stworzeń musi wykonać @Check[reflex|dc:25|basic|options:area-effect].</p>"
                 },
                 "Bayonet": {
                     "name": "Bagnet",
@@ -5751,7 +5751,7 @@
                 },
                 "Explosive Ammunition (Arrow)": {
                     "name": "Explosive Ammunition (Arrow)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p>Tę amunicję pokrywa ziarnista czarna sadza. Gdy aktywowana <em>amunicja wybuchowa</em> trafi w cel, pocisk wybucha w obszarze @Template[burst|distance:10], zadając @Damage[6d6[fire]|options:area-damage] obrażeń każdemu stworzeniu w tym obszarze, w tym także celowi. Każde z tych stworzeń musi wykonać podstawowy rzut obronny @Check[reflex|dc:25|basic|options:area-effect].</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p>Tę amunicję pokrywa ziarnista czarna sadza. Gdy aktywowana <em>amunicja wybuchowa</em> trafi w cel, pocisk wybucha w obszarze @Template[burst|distance:10], zadając @Damage[6d6[fire]|options:area-damage] obrażeń każdemu stworzeniu w tym obszarze, w tym także celowi. Każde z tych stworzeń musi wykonać @Check[reflex|dc:25|basic|options:area-effect].</p>"
                 },
                 "Bayonet": {
                     "name": "Bagnet",
@@ -6176,7 +6176,7 @@
                     "description": "<p><strong>Trigger</strong> The spark troll would take sonic damage</p>\n<hr />\n<p><strong>Effect</strong> The spark troll redirects hazardous sonic vibrations to another target within 30 feet. The spark troll gains resistance 5 against the triggering damage, and their chosen target must succeed at a @Check[reflex|dc:16] save or be knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
                 },
                 "Lightning Blast": {
-                    "name": "Lightning Blast",
+                    "name": "Uderzenie Błyskawicy",
                     "description": "<p>The spark troll calls lightning down from the sky, then redirects it out from their hands in a @Template[line|distance:40]. Creatures in the line take @Damage[1d4[electricity]|options:area-damage] damage (@Check[reflex|dc:16|basic|options:area-effect] save).</p>"
                 }
             }
@@ -6197,7 +6197,7 @@
                     "description": "<p><strong>Trigger</strong> The spark troll would take sonic damage</p>\n<hr />\n<p><strong>Effect</strong> The spark troll redirects hazardous sonic vibrations to another target within 30 feet. The spark troll gains resistance 5 against the triggering damage, and their chosen target must succeed at a @Check[reflex|dc:17] save or be knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
                 },
                 "Lightning Blast": {
-                    "name": "Lightning Blast",
+                    "name": "Uderzenie Błyskawicy",
                     "description": "<p>The spark troll calls lightning down from the sky, then redirects it out from their hands in a @Template[line|distance:40]. Creatures in the line take @Damage[2d4[electricity]|options:area-damage] damage (@Check[reflex|dc:17|basic|options:area-effect] save).</p>"
                 }
             }
@@ -6523,7 +6523,7 @@
                 },
                 "Phantom Pain": {
                     "name": "Fantomowy Ból",
-                    "description": "<p>Illusory pain wracks the target, dealing 2d4 mental damage and 1d4 persistent mental damage. The target must attempt a Will save.</p><hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes full initial damage but no persistent damage, and the spell ends immediately.</p>\n<p><strong>Failure</strong> The target takes full initial and persistent damage, and the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}. If the target recovers from being Sickened, the persistent damage ends and the spell ends.</p>\n<p><strong>Critical Failure</strong> As failure, but the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2}.</p><hr /><p><strong>Heightened (+1)</strong> The damage increases by 2d4 and the persistent damage by 1d4.</p>\n<p>@Damage[(@item.level)d4[persistent,mental]]{Leveled Persistent Mental Damage}</p>"
+                    "description": "<p>Iluzoryczny ból wstrząsa celem, zadając 2k4 obrażeń mentalnych i 1k4 trwałych obrażeń mentalnych. Cel musi wykonać rzut obronny na Wolę.</p><hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Cel otrzymuje pełne obrażenia początkowe, ale nie otrzymuje obrażeń trwałych, a zaklęcie natychmiast się kończy.</p>\n<p><strong>Porażka</strong> Cel otrzymuje pełne obrażenia początkowe i trwałe oraz zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Gdy Mdłości ustąpią, trwałe obrażenia i zaklęcie się kończą.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}.</p><hr /><p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k4, a obrażenia trwałe o 1k4.</p>\n<p>@Damage[(@item.level)d4[persistent,mental]]{Trwałe obrażenia mentalne zależne od poziomu}</p>"
                 },
                 "Ray of Enfeeblement": {
                     "name": "Promień Osłabienia",
@@ -6951,7 +6951,7 @@
         },
         "Twigjack (PFS 2-08)": {
             "name": "Twigjack (PFS 2-08)",
-            "tokenName": "Twigjack",
+            "tokenName": "Drzewna Skaza",
             "publicNotes": "<p>Maladjusted forest denizens, twigjacks form from the cruel and prankish combination of fey and the very woods in which they reside. A twigjack's body is made up of prickly brambles woven with vines. Shaggy, mossy growth, not unlike hair, tops a twigjack's head. Its mouth is just a canyon of splintered and broken sticks bisecting its face. Leaves and sprigs of new growth randomly sprout from the creature's body. Many dense forests on Golarion have at least a handful of twigjacks living in the undergrowth.</p>\n<p>While truculent and violent, twigjacks care deeply for what they consider to be their forests. These creatures harass outsiders who delve deep into their wooded domains, forcing back even the most determined explorers, foresters, and travelers, especially when those intruders cut roads through the forest. However, they are not terribly territorial when it comes to other forest creatures. When sylvan creatures, especially fey, rally against an outside threat, twigjacks in the area eagerly arrive to fight, even if they were not invited.</p>\n<p>Less seasoned travelers who encounter twigjacks in their canopied homes often mistake them for leshys, a tendency that frustrates twigjacks, as they have a low opinion of such creatures. More broadly, twigjacks resent being considered mere animated plants at all. Rather, they embrace their fey heritage-often to a foolish end. Twigjacks go out of their way to ingratiate themselves to the fey creatures they live among. Several popular comic songs weave the tale of a twigjack attempting to woo a powerful and graceful dryad, only to be comically disgraced after many loutish attempts. Many fey seem embarrassed by these strange cousins, but some spriggans, quicklings, and redcaps harness the twigjacks' violent urges and disruptive behavior for their own purposes.</p>\n<p>While twigjacks are fey, and as such are often found in the First World, it's somewhat curious that those twigjacks who find religion only rarely turn to the Eldest of the First World. Instead, twigjacks tend to worship false deities of their own design: figures spotted in tangles of tree branches, clots of undergrowth, or other hidden nooks in the natural world. These religions are always highly localized, and while these faiths do not support clerics, they often inspire zealous crusades against non-fey.</p>",
             "items": {
                 "Claw": {
@@ -6961,14 +6961,14 @@
                     "name": "Drzazga"
                 },
                 "Splinter Spray": {
-                    "name": "Rozprysk Drzazg",
+                    "name": "Grad Drzazg",
                     "description": "<p>Drzewna skaza wystrzeliwuje z siebie drzazgi i kolce, tworząc @Template[cone|distance:15], zadając @Damage[4d6[piercing]|options:area-damage] obrażeń kłutych (z bazowym rzutem obronnym @Check[reflex|dc:20|basic|options:area-effect]).</p>\n<p>Nie może użyć Rozprysku Drzazg ponownie przez [[/gmr 1d4 #Recharge Splinter Spray]]{1k4 rund}.</p>"
                 }
             }
         },
         "Unkillable Zombie Shambler": {
             "name": "Unkillable Zombie Shambler",
-            "tokenName": "Zombie Shambler",
+            "tokenName": "Człapiący Zombie",
             "publicNotes": "<p>Zombie szwędacz to wolno poruszający się postrach, niebezpieczny w większych grupach.</p>\n<hr />\n<p>Jedynym pragnieniem zombie jest pożeranie żywych. Bezmyślne i wiecznie zwiastujące śmierć zombie zatrzymują się dopiero wtedy, gdy zostaną zniszczone.</p>",
             "hpDetails": "leczenie pustką",
             "items": {
@@ -7792,7 +7792,7 @@
                 "deception": {
                     "special": {
                         "0": {
-                            "label": "podczas używania Naśladowania Głosu"
+                            "label": "podczas Naśladowania Głosu"
                         }
                     }
                 }
@@ -7805,14 +7805,14 @@
                     "name": "Pazur"
                 },
                 "Tail Claw": {
-                    "name": "Szpon Ogona"
+                    "name": "Szpon na Ogonie"
                 },
                 "Voice Imitation": {
                     "name": "Naśladowanie Głosu",
                     "description": "<p>An ahuizotl can mimic the sounds of a person in distress by attempting a Deception check to [[/act lie options=voice-imitation]]. The ahuizotl has a +4 circumstance bonus to this check.</p>"
                 },
                 "Tail Drag": {
-                    "name": "Ciągnięcie Ogonem",
+                    "name": "Przyciągnięcie Ogonem",
                     "description": "<p><strong>Requirements</strong> The ahuizotl has a Medium or smaller creature grabbed with its tail claw</p>\n<hr />\n<p><strong>Effect</strong> The ahuizotl attempts an @Check[athletics|defense:fortitude] check against the creature's Fortitude DC.</p>\n<hr />\n<p><strong>Critical Success</strong> If the creature is 10 feet away from the ahuizotl, it is dragged into a square adjacent to the ahuizotl. The ahuizotl can make a jaws Strike against the creature.</p>\n<p><strong>Success</strong> If the creature is 10 feet away from the ahuizotl, it is dragged into a square adjacent to the ahuizotl.</p>\n<p><strong>Failure</strong> The creature is not dragged.</p>\n<p><strong>Critical Failure</strong> The creature is not dragged and the ahuizotl no longer has the creature grabbed.</p>"
                 }
             }

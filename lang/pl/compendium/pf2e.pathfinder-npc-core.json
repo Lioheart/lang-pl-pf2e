@@ -221,7 +221,7 @@
                     "description": "<p>Ataki akrobaty zadają dodatkowe 1k6 precyzyjnych obrażeń istotom @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym}.</p>"
                 },
                 "Swinging Strike": {
-                    "name": "Zamaszysty Atak",
+                    "name": "Atak z Rozhuśtania",
                     "description": "<p>Akrobata huśta się na linie lub trapezie, podwajając swoją szybkość. W dowolnym momencie huśtania się może wykonać atak w walce wręcz.</p>"
                 },
                 "Circus Lore": {
@@ -1224,7 +1224,7 @@
             "name": "Włamywacz",
             "publicNotes": "<p>Ci przestępcy specjalizują się w włamaniach, uzyskiwaniu dostępu do zabezpieczonych budynków i omijaniu środków bezpieczeństwa bez wykrycia.</p><hr /><p>W najniższych warstwach społecznych panuje bezprawie.</p>",
             "acDetails": "22 przeciw pułapkom",
-            "allSavesBonus": "+1 okoliczności do wszystkich rzutów obronnych przeciwko pułapkom",
+            "allSavesBonus": "premia okolicznościowa +1 do wszystkich rzutów obronnych przeciwko pułapkom",
             "sensesDetails": "(+11 do wykrywania pułapek)",
             "skills": {
                 "thievery": {
@@ -1756,7 +1756,7 @@
         "Corn Leshy Throng": {
             "name": "Kukurydziana Gromadka Leshych",
             "publicNotes": "<p>W gęstym lesie lub na dobrze prosperującej farmie czasami dochodzi do eksplozji pierwotnej magii, która prowadzi do powstania wielu leshych. Kiedy są jeszcze młode, duchy te mogą łączyć się ze swoimi towarzyszami z upraw, aby zapewnić sobie ochronę lub osiągnąć wspólny cel. Przyzwyczajone do wzrostu w rzędach, wiele kukurydzianych leshych mogą przybrać postać pokaźnej armii.</p><hr /><p>Duchy natury zamieszkują ciała stworzone z roślin lub grzybów, rozkwitając z pierwotnej magii, aby stać się małymi ludźmi zwanymi leshy. Występują one w naprawdę ogromnej liczbie różnorodnych postaci i rozmiarów, większej niż większość ludów Golarionu. Ta różnorodność postaci oznacza, że leshy mogą znaleźć swoje miejsce w niemal każdym rodzaju otoczenia i w każdej historii.</p>",
-            "hpDetails": "(4 segmenty); Progi 36 (3 segmenty), 18 (2 segmenty)",
+            "hpDetails": "(4 segmenty), progi 36 (3 segmenty), 18 (2 segmenty)",
             "speedsDetails": "ruch oddziału",
             "languagesDetails": "rozmowa z roślinami (tylko kukurydza)",
             "items": {
@@ -3625,7 +3625,7 @@
         },
         "Fisher": {
             "name": "Rybak",
-            "publicNotes": "<p>Rybacy to nie tylko hobbyści – łowią ryby i inne owoce morza z zamiarem sprzedaży większości lub całości połowów.</p><hr /><p>Społeczeństwo opiera się na pracy robotników.</p>",
+            "publicNotes": "<p>Rybacy łowią ryby i inne owoce morza zawodowo, z zamiarem sprzedaży większości lub całości połowu.</p><hr /><p>Na barkach robotników spoczywa ciężar utrzymania całego społeczeństwa.</p>",
             "sensesDetails": "+8 do wykrywania ryb",
             "items": {
                 "Assorted Knives": {
@@ -4527,8 +4527,8 @@
                     "description": "<p>Ten kawałek drewna lub srebra zdobi wizerunek symbolizujący bóstwo. Niektóre osoby rzucające zaklęcia boskie, na przykład kapłani, mogą używać symbolu religijnego swojego bóstwa jako boskiego lokusu przy korzystaniu z wybranych zdolności i rzucaniu niektórych zaklęć. Aby użyć symbolu religijnego, musisz trzymać go w jednej ręce.</p>"
                 },
                 "Oil (1 pint)": {
-                    "name": "Olej (0,5 litra)",
-                    "description": "<p>Możesz używać oleju do podsycania latarni, ale możesz też podpalić flakon oleju i rzucić nim. Musisz najpierw poświęcić akcję Interakcji na przygotowanie oleju, a następnie rzucić nim w ramach kolejnej akcji jako atak dystansowy. Jeśli trafisz, olej rozpryskuje się na stworzeniu lub w pojedynczym kwadracie o boku 5 stóp. Musisz odnieść sukces w @Check[flat|dc:10] aby olej zapalił się po trafieniu. Jeśli olej się zapali, cel otrzymuje 1k6 obrażeń od ognia.</p>"
+                    "name": "Olej (1 pinta)",
+                    "description": "<p>Olej służy do zasilania latarni, ale możesz też rzucić naczyniem z pintą płonącego oleju. Najpierw przygotuj olej za pomocą Interakcji, a następnie w ramach kolejnej akcji rzuć nim, wykonując atak dystansowy. Jeśli trafisz, olej rozpryskuje się na wybranym stworzeniu lub polu o boku 5 stóp. Aby olej zapalił się po trafieniu, musisz odnieść sukces w teście @Check[flat|dc:10]. Jeśli olej się zapali, cel otrzymuje 1k6 obrażeń od ognia.</p>"
                 },
                 "C9BvM6sI4AN0SssQ": {
                     "name": "Łopata"
@@ -7619,7 +7619,7 @@
         },
         "Phalanx Formation": {
             "name": "Formacja Falangi",
-            "publicNotes": "<p>Właściwa formacja falangi wymaga jednoczesnego użycia włóczni i tarczy, aby atakować wrogów z bliska i z daleka, jednocześnie broniąc się nawzajem. Imponująca praca zespołowa jest nie tylko korzystna, ale wręcz niezbędna dla przetrwania oddziału.</p><hr /><p>Wojsko służy do obrony i walki w imieniu narodów i może być szkolone i rozmieszczane na różne sposoby.</p>",
+            "publicNotes": "<p>W prawidłowo uformowanej falandze żołnierze posługują się jednocześnie włócznią i tarczą, by atakować zarówno bliskich, jak i odległych wrogów, a zarazem nawzajem się osłaniać. Znakomita współpraca jest niezbędna do przetrwania oddziału.</p><hr /><p>Wojsko broni narodów i walczy w ich imieniu. Można je szkolić i wykorzystywać w boju na wiele sposobów.</p>",
             "speedsDetails": "ruch oddziału",
             "items": {
                 "Troop Defenses": {
@@ -9007,7 +9007,7 @@
                 },
                 "Healer's Tools": {
                     "name": "Narzędzia Uzdrowiciela",
-                    "description": "<p>Ten zestaw bandaży, ziół i narzędzi do szycia jest niezbędny do testów Medycyny w celu Udzielenia Pierwszej Pomocy, Leczenia Chorób, Leczenia Trucizn lub Leczenia Ran.</p>"
+                    "description": "<p>Ten zestaw bandaży, ziół i narzędzi do zszywania ran jest niezbędny do testów Medycyny na Pierwszą Pomoc, Leczenie choroby, Leczenie trucizny lub Leczenie Ran.</p>"
                 },
                 "JbPgkPBw6I7dZFcQ": {
                     "name": "Skalpel"

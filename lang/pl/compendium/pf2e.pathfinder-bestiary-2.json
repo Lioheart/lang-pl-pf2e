@@ -121,7 +121,7 @@
         },
         "Athach": {
             "name": "Athach",
-            "publicNotes": "<p>Wysokie i brutalne olbrzymy znane jako athachy są znienawidzone zarówno za swoją potworność, jak i okrucieństwo. Poza brudnymi nawykami athacha, tego olbrzyma czyni jeszcze dziwniejszym chuda trzecia ręka, która wyrasta z jego tułowia i kończy się drgającym, długopalczastym szponem. Ogromne, przypominające kły zęby zwisają z górnej szczęki athacha i podpierają jego otwarte usta, z których sączą się długie strużki lepkiej śliny, która sama w sobie jest toksyczną trucizną i pokrywa kły athacha.</p>\n<p>Athachy gardzą cywilizacją prawie tak samo jak własnym gatunkiem i czerpią przyjemność z popełniania sadystycznych czynów i terroryzowania ofiar. Athach nie utrzymuje tradycyjnego własnego terytorium, ale raczej wędruje po obrzeżach zasiedlonych terenów, aż znajdzie odpowiednio łatwe do zaatakowania osiedle mniejszych humanoidów. Gdy athach wybierze swój cel, olbrzym zakłada ukrytą kryjówkę w miejscu takim jak opuszczona farma, czy jaskinia i stamtąd rozpoczyna swoje rządy terroru. Po kilku tygodniach nękania, chwytania i torturowania ofiar, athach nudzi się swoimi grami. Olbrzym wyrusza wtedy na ostateczną szarżę, niszcząc każde domostwo i zjadając każde stworzenie, które może znaleźć. Czasami olbrzym pozwala jednej lub dwóm ofiarom uciec, zmuszając te przerażone istoty do spędzenia reszty życia na rozpowszechnianiu wieści o straszliwości athacha.</p>",
+            "publicNotes": "<p>Athachy to potężne, brutalne olbrzymy, które budzą odrazę zarówno swym potwornym wyglądem, jak i okrucieństwem. Oprócz obrzydliwych nawyków athacha wyróżnia wyrastające z tułowia, nienaturalnie długie i chude trzecie ramię zakończone drgającą, szponiastą dłonią o długich palcach. Z górnej szczęki athacha sterczą ogromne kły przypominające ciosy. Przez nie olbrzym nie może zamknąć ust, z których ciągną się długie nitki lepkiej śliny. Ślina ta jest zarazem trującym jadem pokrywającym kły athacha.</p>\n<p>Athachy gardzą cywilizacją prawie tak bardzo jak przedstawicielami własnego gatunku. Uwielbiają znęcać się nad ofiarami i siać postrach. Athach nie ma własnego terytorium w zwykłym tego słowa znaczeniu. Wędruje po obrzeżach zamieszkanych krain, aż upatrzy sobie dostatecznie łatwy cel w postaci osady mniejszych humanoidów. Wówczas zakłada kryjówkę, na przykład w opuszczonym gospodarstwie lub jaskini, i stamtąd zaczyna terroryzować okolicę. Po kilku tygodniach nękania, porywania i torturowania ofiar athachowi nudzi się ta zabawa. W ostatnim napadzie szału burzy wszystkie domostwa i pożera wszystkie stworzenia, jakie zdoła znaleźć. Czasem pozwala uciec jednemu lub dwojgu ocalałym, by ci przerażeni nieszczęśnicy przez resztę życia roznosili wieści o tym, jak straszliwą bestią jest athach.</p>",
             "items": {
                 "Fist": {
                     "name": "Pięść"
@@ -137,15 +137,15 @@
                 },
                 "Attack of Opportunity (Special)": {
                     "name": "Atak Okazyjny (Specjalny)",
-                    "description": "<p>Na początku każdej swojej tury athach zyskuje dodatkową reakcję, którą może wykorzystać tylko do wykonania Ataku Okazyjnego pazurem. Nie może użyć więcej niż jednego Ataku Okazyjnego wywołanego tą samą akcją.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.AttackOfOpportunity]</p>"
+                    "description": "<p>Na początku każdej swojej tury athach zyskuje dodatkową reakcję, której może użyć wyłącznie do wykonania Ataku Okazyjnego pazurem. Ta sama akcja nie może wyzwolić więcej niż jednego Ataku Okazyjnego athacha.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.AttackOfOpportunity]</p>"
                 },
                 "Athach Venom": {
                     "name": "Jad Athacha",
                     "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:32]</p>\n<p><strong>Maximum Duration</strong> 6 rounds</p>\n<p><strong>Stage 1</strong> @Damage[2d6[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1}</p>\n<p><strong>Stage 2</strong> @Damage[2d6[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2}</p>\n<p><strong>Stage 3</strong> @Damage[2d6[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 3}</p>"
                 },
                 "Swift Claw": {
-                    "name": "Szybki Szpon",
-                    "description": "<p><strong>Wyzwalacz</strong> Athach trafia stworzenie dwoma uderzeniami pięścią</p>\n<hr />\n<p><strong>Efekt</strong> Athach wykonuje Atak pazurami bez kary za wielokrotny atak przeciwko stworzeniu, które trafił pięściami. Atak pazurami nie zwiększa kary za wielokrotny atak.</p>"
+                    "name": "Szybki Pazur",
+                    "description": "<p><strong>Wyzwalacz</strong> Athach trafia stworzenie dwoma Atakami pięścią.</p>\n<hr />\n<p><strong>Efekt</strong> Athach wykonuje Atak pazurem bez kary za wielokrotny atak przeciwko stworzeniu trafionemu oboma Atakami pięścią. Ten atak pazurem nie zwiększa kary athacha za wielokrotny atak.</p>"
                 }
             }
         },
@@ -208,7 +208,7 @@
                     "description": "<p>Widzisz stworzenia i przedmioty ze stanem @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}. Dostrzegasz ich półprzezroczyste zarysy, więc mają względem ciebie stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Czas trwania zaklęcia wynosi 8 godzin.</p>"
                 },
                 "Dimension Door (At will)": {
-                    "name": "Międzywymiarowe Drzwi (Do woli)",
+                    "name": "Drzwi Wymiarów (do woli)",
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Darkness": {
@@ -304,7 +304,7 @@
                     "description": "<p>Z twojej otwartej dłoni tryska kaskada tęczowych promieni. Każde stworzenie na obszarze zaklęcia musi rzucić 1k8, by ustalić według poniższej tabeli, który promień na nie działa, a następnie wykonać rzut obronny wskazanego rodzaju. Tabela podaje też dodatkowe cechy poszczególnych promieni. Stworzenie trafione kilkoma promieniami stosuje ten sam wynik k20 do wszystkich rzutów obronnych. W przypadku każdego promienia udany rzut obronny chroni stworzenie przed jego efektem.</p>\n<h3><strong>Pryzmatyczny Deszcz</strong></h3>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>1k8</th>\n<th>Kolor</th>\n<th>Rzut obronny</th>\n<th>Efekty (cechy)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Czerwony</td>\n<td>Refleks</td>\n<td>50 obrażeń od ognia (ogień)</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Pomarańczowy</td>\n<td>Refleks</td>\n<td>60 obrażeń od kwasu (kwas)</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Żółty</td>\n<td>Refleks</td>\n<td>70 obrażeń od elektryczności (elektryczność)</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Zielony</td>\n<td>Wytrwałość</td>\n<td>30 obrażeń od trucizny i stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} na 1 minutę (trucizna)</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Niebieski</td>\n<td>Wytrwałość</td>\n<td>Efekt jak przy zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.znv4ECL7ZtuiagtA]{Petryfikacja}</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Indygo</td>\n<td>Wola</td>\n<td>Stan Zdezorientowany jak przy zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.8kJbiBEjMWG4VUjs]{Wypaczenie Umysłu} (mentalny)</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Fioletowy</td>\n<td>Wola</td>\n<td>Stan Spowolniony na 1 minutę. Przy krytycznej porażce przeniesienie na inny plan jak przy zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.5bTt2CvYHPvaR7QQ]{Planarna Teleportacja} (teleportacja)</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Potężny promień</td>\n<td>-</td>\n<td>Na stworzenie działają dwa promienie. Rzuć dwukrotnie, przerzucając powtórzenia i każdy wynik 8.</td>\n</tr>\n</tbody>\n</table>"
                 },
                 "Dimension Door (At will)": {
-                    "name": "Międzywymiarowe Drzwi (Do woli)",
+                    "name": "Drzwi Wymiarów (do woli)",
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Fist": {
@@ -454,7 +454,7 @@
                     "description": "<p>A black dracolisk has resistance 10 to acid damage.</p>"
                 },
                 "Petrifying Glance": {
-                    "name": "Petryfikujące Spojrzenie",
+                    "name": "Petryfikujące Zerknięcie",
                     "description": "<p><strong>Trigger</strong> A creature within 30 feet that the dracolisk can see starts its turn</p>\n<hr />\n<p><strong>Effect</strong> The target must attempt a @Check[fortitude|dc:26|options:inflicts:slowed] save. If it fails, it becomes @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 minute as its body stiffens.</p>"
                 },
                 "Breath Weapon": {
@@ -649,7 +649,7 @@
                     "description": "<p>A blue dracolisk has resistance 10 to electricity damage.</p>"
                 },
                 "Petrifying Glance": {
-                    "name": "Petryfikujące Spojrzenie",
+                    "name": "Petryfikujące Zerknięcie",
                     "description": "<p><strong>Trigger</strong> A creature within 30 feet that the dracolisk can see starts its turn</p>\n<hr />\n<p><strong>Effect</strong> The target must attempt a @Check[fortitude|dc:26|options:inflicts:slowed] save. If it fails, it becomes @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 minute as its body stiffens.</p>"
                 },
                 "Breath Weapon": {
@@ -741,7 +741,7 @@
                     "name": "Pięść"
                 },
                 "Tremorsense (Imprecise) 30 feet": {
-                    "name": "Wyczucie Drgań (Nieprecyzyjne) 30 stóp"
+                    "name": "Wyczucie Drgań (nieprecyzyjne) 30 stóp"
                 },
                 "Breath of the Bog": {
                     "name": "Oddech Bagna",
@@ -888,8 +888,8 @@
                     "name": "Regeneracja 15 (wyłączana przez zimne żelazo)"
                 },
                 "Attack of Opportunity (Tail Only)": {
-                    "name": "Atak Okazyjny (Tylko Ogon)",
-                    "description": "<p>Tail only</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.AttackOfOpportunity]</p>"
+                    "name": "Atak Okazyjny (tylko ogon)",
+                    "description": "<p>Tylko ogon</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.AttackOfOpportunity]</p>"
                 },
                 "Curse of the Crooked Cane": {
                     "name": "Curse of the Crooked Cane",
@@ -907,7 +907,7 @@
         },
         "Cairn Wight": {
             "name": "Grobowa Zjawa",
-            "publicNotes": "<p>Zazdrośni strażnicy grobowców, kurhanów i grobowców, grobowe zjawy zazwyczaj powstają w wyniku nekromantycznych rytuałów. Dla tych śmiertelników, którzy nie mogą znieść myśli o rozłące ze swoimi ziemskimi dobrami, nieumarła egzystencja oferowana przez transformację w grobową zjawę może być kusząca. Prawdopodobnie równie często, szczególnie chciwi i bogaci członkowie rodziny królewskiej lub kupcy szukają ofiar, aby przekształcić je w grobową zjawę, aby strzegły ich cennego bogactwa po wsze czasy.</p>\n<p>Tylko w najrzadszych przypadkach chciwość śmiertelnika jest na tyle silna, by spontanicznie przekształcić go w grobową zjawę bez mrocznego rytuału lub wstawiennictwa potężnej boskiej istoty. W takich przypadkach jednak, powstała zjawa wykazuje się niezrównaną zaciekłością i prawdopodobnie posiada naprawdę rzadki skarb.</p>\n<p>Jako strażnicy dóbr materialnych, kopcowe umarlaki są nadnaturalnie związane z uzbrojeniem, które nosiły podczas rytuału użytego do ich stworzenia. Mogą przenosić swoje nekromantyczne moce na broń, którą dzierżą. Cięcie zadane mieczem zjawy przekazuje życie z ofiary do upiora.</p>",
+            "publicNotes": "<p>Zmory kurhanowe zazdrośnie strzegą grobowców, kurhanów i krypt. Zwykle powstają w wyniku rytuałów nekromantycznych. Dla śmiertelników, którzy nie mogą znieść myśli o rozstaniu z doczesnym dobytkiem, perspektywa dalszego istnienia jako nieumarła zmora kurhanowa bywa kusząca. Chyba równie często wyjątkowo chciwi i bogaci władcy lub kupcy szukają ofiar, które można by przemienić w zmory kurhanowe, by po wieczne czasy strzegły ich cennego majątku.</p>\n<p>Tylko w najrzadszych przypadkach chciwość śmiertelnika jest dość silna, by samoistnie przemienić go w zmorę kurhanową bez mrocznego rytuału ani interwencji potężnej boskiej istoty. Powstała wówczas zmora odznacza się jednak niezrównanym okrucieństwem i zapewne posiada zaiste wyjątkowy skarb.</p>\n<p>Zmory kurhanowe strzegą dóbr materialnych i łączy je nadprzyrodzona więź z uzbrojeniem, które miały na sobie podczas rytuału ich stworzenia. Potrafią przenosić swe nekromantyczne moce na dzierżoną broń. Cięcie miecza zmory kurhanowej wysysa życie z ofiary i przekazuje je zmorze.</p>",
             "hpDetails": "leczenie pustką",
             "items": {
                 "AJgASdfsJa1ONVaU": {
@@ -925,7 +925,7 @@
                     "description": "<p><strong>Wyzwalacz</strong> Liczba Punktów Wytrzymałości grobowej zjawy spada do 0.</p>\n<hr />\n<p><strong>Efekt</strong> Grobowa zjawa wykonuje Atak, zanim zostanie zniszczona. Nie zyskuje żadnych tymczasowych PW za wysysanie życia podczas tego ataku.</p>"
                 },
                 "Cairn Wight Spawn": {
-                    "name": "Pomiot Grobowej Zjawy",
+                    "name": "Pomiot Zmory Kurhanowej",
                     "description": "<p>Żywy humanoid zabity bronią lub pazurami grobowej zjawy powstaje jako @UUID[Compendium.pf2e.pathfinder-bestiary-2.Actor.sMNqIHHxcVBXG08h]{Pomiot Zjawy} po [[/gmr 1d4 #Cairn Wight Spawn Transformation]]{1k4 rundach}. To stworzenie jest pod kontrolą grobowej zjawy, która je zabiła. Nie ma zdolności wyssania życia, nie może stworzyć pomiotu grobowej zjawy i jest @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} tak długo, jak długo jest pomiotem grobowej zjawy. Jeśli jego stwórca umrze, pomiot staje się pełnoprawną, autonomiczną grobową zjawą; odzyskuje wolną wolę, zyskuje zdolność wyssanie życia, stworzenia pomiotu grobowej zjawy i nie jest już Niezdarny.</p>"
                 },
                 "Drain Life": {
@@ -941,7 +941,7 @@
         "Calathgar": {
             "name": "Calathgar",
             "publicNotes": "<p>Calathgars are mysterious predatory plants that grow in the depths of the densest frozen forests, realms where icicles rarely melt from snow-cloaked trees. A calathgar's blue flowers grow from 3 to 5 feet across (with specimens as wide as 10 feet reported), while the plant itself stands just under 4 feet in height and weighs up to 50 pounds when heavy with seeds.</p>\n<p>Calathgars' psyches are alien to most sapient creatures. They have little interest in emotion, culture, or ambition, yet they have nearly flawless memories and can share experiences with other calathgars by scent (perceptible to other creatures as a vinegary odor that may reveal their presence) as easily as humanoids can pass on information by speech. While calathgars themselves can't speak, they can typically be reasoned with-though like most protective parents, an incensed calathgar defending its young is rarely in a mood to listen.</p>",
-            "languagesDetails": "nie może mówić",
+            "languagesDetails": "nie mówi",
             "items": {
                 "Flower": {
                     "name": "Kwiat"
@@ -995,7 +995,7 @@
                 },
                 "Phantom Pain": {
                     "name": "Fantomowy Ból",
-                    "description": "<p>Illusory pain wracks the target, dealing 2d4 mental damage and 1d4 persistent mental damage. The target must attempt a Will save.</p><hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes full initial damage but no persistent damage, and the spell ends immediately.</p>\n<p><strong>Failure</strong> The target takes full initial and persistent damage, and the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}. If the target recovers from being Sickened, the persistent damage ends and the spell ends.</p>\n<p><strong>Critical Failure</strong> As failure, but the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2}.</p><hr /><p><strong>Heightened (+1)</strong> The damage increases by 2d4 and the persistent damage by 1d4.</p>\n<p>@Damage[(@item.level)d4[persistent,mental]]{Leveled Persistent Mental Damage}</p>"
+                    "description": "<p>Iluzoryczny ból wstrząsa celem, zadając 2k4 obrażeń mentalnych i 1k4 trwałych obrażeń mentalnych. Cel musi wykonać rzut obronny na Wolę.</p><hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Cel otrzymuje pełne obrażenia początkowe, ale nie otrzymuje obrażeń trwałych, a zaklęcie natychmiast się kończy.</p>\n<p><strong>Porażka</strong> Cel otrzymuje pełne obrażenia początkowe i trwałe oraz zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Gdy Mdłości ustąpią, trwałe obrażenia i zaklęcie się kończą.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}.</p><hr /><p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k4, a obrażenia trwałe o 1k4.</p>\n<p>@Damage[(@item.level)d4[persistent,mental]]{Trwałe obrażenia mentalne zależne od poziomu}</p>"
                 },
                 "Shield": {
                     "name": "Tarcza",
@@ -1077,7 +1077,7 @@
                     "name": "Żądło"
                 },
                 "Tremorsense (Imprecise) 30 feet": {
-                    "name": "Wyczucie Drgań (Nieprecyzyjne) 30 stóp"
+                    "name": "Wyczucie Drgań (nieprecyzyjne) 30 stóp"
                 },
                 "Cave Scorpion Venom": {
                     "name": "Jad Skorpiona Jaskiniowego",
@@ -1166,7 +1166,7 @@
                     "name": "Ramię"
                 },
                 "Yank": {
-                    "name": "Yank",
+                    "name": "Szarpnięcie",
                     "description": "<p><strong>Trigger</strong> An enemy targets the choker with an attack</p>\n<hr />\n<p><strong>Effect</strong> The choker tries to pull a creature it has @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony} into the path of the attack. The choker attempts an Athletics check, including its bonus to @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwytanie}. If it succeeds against the grabbed or restrained creature's Fortitude DC, the choker redirects the attack to that creature, and the attacker compares its attack roll result against the new target's AC. The choker must move the creature into a space adjacent to itself. The creature must also be moved within the attacker's reach against a melee attack or into a space between itself and the attacker against a ranged attack. The choker can't use this ability to make the attacker target itself, even if it's grabbing or restraining the attacker.</p>"
                 },
                 "Constrict": {
@@ -1320,7 +1320,7 @@
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Dimension Door (At will)": {
-                    "name": "Międzywymiarowe Drzwi (Do woli)",
+                    "name": "Drzwi Wymiarów (do woli)",
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Detect Alignment (At will) (Good only)": {
@@ -1471,7 +1471,7 @@
         },
         "Dust Mephit": {
             "name": "Mefit Pyłu",
-            "publicNotes": "<p>Jęczące i pełne poczucia własnej ważności stworzenia, mefity pyłowe są znane ze swojej skłonności do przepowiadania zagłady i ponurości przy każdej okazji, lamentując nad każdą nieistotną trudnością, jakby była ona nie do pokonania i przedstawiając się jako bohaterowie, którzy dzielnie walczą ze swoim okrutnym losem. Zazwyczaj są chude i wychudzone, z brązowoszarą skórą i skrzydłami.</p>\n<hr />\n<p>Mefity to małe, słabe stworzenia, które służą kaprysom innych żywiołom. Prezentowane tutaj mefity są mniej powszechne niż mefity powietrzne, ziemne i tym podobne, ponieważ stanowią mieszankę dwóch różnych żywiołów, zamiast koncentrować się tylko na jednym.</p>",
+            "publicNotes": "<p>Zrzędliwe i zadufane w sobie mefity pyłu słyną z tego, że przy każdej okazji wieszczą nieszczęścia. Biadają nad najdrobniejszą trudnością, jakby była przeszkodą nie do pokonania, a z siebie robią bohaterów dzielnie stawiających czoła okrutnemu losowi. Zwykle są chude i kościste, a ich skóra i skrzydła mają barwę ciemnego brązu i szarości.</p>\n<hr />\n<p>Mefity to niewielkie, słabe stworzenia zdane na łaskę innych istot żywiołów. Opisane tu mefity spotyka się rzadziej niż mefity powietrza, ziemi i im podobne, łączą bowiem w sobie dwa różne żywioły zamiast jednego.</p>",
             "hpDetails": "fast healing 2 (in dust or sand)",
             "items": {
                 "Arcane Innate Spells": {
@@ -1523,8 +1523,8 @@
                     "name": "Regeneracja 10 (wyłączana przez zimne żelazo)"
                 },
                 "Attack of Opportunity (Tail Only)": {
-                    "name": "Atak Okazyjny (Tylko Ogon)",
-                    "description": "<p>Tail only</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.AttackOfOpportunity]</p>"
+                    "name": "Atak Okazyjny (tylko ogon)",
+                    "description": "<p>Tylko ogon</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.AttackOfOpportunity]</p>"
                 },
                 "Curse of Stolen Breath": {
                     "name": "Curse of Stolen Breath",
@@ -1893,7 +1893,7 @@
                     "name": "Ogon"
                 },
                 "Attack of Opportunity (Tail Only)": {
-                    "name": "Atak Okazyjny (Tylko Ogon)",
+                    "name": "Atak Okazyjny (tylko ogon)",
                     "description": "<p>Tail Only</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.AttackOfOpportunity]</p>"
                 },
                 "Undulate": {
@@ -2043,7 +2043,7 @@
                     "description": "<p>A green dracolisk has resistance 10 to poison damage.</p>"
                 },
                 "Petrifying Glance": {
-                    "name": "Petryfikujące Spojrzenie",
+                    "name": "Petryfikujące Zerknięcie",
                     "description": "<p><strong>Trigger</strong> A creature within 30 feet that the dracolisk can see starts its turn</p>\n<hr />\n<p><strong>Effect</strong> The target must attempt a @Check[fortitude|dc:26|options:inflicts:slowed] save. If it fails, it becomes @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 minute as its body stiffens.</p>"
                 },
                 "Breath Weapon": {
@@ -2203,7 +2203,7 @@
                     "target": "1 pojemnik lub obszar 10 na 10 stóp"
                 },
                 "Dimension Door (At will)": {
-                    "name": "Międzywymiarowe Drzwi (Do woli)",
+                    "name": "Drzwi Wymiarów (do woli)",
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Harm": {
@@ -2274,10 +2274,10 @@
                 },
                 "Blight": {
                     "name": "Plaga",
-                    "description": "<p>You twist and stunt plants in the area, causing them to wither. In addition to other dangers from failing plant life, this decreases the crop yield for farms. If you cast this ritual in an area affected by plant growth, blight attempts to counteract plant growth instead of producing its usual effect.</p>\n<hr />\n<p><strong>Critical Success</strong> Completely spoil the crop yield in the area, or decrease the yield by half in an area with up to a 1-mile radius.</p>\n<p><strong>Success</strong> Decease the crop yield in the area by half.</p>\n<p><strong>Failure</strong> The ritual has no effect.</p>\n<p><strong>Critical Failure</strong> The flora in the area changes in an unexpected way, determined by the GM but generally as contradictory to your true desires as possible (for instance, enriching crops when you would prefer to blight them).</p>"
+                    "description": "<p>Rośliny na tym obszarze skręcają się, karłowacieją i usychają. Oprócz innych zagrożeń związanych z obumieraniem roślinności zmniejsza to plony gospodarstw. Jeśli odprawisz rytuał na obszarze objętym Wzrostem Roślin, Plaga zamiast wywołać zwykły efekt próbuje przeciwdziałać Wzrostowi Roślin.</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Całkowicie niszczysz plony na obszarze rytuału albo zmniejszasz je o połowę na obszarze o promieniu do 1 mili.</p>\n<p><strong>Sukces</strong> Zmniejszasz plony na obszarze rytuału o połowę.</p>\n<p><strong>Porażka</strong> Rytuał nie przynosi efektu.</p>\n<p><strong>Krytyczna porażka</strong> Roślinność na obszarze zmienia się w nieoczekiwany sposób. MG określa szczegóły tak, by efekt był jak najbardziej sprzeczny z twoimi prawdziwymi pragnieniami (na przykład obfitsze plony, gdy zależało ci na ich zniszczeniu).</p>"
                 },
                 "Dimension Door (At will)": {
-                    "name": "Międzywymiarowe Drzwi (Do woli)",
+                    "name": "Drzwi Wymiarów (do woli)",
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Divine Wrath (At will)": {
@@ -2364,7 +2364,7 @@
         },
         "Hound Of Tindalos": {
             "name": "Hound Of Tindalos",
-            "publicNotes": "<p>Chude i spragnione, ogary Tindalosa przyciągane są tam, gdzie ktoś manipuluje przepływem czasu, podróżuje w czasie lub używa magii bądź rzadkich alchemicznych substancji, by przesyłać swoje myśli lub percepcję w przeszłość lub przyszłość. Potężni czarodzieje mogą przywołać je z Wymiaru Czasu za pomocą rzadkich rytuałów, jednak takie działanie przyciąga gniew ogarów, dlatego niewielu, którzy się tym zajmują, żyje wystarczająco długo, aby przekazać tę wiedzę. Mimo że ogary posiadają wielką przebiegłość i okrutną inteligencję, rzadko wchodzą w interakcje z innymi istotami — poza polowaniem i niszczeniem tych, którzy zwrócili ich nieprzerwaną uwagę.</p>\n<p>Gdy ogar wyczuje ofiarę do upolowania, wzywa inne osobniki swojego rodzaju. Wtedy wataha ściga swoją ofiarę przez całą przestrzeń i czas, aż ją dopadnie, zabije i pożre. Ścigani mogą się uratować tylko przez unikanie wszelkich kątów, gdyż ogary Tindalosa mogą przechodzić przez nie z nicości w dowolnym momencie.</p>",
+            "publicNotes": "<p>Wychudzone, żądne krwi ogary z Tindalos wabią ci, którzy zakłócają bieg czasu, podróżują w czasie albo za pomocą magii lub rzadkich alchemicznych narkotyków przenoszą swe myśli bądź zmysły w przeszłość lub przyszłość. Potężni czarujący mogą sprowadzić ogary z Wymiaru Czasu za pomocą rzadkich rytuałów, ale ściągają tym na siebie ich gniew. Niewielu praktykujących takie rytuały żyje dość długo, by przekazać komuś swą wiedzę. Choć ogary są niezwykle przebiegłe i obdarzone okrutnym intelektem, rzadko wchodzą w kontakt z innymi istotami, chyba że polują na tych, na których spoczęło ich nieruchome spojrzenie, by ich zgładzić.</p>\n<p>Gdy ogar zwietrzy śmiertelnika, na którego mógłby zapolować, zwołuje pobratymców. Sfora ściga ofiarę przez czas i przestrzeń, aż ją dopadnie, zabije i pożre. Ścigani mogą ujść z życiem tylko wtedy, gdy będą unikać wszelkich kątów. W każdej chwili mogą się z nich bowiem wyłonić wprost z nicości ogary z Tindalos.</p>",
             "skills": {
                 "survival": {
                     "special": {
@@ -2409,11 +2409,11 @@
                     "description": "<p>30 feet. The hound of Tindalos's eyes glow balefully, causing painful but bloodless wounds to rip open in the body of a creature that meets its awful gaze. When a creature ends its turn in the aura's emanation, it takes @Damage[4d6[slashing]] damage (@Check[fortitude|dc:25|basic] save).</p>\n<p>A creature that critically succeeds at its save is temporarily immune for 24 hours.</p>"
                 },
                 "Vulnerable to Curved Space": {
-                    "name": "Wrażliwy na Zakrzywioną Przestrzeń",
-                    "description": "<p>Gdy ogar Tindalosa nie znajduje się w pobliżu kąta strukturalnego o wartości 90º (lub ostrzejszego), jego odporność na obrażenia fizyczne zostaje zablokowana, a on sam dostaje @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Nie może wyleczyć się z tego stanu, ale za to kończy się automatycznie, gdy ogar ponownie znajdzie się w pobliżu odpowiedniego kąta.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.V60TWjo1G1r5ZtPM]{Efekt: Wrażliwy na Zakrzywioną Przestrzeń}</p>"
+                    "name": "Podatność na Zakrzywioną Przestrzeń",
+                    "description": "<p>Gdy ogar z Tindalos nie sąsiaduje z żadnym elementem konstrukcji tworzącym kąt 90° lub ostrzejszy, jego odporność na obrażenia fizyczne zostaje stłumiona i zyskuje on stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Nie może pozbyć się tych Mdłości, lecz stan ustępuje samoistnie, gdy ogar znów znajdzie się obok odpowiedniego kąta.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.V60TWjo1G1r5ZtPM]{Efekt: Podatność na Zakrzywioną Przestrzeń}</p>"
                 },
                 "Angled Entry": {
-                    "name": "Skrzywione Wejście",
+                    "name": "Przejście przez Kąt",
                     "description": "<p>The hound of Tindalos casts a 4th-rank @UUID[Compendium.pf2e.spells-srd.Item.VlNcjmYyu95vOUe8]{Translokacja} spell, but it must transport itself into a space adjacent to an angle of 90º (or more acute) in the structure or environment around it. For example, it could teleport to a space adjacent to a wall (using the angle between the wall and floor) or a corner in a room, or adjacent to a sizable tree growing straight up out of the ground, but not to a flat plain or a room with only curved corners and edges.</p>\n<p>Once per day, the hound can use this ability to plane shift to or from the Dimension of Time, with the same restrictions on what angles it can appear next to.</p>"
                 }
             }
@@ -2890,7 +2890,7 @@
                     "description": "<p>60 feet</p>\n<p><strong>Requirements</strong> The leucrotta's last action was Sound Mimicry</p>\n<hr />\n<p><strong>Effect</strong> The leucrotta utters a plaintive cry to draw its prey closer. Each creature within the emanation that was deceived by Sound Mimicry must succeed at a @Check[will|dc:19] save or become @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Zafascynowany} and compelled to move toward the sound of the leucrotta's voice on their turn. Fascinated creatures are also @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>\n<p>If the leucrotta attacks, the fascinated condition ends only for the creature that is attacked. If the leucrotta speaks a creature's name while using its Luring Cry, that creature takes a -2 circumstance penalty to their saving throw to resist the ability.</p>\n<p>On a successful save, a creature is temporarily immune to Luring Cry for 24 hours.</p>"
                 },
                 "Sound Mimicry": {
-                    "name": "Sound Mimicry",
+                    "name": "Naśladowanie Dźwięków",
                     "description": "<p>The leucrotta perfectly imitates voices and speech and attempts a @Check[deception] check against listeners' Will DC to fool them. The leucrotta gains a +4 bonus to this Deception check if it has listened to the creature it's imitating for at least 10 minutes at any point in the last 24 hours. The leucrotta can't duplicate voice-based abilities or spells, though it can perfectly mimic the sound of verbal spellcasting and can attempt to deceive constructs or undead that respond to voice commands. The leucrotta can't imitate speech in languages it doesn't know.</p>"
                 }
             }
@@ -3075,7 +3075,7 @@
                     "description": "<p>Wykrzykujesz rozkaz, któremu trudno się oprzeć. Możesz nakazać celowi, by się do ciebie zbliżył, uciekł (jak przy stanie @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Ucieczka}), wypuścił to, co trzyma, padł na ziemię (stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}) albo stał w miejscu. Dopóki cel nie wykona rozkazu, nie może Opóźnić akcji ani używać reakcji. Efekt zależy od wyniku rzutu obronnego celu na Wolę.</p>\n<hr /><p><strong>Sukces</strong> Zaklęcie nie działa na stworzenie.</p>\n<p><strong>Porażka</strong> W swojej następnej turze stworzenie musi poświęcić pierwszą akcję na wykonanie twojego rozkazu.</p>\n<p><strong>Krytyczna Porażka</strong> W swojej następnej turze cel musi poświęcić wszystkie akcje na wykonanie twojego rozkazu.</p>\n<hr /><p><strong>Wzmocnienie (5. ranga)</strong> Możesz obrać za cel do 10 stworzeń.</p>"
                 },
                 "Dimension Door (At will)": {
-                    "name": "Międzywymiarowe Drzwi (Do woli)",
+                    "name": "Drzwi Wymiarów (do woli)",
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Geas": {
@@ -3126,7 +3126,7 @@
                     "name": "Stopa"
                 },
                 "Dual Tusks": {
-                    "name": "Podwójne Kły",
+                    "name": "Podwójne Uderzenie Ciosami",
                     "description": "<p>The mastodon makes two tusk Strikes, each against a different creature. This counts as one attack for the mastodon's multiple attack penalty, and the penalty doesn't increase until after both attacks.</p>"
                 },
                 "Trample": {
@@ -3362,9 +3362,9 @@
                 },
                 "Awaken Animal": {
                     "name": "Przebudzenie Zwierzęcia",
-                    "description": "<p>You grant intelligence to the target, transforming it into a beast. If it was previously an animal companion or minion, it can no longer serve as one.</p>\n<h2>Table 7-1: Creatures Creation Rituals</h2>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Creature Level</th>\n<th>Spell Rank Required</th>\n<th>Cost</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>-1 or 0</td>\n<td>2</td>\n<td>15 gp</td>\n</tr>\n<tr>\n<td>1</td>\n<td>2</td>\n<td>60 gp</td>\n</tr>\n<tr>\n<td>2</td>\n<td>3</td>\n<td>105 gp</td>\n</tr>\n<tr>\n<td>3</td>\n<td>3</td>\n<td>180 gp</td>\n</tr>\n<tr>\n<td>4</td>\n<td>4</td>\n<td>300 gp</td>\n</tr>\n<tr>\n<td>5</td>\n<td>4</td>\n<td>480 gp</td>\n</tr>\n<tr>\n<td>6</td>\n<td>5</td>\n<td>750 gp</td>\n</tr>\n<tr>\n<td>7</td>\n<td>5</td>\n<td>1,080 gp</td>\n</tr>\n<tr>\n<td>8</td>\n<td>6</td>\n<td>1,500 gp</td>\n</tr>\n<tr>\n<td>9</td>\n<td>6</td>\n<td>2,100 gp</td>\n</tr>\n<tr>\n<td>10</td>\n<td>7</td>\n<td>3,000 gp</td>\n</tr>\n<tr>\n<td>11</td>\n<td>7</td>\n<td>4,200 gp</td>\n</tr>\n<tr>\n<td>12</td>\n<td>8</td>\n<td>6,000 gp</td>\n</tr>\n<tr>\n<td>13</td>\n<td>8</td>\n<td>9,000 gp</td>\n</tr>\n<tr>\n<td>14</td>\n<td>9</td>\n<td>13,500 gp</td>\n</tr>\n<tr>\n<td>15</td>\n<td>9</td>\n<td>19,500 gp</td>\n</tr>\n<tr>\n<td>16</td>\n<td>10</td>\n<td>30,000 gp</td>\n</tr>\n<tr>\n<td>17</td>\n<td>10</td>\n<td>45,000 gp</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Critical Success</strong> The target's Intelligence, Wisdom, and Charisma modifiers each increase to +2 if they were lower, and it becomes helpful to you for awakening it.</p>\n<p><strong>Success</strong> The target's Intelligence, Wisdom, and Charisma modifiers increase to +0 if they were worse and it becomes friendly to you for awakening it.</p>\n<p><strong>Failure</strong> You fail to awaken the target.</p>\n<p><strong>Critical Failure</strong> You accidentally awaken the target with a pure bestial hatred toward you. The target's Intelligence, Wisdom, and Charisma modifiers increase to -2 if they were worse. It becomes hostile to you, attempting to destroy you.</p>",
-                    "cost": "herbs, 1/5 the value on Table 7-1",
-                    "target": "1 animal up to the level on Table 7-1"
+                    "description": "<p>Obdarzasz cel inteligencją, zmieniając go w bestię. Jeśli był zwierzęcym towarzyszem lub sługą, nie może już pełnić tej funkcji.</p>\n<h2>Tabela 7-1. Rytuały tworzenia stworzeń</h2>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Poziom stworzenia</th>\n<th>Wymagana ranga zaklęcia</th>\n<th>Koszt</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>-1 lub 0</td>\n<td>2</td>\n<td>15 sz</td>\n</tr>\n<tr>\n<td>1</td>\n<td>2</td>\n<td>60 sz</td>\n</tr>\n<tr>\n<td>2</td>\n<td>3</td>\n<td>105 sz</td>\n</tr>\n<tr>\n<td>3</td>\n<td>3</td>\n<td>180 sz</td>\n</tr>\n<tr>\n<td>4</td>\n<td>4</td>\n<td>300 sz</td>\n</tr>\n<tr>\n<td>5</td>\n<td>4</td>\n<td>480 sz</td>\n</tr>\n<tr>\n<td>6</td>\n<td>5</td>\n<td>750 sz</td>\n</tr>\n<tr>\n<td>7</td>\n<td>5</td>\n<td>1 080 sz</td>\n</tr>\n<tr>\n<td>8</td>\n<td>6</td>\n<td>1 500 sz</td>\n</tr>\n<tr>\n<td>9</td>\n<td>6</td>\n<td>2 100 sz</td>\n</tr>\n<tr>\n<td>10</td>\n<td>7</td>\n<td>3 000 sz</td>\n</tr>\n<tr>\n<td>11</td>\n<td>7</td>\n<td>4 200 sz</td>\n</tr>\n<tr>\n<td>12</td>\n<td>8</td>\n<td>6 000 sz</td>\n</tr>\n<tr>\n<td>13</td>\n<td>8</td>\n<td>9 000 sz</td>\n</tr>\n<tr>\n<td>14</td>\n<td>9</td>\n<td>13 500 sz</td>\n</tr>\n<tr>\n<td>15</td>\n<td>9</td>\n<td>19 500 sz</td>\n</tr>\n<tr>\n<td>16</td>\n<td>10</td>\n<td>30 000 sz</td>\n</tr>\n<tr>\n<td>17</td>\n<td>10</td>\n<td>45 000 sz</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Krytyczny sukces</strong> Modyfikatory Inteligencji, Mądrości i Charyzmy celu wzrastają do +2, jeśli były niższe. Z wdzięczności za przebudzenie cel staje się wobec ciebie pomocny.</p>\n<p><strong>Sukces</strong> Modyfikatory Inteligencji, Mądrości i Charyzmy celu wzrastają do +0, jeśli były niższe. Z wdzięczności za przebudzenie cel staje się wobec ciebie przyjazny.</p>\n<p><strong>Porażka</strong> Nie udaje ci się przebudzić celu.</p>\n<p><strong>Krytyczna porażka</strong> Niechcący budzisz w celu czystą, zwierzęcą nienawiść do siebie. Modyfikatory Inteligencji, Mądrości i Charyzmy celu wzrastają do -2, jeśli były niższe. Cel staje się wrogi wobec ciebie i usiłuje cię zniszczyć.</p>",
+                    "cost": "zioła o wartości 1/5 kwoty podanej w tabeli 7-1",
+                    "target": "1 zwierzę o poziomie nieprzekraczającym wartości z tabeli 7-1"
                 },
                 "Remove Curse": {
                     "name": "Zdjęcie Klątwy",
@@ -3470,7 +3470,7 @@
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Dimension Door (At will)": {
-                    "name": "Międzywymiarowe Drzwi (Do woli)",
+                    "name": "Drzwi Wymiarów (do woli)",
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Grim Tendrils": {
@@ -3533,7 +3533,7 @@
                     "description": "<p>Tworzysz iluzoryczny obraz nieruchomego obiektu. Cały obraz musi mieścić się w obszarze zaklęcia. Ruch w obrębie obrazu wygląda naturalnie, lecz sam obraz nie wydaje dźwięków ani nie ma zapachu. Woda w iluzorycznym wodospadzie będzie na przykład spadać bezgłośnie.</p>\n<p>Każde stworzenie, które dotknie obrazu lub użyje akcji Szukanie, by go zbadać, może spróbować przejrzeć iluzję.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Obraz wydaje odpowiednie dźwięki, ma naturalny zapach i jest wyczuwalny w dotyku. Zaklęcie zyskuje cechę „słuchowy”. Czas trwania wzrasta do 1 godziny.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Jak na 2. randze, lecz czas trwania jest nieograniczony.</p>"
                 },
                 "Dimension Door (At will)": {
-                    "name": "Międzywymiarowe Drzwi (Do woli)",
+                    "name": "Drzwi Wymiarów (do woli)",
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Divine Wrath (At will)": {
@@ -3557,7 +3557,7 @@
                     "description": "<p>A nalfeshnee's greed is such that losing possessions causes them harm. If an item is stolen from a nalfeshnee, the demon takes @Damage[(3d6+10)[mental]] damage.</p>"
                 },
                 "Greedy Grab": {
-                    "name": "Chciwy Łup",
+                    "name": "Chciwy Chwyt",
                     "description": "<p><strong>Trigger</strong> A creature critically fails a weapon Strike against the nalfeshnee</p>\n<hr />\n<p><strong>Effect</strong> The nalfeshnee attempts to @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Rozbrojenie} the weapon used in the triggering Strike at a -2 circumstance penalty. On a success, the nalfeshnee steals the weapon.</p>"
                 },
                 "Claim Wealth": {
@@ -3592,7 +3592,7 @@
         },
         "Neothelid": {
             "name": "Neothelid",
-            "publicNotes": "<p>Ten gigantyczny, fioletowy czerw ma haczykowatą paszczę z wieloma okrągłymi pasmami zębów i czterema kolczastymi językami. Neothelid, władający straszliwymi okultystycznymi mocami i ogromnym obcym intelektem, służy odwiecznym potwornościom zamieszkującym dziwne wymiary poza znaną rzeczywistością - Zewnętrznym Bogom i Wielkim Starcom z mitów Starszych. Neothelidy przekazują te tajemnice niesamowitym robakopodobnym stworzeniom, które rodzą i tworzą, przygotowując się na przyszłość, w której robaki poniżej będą rządzić - czas, w którym całe inne życie będzie niczym więcej niż pożywieniem.</p>",
+            "publicNotes": "<p>Ten olbrzymi, bladoliliowy czerw ma hakowato zagiętą paszczę uzbrojoną w wiele pierścieni zębów i cztery języki pokryte zadziorami. Neothelid włada przerażającymi mocami okultystycznymi i dysponuje potężnym, obcym intelektem. Służy odwiecznym okropieństwom zamieszkującym osobliwe wymiary poza znaną rzeczywistością, Bogom Zewnętrznym i Wielkim Przedwiecznym z pradawnych mitów. Neothelidy przekazują te tajemnice upiornym, robakowatym istotom, które płodzą i tworzą, przygotowując się na nadejście rządów podziemnych czerwi. Wszystkie inne formy życia staną się wówczas jedynie pożywieniem.</p>",
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "languagesDetails": "telepatia 100 stóp",
             "items": {
@@ -3605,7 +3605,7 @@
                 },
                 "Summon Entity": {
                     "name": "Przyzwanie Bytu",
-                    "description": "<p>You conjure an aberration to fight for you. This works like summon animal, except you summon a common creature that has the aberration trait and whose level is 5 or lower.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> Level 7</p>\n<p><strong>Heightened (7th)</strong> Level 9</p>\n<p><strong>Heightened (8th)</strong> Level 11</p>\n<p><strong>Heightened (9th)</strong> Level 13</p>\n<p><strong>Heightened (10th)</strong> Level 15</p>"
+                    "description": "<p>Przyzywasz wynaturzenie, by walczyło po twojej stronie. Zaklęcie działa jak Przyzwanie Zwierzęcia, z tą różnicą, że przyzywasz pospolite stworzenie z cechą wynaturzenie na poziomie 5 lub niższym.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Poziom 7</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Poziom 9</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Poziom 11</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Poziom 13</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Poziom 15</p>"
                 },
                 "Teleport": {
                     "name": "Teleportacja",
@@ -3657,15 +3657,15 @@
                     "name": "Szczęki"
                 },
                 "Rasping Tongue": {
-                    "name": "Zgrzytający Język"
+                    "name": "Szorstki Język"
                 },
                 "Thoughtsense (Precise) 100 feet": {
                     "name": "Wyczucie Myśli (Precyzyjne) 100 stóp",
-                    "description": "<p>Neothelid używa swojego umysłu jako precyzyjnego zmysłu w wymienionym zakresie, aby dostrzec wszystkie nieumysłowe stworzenia.</p>"
+                    "description": "<p>Neothelid posługuje się umysłem jak zmysłem precyzyjnym, by w podanym zasięgu wykrywać wszystkie stworzenia bez cechy bezmyślny.</p>"
                 },
                 "Dimensional Wormhole": {
                     "name": "Tunel Czasoprzestrzenny",
-                    "description": "<p><strong>Wyzwalacz</strong> Istota, której neothelid jest świadomy, używa efektu teleportacji</p>\n<hr />\n<p><strong>Efekt</strong> Neothelid tworzy pozawymiarowy tunel czasoprzestrzenny w początkowej lokalizacji wyzwalającej istoty, który utrzymuje się przez maksymalnie 1 minutę. Jeśli neothelid przemieści się w przestrzeń tunelu, teleportuje się do tego samego miejsca, co wyzwalająca go istota.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie, o którego obecności wie neothelid, używa efektu teleportacji.</p>\n<hr />\n<p><strong>Efekt</strong> Neothelid tworzy w miejscu, z którego zniknęło stworzenie, pozawymiarowy tunel utrzymujący się do 1 minuty. Jeśli neothelid wejdzie w przestrzeń tunelu, teleportuje się do tego samego miejsca co stworzenie, które wywołało reakcję.</p>"
                 },
                 "Breath Weapon": {
                     "name": "Zionięcie",
@@ -3673,11 +3673,11 @@
                 },
                 "Instant Suggestion": {
                     "name": "Natychmiastowa Sugestia",
-                    "description": "<p><strong>Wyzwalacz</strong> Stworzeniu nie udaje się rzut obronny na Wolę przed zaklęciem lub efektem stworzonym przez neothelida</p>\n<hr />\n<p><strong>Efekt</strong> Neothelid rzuca zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.qwlh6aDgi86U3Q7H]{Sugestii} na stworzeniu, któremu nie udał się rzut obronny Woli.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie ponosi porażkę w rzucie obronnym na Wolę przeciwko zaklęciu lub efektowi neothelida.</p>\n<hr />\n<p><strong>Efekt</strong> Neothelid rzuca dostępne mu zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.qwlh6aDgi86U3Q7H]{Sugestia} na stworzenie, które poniosło porażkę w rzucie obronnym na Wolę.</p>"
                 },
                 "Lashing Tongues": {
-                    "name": "Miotanie Językami",
-                    "description": "<p>Cztery języki neothelida rzucają się w szale na kilka celów. Wykonuje do czterech Ataków Językiem, każdy wymierzony w inny cel. Ataki te wliczają się do kary za wielokrotne ataki neothelida, ale kara za wielokrotne ataki wzrasta dopiero po wykonaniu wszystkich ataków przez neothelida.</p>"
+                    "name": "Smagnięcie Językami",
+                    "description": "<p>Neothelid zajadle smaga kilka celów czterema językami. Wykonuje maksymalnie cztery Ataki szorstkim językiem, każdy przeciwko innemu celowi. Ataki te wliczają się do kary za wielokrotny atak neothelida, lecz kara wzrasta dopiero po wykonaniu wszystkich ataków.</p>"
                 },
                 "Swallow Whole": {
                     "name": "Połknięcie w Całości",
@@ -3687,7 +3687,7 @@
         },
         "Nereid": {
             "name": "Nereida",
-            "publicNotes": "<p>Nereidy to wodne istoty fey, mające głębokie związki z wodą. Podobne są do najad, ale nie pełnią funkcji strażników i nie wiążą się z żadnym konkretnym zbiornikiem wodnym. Chociaż są głównie istotami wodnymi, ich unikalna zdolność do przenikania swojej witalności do nadprzyrodzonego szala pozwala im podróżować także po lądzie. Nereida musi jednak być ostrożna podczas manifestowania szala, ponieważ jej esencja życiowa jest z nim związana, co oznacza, że można go ukraść lub zniszczyć, by zagrozić nereidzie.</p>\n<p>Nereidy wolą żyć w izolacji. Pozostawione same sobie unikają walki, ale gdy są zmuszone do niej stanąć, ich zdolność do przemiany naturalnych wód w ich ciele w truciznę służy im równie dobrze, jak każda broń.</p>\n<p>Często nieświadomi żeglarze wrzucają wszystkie wodne istoty fey do jednej kategorii \"wodnych kusicielek\", niezależnie od rodzaju czy płci, używając ich nazw zamiennie, by reprezentować koncepcję pięknej postaci, która istnieje, aby wabić i topić śmiertelników. Podczas gdy najady są bardziej cierpliwe i często starają się edukować ignorantów o szkodliwości stereotypów, nereidy i rusałki nie mają cierpliwości do takich metod. Rusałki są głównym źródłem legend o fey polujących na żeglarzy, co nereidy głęboko nienawidzą, ponieważ wolą żyć z dala od ludzkości i cieszyć się w spokoju pięknem naturalnego świata.</p>\n<p>Kiedy nereida dowiaduje się o wzmożonej aktywności rusałki, często wyrusza, aby ją wypędzić — nie tyle z potrzeby ochrony humanoidów (którymi nereidy tradycyjnie mało się interesują), ile raczej by zapobiec temu, by rusałka przypadkowo wywołała gwałtowną reakcję humanoidów, którzy nie będą w stanie dostrzec różnicy między morderczą fey, a taką, która po prostu chce być zostawiona w spokoju.</p>",
+            "publicNotes": "<p>Nereidy to wodne fey głęboko związane z żywiołem wody. Pod pewnymi względami przypominają najady, choć nie pełnią roli strażniczek ani nie wiążą się z konkretnym zbiornikiem wodnym. Żyją głównie w wodzie, ale dzięki wyjątkowej zdolności nasycania nadnaturalnego szala własną witalnością mogą też wędrować po lądzie. Nereida musi jednak zachować ostrożność, gdy przywołuje szal, bo wiąże z nim własną esencję życiową. Ktoś może jej więc zagrozić, kradnąc lub niszcząc szal.</p>\n<p>Nereidy wolą żyć w odosobnieniu. Pozostawione w spokoju unikają walki, ale gdy muszą się bronić, umiejętność przemiany wody zawartej w ich ciałach w truciznę służy im równie dobrze jak każda broń.</p>\n<p>Niedouczeni żeglarze często wrzucają wszystkie zamieszkujące wodę fey do jednego worka, mówiąc o „wodnych kusicielach” bez względu na ich rodzaj czy płeć. Używają nazw tych stworzeń zamiennie, mając na myśli piękną postać, której jedynym celem jest wabienie śmiertelników na śmierć w odmętach. Bardziej cierpliwe najady często starają się uzmysłowić ignorantom, jak krzywdzące bywają stereotypy. Nereidom i rusałkom do takich metod brak cierpliwości. To głównie rusałki dały początek legendom o fey polujących na żeglarzy. Nereidy nie cierpią ich za to, bo wolałyby żyć z dala od ludzi i w spokoju cieszyć się pięknem przyrody.</p>\n<p>Gdy nereida dowiaduje się o wzmożonej aktywności rusałki, często odszukuje ją i przepędza. Ochrona humanoidów, którymi nereidy tradycyjnie mało się interesują, ma tu drugorzędne znaczenie. Nereida chce przede wszystkim zapobiec temu, by rusałka niechcący sprowokowała gwałtowny odwet humanoidów, którzy nie zadają sobie trudu, by odróżnić mordercze fey od tych, które chcą mieć święty spokój.</p>",
             "skills": {
                 "athletics": {
                     "special": {
@@ -3702,11 +3702,11 @@
                     "name": "Pierwotne Zaklęcia Wrodzone"
                 },
                 "Summon Elemental (Water Elementals only)": {
-                    "name": "Przywołanie Żywiołaka (tylko żywiołak wody)",
-                    "description": "<p>You conjure an elemental to fight for you. This works like summon animal, except you summon a common creature that has the elemental trait and whose level is 1 or lower.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> Level 2</p>\n<p><strong>Heightened (4th)</strong> Level 3</p>\n<p><strong>Heightened (5th)</strong> Level 5</p>\n<p><strong>Heightened (6th)</strong> Level 7</p>\n<p><strong>Heightened (7th)</strong> Level 9</p>\n<p><strong>Heightened (8th)</strong> Level 11</p>\n<p><strong>Heightened (9th)</strong> Level 13</p>\n<p><strong>Heightened (10th)</strong> Level 15</p>"
+                    "name": "Przyzwanie Żywiołaka (tylko żywiołaki wody)",
+                    "description": "<p>Przyzywasz żywiołaka, by walczył po twojej stronie. Zaklęcie działa jak Przyzwanie Zwierzęcia, z tą różnicą, że przyzywasz pospolite stworzenie z cechą żywiołak na poziomie 1 lub niższym.</p>\n<hr />\n<p><strong>Wzmocnienie (3.)</strong> Poziom 2</p>\n<p><strong>Wzmocnienie (4.)</strong> Poziom 3</p>\n<p><strong>Wzmocnienie (5.)</strong> Poziom 5</p>\n<p><strong>Wzmocnienie (6.)</strong> Poziom 7</p>\n<p><strong>Wzmocnienie (7.)</strong> Poziom 9</p>\n<p><strong>Wzmocnienie (8.)</strong> Poziom 11</p>\n<p><strong>Wzmocnienie (9.)</strong> Poziom 13</p>\n<p><strong>Wzmocnienie (10.)</strong> Poziom 15</p>"
                 },
                 "Elemental Form (Water Only)": {
-                    "name": "Postać Żywiołu (Tylko woda)"
+                    "name": "Postać Żywiołaka (tylko woda)"
                 },
                 "Suggestion": {
                     "name": "Sugestia",
@@ -3717,10 +3717,10 @@
                 },
                 "Watery Transparency": {
                     "name": "Wodnista Przezroczystość",
-                    "description": "<p>Pod wodą, ciało nereidy jest @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialne}. Nereida może ją odrzucić lub wznowić tę jako akcję, która ma cecha  koncentracji.</p>"
+                    "description": "<p>Pod wodą nereida ma stan @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}. Za pomocą akcji z cechą koncentracja może wyłączyć lub przywrócić tę przezroczystość.</p>"
                 },
                 "Drowning Touch": {
-                    "name": "Tonący Dotyk",
+                    "name": "Topiący Dotyk",
                     "description": "<p>The nereid touches a creature and causes water from its own body to flow into the creature's lungs. If the creature cannot breathe water, it must attempt a @Check[fortitude|dc:29|options:inflicts:sickened,inflicts:unconscious] save.</p>\n<p><strong>Success</strong> The creature is unaffected and is temporarily immune to for 24 hours.</p>\n<p><strong>Failure</strong> The creature becomes @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 3} as it chokes on the water.</p>\n<p><strong>Critical Failure</strong> The creature chokes on the water and runs out of air. It falls @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} and starts drowning. If the creature is above water, it recovers from drowning as soon as it succeeds at a saving throw against suffocation.</p>"
                 },
                 "Manifest Shawl": {
@@ -3805,7 +3805,7 @@
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Dimension Door (At will)": {
-                    "name": "Międzywymiarowe Drzwi (Do woli)",
+                    "name": "Drzwi Wymiarów (do woli)",
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Detect Alignment (At will) (Good only)": {
@@ -3847,7 +3847,7 @@
         },
         "Onidoshi": {
             "name": "Onidoshi",
-            "publicNotes": "<p>Onidoshi, czyli magowie ogrów, to oni posiadający materialną formę ogra. Nadprzyrodzone umiejętności onidoshi oraz ich przytłaczająca inteligencja są wystarczające, by wzbudzić podziw i zastraszyć całe rodziny zwykłych ogrów. Z tego powodu onidoshi często stoją na czele ogrzych oddziałów bojowych lub organizują brutalne kampanie zza kulis. Rzadko się zdarza, by onidoshi prowadzili samotne życie, ale ci, którzy to robią, zazwyczaj grabią okoliczne tereny lub wykorzystują wsie, gromadząc łupy dla siebie.</p>",
+            "publicNotes": "<p>Onidoshi, zwani też ogrzymi magami, to oni o materialnej postaci ogra. Nadnaturalne zdolności i niebywały intelekt onidoshi wystarczą, by wzbudzić podziw i uległość całych rodzin zwykłych ogrów. Dlatego onidoshi często stają na czele oddziałów wojennych ogrów lub zza kulis kierują ich krwawymi kampaniami. Rzadko żyją samotnie, ale ci, którzy się na to decydują, najchętniej łupią okolicę lub wyzyskują mieszkańców wsi, gromadząc łupy wyłącznie dla siebie.</p>",
             "hpDetails": "regeneration 7 (deactivated by acid or fire)",
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "items": {
@@ -3891,7 +3891,7 @@
                 },
                 "Change Shape": {
                     "name": "Zmiana Kształtu",
-                    "description": "<p>Onidoshi przybiera wygląd ogra. Nie zmienia to ich Szybkość ani Atak i obrażeń.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
+                    "description": "<p>Onidoshi przybiera wygląd ogra. Jego Szybkość, modyfikator ataku i obrażenia jego Ataków pozostają bez zmian.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
                 }
             }
         },
@@ -3959,7 +3959,7 @@
                 },
                 "Phantom Pain": {
                     "name": "Fantomowy Ból",
-                    "description": "<p>Illusory pain wracks the target, dealing 2d4 mental damage and 1d4 persistent mental damage. The target must attempt a Will save.</p><hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes full initial damage but no persistent damage, and the spell ends immediately.</p>\n<p><strong>Failure</strong> The target takes full initial and persistent damage, and the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}. If the target recovers from being Sickened, the persistent damage ends and the spell ends.</p>\n<p><strong>Critical Failure</strong> As failure, but the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2}.</p><hr /><p><strong>Heightened (+1)</strong> The damage increases by 2d4 and the persistent damage by 1d4.</p>\n<p>@Damage[(@item.level)d4[persistent,mental]]{Leveled Persistent Mental Damage}</p>"
+                    "description": "<p>Iluzoryczny ból wstrząsa celem, zadając 2k4 obrażeń mentalnych i 1k4 trwałych obrażeń mentalnych. Cel musi wykonać rzut obronny na Wolę.</p><hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Cel otrzymuje pełne obrażenia początkowe, ale nie otrzymuje obrażeń trwałych, a zaklęcie natychmiast się kończy.</p>\n<p><strong>Porażka</strong> Cel otrzymuje pełne obrażenia początkowe i trwałe oraz zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Gdy Mdłości ustąpią, trwałe obrażenia i zaklęcie się kończą.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}.</p><hr /><p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k4, a obrażenia trwałe o 1k4.</p>\n<p>@Damage[(@item.level)d4[persistent,mental]]{Trwałe obrażenia mentalne zależne od poziomu}</p>"
                 },
                 "Jaws": {
                     "name": "Szczęki"
@@ -4068,7 +4068,7 @@
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Dimension Door (At will)": {
-                    "name": "Międzywymiarowe Drzwi (Do woli)",
+                    "name": "Drzwi Wymiarów (do woli)",
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "See Invisibility (Constant)": {
@@ -4156,7 +4156,7 @@
                 },
                 "Breath of Life": {
                     "name": "Oddech Życia",
-                    "description": "<p><strong>Trigger</strong> A living creature within range would die.</p>\n<hr />\n<p>Your blessing revives a creature at the moment of its death. You prevent the target from @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{Umierający} and restore Hit Points to the target equal to 4d8 plus your spellcasting ability modifier. You can't use breath of life if the triggering effect was disintegrate or a death effect.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Żywe stworzenie w zasięgu miałoby umrzeć.</p>\n<hr />\n<p>Twoje błogosławieństwo przywraca stworzenie do życia w chwili śmierci. Chronisz cel przed stanem @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{Umierający} i przywracasz mu liczbę PW równą 4k8 plus twój modyfikator atrybutu rzucania zaklęć. Nie możesz użyć Oddechu Życia, jeśli wyzwalaczem była Dezintegracja lub efekt śmierci.</p>"
                 },
                 "Call Spirit": {
                     "name": "Wezwanie Ducha",
@@ -4294,7 +4294,7 @@
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Dimension Door (At will)": {
-                    "name": "Międzywymiarowe Drzwi (Do woli)",
+                    "name": "Drzwi Wymiarów (do woli)",
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Detect Alignment (At will) (Good only)": {
@@ -4342,7 +4342,7 @@
         },
         "Quickling": {
             "name": "Quickling",
-            "publicNotes": "<p>Niewiele istot może dorównać szybkości quicklinga. Te złośliwe istoty z gatunku fey czerpią przyjemność z uderzania z oślepiającą szybkością i precyzją, wpadając, by dźgnąć i pociąć przeciwników, a następnie błyskawicznie wycofać się w osłonę z irytującą — a nawet przerażającą — zwinnością. Opowieści o ludziach nagle przewracających się, krwawiących z ran, które zdają się pojawiać spontanicznie, często są relacjami świadków ataków quicklingów.</p>\n<p>Quicklingi aktywnie nienawidzą \"powolnych tępaków\", których spotykają każdego dnia, czerpiąc radość z zadawania cierpienia i bólu istotom, które uważają za zbyt powolne, by mieć jakiekolwiek znaczenie. Choć są spokrewnione z łagodniejszymi istotami fey, takimi jak skrzaty i chochliki, quicklingi troszczą się jedynie o własną zabawę. Uważają swoje okrutne psoty za szczyt humoru i mają pełne przekonanie, że ich szybkość i niewidzialność uchronią je przed jakimkolwiek zagrożeniem. Czasami tworzą gangi liczące do tuzina osobników, jednak grupa ta zazwyczaj bardzo szybko pogrąża się w chaosie, ponieważ nieuchronnie wykonują coraz bardziej śmiertelne psoty na sobie nawzajem.</p>",
+            "publicNotes": "<p>Mało kto dorównuje szybkością quicklingowi. Te złośliwe stworzenia fey uwielbiają zadawać błyskawiczne, precyzyjne ciosy. Dopadają wrogów, dźgają ich i tną, po czym z irytującą, a wręcz przerażającą zwinnością znikają za osłoną. Opowieści o ludziach, którzy nagle padają na ziemię, krwawiąc z ran pojawiających się jakby znikąd, często pochodzą od świadków ataków quicklingów.</p>\n<p>Quicklingi szczerze nienawidzą „ociężałych tępaków”, których spotykają na co dzień. Z rozkoszą zadają ból i cierpienie tym, których uważają za zbyt powolnych, by się z nimi liczyć. Choć są spokrewnione z łagodniejszymi fey, takimi jak skrzaty i chochliki, dbają wyłącznie o własną rozrywkę. Okrutne psoty uważają za szczyt dowcipu i są święcie przekonane, że szybkość i niewidzialność chronią je przed każdym zagrożeniem. Czasem tworzą bandy liczące nawet tuzin osobników, jednak szybko wkrada się w nie chaos, gdy członkowie bandy zaczynają płatać sobie nawzajem coraz groźniejsze figle.</p>",
             "items": {
                 "Primal Innate Spells": {
                     "name": "Pierwotne Zaklęcia Wrodzone"
@@ -4363,24 +4363,24 @@
                     "name": "Krótki Miecz"
                 },
                 "Can't Catch Me": {
-                    "name": "Nie Możesz Mnie Złapać",
-                    "description": "<p><strong>Wyzwalacz</strong> Quickling jest celem ataku</p>\n<hr />\n<p><strong>Efekt</strong> Quickling odskakuje na bok, zyskując premię okolicznościową +2 do KP, a następnie wykonuje Bieg do połowy swojej prędkości po rozstrzygnięciu ataku.</p>"
+                    "name": "Nie Złapiesz Mnie",
+                    "description": "<p><strong>Wyzwalacz</strong> Quickling jest celem Ataku.</p>\n<hr />\n<p><strong>Efekt</strong> Quickling odskakuje na bok, zyskując premię okolicznościową +2 do KP. Po rozstrzygnięciu Ataku wykonuje Bieg na odległość do połowy swojej Szybkości.</p>"
                 },
                 "Slow Susceptibility": {
-                    "name": "Powolna Wrażliwość",
-                    "description": "<p>Quickling otrzymuje karę statusową -2 do rzutów obronnych przeciwko efektom, które powodują stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony}. Jeśli quickling kiedykolwiek stanie się spowolniony, traci swoją nadprzyrodzoną szybkość, nie może użyć Zniknięcia z Widoku i staje się @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} na czas trwania efektu spowolnienia. Nie może również zredukować tego stanu mdłości na czas trwania efektu spowolnienia.</p>"
+                    "name": "Podatność na Spowolnienie",
+                    "description": "<p>Quickling otrzymuje karę statusową –2 do rzutów obronnych przeciwko efektom nadającym stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony}. Gdy zyskuje stan Spowolniony, traci Nadprzyrodzoną Szybkość, nie może używać Zniknięcia z Oczu i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} na czas spowolnienia. Przez ten czas nie może też zmniejszyć wartości stanu Mdłości.</p>"
                 },
                 "Fade from View": {
-                    "name": "Zniknięcie z Widoku",
-                    "description": "<p><strong>Wymagania</strong> Quickling nie użył żadnych akcji ataku, manipulacji ani ruchu w poprzedniej rundzie</p>\n<hr />\n<p><strong>Efekt</strong> Quickling staje się @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}, dopóki nie użyje akcji ataku, manipulacji lub ruchu.</p>\n<p>Quickling nie może ponownie użyć Zniknięcia z Widoku przez [[/gmr 1d4 #Recharge Fade from View]]{1k4 rund}.</p>"
+                    "name": "Zniknięcie z Oczu",
+                    "description": "<p><strong>Wymagania</strong> W poprzedniej rundzie quickling nie wykonał żadnej akcji z cechą atak, manipulacja ani ruch.</p>\n<hr />\n<p><strong>Efekt</strong> Quickling zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}, dopóki nie wykona akcji z cechą atak, manipulacja lub ruch.</p>\n<p>Quickling nie może ponownie użyć Zniknięcia z Oczu przez [[/gmr 1d4 #Odnowienie Zniknięcia z Oczu]]{1k4 rund}.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
                     "description": "<p>The quickling's Strikes deal an extra 1d6 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} creatures.</p>"
                 },
                 "Supernatural Speed": {
-                    "name": "Nadprzyrodzona Prędkość",
-                    "description": "<p>Szybkość quicklinga, w połączeniu z niemal natychmiastowym przyspieszeniem i wyhamowaniem, pozwala mu poruszać się w zadziwiający sposób. Dopóki ma stałą powierzchnię, po której może się poruszać, może wykonywać Bieg na pełny zasięg zarówno w pionie, jak i w poziomie. Może nawet biegać po niestabilnych powierzchniach, takich jak woda, w taki sam sposób, chociaż niebezpieczne powierzchnie (kwas, lawa itp.) ranią go normalnie. Musi zakończyć ruch na poziomej powierzchni, która jest w stanie utrzymać jego ciężar, w przeciwnym razie spadnie.</p>"
+                    "name": "Nadprzyrodzona Szybkość",
+                    "description": "<p>Quickling porusza się w zdumiewający sposób dzięki swojej szybkości i zdolności niemal natychmiastowego przyspieszania i hamowania. Po twardym podłożu może wykonywać Bieg z pełną Szybkością zarówno w pionie, jak i w poziomie. Potrafi tak biegać nawet po niestabilnych powierzchniach, takich jak woda, choć niebezpieczne podłoże (kwas, lawa itp.) rani go jak zwykle. Jeśli nie zakończy ruchu na poziomej powierzchni, która utrzyma jego ciężar, spada.</p>"
                 }
             }
         },
@@ -4437,7 +4437,7 @@
                     "description": "<p>A red dracolisk has resistance 10 to fire damage.</p>"
                 },
                 "Petrifying Glance": {
-                    "name": "Petryfikujące Spojrzenie",
+                    "name": "Petryfikujące Zerknięcie",
                     "description": "<p><strong>Trigger</strong> A creature within 30 feet that the dracolisk can see starts its turn</p>\n<hr />\n<p><strong>Effect</strong> The target must attempt a @Check[fortitude|dc:26|options:inflicts:slowed] save. If it fails, it becomes @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 minute as its body stiffens.</p>"
                 },
                 "Breath Weapon": {
@@ -4537,7 +4537,7 @@
         },
         "Scythe Tree": {
             "name": "Kosodrzewo",
-            "publicNotes": "<p>Złowrogie, okrutne i bezlitosne, kosodrzewa udają normalne drzewa w pobliżu ścieżek głęboko w lesie, gdzie czekają, by wymordować przechodniów. Zamiast czerpać pożywienie z światła i gleby, kosodrzewa pożerają mięso, krew i kości rozumnych istot. Nic nie smakuje kosodrzewom bardziej niż dobrotliwy gnom lub altruistyczny driad, którzy wierzą, że kosodrzewo może zostać odkupione. Krzyki i jęki tych ofiar są muzyką dla tych okrutnych roślin i dodają posiłkowi dodatkowy wymiar smaku.</p>\n<p>Kosodrzewa z natury są samotnikami, a ich rozmiar i siła sprawiają, że nie muszą rywalizować o pożywienie z innymi roślinożernymi drapieżnikami. Gdy źródła pożywienia w danym obszarze zaczynają się wyczerpywać, kosodrzewa przenoszą się w inne miejsca. Kiedy kosodrzewo zamieszkuje dany obszar przez wiele miesięcy lub lat, zostawia ślady swojej kory i korzeni w glebie. Z czasem te odżywione krwią fragmenty mogą wyrosnąć na nowe kosodrzewo, ale protoplasta najprawdopodobniej już dawno przeniósł się na nowe tereny łowieckie, zanim nowe drzewo osiągnie dojrzałość.</p>\n<p>Kosodrzewa wyglądają jak martwe lub umierające drzewa liściaste z długimi, poskręcanymi gałęziami zakończonymi ostrzami przypominającymi kosy. Te mięsożerne rośliny mają ciemnobrązową korę, niemal czarną przy podstawie pnia, oraz rdzawobrązowe liście, które pozostają na gałęziach przez cały rok. Ich niepokojące usta pozostają zamknięte, gdy nie jedzą, przypominając postrzępioną szparę w pniu. Kiedy kosodrzewa zdecydują się mówić, ich głosy są szorstkie, głębokie i szydercze, szczególnie gdy rozmawiają o drzewnych istotach, które kosodrzewa powszechnie uważają za nieznośne i zasługujące jedynie na pocięcie na kawałki.</p>",
+            "publicNotes": "<p>Złowrogie, zajadłe i okrutne drzewa kosy udają zwykłe drzewa przy ścieżkach w głębi lasu i czyhają tam na przechodniów, by ich zarżnąć. Zamiast czerpać pokarm ze światła i gleby, objadają się mięsem, krwią i kośćmi rozumnych stworzeń. Nic nie smakuje im bardziej niż dobroduszny gnom czy bezinteresowna driada wierząca, że drzewo kosę można sprowadzić na ścieżkę dobra. Krzyki i jęki takich ofiar są dla okrutnych roślin muzyką, która dodaje posiłkowi szczególnego smaku.</p>\n<p>Drzewa kosy są z natury samotnikami, a dzięki rozmiarom i sile nie muszą konkurować o pokarm z innymi mięsożernymi roślinami. Kiedy w okolicy zaczyna brakować pożywienia, przenoszą się gdzie indziej. Gdy drzewo kosa spędza w jednym miejscu wiele miesięcy lub lat, pozostawia w ziemi strzępy kory i korzeni. Z czasem z tych odżywionych krwią szczątków może wyrosnąć nowe drzewo kosa, lecz jego rodzic najpewniej przeniesie się na nowe łowiska na długo przedtem, nim młode osiągnie dojrzałość.</p>\n<p>Drzewa kosy wyglądają jak martwe lub obumierające drzewa liściaste o długich, poskręcanych konarach zakończonych ostrzami w kształcie kos. Te mięsożerne rośliny mają ciemnobrunatną korę, niemal czarną u podstawy pnia, i rdzawobrązowe liście, które nie opadają przez cały rok. Gdy drzewa kosy nie jedzą, ich budzące niepokój paszcze pozostają zamknięte i przypominają postrzępioną ranę na pniu. Kiedy drzewa kosy raczą się odezwać, mówią szorstkim, niskim, drwiącym głosem, zwłaszcza gdy mowa o drzewcach. Wszystkie uważają drzewce za nieznośne istoty, które najlepiej byłoby porąbać na kawałki.</p>",
             "skills": {
                 "stealth": {
                     "special": {
@@ -4549,7 +4549,7 @@
             },
             "items": {
                 "Scythe Branch": {
-                    "name": "Kosogałąź"
+                    "name": "Kosowaty Konar"
                 },
                 "Lifesense 30 feet": {
                     "name": "Wyczucie Życia 30 stóp"
@@ -4559,7 +4559,7 @@
                     "description": "<p>Kosodrzewo otrzymuje 5 dodatkowych obrażeń od toporów.</p>"
                 },
                 "Ripping Disarm": {
-                    "name": "Rozdzierające Rozbrojenie",
+                    "name": "Wyrwanie Broni",
                     "description": "<p><strong>Wyzwalacz</strong> Istota rzuciła krytyczną porażką na atak bronią białą przeciwko Kosodrzewu.</p>\n<hr />\n<p><strong>Efekt</strong> Kosodrzewo próbuje @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Rozbroić} istotę.</p>"
                 },
                 "Dead Tree": {
@@ -4673,7 +4673,7 @@
                     "name": "Regeneracja 10 (wyłączana przez zimne żelazo)"
                 },
                 "Attack of Opportunity (Tail Only)": {
-                    "name": "Atak Okazyjny (Tylko Ogon)",
+                    "name": "Atak Okazyjny (tylko ogon)",
                     "description": "<p>Tail only.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.AttackOfOpportunity]</p>"
                 },
                 "Curse of Drowning": {
@@ -4818,7 +4818,7 @@
         },
         "Snapping Turtle": {
             "name": "Żółw Kajmanowy",
-            "publicNotes": "<p>Żółwie drapieżne to słodkowodne gady o długiej, giętkiej szyi, ostrym dziobie i zaczepnym temperamencie, co jednak nie przeszkadza niektórym czarownikom w wyborze tych stworzeń jako chowańców. Ważą około 20 funtów, a ich skorupy mają długość około 18 cali.</p>",
+            "publicNotes": "<p>Żółwie jaszczurowate to słodkowodne gady o długich, giętkich szyjach i ostrych, przebijających dziobach. Mają zaczepne usposobienie, co nie przeszkadza niektórym czarującym wybierać ich na chowańców. Ważą około 20 funtów, a ich skorupy mierzą mniej więcej 18 cali długości.</p>",
             "skills": {
                 "stealth": {
                     "special": {
@@ -4933,7 +4933,7 @@
                 },
                 "Breath of Life": {
                     "name": "Oddech Życia",
-                    "description": "<p><strong>Trigger</strong> A living creature within range would die.</p>\n<hr />\n<p>Your blessing revives a creature at the moment of its death. You prevent the target from @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{Umierający} and restore Hit Points to the target equal to 4d8 plus your spellcasting ability modifier. You can't use breath of life if the triggering effect was disintegrate or a death effect.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Żywe stworzenie w zasięgu miałoby umrzeć.</p>\n<hr />\n<p>Twoje błogosławieństwo przywraca stworzenie do życia w chwili śmierci. Chronisz cel przed stanem @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{Umierający} i przywracasz mu liczbę PW równą 4k8 plus twój modyfikator atrybutu rzucania zaklęć. Nie możesz użyć Oddechu Życia, jeśli wyzwalaczem była Dezintegracja lub efekt śmierci.</p>"
                 },
                 "Call Spirit": {
                     "name": "Wezwanie Ducha",
@@ -5071,7 +5071,7 @@
         },
         "Spirit Naga": {
             "name": "Duchowa Naga",
-            "publicNotes": "<p>W kulturze nag, nieprzyjemna i niechlujna naga-duch zajmuje pogardzaną pozycję, podobną do tej, jaką wiedźmy zajmują w kulturach humanoidów. Te zniedołężniałe istoty prowadzą życie w samotności, szukane tylko przez tych, którzy są na tyle głupi lub odważni, by sądzić, że mogą skorzystać z mocy nagi-ducha bez ponoszenia wysokiej ceny — dla większości, którzy okazują taką pychę, ceną jest ich własne życie.</p>\n<p>Nagi-duchy wyszukują opuszczone ruiny i miejsca od dawna związane ze śmiercią i zepsuciem. Te złowieszcze, wężowate istoty można znaleźć na opuszczonych cmentarzach, w rozsypujących się fortecach, gnijących bagnach i spustoszonych lasach. Choć mogą niewiele wiedzieć o rzeczywistej historii takich miejsc, nagi mimo to przyciągają psychiczne pozostałości złych czynów i udręczonych duchów, które nadal kryją się w ziemi i kamieniach.</p>\n<p>Mimo swojego odrażającego wyglądu i traktowania jako wyrzutków przez inne nagi, nagi-duchy czują głęboką dumę ze swoich zdolności, a nawet ze swojego pustelniczego stylu życia. Postrzegają siebie jako związane z większą siłą, której tajemnice są ujawniane tylko tym, którzy potrafią odrzucić więzy i moralność \"cywilizowanego\" społeczeństwa. Niemniej jednak nagi-duchy chętnie przyjmują cześć innych stworzeń, które są gotowe ulegać ich kapryśnym zachciankom. Często tworzą wokół siebie kulty, wykorzystując swoje uroki i rytuały do zniewalania umysłów kilku kluczowych osób, które szerzą plugawy wpływ nag w całej społeczności.</p>\n<hr />\n<p>Nagi są rozpoznawalne dzięki swoim wężowym ciałom i dziwnym, humanoidalnym głowom. Wszystkie nagi posiadają magiczne zdolności i wielką inteligencję, które wykorzystują do realizacji swoich własnych celów.</p>",
+            "publicNotes": "<p>W kulturze nag zaniedbane, złośliwe duchowe nagi budzą podobną pogardę jak jędze w kulturach humanoidów. Te zgrzybiałe stworzenia wiodą samotny żywot. Szukają ich tylko ci, którym głupota lub odwaga podpowiada, że zdołają skorzystać z mocy duchowej nagi bez płacenia wysokiej ceny. Większość śmiałków za taką pychę płaci życiem.</p>\n<p>Duchowe nagi wyszukują odludne ruiny i miejsca od dawna kojarzone ze śmiercią i zepsuciem. Te złowrogie wężowe istoty można spotkać na opuszczonych cmentarzach, w rozpadających się twierdzach, na gnijących bagnach i w obumarłych lasach. Choć nagi nieraz niewiele wiedzą o dziejach takich miejsc, przyciągają je odciśnięte w ziemi i kamieniach psychiczne ślady nikczemnych czynów i udręczonych duchów.</p>\n<p>Choć wyglądają odrażająco, a inne nagi traktują je jak wyrzutki, duchowe nagi są niezwykle dumne ze swoich zdolności, a nawet z pustelniczego trybu życia. Wierzą, że łączy je więź z wyższą siłą, której tajemnice poznają jedynie ci, którzy odrzucą zewnętrzne oznaki i zasady moralne „cywilizowanego” społeczeństwa. Mimo to duchowe nagi z radością przyjmują hołdy od stworzeń gotowych ulegać ich kaprysom. Często zakładają własne kulty. Zaklęciami zauroczenia i rytuałami zniewalają umysły kilku wpływowych osób, które szerzą zgubny wpływ nag w całej społeczności.</p>\n<hr />\n<p>Nagi można rozpoznać po wężowych ciałach i osobliwych, przypominających ludzkie głowach. Wszystkie nagi odznaczają się wielką inteligencją i magicznymi zdolnościami, które wykorzystują do realizacji własnych planów.</p>",
             "items": {
                 "Occult Spontaneous Spells": {
                     "name": "Okultystyczne Zaklęcia Spontaniczne"
@@ -5195,7 +5195,7 @@
                 },
                 "Coven": {
                     "name": "Sabat",
-                    "description": "<p>Duch naga dodaje @UUID[Compendium.pf2e.spells-srd.Item.U58aQWJ47VrI36yP]{Halucynacja}, @UUID[Compendium.pf2e.spells-srd.Item.9BnhadUO8FMLmeZ3]{Sondowanie Umysłu} i @UUID[Compendium.pf2e.spells-srd.Item.qwlh6aDgi86U3Q7H]{Sugestia} do zaklęć ich sabatu.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Coven]</p>"
+                    "description": "<p>Duchowa naga dodaje do zaklęć swojego sabatu zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.U58aQWJ47VrI36yP]{Halucynacja}, @UUID[Compendium.pf2e.spells-srd.Item.9BnhadUO8FMLmeZ3]{Sondowanie Umysłu} i @UUID[Compendium.pf2e.spells-srd.Item.qwlh6aDgi86U3Q7H]{Sugestia}.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Coven]</p>"
                 },
                 "Spirit Naga Venom": {
                     "name": "Jad Duchowej Nagi",
@@ -5232,7 +5232,7 @@
                     "name": "Języki (stałe)"
                 },
                 "Dimension Door (At will)": {
-                    "name": "Międzywymiarowe Drzwi (Do woli)",
+                    "name": "Drzwi Wymiarów (do woli)",
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Heal": {
@@ -5369,7 +5369,7 @@
                 "stealth": {
                     "special": {
                         "0": {
-                            "label": "w zaroślach"
+                            "label": "w podszyciu"
                         }
                     }
                 }
@@ -5441,7 +5441,7 @@
                     "name": "Regeneracja 15 (wyłączana przez zimne żelazo)"
                 },
                 "Attack of Opportunity (Tail Only)": {
-                    "name": "Atak Okazyjny (Tylko Ogon)",
+                    "name": "Atak Okazyjny (tylko ogon)",
                     "description": "<p>Tail only.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.AttackOfOpportunity]</p>"
                 },
                 "Curse of Endless Storms": {
@@ -5469,7 +5469,7 @@
                 "stealth": {
                     "special": {
                         "0": {
-                            "label": "w zaroślach"
+                            "label": "w podszyciu"
                         }
                     }
                 }
@@ -5530,7 +5530,7 @@
                     "description": "<p>100 feet. The thunderbird is surrounded by a cyclone of wind and driving rain. This area is greater difficult terrain for flying creatures, who must successfully @UUID[Compendium.pf2e.actionspf2e.Item.Qf1ylAbdVi1rkc8M]{Manewr w locie} (DC 27) or be blown 30 feet away from the thunderbird. Creatures on the ground must succeed at a @Check[reflex|dc:27] save to perform any move action and are knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} on a critical failure.</p>\n<p>The driving rain in the storm aura imposes a -2 circumstance penalty on Perception checks and extinguishes smaller flames.</p>\n<p>A thunderbird can deactivate or activate the storm aura as a free action with the concentrate trait.</p>"
                 },
                 "Lightning Blast": {
-                    "name": "Lightning Blast",
+                    "name": "Uderzenie Błyskawicy",
                     "description": "<p>The thunderbird spreads their wings and blasts their foe with thunderous bolts of lightning. Each creature in a @Template[emanation|distance:30] takes @Damage[6d6[electricity],6d6[sonic]|options:area-damage]{6d6 electricity damage and 6d6 sonic damage} (@Check[reflex|dc:30|basic|options:area-effect] save). The thunderbird can't use Lightning Blast for [[/gmr 1d4 #Recharge Lightning Blast]]{1d4 rounds}.</p>"
                 },
                 "Stormflight": {
@@ -5645,13 +5645,13 @@
                 },
                 "Breath of Life": {
                     "name": "Oddech Życia",
-                    "description": "<p><strong>Trigger</strong> A living creature within range would die.</p>\n<hr />\n<p>Your blessing revives a creature at the moment of its death. You prevent the target from @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{Umierający} and restore Hit Points to the target equal to 4d8 plus your spellcasting ability modifier. You can't use breath of life if the triggering effect was disintegrate or a death effect.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Żywe stworzenie w zasięgu miałoby umrzeć.</p>\n<hr />\n<p>Twoje błogosławieństwo przywraca stworzenie do życia w chwili śmierci. Chronisz cel przed stanem @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{Umierający} i przywracasz mu liczbę PW równą 4k8 plus twój modyfikator atrybutu rzucania zaklęć. Nie możesz użyć Oddechu Życia, jeśli wyzwalaczem była Dezintegracja lub efekt śmierci.</p>"
                 },
                 "Tongues (Constant)": {
                     "name": "Języki (stałe)"
                 },
                 "Dimension Door (At will)": {
-                    "name": "Międzywymiarowe Drzwi (Do woli)",
+                    "name": "Drzwi Wymiarów (do woli)",
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Circle of Protection (Against evil only)": {
@@ -5851,7 +5851,7 @@
                     "description": "<p>DC 33</p>\n<p>The vrykolakas can cast @UUID[Compendium.pf2e.spells-srd.Item.OsOhx3TGIZ7AhD0P]{Dominacja} at will as a divine innate spell that affects only animals. A creature that succeeds is immune to that vrykolakas's Dominate Animal for 24 hours. Destroying the vrykolakas ends the effect, but reducing it to 0 HP does not.</p>\n<p>A dominated animal takes a -4 circumstance penalty to saving throws against the vrykolakas's Feral Possession.</p>"
                 },
                 "Drink Blood": {
-                    "name": "Picie Krwi",
+                    "name": "Wyssanie Krwi",
                     "description": "<p><strong>Wymagania</strong> Ostatnią akcją vrykolakasa był udany Atak kłami.</p><hr /><p><strong>Efekt</strong> Vrykolakas wbija swoje kły w to stworzenie, aby wypić jego krew. Wymaga to testu @Check[athletics|defense:fortitude] przeciwko ST Wytrwałości tego stworzenia. W przypadku sukcesu, stworzenie staje się @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączone 2}, a vrykolakas odzyskuje @Damage[25[healing]] PW, zyskując nadmiarowe PW jako tymczasowe Punkty Wytrzymałości.</p>\n<p>Picie krwi ze stworzenia, które jest już wysączone, nie przywraca wampirowi żadnych PW, ale zwiększa wartość stanu wysączenia stworzenia o 1. Vrykolakas może również spożywać krew zebraną do naczynia w celach odżywczych, ale nie zyskuje z tego żadnych PW.</p>\n<p>Wartość stanu wysączenia celu zmniejsza się o 1 na tydzień.</p>\n<p>Transfuzja krwi, wymagająca udanego testu @Check[medicine|dc:20] oraz odpowiedniej ilości krwi lub dawcy, zmniejsza wartość wysączenia o 1 po 10 minutach.</p>"
                 },
                 "Rend": {
@@ -5923,7 +5923,7 @@
                     "description": "<p>DC 29</p>\n<p>The vrykolakas can cast @UUID[Compendium.pf2e.spells-srd.Item.OsOhx3TGIZ7AhD0P]{Dominacja} at will as a divine innate spell that affects only animals. A creature that succeeds is immune to that vrykolakas's Dominate Animal for 24 hours. Destroying the vrykolakas ends the effect, but reducing it to 0 HP does not.</p>\n<p>A dominated animal takes a -4 circumstance penalty to saving throws against the vrykolakas's Feral Possession.</p>"
                 },
                 "Drink Blood": {
-                    "name": "Picie Krwi",
+                    "name": "Wyssanie Krwi",
                     "description": "<p><strong>Wymagania</strong> Ostatnią akcją vrykolakasa był udany Atak kłami.</p><hr /><p><strong>Efekt</strong> Vrykolakas wbija swoje kły w to stworzenie, aby wypić jego krew. Wymaga to testu @Check[athletics|defense:fortitude] przeciwko ST Wytrwałości tego stworzenia. W przypadku sukcesu, stworzenie staje się @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączone 2}, a vrykolakas odzyskuje @Damage[19[healing]] PW, zyskując nadmiarowe PW jako tymczasowe Punkty Wytrzymałości.</p>\n<p>Picie krwi ze stworzenia, które jest już wysączone, nie przywraca wampirowi żadnych PW, ale zwiększa wartość stanu wysączenia stworzenia o 1. Vrykolakas może również spożywać krew zebraną do naczynia w celach odżywczych, ale nie zyskuje z tego żadnych PW.</p>\n<p>Wartość stanu wysączenia celu zmniejsza się o 1 na tydzień.</p>\n<p>Transfuzja krwi, wymagająca udanego testu @Check[medicine|dc:20] oraz odpowiedniej ilości krwi lub dawcy, zmniejsza wartość wysączenia o 1 po 10 minutach.</p>"
                 },
                 "Rend": {
@@ -5952,7 +5952,7 @@
                     "description": "<p>Vrykolakas ma następujące słabości.</p><ul><li><strong>Związanie z miejscem pochówku</strong> Vrykolakas jest związany z miejscem swojej śmierci lub pochówku. Musi powracać do tego miejsca raz w tygodniu i zakopać się w ziemi na 24 godziny. W tym czasie jest @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} i może zostać ścięty. Jeśli nie jest w stanie powrócić do tego miejsca, jego Punkty Wytrzymałości spadają do 0, a on próbuje użyć Dzikiego Opętania. Jeśli jego zwierzęcy gospodarz nie zdoła wrócić na miejsce pochówku przed zakończeniem efektu opętania, vrykolakas zostaje zniszczony, a zwierzęcy gospodarz powraca do normalnego stanu.</li><li><strong>Wrażliwość na dekapitację</strong> Vrykolakas, który zostanie ścięty, nie może użyć swojego Dzikiego Opętania, a ścięte ciało nie może powstać jako vrykolakas.</li></ul>"
                 },
                 "Drink Blood": {
-                    "name": "Picie Krwi",
+                    "name": "Wyssanie Krwi",
                     "description": "<p><strong>Wymagania</strong> Ostatnią akcją vrykolakasa był udany Atak kłami.</p>\n<hr />\n<p><strong>Efekt</strong> Vrykolakas wbija swoje kły w to stworzenie, aby wypić jego krew. Wymaga to testu @Check[athletics|defense:fortitude] przeciwko ST Wytrwałości tego stworzenia. W przypadku sukcesu, stworzenie staje się @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączone 1}, a vrykolakas odzyskuje @Damage[10[healing]] PW, zyskując nadmiarowe PW jako tymczasowe Punkty Wytrzymałości.</p>\n<p>Picie krwi ze stworzenia, które jest już wysączone, nie przywraca wampirowi żadnych PW, ale zwiększa wartość stanu wysączenia stworzenia o 1. Vrykolakas może również spożywać krew zebraną do naczynia w celach odżywczych, ale nie zyskuje z tego żadnych PW.</p>\n<p>Wartość stanu wysączenia celu zmniejsza się o 1 na tydzień.</p>\n<p>Transfuzja krwi, wymagająca udanego testu @Check[medicine|dc:20] oraz odpowiedniej ilości krwi lub dawcy, zmniejsza wartość wysączenia o 1 po 10 minutach.</p>"
                 },
                 "Rend": {
@@ -5996,7 +5996,7 @@
                 },
                 "Moon Frenzy": {
                     "name": "Księżycowy Szał",
-                    "description": "<p>Gdy na nocnym niebie pojawia się księżyc w pełni, zwierzołak musi przyjąć formę hybrydową, nie może potem Zmieniać Kształtu, staje się o jeden rozmiar większy, zwiększa swój zasięg o 5 stóp oraz zwiększa obrażenia swojego Ataku szczękami (lub podobnego Ataku) o 2.</p>\n<p>Gdy księżyc zajdzie lub wzejdzie słońce, zwierzołak wraca do formy humanoida i jest @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} przez [[/br 2d4 #Fatigued duration]]{2k4 godzin}.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.dRe8n1nBWMIXd8jh]{Efekt: Księżycowy Szał}</p>"
+                    "description": "<p>Gdy na nocnym niebie pojawia się księżyc w pełni, zwierzołak musi przybrać postać hybrydową i do końca szału nie może używać Zmiany Kształtu. Jego rozmiar zwiększa się o jedną kategorię, zasięg o 5 stóp, a obrażenia Ataku szczękami (lub podobnego Ataku) o 2.</p>\n<p>Gdy księżyc zajdzie lub wzejdzie słońce, zwierzołak wraca do postaci humanoidalnej i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} na [[/br 2d4 #Czas trwania zmęczenia]]{2k4 godziny}.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.dRe8n1nBWMIXd8jh]{Efekt: Księżycowy Szał}</p>"
                 }
             }
         },
@@ -6018,7 +6018,7 @@
                     "description": "<p>A white dracolisk has resistance 10 to cold damage.</p>"
                 },
                 "Petrifying Glance": {
-                    "name": "Petryfikujące Spojrzenie",
+                    "name": "Petryfikujące Zerknięcie",
                     "description": "<p><strong>Trigger</strong> A creature within 30 feet that the dracolisk can see starts its turn</p>\n<hr />\n<p><strong>Effect</strong> The target must attempt a @Check[fortitude|dc:26|options:inflicts:slowed] save. If it fails, it becomes @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 minute as its body stiffens.</p>"
                 },
                 "Breath Weapon": {
@@ -6068,11 +6068,11 @@
                 },
                 "Summon Entity": {
                     "name": "Przyzwanie Bytu",
-                    "description": "<p>You conjure an aberration to fight for you. This works like summon animal, except you summon a common creature that has the aberration trait and whose level is 5 or lower.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> Level 7</p>\n<p><strong>Heightened (7th)</strong> Level 9</p>\n<p><strong>Heightened (8th)</strong> Level 11</p>\n<p><strong>Heightened (9th)</strong> Level 13</p>\n<p><strong>Heightened (10th)</strong> Level 15</p>"
+                    "description": "<p>Przyzywasz wynaturzenie, by walczyło po twojej stronie. Zaklęcie działa jak Przyzwanie Zwierzęcia, z tą różnicą, że przyzywasz pospolite stworzenie z cechą wynaturzenie na poziomie 5 lub niższym.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Poziom 7</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Poziom 9</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Poziom 11</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Poziom 13</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Poziom 15</p>"
                 },
                 "Summon Entity (Will-o'-Wisp Only)": {
                     "name": "Przyzwanie Bytu (tylko błędny ognik)",
-                    "description": "<p>You conjure an aberration to fight for you. This works like summon animal, except you summon a common creature that has the aberration trait and whose level is 5 or lower.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> Level 7</p>\n<p><strong>Heightened (7th)</strong> Level 9</p>\n<p><strong>Heightened (8th)</strong> Level 11</p>\n<p><strong>Heightened (9th)</strong> Level 13</p>\n<p><strong>Heightened (10th)</strong> Level 15</p>"
+                    "description": "<p>Przyzywasz wynaturzenie, by walczyło po twojej stronie. Zaklęcie działa jak Przyzwanie Zwierzęcia, z tą różnicą, że przyzywasz pospolite stworzenie z cechą wynaturzenie na poziomie 5 lub niższym.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Poziom 7</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Poziom 9</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Poziom 11</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Poziom 13</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Poziom 15</p>"
                 },
                 "Dream Message": {
                     "name": "Senna Wiadomość",
@@ -6101,7 +6101,7 @@
                 },
                 "Phantom Pain": {
                     "name": "Fantomowy Ból",
-                    "description": "<p>Illusory pain wracks the target, dealing 2d4 mental damage and 1d4 persistent mental damage. The target must attempt a Will save.</p><hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes full initial damage but no persistent damage, and the spell ends immediately.</p>\n<p><strong>Failure</strong> The target takes full initial and persistent damage, and the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}. If the target recovers from being Sickened, the persistent damage ends and the spell ends.</p>\n<p><strong>Critical Failure</strong> As failure, but the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2}.</p><hr /><p><strong>Heightened (+1)</strong> The damage increases by 2d4 and the persistent damage by 1d4.</p>\n<p>@Damage[(@item.level)d4[persistent,mental]]{Leveled Persistent Mental Damage}</p>"
+                    "description": "<p>Iluzoryczny ból wstrząsa celem, zadając 2k4 obrażeń mentalnych i 1k4 trwałych obrażeń mentalnych. Cel musi wykonać rzut obronny na Wolę.</p><hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Cel otrzymuje pełne obrażenia początkowe, ale nie otrzymuje obrażeń trwałych, a zaklęcie natychmiast się kończy.</p>\n<p><strong>Porażka</strong> Cel otrzymuje pełne obrażenia początkowe i trwałe oraz zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Gdy Mdłości ustąpią, trwałe obrażenia i zaklęcie się kończą.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}.</p><hr /><p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k4, a obrażenia trwałe o 1k4.</p>\n<p>@Damage[(@item.level)d4[persistent,mental]]{Trwałe obrażenia mentalne zależne od poziomu}</p>"
                 },
                 "Witchflame Caress": {
                     "name": "Pieszczota Płomienia Wiedźmy"
@@ -6251,7 +6251,7 @@
         },
         "Worm That Walks Cultist": {
             "name": "Kultysta Kroczący Robak",
-            "publicNotes": "<p>Ten robak, który chodzi w swoim poprzednim życiu, był kultystą Wielkiego Przedwiecznego Hastura. Kontynuuje spiski i dąży do realizacji swoich nikczemnych planów w nowym życiu.</p>",
+            "publicNotes": "<p>W poprzednim życiu ten kroczący robak był wyznawcą Hastura, jednego z Wielkich Przedwiecznych. W nowym życiu nadal spiskuje i dąży do urzeczywistnienia swoich nikczemnych planów.</p>",
             "acDetails": "widzenie dookólne",
             "hpDetails": "(szybkie leczenie 10)",
             "items": {
@@ -6276,7 +6276,7 @@
                 },
                 "Summon Entity": {
                     "name": "Przyzwanie Bytu",
-                    "description": "<p>You conjure an aberration to fight for you. This works like summon animal, except you summon a common creature that has the aberration trait and whose level is 5 or lower.</p>\n<hr />\n<p><strong>Heightened (6th)</strong> Level 7</p>\n<p><strong>Heightened (7th)</strong> Level 9</p>\n<p><strong>Heightened (8th)</strong> Level 11</p>\n<p><strong>Heightened (9th)</strong> Level 13</p>\n<p><strong>Heightened (10th)</strong> Level 15</p>"
+                    "description": "<p>Przyzywasz wynaturzenie, by walczyło po twojej stronie. Zaklęcie działa jak Przyzwanie Zwierzęcia, z tą różnicą, że przyzywasz pospolite stworzenie z cechą wynaturzenie na poziomie 5 lub niższym.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Poziom 7</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Poziom 9</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Poziom 11</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Poziom 13</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Poziom 15</p>"
                 },
                 "Black Tentacles": {
                     "name": "Czarne Macki",
@@ -6356,7 +6356,7 @@
                 },
                 "Ray of Enfeeblement": {
                     "name": "Promień Osłabienia",
-                    "description": "<p>A ray with the power to sap a foe's strength flashes from your hand. Attempt a ranged spell attack against the target. If you succeed, that creature attempts a Fortitude save in order to determine the spell's effect. If you critically succeed on your attack roll, use the outcome for one degree of success worse than the result of its save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target becomes @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1}.</p>\n<p><strong>Failure</strong> The target becomes @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2}.</p>\n<p><strong>Critical Failure</strong> The target becomes @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 3}.</p>",
+                    "description": "<p>Z twojej dłoni wystrzeliwuje promień wysysający siły z przeciwnika. Wykonaj dystansowy atak zaklęciem przeciwko celowi. Przy sukcesie cel wykonuje rzut obronny na Wytrwałość, by ustalić efekt zaklęcia. Jeśli w rzucie na atak uzyskasz krytyczny sukces, pogorsz wynik rzutu obronnego celu o jeden stopień sukcesu.</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1}.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2}.</p>\n<p><strong>Krytyczna porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 3}.</p>",
                     "duration": "1 minuta"
                 },
                 "Shield": {
@@ -6374,7 +6374,7 @@
                 },
                 "Discorporate": {
                     "name": "Rozproszenie Ciała",
-                    "description": "<p>Kiedy chodzący robak zostanie zredukowany do 0 PW, ulega przemianie, a robaki składające się na jego ciało rozpraszają się we wszystkich kierunkach. Jeśli nawet jeden robak ucieknie, chodzący robak ostatecznie uformuje się ponownie w procesie, który zazwyczaj trwa [[/gmr 1d10 #Re-Form]]{1k10 dni}.</p>\n<p>Chociaż dokładne okoliczności i otoczenie określają, ile czasu mają wrogowie robaka, który idzie, na pozbycie się uciekających robaków przed ucieczką, zwykle jego wrogowie mają tylko jedną rundę. Zazwyczaj wymaga to zastosowania efektu obszarowego lub broni rozpryskowej w ciągu 1 rundy na obszarze, na którym upadł chodzący robak. Po zadaniu dowolnej ilości obrażeń obszarowych lub rozpryskowych na tym obszarze, postać zadająca obrażenia musi wykonać test @Check[flat|dc:15]. Każdy kolejny efekt obrażeń obszarowych lub rozpryskowych wykonany na tym obszarze zmniejsza ST tego płaskiego testu o 2, do minimum 5 ST. Jeśli którykolwiek z tych płaskich testów się powiedzie, żaden z robaków nie ucieknie, a chodzący robak zostanie zniszczony na stałe.</p>\n<p>Według uznania MG, sprytne sposoby uwięzienia lub zatrzymania szkodnika w inny sposób mogą wydłużyć czas na wykończenie chodzącego robaka.</p>"
+                    "description": "<p>Gdy PW kroczącego robaka spadają do 0, jego ciało rozpada się, a tworzące je robaki rozpełzają się we wszystkich kierunkach. Jeśli choć jeden robak ucieknie, kroczący robak z czasem się odtworzy. Proces ten zwykle trwa [[/gmr 1d10 #Ponowne Uformowanie]]{1k10 dni}.</p>\n<p>Od okoliczności i otoczenia zależy, ile czasu wrogowie kroczącego robaka mają na zgładzenie robaków, zanim te umkną. Zwykle jest to zaledwie jedna runda. Zazwyczaj wymaga to zastosowania w ciągu 1 rundy efektu obszarowego lub broni rozpryskowej w przestrzeni, gdzie rozpadł się kroczący robak. Po zadaniu w tej przestrzeni dowolnej ilości obrażeń obszarowych lub rozpryskowych zadająca je postać musi wykonać test @Check[flat|dc:15]. Każdy kolejny efekt zadający na tym obszarze obrażenia obszarowe lub rozpryskowe obniża ST tego płaskiego testu o 2, do minimum ST 5. Jeśli którykolwiek z płaskich testów się powiedzie, żaden robak nie ucieka i kroczący robak zostaje trwale zniszczony.</p>\n<p>Wedle uznania MG pomysłowe uwięzienie lub zatrzymanie robactwa w inny sposób może wydłużyć czas dostępny na dobicie kroczącego robaka.</p>"
                 },
                 "Squirming Embrace": {
                     "name": "Wijący się Uścisk",
@@ -6382,7 +6382,7 @@
                 },
                 "Swarm Shape": {
                     "name": "Postać Roju",
-                    "description": "<p>Robak, który chodzi, rozpada się w bezkształtny rój robaków. Upuszcza wszystkie trzymane, noszone i przenoszone przedmioty. Będąc w stanie rozczłonkowanym, robak który chodzi, nie może wykonywać akcji ataku i rzucać zaklęć, ale może poruszać się przez obszary wystarczająco małe, by zmieściły się w nich pojedyncze robaki, bez potrzeby używania akcji @UUID[Compendium.pf2e.actionspf2e.Item.kMcV8e5EZUxa6evt]{Przeciskanie się}. Może użyć tej samej akcji, aby ponownie połączyć się w swoją normalną formę.</p>"
+                    "description": "<p>Kroczący robak rozpada się na bezkształtny rój robaków. Upuszcza wszystkie trzymane, noszone i przenoszone przedmioty. W tej postaci nie może wykonywać akcji ataku ani rzucać zaklęć, ale może przemieszczać się bez akcji @UUID[Compendium.pf2e.actionspf2e.Item.kMcV8e5EZUxa6evt]{Przeciskanie się} przez szczeliny, w których zmieści się pojedynczy robak. Za pomocą tej samej akcji może ponownie scalić się w swoją zwykłą postać.</p>"
                 }
             }
         },
@@ -6472,7 +6472,7 @@
                     "name": "Pnącze"
                 },
                 "Tremorsense (Imprecise) 30 feet": {
-                    "name": "Wyczucie Drgań (Nieprecyzyjne) 30 stóp"
+                    "name": "Wyczucie Drgań (nieprecyzyjne) 30 stóp"
                 },
                 "Bore into Brain": {
                     "name": "Bore into Brain",
@@ -6606,7 +6606,7 @@
                 },
                 "Blight": {
                     "name": "Plaga",
-                    "description": "<p>You twist and stunt plants in the area, causing them to wither. In addition to other dangers from failing plant life, this decreases the crop yield for farms. If you cast this ritual in an area affected by plant growth, blight attempts to counteract plant growth instead of producing its usual effect.</p>\n<hr />\n<p><strong>Critical Success</strong> Completely spoil the crop yield in the area, or decrease the yield by half in an area with up to a 1-mile radius.</p>\n<p><strong>Success</strong> Decease the crop yield in the area by half.</p>\n<p><strong>Failure</strong> The ritual has no effect.</p>\n<p><strong>Critical Failure</strong> The flora in the area changes in an unexpected way, determined by the GM but generally as contradictory to your true desires as possible (for instance, enriching crops when you would prefer to blight them).</p>"
+                    "description": "<p>Rośliny na tym obszarze skręcają się, karłowacieją i usychają. Oprócz innych zagrożeń związanych z obumieraniem roślinności zmniejsza to plony gospodarstw. Jeśli odprawisz rytuał na obszarze objętym Wzrostem Roślin, Plaga zamiast wywołać zwykły efekt próbuje przeciwdziałać Wzrostowi Roślin.</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Całkowicie niszczysz plony na obszarze rytuału albo zmniejszasz je o połowę na obszarze o promieniu do 1 mili.</p>\n<p><strong>Sukces</strong> Zmniejszasz plony na obszarze rytuału o połowę.</p>\n<p><strong>Porażka</strong> Rytuał nie przynosi efektu.</p>\n<p><strong>Krytyczna porażka</strong> Roślinność na obszarze zmienia się w nieoczekiwany sposób. MG określa szczegóły tak, by efekt był jak najbardziej sprzeczny z twoimi prawdziwymi pragnieniami (na przykład obfitsze plony, gdy zależało ci na ich zniszczeniu).</p>"
                 },
                 "Plant Growth": {
                     "name": "Wzrost Roślin",

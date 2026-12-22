@@ -32,6 +32,11 @@ REVIEWED_BESTIARIES = (
     "hellbreakers-bestiary",
     "hells-destiny-bestiary",
     "howl-of-the-wild-bestiary",
+    "kingmaker-bestiary",
+    "lost-omens-bestiary",
+    "malevolence-bestiary",
+    "menace-under-otari-bestiary",
+    "myth-speaker-bestiary",
 )
 
 # Osobne działy zachowują różne znaczenia tego samego angielskiego hasła.

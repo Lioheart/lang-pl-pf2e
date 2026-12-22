@@ -275,7 +275,7 @@
                 },
                 "08rvFBGjQseLk1GN": {
                     "name": "Jad Pająka Myśliwskiego",
-                    "description": "<p>Jad ten niszczy mechanizmy obronne celu, pomagając pająkowi w zdobyciu ofiary.</p>\n<hr />\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> Interkacja (Zranienie)</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:21]</p>\n<p><strong>Maksymalny Czas Trwania</strong> 6 rund</p>\n<p><strong>Etap 1</strong> @Damage[1d10[poison]] i @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} (1 runda)</p>\n<p><strong>Etap 2</strong> @Damage[1d12[poison]], @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} i odsłonięty (1 runda)</p>\n<p><strong>Etap 3</strong> obrażenia @Damage[2d6[poison]], niezdarny 2 i odsłonięty (1 runda)</p>"
+                    "description": "<p>Ten jad osłabia obronę ofiary, ułatwiając pająkowi schwytanie zdobyczy.</p>\n<hr />\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> Interakcja (zranienie)</p>\n<p><strong>Rzut obronny</strong> @Check[fortitude|dc:21]</p>\n<p><strong>Maksymalny czas trwania</strong> 6 rund</p>\n<p><strong>Etap 1</strong> @Damage[1d10[poison]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} (1 runda)</p>\n<p><strong>Etap 2</strong> @Damage[1d12[poison]] obrażeń, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} i Odsłonięty (1 runda)</p>\n<p><strong>Etap 3</strong> @Damage[2d6[poison]] obrażeń, Niezdarny 2 i Odsłonięty (1 runda)</p>"
                 },
                 "Antidote (Lesser)": {
                     "name": "Antidotum (Mniejsze)",
@@ -675,7 +675,7 @@
             "name": "Scroll Shock Trap",
             "hpDetails": "See Symbol and Panel Stats",
             "disable": "<p>@Check[thievery|dc:25|name:Counteract Magic|traits:action:disable-a-device] (expert) or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (3rd rank; counteract DC 24)</p>\n<p>@Check[thievery|dc:29|name:Disable Trap (Control Panel)|traits:action:disable-a-device] (master) to disable the entire trap from the hidden control panel beneath the central slab.</p>",
-            "reset": "<p>Pułapka dezaktywuje się 1 rundę po tym, jak nie ma w niej docelowych stworzeń i resetuje się po 1 minucie.</p>",
+            "reset": "<p>Pułapka wyłącza się 1 rundę po tym, jak zabraknie stworzeń, które może obrać za cel, i uzbraja się ponownie po 1 minucie.</p>",
             "routine": "<p>(5 actions) Each disabled symbol reduces the trap's number of actions by 1.</p>\n<p>For each of its actions, a different symbol shoots an electricity bolt at a random creature in the room. The trap doesn't take multiple attack penalties.</p>",
             "stealth": "<p>(expert) or @Check[perception|dc:29|traits:action:seek] (expert) to spot the control panel</p>",
             "descriptionHazard": "<p>Five scroll symbols shoot electricity bolts around the room.</p>",
@@ -689,7 +689,7 @@
                     "description": "<p><strong>Hardness</strong> 18</p>\n<p><strong>HP</strong> 72 (BT 36)</p>\n<p><strong>Resistances</strong> Electricity 15</p>\n<p><strong>Immunities</strong> Critical Hits, Object Immunities, Precision Damage</p>"
                 },
                 "Reactive Charge": {
-                    "name": "Reaktywne Naładowanie",
+                    "name": "Reaktywne Wyładowanie",
                     "description": "<p><strong>Trigger</strong> A creature without an Aspis Consortium badge approaches within 5 feet of a slab</p>\n<hr />\n<p><strong>Effect</strong> Both double doors leading out of the room shut and lock. While the trap is active, the doors must be battered open (Hardness 18; Panel HP 72 [BT 36]; @Check[athletics|dc:29|name:Batter Down Doors|traits:action:force-open] to @UUID[Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx]{Siłowe Otwarcie}). The closest symbol to the triggering creature shoots an electricity bolt attack at it. The trap then rolls initiative.</p>"
                 },
                 "Electrical Bolt": {

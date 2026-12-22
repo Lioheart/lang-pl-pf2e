@@ -159,13 +159,24 @@ class DescriptionTests(unittest.TestCase):
                     value = fields[path]
                     check_text((key, *path), text, value)
                     if path[-1] == "selfEffect":
-                        # Niektóre zdolności BN odsyłają do efektów atutów postaci.
-                        effects = ("Efekty Atutów" if text in {
-                            "Effect: Rage", "Effect: Whispers of Weakness", "Effect: Hunt Prey"
-                        } else "Efekty Bestiariusza")
+                        # BN korzystają też z efektów atutów i ekwipunku.
+                        if text in {"Effect: Rage", "Effect: Whispers of Weakness", "Effect: Hunt Prey"}:
+                            effects = "Efekty Atutów"
+                        elif text == "Effect: Raise a Shield":
+                            effects = "Efekty Ekwipunku"
+                        else:
+                            effects = "Efekty Bestiariusza"
                         self.assertEqual(value, glossary[effects][text])
                     for code in re.findall(r"@Localize\[([^\]]+)\]", text):
                         self.assertTrue(ui[tuple(code.split("."))].strip(), code)
+                    # Statek w bestiariuszu ma takie samo liczbowe pole jak w kompendium pojazdów.
+                    if path == ("passengers",) and text.isdecimal():
+                        self.assertEqual(value, text)
+                        continue
+                    # W przeszłości Nomada <Terrain> oznacza wybór terenu, jak u gotowych postaci Paizo.
+                    if path[-2:] == ("trainedLore", "0") and text == "<Terrain> Lore":
+                        self.assertEqual(value, "Wiedza o wybranym terenie")
+                        continue
                     # Opcje wyboru bliźniaka to imiona postaci.
                     if (pack == "fists-of-the-ruby-phoenix-bestiary" and key == "Ki Adept (Ahmoza Twins)"
                             and path[-3:] in {("suboptions", "0", "label"), ("suboptions", "1", "label")}
@@ -603,6 +614,100 @@ class DescriptionTests(unittest.TestCase):
         self.assertEqual(len(metals), 7)
         for metal in metals:
             self.assertIn("]{" + metal + "}", hydra["description"])
+
+    def test_kingmaker_variants(self):
+        pack = read(ROOT / "lang/pl/compendium/pf2e.kingmaker-bestiary.json")
+        entries = pack["entries"]
+        self.assertEqual(pack["folders"]["Armies"], "Armie")
+        storm = entries["Nyrissa's Tempest"]["routine"]
+        self.assertIn("[[/r 10*(2d8) #Wysokość upadku w stopach]]", storm)
+        self.assertIn(entries["Nyrissa's Tempest"]["items"]["Raging Storm"]["name"], storm)
+        self.assertIn("20 stóp", entries["Avatar of the Lantern King"]["items"]["Create Demiplane"]["description"])
+        label = entries["Cursed Guardian"]["items"]["Mauler"]["rules"]["1"]["label"]
+        self.assertIn(read(ROOT / "glossary.json")["Stany"]["Grabbed"], label)
+        for actor, formula, label in (("Rezatha", "2d10+8", "2k10+10"), ("Niodrhast", "3d12[acid]", "2k12 obrażeń od kwasu")):
+            swallow = entries[actor]["items"]["Swallow Whole"]["description"]
+            self.assertIn(formula, swallow)
+            self.assertIn(label, swallow)
+
+    def test_lost_omens_variants(self):
+        pack = read(ROOT / "lang/pl/compendium/pf2e.lost-omens-bestiary.json")
+        entries = pack["entries"]
+        for key, entry in entries.items():
+            if "Spellcaster)" in key and "dragon" in key.lower():
+                base = key.removesuffix(" (Spellcaster)").replace(", Spellcaster)", ")")
+                self.assertEqual(entry["tokenName"], entries[base]["name"])
+                self.assertNotEqual(entry["name"], entry["tokenName"])
+        prophet = entries["Failed Prophet"]
+        families = read(ROOT / "glossary.json")["Bestiariusz – Słownik Zdolności Rodowych"]
+        for key, item in prophet["items"].items():
+            title = families.get(f"(Failed Prophet) {key}")
+            if title:
+                self.assertEqual(f"({prophet['name']}) {item['name']}", title)
+        self.assertIn("5 × 5 stóp", entries["Maliadi"]["items"]["Wall of Stone"]["description"])
+        # Pinion u Kuworsysa jest reakcją, a u smoka nazwą ataku.
+        self.assertEqual(entries["Kuworsys"]["items"]["Pinion"]["name"], "Strącenie")
+        self.assertEqual(entries["Vorpal Dragon (Adult)"]["items"]["Pinion"]["name"], "Lotka")
+        variants = entries["Diabolic Archdragon (Spellcaster)"]["items"]["Chilling Darkness"]["spellVariants"]
+        self.assertIn("Mrożąca Ciemność", variants["tsL9OtpmoVJcZbcV"]["name"])
+        ammo = entries["Kuworsys"]["items"]["Explosive Ammunition"]["description"]
+        self.assertIn("@Check[reflex|dc:25|basic|options:area-effect]", ammo)
+        self.assertNotIn("podstawowy rzut obronny @Check", ammo)
+        collapse = entries["Collapsing Structure"]
+        self.assertIn("do co najmniej 21 stabilizuje budowlę", collapse["disable"])
+        self.assertIn("[[[/act force-open dc=38]], [[/act escape dc=35]]]", collapse["routine"])
+
+    def test_malevolence_haunts(self):
+        entries = read(ROOT / "lang/pl/compendium/pf2e.malevolence-bestiary.json")["entries"]
+        state = read(ROOT / "glossary.json")["Efekty Kampanii"]["Malevolence"]
+        phantasm = entries["Xarwin Manor Phantasm"]
+        table = phantasm["descriptionHazard"]
+        self.assertEqual(table.count("[[/r 1d12]]"), 2)
+        self.assertEqual(re.findall(r"<td>(\d+)</td>", table), [str(n) for n in range(1, 13)])
+        self.assertIn(f"nie ma jeszcze stanu {state}", phantasm["items"]["Haunting Vision"]["description"])
+        self.assertIn(state, entries["Xarwin Portraits"]["routine"])
+        items = entries["Xarwin's Manifestation"]["items"]
+        rule = items["Spectral Hand"]["rules"]["0"]
+        self.assertEqual(rule["title"], items["Haunting Touch"]["name"])
+        self.assertEqual(rule["text"], plain(items["Haunting Touch"]["description"]).strip())
+        self.assertIn("8k4", entries["Ioseff Xarwin"]["items"]["Grim Tendrils"]["description"])
+
+    def test_otari_tokens_and_actions(self):
+        entries = read(ROOT / "lang/pl/compendium/pf2e.menace-under-otari-bestiary.json")["entries"]
+        for key, entry in entries.items():
+            if "tokenName" in entry:
+                self.assertIn("ZN)", entry["name"], key)
+                self.assertEqual(entry["tokenName"], entry["name"].replace(" (ZN)", "").replace(", ZN)", ")"), key)
+        self.assertEqual(entries["Reefclaw (BB)"]["items"]["Claw"]["name"], "Szczypce")
+        self.assertEqual(entries["Leopard (BB)"]["items"]["Maul"]["name"], "Rozszarpanie")
+        self.assertEqual(entries["Orc Commander (BB)"]["items"]["fI8bsqTQlNTlSpdF"]["name"], "Ciężki Młot")
+        walls = entries["Shadow Walls"]
+        self.assertIn(walls["items"]["Shadow Lash"]["name"], walls["routine"])
+        self.assertIn("[[/gmr 1d10 #Wynik rutyny]]{k10}", walls["routine"])
+        self.assertIn("Planetarium Światła", walls["disable"])
+        for pack, actor in (("kingmaker", "Winged Owlbear"), ("lost-omens", "Irriseni Owlbear"),
+                            ("menace-under-otari", "Owlbear (BB)")):
+            data = read(ROOT / f"lang/pl/compendium/pf2e.{pack}-bestiary.json")
+            items = data["entries"][actor]["items"]
+            self.assertIn(items["Bloodcurdling Screech"]["name"], items["Screeching Advance"]["description"])
+
+    def test_myth_speaker_hazards_and_equipment(self):
+        entries = read(ROOT / "lang/pl/compendium/pf2e.myth-speaker-bestiary.json")["entries"]
+        ship = entries["Tide Hunter"]
+        self.assertEqual(ship["crew"], "1 pilot, 20 wioślarzy")
+        self.assertEqual(ship["passengers"], "6")
+        self.assertEqual(re.findall(r"ST (\d+)", ship["pilotingCheck"]), ["25", "27", "27"])
+        self.assertIn("Łowcy Pływów", entries["The Ketos"]["routine"])
+        tail = entries["Swatted Like Flies"]
+        self.assertIn(tail["name"], entries["Shaken Loose"]["items"]["Shake"]["description"])
+        self.assertIn(entries["Shaken Loose"]["name"], tail["descriptionHazard"])
+        self.assertIn("co najmniej 21", tail["disable"])
+        self.assertIn("@Check[flat|dc:9]", tail["routine"])
+        self.assertIn("Wiedza o Boskich Bohaterach", entries["Sapping Slumber"]["disable"])
+        shield = entries["Painted Soldier"]["items"]["Shield"]
+        self.assertIn("<td>5</td><td>25</td><td>13</td>", shield["description"])
+        self.assertEqual(entries["Sappil"]["items"]["Spellbook"]["description"].count("@UUID["), 6)
+        self.assertEqual(entries["Molted Reefclaw"]["items"]["Claw"]["name"], "Szczypce")
 
     def test_repeated_bestiary_descriptions(self):
         # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.

@@ -267,10 +267,10 @@
                 },
                 "Chilling Darkness": {
                     "name": "Mrożąca Ciemność",
-                    "description": "<p>You shoot an utterly cold ray of darkness tinged with unholy energy. Make a ranged spell attack. The ray deals 5d6 cold damage. If the target has the holy trait, you deal an extra 5d6 spirit damage.</p>\n<p>If the ray passes through an area of magical light or targets a creature affected by magical light, chilling darkness attempts to counteract the light. If you need to determine whether the ray passes through an area of light, draw a line between yourself and the spell's target.</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes double damage.</p>\n<p><strong>Success</strong> The target takes full damage.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The cold damage increases by 2d6, and the spirit damage against holy creatures increases by 2d6.</p>",
+                    "description": "<p>Wystrzeliwujesz lodowaty promień ciemności przesycony nieświętą energią. Wykonaj dystansowy atak zaklęciem. Promień zadaje 5k6 obrażeń od zimna. Jeśli cel ma cechę święty, zadajesz dodatkowo 5k6 obrażeń duchowych.</p>\n<p>Jeśli promień przechodzi przez obszar magicznego światła lub celuje w istotę, na którą magiczne światło ma wpływ, Mrożąca Ciemność próbuje przeciwdziałać światłu. Jeśli chcesz określić, czy promień przechodzi przez obszar światła, narysuj linię między sobą a celem zaklęcia.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel otrzymuje podwójne obrażenia.</p>\n<p><strong>Sukces</strong> Cel otrzymuje pełne obrażenia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia od zimna wzrastają o 2k6, a obrażenia duchowe przeciwko świętym stworzeniom o 2k6.</p>",
                     "spellVariants": {
                         "tsL9OtpmoVJcZbcV": {
-                            "name": "Chilling Darkness (Vs. Holy Trait)"
+                            "name": "Mrożąca Ciemność (przeciwko stworzeniom z cechą świętość)"
                         }
                     }
                 },
@@ -402,7 +402,7 @@
         "Battering Door": {
             "name": "Battering Door",
             "disable": "<p>@Check[diplomacy|dc:30] or @Check[occultism|dc:30] (master) to soothe the psychic impressions or @Check[thievery|dc:28] (expert) to jam the door open</p>",
-            "reset": "<p>Pułapka resetuje się automatycznie</p>",
+            "reset": "<p>Pułapka automatycznie uzbraja się ponownie.</p>",
             "stealth": "<p>(ekspert)</p>",
             "descriptionHazard": "<p>Animated door slams into trespassers.</p>",
             "items": {
@@ -417,7 +417,7 @@
             "publicNotes": "<p>Ohancanus are gigantic fey who delight in destruction. It's not necessarily the sadistic torment of others they enjoy, but living in a devastated landscape seems to bring them peace. Despite their destructive drive, ohancanus are like wildfires: their damage often clears the way for new growth.</p>\n<p>Ohancanus resemble cyclopes, and they're covered in untamed hair. Scattered across their hirsute forms, each ohancanu has a few conspicuously white hairs. These are extremely sensitive and seem to anchor some part of an ohancanu's essence, wracking them with nausea and weakness if ever plucked.</p>\n<p>Though they habitually raze wildernesses, ohancanus rely on old growth forests for reproduction. When an ohancanu grows old, their companions murder and dissect them, planting their organs among the roots of the oldest trees around. About a year later, some of these organs sprout into young ohancanus who tear themselves free and seek out companions. From their first moments they understand language and basic survival skills, suggesting each generation retains some portion of their butchered progenitors' memories.</p>\n<h2>Riddles And Rage</h2>\n<p>Ohancanus delight in destroying wordplay almost as much as they love demolishing architecture. A clever riddle can captivate an ohancanu and even halt their rampage. However, such a tactic rarely provide more than a brief opportunity for escape; once an ohancanu solves the puzzle or grows frustrated, their destruction resumes.</p>",
             "items": {
                 "Sack for Holding Rocks": {
-                    "name": "Worek na kamienie"
+                    "name": "Worek na Kamienie"
                 },
                 "ZbU04lLHuTuRvWly": {
                     "name": "Kamień"
@@ -472,7 +472,7 @@
                     "description": "<p>The loggers draw their hatchets, then launch a ranged attack in the form of a volley. This volley is a @Template[burst|distance:10] within 120 feet that deals @Damage[3d6[slashing]|options:area-damage] damage (@Check[reflex|dc:18|basic|options:area-effect] save). When the crew is reduced to 8 or fewer squares, this area decreases to a @Template[burst|distance:5].</p>"
                 },
                 "Tandem Chop": {
-                    "name": "Tandemowe Cięcie",
+                    "name": "Wspólne Cięcie",
                     "description": "<p><span class=\"action-glyph\">1</span> to <span class=\"action-glyph\">3</span></p>\n<p><strong>Frequency</strong> once per round</p>\n<hr />\n<p><strong>Effect</strong> The loggers engage in a coordinated axe attack against each enemy within 10 feet, with a @Check[reflex|dc:19|basic] save. The damage depends on the number of actions expended.</p>\n<p><span class=\"action-glyph\">1</span> @Damage[1d10[slashing]] damage</p>\n<p><span class=\"action-glyph\">2</span> @Damage[(3d6+7)[slashing]] damage</p>\n<p><span class=\"action-glyph\">3</span> @Damage[(3d6+10)[slashing]] damage</p>"
                 },
                 "Troop Movement": {
@@ -1120,7 +1120,7 @@
                     "description": "<p>Niedźwiedź zyskuje premię okoliczności +4 do rzutów na obrażenia przeciwko istotom, które są przez niego @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Schwytane}.</p>"
                 },
                 "Rush": {
-                    "name": "Pośpiech",
+                    "name": "Zryw",
                     "description": "<p>Niedźwiedź jaskiniowy Biegnie i wykonuje Atak na koniec tego ruchu. Podczas Biegu zyskuje premię okoliczności +10 stóp do swojej Szybkości.</p>"
                 },
                 "Sneak Attack": {
@@ -1158,7 +1158,7 @@
                     "name": "Spiked Tail"
                 },
                 "Trackless": {
-                    "name": "Bezśladowa",
+                    "name": "Bez Śladu",
                     "description": "<p>A hodag sweeps the ground behind it with its tail as it moves, obscuring its tracks. The DCs of checks to @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Tropienie} a hodag are increased by 10.</p>"
                 },
                 "Rip and Tear": {
@@ -1170,7 +1170,7 @@
                     "description": "<p>The hodag deals 2d6 extra precision damage to creatures who are @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
                 },
                 "Toss": {
-                    "name": "Toss",
+                    "name": "Podrzucenie",
                     "description": "<p>The hodag Strides, then makes a Strike against a target in reach. If it moves at least 20 feet and succeeds at its Strike, the hodag deals damage normally and then attempts an @Check[athletics|defense:fortitude] check against the creature's Fortitude DC to toss the enemy into the air.</p>\n<p>On a success, the tossed creature is thrown 10 feet in a straight line in the direction of the hodag's choice and then lands @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. If the creature is knocked into a solid object, it takes @Damage[1d6[bludgeoning]] damage as well before landing prone. The hodag can instead toss a creature straight up in the air. The creature lands in the same square where it started, takes @Damage[1d6[bludgeoning]] damage, and lands prone.</p>"
                 },
                 "Vitriol": {
@@ -1217,8 +1217,8 @@
                     "name": "Długi Łuk Refleksyjny"
                 },
                 "Forager": {
-                    "name": "Poszukiwacz",
-                    "description": "<p>While using Survival to [[/act subsist skill=survival]], if the tracker rolls a failure or a critical failure, they get a success instead. If the tracker rolls a success, they can provide food for 16 additional creatures that eat about as much as a human, or 32 creatures on a critical success.</p>"
+                    "name": "Zbieracz Żywności",
+                    "description": "<p>Jeśli tropicielka używa Przetrwania do akcji [[/act subsist skill=survival]] i uzyska w teście porażkę lub krytyczną porażkę, zamiast niej odnosi sukces. Jeśli wyrzuci sukces, może zdobyć pożywienie dla 16 dodatkowych stworzeń, które jedzą mniej więcej tyle co człowiek, a przy krytycznym sukcesie dla 32 takich stworzeń.</p>"
                 },
                 "Master Tracker": {
                     "name": "Mistrz Tropienia",
@@ -1261,7 +1261,7 @@
                 },
                 "Phantom Pain": {
                     "name": "Fantomowy Ból",
-                    "description": "<p>Illusory pain wracks the target, dealing 2d4 mental damage and @Damage[(@item.level)d4[persistent,mental]] damage. The target must attempt a Will save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes full initial damage but no persistent damage, and the spell ends immediately.</p>\n<p><strong>Failure</strong> The target takes full initial and persistent damage, and the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}. If the target recovers from being Sickened, the persistent damage ends and the spell ends.</p>\n<p><strong>Critical Failure</strong> As failure, but the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2}.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d4 and the persistent damage by 1d4.</p>"
+                    "description": "<p>Cel zwija się z iluzorycznego bólu, otrzymując 2k4 obrażeń mentalnych i @Damage[(@item.level)d4[persistent,mental]] obrażeń. Musi wykonać rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel otrzymuje pełne obrażenia początkowe, ale nie otrzymuje trwałych obrażeń. Zaklęcie natychmiast się kończy.</p>\n<p><strong>Porażka</strong> Cel otrzymuje pełne obrażenia początkowe i trwałe oraz zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Gdy Mdłości ustąpią, cel przestaje otrzymywać trwałe obrażenia i zaklęcie się kończy.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k4, a trwałe obrażenia o 1k4.</p>"
                 },
                 "Sure Strike": {
                     "name": "Pewne Uderzenie",
@@ -1350,16 +1350,16 @@
                     "name": "Długi Łuk Refleksyjny"
                 },
                 "Forager": {
-                    "name": "Poszukiwacz",
-                    "description": "<p>While using Survival to [[/act subsist skill=survival]], if the tracker rolls a failure or a critical failure, they get a success instead. If the tracker rolls a success, they can provide food for 16 additional creatures that eat about as much as a human, or 32 creatures on a critical success.</p>"
+                    "name": "Zbieracz Żywności",
+                    "description": "<p>Jeśli tropicielka używa Przetrwania do akcji [[/act subsist skill=survival]] i uzyska w teście porażkę lub krytyczną porażkę, zamiast niej odnosi sukces. Jeśli wyrzuci sukces, może zdobyć pożywienie dla 16 dodatkowych stworzeń, które jedzą mniej więcej tyle co człowiek, a przy krytycznym sukcesie dla 32 takich stworzeń.</p>"
                 },
                 "Forest Walker": {
                     "name": "Leśny Piechur",
-                    "description": "<p>Myśliwy ignoruje efekty trudnego terenu w środowisku leśnym. Może @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradać się} przez zarośla bez potrzeby wykonywania testu Skradania, o ile porusza się nie więcej niż 5 stóp naraz i w żadnym momencie podczas ruchu nie znajduje się w odległości 10 stóp od wroga.</p>"
+                    "description": "<p>Łowczyni ignoruje efekty trudnego terenu wynikające z leśnego otoczenia. Może używać akcji @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradanie się} w podszycie bez testu Ukrycia, o ile pokonuje naraz najwyżej 5 stóp i podczas ruchu ani na chwilę nie zbliża się do wroga na odległość 10 stóp lub mniejszą.</p>"
                 },
                 "Hunt Prey": {
                     "name": "Naznaczona Ofiara",
-                    "description": "<p>Łowca wyznacza pojedynczą istotę, którą może zobaczyć i usłyszeć lub którą śledzi, jako swoją ofiarę. Łowca otrzymuje +2 premię okoliczności do testów Percepcji, aby @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukać} ofiary oraz do testów Przetrwania, aby ją @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Tropić}.</p>\n<p>Pierwszy raz w rundzie, kiedy łowca trafi naznaczoną ofiarę, zadaje jej dodatkowe 1k8 obrażeń precyzyjnych. Łowca ignoruje również karę za wykonywanie ataków dystansowych w swoim drugim przyroście dystansu.</p>\n<p>Efekty te utrzymują się do momentu, gdy łowca ponownie użyje Naznaczonej Ofiary.</p>"
+                    "description": "<p>Łowczyni naznacza jako ofiarę jedno stworzenie, które widzi i słyszy lub które Tropi. Zyskuje premię okolicznościową +2 do testów Percepcji podczas @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukania} ofiary oraz do testów Przetrwania podczas @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Tropienia} ofiary.</p>\n<p>Gdy w danej rundzie łowczyni po raz pierwszy trafi naznaczoną ofiarę, zadaje jej dodatkowe 1k8 obrażeń precyzyjnych. Ignoruje również karę za ataki dystansowe w drugim przyroście zasięgu.</p>\n<p>Efekty te trwają, dopóki łowczyni ponownie nie użyje Naznaczonej Ofiary.</p>"
                 },
                 "Forest Lore": {
                     "name": "Wiedza o Lasach"
@@ -1547,7 +1547,7 @@
             "publicNotes": "<p>Ohancanus are gigantic fey who delight in destruction. It's not necessarily the sadistic torment of others they enjoy, but living in a devastated landscape seems to bring them peace. Despite their destructive drive, ohancanus are like wildfires: their damage often clears the way for new growth.</p>\n<p>Ohancanus resemble cyclopes, and they're covered in untamed hair. Scattered across their hirsute forms, each ohancanu has a few conspicuously white hairs. These are extremely sensitive and seem to anchor some part of an ohancanu's essence, wracking them with nausea and weakness if ever plucked.</p>\n<p>Though they habitually raze wildernesses, ohancanus rely on old growth forests for reproduction. When an ohancanu grows old, their companions murder and dissect them, planting their organs among the roots of the oldest trees around. About a year later, some of these organs sprout into young ohancanus who tear themselves free and seek out companions. From their first moments they understand language and basic survival skills, suggesting each generation retains some portion of their butchered progenitors' memories.</p>\n<h2>Riddles And Rage</h2>\n<p>Ohancanus delight in destroying wordplay almost as much as they love demolishing architecture. A clever riddle can captivate an ohancanu and even halt their rampage. However, such a tactic rarely provide more than a brief opportunity for escape; once an ohancanu solves the puzzle or grows frustrated, their destruction resumes.</p>",
             "items": {
                 "Sack for Holding Rocks": {
-                    "name": "Worek na kamienie"
+                    "name": "Worek na Kamienie"
                 },
                 "ZbU04lLHuTuRvWly": {
                     "name": "Kamień"
@@ -1634,7 +1634,7 @@
             "name": "Otis",
             "publicNotes": "<p>Leśne trolle to gibkie olbrzymy, które grasują na obrzeżach cywilizacji. Polegają na swojej niesamowitej sile, aby obezwładnić wrogów swoimi okrutnymi pazurami i zębatymi paszczami. Te trolle mają od 12 do 16 stóp wzrostu, choć wolą się garbić dla wygody i uśpienia wrogów w fałszywym poczuciu bezpieczeństwa. Trolle są prawdziwymi stworzeniami lasu, głęboko związanymi ciałem i krwią z zielonymi siedliskami, które uważają za swoje terytorium. Kiedy leśny troll zostaje zabity, jego ciało zamienia się w poczerniałą bryłę węgla drzewnego, często wciąż żarzącą się węglem. Mimo to stworzenia te wędrują dalej i szerzej niż większość ich krewnych, do tego stopnia, że są pierwszymi stworzeniami, o których myśli zwykły człowiek, gdy słyszy słowo „troll”.</p>\n<hr />\n<p>Żarłoczne, okrutne, niezwyciężone brutale: tak wieśniacy opisują przerażające potwory znane jako trolle. Korzenie tych opowieści są bez wątpienia prawdziwe. Ciało trolli odrasta w nieskończoność, a jeśli nie zostanie przycięte, może nawet wyrosnąć z niego nienaturalna kończyna lub dodatkowa głowa. Jednak nawet w procesie obżarstwa trolle znajdują okazje do drwienia ze swoich ofiar i zadawania im drobnych okrucieństw.</p>\n<p>Zdolność trolli do przetrwania jest tak silna, że wierzą one, iż nawet najmniejszy skrawek ciała powoli zregeneruje się do nowej formy, cierpiąc, gdy wszystkie moce ziemi są gromadzone, aby je ożywić. Pomimo bólu, trolle mówią o tej niepodważalnej witalności jako o błogosławieństwie od ich stwórcy. Niewiele trolli słyszało śmiech demonów, które twierdzą, że stwórca przeklął trolle i zrzucił je z wyżyn, wiążąc je tak, by nigdy nie mogły się już podnieść.</p>\n<p>Trolle wolą pozostać samotnikami, zachowując dla siebie każdy skrawek pożywienia. W rzadkich przypadkach, stary i potężny troll staje na czele grupy trolli. Tacy przywódcy posiadają wystarczająco dużo sprytu, aby poprowadzić swoje hordy do niszczycielskich najazdów i masakr, a ich obecność trwale zmienia otaczający ekosystem. To powiązanie z otoczeniem jest często niezrozumianym aspektem rodzaju trolli i rośnie wraz z wiekiem i potęgą trolla. Nie oznacza to, że trolle są dzielnymi obrońcami przyrody. Są złośliwe i terytorialne, i będą niszczyć swoje terytorium w nieskończoność, jeśli oznacza to więcej jedzenia na jeden dzień.</p>",
             "blurb": "Variant troll",
-            "hpDetails": "regeneracja 20 (dezaktywowane przez elektryczność lub ogień)",
+            "hpDetails": "regeneracja 20 (wyłączana przez elektryczność lub ogień)",
             "items": {
                 "Primal Innate Spells": {
                     "name": "Pierwotne Zaklęcia Wrodzone"
@@ -1650,7 +1650,7 @@
                     "description": "<p>Leśny troll otrzymuje karę okolicznościową -4 do ST Percepcji przeciwko testom Oszustwa.</p>"
                 },
                 "Regeneration 20 (Deactivated by Electricity or Fire)": {
-                    "name": "Regeneracja 20 (Dezaktywowane przez Elektryczność lub Ogień)"
+                    "name": "Regeneracja 20 (wyłączana przez elektryczność lub ogień)"
                 },
                 "Furious Flailing": {
                     "name": "Wściekłe Wymachy",
@@ -1670,7 +1670,7 @@
             "name": "Phytohydra",
             "publicNotes": "<p>The fresh shoots that sprout from especially grievous cuts sometimes develop minds of their own, eventually budding off from the injured plant to create a phytohydra.</p><hr /><p>Wood elementals are nearly as varied as plant life itself. The following are particularly powerful elementals formed when immense plants experience environmental stress.</p>",
             "hpDetails": "phytohydra regeneration",
-            "languagesDetails": "(can't speak any languages)",
+            "languagesDetails": "(nie mówi w żadnym języku)",
             "items": {
                 "Effect: Phytohydra Heads": {
                     "name": "Effect: Phytohydra Heads"
@@ -1901,7 +1901,7 @@
                     "name": "Rozmowa z Roślinami (stałe)"
                 },
                 "Entangling Flora (At Will)": {
-                    "name": "Oplątująca Roślinność (Do woli)"
+                    "name": "Oplątująca Roślinność (do woli)"
                 },
                 "Puff of Poison": {
                     "name": "Podmuch Trucizny",
@@ -1999,7 +1999,7 @@
                 "stealth": {
                     "special": {
                         "0": {
-                            "label": "w zaroślach"
+                            "label": "w podszyciu"
                         }
                     }
                 }
@@ -2439,11 +2439,11 @@
                     "name": "Drzazga"
                 },
                 "Bramble Jump": {
-                    "name": "Skok w Krzaki",
+                    "name": "Skok przez Ciernie",
                     "description": "<p><strong>Requirements</strong> Splintershank is in the forest's undergrowth</p>\n<hr />\n<p><strong>Effect</strong> Splintershank scrambles into the undergrowth and instantly teleports to a different square of undergrowth within 60 feet of him. This movement doesn't trigger reactions.</p>"
                 },
                 "Splinter Spray": {
-                    "name": "Rozprysk Drzazg",
+                    "name": "Grad Drzazg",
                     "description": "<p>Splintershank sprays a barrage of splinters and brambles from his body in a @Template[cone|distance:15], dealing @Damage[7d6[piercing]|options:area-damage] damage (@Check[reflex|dc:24|basic|options:area-effect] save). He can't use Splinter Spray again for [[/gmr 1d4 #Recharge Splinter Spray]]{1d4 rounds}.</p>"
                 }
             }
@@ -2469,7 +2469,7 @@
                     "description": "<p>Whenever the stormdrinker would take electricity damage or is targeted with an electricity effect, it gains 10 temporary HP, is @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Przyspieszony}, and increases the reach of its vine Strikes by 5 feet until the end of its next turn. It can use its extra action to Stride, Strike, or Swim.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.LWXdHlZQ2mttrp6R]{Effect: Absorb Shock}</p>"
                 },
                 "Lightning Blast": {
-                    "name": "Lightning Blast",
+                    "name": "Uderzenie Błyskawicy",
                     "description": "<p><strong>Requirements</strong> The stormdrinker is @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Przyspieszony} due to Absorb Shock</p>\n<hr />\n<p><strong>Effect</strong> The stormdrinker dismisses its Absorb Shock benefits to expel lightning in a @Template[line|distance:60], dealing @Damage[8d6[electricity]|options:area-damage] damage (@Check[reflex|dc:25|basic|options:area-effect] save).</p>"
                 },
                 "Ring Bell": {
@@ -2477,7 +2477,7 @@
                     "description": "<p><strong>Requirements</strong> The stormdrinker is carrying a bell</p>\n<hr />\n<p><strong>Effect</strong> The stormdrinker rings its bell, signaling Tumbo to bite him once. (Multiple bites don't stack their effects on the stormdrinker.) The stormdrinker can't use this ability when it doesn't have its bell, such as if it is Disarmed.</p>"
                 },
                 "Vine Lash": {
-                    "name": "Biczujące Pnącza",
+                    "name": "Smagnięcie Pnączem",
                     "description": "<p>The stormdrinker makes a vine Strike against each creature within reach. Its multiple attack penalty increases only after all the attacks.</p>"
                 }
             }
@@ -2629,7 +2629,7 @@
                     "name": "Pnącze"
                 },
                 "Tremorsense (Imprecise) 30 feet": {
-                    "name": "Wyczucie Drgań (Nieprecyzyjne) 30 stóp"
+                    "name": "Wyczucie Drgań (nieprecyzyjne) 30 stóp"
                 },
                 "Vine Sense": {
                     "name": "Vine Sense",
@@ -2919,7 +2919,7 @@
                     "name": "Długi Łuk Refleksyjny"
                 },
                 "Forager": {
-                    "name": "Poszukiwacz",
+                    "name": "Zbieracz Żywności",
                     "description": "<p>While using Survival to [[/act subsist skill=survival]], if the sentry rolls a failure or a critical failure, they get a success instead. If the sentry rolls a success, they can provide food for 16 additional creatures that eat about as much as a human, or 32 creatures on a critical success.</p>"
                 },
                 "Forest Walker": {
@@ -3001,14 +3001,14 @@
         },
         "Wraithvine Offshoot": {
             "name": "Wraithvine Offshoot",
-            "publicNotes": "<p>Mandragora wygląda jak świeżo wykopany bulwiasty korzeń, który urósł w zniekształconą postać dziecka z groteskową twarzą i przerażająco spuchniętym ciałem. Te podstępne małe rośliny zazwyczaj powstają, gdy korzeń mandragory jest podlewany krwią demona. Po wchłonięciu nadprzyrodzonych właściwości krwi demona, korzeń ożywa i jest zmuszony szukać krwi, aby się z niej pożywić, w przeciwnym razie umrze z pragnienia.</p>\n<p>Zawsze głodne i poszukujące pożywienia, mandragory żyją nawiedzonym, bolesnym życiem i dopuszczają się nikczemnych i desperackich czynów, aby zdobyć pożądaną przez siebie krew. Chociaż preferują krew magicznie nasączoną, taką jak jednorożców, fey lub czarodziejów, mogą również żywić się miksturami, alchemicznymi bombami i innymi magicznymi eliksirami, mandragora może przetrwać na krwi nie-magicznych stworzeń. Uważają smak zwykłej krwi za mdły i gorzki, i nie krępują się wyrażać tych skarg stworzeniom, z których piją.</p>\n<p>Chociaż typowa mandragora ma rozmiar dziecka, niektóre z tych złowrogich roślin wciąż rosną i rosną, osiągając rozmiary porównywalne z gigantami. Czasami w miarę wzrostu tworzą dodatkowe kończyny lub prymitywne twarze, ostatecznie przekształcając się w prawdziwie odrażające karykatury ludzkiej postaci.</p>",
+            "publicNotes": "<p>Mandragora przypomina świeżo wykopaną bulwę, która przybrała kształt zdeformowanego dziecka o groteskowej twarzy i potwornie rozdętym ciele. Te podstępne roślinki powstają zwykle, gdy krew demona zrosi korzeń mandragory. Gdy korzeń wchłonie nieziemskie właściwości demonicznej krwi, ożywa i musi szukać krwi, którą się pożywi, by nie umrzeć z pragnienia.</p>\n<p>Wieczny głód i nieustanne poszukiwanie pożywienia zmieniają życie mandragor w pasmo udręki i bólu. Dla zdobycia upragnionej krwi dopuszczają się podłych i desperackich czynów. Najbardziej smakuje im krew przesycona magią, choćby jednorożców, fey czy czarowników. Mogą też żywić się miksturami, bombami alchemicznymi i innymi magicznymi eliksirami. W razie potrzeby wystarczy im krew niemagicznych stworzeń, choć uważają ją za mdłą i gorzką i bez skrupułów skarżą się na to istotom, z których ją wysysają.</p>\n<p>Zwykła mandragora jest wielkości ludzkiego dziecka, lecz niektóre z tych złowrogich roślin rosną bez ustanku, aż dorównają rozmiarami olbrzymom. Czasem z wiekiem wyrastają im dodatkowe kończyny lub zalążki twarzy, aż wreszcie stają się naprawdę odrażającymi karykaturami ludzkiej postaci.</p>",
             "blurb": "Wariant mandragory",
             "sensesDetails": "wyczuwanie krwi",
             "skills": {
                 "stealth": {
                     "special": {
                         "0": {
-                            "label": "w roślinności"
+                            "label": "wśród roślinności"
                         }
                     }
                 }
@@ -3022,11 +3022,11 @@
                 },
                 "Blood Scent": {
                     "name": "Wyczuwanie Krwi",
-                    "description": "<p>Mandragora może wyczuwać ukrwione istoty wykorzystując zmysł nieprecyzyjny w zasięgu 30 stóp, natomiast demony, fey i czarodziejów, w których żyłach płynie krew, wyczuwa w zasięgu 30 stóp, wykorzystując zmysł precyzyjny.</p>"
+                    "description": "<p>Mandragora wyczuwa węchem stworzenia mające krew. Jest to zmysł nieprecyzyjny o zasięgu 30 stóp. W przypadku demonów, fey i czarowników mających krew jest to zmysł precyzyjny o zasięgu 30 stóp.</p>"
                 },
                 "Vulnerability to Supernatural Darkness": {
                     "name": "Podatność na Nadprzyrodzoną Ciemność",
-                    "description": "<p>Zawsze, gdy mandragora rozpoczyna swoją turę w obszarze magicznej ciemności, jest @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniona 1} w tej turze.</p>"
+                    "description": "<p>Gdy mandragora rozpoczyna turę w obszarze magicznej ciemności, na czas tej tury zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1}.</p>"
                 },
                 "Piercing Shriek": {
                     "name": "Przenikliwy Krzyk",
@@ -3054,7 +3054,7 @@
                     "name": "Ogon"
                 },
                 "Tighten Coils": {
-                    "name": "Zacieśnić Uchwyt",
+                    "name": "Zacieśnienie Splotów",
                     "description": "<p><strong>Wyzwalacz</strong> Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycone} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Skrępowane} przez olbrzymią anakondę i próbuje @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Uwolnić się}.</p>\n<hr />\n<p><strong>Efekt</strong> ST testu Uwolnienia zostaje zwiększony o 2.</p>"
                 },
                 "Greater Constrict": {
