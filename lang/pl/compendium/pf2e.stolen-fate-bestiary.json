@@ -232,7 +232,7 @@
                 },
                 "Material Component Pouch": {
                     "name": "Torba na Komponenty Materialne",
-                    "description": "<p>Ta sakiewka zawiera materialne komponenty do zaklęć, które ich wymagają. Choć komponenty zużywają się z czasem, możesz uzupełnić zużyte komponenty podczas codziennych przygotowań.</p>"
+                    "description": "<p>W tej torbie znajdziesz komponenty materialne potrzebne do rzucania niektórych zaklęć. Z czasem się zużywają, ale możesz uzupełnić ich zapas podczas codziennych przygotowań.</p>"
                 },
                 "Pendant of the Occult (Greater)": {
                     "name": "Naszyjnik Okultyzmu (Większy)",
@@ -359,7 +359,7 @@
                     "description": "<p>The bhanyada changes between a bipedal and quadrupedal stance. In its bipedal stance, the bhanyada can't use Sudden Charge. In its quadrupedal stance, it loses its climb Speed.</p>"
                 },
                 "Gnashing Bite": {
-                    "name": "Gnashing Bite",
+                    "name": "Zaciśnięcie Szczęk",
                     "description": "<p>The bhanyada's teeth shift in its mouth as it bites. The bhanyada makes a jaws Strike. On a hit, the target takes an additional @Damage[2d10[bludgeoning]] damage, and the target is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 round if the Strike dealt bludgeoning damage, or takes @Damage[1d8[persistent,bleed]] damage if the Strike dealt piercing damage.</p>"
                 },
                 "Sudden Charge": {
@@ -1529,7 +1529,7 @@
                     "description": "<p>Nawiązujesz przelotny kontakt z umysłem celu i próbujesz odczytać jego myśli. Cel musi wykonać rzut obronny na Wolę, po czym zyskuje tymczasową niewrażliwość na twoje Czytanie Umysłu na 1 godzinę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> W chwili rzucania zaklęcia cel odbiera twoje niewyraźne, powierzchowne myśli.</p>\n<p><strong>Sukces</strong> Porównujesz modyfikator Inteligencji celu ze swoim i dowiadujesz się, który jest wyższy lub czy oba są równe.</p>\n<p><strong>Porażka</strong> W chwili rzucania zaklęcia odbierasz niewyraźne, powierzchowne myśli celu. Porównujesz modyfikator Inteligencji celu ze swoim i dowiadujesz się, który jest wyższy lub czy oba są równe.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce. Przez czas działania zaklęcia możesz je Podtrzymywać, by ponownie poznawać powierzchowne myśli celu. Celowi nie przysługują dodatkowe rzuty obronne.</p>"
                 },
                 "Augury (At Will)": {
-                    "name": "Augury (At Will)",
+                    "name": "Wróżba (do woli)",
                     "description": "<p>Dostrzegasz niewyraźny zarys przyszłości. Rzucając zaklęcie, zapytaj o skutki konkretnego sposobu działania. Zaklęcie pozwala przewidzieć, co wydarzy się w ciągu najbliższych 30 minut. MG wybiera spośród poniższych odpowiedzi tę, która jego zdaniem najlepiej opisuje przewidywany wynik.</p>\n<ul>\n<li><strong>Pomyślność</strong> Skutki będą dobre.</li>\n<li><strong>Nieszczęście</strong> Skutki będą złe.</li>\n<li><strong>Pomyślność</strong> i Nieszczęście – część skutków będzie dobra, a część zła.</li>\n<li><strong>Nic</strong> Nie należy się spodziewać szczególnie dobrych ani złych skutków.</li>\n</ul>\n<p>MG wykonuje w tajemnicy @Check[flat|dc:6|traits:secret]. Przy porażce odpowiedź zawsze brzmi „nic”, więc nie sposób stwierdzić, czy taka przepowiednia jest trafna. Jeśli przy kolejnym rzuceniu Wróżby ktokolwiek zapyta o to samo, MG korzysta z wyniku ukrytego testu z pierwszego rzucenia zaklęcia. Jeśli jednak zmienią się okoliczności, odpowiedź może być inna.</p>"
                 },
                 "Daze": {
@@ -2202,7 +2202,7 @@
                     "name": "Kontrolowanie Wody (do woli)"
                 },
                 "Hallucinatory Terrain": {
-                    "name": "Hallucinatory Terrain",
+                    "name": "Iluzoryczny Teren",
                     "description": "<p>Tworzysz iluzję, dzięki której naturalny teren wygląda, brzmi, pachnie i jest wyczuwalny w dotyku jak inny rodzaj terenu. Iluzja nie maskuje budowli ani stworzeń w obszarze. Każde stworzenie, które dotknie iluzji lub użyje akcji Szukanie, by ją zbadać, może spróbować ją przejrzeć.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Możesz również maskować budowle lub tworzyć ich iluzje. Nadal nie możesz maskować stworzeń.</p>",
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
@@ -2388,7 +2388,7 @@
         },
         "Mogaran": {
             "name": "Mogaran",
-            "publicNotes": "<p>Juggernauts of destruction, vavakias are formed from the souls of mortals who extract, enslave, or consume the souls of others.</p>",
+            "publicNotes": "<p>Vavakie to niepowstrzymane siły zniszczenia. Powstają z dusz śmiertelników, którzy wydzierają innym dusze, zniewalają je lub pożerają.</p>",
             "blurb": "Male weakened vavakia",
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "languagesDetails": "telepatia 100 stóp",
@@ -2413,7 +2413,7 @@
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Divine Wrath (At Will)": {
-                    "name": "Divine Wrath (At Will)"
+                    "name": "Gniew Boży (do woli)"
                 },
                 "Jaws": {
                     "name": "Szczęki"
@@ -2436,23 +2436,23 @@
                     "description": "<p>60 feet. @Check[will|dc:35|options:area-effect,inflicts:frightened]</p>\n<p>This aura is suppressed as long as Mogaran's crystal implant is functioning.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
                 },
                 "Restoration Vulnerability": {
-                    "name": "Podatność na Odnowę",
+                    "name": "Podatność na Przywrócenie Duszy",
                     "description": "<p>Mogaran is repulsed by the restoration of souls. He takes @Damage[(3d10+10)[mental]] damage the first time each round a creature within 100 feet of him is restored to life or loses the @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Potępiony} condition.</p>"
                 },
                 "Smoking Wound": {
-                    "name": "Smoking Wound",
+                    "name": "Dymiąca Rana",
                     "description": "<p>A creature damaged by Mogaran's jaws is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} from the rank smell of vapors from the wound.</p>"
                 },
                 "Soulfire Breath": {
-                    "name": "Soulfire Breath",
+                    "name": "Zionięcie Ogniem Dusz",
                     "description": "<p>Mogaran exhales ghostly green fire in a @Template[cone|distance:60]. Living creatures in the area take @Damage[18d6[void]|options:area-damage] damage (@Check[reflex|dc:38|basic|options:area-effect,inflicts:stupefied] save). A good creature that fails this save becomes @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2} for 1 minute (@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 4} on a critical failure). A creature slain by Soulfire Breath can't be resurrected except by powerful magic such as a wish spell. Mogaran can't use Soulfire Breath again for [[/gmr 1d4 #Recharge Soulfire Breath]]{1d4 rounds}.</p>"
                 },
                 "Soulfire Inhalation": {
-                    "name": "Soulfire Inhalation",
+                    "name": "Wdech Ognia Dusz",
                     "description": "<p><strong>Requirements</strong> Mogaran's last action was Soulfire Breath</p>\n<hr />\n<p><strong>Effect</strong> Mogaran inhales and regains @Damage[10[healing]] Hit Points for each creature damaged by his Soulfire Breath. Any excess healing is gained as temporary Hit Points, which remain for 1 minute.</p>"
                 },
                 "Stunning Tail": {
-                    "name": "Stunning Tail",
+                    "name": "Ogłuszający Ogon",
                     "description": "<p>If Mogaran critically hits with his tail Strike, the target must succeed at a @Check[fortitude|dc:38] save or be @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony} for 1 round ([[/gmr 1d4 #Stunned Duration]] rounds on a critical failure).</p>"
                 },
                 "Trample": {
@@ -2614,7 +2614,7 @@
                     "name": "Ventral Tube"
                 },
                 "Attack of Opportunity (Tentacle Only)": {
-                    "name": "Atak Okazyjny (Tylko Macki)"
+                    "name": "Atak Okazyjny (tylko macką)"
                 },
                 "Despair": {
                     "name": "Rozpacz",
@@ -2697,7 +2697,7 @@
                 },
                 "Alter Reality": {
                     "name": "Zmiana Rzeczywistości",
-                    "description": "<p>You use your occult lore and the power of your mind to manipulate the spiritual multiverse, resulting in any of the following effects:</p>\n<ul>\n<li>Duplicate any occult spell of 9th rank or lower to which you have access.</li>\n<li>Duplicate any spell from another spell list of 7th level or lower. It must be common or you must have access.</li>\n<li>Produce any effect whose power is in line with the above.</li>\n<li>Reverse certain effects that refer to the @UUID[Compendium.pf2e.spells-srd.Item.6dDtGIUerazSHIOu]{Życzenie} spell.</li>\n</ul>\n<p>At the GM's discretion, you can try to produce greater effects, but this is dangerous and the spell may have only a partial effect.</p>"
+                    "description": "<p>Za pomocą wiedzy okultystycznej i siły umysłu kształtujesz duchowy wieloświat. Wybierz jeden z poniższych efektów.</p>\n<ul>\n<li>Odtwórz dowolne dostępne ci zaklęcie okultystyczne 9. lub niższej rangi.</li>\n<li>Odtwórz dowolne zaklęcie 7. lub niższej rangi z innej listy. Musi być pospolite lub musisz mieć do niego dostęp.</li>\n<li>Wywołaj dowolny efekt o mocy porównywalnej z powyższymi.</li>\n<li>Odwróć niektóre efekty odwołujące się do zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.6dDtGIUerazSHIOu]{Życzenie}.</li>\n</ul>\n<p>Za zgodą MG możesz spróbować wywołać potężniejszy efekt, ale jest to niebezpieczne i zaklęcie może zadziałać tylko częściowo.</p>"
                 },
                 "Gate": {
                     "name": "Brama",
@@ -4459,7 +4459,7 @@
                     "description": "<p>Obszar zaklęcia wypełnia iluzja przerażających stworzeń. Mają postać roju Malutkich potworów wybranego przez ciebie rodzaju, na przykład piekielnych much lub ożywionych tarcz pił. Wybuch zadaje 8k8 obrażeń mentalnych każdemu stworzeniu, które znajduje się w jego obszarze w chwili powstania, wchodzi tam lub rozpoczyna tam turę (podstawowy rzut obronny na Wolę). Przy krytycznym sukcesie w tym rzucie stworzenie może natychmiast spróbować przejrzeć iluzję. Taką próbę może też podjąć stworzenie, które próbuje wykonać Interakcję z potworami lub obserwuje jednego z nich za pomocą akcji Szukanie. Po przejrzeniu iluzji stworzenie nie otrzymuje już od niej obrażeń.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia mentalne wzrastają o 1k8.</p>"
                 },
                 "Teleport (Self Only)": {
-                    "name": "Teleport (Self Only)",
+                    "name": "Teleportacja (tylko na siebie)",
                     "description": "<p>Ty i pozostałe cele natychmiast przenosicie się w dowolne miejsce w zasięgu. Musisz umieć dokładnie określić zarówno jego położenie względem punktu wyjścia, jak i wygląd (lub inne cechy rozpoznawcze). Błędne wyobrażenie o wyglądzie miejsca docelowego zwykle sprawia, że zaklęcie zawodzi, ale może też doprowadzić do teleportacji w niewłaściwe miejsce lub innego niezwykłego wypadku ustalonego przez MG. Na dużych odległościach Teleportacja jest niedokładna. Cele pojawiają się w odległości około 1 procenta przebytej drogi od zamierzonego miejsca, w kierunku wybranym przez MG. Przy krótkich podróżach błąd jest bez znaczenia, ale przy długich może wynieść nawet 1 milę.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Ty i pozostałe cele możecie przenieść się w dowolne miejsce w promieniu 1 000 mil.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Ty i pozostałe cele możecie przenieść się w dowolne miejsce na tej samej planecie. Jeśli pokonacie ponad 1 000 mil, pojawicie się zaledwie 10 mil od zamierzonego miejsca.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Ty i pozostałe cele możecie przenieść się w dowolne miejsce na innej planecie w tym samym układzie słonecznym. Jeśli dokładnie znasz położenie i wygląd miejsca docelowego, pojawicie się na nowej planecie 100 mil od niego.</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Jak w wersji 9. rangi, ale ty i pozostałe cele możecie przenieść się na dowolną planetę w tej samej galaktyce.</p>"
                 },
                 "Dimension Door": {
@@ -5809,7 +5809,7 @@
                 },
                 "Material Component Pouch": {
                     "name": "Torba na Komponenty Materialne",
-                    "description": "<p>Ta sakiewka zawiera materialne komponenty do zaklęć, które ich wymagają. Choć komponenty zużywają się z czasem, możesz uzupełnić zużyte komponenty podczas codziennych przygotowań.</p>"
+                    "description": "<p>W tej torbie znajdziesz komponenty materialne potrzebne do rzucania niektórych zaklęć. Z czasem się zużywają, ale możesz uzupełnić ich zapas podczas codziennych przygotowań.</p>"
                 },
                 "WjdfOh3H5jL4gm6b": {
                     "name": "Tasak"
@@ -5920,7 +5920,7 @@
                     "target": "1 chętne stworzenie lub do 8 chętnych stworzeń trzymających się za ręce"
                 },
                 "Teleport (At Will, Self Only)": {
-                    "name": "Teleportacja (Do woli, Tylko na siebie)",
+                    "name": "Teleportacja (do woli, tylko na siebie)",
                     "description": "<p>Ty i pozostałe cele natychmiast przenosicie się w dowolne miejsce w zasięgu. Musisz umieć dokładnie określić zarówno jego położenie względem punktu wyjścia, jak i wygląd (lub inne cechy rozpoznawcze). Błędne wyobrażenie o wyglądzie miejsca docelowego zwykle sprawia, że zaklęcie zawodzi, ale może też doprowadzić do teleportacji w niewłaściwe miejsce lub innego niezwykłego wypadku ustalonego przez MG. Na dużych odległościach Teleportacja jest niedokładna. Cele pojawiają się w odległości około 1 procenta przebytej drogi od zamierzonego miejsca, w kierunku wybranym przez MG. Przy krótkich podróżach błąd jest bez znaczenia, ale przy długich może wynieść nawet 1 milę.</p>\n<hr />\n<p><strong>Wzmocnienie (7. ranga)</strong> Ty i pozostałe cele możecie przenieść się w dowolne miejsce w promieniu 1 000 mil.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Ty i pozostałe cele możecie przenieść się w dowolne miejsce na tej samej planecie. Jeśli pokonacie ponad 1 000 mil, pojawicie się zaledwie 10 mil od zamierzonego miejsca.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Ty i pozostałe cele możecie przenieść się w dowolne miejsce na innej planecie w tym samym układzie słonecznym. Jeśli dokładnie znasz położenie i wygląd miejsca docelowego, pojawicie się na nowej planecie 100 mil od niego.</p>\n<p><strong>Wzmocnienie (10. ranga)</strong> Jak w wersji 9. rangi, ale ty i pozostałe cele możecie przenieść się na dowolną planetę w tej samej galaktyce.</p>"
                 },
                 "True Seeing": {

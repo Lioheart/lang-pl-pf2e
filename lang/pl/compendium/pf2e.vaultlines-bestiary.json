@@ -552,7 +552,7 @@
                     "name": "Speak with Stones (At Will)"
                 },
                 "Shape Stone (At Will)": {
-                    "name": "Kształtowanie Kamienia (Do woli)"
+                    "name": "Kształtowanie Kamienia (do woli)"
                 },
                 "Translocate (At Will)": {
                     "name": "Translokacja (do woli)"
@@ -796,7 +796,7 @@
         },
         "Deathless Smith": {
             "name": "Deathless Smith",
-            "blurb": "Variant wight",
+            "blurb": "Zmora (wariant)",
             "hpDetails": "podsycana złośliwość, leczenie pustką",
             "items": {
                 "Leather Apron": {
@@ -1345,7 +1345,7 @@
         },
         "Ghost Mold Zombie": {
             "name": "Ghost Mold Zombie",
-            "blurb": "Variant zombie",
+            "blurb": "Zombie (wariant)",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Fist": {
@@ -2154,7 +2154,7 @@
         },
         "Risen Ydrei": {
             "name": "Risen Ydrei",
-            "blurb": "Variant zombie",
+            "blurb": "Zombie (wariant)",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Claw": {
@@ -2757,7 +2757,7 @@
                     "description": "<p>The thash makes two tail Strikes against different targets. These Strikes count as one attack for the thash's multiple attack penalty, and the penalty doesn't increase until after it has made both attacks. The thash is then @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} until the beginning of its next turn.</p>"
                 },
                 "Punishing Tail": {
-                    "name": "Karcący Ogon",
+                    "name": "Karzący Ogon",
                     "description": "<p>A creature struck by the thash's tail Strike must attempt at a @Check[fortitude|dc:27|options:inflicts:stunned] save. On a failure, they're @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1} (or @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 3} on a critical failure).</p>"
                 }
             }
@@ -2968,7 +2968,7 @@
                     "description": "<p>When a noxious needler hits a creature with a syringe Strike, roll 1d6 on the alchemical chambers list to determine the additional effect of the attack. The syringe deals an additional 2d6 damage of the appropriate type (or exposes the target to the sickness effect, as appropriate).</p><table class=\"pf2e remaster\"><thead><tr><th><p>[[/gmr 1d6 #Alchemical Injection]]</p></th><th><p>Alchemical Effect</p></th></tr></thead><tbody><tr><td><p>1</p></td><td><p>Acid</p></td></tr><tr><td><p>2</p></td><td><p>Cold</p></td></tr><tr><td><p>3</p></td><td><p>Electricity</p></td></tr><tr><td><p>4</p></td><td><p>Fire</p></td></tr><tr><td><p>5</p></td><td><p>Poison</p></td></tr><tr><td><p>6</p></td><td><p>Sickness: @Check[fortitude|dc:26|options:inflicts:sickened] save or @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical failure)</p></td></tr></tbody></table>"
                 },
                 "Generate Bomb": {
-                    "name": "Generowanie Bomb",
+                    "name": "Tworzenie Bomby",
                     "description": "<p>The needler fills an empty vial from one of its alchemical chambers to create a bomb and then makes a bomb Strike. Roll 1d6 on the table below. On a roll of 1–5, the bomb deals 4d10 damage and 4 splash damage, matching the damage type of the chamber; you can instead choose to create an alchemical bomb of 11th level or lower that deals the same damage type, such as an acid flask on a roll of 1. On a roll of 6, it creates a sickness bomb, which exposes the target and all creatures in the splash radius to the sickness effect; creatures hit by only the splash receive a +2 circumstance bonus to their Fortitude saves.</p><table class=\"pf2e\"><thead><tr><th><p>[[/gmr 1d6 #Generate Bomb]]</p></th><th><p>Alchemical Effect</p></th></tr></thead><tbody><tr><td><p>1</p></td><td><p>Acid Damage</p></td></tr><tr><td><p>2</p></td><td><p>Cold Damage</p></td></tr><tr><td><p>3</p></td><td><p>Electricity Damage</p></td></tr><tr><td><p>4</p></td><td><p>Fire Damage</p></td></tr><tr><td><p>5</p></td><td><p>Poison Damage</p></td></tr><tr><td><p>6</p></td><td><p>Sickness: @Check[fortitude|dc:26|name:Alchemical Sickness|traits:disease] save or @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical failure)</p></td></tr></tbody></table>"
                 }
             }
@@ -3449,7 +3449,7 @@
                     "description": "<p><strong>Trigger</strong> Yig damages a creature with a melee Strike</p><hr /><p><strong>Effect</strong> Yig's touch distorts the flesh, mind, and soul of the creature he touches, who must attempt a @Check[will|dc:46] save.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected. Though Yig could choose to attempt to impart his curse on the creature again, he generally choses not to, seeking to curse others (preferably the family and friends of the one who resisted his initial attempt) instead.</p>\n<p><strong>Success</strong> The creature takes a –4 status penalty to all saving throws against mental or poison effects for 1 minute.</p>\n<p><strong>Failure</strong> As success, but the penalty has an unlimited duration. Additionally, the creature loses any immunity or resistance to poison it had as long as it remains cursed, and whenever the creature takes poison damage it becomes @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 round from the agony of the amplified pain caused by the curse.</p>\n<p><strong>Critical Failure</strong> As failure, but @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 2} for 1 round when taking poison damage. In addition, this curse is hereditary and is automatically passed on to any creatures the cursed creature sires, births, or creates.</p>"
                 },
                 "Devastating Strikes": {
-                    "name": "Devastating Strikes",
+                    "name": "Niszczycielskie Ataki",
                     "description": "<p>Yig ignores the first 20 points of Hardness possessed by any object he Strikes with a melee attack.</p>"
                 },
                 "Greater Constrict": {

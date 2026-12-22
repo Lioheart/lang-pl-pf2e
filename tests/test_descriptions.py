@@ -478,6 +478,32 @@ class DescriptionTests(unittest.TestCase):
         self.assertIn("#Odnowienie Goblińskiego Zionięcia]]", breath["description"])
         self.assertIn("#Odnowienie Niszczycielskiego Rechotu]]", zungur["Destructive Croak"]["description"])
 
+    def test_extinction_curse_abilities(self):
+        root = ROOT / "lang/pl/compendium"
+        entries = read(root / "pf2e.extinction-curse-bestiary.json")["entries"]
+        families = read(ROOT / "glossary.json")["Bestiariusz – Słownik Zdolności Rodowych"]
+        for animal, ability in (("Chimpanzee Visitant", "Vengeful Presence"), ("Lion Visitant", "Roar")):
+            family, name = families[f"(Visitant) {ability}"].split(") ", 1)
+            self.assertTrue(entries[animal]["name"].endswith(family.removeprefix("(")))
+            self.assertEqual(entries[animal]["items"][ability]["name"], name)
+
+        backgrounds = read(root / "pf2e.backgrounds.json")["entries"]
+        self.assertIn(entries["Mistress Dusklight"]["name"].lower(),
+                      backgrounds["Animal Wrangler"]["description"].lower())
+        assault = entries["Urushil"]["items"]["Defensive Assault"]
+        self.assertEqual(assault["selfEffect"], f"Efekt: {assault['name']}")
+
+        # Krupier z tej przygody rozstrzyga los umierającego jednym rzutem k4.
+        dead = read(root / "pf2e.book-of-the-dead-bestiary.json")["entries"]
+        croupier = entries["Bone Croupier"]
+        self.assertEqual(croupier["name"], dead["Bone Croupier"]["name"])
+        for key in ("Change of Luck", "Roll the Bones"):
+            local = croupier["items"][key]
+            other = dead["Bone Croupier"]["items"][key]
+            self.assertEqual(local["name"], other["name"])
+            self.assertNotEqual(local["description"], other["description"])
+        self.assertIn("[[/r 1d4]]", croupier["items"]["Roll the Bones"]["description"])
+
     def test_repeated_bestiary_descriptions(self):
         # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.
         root = ROOT / "lang"

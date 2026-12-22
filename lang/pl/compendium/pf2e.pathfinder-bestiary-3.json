@@ -124,7 +124,7 @@
                     "description": "<p>Tworzysz iluzoryczną scenę obejmującą do 10 odrębnych stworzeń lub przedmiotów różnej wielkości. Wszystkie muszą mieścić się w obszarze zaklęcia. Wydają odpowiednie dźwięki, mają właściwy zapach i są przekonujące w dotyku. Żaden element sceny nie może mówić. Stworzenia przedstawione w scenie nie mają zdolności bojowych ani statystyk, jakie nadaje zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.f8SBoXiXQjlCKqly]{Iluzoryczne Stworzenie}. Scena nie zmienia otoczenia, ale możesz umieścić ją w iluzorycznej scenerii stworzonej przez zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.HBJPsonQnWcC3qdX]{Miraż}.</p>\n<p>Scena może być statyczna lub przebiegać według ustalonego scenariusza. Nawet scena statyczna zawiera drobne, naturalne ruchy, np. iluzoryczna kartka papieru szeleści na wietrze. Scenariusz może trwać do 1 minuty, po czym powtarza się od początku. Możesz na przykład przedstawić dwóch walczących orków. Za każdym razem ich walka przebiega identycznie. Pod koniec każdej pętli walczący wracają na pozycje wyjściowe, ale możesz tak dopracować przejście, by trudno było dostrzec moment powtórki. Kto obserwuje scenę dłużej niż kilka minut, niemal zawsze zauważa powtórzenia. Po stworzeniu iluzji nie możesz już zmienić scenariusza.</p>\n<p>Każde stworzenie, które dotknie dowolnej części obrazu lub zbada ją za pomocą akcji Szukanie, może spróbować przejrzeć iluzję. Jeżeli wejdzie w interakcję z częścią iluzji, przejrzy tylko tę część. Całą scenę przejrzy jedynie przy krytycznym sukcesie.</p>\n<hr />\n<p><strong>Wzmocnienie (6. ranga)</strong> Stworzenia i przedmioty w scenie mogą mówić. Układając scenariusz, musisz wypowiedzieć kwestie każdej postaci. Zaklęcie odpowiednio zmienia twój głos dla każdej roli.</p>\n<p><strong>Wzmocnienie (8. ranga)</strong> Jak na 6. randze, lecz czas trwania jest nieograniczony.</p>"
                 },
                 "Hallucinatory Terrain": {
-                    "name": "Hallucinatory Terrain",
+                    "name": "Iluzoryczny Teren",
                     "description": "<p>Tworzysz iluzję, dzięki której naturalny teren wygląda, brzmi, pachnie i jest wyczuwalny w dotyku jak inny rodzaj terenu. Iluzja nie maskuje budowli ani stworzeń w obszarze. Każde stworzenie, które dotknie iluzji lub użyje akcji Szukanie, by ją zbadać, może spróbować ją przejrzeć.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Możesz również maskować budowle lub tworzyć ich iluzje. Nadal nie możesz maskować stworzeń.</p>",
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
@@ -1097,7 +1097,7 @@
                     "name": "Jasnowidzenie (do woli)"
                 },
                 "Hallucinatory Terrain": {
-                    "name": "Hallucinatory Terrain",
+                    "name": "Iluzoryczny Teren",
                     "description": "<p>Tworzysz iluzję, dzięki której naturalny teren wygląda, brzmi, pachnie i jest wyczuwalny w dotyku jak inny rodzaj terenu. Iluzja nie maskuje budowli ani stworzeń w obszarze. Każde stworzenie, które dotknie iluzji lub użyje akcji Szukanie, by ją zbadać, może spróbować ją przejrzeć.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Możesz również maskować budowle lub tworzyć ich iluzje. Nadal nie możesz maskować stworzeń.</p>",
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
@@ -1781,7 +1781,7 @@
                     "description": "<p>The giant pangolin releases a disorienting and repulsive musk within a @Template[emanation|distance:5]. Each creature in the area must attempt a @Check[fortitude|dc:20] save.</p>\n<p>The pangolin can't Emit Musk again for [[/gmr 1d4 #Recharge Emit Musk]]{1d4 rounds}.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature becomes temporarily immune to pangolin musk for 1 minute.</p>\n<p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}.</p>\n<p><strong>Critical Failure</strong> The creature becomes sickened 1 and is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} until no longer sickened.</p>"
                 },
                 "Roll Up": {
-                    "name": "Roll Up",
+                    "name": "Zwinięcie w Kulę",
                     "description": "<p>The giant pangolin falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} and rolls up into a ball.</p>\n<p>While rolled up, the only actions the giant pangolin can perform are Emit Musk and Stand, and it also becomes @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} and gains resistance 10 to physical damage.</p>\n<p>An adjacent creature that hits a rolled-up giant pangolin with a melee Strike takes @Damage[1d6[slashing]] damage. These effects end once the giant pangolin Stands.</p>"
                 }
             }
@@ -1953,7 +1953,7 @@
                     "name": "Pierwotne Zaklęcia Wrodzone"
                 },
                 "Shape Stone (At Will)": {
-                    "name": "Kształtowanie Kamienia (Do woli)"
+                    "name": "Kształtowanie Kamienia (do woli)"
                 },
                 "Jaws": {
                     "name": "Szczęki"
@@ -2191,7 +2191,7 @@
                     "description": "<p>While a creature is taking persistent damage from the ioton, the ioton gains the ability to speak and understand one of that creature's languages, selected at random.</p>"
                 },
                 "Thoughtsense (Imprecise) 60 feet": {
-                    "name": "Wyczucie Myśli (Nieprecyzyjne) 60 stóp"
+                    "name": "Wyczucie Myśli (nieprecyzyjne) 60 stóp"
                 },
                 "Leech Thought": {
                     "name": "Leech Thought",
@@ -2241,7 +2241,7 @@
                     "target": "na siebie"
                 },
                 "Augury (At Will)": {
-                    "name": "Augury (At Will)",
+                    "name": "Wróżba (do woli)",
                     "description": "<p>Dostrzegasz niewyraźny zarys przyszłości. Rzucając zaklęcie, zapytaj o skutki konkretnego sposobu działania. Zaklęcie pozwala przewidzieć, co wydarzy się w ciągu najbliższych 30 minut. MG wybiera spośród poniższych odpowiedzi tę, która jego zdaniem najlepiej opisuje przewidywany wynik.</p>\n<ul>\n<li><strong>Pomyślność</strong> Skutki będą dobre.</li>\n<li><strong>Nieszczęście</strong> Skutki będą złe.</li>\n<li><strong>Pomyślność</strong> i Nieszczęście – część skutków będzie dobra, a część zła.</li>\n<li><strong>Nic</strong> Nie należy się spodziewać szczególnie dobrych ani złych skutków.</li>\n</ul>\n<p>MG wykonuje w tajemnicy @Check[flat|dc:6|traits:secret]. Przy porażce odpowiedź zawsze brzmi „nic”, więc nie sposób stwierdzić, czy taka przepowiednia jest trafna. Jeśli przy kolejnym rzuceniu Wróżby ktokolwiek zapyta o to samo, MG korzysta z wyniku ukrytego testu z pierwszego rzucenia zaklęcia. Jeśli jednak zmienią się okoliczności, odpowiedź może być inna.</p>"
                 },
                 "See Invisibility (Constant)": {
@@ -2349,7 +2349,7 @@
                     "target": "na siebie"
                 },
                 "Calm Emotions (At Will)": {
-                    "name": "Calm Emotions (At Will)",
+                    "name": "Uspokojenie Emocji (do woli)",
                     "description": "<p>Magicznie tłumisz agresję stworzeń w obszarze. Każde z nich musi wykonać rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie traci ochotę do walki i otrzymuje karę statusową –1 do rzutów na atak.</p>\n<p><strong>Porażka</strong> Zaklęcie tłumi wszystkie efekty emocji, które miałyby wpłynąć na stworzenie. Stworzenie nie może podejmować wrogich działań. Jeśli jakiekolwiek inne stworzenie podejmie wobec niego wrogie działanie, Uspokojenie Emocji przestaje na nie działać.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, lecz wrogie działania wobec celu nie kończą efektu.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Qr5rgoZvI4KmFY0N]{Efekt Zaklęcia: Uspokojenie}</p>"
                 },
                 "Detect Alignment (At Will)": {
@@ -2518,7 +2518,7 @@
                     "description": "<p>Z twojej dłoni zrywa się gwałtowny wicher. Wieje od miejsca, w którym rzucasz zaklęcie, aż po przeciwległy koniec linii. Gasi niewielkie niemagiczne płomienie, rozwiewa mgłę i opary, miota przedmiotami o lekkiej lub znikomej Masie i przesuwa większe przedmioty. Stworzenia Duże lub mniejsze w obszarze zaklęcia muszą wykonać rzut obronny na Wytrwałość. Stworzenia Duże lub mniejsze, które później znajdą się w podmuchu, wykonują ten rzut w chwili wejścia w jego obszar.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie nie może poruszać się pod wiatr.</p>\n<p><strong>Porażka</strong> Wiatr powala stworzenie, które zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Jeśli stworzenie leciało, zamiast tego ponosi skutki krytycznej porażki.</p>\n<p><strong>Krytyczna Porażka</strong> Wiatr odrzuca stworzenie o 30 stóp zgodnie z kierunkiem podmuchu. Stworzenie zyskuje stan Przewrócony i otrzymuje 2k6 obrażeń obuchowych.</p>"
                 },
                 "Pass Without Trace (Constant)": {
-                    "name": "Przejście bez Śladu (Stałe)",
+                    "name": "Przejście bez Śladu (stałe)",
                     "description": "<p>Zacierasz za sobą ślady, przez co trudniej cię odnaleźć. Gdy ktoś próbuje cię Tropić, dodaj do ST jego testu premię statusową +4 lub zastosuj swój ST zaklęć, zależnie od tego, która wartość jest wyższa. Możesz korzystać z efektów tylko jednego zaklęcia Przejście bez Śladu naraz.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Czas trwania wydłuża się do 8 godzin.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Czas trwania wydłuża się do 8 godzin. Zasięg zaklęcia wynosi 20 stóp, a jego obszar to emanacja o promieniu 20 stóp. Zaklęcie obejmuje do 10 wybranych przez ciebie stworzeń na tym obszarze.</p>"
                 },
                 "Pummeling Rubble": {
@@ -6481,7 +6481,7 @@
                     "name": "Telepatia 100 stóp"
                 },
                 "Thoughtsense (Imprecise) 60 feet": {
-                    "name": "Wyczucie Myśli (Nieprecyzyjne) 60 stóp"
+                    "name": "Wyczucie Myśli (nieprecyzyjne) 60 stóp"
                 },
                 "Mind Swap": {
                     "name": "Zamiana Umysłu",

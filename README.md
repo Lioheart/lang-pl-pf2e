@@ -289,6 +289,19 @@ Przy korzystaniu z kart w PF2e 8.7.2 warto pamiętać o kilku różnicach.
 
 [Glosariusz](GLOSARIUSZ.md#wieczór-z-pathfinderem) zawiera nazwy zdolności boggardów, siorbaków i grzechotworów.
 
+### Klątwa Wymierania
+
+W sześciu księgach [bestiariusza Klątwy Wymierania](lang/pl/compendium/pf2e.extinction-curse-bestiary.json) sprawdzono 134 karty postaci i stworzeń, 28 zagrożeń oraz 58 notatek publicznych. Karty zawierają 1669 osadzonych wpisów, w tym 1121 opisów. Zachowano 1118 odsyłaczy UUID, 46 odwołań do interfejsu i 77 poleceń w podwójnych nawiasach kwadratowych. Wszystkie 53 etykiety po `#` są po polsku.
+
+Przy korzystaniu z kart w PF2e 8.7.2 warto uwzględnić kilka różnic w źródle.
+
+- **Kościany Krupier** ma te same nazwy zdolności co w „Księdze Umarłych”. W tej przygodzie Zmiana Szczęścia wymusza porażkę przed wykonaniem testu, a Rzut Kośćmi pozwala umierającemu zaryzykować rzut 1k4. W „Księdze Umarłych” krupier używa 2k6.
+- **Xulgath Bombardier** ma dwa opisy skoncentrowanej żółci. Przy przedmiocie źródło podaje kolejno stadia 1, 2 i 2, a przy zdolności 1, 2 i 3. W obu wersjach ostatni wiersz wywołuje Mdłości 3. Przekład zachowuje numerację obu kart.
+- **Counteflora** odsyła we Wściekłym Zamachu do Uderzenia Kwiatostanem. W danych stworzenia jedynym osobnym atakiem są pnącza. **Lyrt Cozurn** w Złowrogim Opętaniu odsyła do Zamieszkania w Ciele, choć na karcie widnieje tylko Zamieszkanie w Przedmiocie. Oba odwołania zachowano zgodnie z tekstem przygody.
+- **Stirvyn Banyan** i **Tanessa Fleer** mają w źródle niepełne zdania. W Pewnym Czarowaniu Stirvyna przekład mówi o przerwaniu rzucania zaklęcia bez wskazywania przyczyny. U Tanessy z kontekstu wynika, że chodzi o reakcje na ataki dystansowe.
+
+[Glosariusz](GLOSARIUSZ.md#klątwa-wymierania) zestawia nazwy z opisów przeszłości cyrkowców, zdolności przybyszów i kart xulgathów.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

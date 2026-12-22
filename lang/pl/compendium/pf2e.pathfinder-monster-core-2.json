@@ -81,7 +81,7 @@
                     "description": "<p>When the adamant sentinel is at 0 HP, it isn't destroyed. Instead, it enters repair mode, during which it's @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1}, can't take reactions, and can take only the Self-Repair action. Once it has more than 30 HP, it can use any type of action and can use reactions, though it remains slowed 1 and can't take any reactions until the start of its next turn. If a critical hit with a @UUID[Compendium.pf2e.equipment-srd.Item.6xaxxKfvXED6LfIY]{Runa Dekapitacji} adamantine weapon reduces the sentinel to 0 HP, or if such a weapon hits it while it's already at 0 HP, the sentinel is destroyed.</p>"
                 },
                 "Destructive Strike": {
-                    "name": "Niszczycielskie Uderzenie",
+                    "name": "Niszczycielski Atak",
                     "description": "<p>On a critical hit, the adamant sentinel's fist Strike breaks the target's armor, if any, in addition to dealing damage to the target. If the target has a shield raised, the sentinel breaks the shield instead.</p>"
                 },
                 "Inexorable March": {
@@ -93,7 +93,7 @@
                     "description": "<p>The sentinel repairs itself, regaining @Damage[30[healing]] Hit Points.</p>"
                 },
                 "Vent": {
-                    "name": "Odpowietrznik",
+                    "name": "Wyrzut Pary",
                     "description": "<p>The sentinel vents a @Template[type:cone|distance:30] of superheated steam from its internal forge. This deals @Damage[15d6[fire]|options:area-damage] damage to all creatures in the cone (@Check[reflex|dc:40|basic|options:area-effect]). The sentinel can't use Vent again for [[/gmr 1d6 #Recharge Vent]]{1d6 rounds}.</p>"
                 }
             }
@@ -1388,7 +1388,7 @@
                     "description": "<p>The bikkhasura gains 5 additional reactions at the beginning of each of their turns that they can use only for a Reactive Strike.</p>\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ReactiveStrike]</p>"
                 },
                 "Bladestorm": {
-                    "name": "Bladestorm",
+                    "name": "Burza Ostrzy",
                     "description": "<p><strong>Requirements</strong> The bikkhasura is holding six spirit blades</p><hr /><p><strong>Effect</strong> The bikkhasura makes up to six spirit blade Strikes, each against a diferent target. These attacks count toward the bikkhasura's multiple attack penalty, but the multiple attack penalty doesn't increase until after all the attacks.</p>"
                 },
                 "Curse of Wisdom": {
@@ -1681,7 +1681,7 @@
                     "name": "Planar Tether (At Will)"
                 },
                 "Augury (At Will)": {
-                    "name": "Augury (At Will)"
+                    "name": "Wróżba (do woli)"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -7484,7 +7484,7 @@
                     "name": "Pierwotne Zaklęcia Wrodzone"
                 },
                 "Shape Stone (At Will)": {
-                    "name": "Kształtowanie Kamienia (Do woli)"
+                    "name": "Kształtowanie Kamienia (do woli)"
                 },
                 "One with Stone (At Will)": {
                     "name": "Jedność z Kamieniem (Do woli)"
@@ -7524,7 +7524,7 @@
                     "name": "Warp Mind (At Will)"
                 },
                 "Teleport (At Will, Self Only)": {
-                    "name": "Teleportacja (Do woli, Tylko na siebie)"
+                    "name": "Teleportacja (do woli, tylko na siebie)"
                 },
                 "Truespeech (Constant)": {
                     "name": "Uniwersalna Mowa (stałe)"
@@ -7792,7 +7792,7 @@
                     "description": "<p>The jyoti breathes a blast of searing flame infused with vitality energy in a @Template[type:cone|distance:40] that deals @Damage[8d6[fire]|options:area-damage] damage plus @Damage[4d6[vitality]|options:area-damage] damage to creatures in the area (@Check[reflex|dc:28|basic] save). The jyoti can't use Breath of Burning Life again for [[/gmr 1d4 #Recharge Breath of Burning Life]]{1d4 rounds}.</p>"
                 },
                 "Infuse Weapons": {
-                    "name": "Infuse Weapons",
+                    "name": "Nasycenie Broni",
                     "description": "<p>Any weapon a jyoti wields becomes a <em>@UUID[Compendium.pf2e.equipment-srd.Item.XszNvxnymWYRaoTp]{Runa Płomienia} @UUID[Compendium.pf2e.equipment-srd.Item.JQdwHECogcTzdd8R]{Runa Niematerialnego Dotyku}</em> weapon while the jyoti holds it.</p>"
                 }
             }
@@ -13296,7 +13296,7 @@
                     "description": "<p>@Damage[(2d10+15)[bludgeoning]], @Check[fortitude|dc:40|basic]</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
                 },
                 "Eat Away": {
-                    "name": "Eat Away",
+                    "name": "Trawienie",
                     "description": "<p>A creature that begins its turn inside the shoggoth takes @Damage[9d6[acid]] damage.</p>"
                 },
                 "Engulf": {
@@ -15264,7 +15264,7 @@
                     "name": "Szczęki"
                 },
                 "Stalker": {
-                    "name": "Stalker",
+                    "name": "Tropiciel",
                     "description": "<p>When in dense foliage or tall grass, the tiger topiary gains a +1 status bonus to checks to Hide.</p>"
                 },
                 "Pounce": {
@@ -16625,7 +16625,7 @@
                     "name": "Premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii"
                 },
                 "Restoration Vulnerability": {
-                    "name": "Podatność na Odnowę",
+                    "name": "Podatność na Przywrócenie Duszy",
                     "description": "<p>Vloriak odczuwa potworny ból, gdy istota lub przedmiot w jego pobliżu uwalnia się od osłabiającego efektu. Za pierwszym razem w rundzie, gdy istota znajdująca się w zasięgu wzroku demona zmniejsza wartość swojego stanu niezdarności, osłabienia, mdłości lub Ogłupienia, demon otrzymuje @Damage[3d6[mental]] obrażenia i nie może użyć Zlizania Rdzy w następnej turze.</p>"
                 },
                 "Lick Rust": {
@@ -17670,7 +17670,7 @@
                     "name": "Telepatia 100 stóp"
                 },
                 "Thoughtsense (Imprecise) 60 feet": {
-                    "name": "Wyczucie Myśli (Nieprecyzyjne) 60 stóp"
+                    "name": "Wyczucie Myśli (nieprecyzyjne) 60 stóp"
                 },
                 "+1 Status to All Saves vs. Magic": {
                     "name": "Premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii"

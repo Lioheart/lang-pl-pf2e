@@ -712,6 +712,21 @@ Nazwy 18 kart z [Wieczoru z Pathfinderem](lang/pl/compendium/pf2e.dawn-of-the-fr
 | Swarming | Wspólna Przestrzeń | Zdolność szczuroludzi pozwala dwóm sojusznikom zajmować jedno pole. W ekwipunku `Swarming` oznacza Runę Roju. |
 | Goblin Breath / Coiled Strike | Goblińskie Zionięcie / Atak ze Splotu | Król Stankus może wykonać tę reakcję, gdy jest zwinięty w pierścienie. Podpis rzutu `#Odnowienie Goblińskiego Zionięcia` określa czas do ponownego użycia zionięcia. |
 
+## Klątwa Wymierania
+
+Nazwy 162 kart z [Klątwy Wymierania](lang/pl/compendium/pf2e.extinction-curse-bestiary.json) znajdziesz w dziale „Bestiariusz – Klątwa Wymierania” w [indeksie EN → PL](glossary.json).
+
+| EN | PL | Użycie |
+|---|---|---|
+| Extinction Curse / aeon orb | Klątwa Wymierania / kula eonów | Sarvel Wiecznie Głodny czerpie moc z kuli eonów dzięki niedokończonemu rytuałowi. Tej samej nazwy kuli używa atut `Steal Essence`. |
+| Mistress Dusklight / Celestial Menagerie | Pani Szarówka / Niebiańska Menażeria | W opisach przeszłości Opiekuna Zwierząt, Naganiacza i Klauna tytuł „pani” występuje w środku zdania małą literą. |
+| Visitant / Vengeful Presence / Roar | Przybysz / Mściwa Obecność / Ryk | Szympans Przybysz ma Mściwą Obecność, a Lew Przybysz dysponuje Rykiem. Obie zdolności znajdziesz pod hasłem `(Visitant)` w słowniku zdolności rodowych. |
+| Harrow Doll / Harrow Card / Harrow Deck (Metal) | Lalka Harrow / Karta Harrow / Talia Wróżb (Metalowa) | Nazwa ataku odpowiada karcie Księcia Królików. Nazwa przedmiotu odpowiada pozostałym taliom w ekwipunku. |
+| Convergence Lattice / Convergent Link / Disrupted Link | Kratownica Konwergencji / Więź Konwergencji / Zerwana Więź | Kratownica to zagrożenie. Więź pozwala porozumiewać się stworzeniom pod wpływem konwergencji. |
+| Gluttondark / Black Desert / Moonstone Hall | Żarłoczny Mrok / Czarna Pustynia / Sala Księżycowego Kamienia | Nazwa domeny Zevgavizeba pochodzi z atutu `Ravening's Desperation`. W opisie bóstwa ta sama domena nosi nazwę „Żarłomrok”. |
+| Xulgath Bilebearer / Xulgath Gutrager / Xulgath Thoughtmaw | Xulgath Nosiciel Żółci / Xulgath Trzewioszał / Xulgath Pożeracz Myśli | Nosiciel używa żółci, trzewioszał atakuje przełykiem, a pożeracz myśli wydziera wrogom wiedzę. |
+| Defensive Assault / Focused Assault | Obronne Natarcie / Skoncentrowane Natarcie | Pierwsza zdolność Urushil daje premię do KP i odsyła do efektu o tej samej nazwie. Druga pozwala marilith zaatakować jeden cel wszystkimi trzymanymi broniami. |
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |

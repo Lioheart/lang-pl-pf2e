@@ -118,31 +118,31 @@
                 },
                 "Golem Antimagic": {
                     "name": "Antymagia Golema",
-                    "description": "<p>Porażony przez kwas (@Damage[9d10[untyped]], @Damage[2d10[untyped]] z obszarów lub trwałe obrażenia); uleczony przez ogień (obszar @Damage[2d10[healing]] PW); spowolniony przez elektryczność</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.GolemAntimagic]</p>"
+                    "description": "<p>Rani go kwas (@Damage[9d10[untyped]] obrażeń, @Damage[2d10[untyped]] obrażeń z efektów obszarowych lub trwałych obrażeń). Leczy go ogień (obszarowo @Damage[2d10[healing]] PW). Spowalnia go elektryczność.</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.GolemAntimagic]</p>"
                 },
                 "Repair Mode": {
                     "name": "Tryb Naprawy",
-                    "description": "<p>Kiedy adamantynowy golem ma 0 punktów wytrzymałości, nie zostaje zniszczony. Zamiast tego wchodzi w tryb naprawy, w którym jest @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1}, nie może wykonywać reakcji i może wykonywać jedynie akcję Samonaprawy.</p>\n<p>Kiedy jego punkty wytrzymałości przekroczą 30, może używać dowolnego rodzaju akcji i reakcji, choć nadal pozostaje spowolniony 1 i nie może wykonywać reakcji do początku swojej następnej tury.</p>\n<p>Jeśli trafienie krytyczne bronią adamantynową <em>@UUID[Compendium.pf2e.equipment-srd.Item.6xaxxKfvXED6LfIY]{Dekapitacja}</em> zredukuje golema do 0 punktów wytrzymałości lub jeśli taka broń trafi go, gdy już ma 0 punktów wytrzymałości, golem zostaje zniszczony.</p>"
+                    "description": "<p>Gdy liczba PW adamantynowego golema spada do 0, golem przechodzi w tryb naprawy, dzięki czemu nie ulega zniszczeniu. W tym trybie ma stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1}, nie może korzystać z reakcji i może wykonywać tylko Samonaprawę.</p>\n<p>Gdy golem ma już więcej niż 30 PW, odzyskuje możliwość wykonywania akcji każdego typu i korzystania z reakcji. Do początku swojej następnej tury nadal jednak ma stan Spowolniony 1 i nie może korzystać z reakcji.</p>\n<p>Golem ulega zniszczeniu, jeśli trafienie krytyczne adamantynową bronią z <em>@UUID[Compendium.pf2e.equipment-srd.Item.6xaxxKfvXED6LfIY]{Runą Dekapitacji}</em> obniży liczbę jego PW do 0 albo jeśli taka broń trafi go, gdy ma już 0 PW.</p>"
                 },
                 "Vulnerable to Dispelling": {
                     "name": "Podatność na Rozproszenie",
                     "description": "<p>Golem może być celem zaklęć @UUID[Compendium.pf2e.spells-srd.Item.ihbRf964JDXztcy3]{Rozłączenie} i @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii}.</p>\n<p>Jeśli zostanie zaatakowany takim zaklęciem na 9. poziomie lub wyższym, jego odporność na obrażenia fizyczne zostaje zmniejszona do 15, a golem jest @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} (lub @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 2}, jeśli znajduje się w trybie naprawy) na [[/gmr 1d4 #rounds]]{1k4 rund}. W tym czasie, jeśli golem zostanie zredukowany do 0 punktów wytrzymałości, będąc już w trybie naprawy, zostaje zniszczony.</p>"
                 },
                 "Destructive Strike": {
-                    "name": "Niszczycielskie Uderzenie",
-                    "description": "<p>Przy trafieniu krytycznym, uderzenie pięścią adamantynowego golema, oprócz zadania obrażeń, niszczy pancerz celu, jeśli taki posiada. Jeśli cel ma podniesioną tarczę, golem zamiast tego niszczy tarczę.</p>"
+                    "name": "Niszczycielski Atak",
+                    "description": "<p>Przy trafieniu krytycznym Atak pięścią adamantynowego golema oprócz zadania obrażeń celowi psuje także jego pancerz, o ile cel go nosi. Jeśli cel ma uniesioną tarczę, golem psuje zamiast tego tarczę.</p>"
                 },
                 "Inexorable March": {
                     "name": "Niepowstrzymany Marsz",
-                    "description": "<p>@Check[fortitude|dc:45|traits:damaging-effect]</p>\n<p><strong>Krytyczny sukces</strong> Stworzenie nie otrzymuje obrażeń, a jego pancerz nie zostaje uszkodzony.</p>\n<p><strong>Sukces</strong> Golem zatrzymuje swój ruch i nie może wejść w pole stworzenia.</p>\n<p><strong>Porażka</strong> Stworzenie stawiające opór zostaje uszkodzone, a jego pancerz zostaje zniszczony tak, jakby został trafiony pięścią adamantynowego golema.</p>\n<hr />\n<p>Golem Przemieszcza się do swojej pełnej Prędkości, odpychając każde stworzenie, na którego pole wejdzie i zadaje im obrażenia, jeśli spróbują zatrzymać jego ruch. Stworzenie może próbować zablokować drogę, wykonując rzut obronny na Wytrwałość.</p>"
+                    "description": "<p>@Check[fortitude|dc:45|traits:damaging-effect]</p>\n<p><strong>Krytyczny Sukces</strong> Ani stworzenie, ani jego pancerz nie otrzymują obrażeń.</p>\n<p><strong>Sukces</strong> Golem zatrzymuje się i nie może wejść na pole stworzenia.</p>\n<p><strong>Porażka</strong> Stawiające opór stworzenie i jego pancerz otrzymują obrażenia jak przy trafieniu pięścią adamantynowego golema.</p>\n<hr />\n<p>Golem wykonuje Bieg na odległość do swojej Szybkości. Odpycha każde stworzenie, w którego przestrzeń wchodzi, i zadaje mu obrażenia, jeśli spróbuje ono zatrzymać golema. Stworzenie może zagrodzić mu drogę, zdając rzut obronny na Wytrwałość.</p>"
                 },
                 "Self-Repair": {
                     "name": "Samonaprawa",
-                    "description": "<p>Golem naprawia się, odzyskując @Damage[30[healing]] Punktów Wytrzymałości.</p>"
+                    "description": "<p>Golem naprawia się, odzyskując @Damage[30[healing]] PW.</p>"
                 },
                 "Vent": {
-                    "name": "Odpowietrznik",
-                    "description": "<p>Golem uwalnia @Template[cone|distance:30] przegrzanej pary z wewnętrznego pieca. Zadaje to @Damage[15d6[fire]|options:area-damage] obrażeń wszystkim stworzeniom w stożku (@Check[reflex|dc:40|basic|options:area-effect]).</p>\n<p>Golem nie może ponownie użyć Odpowietrzenia przez [[/gmr 1d6 #Recharge Vent]]{1k6 rund}.</p>"
+                    "name": "Wyrzut Pary",
+                    "description": "<p>Golem wypuszcza z wewnętrznego pieca przegrzaną parę w obszarze @Template[cone|distance:30]. Zadaje to @Damage[15d6[fire]|options:area-damage] obrażeń wszystkim stworzeniom w stożku (@Check[reflex|dc:40|basic|options:area-effect]).</p>\n<p>Golem nie może ponownie użyć Wyrzutu Pary przez [[/gmr 1d6 #Odnowienie Wyrzutu Pary]]{1k6 rund}.</p>"
                 }
             }
         },
@@ -172,7 +172,7 @@
         },
         "Alchemical Golem": {
             "name": "Alchemiczny Golem",
-            "publicNotes": "<p>This golem is a walking alchemical nightmare capable of inflicting all manner of painful wounds. Its ability to follow orders is granted by the otherwise mindless humanoid brain that floats in its dome-like head. In exceptionally rare cases, the brain used in its creation might retain fragments of memories or even actual intellect, resulting in an alchemical golem with a personality and agenda of its own.</p>\n<hr />\n<p>Crafted of base materials and then magically animated into a powerful guardian, the legendary golem is a living construct that mindlessly obeys its creator's commands-often continuing to do so for years or even centuries after its creator's death. There exist two known methods of animating a golem. The traditional method involves harvesting and implanting an elemental soul or essence within the newly crafted host statue, a procedure seen as vile and blasphemous to those who value the sanctity of the soul; evil or amoral golem crafters tend to prefer this method. The other, less disreputable technique involves siphoning pure vitality energy into the statue to artificially imitate the creation of a soul. The result does not give the golem a true soul and is generally a more costly and time-consuming method of creation. Regardless of the method used, the resulting golem functions the same. A golem's unique animating force leaves it susceptible to certain forms of magic, but apart from these few weaknesses, it is impervious to magic and difficult to damage with weapons.</p>\n<p>Golems work best in play as foes to vanquish rather than allies to accompany player characters on adventures. The process of creating a golem is time-consuming, expensive, and difficult, and only the most talented spellcasters or artisans can even hope to accomplish such an undertaking. While certain magical texts-so-called \"golem manuals\"-are said to aid golems crafters, for the most part the creation of a golem should be something left in the hands of the Game Master.</p>\n<p>Golems have components that can be harvested as trophies or magical components; the value depends on the golem in question. Examples of components that can be harvested from golems are listed in the sidebars.</p>",
+            "publicNotes": "<p>Ten golem to chodzący alchemiczny koszmar, który potrafi zadawać najrozmaitsze bolesne rany. Zdolność wykonywania rozkazów zawdzięcza mózgowi humanoida unoszącemu się wewnątrz jego kopulastej głowy. Poza tym mózg nie przejawia żadnej aktywności umysłowej. W wyjątkowo rzadkich przypadkach zachowuje jednak strzępy wspomnień, a nawet zdolność myślenia. Powstaje wówczas golem alchemiczny o własnej osobowości i własnych dążeniach.</p>\n<hr />\n<p>Legendarny golem to żywy konstrukt wykonany z pospolitych surowców i ożywiony magią, by służyć jako potężny strażnik. Bezwolnie wykonuje polecenia twórcy, często jeszcze przez lata lub nawet stulecia po jego śmierci. Znane są dwa sposoby ożywiania golemów. Tradycyjny polega na pozyskaniu duszy lub esencji żywiołaka i osadzeniu jej w świeżo wykonanym posągu. Ci, którzy wierzą w świętość duszy, uważają takie postępowanie za nikczemne i bluźniercze. Metodę tę zwykle wybierają twórcy źli lub pozbawieni skrupułów. Druga technika budzi mniej zastrzeżeń. Polega na przelaniu do posągu czystej energii witalnej, by sztucznie odtworzyć proces powstawania duszy. Golem nie zyskuje w ten sposób prawdziwej duszy, a jego stworzenie zwykle pochłania więcej czasu i pieniędzy. Niezależnie od wybranej metody golem działa tak samo. Szczególna siła, która go ożywia, sprawia, że jest podatny na pewne rodzaje magii. Poza tymi nielicznymi słabościami jest niewrażliwy na magię i trudno go uszkodzić bronią.</p>\n<p>W grze golemy najlepiej sprawdzają się w roli przeciwników do pokonania. Rzadziej warto przydzielać je bohaterom graczy jako towarzyszy przygód. Stworzenie golema jest tak trudne, kosztowne i czasochłonne, że tylko najzdolniejsi czarujący lub rzemieślnicy mogą liczyć na powodzenie. Choć podobno istnieją magiczne teksty pomocne w tym przedsięwzięciu, zwane „podręcznikami tworzenia golemów”, na ogół najlepiej pozostawić tworzenie golemów w rękach Mistrza Gry.</p>\n<p>Z golemów można pozyskać części przydatne jako trofea lub składniki magiczne. Ich wartość zależy od rodzaju golema. Przykłady takich części podano w ramkach na marginesach.</p>",
             "items": {
                 "Syringe": {
                     "name": "Strzykawka"
@@ -201,7 +201,7 @@
                     "description": "<p>When an alchemical golem hits a creature with a syringe Strike, roll 1d6 on the alchemical chambers list to determine the additional effect of the attack. The syringe deals an additional 2d6 damage of the appropriate type (or exposes the target to the sickness effect, as appropriate).</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>[[/gmr 1d6 #Alchemical Injection]]</th>\n<th>Alchemical Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>\n<p>@Damage[2d6[acid]] damage</p>\n</td>\n</tr>\n<tr>\n<td>2</td>\n<td>@Damage[2d6[cold]] damage</td>\n</tr>\n<tr>\n<td>3</td>\n<td>@Damage[2d6[electricity]] damage</td>\n</tr>\n<tr>\n<td>4</td>\n<td>@Damage[2d6[fire]] damage</td>\n</tr>\n<tr>\n<td>5</td>\n<td>@Damage[2d6[poison]] damage</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Sickness: @Check[fortitude|dc:26|name:Alchemical Sickness|traits:disease] save or @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical failure)</td>\n</tr>\n</tbody>\n</table>"
                 },
                 "Generate Bomb": {
-                    "name": "Generowanie Bomb",
+                    "name": "Tworzenie Bomby",
                     "description": "<p>The golem fills an empty vial from one of its alchemical chambers to create a bomb and then makes a bomb Strike.</p>\n<p>Determine the type of bomb created by rolling 1d6 on the alchemical chambers list.</p>\n<p>On a roll of 1-4, it creates the corresponding greater alchemical bomb: an @UUID[Compendium.pf2e.equipment-srd.Item.jC8GmH0Un6vDxdMj]{Acid Flask} from chamber 1, a @UUID[Compendium.pf2e.equipment-srd.Item.intVPcEzbE9o4NQd]{Frost Vial} from chamber 2, @UUID[Compendium.pf2e.equipment-srd.Item.r2iTRbt1zpkAqHj2]{Bottled Lightning} from chamber 3, or @UUID[Compendium.pf2e.equipment-srd.Item.n5yTlTs63o53n3k6]{Alchemist's Fire} from chamber 4.</p>\n<p>On a roll of 5, it creates a poisonous bomb that deals 3d10 poison damage and 3 poison splash damage with no other effects.</p>\n<p>On a roll of 6, it creates a sickness bomb, which exposes the target and all creatures in the splash radius to the sickness effect; creatures hit by only the splash receive a +2 circumstance bonus to their Fortitude saves.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>[[/gmr 1d6 #Generate Bomb]]</th>\n<th>Alchemical Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>\n<p>Acid Flask: @Damage[1[acid],3d6[persistent,acid],(3[splash])[acid]] damage</p>\n</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Frost Vial: @Damage[3d6[cold],(3[splash])[cold]] damage, and –10-foot status penalty to Speeds until end of targets next turn @UUID[Compendium.pf2e.equipment-effects.Item.LdmzgBOTjCete4F7]{Effect: Frost Vial}</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Bottled Lightning: @Damage[3d6[electricity],(3[splash])[electricity]] damage, and @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} until start of targets next turn</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Alchemist's Fire: @Damage[3d8[fire],3[persistent,fire],(3[splash])[fire]] damage</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Poisonous Bomb: @Damage[3d10[poison],(3[splash])[poison]] damage</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Sickness: @Check[fortitude|dc:26|name:Alchemical Sickness|traits:disease] save or @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical failure)</td>\n</tr>\n</tbody>\n</table>"
                 }
             }
@@ -408,7 +408,7 @@
                     "description": "<p><strong>Frequency</strong> once per round.</p>\n<p><strong>Trigger</strong> The balor hits a creature, object, or spell effect with a weapon Strike.</p>\n<hr />\n<p><strong>Effect</strong> The balor casts an innate @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} on the target of the triggering Strike.</p>"
                 },
                 "Infuse Weapons": {
-                    "name": "Infuse Weapons",
+                    "name": "Nasycenie Broni",
                     "description": "<p>Any weapon a balor wields becomes a <em>+3 @UUID[Compendium.pf2e.equipment-srd.Item.woxl2FrrgAcJDu0t]{Major Striking} @UUID[Compendium.pf2e.equipment-srd.Item.6xaxxKfvXED6LfIY]{Runa Dekapitacji} weapon</em> made of cold iron and silver while the demon holds it. A weapon that isn't eligible for the vorpal rune doesn't gain its effects. The demon can conjure a whip made of flames with an Interact action. This whip gains the same benefits as other weapons the balor wields.</p>"
                 },
                 "Lifedrinker": {
@@ -1105,7 +1105,7 @@
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Hallucinatory Terrain": {
-                    "name": "Hallucinatory Terrain",
+                    "name": "Iluzoryczny Teren",
                     "description": "<p>Tworzysz iluzję, dzięki której naturalny teren wygląda, brzmi, pachnie i jest wyczuwalny w dotyku jak inny rodzaj terenu. Iluzja nie maskuje budowli ani stworzeń w obszarze. Każde stworzenie, które dotknie iluzji lub użyje akcji Szukanie, by ją zbadać, może spróbować ją przejrzeć.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Możesz również maskować budowle lub tworzyć ich iluzje. Nadal nie możesz maskować stworzeń.</p>",
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
@@ -1338,7 +1338,7 @@
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Hallucinatory Terrain": {
-                    "name": "Hallucinatory Terrain",
+                    "name": "Iluzoryczny Teren",
                     "description": "<p>Tworzysz iluzję, dzięki której naturalny teren wygląda, brzmi, pachnie i jest wyczuwalny w dotyku jak inny rodzaj terenu. Iluzja nie maskuje budowli ani stworzeń w obszarze. Każde stworzenie, które dotknie iluzji lub użyje akcji Szukanie, by ją zbadać, może spróbować ją przejrzeć.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Możesz również maskować budowle lub tworzyć ich iluzje. Nadal nie możesz maskować stworzeń.</p>",
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
@@ -1513,7 +1513,7 @@
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Hallucinatory Terrain": {
-                    "name": "Hallucinatory Terrain",
+                    "name": "Iluzoryczny Teren",
                     "description": "<p>Tworzysz iluzję, dzięki której naturalny teren wygląda, brzmi, pachnie i jest wyczuwalny w dotyku jak inny rodzaj terenu. Iluzja nie maskuje budowli ani stworzeń w obszarze. Każde stworzenie, które dotknie iluzji lub użyje akcji Szukanie, by ją zbadać, może spróbować ją przejrzeć.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Możesz również maskować budowle lub tworzyć ich iluzje. Nadal nie możesz maskować stworzeń.</p>",
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
@@ -2739,27 +2739,27 @@
                 },
                 "Berserk": {
                     "name": "Szał",
-                    "description": "<p>A severely damaged clay golem has a chance of going berserk. If it has 50 or fewer Hit Points at the start of its turn, the golem must succeed at a @Check[flat|dc:5] check or go berserk. A berserk golem wildly attacks the nearest living creature, or the nearest object if no creatures are nearby.</p>"
+                    "description": "<p>Poważnie uszkodzony gliniany golem może wpaść w szał. Jeśli na początku swojej tury ma 50 PW lub mniej, musi wykonać @Check[flat|dc:5]. W razie porażki wpada w szał. Oszalały golem zaciekle atakuje najbliższe żywe stworzenie, a jeśli w pobliżu nie ma żadnych stworzeń, najbliższy przedmiot.</p>"
                 },
                 "Golem Antimagic": {
                     "name": "Antymagia Golema",
-                    "description": "<p>Harmed by cold and water (@Damage[5d10[untyped]], @Damage[2d6[untyped]] from areas or persistent damage); healed by acid (area @Damage[2d6[healing]] HP); slowed by earth</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.GolemAntimagic]</p>"
+                    "description": "<p>Ranią go zimno i woda (@Damage[5d10[untyped]], @Damage[2d6[untyped]] z efektów obszarowych lub trwałych obrażeń). Leczy go kwas (obszarowo @Damage[2d6[healing]] PW). Spowalnia go ziemia.</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.GolemAntimagic]</p>"
                 },
                 "Quicken": {
-                    "name": "Quicken",
+                    "name": "Przyspieszenie",
                     "description": "<p><strong>Frequency</strong> Once per day</p>\n<p><strong>Trigger</strong> The clay golem's turn begins. It can't trigger this free action on the first turn of combat.</p>\n<hr />\n<p><strong>Effect</strong> The clay golem becomes @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Przyspieszony} for 1 minute.</p>"
                 },
                 "Vulnerable to Disintegrate": {
-                    "name": "Vulnerable to Disintegrate",
-                    "description": "<p>A @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{Dezintegracja} spell affects the golem but deals half the normal amount of damage and causes the golem to become @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 2} for 1 round.</p>"
+                    "name": "Podatność na Dezintegrację",
+                    "description": "<p>Zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{Dezintegracja} działa na golema, ale zadaje mu połowę zwykłych obrażeń i sprawia, że golem zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 2} na 1 rundę.</p>"
                 },
                 "Berserk Slam": {
                     "name": "Cios w Szale",
-                    "description": "<p><strong>Requirements</strong> The golem is berserk.</p>\n<hr />\n<p><strong>Effect</strong> The clay golem Strikes with its fist at a -1 circumstance penalty. If it hits, it deals an additional 1d8 damage and knocks the target @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
+                    "description": "<p><strong>Wymagania</strong> Golem jest w szale.</p>\n<hr />\n<p><strong>Efekt</strong> Gliniany golem wykonuje Atak pięścią z karą okolicznościową –1. Jeśli trafi, zadaje dodatkowe 1k8 obrażeń, a cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
                 },
                 "Cursed Wound": {
-                    "name": "Cursed Wound",
-                    "description": "<p>A creature hit by the clay golem's fist must succeed at a @Check[fortitude|dc:29] save or be cursed until healed to its maximum HP. The cursed creature can't regain HP except via magic, and anyone casting a spell to heal the creature must succeed at a DC 29 counteract check or the healing has no effect. The golem's counteract rank is equal to its creature level.</p>"
+                    "name": "Przeklęta Rana",
+                    "description": "<p>Stworzenie trafione pięścią glinianego golema musi uzyskać sukces w rzucie obronnym @Check[fortitude|dc:29]. W razie porażki spada na nie klątwa, która trwa do chwili, gdy stworzenie odzyska wszystkie PW. Przeklęte stworzenie może odzyskiwać PW wyłącznie dzięki magii. Każdy, kto rzuca zaklęcie, aby je uleczyć, musi uzyskać sukces w teście przeciwdziałania o ST 29. W przeciwnym razie leczenie nie przynosi efektu. Ranga przeciwdziałania golema jest równa jego poziomowi.</p>"
                 }
             }
         },
@@ -2974,7 +2974,7 @@
                     "name": "Tajemne Zaklęcia Wrodzone"
                 },
                 "Shape Stone (At Will)": {
-                    "name": "Kształtowanie Kamienia (Do woli)"
+                    "name": "Kształtowanie Kamienia (do woli)"
                 },
                 "Hideous Laughter (At Will)": {
                     "name": "Hideous Laughter (At Will)",
@@ -3085,7 +3085,7 @@
                     "description": "<p>Z tajemniczej energii wyczarowujesz tymczasowy przedmiot. Musi się składać z materiałów pochodzenia roślinnego (takich jak drewno lub papier), a jego objętość nie może przekraczać 5 stóp sześciennych. Jego wykonanie nie może wymagać misternej pracy artystycznej ani skomplikowanych ruchomych części. Nigdy nie można nim pokryć kosztu ani spełnić podobnego wymogu. Nie może być wykonany z materiałów szlachetnych ani z materiałów o rzadkości niepospolitej lub wyższej. Od razu widać, że to tymczasowy wytwór magii, więc nie da się go sprzedać ani podać za prawdziwy.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Przedmiot jest metalowy i może zawierać powszechne minerały, takie jak skaleń lub kwarc.</p>"
                 },
                 "Shape Stone (At Will)": {
-                    "name": "Kształtowanie Kamienia (Do woli)"
+                    "name": "Kształtowanie Kamienia (do woli)"
                 },
                 "Stoneskin": {
                     "name": "Kamienna Skóra",
@@ -3565,7 +3565,7 @@
                     "name": "Gazowa Postać"
                 },
                 "Enhance Victuals (At Will)": {
-                    "name": "Enhance Victuals (At Will)"
+                    "name": "Ulepszenie Prowiantu (do woli)"
                 },
                 "Illusory Creature": {
                     "name": "Iluzoryczne Stworzenie",
@@ -4097,7 +4097,7 @@
                 "athletics": {
                     "special": {
                         "0": {
-                            "label": "do pchania"
+                            "label": "do Pchnięcia"
                         }
                     }
                 }
@@ -4132,7 +4132,7 @@
             "name": "Gelugon",
             "publicNotes": "<p>Insectile ice devils are strategists and masterminds in Hell's armies, using their superior intellect to strike against their enemies and spread Hell's influence throughout the planes. An ice devil rarely breaks their solitary contemplation of strategy save to pursue a plan they have devised. They can be enticed otherwise only by an exchange of services to be determined at a later time, adding to the pieces they can play on the board. Occasionally, a mortal strategist of outstanding skill might amuse an ice devil enough for the gelugon to agree to a contest of strategy, typically a strategic board game like chess, to decide a dispute. In the unlikely event the devil loses such a contest, they inevitably go to great lengths to later obtain that mortal's services for their own infernal ends.</p>\n<hr />\n<p>Masters of corruption and architects of conquest, devils seek both to tempt mortal life to join in their pursuit of all things profane and to spread tyranny throughout all worlds. The temptations they offer mortals range from great powers granted by the signing of an infernal contract to twisted favors following a whispered pledge to a diabolic patron, or any number of even subtler exchanges. Those who succumb to these temptations find themselves consigned to an afterlife of endless torment in the pits of Hell, wherein the only hope of escape lies in the chance of being promoted to become a devil in the infernal ranks. Every devil has a specific role to play in the upkeep of the remorseless bureaucratic machine that is Hell, from soldiers and scholars to inquisitors, lawyers, judges, and executioners. Lowly lemures and imps perform subservient labor to more powerful and specialized devils, such as contract devils and erinyes, while the greatest pit fiends command entire infernal armies.</p>",
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
-            "speedsDetails": "from fly spell",
+            "speedsDetails": "z zaklęcia Lot",
             "languagesDetails": "telepatia 100 stóp",
             "items": {
                 "Divine Innate Spells": {
@@ -4307,7 +4307,7 @@
         },
         "Ghast": {
             "name": "Ghast",
-            "publicNotes": "<p>Ghasty - zdziczałe, cuchnące i nieustannie głodne - są potężniejszymi krewnymi ghuli. Są nieustępliwe w ściganiu swoich ofiar.</p>\n<hr />\n<p>Niewiele stworzeń jest bardziej wszechobecnych w złowieszczych miejscach, takich jak samotne cmentarze i zrujnowane krypty, niż żywiący się ciałem nieumarli znani jako ghule.</p>",
+            "publicNotes": "<p>Dzikie, cuchnące i wiecznie głodne ghasty to potężniejsi krewniacy ghuli. Nie ustają w pogoni za zdobyczą.</p>\n<hr />\n<p>Na odludnych cmentarzach, w zrujnowanych kryptach i innych złowrogich miejscach mało które stworzenia spotyka się równie często jak ghule, nieumarłych żywiących się mięsem.</p>",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Jaws": {
@@ -4458,7 +4458,7 @@
                     "name": "Rozproszenie Magii (do woli)"
                 },
                 "Mirror Image (At Will)": {
-                    "name": "Mirror Image (At Will)"
+                    "name": "Lustrzane Odbicie (do woli)"
                 },
                 "Abyssal Pact": {
                     "name": "Pakt Otchłani",
@@ -4547,7 +4547,7 @@
                 },
                 "Frightful Presence": {
                     "name": "Przerażająca Obecność",
-                    "description": "<p>90 feet. @Check[will|dc:33|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
+                    "description": "<p>90 stóp. @Check[will|dc:33|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
                 },
                 "Golden Luck": {
                     "name": "Złote Szczęście",
@@ -4667,7 +4667,7 @@
                 },
                 "Frightful Presence": {
                     "name": "Przerażająca Obecność",
-                    "description": "<p>90 feet. @Check[will|dc:33|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
+                    "description": "<p>90 stóp. @Check[will|dc:33|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
                 },
                 "Golden Luck": {
                     "name": "Złote Szczęście",
@@ -5056,7 +5056,7 @@
                     "description": "<p>The barghest takes on the shape of a goblinoid (a goblin, hobgoblin, or bugbear) or a wolf, or it transforms back into its true form. When the barghest is a goblinoid, it loses its jaws and claw Strikes, it becomes Small if it is a goblin, and its Speed changes to 20 feet. When the barghest is a wolf, its Speed changes to 40 feet and its jaws gain @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.BCLvAx4Pz4MLa2pu]{Knockdown}. Each individual barghest has only one goblinoid form and one wolf form.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.o6ZI01zZBQDASuaw]{Effect: Wolf Shape}</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
                 },
                 "Mutations": {
-                    "name": "Mutations",
+                    "name": "Mutacje",
                     "description": "<p>The process of consuming corpses to evolve into a greater barghest results in odd and unpredictable physiological changes. A greater barghest has one mutation, typically chosen from the following options.</p>\n<ul>\n<li>@UUID[Compendium.pf2e.bestiary-family-ability-glossary.Item.wlhvSroB6r5cSd8Y]{Fangs}</li>\n<li>@UUID[Compendium.pf2e.bestiary-family-ability-glossary.Item.KcUHCVhHnkMD8j3k]{Toxic Breath}</li>\n<li>@UUID[Compendium.pf2e.bestiary-family-ability-glossary.Item.mwEig0MYM7EIibSU]{Vestigial Arm Strike}</li>\n<li>@UUID[Compendium.pf2e.bestiary-family-ability-glossary.Item.OD3VPUalSKDTYFmF]{Wings}</li>\n</ul>"
                 }
             }
@@ -5668,7 +5668,7 @@
                     "description": "<p>Poruszasz ustami, niemal bezgłośnie wypowiadając słowa. Zamiast wydobywać się z twoich ust, słowa trafiają prosto do uszu celu. Inni słyszą je równie słabo jak przy zwykłym poruszaniu ustami, lecz do celu docierają tak wyraźnie, jakby stał tuż obok ciebie.</p>\n<p>Cel może krótko odpowiedzieć w ramach reakcji lub, jeśli woli, w ramach darmowej akcji w swojej następnej turze. Musi cię przy tym widzieć i znajdować się w zasięgu zaklęcia. Odpowiedź trafia prosto do twoich uszu, tak samo jak pierwotna wiadomość do uszu celu.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Zasięg zaklęcia wzrasta do 500 stóp.</p>"
                 },
                 "Pass Without Trace (Constant)": {
-                    "name": "Przejście bez Śladu (Stałe)",
+                    "name": "Przejście bez Śladu (stałe)",
                     "description": "<p>Zacierasz za sobą ślady, przez co trudniej cię odnaleźć. Gdy ktoś próbuje cię Tropić, dodaj do ST jego testu premię statusową +4 lub zastosuj swój ST zaklęć, zależnie od tego, która wartość jest wyższa. Możesz korzystać z efektów tylko jednego zaklęcia Przejście bez Śladu naraz.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Czas trwania wydłuża się do 8 godzin.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Czas trwania wydłuża się do 8 godzin. Zasięg zaklęcia wynosi 20 stóp, a jego obszar to emanacja o promieniu 20 stóp. Zaklęcie obejmuje do 10 wybranych przez ciebie stworzeń na tym obszarze.</p>"
                 },
                 "Claw": {
@@ -5942,7 +5942,7 @@
                 },
                 "Golem Antimagic": {
                     "name": "Antymagia Golema",
-                    "description": "<p>Harmed by acid (@Damage[6d10[untyped]], @Damage[2d8[untyped]] from areas or persistent damage); healed by fire (area @Damage[2d8[healing]] HP); slowed by electricity</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.GolemAntimagic]</p>"
+                    "description": "<p>Rani go kwas (@Damage[6d10[untyped]] obrażeń, @Damage[2d8[untyped]] obrażeń z efektów obszarowych lub trwałych obrażeń). Leczy go ogień (obszarowo @Damage[2d8[healing]] PW). Spowalnia go elektryczność.</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.GolemAntimagic]</p>"
                 },
                 "Vulnerable to Neutralize Poison": {
                     "name": "Podatność na Neutralizację Trucizny",
@@ -6532,7 +6532,7 @@
                     "name": "Kontrolowanie Wody (do woli)"
                 },
                 "Hallucinatory Terrain": {
-                    "name": "Hallucinatory Terrain",
+                    "name": "Iluzoryczny Teren",
                     "description": "<p>Tworzysz iluzję, dzięki której naturalny teren wygląda, brzmi, pachnie i jest wyczuwalny w dotyku jak inny rodzaj terenu. Iluzja nie maskuje budowli ani stworzeń w obszarze. Każde stworzenie, które dotknie iluzji lub użyje akcji Szukanie, by ją zbadać, może spróbować ją przejrzeć.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Możesz również maskować budowle lub tworzyć ich iluzje. Nadal nie możesz maskować stworzeń.</p>",
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
@@ -6587,9 +6587,9 @@
         },
         "Marilith": {
             "name": "Marilith",
-            "publicNotes": "<p>Mariliths are the generals of the Abyss, formed from the souls of proud evil mortals, often warlords and despots. They appear as tall and powerfully built humans from the waist up with snake tails and six arms. Because of Lamashtu's prominence over other demonic deities, most pride demons encountered by mortals take female form, but they can be of any gender.</p>\n<p>Mariliths are among the greatest tacticians in the Abyss, and they have an almost supernatural knack for understanding the ripples of chaos and the unpredictable nature of demonic life. Their ability to command armies rises as much from their commanding presence as it does their ability to read into the potential results of any possible act and a sufficient understanding of the flow of entropy to allow them to predict likely outcomes.</p>\n<hr />\n<p>When a sinful mortal soul is judged and sent on to the Abyss, it can become a deadly fiend-a demon. Demons are living incarnations of sin-be they classic sins like wrath or gluttony, or more \"specialized\" depravities like an obsession with torture or the act of treason or treachery. Once formed, a demon's driving goals are twofold-the amassing of personal power, and the corruption of mortal souls to cause them to become tainted by sin. In this way demons ensure a never-ending supply of new demons to bolster their ever-growing ranks in the Abyss.</p>",
+            "publicNotes": "<p>Marilithy to generałowie Otchłani. Powstają z dusz pysznych, złych śmiertelników, często wodzów i despotów. Od pasa w górę przypominają wysokich, potężnie zbudowanych ludzi, mają jednak sześć rąk, a zamiast nóg wężowy ogon. Ze względu na przewagę Lamashtu nad pozostałymi bóstwami demonów większość demonów pychy spotykanych przez śmiertelników przybiera kobiecą postać, choć mogą być dowolnej płci.</p>\n<p>Marilithy należą do najlepszych taktyków w Otchłani. Mają niemal nadprzyrodzoną zdolność wyczuwania poruszeń chaosu i rozumienia nieprzewidywalnej natury demonów. Talent do dowodzenia armiami zawdzięczają zarówno postawie budzącej posłuch, jak i umiejętności przewidywania możliwych następstw każdego działania. Na tyle dobrze rozumieją też bieg entropii, by wskazać najbardziej prawdopodobny wynik.</p>\n<hr />\n<p>Kiedy grzeszna dusza śmiertelnika po osądzeniu trafi do Otchłani, może się stać śmiercionośnym czartem zwanym demonem. Demony są żywymi wcieleniami grzechu, od tak powszechnych występków jak gniew czy obżarstwo po bardziej wyszukane formy deprawacji, takie jak obsesja na punkcie tortur, zdrada czy wiarołomstwo. Od chwili powstania demon dąży do dwóch celów. Pomnaża własną potęgę i deprawuje dusze śmiertelników, by splamić je grzechem. W ten sposób demony zapewniają sobie nieprzerwany napływ nowych pobratymców, którzy zasilają ich stale rosnące zastępy w Otchłani.</p>",
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
-            "speedsDetails": "from fly spell",
+            "speedsDetails": "z zaklęcia Lot",
             "languagesDetails": "telepatia 100 stóp",
             "items": {
                 "Divine Innate Spells": {
@@ -6623,7 +6623,7 @@
                     "description": "<p>Długi miecz ma ciężką, jednosieczną lub obosieczną głownię. Mierzy od 3 do 4 stóp długości.</p>"
                 },
                 "Cold Iron Silver Longsword": {
-                    "name": "Cold Iron Silver Longsword"
+                    "name": "Długi Miecz z Zimnego Żelaza i Srebra"
                 },
                 "Tail": {
                     "name": "Ogon"
@@ -6633,36 +6633,36 @@
                 },
                 "Attack of Opportunity (Special)": {
                     "name": "Atak Okazyjny (Specjalny)",
-                    "description": "<p>A marilith gains 5 extra reactions per round that they can use only to make Attacks of Opportunity. The demon can't use more than one on the same triggering action, even if a creature leaves several squares in the marilith's reach, and the marilith must use a different weapon for each Attack of Opportunity.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.AttackOfOpportunity]</p>"
+                    "description": "<p>Marilith zyskuje 5 dodatkowych reakcji na rundę, które może wykorzystać wyłącznie do wykonywania Ataków Okazyjnych. Na tę samą akcję wyzwalającą może zareagować w ten sposób tylko raz, nawet jeśli stworzenie opuszcza kilka pól w jej zasięgu. Każdy Atak Okazyjny marilith musi wykonać inną bronią.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.AttackOfOpportunity]</p>"
                 },
                 "Commander's Aura": {
                     "name": "Aura Dowódcy",
                     "description": "<p>100 feet. Commanded or allied evil creatures in the aura of lower level than the marilith gain a +1 circumstance bonus to attack rolls, damage rolls, AC, saves, and skill checks.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.5NSWRxAsJuvwyl0E]{Effect: Commander's Aura}</p>"
                 },
                 "Failure Vulnerability": {
-                    "name": "Failure Vulnerability",
-                    "description": "<p>A marilith's pride feeds their strength, so the sting of failure wounds them. If the marilith uses a damaging spell or makes a Strike on their turn but doesn't deal any damage that turn, they take @Damage[(3d6+10)[mental]] damage at the end of their turn and their commander's aura deactivates until the end of their next turn.</p>"
+                    "name": "Podatność na Porażkę",
+                    "description": "<p>Duma dodaje marilith sił, dlatego porażka boleśnie ją rani. Jeśli marilith w swojej turze rzuci zaklęcie zadające obrażenia lub wykona Atak, ale nie zada w tej turze żadnych obrażeń, na koniec tury otrzymuje @Damage[(3d6+10)[mental]] obrażeń, a jej Aura Dowódcy przestaje działać do końca jej następnej tury.</p>"
                 },
                 "Bladestorm": {
-                    "name": "Bladestorm",
-                    "description": "<p>The marilith makes up to six longsword Strikes, each against a different target. These attacks count toward the marilith's multiple attack penalty, but the multiple attack penalty doesn't increase until after all the attacks.</p>"
+                    "name": "Burza Ostrzy",
+                    "description": "<p>Marilith wykonuje do sześciu Ataków długim mieczem, każdy przeciwko innemu celowi. Ataki te wliczają się do jej kary za wielokrotny atak, ale kara zwiększa się dopiero po wykonaniu wszystkich Ataków.</p>"
                 },
                 "Defensive Assault": {
-                    "name": "Defensive Assault",
-                    "description": "<p>The marilith makes two Strikes, each with a different weapon, and they use the remaining weapons for protection. The demon gains a circumstance bonus to AC for 1 round equal to the number of weapons not used for attacks. If the marilith later uses any of those weapons to attack (including for an Attack of Opportunity), the bonus to AC decreases by 1 for each weapon used.</p>",
-                    "selfEffect": "Efekt: Obronna Szarża"
+                    "name": "Obronne Natarcie",
+                    "description": "<p>Marilith wykonuje dwa Ataki, każdy inną bronią, a pozostałej broni używa do obrony. Na 1 rundę zyskuje premię okolicznościową do KP równą liczbie sztuk broni, których nie użyła do ataków. Jeśli później zaatakuje którąś z tych broni, również w ramach Ataku Okazyjnego, premia do KP zmniejsza się o 1 za każdą tak użytą broń.</p>",
+                    "selfEffect": "Efekt: Obronne Natarcie"
                 },
                 "Focused Assault": {
-                    "name": "Skupione Natarcie",
-                    "description": "<p>The marilith attacks a single target with all the weapons they wield in their arms, overwhelming the target with multiple attacks and leaving almost nowhere to dodge. The demon makes a longsword Strike. On a successful attack, the marilith deals longsword damage to the target, plus an additional 1d8 slashing damage for every longsword they wield beyond the first (typically 5d8 slashing damage). Even on a failed attack, the marilith deals the damage from one longsword to the target, though they still miss completely on a critical failure. This counts toward the marilith's multiple attack penalty as a number of attacks equal to the number of longswords the pride demon wields.</p>"
+                    "name": "Skoncentrowane Natarcie",
+                    "description": "<p>Marilith atakuje jeden cel całą bronią, którą dzierży w dłoniach, zasypując go ciosami i niemal nie dając szans na unik. Wykonuje Atak długim mieczem. W razie sukcesu zadaje celowi obrażenia od długiego miecza oraz dodatkowe 1k8 obrażeń ciętych za każdy długi miecz, którym włada poza pierwszym (zwykle 5k8 obrażeń ciętych). Nawet w razie porażki zadaje celowi obrażenia od jednego długiego miecza, choć przy krytycznej porażce zupełnie chybia. Na potrzeby kary za wielokrotny atak liczy się to jako tyle ataków, iloma długimi mieczami włada ten demon pychy.</p>"
                 },
                 "Greater Constrict": {
                     "name": "Większe Zaciskanie",
                     "description": "<p>@Damage[(2d12+13)[bludgeoning]], @Check[fortitude|dc:39|basic|options:inflicts:unconscious]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.GreaterConstrict]</p>"
                 },
                 "Infuse Weapons": {
-                    "name": "Infuse Weapons",
-                    "description": "<p>Any weapon becomes a <em>+2 @UUID[Compendium.pf2e.equipment-srd.Item.KCQRFvUgbyclvOGi]{Greater Striking} weapon</em> made of cold iron and silver while a marilith wields it.</p>"
+                    "name": "Nasycenie Broni",
+                    "description": "<p>Dopóki marilith włada daną bronią, staje się ona <em>bronią +2 z @UUID[Compendium.pf2e.equipment-srd.Item.KCQRFvUgbyclvOGi]{Większą Runą Uderzeń}</em> wykonaną z zimnego żelaza i srebra.</p>"
                 },
                 "Warfare Lore": {
                     "name": "Wiedza o Wojskowości"
@@ -6833,7 +6833,7 @@
                     "name": "Premia statusowa +2 do wszystkich rzutów obronnych przeciwko magii"
                 },
                 "-2 to All Saves (If Heartstone is Lost)": {
-                    "name": "-2 do wszystkich rzutów obronnych (w przypadku utraty kamienia serca)"
+                    "name": "–2 do wszystkich rzutów obronnych (po utracie Kamienia Serca)"
                 },
                 "Abyssal Plague": {
                     "name": "Głębinowa Plaga",
@@ -7052,11 +7052,11 @@
                 },
                 "Captivating Adoration (At Will)": {
                     "name": "Captivating Adoration (At Will)",
-                    "description": "<p>You become intensely entrancing, and creatures are distracted by you as long as they remain within the area. You can exclude any creatures you choose from the effects. When a creature enters the area for the first time, it must attempt a Will saving throw. If a creature leaves and reenters, it uses the results of its original save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected and temporarily immune for 1 hour.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Zafascynowany} with you for its next action, then is temporarily immune for 1 hour.</p>\n<p><strong>Failure</strong> The creature is Fascinated with you.</p>\n<p><strong>Critical Failure</strong> The creature is Fascinated with you, and its attitude toward you improves by one step.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> Increase the size of the emanation by 15 feet.</p>"
+                    "description": "<p>Roztaczasz nieodparty urok osobisty, który rozprasza stworzenia, dopóki pozostają w obszarze. Możesz wyłączyć z działania zaklęcia dowolne stworzenia. Stworzenie wchodzące w aurę po raz pierwszy musi wykonać rzut obronny na Wolę. Gdy opuści obszar i wróci, obowiązuje wynik pierwotnego rzutu.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na stworzenie, które zyskuje tymczasową niewrażliwość na 1 godzinę.</p>\n<p><strong>Sukces</strong> Na czas swojej następnej akcji stworzenie zyskuje z twojego powodu stan @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Zafascynowany}, po czym staje się tymczasowo niewrażliwe na 1 godzinę.</p>\n<p><strong>Porażka</strong> Stworzenie jest tobą zafascynowane.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie jest tobą zafascynowane, a jego nastawienie do ciebie poprawia się o jeden stopień.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Zwiększ promień emanacji o 15 stóp.</p>"
                 },
                 "Delusional Pride (At Will)": {
                     "name": "Delusional Pride (At Will)",
-                    "description": "<p>You make the target overconfident, leading it to ascribe failure to external factors. If the target fails at an attack roll or skill check, it takes a -1 status penalty to attack rolls and skill checks until the end of its turn (or the end of its next turn, if it attempted the roll outside its turn). If the creature fails a second time while taking this penalty, the penalty increases to -2. The duration depends on the target's Will save. After attempting its save, the creature becomes temporarily immune for 24 hours.</p>\n<hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The duration is 1 round.</p>\n<p><strong>Failure</strong> The duration is 10 minutes.</p>\n<p><strong>Critical Failure</strong> The duration is 24 hours.</p>"
+                    "description": "<p>Wzbudzasz w celu taką pewność siebie, że własne porażki przypisuje czynnikom zewnętrznym. Jeśli cel poniesie porażkę w rzucie na atak lub teście umiejętności, do końca swojej tury otrzymuje karę statusową –1 do rzutów na atak i testów umiejętności (do końca swojej następnej tury, jeśli wykonał rzut poza własną turą). Jeśli w czasie obowiązywania kary poniesie drugą porażkę, kara wzrasta do –2. Czas działania zależy od wyniku rzutu obronnego celu na Wolę. Po wykonaniu rzutu stworzenie zyskuje tymczasową niewrażliwość na 24 godziny.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Efekt nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Efekt trwa 1 rundę.</p>\n<p><strong>Porażka</strong> Efekt trwa 10 minut.</p>\n<p><strong>Krytyczna Porażka</strong> Efekt trwa 24 godziny.</p>"
                 },
                 "Hideous Laughter": {
                     "name": "Upiorny Śmiech",
@@ -7064,7 +7064,7 @@
                 },
                 "Blind Ambition (At Will)": {
                     "name": "Blind Ambition (At Will)",
-                    "description": "<p>You strengthen a target's ambition, increase its resentment of allies, and make its allegiances more susceptible to change. The target must attempt a Will save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes a -1 status penalty to its saving throws and other defenses against attempts to Coerce it, Request something of it, or use mental effects to convince it to do something (such as a @UUID[Compendium.pf2e.spells-srd.Item.qwlh6aDgi86U3Q7H]{Sugestia} spell). This penalty applies only if the target is being encouraged to advance its own ambitions.</p>\n<p><strong>Failure</strong> As success, but the penalty is -2.</p>\n<p><strong>Critical Failure</strong> The target is overcome with ambition, taking whatever actions would advance its own agenda over those of anyone else, even without attempts to convince it.</p>",
+                    "description": "<p>Podsycasz ambicje celu i jego niechęć do sojuszników, przez co łatwiej mu zmienić stronę. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel otrzymuje karę statusową –1 do rzutów obronnych i innych form obrony przed próbami Przymuszenia, kierowanymi do niego Prośbami oraz efektami mentalnymi nakłaniającymi go do działania (takimi jak zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.qwlh6aDgi86U3Q7H]{Sugestia}). Kara ma zastosowanie tylko wtedy, gdy cel jest zachęcany do realizacji własnych ambicji.</p>\n<p><strong>Porażka</strong> Jak przy sukcesie, lecz kara wynosi –2.</p>\n<p><strong>Krytyczna Porażka</strong> Ambicja całkowicie owłada celem. Nawet bez niczyjej zachęty podejmuje on wszelkie działania, które pozwolą mu postawić własne zamierzenia ponad interesami innych.</p>",
                     "duration": "10 minut",
                     "target": "1 stworzenie"
                 },
@@ -7092,11 +7092,11 @@
                     "description": "<p>Quelaunt rzuca do trzech zaklęć wybranych spośród zaklęć wrodzonych woli i zaklęć emocjonalnych.</p>"
                 },
                 "Feed on Emotion": {
-                    "name": "Karmić się Emocjami",
+                    "name": "Żerowanie na Emocjach",
                     "description": "<p><strong>Frequency</strong> once per round</p>\n<hr />\n<p><strong>Effect</strong> The quelaunt feeds on the emotional unrest of a single creature within 30 feet that's under a harmful emotion effect. The target must succeed at a @Check[will|dc:37|traits:damaging-effect] save or take @Damage[4d10[mental]] damage and be @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony} for 1 round. If the target fails its saving throw, the quelaunt regains the same number of Hit Points and Feed on Emotion does not cost the quelaunt an action, allowing it to use another action this turn.</p>"
                 },
                 "Rapid Strikes": {
-                    "name": "Ataki Błyskawiczne",
+                    "name": "Błyskawiczne Ataki",
                     "description": "<p>The quelaunt makes three melee Strikes, each against a different target within reach. The multiple attack penalty applies to each attack, but increases only after all the attacks have been made.</p>"
                 },
                 "Spiral of Despair": {
@@ -7239,7 +7239,7 @@
                 },
                 "Frightful Presence": {
                     "name": "Przerażająca Obecność",
-                    "description": "<p>90 feet. @Check[will|dc:33|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
+                    "description": "<p>90 stóp. @Check[will|dc:33|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
                 },
                 "Breath Weapon": {
                     "name": "Zionięcie",
@@ -7387,7 +7387,7 @@
                 },
                 "Frightful Presence": {
                     "name": "Przerażająca Obecność",
-                    "description": "<p>90 feet. @Check[will|dc:33|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
+                    "description": "<p>90 stóp. @Check[will|dc:33|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
                 },
                 "Breath Weapon": {
                     "name": "Zionięcie",
@@ -7496,7 +7496,7 @@
                 },
                 "Fiery Body": {
                     "name": "Ogniste Ciało",
-                    "description": "<p>You become living flame, giving you fire immunity, resistance 10 to precision damage, and weakness 5 to cold and to water. Any creature that touches you or damages you with an unarmed attack or non-reach melee weapon takes 3d6 fire damage. Your unarmed attacks deal 1d4 additional fire damage, and your fire spells deal one additional die of fire damage (of the same damage die the spell uses). You can cast produce flame as an innate spell; the casting is reduced from 2 actions to 1. In fire form, you have a fly Speed of 40 feet and don't need to breathe.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.uIMaMzd6pcKmMNPJ]{Spell Effect: Fiery Body}</p>\n<hr />\n<p><strong>Heightened (9th)</strong> Creatures touching you take 4d6 fire damage instead of 3d6, your unarmed attacks deal 2d4 additional fire damage, and you have a fly Speed of 60 feet.</p>"
+                    "description": "<p>Stajesz się żywym płomieniem. Zyskujesz niewrażliwość na ogień, odporność 10 na obrażenia precyzyjne i podatność 5 na zimno i wodę. Każde stworzenie, które cię dotknie lub zada ci obrażenia atakiem bez broni albo bronią do walki wręcz bez cechy zasięg wręcz, otrzymuje 3k6 obrażeń od ognia. Twoje ataki bez broni zadają dodatkowo 1k4 obrażeń od ognia, a twoje zaklęcia ognia zadają dodatkową kość obrażeń od ognia o takim samym rozmiarze jak kość używana przez zaklęcie. Możesz rzucać Wywołanie Płomienia jako zaklęcie wrodzone. Koszt rzucenia spada z 2 akcji do 1. W ognistej formie masz Szybkość lotu 40 stóp i nie musisz oddychać.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.uIMaMzd6pcKmMNPJ]{Efekt Zaklęcia: Ogniste Ciało}</p>\n<hr />\n<p><strong>Wzmocnienie (9.)</strong> Dotykające cię stworzenia otrzymują 4k6 obrażeń od ognia zamiast 3k6, twoje ataki bez broni zadają 2k4 dodatkowe obrażenia od ognia, a twoja Szybkość lotu wynosi 60 stóp.</p>"
                 },
                 "Prismatic Spray": {
                     "name": "Pryzmatyczny Deszcz",
@@ -8121,10 +8121,10 @@
                     "target": "1 chętne stworzenie lub do 8 chętnych stworzeń trzymających się za ręce"
                 },
                 "Shape Stone (At Will)": {
-                    "name": "Kształtowanie Kamienia (Do woli)"
+                    "name": "Kształtowanie Kamienia (do woli)"
                 },
                 "Veil (Self Only)": {
-                    "name": "Veil (Self Only)",
+                    "name": "Zasłona (tylko na siebie)",
                     "description": "<p>Nadajesz celom wygląd innych stworzeń o takiej samej budowie ciała, podobnym wzroście i podobnej wadze. Różnica wzrostu nie może przekraczać 6 cali, a wagi – 50 funtów. Przebranie może ukryć tożsamość celów lub sprawić, że będą wyglądać na stworzenia innego pochodzenia, ale nie jest na tyle dokładne, by pozwolić im podszyć się pod konkretne osoby. Zaklęcie nie zmienia głosu, zapachu ani sposobu bycia. Wybierasz przebranie dla każdego celu z osobna. Możesz na przykład nadać jednemu celowi wygląd krasnoluda, a innemu elfa. Rzucenie Zasłony liczy się jako przygotowanie przebrania na potrzeby akcji Naśladowanie. Cele ignorują wszelkie kary okolicznościowe za upodabnianie się do odmiennych od siebie stworzeń. Do testów Oszustwa mających zapobiec przejrzeniu przebrania zyskują premię statusową +4 i dodają swój poziom, nawet jeśli nie mają treningu. Możesz Odwołać dowolne z tych przebrań lub wszystkie naraz.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zaklęcie zmienia też głosy i zapachy celów oraz zyskuje cechy „słuchowy” i „zapachowy”.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Każdy cel może przybrać wygląd dowolnego stworzenia swojego rozmiaru, nawet konkretnej osoby, o ile zdarzyło ci się ją wcześniej widzieć. Zaklęcie zmienia też głosy i zapachy celów oraz zyskuje cechy „słuchowy” i „zapachowy”.</p>",
                     "duration": "1 godzina",
                     "target": "na siebie"
@@ -8300,7 +8300,7 @@
                 },
                 "Frightful Presence": {
                     "name": "Przerażająca Obecność",
-                    "description": "<p>90 feet. @Check[will|dc:33|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
+                    "description": "<p>90 stóp. @Check[will|dc:33|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
                 },
                 "Wing Deflection": {
                     "name": "Odbicie Skrzydłem",
@@ -8429,7 +8429,7 @@
                 },
                 "Frightful Presence": {
                     "name": "Przerażająca Obecność",
-                    "description": "<p>90 feet. @Check[will|dc:33|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
+                    "description": "<p>90 stóp. @Check[will|dc:33|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
                 },
                 "Wing Deflection": {
                     "name": "Odbicie Skrzydłem",
