@@ -372,7 +372,7 @@
             "items": {
                 "Artisan's Tools": {
                     "name": "Narzędzia Rzemieślnika",
-                    "description": "<p>Do tworzenia przedmiotów z surowców za pomocą umiejętności Rzemiosło potrzebujesz odpowiednich narzędzi. Różne zestawy są potrzebne do różnych prac, co ustala Mistrz Gry; na przykład narzędzia kowalskie różnią się od narzędzi stolarza.</p>"
+                    "description": "<p>Tych narzędzi potrzebujesz do wytwarzania przedmiotów z surowców za pomocą Rzemiosła. MG określa, jakiego zestawu wymaga dana praca. Na przykład kowal używa innych narzędzi niż stolarz.</p>"
                 },
                 "Jaws": {
                     "name": "Szczęki"
@@ -514,7 +514,7 @@
                     "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Plane Shift (Self Only)": {
-                    "name": "Plane Shift (Self Only)",
+                    "name": "Przeniesienie Między Planami (tylko na siebie)",
                     "description": "<p>Ty i twoi sojusznicy przekraczacie bariery między planami egzystencji. Cele przenoszą się na inny plan, np. na Plan Ognia, do Podświata lub do Zewnętrznych Szczelin. Musisz mieć konkretne informacje o planie docelowym i użyć jako ogniska zaklęcia magicznego kamertonu wykonanego z materiału pochodzącego z tego planu. Kamertony do większości znanych planów są niepospolite, podobnie jak samo zaklęcie Przeniesienie Między Planami. Kamertony do mniej znanych planów i półplanów często są rzadkie. Zaklęcie jest bardzo nieprecyzyjne. Wybierz jeden z celów. Pojawiacie się w odległości 1k20 × 25 mil od miejsca, w którym ten cel zakończył swój ostatni pobyt na danym planie. Jeśli wszystkie cele podróżują tam po raz pierwszy, pojawiacie się w losowym miejscu na tym planie. Przeniesienie Między Planami nie zapewnia podróży powrotnej, choć ponowne rzucenie tego zaklęcia pozwala wrócić na poprzedni plan, o ile nie przeszkodzą wam wyjątkowe okoliczności.</p>",
                     "target": "na siebie"
                 },
@@ -1361,7 +1361,7 @@
                 },
                 "Grim Tendrils": {
                     "name": "Ponure Macki",
-                    "description": "<p>Tendrils of darkness curl out from your fingertips and race through the air. You deal 2d4 void damage and @Damage[(@item.level)[bleed]] damage to living creatures in the line. Each living creature in the line must attempt a Fortitude save.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half the void damage and no persistent bleed damage.</p>\n<p><strong>Failure</strong> The creature takes full damage.</p>\n<p><strong>Critical Failure</strong> The creature takes double void damage and double persistent bleed damage.</p><hr /><p><strong>Heightened (+1)</strong> The void damage increases by 2d4, and the persistent bleed damage increases by 1.</p>"
+                    "description": "<p>Z czubków twoich palców wystrzeliwują macki ciemności i wijąc się, mkną przez powietrze. Żywym stworzeniom na linii działania zaklęcia zadajesz 2k4 obrażeń od pustki i @Damage[(@item.level)[bleed]] obrażeń. Każde z tych stworzeń musi wykonać rzut obronny na Wytrwałość.</p><hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń od pustki i nie otrzymuje trwałych obrażeń od krwawienia.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia od pustki i podwójne trwałe obrażenia od krwawienia.</p><hr /><p><strong>Wzmocnienie (+1)</strong> Obrażenia od pustki wzrastają o 2k4, a trwałe obrażenia od krwawienia o 1.</p>"
                 },
                 "Prestidigitation": {
                     "name": "Kuglarstwo",
@@ -1754,7 +1754,7 @@
                 },
                 "Constrict": {
                     "name": "Zaciskanie",
-                    "description": "<p>@Damage[(1d8+6)[bludgeoning]], @Check[fortitude|dc:22|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
+                    "description": "<p>@Damage[(1d8+6)[bludgeoning]] obrażeń, @Check[fortitude|dc:22|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
                 },
                 "Retract": {
                     "name": "Odejmij",
@@ -1901,7 +1901,7 @@
                     "description": "<p>You shoot a blazing ray of light tinged with holy energy. Make a ranged spell attack. The ray deals 5d6 fire damage. If the target is a fiend or undead, you deal an extra 5d6 spirit damage.</p>\n<p>If the light passes through an area of magical darkness or targets a creature affected by magical darkness, <em>searing light</em> attempts to counteract the darkness. If you need to determine whether the light passes through an area of darkness, draw a line between yourself and the spell's target</p><hr /><p><strong>Critical Success</strong> The target takes double fire damage, as well as double spirit damage if a fiend or undead.</p>\n<p><strong>Success</strong> The target takes full damage</p><hr /><p><strong>Heightened (+1)</strong> The fire damage increases by 2d6, and the spirit damage against fiends and undead increases by 2d6.</p>\n<p>@Damage[((@item.level*2)-1)d6[spirit]]{Leveled Spirit Damage}</p>"
                 },
                 "Heal (At Will)": {
-                    "name": "Leczenie (Do woli)",
+                    "name": "Leczenie (do woli)",
                     "description": "<p>Kierujesz energią witalności, by leczyć żywych lub ranić nieumarłych. Jeśli celem jest żywe stworzenie, które się na to zgadza, przywracasz mu 1k8 PW. Jeśli celem jest nieumarły, zadajesz mu tyle samo obrażeń od witalności. Może on wykonać podstawowy rzut obronny na Wytrwałość. Od liczby akcji poświęconych na rzucenie zaklęcia zależą jego cele, zasięg, obszar i inne parametry.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatyczny)</strong> Zaklęcie ma zasięg dotykowy.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(werbalny, somatyczny)</strong> Zasięg zaklęcia wynosi 30 stóp. Jeśli leczysz żywe stworzenie, zwiększ liczbę przywracanych PW o 8.</p>\n<p><span class=\"action-glyph\">3</span> <strong>(materialny, somatyczny, werbalny)</strong> Rozpraszasz energię witalności w emanacji o promieniu 30 stóp. Zaklęcie obejmuje wszystkie żywe i nieumarłe stworzenia w tym obszarze.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Liczba przywracanych PW lub zadawane obrażenia wzrastają o 1k8. W wersji za 2 akcje liczba dodatkowo przywracanych PW wzrasta o 8.</p>"
                 },
                 "Light": {
@@ -1945,7 +1945,7 @@
         },
         "Guecubu": {
             "name": "Guecubu",
-            "publicNotes": "<p>Sometimes an individual performs acts of horror so unspeakable that the earth they walk on becomes imprinted by their evil. With such villains, even slaying them and scattering their bones can't rid the world of their vile presence. Their souls rise again as guecubus, gruesome skeletons made of scorched bones, rotting flesh, and befouled earth. Guecubus roams the land seeking those they deem responsible for their death.</p>\n<p>A guecubu remembers what was done to them, and the memories of their supposed mistreatment fuel their quest for revenge. Guecubus are well-equipped to exact such vengeance. Along with monstrous power and the ability to move through earth, they retain all the cunning they had in life. These creatures are known to kill their enemies one by one, leaving no trace of their presence behind save pebbles and dust.</p>",
+            "publicNotes": "<p>Czasem ktoś dopuszcza się tak niewysłowionych potworności, że jego zło odciska piętno na ziemi, po której stąpa. By uwolnić świat od plugawej obecności takiego złoczyńcy, nie wystarczy go zabić i rozrzucić jego kości. Jego dusza powraca jako guecubu, makabryczny szkielet ze zwęglonych kości, gnijącego ciała i splugawionej ziemi. Guecubu przemierza krainę w poszukiwaniu tych, których obwinia o swoją śmierć.</p>\n<p>Guecubu pamięta, co mu uczyniono, a wspomnienia rzekomych krzywd podsycają w nim żądzę zemsty. Ma wszelkie środki, by jej dokonać. Oprócz potwornej siły i zdolności poruszania się w ziemi zachowuje cały spryt, jakim odznaczał się za życia. Stworzenia te słyną z tego, że zabijają wrogów jednego po drugim, nie pozostawiając po sobie żadnych śladów oprócz kamyków i pyłu.</p>",
             "hpDetails": "leczenie pustką",
             "speedsDetails": "przenikanie przez ziemię",
             "items": {
@@ -1962,8 +1962,8 @@
                     "name": "Wyczucie Drgań (nieprecyzyjne) 60 stóp"
                 },
                 "Break Ground": {
-                    "name": "Break Ground",
-                    "description": "<p>The guecubu stomps, and the ground breaks and ripples in a @Template[emanation|distance:30], erupting in razor-sharp, crisscrossing spikes of rock that deal @Damage[3d8[piercing]|options:area-damage] damage to creatures in the area (@Check[reflex|dc:26|basic|options:area-effect] save).</p>\n<p>The area becomes difficult terrain and hazardous terrain, with each square dealing @Damage[3[piercing]] damage to a creature that moves through it. A guecubu is immune to these effects.</p>\n<p>Ground under the effects of a @UUID[Compendium.pf2e.spells-srd.Item.Dbd5W6G8U2vzWolN]{Konsekracja} ritual or a @UUID[Compendium.pf2e.spells-srd.Item.mpGCMTldMVa0pWYs]{Krąg Obrony} spell tuned against evil or chaos can't be affected by this ability.</p>"
+                    "name": "Rozdarcie Ziemi",
+                    "description": "<p>Guecubu tupie, a ziemia w obszarze @Template[emanation|distance:30] pęka i faluje. Wyrastają z niej krzyżujące się, ostre jak brzytwy skalne kolce, które zadają stworzeniom na tym obszarze @Damage[3d8[piercing]|options:area-damage] obrażeń (@Check[reflex|dc:26|basic|options:area-effect]).</p>\n<p>Obszar staje się jednocześnie trudnym i niebezpiecznym terenem. Każde pole zadaje @Damage[3[piercing]] obrażeń stworzeniu, które przez nie przechodzi. Guecubu jest niewrażliwy na te efekty.</p>\n<p>Zdolność ta nie działa na ziemię objętą rytuałem @UUID[Compendium.pf2e.spells-srd.Item.Dbd5W6G8U2vzWolN]{Konsekracja} ani zaklęciem @UUID[Compendium.pf2e.spells-srd.Item.mpGCMTldMVa0pWYs]{Krąg Obrony} wymierzonym w zło lub chaos.</p>"
                 },
                 "Earth Glide": {
                     "name": "Przenikanie przez Ziemię",
@@ -1974,8 +1974,8 @@
                     "description": "<p>When the guecubu successfully @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Shoves} a creature into a stone barrier, the target must succeed at a @Check[reflex|dc:26] save or become merged with the barrier, with the effects of @UUID[Compendium.pf2e.spells-srd.Item.vh1RpbWfqdNC4L3P]{Jedność z Kamieniem} until the target [[/act escape dc=26]]{Escapes}.</p>"
                 },
                 "Wrathful Misfortune": {
-                    "name": "Wrathful Misfortune",
-                    "description": "<p>A creature damaged by a guecubu must succeed at a @Check[will|dc:26] save or become cursed with consummate bad luck. The creature becomes @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2}.</p>\n<p>Each time that creature rolls initiative, on their next roll they must roll twice and use the worse result; this is a misfortune effect.</p>"
+                    "name": "Gniewny Pech",
+                    "description": "<p>Stworzenie, któremu guecubu zada obrażenia, musi zdać rzut obronny @Check[will|dc:26]. W przeciwnym razie spada na nie klątwa wyjątkowego pecha i zyskuje ono stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2}.</p>\n<p>Za każdym razem, gdy stworzenie rzuca na inicjatywę, przy następnym rzucie musi rzucić dwukrotnie i użyć gorszego wyniku. Jest to efekt pecha.</p>"
                 }
             }
         },
@@ -2353,7 +2353,7 @@
                     "description": "<p>Magicznie tłumisz agresję stworzeń w obszarze. Każde z nich musi wykonać rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie traci ochotę do walki i otrzymuje karę statusową –1 do rzutów na atak.</p>\n<p><strong>Porażka</strong> Zaklęcie tłumi wszystkie efekty emocji, które miałyby wpłynąć na stworzenie. Stworzenie nie może podejmować wrogich działań. Jeśli jakiekolwiek inne stworzenie podejmie wobec niego wrogie działanie, Uspokojenie Emocji przestaje na nie działać.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, lecz wrogie działania wobec celu nie kończą efektu.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Qr5rgoZvI4KmFY0N]{Efekt Zaklęcia: Uspokojenie}</p>"
                 },
                 "Detect Alignment (At Will)": {
-                    "name": "Detect Alignment (At Will)",
+                    "name": "Wykrycie Charakteru (do woli)",
                     "description": "<p>Twoje oczy rozbłyskują, gdy wyczuwasz aury charakteru. Wybierz chaos, zło, dobro lub praworządność. Wykrywasz aury odpowiadające wybranemu aspektowi charakteru. Dowiadujesz się jedynie, czy są obecne. Możesz pominąć stworzenia i efekty, o których wiesz, że mają taki charakter.</p>\n<p>Aurę charakteru mają tylko stworzenia na poziomie 6. lub wyższym. To ograniczenie nie dotyczy postaci rzucających zaklęcia boskie, nieumarłych ani istot ze Sfery Zewnętrznej.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Poznajesz położenie i siłę każdej aury.</p>"
                 },
                 "Gust of Wind": {
@@ -2380,11 +2380,11 @@
                     "name": "Telepatia 100 stóp"
                 },
                 "Deflecting Gale": {
-                    "name": "Deflecting Gale",
-                    "description": "<p><strong>Trigger</strong> The kirin is targeted with a ranged Strike</p>\n<hr />\n<p><strong>Effect</strong> The kirin intensifies the wind around themself, gaining a +4 circumstance bonus to AC against the triggering attack.</p>"
+                    "name": "Wicher Odbijający Pociski",
+                    "description": "<p><strong>Wyzwalacz</strong> Kirin staje się celem Ataku dystansowego.</p>\n<hr />\n<p><strong>Efekt</strong> Kirin wzmaga wiatr wokół siebie, zyskując premię okolicznościową +4 do KP przeciwko atakowi, który wyzwolił reakcję.</p>"
                 },
                 "Peaceful Aura": {
-                    "name": "Peaceful Aura",
+                    "name": "Aura Pokoju",
                     "description": "<p>60 feet. Creatures within a kirin's peaceful aura attempting to use a hostile action must first attempt a @Check[will|dc:22] save; on a failure, the hostile action is disrupted.</p>\n<p>If a creature in the aura successfully uses a hostile action, it's temporarily immune to peaceful aura for 24 hours, and while it's temporarily immune, other creatures in the kirin's peaceful aura can perform hostile actions toward it without needing to attempt a Will save.</p>\n<p>A kirin can select creatures within their aura that can use hostile actions without needing to attempt a Will save.</p>"
                 },
                 "Breath Weapon": {
@@ -2392,7 +2392,7 @@
                     "description": "<p>The kirin breathes fire in a @Template[cone|distance:30], dealing @Damage[8d6[fire]|options:area-damage] damage (@Check[reflex|dc:25|basic|options:area-effect] save).</p>\n<p>The kirin can't use Breath Weapon again for [[/gmr 1d4 #Recharge Breath Weapon]]{1d4 rounds}.</p>"
                 },
                 "Rearing Thrust": {
-                    "name": "Rearing Thrust",
+                    "name": "Pchnięcie z Rozbiegu",
                     "description": "<p>The kirin rushes forward, rears up on their hind legs, and descends upon their target with their horn. The kirin Strides and makes a horn Strike. If this Strike hits, it deals an additional 1d8 damage, and the target is knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
                 }
             }
@@ -2441,7 +2441,7 @@
         },
         "Kongamato": {
             "name": "Kongamato",
-            "publicNotes": "<p>Though they resemble pterosaurs and hail from a similar era, kongamatos are actually a primeval branch of dragonkind. They aren't particularly intelligent and lack the powerful magical abilities that many of their dragon kindred command, but a kongamato has a supernaturally strong beak that can punch through incredibly dense substances. While this beak might seem like a valuable trophy for hunters, its magic dies with the kongamato, and all attempts to integrate them into weapons have failed.</p>\n<p>Though they dwell in swamps and other still waters, kongamatos prefer to hunt in rivers and streams, since running water delivers new prey on a regular basis. The predators hunt everything, and they are well aware their powerful beaks can sink boats and rafts. They even possess a semblance of draconic greed. While they care little for the material wealth or societal power, kongamatos claim large hunting territories, violently attacking any would-be rivals and ravenously slaughtering large animals in their territory, leaving carcasses half-eaten with little regard for whether they'll still have meals in the future.</p>\n<p>When a kongamato claims a territory that encapsulates a community, the people there have no choice but to hunt down the vicious predator or hire adventurers to do so on their behalf. Kongamatos' hunger is such that a single one can devastate entire herds of livestock and threaten the safety of the entire community. Unlike their draconic relatives, kongamatos ignore attempts to bargain with them, and efforts to appease them through regular sacrifices have no effect.</p>",
+            "publicNotes": "<p>Choć kongamato przypominają pterozaury i pochodzą z podobnej epoki, w istocie stanowią pradawną gałąź smoczego rodu. Nie grzeszą inteligencją i brakuje im potężnych zdolności magicznych, jakimi włada wielu ich smoczych krewniaków, za to mają nadnaturalnie mocne dzioby zdolne przebić nawet niezwykle zwarte materiały. Choć taki dziób może wydawać się myśliwym cennym trofeum, jego magia ginie wraz z kongamato i wszelkie próby wykorzystania go do wyrobu broni kończyły się niepowodzeniem.</p>\n<p>Kongamato żyją na bagnach i w innych wodach stojących, ale najchętniej polują w rzekach i strumieniach, bo nurt regularnie przynosi nową zdobycz. Polują na wszystko i doskonale wiedzą, że ich potężne dzioby mogą zatapiać łodzie i tratwy. Przejawiają nawet coś na kształt smoczej chciwości. Niewiele obchodzą je bogactwa czy wpływy, za to zagarniają rozległe tereny łowieckie, zaciekle atakują potencjalnych rywali i żarłocznie wybijają duże zwierzęta na swoim terytorium. Porzucają na wpół zjedzone ścierwa, nie troszcząc się o to, czy starczy im pożywienia na przyszłość.</p>\n<p>Gdy w granicach terytorium kongamato znajdzie się osada, mieszkańcom pozostaje wytropić i zabić okrutnego drapieżnika lub nająć w tym celu poszukiwaczy przygód. Głód kongamato jest tak wielki, że jeden osobnik potrafi zdziesiątkować całe stada zwierząt gospodarskich i zagrozić bezpieczeństwu całej osady. W odróżnieniu od swych smoczych krewniaków kongamato ignorują próby negocjacji, a nawet regularne składanie ofiar nie jest w stanie ich udobruchać.</p>",
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "items": {
                 "Beak": {
@@ -2461,15 +2461,15 @@
                     "description": "<p>Tail only</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.AttackOfOpportunity]</p>"
                 },
                 "Boat Breaker": {
-                    "name": "Boat Breaker",
-                    "description": "<p>A kongamato's beak is supernaturally hard. Their beak Strikes ignore half the Hardness of any object they hit.</p>"
+                    "name": "Niszczyciel Łodzi",
+                    "description": "<p>Dziób kongamato jest nadnaturalnie twardy. Ataki dziobem ignorują połowę Twardości trafionych przedmiotów.</p>"
                 },
                 "Flying Strafe": {
-                    "name": "Latający Ostrzał",
-                    "description": "<p>The kongamato Flies up to their fly Speed and makes two wing Strikes at any point during that movement. Each Strike must target a different creature.</p>"
+                    "name": "Atak z Powietrza",
+                    "description": "<p>Kongamato wykonuje Latanie na odległość do swojej Szybkości lotu, a w dowolnym momencie tego ruchu wykonuje dwa Ataki skrzydłem. Każdy Atak musi być wymierzony w inne stworzenie.</p>"
                 },
                 "Wailing Dive": {
-                    "name": "Wailing Dive",
+                    "name": "Zawodzące Pikowanie",
                     "description": "<p>The kongamato Flies while emitting a terrifying screech. Each creature the kongamato flies over must succeed at a @Check[will|dc:30] save or become @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1} (@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2} on a critical failure).</p>\n<p>After attempting their saves, the creatures are temporarily immune for 1 hour. At the end of their movement, the kongamato can make a beak Strike.</p>"
                 }
             }
@@ -2599,7 +2599,7 @@
                     "description": "<p>120 feet. @Check[will|dc:42|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
                 },
                 "Limited Immortality": {
-                    "name": "Limited Immortality",
+                    "name": "Ograniczona Nieśmiertelność",
                     "description": "<p>Though Krampus still needs to eat, drink, and sleep, he doesn't age and can't die of old age. If Krampus is killed, a new Krampus forms elsewhere in the world after a year's time.</p>\n<p>The new Krampus retains the memories of the previous iteration and likely holds a grudge against whoever killed him the year before. If a method to disrupt this cycle exists, it has yet to be discovered by mortals.</p>"
                 },
                 "Capture": {
@@ -2801,12 +2801,12 @@
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko witalności",
             "items": {
                 "Scroll of Confusion (Level 4)": {
-                    "name": "Scroll of Confusion (Level 4)",
-                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.LiGbewa9pO0yjbsY]{Dezorientacja}</p><hr /><p>Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.</p>\n<p>To Cast a Spell from a scroll, the spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack roll and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).</p>\n<p>Any physical material components and costs are provided when a scroll is created, so you don't need to provide them when Casting a Spell from a scroll. You must replace any required material component for that spell with a somatic component. If the spell requires a focus, you must have that focus to Cast the Spell from a scroll.</p>\n<hr />\n<p><em>Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.</em></p>"
+                    "name": "Zwój Dezorientacji (poziom 4)",
+                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.LiGbewa9pO0yjbsY]{Dezorientacja}</p><hr /><p>Aby Rzucić Zaklęcie ze zwoju, trzymaj zwój w jednej ręce i aktywuj go za pomocą aktywności Rzucanie Zaklęcia. Poświęć na to tyle akcji, ile zwykle wymaga dane zaklęcie.</p>\n<p>Możesz Rzucić ze zwoju tylko Zaklęcie znajdujące się na twojej liście zaklęć. To ty Rzucasz Zaklęcie, więc używasz własnego rzutu na atak zaklęciem i własnego ST zaklęć. Zaklęcie zyskuje też cechę odpowiadającą twojej tradycji (tajemną, boską, okultystyczną lub pierwotną).</p>\n<p>Wszystkie fizyczne składniki materialne i koszty uwzględnia się przy tworzeniu zwoju, więc podczas Rzucania Zaklęcia ze zwoju już ich nie zapewniasz. Każdy wymagany składnik materialny musisz zastąpić składnikiem somatycznym. Jeśli zaklęcie wymaga lokusu, musisz go mieć, by Rzucić Zaklęcie ze zwoju.</p>\n<hr />\n<p><em>Aby utworzyć zwój lub różdżkę z określonym zaklęciem, przeciągnij je z kompendium lub przeglądarki kompendiów do ekwipunku postaci gracza, bohatera niezależnego lub pojemnika z łupami.</em></p>"
                 },
                 "Scroll of Fly (Level 4)": {
-                    "name": "Scroll of Fly (Level 4)",
-                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.A2JfEKe6BZcTG1S8]{Lot}</p><hr /><p>Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.</p>\n<p>To Cast a Spell from a scroll, the spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack roll and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).</p>\n<p>Any physical material components and costs are provided when a scroll is created, so you don't need to provide them when Casting a Spell from a scroll. You must replace any required material component for that spell with a somatic component. If the spell requires a focus, you must have that focus to Cast the Spell from a scroll.</p>\n<hr />\n<p><em>Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.</em></p>"
+                    "name": "Zwój Lotu (poziom 4)",
+                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.A2JfEKe6BZcTG1S8]{Lot}</p><hr /><p>Aby Rzucić Zaklęcie ze zwoju, trzymaj zwój w jednej ręce i aktywuj go za pomocą aktywności Rzucanie Zaklęcia. Poświęć na to tyle akcji, ile zwykle wymaga dane zaklęcie.</p>\n<p>Możesz Rzucić ze zwoju tylko Zaklęcie znajdujące się na twojej liście zaklęć. To ty Rzucasz Zaklęcie, więc używasz własnego rzutu na atak zaklęciem i własnego ST zaklęć. Zaklęcie zyskuje też cechę odpowiadającą twojej tradycji (tajemną, boską, okultystyczną lub pierwotną).</p>\n<p>Wszystkie fizyczne składniki materialne i koszty uwzględnia się przy tworzeniu zwoju, więc podczas Rzucania Zaklęcia ze zwoju już ich nie zapewniasz. Każdy wymagany składnik materialny musisz zastąpić składnikiem somatycznym. Jeśli zaklęcie wymaga lokusu, musisz go mieć, by Rzucić Zaklęcie ze zwoju.</p>\n<hr />\n<p><em>Aby utworzyć zwój lub różdżkę z określonym zaklęciem, przeciągnij je z kompendium lub przeglądarki kompendiów do ekwipunku postaci gracza, bohatera niezależnego lub pojemnika z łupami.</em></p>"
                 },
                 "Jaws": {
                     "name": "Szczęki"
@@ -3199,7 +3199,7 @@
                 },
                 "Tangling Creepers": {
                     "name": "Splątane Pnącza",
-                    "description": "<p>Dense, twitching creepers sprout from every surface and fill any bodies of water in the area. Any creature moving on the land, or Climbing or Swimming within the creepers, takes a –10-foot circumstance penalty to its Speeds while in the area. Once per round, you can make a vine lash out from any square within the expanse of creepers by using a single action, which has the concentrate trait. This vine has a 15-foot reach. Make a melee spell attack roll against the target; on a success, the vine pulls the target into the creepers and makes it @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} for 1 round or until the creature Escapes (against your spell DC), whichever comes first.</p>"
+                    "description": "<p>Ze wszystkich powierzchni wyrastają gęste, drgające pnącza, które wypełniają też wszystkie zbiorniki wodne w obszarze. Każde stworzenie poruszające się po lądzie, Wspinające się lub Pływające wśród pnączy otrzymuje na tym obszarze karę okolicznościową –10 stóp do swoich Szybkości. Raz na rundę możesz poświęcić jedną akcję z cechą koncentracja, by smagnąć pnączem z dowolnego pola porośniętego pnączami. Jego zasięg wynosi 15 stóp. Wykonaj rzut na atak wręcz zaklęciem przeciwko celowi. Przy sukcesie pnącze wciąga cel w gęstwinę, a cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} na 1 rundę lub do chwili, gdy się Uwolni (przeciwko twojemu ST zaklęć), zależnie od tego, co nastąpi wcześniej.</p>"
                 },
                 "True Seeing (Constant)": {
                     "name": "Prawdziwe Widzenie (stałe)",
@@ -3212,7 +3212,7 @@
                     "target": "1 pojemnik lub obszar 10 na 10 stóp"
                 },
                 "Detect Alignment (At Will)": {
-                    "name": "Detect Alignment (At Will)",
+                    "name": "Wykrycie Charakteru (do woli)",
                     "description": "<p>Twoje oczy rozbłyskują, gdy wyczuwasz aury charakteru. Wybierz chaos, zło, dobro lub praworządność. Wykrywasz aury odpowiadające wybranemu aspektowi charakteru. Dowiadujesz się jedynie, czy są obecne. Możesz pominąć stworzenia i efekty, o których wiesz, że mają taki charakter.</p>\n<p>Aurę charakteru mają tylko stworzenia na poziomie 6. lub wyższym. To ograniczenie nie dotyczy postaci rzucających zaklęcia boskie, nieumarłych ani istot ze Sfery Zewnętrznej.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Poznajesz położenie i siłę każdej aury.</p>"
                 },
                 "Electrical Blast": {
@@ -3257,8 +3257,8 @@
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Inspire Defense": {
-                    "name": "Inspire Defense",
-                    "description": "<p>You inspire yourself and your allies to protect themselves more effectively. You and all allies in the area gain a +1 status bonus to AC and saving throws, as well as resistance equal to half the spell's rank to physical damage.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.DLwTvjjnqs2sNGuG]{Spell Effect: Rallying Anthem}</p>"
+                    "name": "Inspirująca Obrona",
+                    "description": "<p>Zagrzewasz siebie i sojuszników do skuteczniejszej obrony. Ty i wszyscy sojusznicy w obszarze zyskujecie premię statusową +1 do KP i rzutów obronnych oraz odporność na obrażenia fizyczne równą połowie rangi zaklęcia.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.DLwTvjjnqs2sNGuG]{Efekt Zaklęcia: Jednoczący Hymn}</p>"
                 },
                 "Inspire Courage": {
                     "name": "Natchnienie Odwagą"
@@ -3337,7 +3337,7 @@
                 },
                 "Fabricated Truth": {
                     "name": "Sfabrykowana Prawda",
-                    "description": "<p>Choose a single statement you want the targets to believe. The fact could be narrow, such as \"a dragon is circling overhead and wants to kill me\"; wide-reaching, such as \"all humanoids are disguised abominations\"; or conceptual, such as \"if I don't live a kinder life, I'll be punished in the afterlife.\" The targets' experiences color how they react to this \"truth\" and how their behavior changes. If the statement changes what they perceive, they treat the change as a sudden revelation.</p>\n<p>The effect of the spell depends on the targets' Will saves. If a target is already subject to <em>fabricated truth</em>, your spell tries to counteract it. If the counteract check fails, the outcome of the target's saving throw can't be worse than a success.</p>\n<hr />\n<p><strong>Critical Success</strong> The target doesn't believe the statement, and it knows you tried to trick it.</p>\n<p><strong>Success</strong> The target doesn't believe the statement or realize you tried to trick it.</p>\n<p><strong>Failure</strong> The target believes the statement for a duration of 1 week.</p>\n<p><strong>Critical Failure</strong> The target believes the statement with unlimited duration.</p>"
+                    "description": "<p>Wybierz jedno stwierdzenie, w które mają uwierzyć cele. Może dotyczyć konkretnej sytuacji („Nad głową krąży smok i chce mnie zabić”), mieć szeroki zasięg („Wszystkie humanoidy to potworności w przebraniu”) albo wyrażać abstrakcyjną ideę („Jeśli nie zacznę żyć życzliwiej, po śmierci spotka mnie kara”). Doświadczenia celów wpływają na ich reakcję na tę „prawdę” i na zmianę ich zachowania. Jeśli stwierdzenie zmienia to, co postrzegają, odbierają tę zmianę jako nagłe objawienie.</p>\n<p>Efekt zaklęcia zależy od wyników rzutów obronnych celów na Wolę. Jeśli cel jest już pod wpływem <em>sfabrykowanej prawdy</em>, twoje zaklęcie próbuje jej przeciwdziałać. Przy porażce w teście przeciwdziałania wynik rzutu obronnego celu nie może być gorszy niż sukces.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel nie wierzy w stwierdzenie i wie, że próbujesz go oszukać.</p>\n<p><strong>Sukces</strong> Cel nie wierzy w stwierdzenie i nie zdaje sobie sprawy z próby oszustwa.</p>\n<p><strong>Porażka</strong> Cel wierzy w stwierdzenie przez 1 tydzień.</p>\n<p><strong>Krytyczna Porażka</strong> Cel wierzy w stwierdzenie bezterminowo.</p>"
                 },
                 "Foresight": {
                     "name": "Przewidywanie",
@@ -3519,7 +3519,7 @@
                     "name": "Zaklęcia Ki Mnicha"
                 },
                 "Wholeness of Body": {
-                    "name": "Wholeness of Body"
+                    "name": "Pełnia Ciała"
                 },
                 "Ki Rush": {
                     "name": "Pęd Ki",
@@ -3579,7 +3579,7 @@
                     "name": "Pazur"
                 },
                 "Lithe": {
-                    "name": "Gibki",
+                    "name": "Gibkość",
                     "description": "<p>A megalictis treats any tight space it can barely fit its head in or wider as difficult terrain and doesn't need to @UUID[Compendium.pf2e.actionspf2e.Item.kMcV8e5EZUxa6evt]{Przeciskanie się} to move through it.</p>"
                 },
                 "Constrict": {
@@ -4566,7 +4566,7 @@
                 },
                 "Grim Tendrils": {
                     "name": "Ponure Macki",
-                    "description": "<p>Tendrils of darkness curl out from your fingertips and race through the air. You deal 2d4 void damage and @Damage[(@item.level)[bleed]] damage to living creatures in the line. Each living creature in the line must attempt a Fortitude save.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half the void damage and no persistent bleed damage.</p>\n<p><strong>Failure</strong> The creature takes full damage.</p>\n<p><strong>Critical Failure</strong> The creature takes double void damage and double persistent bleed damage.</p><hr /><p><strong>Heightened (+1)</strong> The void damage increases by 2d4, and the persistent bleed damage increases by 1.</p>"
+                    "description": "<p>Z czubków twoich palców wystrzeliwują macki ciemności i wijąc się, mkną przez powietrze. Żywym stworzeniom na linii działania zaklęcia zadajesz 2k4 obrażeń od pustki i @Damage[(@item.level)[bleed]] obrażeń. Każde z tych stworzeń musi wykonać rzut obronny na Wytrwałość.</p><hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń od pustki i nie otrzymuje trwałych obrażeń od krwawienia.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia od pustki i podwójne trwałe obrażenia od krwawienia.</p><hr /><p><strong>Wzmocnienie (+1)</strong> Obrażenia od pustki wzrastają o 2k4, a trwałe obrażenia od krwawienia o 1.</p>"
                 },
                 "Mage Hand": {
                     "name": "Magiczna Dłoń",
@@ -4586,8 +4586,8 @@
                     "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.ksLCg62cLOojw3gN]{Planarna Więź}</p><hr /><p>Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.</p>\n<p>To Cast a Spell from a scroll, the spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack roll and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).</p>\n<p>Any physical material components and costs are provided when a scroll is created, so you don't need to provide them when Casting a Spell from a scroll. You must replace any required material component for that spell with a somatic component. If the spell requires a focus, you must have that focus to Cast the Spell from a scroll.</p>\n<hr />\n<p><em>Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.</em></p>"
                 },
                 "Scroll of Fly (Level 4)": {
-                    "name": "Scroll of Fly (Level 4)",
-                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.A2JfEKe6BZcTG1S8]{Lot}</p><hr /><p>Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.</p>\n<p>To Cast a Spell from a scroll, the spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack roll and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).</p>\n<p>Any physical material components and costs are provided when a scroll is created, so you don't need to provide them when Casting a Spell from a scroll. You must replace any required material component for that spell with a somatic component. If the spell requires a focus, you must have that focus to Cast the Spell from a scroll.</p>\n<hr />\n<p><em>Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.</em></p>"
+                    "name": "Zwój Lotu (poziom 4)",
+                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.A2JfEKe6BZcTG1S8]{Lot}</p><hr /><p>Aby Rzucić Zaklęcie ze zwoju, trzymaj zwój w jednej ręce i aktywuj go za pomocą aktywności Rzucanie Zaklęcia. Poświęć na to tyle akcji, ile zwykle wymaga dane zaklęcie.</p>\n<p>Możesz Rzucić ze zwoju tylko Zaklęcie znajdujące się na twojej liście zaklęć. To ty Rzucasz Zaklęcie, więc używasz własnego rzutu na atak zaklęciem i własnego ST zaklęć. Zaklęcie zyskuje też cechę odpowiadającą twojej tradycji (tajemną, boską, okultystyczną lub pierwotną).</p>\n<p>Wszystkie fizyczne składniki materialne i koszty uwzględnia się przy tworzeniu zwoju, więc podczas Rzucania Zaklęcia ze zwoju już ich nie zapewniasz. Każdy wymagany składnik materialny musisz zastąpić składnikiem somatycznym. Jeśli zaklęcie wymaga lokusu, musisz go mieć, by Rzucić Zaklęcie ze zwoju.</p>\n<hr />\n<p><em>Aby utworzyć zwój lub różdżkę z określonym zaklęciem, przeciągnij je z kompendium lub przeglądarki kompendiów do ekwipunku postaci gracza, bohatera niezależnego lub pojemnika z łupami.</em></p>"
                 },
                 "Blade-Leg": {
                     "name": "Blade-Leg"
@@ -4699,7 +4699,7 @@
                     "description": "<p>@Check[reflex|dc:28|options:damaging-effect,inflicts:grabbed,inflicts:slowed], @Damage[2d8[force],4d4[fire]] damage, [[/act escape dc=28]], Rupture 20</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Engulf]</p>"
                 },
                 "Unstable Magic": {
-                    "name": "Unstable Magic",
+                    "name": "Niestabilna Magia",
                     "description": "<p>A roiling incant is as much a mass of unstable magic as it is a creature. Is isn't living or undead, nor is it even a construct. It can't be healed or @UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{Repaired} and is destroyed at 0 Hit Points, though it naturally recovers a number of Hit Points equal to its level × its Constitution modifier (@Damage[54[healing]] for most roiling incants) each day.</p>\n<p>Each time a roiling incant casts one of its non-cantrip spells, it drains its own magic to do so, taking @Damage[5[force]] damage.</p>"
                 }
             }
@@ -4815,8 +4815,8 @@
         },
         "Scalescribe": {
             "name": "Scalescribe",
-            "publicNotes": "<p>Often seen at the sides of spellcasters, scalescribes are tiny, snakelike creatures with numerous hands that usually hold a multitude of fountain pens in various ink colors. The words scrawled across their bodies shift depending on what texts they've encountered recently. Scalescribes have a fondness for language, especially magical language, and make their homes in libraries or other places of learning.</p>",
-            "allSavesBonus": "+2 statusu do wszystkich rzutów obronnych przeciwko efektom językowym",
+            "publicNotes": "<p>Łuskowaci skrybowie to maleńkie, wężowate stworzenia o wielu dłoniach, w których zwykle trzymają mnóstwo wiecznych piór napełnionych atramentami w różnych kolorach. Często można ich zobaczyć u boku osób rzucających zaklęcia. Słowa nabazgrane na ich ciałach zmieniają się zależnie od tego, na jakie teksty ostatnio natrafili. Łuskowaci skrybowie uwielbiają język, zwłaszcza język magii, i osiedlają się w bibliotekach lub innych ośrodkach nauki.</p>",
+            "allSavesBonus": "premia statusowa +2 do wszystkich rzutów obronnych przeciwko efektom językowym",
             "items": {
                 "Arcane Innate Spells": {
                     "name": "Tajemne Zaklęcia Wrodzone"
@@ -4842,25 +4842,25 @@
                     "description": "<p>Na wybranym stworzeniu lub przedmiocie umieszczasz swój niepowtarzalny magiczny znak o powierzchni około 1 cala kwadratowego. Nie wyrządza to żadnej szkody. Znak może być widoczny lub niewidoczny. Możesz go ukryć lub uwidocznić, dotykając celu w ramach akcji Interakcja. Znak można zmyć lub zeskrobać w ciągu 5 minut. Na stworzeniu znak samoistnie zanika w ciągu tygodnia. Im wyższa ranga wzmocnionego zaklęcia, tym dłużej utrzymuje się znak.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Znak znika po 1 miesiącu.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Znak znika po 1 roku.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Znak nigdy nie zanika.</p>"
                 },
                 "Fountain Pen": {
-                    "name": "Fountain Pen"
+                    "name": "Wieczne Pióro"
                 },
                 "Morpheme Glyph": {
-                    "name": "Morpheme Glyph"
+                    "name": "Glif Morfemu"
                 },
                 "Mage Bond": {
-                    "name": "Mage Bond",
-                    "description": "<p>After performing a 1-hour ritual, a scalescribe can bond with one willing creature capable of Casting Spells.</p>\n<p>The scalescribe can @UUID[Compendium.pf2e.actionspf2e.Item.HCl3pzVefiv9ZKQW]{Wsparcie} their bonded caster in @UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]{Crafting} a scroll, and they can make their Transcribed spell available to the caster so long as the spell is of the caster's tradition.</p>\n<p>A bonded prepared caster can prepare the spell. A bonded spontaneous caster can add the spell to their spell repertoire during their daily preparations, and it remains as long as the Transcribed scroll exists.</p>"
+                    "name": "Więź z Magiem",
+                    "description": "<p>Po odprawieniu rytuału trwającego 1 godzinę łuskowaty skryba może nawiązać więź z jednym chętnym stworzeniem zdolnym do Rzucania Zaklęć.</p>\n<p>Łuskowaty skryba może zapewnić związanemu z nim magowi @UUID[Compendium.pf2e.actionspf2e.Item.HCl3pzVefiv9ZKQW]{Wsparcie} przy wykonywaniu akcji @UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]{Wytwarzanie} zwoju. Może mu też udostępnić przepisane przez siebie zaklęcie, o ile należy ono do tradycji maga.</p>\n<p>Jeśli związany ze skrybą mag przygotowuje zaklęcia, może przygotować to zaklęcie. Jeśli rzuca zaklęcia spontanicznie, może podczas codziennych przygotowań dodać to zaklęcie do swojego repertuaru. Pozostaje ono w repertuarze, dopóki istnieje przepisany zwój.</p>"
                 },
                 "+2 Status Bonus on Saves vs. Linguistic Effects": {
-                    "name": "+2 Statusu do wszystkich Rzutów Obronnych przeciwko Efektom Językowym"
+                    "name": "Premia statusowa +2 do rzutów obronnych przeciwko efektom językowym"
                 },
                 "Transcribe": {
-                    "name": "Transcribe",
-                    "description": "<p><strong>Trigger</strong> Another creature targets the scalescribe with a spell requiring verbal components</p>\n<hr />\n<p><strong>Effect</strong> The scalescribe attempts to copy the incantation onto a scroll by attempting a counteract check (counteract rank 2, counteract modifier [[/r 1d20+10 #Counteract]]{+10}) with the following effects instead of the normal effects of counteracting. The spell still affects the scalescribe, regardless of the results of this check.</p>\n<p>The scalescribe can Cast a Spell from any scroll they Transcribe as if it were on their spell list. Transcribing a new scroll renders any previously Transcribed scroll inert.</p>\n<hr />\n<p><strong>Critical Success</strong> If the triggering spell's rank was no more than 3 higher than the scalescribe's counteract rank, the scalescribe captures a copy of the spell in a scroll that appears in their hand. This scroll can be used normally but fades after 24 hours if not used before then.</p>\n<p><strong>Success</strong> As critical success, but only if the spell's rank is no more than 1 higher than the scalescribe's counteract rank.</p>\n<p><strong>Failure</strong> As critical success, but only if the spell's rank is lower than the scalescribe's counteract rank.</p>\n<p><strong>Critical Failure</strong> The scalescribe fails to copy the spell.</p>"
+                    "name": "Przepisanie",
+                    "description": "<p><strong>Wyzwalacz</strong> Inne stworzenie obiera łuskowatego skrybę za cel zaklęcia wymagającego składników werbalnych.</p>\n<hr />\n<p><strong>Efekt</strong> Łuskowaty skryba próbuje przepisać inkantację na zwój. Wykonuje test przeciwdziałania (ranga przeciwdziałania 2, modyfikator przeciwdziałania [[/r 1d20+10 #Przeciwdziałanie]]{+10}), który zamiast zwykłych efektów przeciwdziałania daje poniższe efekty. Niezależnie od wyniku testu zaklęcie nadal działa na łuskowatego skrybę.</p>\n<p>Łuskowaty skryba może użyć akcji Rzuć Zaklęcie z dowolnego zwoju utworzonego za pomocą Przepisania, tak jakby zaklęcie znajdowało się na jego liście zaklęć. Przepisanie nowego zwoju pozbawia mocy wszystkie poprzednio przepisane zwoje.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Jeśli ranga zaklęcia, które wywołało reakcję, nie przekraczała rangi przeciwdziałania łuskowatego skryby o więcej niż 3, skryba utrwala kopię zaklęcia na zwoju, który pojawia się w jego dłoni. Zwoju można używać w zwykły sposób, ale jeśli nikt go wcześniej nie użyje, znika po 24 godzinach.</p>\n<p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale tylko wtedy, gdy ranga zaklęcia nie przekracza rangi przeciwdziałania łuskowatego skryby o więcej niż 1.</p>\n<p><strong>Porażka</strong> Jak przy krytycznym sukcesie, ale tylko wtedy, gdy ranga zaklęcia jest niższa od rangi przeciwdziałania łuskowatego skryby.</p>\n<p><strong>Krytyczna Porażka</strong> Łuskowatemu skrybie nie udaje się przepisać zaklęcia.</p>"
                 },
                 "Inkstain": {
-                    "name": "Inkstain",
-                    "description": "<p>When the scalescribe deals damage to a creature with their fountain pen, the creature takes @Damage[1d4[persistent,poison]].</p>\n<p>When a creature taking this damage attempts to take an action with the concentrate trait, it must succeed at a @Check[flat|dc:5] check or the action is disrupted.</p>"
+                    "name": "Plama Atramentu",
+                    "description": "<p>Gdy łuskowaty skryba zada stworzeniu obrażenia wiecznym piórem, stworzenie otrzymuje @Damage[1d4[persistent,poison]] obrażeń.</p>\n<p>Gdy stworzenie otrzymujące te obrażenia próbuje wykonać akcję z cechą koncentracja, musi z powodzeniem wykonać @Check[flat|dc:5], inaczej akcja zostaje przerwana.</p>"
                 },
                 "Library Lore": {
                     "name": "Wiedza o Bibliotekarstwie"
@@ -5025,7 +5025,7 @@
                     "description": "<p>The shantak's scales are covered in slippery slime, so the shantak gains a +3 circumstance bonus to @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Uwolnienie}.</p>\n<p>A creature mounted on a shantak takes double the normal circumstance penalty to Reflex saves (-4 instead of -2 in most cases) while mounted.</p>"
                 },
                 "Flying Strafe": {
-                    "name": "Latający Ostrzał",
+                    "name": "Atak z Powietrza",
                     "description": "<p>The shantak Flies up to their fly speed and makes two claw Strikes at any point during that movement. Each Strike must target a different creature. The attacks take the normal multiple attack penalty.</p>"
                 },
                 "Share Defenses": {
@@ -5088,7 +5088,7 @@
         "Shulsaga": {
             "name": "Shulsaga",
             "publicNotes": "<p>Shepherds of the Silver Sea, shulsagas patrol the Astral Plane to protect the nascent demiplanes that form there, warding off those who would usurp the demiplanes or despoil them with unwelcome philosophies. This guardianship extends to the Astral Plane as a whole, as shulsagas not only exile trespassers, but also seek out and close planar rifts. Especially egregious breaches rile these ennosites to the point of invasion, and shulsaga raiding parties often extend their attacks well beyond a portal to ensure the threat's utter destruction.</p>\n<p>Though often stern and standoffish, shulsagas occasionally befriend and recruit strangers to help them repair planar wounds and track down foes of the natural order.</p>\n<p>Among ennosites, shulsagas are the most inclined to adopt and nurture iotons, forming small family units. Communities work together to instill enough culture and identity for these iotons to take on permanent forms-those of adolescent shulsagas. Each shulsaga's gender reflects of their evolving identity, influenced in part by the blend of traits their communities imparted and their own thoughts.</p>\n<hr />\n<p>The Astral Plane is a planar nexus, connecting the planes of the Inner Sphere to those of the Outer Sphere, a realm of timeless silver substance charged with mental essence drawn from throughout the Great Beyond. Most creatures on the Astral Plane are visitors-predators seeking to poach from the River of Souls, psychopomps guarding against such incursions, and aeons monitoring the flow of raw quintessence through the Antipode. Yet, this plane has spawned creatures native to its strange currents and eddies, foremost of which is the family of thought-spawned creatures known as ennosites.</p>\n<p>An ennosite's form physically embodies of its thought and purpose. As some ideals and goals are shared, so are certain forms.</p>",
-            "acDetails": "(21 z podniesioną tarczą)",
+            "acDetails": "(21 z uniesioną tarczą)",
             "sensesDetails": "rift sense",
             "languagesDetails": "telepatia 60 stóp",
             "items": {
@@ -5604,20 +5604,20 @@
                     "description": "<p><strong>Thresholds</strong> 160 (3 segments), 80 (2 segments)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
                 },
                 "Aim as One": {
-                    "name": "Aim as One",
+                    "name": "Wspólne Celowanie",
                     "description": "<p>The troop launches a ranged attack in the form of a @Template[burst|distance:10] within 100 feet that deals @Damage[(3d8+11)[piercing]|options:area-damage] damage (@Check[reflex|dc:25|basic|options:area-effect] save). When the garrison is reduced to 8 or fewer squares, this area decreases to a @Template[burst|distance:5].</p>"
                 },
                 "Raise Shields": {
                     "name": "Podniesienie Tarcz",
-                    "description": "<p>The troop raises steel shields, with the effects of @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Podniesienie Tarczy}.</p>"
+                    "description": "<p>Oddział podnosi stalowe tarcze, zyskując efekty akcji @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Podniesienie Tarczy}.</p>"
                 },
                 "Strike as One": {
-                    "name": "Strike as One",
+                    "name": "Wspólny Atak",
                     "description": "<p><span class=\"action-glyph\">1</span> to <span class=\"action-glyph\">3</span></p>\n<p><strong>Frequency</strong> once per round</p>\n<hr />\n<p><strong>Effect</strong> The garrison makes a melee attack against each enemy in a @Template[emanation|distance:5] (@Check[reflex|dc:30|basic|options:area-effect] save). The damage depends on the number of actions.</p>\n<p><span class=\"action-glyph\">1</span> @Damage[2d8[slashing]|options:area-damage] damage.</p>\n<p><span class=\"action-glyph\">2</span> @Damage[(3d8+10)[slashing]|options:area-damage] damage.</p>\n<p><span class=\"action-glyph\">3</span> @Damage[(4d8+13)[slashing]|options:area-damage] damage.</p>"
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Whenever a troop Strides, it first Forms Up as a free action to condense into a 20-foot-by-20-foot area (minus any missing squares), then moves up to its Speed. This works just like a Gargantuan creature moving; for instance, if any square enters difficult terrain, the extra movement cost applies to the whole troop.</p>"
+                    "description": "<p>Ilekroć oddział wykonuje Bieg, najpierw w ramach darmowej akcji używa Ustawienia w Szyku, by skupić się na obszarze o wymiarach 20 na 20 stóp (pomniejszonym o brakujące pola), po czym przemieszcza się na odległość do swojej Szybkości. Obowiązują te same zasady co przy ruchu Ogromnego stworzenia. Na przykład jeśli którekolwiek pole oddziału wejdzie na trudny teren, dodatkowy koszt ruchu dotyczy całego oddziału.</p>"
                 }
             }
         },
@@ -5796,7 +5796,7 @@
                     "duration": "do twoich następnych codziennych przygotowań"
                 },
                 "Sudden Blight (At Will)": {
-                    "name": "Sudden Blight (At Will)",
+                    "name": "Nagła Zaraza (do woli)",
                     "description": "<p>Przyspieszasz rozkład na wybranym obszarze. Każde żywe stworzenie w tym obszarze otrzymuje @Damage[2d10[void]] obrażeń (podstawowy rzut obronny na Wytrwałość). Chore stworzenie ponosi karę okolicznościową –2 do tego rzutu. Możesz też sprawić, by zgniły wszystkie Małe i Malutkie rośliny w obszarze, które nie są stworzeniami. Usuwasz w ten sposób niemagiczne poszycie oraz powodowany przez nie trudny teren, osłonę i przysłonięcie. Zanim rośliny zwiędną, <em>Nagła Zaraza</em> próbuje przeciwdziałać wszystkim działającym na nie efektom magicznym.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k10.</p>"
                 },
                 "Hand": {
@@ -5988,10 +5988,10 @@
         },
         "Umasi": {
             "name": "Umasi",
-            "publicNotes": "<p>Tales tell of strange humanoids who harvest appendages and organs from other creatures to graft onto their own perpetually decaying bodies. These stories are encountered more often than their subject, however. A reclusive people, umasi live deep in remote jungles, largely isolated from other societies.</p>\n<p>Despite not being undead, umasi can't heal naturally or via magic. Instead, they must harvest appendages and organs from the living to perpetuate their own lives. These modifications require special techniques, obscure rituals, and often the assistance of other umasi. Shorter rituals make quick repairs to wounded flesh-even consuming a nutrient-rich organ of a recently slain creature can provide quick rejuvenation-while more extensive changes require a full day's work.</p>\n<p>Because of the nature of their existences, no one single form remains common to umasi. Many graft any number of arms or legs of various sizes on their bodies, while others are conglomerations of exotic beasts, other humanoids, and whatever creatures they've hunted or scavenged. However, all umasi remain vaguely humanoid in shape. An umasi with additional arms can hold or wield more items at once, while additional legs or other limbs might grant increased Speed or new types of Speed. Concepts such as gender, ethnicity, and even recognizing someone based on their appearance are irrelevant to umasi. Instead, they value age and experience and identify themselves with iconic adornments or speech patterns.</p>\n<p>Despite their morbid nature, umasi are rarely at odds with living creatures. These opportunistic hunters value their self-preservation, but use fast-acting nonlethal poisons to subdue their targets for safe and minimally destructive harvesting. Few umasi harbor malice toward the living, but some possess a streak of self-loathing and search for powerful magics that might break whatever curse binds them to their current state. Rarely, an umasi finds some strange form of acceptance on the fringes of a remote community where their skills at medicine carry more weight than fear of their strange appearances.</p>",
-            "acDetails": "(25 z podniesioną tarczą)",
-            "hpDetails": "immortal flesh",
-            "allSavesBonus": "+2 statusu do wszystkich rzutów obronnych przeciwko truciznom",
+            "publicNotes": "<p>Opowieści mówią o osobliwych humanoidach, które pozyskują kończyny i narządy innych stworzeń, by przeszczepiać je do własnych, nieustannie rozkładających się ciał. Łatwiej jednak natrafić na taką opowieść niż na jej bohaterów. Umasi to lud stroniący od obcych. Żyją w głębi odległych dżungli, w znacznej izolacji od innych społeczności.</p>\n<p>Choć umasi nie są nieumarłymi, nie mogą leczyć się ani w sposób naturalny, ani za pomocą magii. Aby podtrzymać własne życie, muszą pobierać kończyny i narządy żywych istot. Takie modyfikacje wymagają szczególnych technik, mało znanych rytuałów i często pomocy innych umasi. Krótsze rytuały pozwalają szybko naprawić zranione ciało. Nawet zjedzenie bogatego w składniki odżywcze narządu niedawno zabitego stworzenia może prędko przywrócić siły. Rozleglejsze zmiany wymagają jednak całego dnia pracy.</p>\n<p>Ze względu na swój tryb życia umasi nie mają jednej wspólnej postaci. Wielu przeszczepia sobie dowolną liczbę rąk lub nóg różnej wielkości. Inni są zlepkiem części egzotycznych bestii, innych humanoidów i wszelkich stworzeń, które upolowali lub znaleźli martwe. Wszyscy zachowują jednak z grubsza humanoidalną sylwetkę. Umasi z dodatkowymi rękami może trzymać więcej przedmiotów lub władać nimi jednocześnie, a dodatkowe nogi lub inne kończyny mogą zapewnić mu większą Szybkość lub nowe jej rodzaje. Pojęcia takie jak płeć, pochodzenie etniczne czy nawet rozpoznawanie kogoś po wyglądzie nie mają dla umasi znaczenia. Cenią wiek i doświadczenie, a rozpoznają się po charakterystycznych ozdobach lub sposobie mówienia.</p>\n<p>Mimo swej makabrycznej natury umasi rzadko popadają w konflikty z żywymi stworzeniami. Ci korzystający z każdej okazji łowcy cenią własne życie, ale obezwładniają ofiary szybko działającymi, nieśmiercionośnymi truciznami, by bezpiecznie pozyskać tkanki, wyrządzając jak najmniej szkód. Niewielu umasi żywi złą wolę wobec żywych. Niektórzy jednak odczuwają wstręt do samych siebie i szukają potężnej magii, która mogłaby zdjąć klątwę skazującą ich na taki stan. Rzadko się zdarza, że umasi zazna osobliwej formy akceptacji na obrzeżach odległej osady, w której jego umiejętności medyczne znaczą więcej niż lęk przed dziwnym wyglądem.</p>",
+            "acDetails": "(25 z uniesioną tarczą)",
+            "hpDetails": "nieśmiertelne ciało",
+            "allSavesBonus": "premia statusowa +2 do wszystkich rzutów obronnych przeciwko truciźnie",
             "items": {
                 "Wooden Shield": {
                     "name": "Drewniana Tarcza",
@@ -6010,19 +6010,19 @@
                     "name": "Dmuchawka"
                 },
                 "+2 Status to All Saves vs. Poison": {
-                    "name": "+2 Statusu do wszystkich Rzutów Obronnych przeciwko Truciznom"
+                    "name": "Premia statusowa +2 do wszystkich rzutów obronnych przeciwko truciznom"
                 },
                 "Flesh Grafting": {
-                    "name": "Flesh Grafting",
-                    "description": "<p>An umasi can spend 10 minutes grafting the flesh of other living or recently dead humanoids onto their body, attempting a @Check[medicine|dc:20] check with the effects of @UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{Leczenie Ran}. This process is the only way an umasi can recover Hit Points.</p>"
+                    "name": "Przeszczepianie Tkanek",
+                    "description": "<p>Umasi może poświęcić 10 minut na przeszczepienie sobie tkanek innych żywych lub niedawno zmarłych humanoidów, wykonując test @Check[medicine|dc:20] o efektach akcji @UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{Leczenie Ran}. Tylko w ten sposób umasi może odzyskać Punkty Wytrzymałości.</p>"
                 },
                 "Immortal Flesh": {
-                    "name": "Immortal Flesh",
-                    "description": "<p>Umasi can't heal or recover HP in any way except their Flesh Grafting techniques. However, despite being living creatures, they don't take damage from either vitality or void damage.</p>"
+                    "name": "Nieśmiertelne Ciało",
+                    "description": "<p>Umasi nie mogą się leczyć ani odzyskiwać PW w żaden sposób poza stosowaniem technik Przeszczepiania Tkanek. Choć są żywymi stworzeniami, nie otrzymują obrażeń ani od witalności, ani od pustki.</p>"
                 },
                 "Consume Organ": {
-                    "name": "Consume Organ",
-                    "description": "<p><strong>Requirements</strong> The umasi is adjacent to the corpse of a Small or larger creature that died within the last minute</p>\n<hr />\n<p><strong>Effect</strong> The umasi harvests and consumes a vital organ from the corpse, gaining [[/r 15 #Temporary Hit Points]]{15 temporary Hit Points} and a +1 status bonus to attack and damage rolls for 10 minutes. They can gain this benefit only once from any given corpse.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.Qa0HP5uCuqh4vxBh]{Effect: Consume Organ}</p>"
+                    "name": "Pożarcie Narządu",
+                    "description": "<p><strong>Wymagania</strong> Umasi sąsiaduje ze zwłokami Małego lub większego stworzenia, które zmarło w ciągu ostatniej minuty.</p>\n<hr />\n<p><strong>Efekt</strong> Umasi wycina ze zwłok jeden z narządów niezbędnych do życia i pożera go, zyskując [[/r 15 #Tymczasowe PW]]{15 tymczasowych PW} oraz premię statusową +1 do rzutów na atak i obrażenia na 10 minut. Z danych zwłok może uzyskać tę korzyść tylko raz.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.Qa0HP5uCuqh4vxBh]{Efekt: Pożarcie Narządu}</p>"
                 },
                 "Harvester Poison": {
                     "name": "Harvester Poison",
@@ -6089,7 +6089,7 @@
                     "name": "Szczęki"
                 },
                 "Lithe": {
-                    "name": "Gibki",
+                    "name": "Gibkość",
                     "description": "<p>Łasica traktuje każdą ciasną przestrzeń, w której ledwo mieści głowę lub szerszą, jako trudny teren i nie musi @UUID[Compendium.pf2e.actionspf2e.Item.kMcV8e5EZUxa6evt]{Przeciskać się}, aby się po nim poruszać.</p>"
                 },
                 "Constrict": {

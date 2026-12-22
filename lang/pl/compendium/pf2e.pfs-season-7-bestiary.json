@@ -71,7 +71,7 @@
                 },
                 "Lethargy Poison": {
                     "name": "Trucizna Letargu",
-                    "description": "<p>Trucizna letargu jest powszechnie używana w taktyce \"uderz i uciekaj\" przez napastników, którzy chcą, aby ich ofiary żyły; napastnik wycofuje się, dopóki trucizna nie zacznie działać, a ofiara nie straci przytomności. Dalsza ekspozycja na truciznę letargu nie wymaga od celu wykonywania dodatkowych rzutów obronnych; tylko nieudany rzut obronny przeciwko trwającej ekspozycji może spowodować postęp w jej fazie.</p>\n<hr />\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> (manipulacja)</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:18]</p>\n<p><strong>Maksymalny czas trwania</strong> 4 godziny</p>\n<p><strong>Etap 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} (1 runda)</p>\n<p><strong>Etap 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} (1 minuta)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} bez testu Percepcji, aby się obudzić (1 runda)</p>\n<p><strong>Etap 4</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} bez testu Percepcji, aby się obudzić ([[/gmr 1d4 #hours]]{1k4 godzin}).</p>"
+                    "description": "<p>Truciznę letargu często stosują napastnicy, którzy chcą pojmać ofiarę żywcem. Po ataku z zasadzki wycofują się i czekają, aż trucizna zadziała, a ofiara straci przytomność. Kolejne narażenie na truciznę letargu nie wymaga dodatkowych rzutów obronnych. Tylko porażka w rzucie obronnym przeciwko trwającemu zatruciu może spowodować przejście do kolejnego etapu.</p>\n<hr />\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> (manipulacja)</p>\n<p><strong>Rzut obronny</strong> @Check[fortitude|dc:18]</p>\n<p><strong>Maksymalny czas trwania</strong> 4 godziny</p>\n<p><strong>Etap 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} (1 runda)</p>\n<p><strong>Etap 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} (1 minuta)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} bez możliwości wykonania testu Percepcji, by się obudzić (1 runda)</p>\n<p><strong>Etap 4</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} bez możliwości wykonania testu Percepcji, by się obudzić ([[/gmr 1d4 #godziny]]{1k4 godz.}).</p>"
                 },
                 "Spider Venom": {
                     "name": "Jad Pająka",
@@ -368,7 +368,7 @@
         },
         "Demonologist": {
             "name": "Demonolog",
-            "publicNotes": "<p>Demonolodzy potrafią wyciągnąć stworzenie z Zewnętrznych Szczelin i podporządkować je swojej woli... przynajmniej przez jakiś czas.</p><hr /><p>Ukryte tajemnice i okultystyczne moce mają dla wielu nieodpartą moc przyciągania. Ponieważ większość tych postaci niezależnych to czarodzieje, warto rozważyć użycie alternatywnych list zaklęć, aby dostosować ich motywy przewodnie.</p>",
+            "publicNotes": "<p>Demonolodzy potrafią wyciągnąć stworzenie z Zewnętrznych Szczelin i podporządkować je swojej woli... przynajmniej przez jakiś czas.</p><hr /><p>Skrywane tajemnice i okultystyczne moce mają dla wielu nieodparty urok. Ponieważ większość tych BN rzuca zaklęcia, warto rozważyć dobór innych list zaklęć, by dopasować motyw przewodni każdej postaci.</p>",
             "skills": {
                 "diplomacy": {
                     "special": {
@@ -400,10 +400,10 @@
                 },
                 "Robes": {
                     "name": "Szaty",
-                    "description": "<p>Ubranie odkrywcy jest na tyle wytrzymałe, że można je wzmocnić w celu ochrony, nawet jeśli nie jest to zbroja. Występuje w wielu postaciach, choć najpopularniejsze rodzaje przypominają szaty duchowne, mnisie lub czarodziejskie, ponieważ członkowie wszystkich trzech klas raczej unikają noszenia zbroi.</p>"
+                    "description": "<p>Choć ubranie odkrywcy nie jest pancerzem, jest na tyle wytrzymałe, że można je wzmocnić, by zapewniało ci ochronę. Może wyglądać bardzo różnie, ale najczęściej przypomina szaty kapłana, strój mnicha lub szaty czarodzieja, bo przedstawiciele tych trzech klas zwykle unikają noszenia pancerzy.</p>"
                 },
                 "Fiendish Hypotheses and Protections from Same (Spellbook)": {
-                    "name": "Diabelskie Hipotezy i Ochrona przed nimi (Księga Zaklęć)"
+                    "name": "Hipotezy o Czartach i Sposoby Obrony przed Nimi (księga zaklęć)"
                 },
                 "cah7DtpiMX62b2rT": {
                     "name": "Długa Włócznia"
@@ -418,7 +418,7 @@
                 "Breach the Outer Rifts": {
                     "name": "Przełamanie Zewnętrznych Szczelin",
                     "description": "<p><strong>Wymagania</strong> Ostatnim działaniem demonologa było rzucenie zaklęcia niebędącego sztuczką.</p><hr /><p><strong>Efekt</strong> Demonolog czerpie energię z Zewnętrznych Szczelin i przekazuje ją do swojej broni. Do końca tury broń zadaje dodatkowe 2k6 obrażeń.</p>\n<p>Wykonaj rzut kostką 1k20, aby określić typ:</p><ul><li>1–7 kwas</li><li>8–9 zimno</li><li>10–11 elektryczność</li><li>12–18 ogień</li><li>19–20 pustka.</li></ul>",
-                    "selfEffect": "Effect: Breach the Outer Rifts"
+                    "selfEffect": "Efekt: Przełamanie Zewnętrznych Szczelin"
                 },
                 "Demon Summoning": {
                     "name": "Przywołanie Demona",
@@ -792,8 +792,8 @@
         },
         "Greater Demonologist": {
             "name": "Greater Demonologist",
-            "publicNotes": "<p>Demonolodzy potrafią wyciągnąć stworzenie z Zewnętrznych Szczelin i podporządkować je swojej woli... przynajmniej przez jakiś czas.</p><hr /><p>Ukryte tajemnice i okultystyczne moce mają dla wielu nieodpartą moc przyciągania. Ponieważ większość tych postaci niezależnych to czarodzieje, warto rozważyć użycie alternatywnych list zaklęć, aby dostosować ich motywy przewodnie.</p>",
-            "blurb": "Variant demonologist",
+            "publicNotes": "<p>Demonolodzy potrafią wyciągnąć stworzenie z Zewnętrznych Szczelin i podporządkować je swojej woli... przynajmniej przez jakiś czas.</p><hr /><p>Skrywane tajemnice i okultystyczne moce mają dla wielu nieodparty urok. Ponieważ większość tych BN rzuca zaklęcia, warto rozważyć dobór innych list zaklęć, by dopasować motyw przewodni każdej postaci.</p>",
+            "blurb": "Wariant demonologa",
             "skills": {
                 "diplomacy": {
                     "special": {
@@ -825,10 +825,10 @@
                 },
                 "Robes": {
                     "name": "Szaty",
-                    "description": "<p>Ubranie odkrywcy jest na tyle wytrzymałe, że można je wzmocnić w celu ochrony, nawet jeśli nie jest to zbroja. Występuje w wielu postaciach, choć najpopularniejsze rodzaje przypominają szaty duchowne, mnisie lub czarodziejskie, ponieważ członkowie wszystkich trzech klas raczej unikają noszenia zbroi.</p>"
+                    "description": "<p>Choć ubranie odkrywcy nie jest pancerzem, jest na tyle wytrzymałe, że można je wzmocnić, by zapewniało ci ochronę. Może wyglądać bardzo różnie, ale najczęściej przypomina szaty kapłana, strój mnicha lub szaty czarodzieja, bo przedstawiciele tych trzech klas zwykle unikają noszenia pancerzy.</p>"
                 },
                 "Fiendish Hypotheses and Protections from Same (Spellbook)": {
-                    "name": "Diabelskie Hipotezy i Ochrona przed nimi (Księga Zaklęć)"
+                    "name": "Hipotezy o Czartach i Sposoby Obrony przed Nimi (księga zaklęć)"
                 },
                 "cah7DtpiMX62b2rT": {
                     "name": "Długa Włócznia"
@@ -843,7 +843,7 @@
                 "Breach the Outer Rifts": {
                     "name": "Przełamanie Zewnętrznych Szczelin",
                     "description": "<p><strong>Wymagania</strong> Ostatnim działaniem demonologa było rzucenie zaklęcia niebędącego sztuczką.</p><hr /><p><strong>Efekt</strong> Demonolog czerpie energię z Zewnętrznych Szczelin i przekazuje ją do swojej broni. Do końca tury broń zadaje dodatkowe 2k6 obrażeń.</p>\n<p>Wykonaj rzut kostką 1k20, aby określić typ:</p><ul><li>1–7 kwas</li><li>8–9 zimno</li><li>10–11 elektryczność</li><li>12–18 ogień</li><li>19–20 pustka.</li></ul>",
-                    "selfEffect": "Effect: Breach the Outer Rifts"
+                    "selfEffect": "Efekt: Przełamanie Zewnętrznych Szczelin"
                 },
                 "Demon Summoning": {
                     "name": "Przywołanie Demona",
@@ -915,7 +915,7 @@
         },
         "Hellknight Armiger": {
             "name": "Giermek Piekielnego Rycerza",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko strachowi",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko strachowi",
             "speedsDetails": "ignoruje zmniejszenie szybkości o 5 stóp wynikające z bycia obciążonym",
             "items": {
                 "ttkiwONkYUn5piHI": {
@@ -925,7 +925,7 @@
                     "name": "Długi Łuk Refleksyjny"
                 },
                 "+1 Status to All Saves vs. Fear": {
-                    "name": "+1 Statusu do wszystkich Rzutów Obronnych przeciwko Strachowi"
+                    "name": "Premia statusowa +1 do wszystkich rzutów obronnych przeciwko strachowi"
                 },
                 "Toppling Strike": {
                     "name": "Toppling Strike",
@@ -1408,11 +1408,11 @@
                     "description": "<p>The Marauders have come prepared to fight devils and the damage from Short Salvo and Slashing Blades is silver. The damage from Punitive Attack is also silver, if the troop possesses that ability.</p>"
                 },
                 "Short Salvo": {
-                    "name": "Short Salvo",
+                    "name": "Krótka Salwa",
                     "description": "<p>The Marauders draw and fire a barrage of arrows from their shortbows. The salvo is a @Template[type:burst|distance:10] within 60 feet that deals @Damage[4d8[piercing]|options:area-damage] damage (@Check[reflex|dc:27|basic|options:area-effect] save). When the Marauders are reduced to 2 segments, this area decreases to a @Template[type:burst|distance:5].</p>"
                 },
                 "Slashing Blades": {
-                    "name": "Slashing Blades",
+                    "name": "Tnące Ostrza",
                     "description": "<p><strong>Frequency</strong> once per round</p><hr /><p><strong>Effect</strong> The Marauders attack each enemy in a @Template[type:emanation|distance:5] with their swords, with a @Check[reflex|dc:27|basic|options:area-effect] save. The damage depends on the number of actions.</p>\n<p><span class=\"action-glyph\">1</span> @Damage[(2d6+3)[slashing]|options:area-damage] damage</p>\n<p><span class=\"action-glyph\">2</span> @Damage[(4d6+7)[slashing]|options:area-damage] damage</p>\n<p><span class=\"action-glyph\">3</span> @Damage[(5d6+10)[slashing]|options:area-damage] damage</p>"
                 },
                 "Warfare Lore": {
@@ -1715,7 +1715,7 @@
         },
         "Olinda Posandi": {
             "name": "Olinda Posandi",
-            "blurb": "Female human diabolist",
+            "blurb": "Kobieta, diabolistka",
             "items": {
                 "Arcane Prepared Spells": {
                     "name": "Tajemne Zaklęcia Przygotowane"
@@ -1742,7 +1742,7 @@
         "Olinda Posandi (3-4)": {
             "name": "Olinda Posandi (3-4)",
             "tokenName": "Olinda Posandi",
-            "blurb": "Female human diabolist",
+            "blurb": "Kobieta, diabolistka",
             "items": {
                 "Arcane Prepared Spells": {
                     "name": "Tajemne Zaklęcia Przygotowane"
@@ -1773,7 +1773,7 @@
                 "athletics": {
                     "special": {
                         "0": {
-                            "label": "do wspinania lub pływania"
+                            "label": "do Wspinaczki lub Pływania"
                         }
                     }
                 }
@@ -1871,7 +1871,7 @@
                 "athletics": {
                     "special": {
                         "0": {
-                            "label": "do wspinania lub pływania"
+                            "label": "do Wspinaczki lub Pływania"
                         }
                     }
                 }
@@ -2007,7 +2007,7 @@
                     "name": "Okultystyczne Zaklęcia Przygotowane"
                 },
                 "Witch Hex Spells": {
-                    "name": "Zaklęcia Uroków Wiedźmy"
+                    "name": "Uroki Wiedźmy"
                 },
                 "Daze": {
                     "name": "Oszołomienie",
@@ -2251,7 +2251,7 @@
                     "description": "<p>Przywołujesz stworzenie na poziomie –1 z cechą Zwierzę, by walczyło po twojej stronie.</p>\n<hr />\n<p><strong>Wzmocnienie</strong> Zgodnie z opisem cechy @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.8gcp880pEWZ9VPnF]{przywołanie}.</p>"
                 },
                 "Tidal Surge (At Will)": {
-                    "name": "Przypływ (Do woli)"
+                    "name": "Przypływ (do woli)"
                 },
                 "Aqueous Fist": {
                     "name": "Wodna Pięść"
@@ -2264,7 +2264,7 @@
                     "description": "<p>Najada może zadawać pytania, otrzymywać odpowiedzi i używać umiejętności Dyplomacji wobec zwierząt.</p>"
                 },
                 "Tied to the Land": {
-                    "name": "Związani z ziemią",
+                    "name": "Więź z Ziemią",
                     "description": "<p>Timonithaea is tied to a body of water or area with a great deal of water features.</p><hr /><p>A nymph queen is intrinsically tied to a specific region. As long as the queen is healthy, the environment is exceptionally resilient, allowing the nymph queen to automatically attempt to counteract any spell that would harm the environment (such as the @UUID[Compendium.pf2e.spells-srd.Item.7yWXx3qC4eFNHhxD]{Plaga} ritual), using her spell DC with a counteract rank equal to the highest-rank druid spell she can cast.</p>\n<p>When the nymph queen becomes physically or psychologically unhealthy, however, her warded region eventually becomes twisted or unhealthy as well. In that case, restoring the nymph queen swiftly heals the entire region.</p>"
                 },
                 "Timonithaea's Calling": {
@@ -2321,7 +2321,7 @@
                     "description": "<p>Przywołujesz stworzenie na poziomie –1 z cechą Zwierzę, by walczyło po twojej stronie.</p>\n<hr />\n<p><strong>Wzmocnienie</strong> Zgodnie z opisem cechy @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.8gcp880pEWZ9VPnF]{przywołanie}.</p>"
                 },
                 "Tidal Surge (At Will)": {
-                    "name": "Przypływ (Do woli)"
+                    "name": "Przypływ (do woli)"
                 },
                 "Aqueous Fist": {
                     "name": "Wodna Pięść"
@@ -2334,7 +2334,7 @@
                     "description": "<p>Najada może zadawać pytania, otrzymywać odpowiedzi i używać umiejętności Dyplomacji wobec zwierząt.</p>"
                 },
                 "Tied to the Land": {
-                    "name": "Związani z ziemią",
+                    "name": "Więź z Ziemią",
                     "description": "<p>Timonithaea is tied to a body of water or area with a great deal of water features.</p><hr /><p>A nymph queen is intrinsically tied to a specific region. As long as the queen is healthy, the environment is exceptionally resilient, allowing the nymph queen to automatically attempt to counteract any spell that would harm the environment (such as the @UUID[Compendium.pf2e.spells-srd.Item.7yWXx3qC4eFNHhxD]{Plaga} ritual), using her spell DC with a counteract rank equal to the highest-rank druid spell she can cast.</p>\n<p>When the nymph queen becomes physically or psychologically unhealthy, however, her warded region eventually becomes twisted or unhealthy as well. In that case, restoring the nymph queen swiftly heals the entire region.</p>"
                 },
                 "Timonithaea's Calling": {

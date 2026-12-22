@@ -302,6 +302,52 @@ Przy korzystaniu z kart w PF2e 8.7.2 warto uwzględnić kilka różnic w źródl
 
 [Glosariusz](GLOSARIUSZ.md#klątwa-wymierania) zestawia nazwy z opisów przeszłości cyrkowców, zdolności przybyszów i kart xulgathów.
 
+### Upadek Kamienia Plagi
+
+[Bestiariusz przygody](lang/pl/compendium/pf2e.fall-of-plaguestone-bestiary.json) obejmuje 21 kart postaci i stworzeń oraz 3 pułapki. Sprawdzono 124 osadzone wpisy, 68 opisów i 3 notatki publiczne. Tekst Nieczystego Zagrania Halloda jest taki sam w opisie zdolności i w komunikacie dla MG. Kruszące Kopyta Kamiennego Konia obniżają Twardość tarczy o 5, do minimum 0.
+
+W pułapce Spadające Odłamki podstawowy rzut obronny dotyczy środkowego pola. Na dwóch sąsiednich polach już zwykły sukces pozwala uniknąć wszystkich obrażeń. Zgodnie z tabelą wyników porażka w teście Atletyki pozwala odgruzować pole w 10 minut. [Glosariusz](GLOSARIUSZ.md#upadek-kamienia-plagi) wyjaśnia też różnice nazw wyposażenia Vilree.
+
+### Związani z Fey
+
+[Bestiariusz Feybound](lang/pl/compendium/pf2e.feybound-bestiary.json) zawiera 87 kart, 839 osadzonych wpisów, 406 opisów i 87 notatek publicznych. Eliksir Przywróconej Młodości ma również osobną notatkę dla MG. Wspólne zdolności Dzikiego Gonu opisano z uwzględnieniem właściciela każdej karty.
+
+W Gremlinopulcie tekst źródłowy mówi o utracie PW przez rój, choć w formule rzutu używa typu `healing`. Zachowano formułę systemu. Na karcie Królowej Letnich Hor w opisie odnowienia zastosowano nazwę jej własnej zdolności „Ocalenie Lata”.
+
+### Pięści Rubinowego Feniksa
+
+[Bestiariusz turnieju](lang/pl/compendium/pf2e.fists-of-the-ruby-phoenix-bestiary.json) obejmuje 127 postaci i stworzeń oraz 11 zagrożeń w trzech księgach. Sprawdzono 1675 osadzonych wpisów, 1147 opisów i 39 notatek publicznych.
+
+Nasycony Plączący Worek Błękitnej Żmii na 20. poziomie daje premię +2 do rzutów na atak i ma ST Uwolnienia 37. Zmienne Piaski w tym bestiariuszu można przesuwać o 10 stóp. W przypadku zaklęć i przedmiotów o różnych wariantach zachowano parametry z karty uczestnika.
+
+### Wędrowcy Bram
+
+[Bestiariusz przygody](lang/pl/compendium/pf2e.gatewalkers-bestiary.json) zawiera 64 karty postaci i stworzeń oraz 25 zagrożeń. Sprawdzono 496 osadzonych wpisów, 273 opisy i 42 notatki publiczne. Informacja o przeznaczeniu kluczy Valmara pozostaje w notatce MG.
+
+W Wysysaniu Umysłu Ilakniego angielska krytyczna porażka odsyła do samej siebie. W przekładzie odsyła do porażki, z zachowaniem obrażeń i wartości stanu Ogłupiony z wyniku krytycznego. Na karcie Kitari Lambossy pozostawiono rapier w opisie rozbrojenia i bułat na liście ataków, zgodnie ze źródłem.
+
+### Łamacze Piekieł
+
+[Bestiariusz Łamaczy Piekieł](lang/pl/compendium/pf2e.hellbreakers-bestiary.json) obejmuje 58 kart postaci i stworzeń oraz 20 zagrożeń. Sprawdzono 555 osadzonych wpisów, 245 opisów i 31 notatek publicznych.
+
+W Bitwie na Jedzenie każdy z czterech talerzy odpowiada jednej akcji nawiedzenia. W Tłumie na Gali wynik rzutu k12 decyduje o zachowaniu gości. Przy Odrzucie Rytuału o dostępnych efektach decyduje liczba pozostałych akcji.
+
+### Przeznaczenie Piekła
+
+[Bestiariusz Przeznaczenia Piekła](lang/pl/compendium/pf2e.hells-destiny-bestiary.json) obejmuje 83 karty postaci i stworzeń oraz 28 zagrożeń. Sprawdzono 970 osadzonych wpisów, 496 opisów i 39 notatek publicznych.
+
+Podparcie Walącego się Budynku w Egorianie obniża ST płaskiego testu. Przy ST 0 budynek jest bezpieczny. W Pięściach Rubinowego Feniksa podparcie budowli podnosi ST, a zagrożenie ustaje przy ST co najmniej 21.
+
+W danych PF2e 8.7.2 Łupy Wojenne porywaczy ulat-kini wymagają akcji „Dajcie Im Popalić!”, której nie ma na karcie. Wpis Rzut Duchem zawiera wyłącznie symbol dwóch akcji. Notatka Brygady Morskiej Piekielnych Rycerzy opisuje kawalerię. Zachowano te szczegóły źródła.
+
+### Zew Dziczy
+
+[Bestiariusz Zewu Dziczy](lang/pl/compendium/pf2e.howl-of-the-wild-bestiary.json) zawiera 76 kart stworzeń i 533 osadzone wpisy. Sprawdzono 347 opisów i 71 notatek publicznych.
+
+W PF2e 8.7.2 Kojące Źródło na karcie Strażniczki Szczytów i Niebios liczy Duże stworzenie jak osiem Średnich. W [kompendium zaklęć](lang/pl/compendium/pf2e.spells-srd.json) zajmuje ono miejsce czterech Średnich. Obie wersje zachowują pojemność basenu wynoszącą 16 Średnich stworzeń.
+
+U Strażnika Lasów i Łąk Zmiana Kształtu wymienia rozmiary Malutki, Mały, Średni i Wielki. W tym samym opisie zasięg 5 stóp przypisano rozmiarom Średniemu i Dużemu. Zachowano obie listy ze źródła.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

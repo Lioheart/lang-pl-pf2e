@@ -1,6 +1,6 @@
 # Postęp tłumaczenia PF2e 8.7.2
 
-Zaznaczone pliki (**52 z 105**) przeszły pełną redakcję z oryginałem. Pozostałe zawierają już polskie teksty i czekają na zakończenie redakcji. [Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.
+Zaznaczone pliki (**59 z 105**) przeszły pełną redakcję z oryginałem. Pozostałe zawierają już polskie teksty i czekają na zakończenie redakcji. [Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.
 
 ## Interfejs (4 z 4)
 
@@ -13,7 +13,7 @@ Zaznaczone pliki (**52 z 105**) przeszły pełną redakcję z oryginałem. Pozos
 
 - [x] [`pf2e._packs-folders.json`](lang/pl/compendium/pf2e._packs-folders.json)
 
-## Kompendia systemu (47 z 100)
+## Kompendia systemu (54 z 100)
 
 - [x] [`pf2e.action-macros.json`](lang/pl/compendium/pf2e.action-macros.json)
 - [x] [`pf2e.actionspf2e.json`](lang/pl/compendium/pf2e.actionspf2e.json)
@@ -50,7 +50,7 @@ Zaznaczone pliki (**52 z 105**) przeszły pełną redakcję z oryginałem. Pozos
 - [x] [`pf2e.bestiary-effects.json`](lang/pl/compendium/pf2e.bestiary-effects.json)
 - [x] [`pf2e.bestiary-family-ability-glossary.json`](lang/pl/compendium/pf2e.bestiary-family-ability-glossary.json)
 
-### Bestiariusze i zbiory BN (13 z 66)
+### Bestiariusze i zbiory BN (20 z 66)
 
 W plikach czekających na redakcję ujednolicono już część powtarzających się nazw i opisów.
 
@@ -67,13 +67,13 @@ W plikach czekających na redakcję ujednolicono już część powtarzających s
 - [x] [`pf2e.curtain-call-bestiary.json`](lang/pl/compendium/pf2e.curtain-call-bestiary.json)
 - [x] [`pf2e.dawn-of-the-frogs.json`](lang/pl/compendium/pf2e.dawn-of-the-frogs.json)
 - [x] [`pf2e.extinction-curse-bestiary.json`](lang/pl/compendium/pf2e.extinction-curse-bestiary.json)
-- [ ] [`pf2e.fall-of-plaguestone-bestiary.json`](lang/pl/compendium/pf2e.fall-of-plaguestone-bestiary.json)
-- [ ] [`pf2e.feybound-bestiary.json`](lang/pl/compendium/pf2e.feybound-bestiary.json)
-- [ ] [`pf2e.fists-of-the-ruby-phoenix-bestiary.json`](lang/pl/compendium/pf2e.fists-of-the-ruby-phoenix-bestiary.json)
-- [ ] [`pf2e.gatewalkers-bestiary.json`](lang/pl/compendium/pf2e.gatewalkers-bestiary.json)
-- [ ] [`pf2e.hellbreakers-bestiary.json`](lang/pl/compendium/pf2e.hellbreakers-bestiary.json)
-- [ ] [`pf2e.hells-destiny-bestiary.json`](lang/pl/compendium/pf2e.hells-destiny-bestiary.json)
-- [ ] [`pf2e.howl-of-the-wild-bestiary.json`](lang/pl/compendium/pf2e.howl-of-the-wild-bestiary.json)
+- [x] [`pf2e.fall-of-plaguestone-bestiary.json`](lang/pl/compendium/pf2e.fall-of-plaguestone-bestiary.json)
+- [x] [`pf2e.feybound-bestiary.json`](lang/pl/compendium/pf2e.feybound-bestiary.json)
+- [x] [`pf2e.fists-of-the-ruby-phoenix-bestiary.json`](lang/pl/compendium/pf2e.fists-of-the-ruby-phoenix-bestiary.json)
+- [x] [`pf2e.gatewalkers-bestiary.json`](lang/pl/compendium/pf2e.gatewalkers-bestiary.json)
+- [x] [`pf2e.hellbreakers-bestiary.json`](lang/pl/compendium/pf2e.hellbreakers-bestiary.json)
+- [x] [`pf2e.hells-destiny-bestiary.json`](lang/pl/compendium/pf2e.hells-destiny-bestiary.json)
+- [x] [`pf2e.howl-of-the-wild-bestiary.json`](lang/pl/compendium/pf2e.howl-of-the-wild-bestiary.json)
 - [ ] [`pf2e.kingmaker-bestiary.json`](lang/pl/compendium/pf2e.kingmaker-bestiary.json)
 - [ ] [`pf2e.lost-omens-bestiary.json`](lang/pl/compendium/pf2e.lost-omens-bestiary.json)
 - [ ] [`pf2e.malevolence-bestiary.json`](lang/pl/compendium/pf2e.malevolence-bestiary.json)

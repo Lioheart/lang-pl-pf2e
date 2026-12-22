@@ -397,7 +397,7 @@
             "name": "Familiar Shadow",
             "tokenName": "Runa Cienia",
             "publicNotes": "<p>Tajemniczy nieumarli znani jako cienie czają się w ciemnych miejscach i żywią się tymi, którzy zbytnio oddalają się od światła.</p>",
-            "blurb": "Variant shadow",
+            "blurb": "Odmiana cienia",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Shadow Hand": {
@@ -495,7 +495,7 @@
                 },
                 "Site Bound": {
                     "name": "Więź z Miejscem",
-                    "description": "<p>Typowy duch może oddalić się na niewielką odległość od miejsca, w którym został zabity lub od miejsca, które nawiedza. Typowy limit to 120 stóp. Niektóre duchy są natomiast przywiązane do pomieszczenia, budynku, przedmiotu lub stworzenia, które było dla nich wyjątkowe, a nie do lokalizacji.</p>"
+                    "description": "<p>Typowy duch może oddalić się tylko na niewielką odległość od miejsca, w którym go zabito lub które nawiedza. Zwykle jest to najwyżej 120 stóp. Niektóre duchy zamiast z miejscem są związane z konkretnym pokojem, budynkiem, przedmiotem lub stworzeniem, które miały dla nich szczególne znaczenie.</p>"
                 },
                 "Rejuvenation": {
                     "name": "Odrodzenie",
@@ -991,7 +991,7 @@
             "publicNotes": "<p>Ruthless and temperamental, storm hags are the personification of a storm's rage. Outcasts by their own behavior, storm hags are often found on islands they've made into personal havens, controlling the local inhabitants through threats. Unlike most hags, many storm hags show signs of genuinely caring for their offspring, both those adopted and by birth. Any such children who possess morals aren't in for an easy life, however, as they're usually left trying and failing to deal with their mother's implacable temper toward others.</p>\n<p>A storm hag's true form resembles an older humanoid woman with storm-tossed white hair, lightning-bright eyes, and dark blue skin. They typically only show their true form when in a rage, which makes their natural visage seem more terrifying than it actually is.</p><hr /><p>Hags are bizarre predators with uncertain origins, best known for targeting children and the young. To a one, they appear female, and they typically disguise themselves as mortal women in their day-to-day lives. Their powerful magic and manipulative tactics allow them to lure in the naive and vulnerable, exploiting their victims for their own sadistic purposes before kidnapping or devouring them. The typical hag is defined by a vain and controlling nature. Less malevolent hags may exist, but if so, they keep themselves well hidden to avoid the attentions of adventurers and their own abusive kin.</p>",
             "blurb": "Żeński wariant burzowej jędzy",
             "speedsDetails": "storm passage",
-            "sensesDetails": "widzenie poprzez burzę",
+            "sensesDetails": "widzenie przez burzę",
             "languagesDetails": "Voice of the storm",
             "items": {
                 "Occult Innate Spells": {
@@ -1020,7 +1020,7 @@
                     "description": "<p>A storm hag adds @UUID[Compendium.pf2e.spells-srd.Item.Y3G6Y6EDgCY0s3fq]{Potok Rwącej Wody}, @UUID[Compendium.pf2e.spells-srd.Item.JyT346VmGtRLsDnV]{Burza z Piorunami}, and @UUID[Compendium.pf2e.spells-srd.Item.z2mfh3oPnfYqXflY]{Klątwa Marynarza} to her coven's spells.</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.Coven]</p>"
                 },
                 "Stormsight": {
-                    "name": "Widzenie poprzez burzę",
+                    "name": "Widzenie przez Burzę",
                     "description": "<p>Wiatr, opady i chmury nie ograniczają widzenia burzowej jędzy; ignoruje ona stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} spowodowany burzami, mgłą, opadami i podobnymi zjawiskami.</p>"
                 },
                 "Voice of the Storm": {
@@ -1128,7 +1128,7 @@
                     "description": "<p>When a kagekuma wields a broken non-magical weapon (typically a kusarigama), they don't take any of the disadvantages of the weapon being broken. While the kagekuma wields it, the weapon becomes a <em>+1 striking weapon</em> that deals an additional 1d6 mental damage on a successful hit.</p>"
                 },
                 "Shadow Bite": {
-                    "name": "Shadow Bite",
+                    "name": "Ugryzienie Cienia",
                     "description": "<p><strong>Requirements</strong> The kagekuma is casting a shadow</p><hr /><p><strong>Effect</strong> The kagekuma targets an adjacent creature that's casting a shadow, then their shadow feeds on that creature's shadow. If the kagekuma has a manifested bundle, observers (including the creature whose shadow is being bitten) can notice the kagekuma's Shadow Bite only if they succeed at a @Check[perception|dc:38] check. The target must succeed at a @Check[fortitude|dc:26|options:inflicts:drained] save or become @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1} (@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 2} on a critical failure).</p>"
                 },
                 "Shed Bundle": {
@@ -2160,7 +2160,7 @@
                     "description": "<p>Tworzysz zasłonę ciemności, przez którą nie przenika światło. Do obszaru nie dociera światło z zewnątrz, a niemagiczne źródła światła w jego obrębie, takie jak pochodnie czy latarnie, nie dają światła, nawet gdyby jego zasięg wykraczał poza obszar ciemności. Zaklęcie tłumi również magiczne światło o randze równej randze twojego zaklęcia Ciemność lub niższej. Ponieważ światło nie przenika przez zasłonę, stworzenia wewnątrz nie widzą, co się dzieje na zewnątrz. Z zewnątrz widać kulę nieprzeniknionego mroku.</p>\n<hr />\n<p><strong>Wzmocnienie (4. ranga)</strong> Nawet stworzenia z Widzeniem w Ciemności ledwie widzą przez ten mrok. Traktują cele widziane przez ciemność tak, jakby miały stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}. Ograniczenie to nie dotyczy stworzeń z Większym Widzeniem w Ciemności.</p>"
                 },
                 "Darkness (At-Will)": {
-                    "name": "Darkness (At-Will)",
+                    "name": "Ciemność (do woli)",
                     "description": "<p>Tworzysz zasłonę ciemności, przez którą nie przenika światło. Do obszaru nie dociera światło z zewnątrz, a niemagiczne źródła światła w jego obrębie, takie jak pochodnie czy latarnie, nie dają światła, nawet gdyby jego zasięg wykraczał poza obszar ciemności. Zaklęcie tłumi również magiczne światło o randze równej randze twojego zaklęcia Ciemność lub niższej. Ponieważ światło nie przenika przez zasłonę, stworzenia wewnątrz nie widzą, co się dzieje na zewnątrz. Z zewnątrz widać kulę nieprzeniknionego mroku.</p>\n<hr />\n<p><strong>Wzmocnienie (4. ranga)</strong> Nawet stworzenia z Widzeniem w Ciemności ledwie widzą przez ten mrok. Traktują cele widziane przez ciemność tak, jakby miały stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}. Ograniczenie to nie dotyczy stworzeń z Większym Widzeniem w Ciemności.</p>"
                 },
                 "Jaws": {
@@ -2178,7 +2178,7 @@
                     "description": "<p>A shimmerthief's sight allows them to sense sources of light from the same distance as creatures with standard vision but doesn't allow them to make out details. They can't detect anything other than light sources using this vision.</p>"
                 },
                 "At-Will Spells": {
-                    "name": "Zaklęcia rzucane do woli"
+                    "name": "Zaklęcia Rzucane według Uznania"
                 },
                 "Gleam Theft": {
                     "name": "Gleam Theft",
@@ -2926,7 +2926,7 @@
                 },
                 "Frightful Moan": {
                     "name": "Przerażający Jęk",
-                    "description": "<p>The ghost laments its fate, forcing each living creature within @Template[emanation|distance:30]{30 feet} to attempt a @Check[will|dc:25|options:area-effect,inflicts:frightened] save. On a failure, a creature becomes @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2} (or @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 3} on a critical failure). On a success, a creature is temporarily immune to this ghost's frightful moan for 1 minute.</p>"
+                    "description": "<p>Duch opłakuje swój los, zmuszając każde żywe stworzenie w promieniu @Template[emanation|distance:30]{30 stóp} do wykonania rzutu obronnego @Check[will|dc:25|options:area-effect,inflicts:frightened]. W razie porażki stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2} (lub @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 3} przy krytycznej porażce). W razie sukcesu stworzenie zyskuje tymczasową niewrażliwość na przerażający jęk tego ducha na 1 minutę.</p>"
                 },
                 "Tiger Attack": {
                     "name": "Atak Tygrysa",

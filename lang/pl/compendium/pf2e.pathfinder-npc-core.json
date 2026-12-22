@@ -486,11 +486,11 @@
             "items": {
                 "Troop Defenses": {
                     "name": "Obrona Oddziału",
-                    "description": "<p><strong>Progi</strong> 90 (3 segmentów), 45 (2 segmenty)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
+                    "description": "<p><strong>Progi</strong> 90 (3 segmenty), 45 (2 segmenty)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Za każdym razem, gdy oddział się porusza, gracz przesuwa jeden z jego segmentów, a pozostałe segmenty podążają za nim. Na koniec ruchu możesz pogrupować pozostałe segmenty sąsiadujące z tym, który przesunąłeś, według własnego uznania, pod warunkiem, że żaden z nich nie przesunie się dalej niż poruszający się segment. Jeśli zdecydujesz się nie przesuwać oddziału na żadną odległość, możesz zamiast tego zmienić pozycję wszystkich segmentów, o ile jeden z nich pozostanie na miejscu.</p>"
+                    "description": "<p>Ilekroć oddział się porusza, przemieść jeden z jego segmentów, a pozostałe podążą za nim. Na koniec ruchu możesz dowolnie rozmieścić pozostałe segmenty tak, by sąsiadowały z przemieszczonym segmentem, o ile żaden z nich nie pokona większej odległości niż on. Jeśli postanowisz nie przemieszczać oddziału, możesz zamiast tego zmienić układ wszystkich segmentów, pod warunkiem że jeden z nich pozostanie na miejscu.</p>"
                 },
                 "Coordinated Step": {
                     "name": "Skoordynowany Krok",
@@ -568,16 +568,16 @@
         },
         "Assassin": {
             "name": "Skrytobójca",
-            "publicNotes": "<p>Skrytobójcy popełniają morderstwa, albo za wynagrodzeniem, albo z powodu swoich przekonań, takich jak religia lub ruch polityczny. Wielu z nich należy do gildii skrytobójców: organizacji, które przyjmują zlecenia zabójstw w zamian za pieniądze, przysługi lub jedno i drugie.</p><hr /><p>W najniższych warstwach społeczeństwa panuje bezprawie.</p>",
-            "speedsDetails": "błyskawiczne skradanie",
+            "publicNotes": "<p>Zabójcy mordują za pieniądze lub z wiary w jakąś sprawę, na przykład religię czy ruch polityczny. Wielu należy do gildii zabójców, organizacji przyjmujących zlecenia na morderstwo w zamian za pieniądze, przysługi lub jedno i drugie.</p><hr /><p>W półświatku niepodzielnie rządzą ludzie wyjęci spod prawa.</p>",
+            "speedsDetails": "błyskawiczne skradanie się",
             "items": {
                 "Giant Centipede Venom": {
                     "name": "Jad Olbrzymiej Skolopendry",
-                    "description": "<p>Jad olbrzymiej skolopendry powoduje poważne zesztywnienie mięśni.</p>\n<hr />\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">D</span> (manipulacja)</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:17]</p>\n<p><strong>Maksymalny czas trwania</strong> 6 rund</p>\n<p><strong>Etap 1</strong> @Damage[1d4[poison]] obrażeń (1 runda)</p>\n<p><strong>Etap 2</strong> @Damage[1d4[poison]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} (1 runda)</p>\n<p><strong>Etap 3</strong> @Damage[1d4[poison]] obrażeń, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1}, i @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} (1 runda)</p>"
+                    "description": "<p>Jad olbrzymiej skolopendry wywołuje silną sztywność mięśni.</p>\n<hr />\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> (manipulacja)</p>\n<p><strong>Rzut obronny</strong> @Check[fortitude|dc:17]</p>\n<p><strong>Maksymalny czas trwania</strong> 6 rund</p>\n<p><strong>Etap 1</strong> @Damage[1d4[poison]] obrażeń (1 runda)</p>\n<p><strong>Etap 2</strong> @Damage[1d4[poison]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} (1 runda)</p>\n<p><strong>Etap 3</strong> @Damage[1d4[poison]] obrażeń, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} i @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} (1 runda)</p>"
                 },
                 "Lethargy Poison": {
                     "name": "Trucizna Letargu",
-                    "description": "<p>Trucizna letargu jest powszechnie używana w taktyce \"uderz i uciekaj\" przez napastników, którzy chcą, aby ich ofiary żyły; napastnik wycofuje się, dopóki trucizna nie zacznie działać, a ofiara nie straci przytomności. Dalsza ekspozycja na truciznę letargu nie wymaga od celu wykonywania dodatkowych rzutów obronnych; tylko nieudany rzut obronny przeciwko trwającej ekspozycji może spowodować postęp w jej fazie.</p>\n<hr />\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> (manipulacja)</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:18]</p>\n<p><strong>Maksymalny czas trwania</strong> 4 godziny</p>\n<p><strong>Etap 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} (1 runda)</p>\n<p><strong>Etap 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} (1 minuta)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} bez testu Percepcji, aby się obudzić (1 runda)</p>\n<p><strong>Etap 4</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} bez testu Percepcji, aby się obudzić ([[/gmr 1d4 #hours]]{1k4 godzin}).</p>"
+                    "description": "<p>Truciznę letargu często stosują napastnicy, którzy chcą pojmać ofiarę żywcem. Po ataku z zasadzki wycofują się i czekają, aż trucizna zadziała, a ofiara straci przytomność. Kolejne narażenie na truciznę letargu nie wymaga dodatkowych rzutów obronnych. Tylko porażka w rzucie obronnym przeciwko trwającemu zatruciu może spowodować przejście do kolejnego etapu.</p>\n<hr />\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> (manipulacja)</p>\n<p><strong>Rzut obronny</strong> @Check[fortitude|dc:18]</p>\n<p><strong>Maksymalny czas trwania</strong> 4 godziny</p>\n<p><strong>Etap 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} (1 runda)</p>\n<p><strong>Etap 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} (1 minuta)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} bez możliwości wykonania testu Percepcji, by się obudzić (1 runda)</p>\n<p><strong>Etap 4</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} bez możliwości wykonania testu Percepcji, by się obudzić ([[/gmr 1d4 #godziny]]{1k4 godz.}).</p>"
                 },
                 "EtuysfUGpQnBFAaU": {
                     "name": "Rapier"
@@ -590,15 +590,15 @@
                 },
                 "Swift Sneak": {
                     "name": "Błyskawiczne Skradanie się",
-                    "description": "<p>Skrytobójca może poruszać się z pełną szybkością, gdy @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skrada się}.</p>"
+                    "description": "<p>Gdy zabójca wykonuje akcję @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradanie się}, może poruszać się z pełną Szybkością.</p>"
                 },
                 "Deny Advantage": {
                     "name": "Pozbawienie Przewagi",
-                    "description": "<p>Zabójca nie jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dla istot 8. poziomu lub niższego, które są @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryte}, @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryte}, atakują z zaskoczenia lub używają @UUID[Compendium.pf2e.classfeatures.Item.w6rMqmGzhUahdnA7]{Ataku Zaskoczenia}.</p>"
+                    "description": "<p>Zabójca nie ma stanu @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec stworzeń 8. lub niższego poziomu, które mają stan @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} lub @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty}, flankują go albo korzystają ze zdolności @UUID[Compendium.pf2e.classfeatures.Item.w6rMqmGzhUahdnA7]{Atak z Zaskoczenia}.</p>"
                 },
                 "Nimble Dodge": {
                     "name": "Zwinny Unik",
-                    "description": "<p><strong>Wyzwalacz</strong> Skrytobójca zostaje zaatakowany w zwarciu lub na dystans przez napastnika, którego widzi.</p>\n<hr />\n<p><strong>Efekt</strong> Skrytobójca zyskuje premię +2 do KP przeciwko atakowi wyzwalającemu.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Napastnik, którego zabójca widzi, obiera go za cel ataku wręcz lub dystansowego.</p>\n<hr />\n<p><strong>Efekt</strong> Zabójca zyskuje premię okolicznościową +2 do KP przeciwko atakowi, który wyzwolił reakcję.</p>"
                 },
                 "Assassin's Poison": {
                     "name": "Trucizna Skrytobójcy",
@@ -606,11 +606,11 @@
                 },
                 "Quick Draw": {
                     "name": "Szybkie Dobycie Broni",
-                    "description": "<p>Zabójca wykonuje @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interakcję}, aby wyciągnąć broń, a następnie @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Atakuje} tą bronią.</p>"
+                    "description": "<p>Zabójca wykonuje akcję @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interakcja}, by dobyć broni, po czym wykonuje nią @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Atak}.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Ataki tej istoty zadają dodatkowe 2k6 precyzyjnych obrażeń istotom @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym}.</p>"
+                    "description": "<p>Zabójca zadaje stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dodatkowe 2k6 obrażeń precyzyjnych.</p>"
                 },
                 "Surprise Attack": {
                     "name": "Atak z Zaskoczenia",
@@ -782,7 +782,7 @@
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Za każdym razem, gdy oddział się porusza, gracz przesuwa jeden z jego segmentów, a pozostałe segmenty podążają za nim. Na koniec ruchu możesz pogrupować pozostałe segmenty sąsiadujące z tym, który przesunąłeś, według własnego uznania, pod warunkiem, że żaden z nich nie przesunie się dalej niż poruszający się segment. Jeśli zdecydujesz się nie przesuwać oddziału na żadną odległość, możesz zamiast tego zmienić pozycję wszystkich segmentów, o ile jeden z nich pozostanie na miejscu.</p>"
+                    "description": "<p>Ilekroć oddział się porusza, przemieść jeden z jego segmentów, a pozostałe podążą za nim. Na koniec ruchu możesz dowolnie rozmieścić pozostałe segmenty tak, by sąsiadowały z przemieszczonym segmentem, o ile żaden z nich nie pokona większej odległości niż on. Jeśli postanowisz nie przemieszczać oddziału, możesz zamiast tego zmienić układ wszystkich segmentów, pod warunkiem że jeden z nich pozostanie na miejscu.</p>"
                 }
             }
         },
@@ -951,7 +951,7 @@
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Za każdym razem, gdy oddział się porusza, gracz przesuwa jeden z jego segmentów, a pozostałe segmenty podążają za nim. Na koniec ruchu możesz pogrupować pozostałe segmenty sąsiadujące z tym, który przesunąłeś, według własnego uznania, pod warunkiem, że żaden z nich nie przesunie się dalej niż poruszający się segment. Jeśli zdecydujesz się nie przesuwać oddziału na żadną odległość, możesz zamiast tego zmienić pozycję wszystkich segmentów, o ile jeden z nich pozostanie na miejscu.</p>"
+                    "description": "<p>Ilekroć oddział się porusza, przemieść jeden z jego segmentów, a pozostałe podążą za nim. Na koniec ruchu możesz dowolnie rozmieścić pozostałe segmenty tak, by sąsiadowały z przemieszczonym segmentem, o ile żaden z nich nie pokona większej odległości niż on. Jeśli postanowisz nie przemieszczać oddziału, możesz zamiast tego zmienić układ wszystkich segmentów, pod warunkiem że jeden z nich pozostanie na miejscu.</p>"
                 },
                 "Down to Our Level": {
                     "name": "Na Naszym Poziomie",
@@ -986,7 +986,7 @@
                 },
                 "Bands of Force": {
                     "name": "Opaski Mocy",
-                    "description": "<p>Ozdobione przezroczystymi kamieniami szlachetnymi, te grube metalowe opaski rozprowadzają na ciele nieelastyczną warstwę mocy. Moc zapewnia premię przedmiotu +1 do KP i rzutów obronnych oraz maksymalny modyfikator Zręczności +5 jako pancerz. Do opasek można przymocować talizmany, tak jakby były lekką zbroją.</p>\n<p><strong>Aktywacja—Powrót Mocy</strong> <span class=\"action-glyph\">R</span> (moc, manipulacja)</p>\n<p><strong>Wyzwalacz</strong> Stworzenie uzyskuje krytyczną porażkę w Ataku wręcz przeciwko tobie.</p>\n<hr />\n<p><strong>Efekt</strong> Wykonujesz Pchnięcie przeciwko stworzeniu, używając modyfikatora Atletyki opaski równego [[/r d20+14]]{+14}.</p>"
+                    "description": "<p>Te grube metalowe opaski wysadzane przezroczystymi klejnotami otaczają twoje ciało sztywną powłoką mocy. Zapewniają ci premię z przedmiotu +1 do KP i rzutów obronnych. Podobnie jak pancerz ograniczają twój modyfikator Zręczności do KP do +5. Do opasek możesz mocować talizmany tak jak do lekkiego pancerza.</p>\n<p><strong>Aktywacja – Zwrot mocy</strong> <span class=\"action-glyph\">R</span> (moc, manipulacja)</p>\n<p><strong>Wyzwalacz</strong> Istota ponosi krytyczną porażkę w Ataku wręcz przeciwko tobie.</p>\n<hr />\n<p><strong>Efekt</strong> Wykonujesz przeciwko tej istocie akcję Pchnięcie, używając modyfikatora Atletyki opasek wynoszącego [[/r d20+14]]{+14}.</p>"
                 },
                 "Omu8jfg1ZYl6AReA": {
                     "name": "Kostur Bo"
@@ -1449,7 +1449,7 @@
                 },
                 "Champion's Courage": {
                     "name": "Odwaga Czempiona",
-                    "description": "<p>Kiedy czempion stanie się @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony}, zmniejsza wartość stanu o 1 (do minimum 0).</p>"
+                    "description": "<p>Gdy czempion zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony}, zmniejsza wartość tego stanu o 1 (do minimum 0).</p>"
                 },
                 "Liberating Step": {
                     "name": "Wyzwalający Krok",
@@ -1502,7 +1502,7 @@
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Szarlatan zadaje dodatkowe obrażenia precyzyjne 1k6 @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} stworzeniom.</p>"
+                    "description": "<p>Szarlatanka zadaje stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dodatkowe 1k6 obrażeń precyzyjnych.</p>"
                 },
                 "Underworld Lore": {
                     "name": "Wiedza o Półświatku"
@@ -1582,7 +1582,7 @@
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Za każdym razem, gdy oddział się porusza, gracz przesuwa jeden z jego segmentów, a pozostałe segmenty podążają za nim. Na koniec ruchu możesz pogrupować pozostałe segmenty sąsiadujące z tym, który przesunąłeś, według własnego uznania, pod warunkiem, że żaden z nich nie przesunie się dalej niż poruszający się segment. Jeśli zdecydujesz się nie przesuwać oddziału na żadną odległość, możesz zamiast tego zmienić pozycję wszystkich segmentów, o ile jeden z nich pozostanie na miejscu.</p>"
+                    "description": "<p>Ilekroć oddział się porusza, przemieść jeden z jego segmentów, a pozostałe podążą za nim. Na koniec ruchu możesz dowolnie rozmieścić pozostałe segmenty tak, by sąsiadowały z przemieszczonym segmentem, o ile żaden z nich nie pokona większej odległości niż on. Jeśli postanowisz nie przemieszczać oddziału, możesz zamiast tego zmienić układ wszystkich segmentów, pod warunkiem że jeden z nich pozostanie na miejscu.</p>"
                 },
                 "City Passage": {
                     "name": "Poruszanie się w Mieście",
@@ -1678,7 +1678,7 @@
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Za każdym razem, gdy oddział się porusza, gracz przesuwa jeden z jego segmentów, a pozostałe segmenty podążają za nim. Na koniec ruchu możesz pogrupować pozostałe segmenty sąsiadujące z tym, który przesunąłeś, według własnego uznania, pod warunkiem, że żaden z nich nie przesunie się dalej niż poruszający się segment. Jeśli zdecydujesz się nie przesuwać oddziału na żadną odległość, możesz zamiast tego zmienić pozycję wszystkich segmentów, o ile jeden z nich pozostanie na miejscu.</p>"
+                    "description": "<p>Ilekroć oddział się porusza, przemieść jeden z jego segmentów, a pozostałe podążą za nim. Na koniec ruchu możesz dowolnie rozmieścić pozostałe segmenty tak, by sąsiadowały z przemieszczonym segmentem, o ile żaden z nich nie pokona większej odległości niż on. Jeśli postanowisz nie przemieszczać oddziału, możesz zamiast tego zmienić układ wszystkich segmentów, pod warunkiem że jeden z nich pozostanie na miejscu.</p>"
                 },
                 "Indiscriminate Assault": {
                     "name": "Bezkrytyczny Atak",
@@ -1770,7 +1770,7 @@
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Za każdym razem, gdy oddział się porusza, gracz przesuwa jeden z jego segmentów, a pozostałe segmenty podążają za nim. Na koniec ruchu możesz pogrupować pozostałe segmenty sąsiadujące z tym, który przesunąłeś, według własnego uznania, pod warunkiem, że żaden z nich nie przesunie się dalej niż poruszający się segment. Jeśli zdecydujesz się nie przesuwać oddziału na żadną odległość, możesz zamiast tego zmienić pozycję wszystkich segmentów, o ile jeden z nich pozostanie na miejscu.</p>"
+                    "description": "<p>Ilekroć oddział się porusza, przemieść jeden z jego segmentów, a pozostałe podążą za nim. Na koniec ruchu możesz dowolnie rozmieścić pozostałe segmenty tak, by sąsiadowały z przemieszczonym segmentem, o ile żaden z nich nie pokona większej odległości niż on. Jeśli postanowisz nie przemieszczać oddziału, możesz zamiast tego zmienić układ wszystkich segmentów, pod warunkiem że jeden z nich pozostanie na miejscu.</p>"
                 },
                 "Verdant Burst": {
                     "name": "Wybuch Zieleni",
@@ -1911,7 +1911,7 @@
                     "name": "Okultystyczne Zaklęcia Przygotowane"
                 },
                 "Witch Hex Spells": {
-                    "name": "Zaklęcia Uroków Wiedźmy"
+                    "name": "Uroki Wiedźmy"
                 },
                 "Daze": {
                     "name": "Oszołomienie",
@@ -2015,7 +2015,7 @@
                 },
                 "Ceremonial Robes": {
                     "name": "Ceremonialne Szaty",
-                    "description": "<p>Ubranie odkrywcy jest na tyle wytrzymałe, że można je wzmocnić w celu ochrony, nawet jeśli nie jest to zbroja. Występuje w wielu postaciach, choć najpopularniejsze rodzaje przypominają szaty duchowne, mnisie lub czarodziejskie, ponieważ członkowie wszystkich trzech klas raczej unikają noszenia zbroi.</p>"
+                    "description": "<p>Choć ubranie odkrywcy nie jest pancerzem, jest na tyle wytrzymałe, że można je wzmocnić, by zapewniało ci ochronę. Może wyglądać bardzo różnie, ale najczęściej przypomina szaty kapłana, strój mnicha lub szaty czarodzieja, bo przedstawiciele tych trzech klas zwykle unikają noszenia pancerzy.</p>"
                 },
                 "Indecipherable Book of Sigils (Spellbook)": {
                     "name": "Nieczytelna księga sigili (księga zaklęć)"
@@ -2201,7 +2201,7 @@
         },
         "Deific Champion of Iomedae": {
             "name": "Boski Czempion Iomedae",
-            "publicNotes": "<p>Boski czempion jest wzorem dla wszystkich czempionów, reprezentującym najprawdziwszą formę oddania i poświęcenia dla bóstwa.</p><hr /><p>Religie inspirują pobożnych ludzi do przestrzegania swoich zasad.</p>",
+            "publicNotes": "<p>Boski czempion jest wzorem dla innych czempionów. Uosabia najczystszą postać oddania i poświęcenia bóstwu.</p><hr /><p>Religie inspirują pobożnych ludzi do przestrzegania ich zasad.</p>",
             "items": {
                 "Divine Focus Spells": {
                     "name": "Boskie Zaklęcia Skupienia"
@@ -2220,11 +2220,11 @@
                 },
                 "Blessed Shield": {
                     "name": "Błogosławiona Tarcza",
-                    "description": "<p>W rękach boskiego czempiona tarcza zyskuje <em>@UUID[Compendium.pf2e.equipment-srd.Item.bvROhtzAez0KP7Vt]{Średnią runę wzmocnienia}</em>, dającą mu twardość 8, 84 PW i PU 42.</p>"
+                    "description": "<p>W rękach boskiego czempiona tarcza zyskuje <em>@UUID[Compendium.pf2e.equipment-srd.Item.bvROhtzAez0KP7Vt]{Runę Wzmocnienia (Średnią)}</em>, dzięki której ma Twardość 8, 84 PW i PU 42.</p>"
                 },
                 "Deific Reactions": {
                     "name": "Boskie Reakcje",
-                    "description": "<p>Na początku każdej swojej tury boski Czempion zyskuje dodatkową reakcję, którą może wykorzystać wyłącznie do wykonania Reaktywnego Uderzenia lub Bloku Tarczą.</p>"
+                    "description": "<p>Na początku każdej swojej tury boski czempion zyskuje dodatkową reakcję, której może użyć wyłącznie do wykonania Reaktywnego Uderzenia lub Bloku Tarczą.</p>"
                 },
                 "Champion's Aura": {
                     "name": "Aura Czempiona",
@@ -2232,19 +2232,19 @@
                 },
                 "Champion's Courage": {
                     "name": "Odwaga Czempiona",
-                    "description": "<p>Kiedy czempion stanie się @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony}, zmniejsza wartość stanu o 1 (do minimum 0).</p>"
+                    "description": "<p>Gdy czempion zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony}, zmniejsza wartość tego stanu o 1 (do minimum 0).</p>"
                 },
                 "Exalted Retributive Strike": {
                     "name": "Wzniosły Atak Odwetowy",
-                    "description": "<p><strong>Wyzwalacz</strong> Wróg zadaje obrażenia sojusznikowi boskiego czempiona, a obaj znajdują się w aurze boskiego czempiona</p><hr /><p><strong>Efekt</strong> Sojusznik zyskuje odporność 14 na wszystkie obrażenia wywołujące efekt. Jeśli wróg znajduje się w zasięgu, boski czempion wykonuje Atak wręcz przeciwko niemu. Każdy sojusznik znajdujący się w aurze czempiona może wykorzystać reakcję, aby zaatakować cel z karą -5..</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.KzwcLwJ4c6hon0pu]{Efekt: Wzniosły Atak Odwetowy}</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Wróg zadaje obrażenia sojusznikowi boskiego czempiona i obaj znajdują się w aurze czempiona</p><hr /><p><strong>Efekt</strong> Wobec obrażeń, które wyzwoliły reakcję, sojusznik zyskuje odporność 14 na wszystkie obrażenia. Jeśli wróg jest w zasięgu, boski czempion wykonuje przeciwko niemu Atak w zwarciu. Każdy sojusznik w aurze czempiona może poświęcić reakcję, by wykonać Atak przeciwko celowi z karą –5.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.KzwcLwJ4c6hon0pu]{Efekt: Wzniosły Atak Odwetowy}</p>"
                 },
                 "Will Not Fall": {
                     "name": "Nie Upadnie",
-                    "description": "<p><strong>Wyzwalacz</strong> Punkty Wytrzymałości boskiego czempiona zostają po raz pierwszy tego dnia zredukowane do 0.</p><hr /><p><strong>Efekt</strong> Czempion nie poddaje się, nie chcąc zawieść swojego boga. Pozostaje na nogach z 25 Punktami Wytrzymałości.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Liczba Punktów Wytrzymałości boskiego czempiona po raz pierwszy tego dnia spada do 0</p><hr /><p><strong>Efekt</strong> Czempion nie poddaje się, by nie zawieść swego boga. Pozostaje na nogach i ma 25 Punktów Wytrzymałości.</p>"
                 },
                 "Will Not Falter": {
-                    "name": "Nie Zawiedzie",
-                    "description": "<p><strong>Efekt</strong> Boski czempion deklaruje swoje oddanie bóstwu i jego sprawie. Wykonuje on Bieg, a następnie Atak wręcz. Jeśli Atak trafi wroga, wszyscy sojusznicy znajdujący się w aurze czempiona otrzymują premię +2 do rzutów ataku i rzutów obronnych przeciwko strachowi do początku następnej tury boskiego czempiona.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.N402OXwxrqVkcK87]{Efekt: Nie Zawiedzie}</p>"
+                    "name": "Niezłomność",
+                    "description": "<p><strong>Efekt</strong> Boski czempion wyznaje oddanie swojemu bóstwu i sprawie. Wykonuje Bieg, a następnie Atak w zwarciu. Jeśli Atak trafi wroga, wszyscy sojusznicy w aurze czempiona zyskują premię statusową +2 do rzutów ataku i rzutów obronnych przeciwko strachowi do początku następnej tury boskiego czempiona.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.N402OXwxrqVkcK87]{Efekt: Niezłomność}</p>"
                 }
             }
         },
@@ -2268,13 +2268,13 @@
                     "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Harm (At Will)": {
-                    "name": "Krzywda (Do woli)"
+                    "name": "Krzywda (do woli)"
                 },
                 "Decaying Frost Scythe": {
                     "name": "Kosa Rozkładu Mrozu"
                 },
                 "Decaying Frost Fist": {
-                    "name": "Pięść Rozkładu Mrozu"
+                    "name": "Pięść Mrozu i Rozkładu"
                 },
                 "Grave Pulse": {
                     "name": "Puls Grobu"
@@ -2324,7 +2324,7 @@
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Za każdym razem, gdy oddział się porusza, gracz przesuwa jeden z jego segmentów, a pozostałe segmenty podążają za nim. Na koniec ruchu możesz pogrupować pozostałe segmenty sąsiadujące z tym, który przesunąłeś, według własnego uznania, pod warunkiem, że żaden z nich nie przesunie się dalej niż poruszający się segment. Jeśli zdecydujesz się nie przesuwać oddziału na żadną odległość, możesz zamiast tego zmienić pozycję wszystkich segmentów, o ile jeden z nich pozostanie na miejscu.</p>"
+                    "description": "<p>Ilekroć oddział się porusza, przemieść jeden z jego segmentów, a pozostałe podążą za nim. Na koniec ruchu możesz dowolnie rozmieścić pozostałe segmenty tak, by sąsiadowały z przemieszczonym segmentem, o ile żaden z nich nie pokona większej odległości niż on. Jeśli postanowisz nie przemieszczać oddziału, możesz zamiast tego zmienić układ wszystkich segmentów, pod warunkiem że jeden z nich pozostanie na miejscu.</p>"
                 },
                 "Victim Complex": {
                     "name": "Kompleks Ofiary",
@@ -2427,7 +2427,7 @@
         },
         "Demonologist": {
             "name": "Demonolog",
-            "publicNotes": "<p>Demonolodzy potrafią wyciągnąć stworzenie z Zewnętrznych Szczelin i podporządkować je swojej woli... przynajmniej przez jakiś czas.</p><hr /><p>Ukryte tajemnice i okultystyczne moce mają dla wielu nieodpartą moc przyciągania. Ponieważ większość tych postaci niezależnych to czarodzieje, warto rozważyć użycie alternatywnych list zaklęć, aby dostosować ich motywy przewodnie.</p>",
+            "publicNotes": "<p>Demonolodzy potrafią wyciągnąć stworzenie z Zewnętrznych Szczelin i podporządkować je swojej woli... przynajmniej przez jakiś czas.</p><hr /><p>Skrywane tajemnice i okultystyczne moce mają dla wielu nieodparty urok. Ponieważ większość tych BN rzuca zaklęcia, warto rozważyć dobór innych list zaklęć, by dopasować motyw przewodni każdej postaci.</p>",
             "skills": {
                 "diplomacy": {
                     "special": {
@@ -2459,10 +2459,10 @@
                 },
                 "Robes": {
                     "name": "Szaty",
-                    "description": "<p>Ubranie odkrywcy jest na tyle wytrzymałe, że można je wzmocnić w celu ochrony, nawet jeśli nie jest to zbroja. Występuje w wielu postaciach, choć najpopularniejsze rodzaje przypominają szaty duchowne, mnisie lub czarodziejskie, ponieważ członkowie wszystkich trzech klas raczej unikają noszenia zbroi.</p>"
+                    "description": "<p>Choć ubranie odkrywcy nie jest pancerzem, jest na tyle wytrzymałe, że można je wzmocnić, by zapewniało ci ochronę. Może wyglądać bardzo różnie, ale najczęściej przypomina szaty kapłana, strój mnicha lub szaty czarodzieja, bo przedstawiciele tych trzech klas zwykle unikają noszenia pancerzy.</p>"
                 },
                 "Fiendish Hypotheses and Protections from Same (Spellbook)": {
-                    "name": "Diabelskie Hipotezy i Ochrona przed nimi (Księga Zaklęć)"
+                    "name": "Hipotezy o Czartach i Sposoby Obrony przed Nimi (księga zaklęć)"
                 },
                 "cah7DtpiMX62b2rT": {
                     "name": "Długa Włócznia"
@@ -2477,7 +2477,7 @@
                 "Breach the Outer Rifts": {
                     "name": "Przełamanie Zewnętrznych Szczelin",
                     "description": "<p><strong>Wymagania</strong> Ostatnim działaniem demonologa było rzucenie zaklęcia niebędącego sztuczką.</p><hr /><p><strong>Efekt</strong> Demonolog czerpie energię z Zewnętrznych Szczelin i przekazuje ją do swojej broni. Do końca tury broń zadaje dodatkowe 2k6 obrażeń.</p>\n<p>Wykonaj rzut kostką 1k20, aby określić typ:</p><ul><li>1–7 kwas</li><li>8–9 zimno</li><li>10–11 elektryczność</li><li>12–18 ogień</li><li>19–20 pustka.</li></ul>",
-                    "selfEffect": "Effect: Breach the Outer Rifts"
+                    "selfEffect": "Efekt: Przełamanie Zewnętrznych Szczelin"
                 },
                 "Demon Summoning": {
                     "name": "Przywołanie Demona",
@@ -2872,7 +2872,7 @@
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Za każdym razem, gdy oddział się porusza, gracz przesuwa jeden z jego segmentów, a pozostałe segmenty podążają za nim. Na koniec ruchu możesz pogrupować pozostałe segmenty sąsiadujące z tym, który przesunąłeś, według własnego uznania, pod warunkiem, że żaden z nich nie przesunie się dalej niż poruszający się segment. Jeśli zdecydujesz się nie przesuwać oddziału na żadną odległość, możesz zamiast tego zmienić pozycję wszystkich segmentów, o ile jeden z nich pozostanie na miejscu.</p>"
+                    "description": "<p>Ilekroć oddział się porusza, przemieść jeden z jego segmentów, a pozostałe podążą za nim. Na koniec ruchu możesz dowolnie rozmieścić pozostałe segmenty tak, by sąsiadowały z przemieszczonym segmentem, o ile żaden z nich nie pokona większej odległości niż on. Jeśli postanowisz nie przemieszczać oddziału, możesz zamiast tego zmienić układ wszystkich segmentów, pod warunkiem że jeden z nich pozostanie na miejscu.</p>"
                 },
                 "Bombing Barrage": {
                     "name": "Bombardowanie",
@@ -3616,7 +3616,7 @@
                     "description": "<p>Wywołujący diabły może rzucać @UUID[Compendium.pf2e.spells-srd.Item.R9xqCBblkS5KE4y7] według własnego uznania jako okultystyczne zaklęcie wrodzone, ale tylko w celu wywołania diabła, którego dobrze zna. Diabeł może znajdować się na dowolnym planie.</p>"
                 },
                 "Fiend Lore": {
-                    "name": "Wiedza o Diabłach"
+                    "name": "Wiedza o Czartach"
                 },
                 "Legal Lore": {
                     "name": "Wiedza o Prawie"
@@ -3795,7 +3795,7 @@
         "Forlorn Artist": {
             "name": "Zrozpaczony Artysta",
             "publicNotes": "<p>Zrozpaczeni elfy, które spędzają życie wśród ludów o krótszym życiu, często popadają w ponure nastroje z powodu ciągłych strat. Niektórzy przekładają tę melancholię na swoją sztukę.</p><hr /><p>Długie życie elfów daje im setki lat na zgłębianie nauki, sztuki lub eksploracji.</p>",
-            "allSavesBonus": "+1 okoliczności przeciwko efektom emocji",
+            "allSavesBonus": "premia okolicznościowa +1 przeciwko efektom emocjonalnym",
             "sensesDetails": "(+9 do zauważenia niezwykłych dzieł sztuki)",
             "languagesDetails": "jeden regionalny język",
             "skills": {
@@ -4239,7 +4239,7 @@
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Za każdym razem, gdy oddział się porusza, gracz przesuwa jeden z jego segmentów, a pozostałe segmenty podążają za nim. Na koniec ruchu możesz pogrupować pozostałe segmenty sąsiadujące z tym, który przesunąłeś, według własnego uznania, pod warunkiem, że żaden z nich nie przesunie się dalej niż poruszający się segment. Jeśli zdecydujesz się nie przesuwać oddziału na żadną odległość, możesz zamiast tego zmienić pozycję wszystkich segmentów, o ile jeden z nich pozostanie na miejscu.</p>"
+                    "description": "<p>Ilekroć oddział się porusza, przemieść jeden z jego segmentów, a pozostałe podążą za nim. Na koniec ruchu możesz dowolnie rozmieścić pozostałe segmenty tak, by sąsiadowały z przemieszczonym segmentem, o ile żaden z nich nie pokona większej odległości niż on. Jeśli postanowisz nie przemieszczać oddziału, możesz zamiast tego zmienić układ wszystkich segmentów, pod warunkiem że jeden z nich pozostanie na miejscu.</p>"
                 },
                 "Goblins Bound and Goblins Swing!": {
                     "name": "Gobliny Związane i Gobliny Rozkołysane!",
@@ -4338,7 +4338,7 @@
                     "name": "Pierwotne Zaklęcia Wrodzone"
                 },
                 "Witch Hex Spells": {
-                    "name": "Zaklęcia Uroków Wiedźmy"
+                    "name": "Uroki Wiedźmy"
                 },
                 "Speak with Plants (Gourds Only) (Constant)": {
                     "name": "Rozmowa z Roślinami (Tylko tykwy) (Stałe)"
@@ -4442,11 +4442,11 @@
                     "name": "Zaklęcia Skupienia Mnicha"
                 },
                 "+2 Greater Striking Handwraps of Mighty Blows": {
-                    "name": "Większe Owijki Potężnych Ciosów Uderzeń +2"
+                    "name": "Owijki Potężnych Ciosów +2 z Większą Runą Uderzeń"
                 },
                 "Bands of Force": {
                     "name": "Opaski Mocy",
-                    "description": "<p>Ozdobione przezroczystymi kamieniami szlachetnymi, te grube metalowe opaski rozprowadzają na ciele nieelastyczną warstwę mocy. Moc zapewnia premię przedmiotu +1 do KP i rzutów obronnych oraz maksymalny modyfikator Zręczności +5 jako pancerz. Do opasek można przymocować talizmany, tak jakby były lekką zbroją.</p>\n<p><strong>Aktywacja—Powrót Mocy</strong> <span class=\"action-glyph\">R</span> (moc, manipulacja)</p>\n<p><strong>Wyzwalacz</strong> Stworzenie uzyskuje krytyczną porażkę w Ataku wręcz przeciwko tobie.</p>\n<hr />\n<p><strong>Efekt</strong> Wykonujesz Pchnięcie przeciwko stworzeniu, używając modyfikatora Atletyki opaski równego [[/r d20+14]]{+14}.</p>"
+                    "description": "<p>Te grube metalowe opaski wysadzane przezroczystymi klejnotami otaczają twoje ciało sztywną powłoką mocy. Zapewniają ci premię z przedmiotu +1 do KP i rzutów obronnych. Podobnie jak pancerz ograniczają twój modyfikator Zręczności do KP do +5. Do opasek możesz mocować talizmany tak jak do lekkiego pancerza.</p>\n<p><strong>Aktywacja – Zwrot mocy</strong> <span class=\"action-glyph\">R</span> (moc, manipulacja)</p>\n<p><strong>Wyzwalacz</strong> Istota ponosi krytyczną porażkę w Ataku wręcz przeciwko tobie.</p>\n<hr />\n<p><strong>Efekt</strong> Wykonujesz przeciwko tej istocie akcję Pchnięcie, używając modyfikatora Atletyki opasek wynoszącego [[/r d20+14]]{+14}.</p>"
                 },
                 "nFZ5iicSh9R6lC4r": {
                     "name": "Świątynny Miecz"
@@ -4470,7 +4470,7 @@
                     "description": "<p><strong>Wymagania</strong> Wielki mistrz ma co najmniej 1 Punkt Skupienia</p><hr /><p><strong>Efekt</strong> Wielki mistrz rzuca @UUID[Compendium.pf2e.spells-srd.Item.Ovvflf5aFbmBxqq8]{Dotyk śmierci} (wydając 1 Punkt Skupienia, jak zwykle). Za każdym razem, gdy cel próbuje wykonać rzut obronny na Wytrwałość przeciwko temu <em>dotykowi śmierci</em>, mistrz otrzymuje @Damage[40] punktów obrażeń i zostaje na stałe @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1}. Jeśli cel odniesie krytyczny sukces, otrzymuje @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszenie 1}; jeśli odniesie sukces lub poniesie porażkę, stan ogłuszenia, który otrzymuje, zostaje zwiększony o 1, a wszelkie obrażenia, które otrzymuje, zostają zwiększone o 40.</p>"
                 },
                 "One-Millimeter Punch": {
-                    "name": "Atomowy Cios Pięścią",
+                    "name": "Cios z Odległości Milimetra",
                     "description": "<p><span class=\"action-glyph\">2</span> lub <span class=\"action-glyph\">3</span></p><hr /><p>Wielki mistrz wykonuje pojedynczy, starannie kontrolowany Atak bez broni, który zadaje 2 dodatkowe kości obrażeń lub 4 dodatkowe kości, jeśli wielki mistrz poświęcił na to 3 akcje. Jeśli zadaje to obrażenia celowi, wielki mistrz może zdecydować, że cel musi wykonać rzut obronny @Check[fortitude|dc:38].</p><hr /><p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na cel.</p>\n<p><strong>Sukces</strong> Cel zostaje cofnięty o 5 stóp do tyłu.</p>\n<p><strong>Porażka</strong> Cel zostaje cofnięty o 10 stóp.</p>\n<p><strong>Krytyczna Porażka</strong> Cel zostaje cofnięty o 10 stóp za każdą akcję, którą mistrz poświęcił na wykonanie Atomowego Ciosu Pięścią.</p>"
                 },
                 "Powerful Fists": {
@@ -4547,8 +4547,8 @@
         },
         "Guard": {
             "name": "Straż",
-            "publicNotes": "<p>Strażnicy to szeregowi członkowie straży miejskiej lub straży miejskiej, wytrenowani do wykrywania problemów, zatrzymywania przestępców i wykonywania rozkazów.</p><hr /><p>Większe społeczeństwa polegają na osobach posiadających władzę i zdolność interpretowania oraz egzekwowania prawa. Niektórzy wykonują te obowiązki sprawiedliwie, ale inni są surowi i okrutni, nakładając surowe kary na każdego, kto nie jest w stanie zapłacić za łaskę.</p>",
-            "sensesDetails": "(+8 do znajdowania zasłoniętych obiektów)",
+            "publicNotes": "<p>Strażnicy to szeregowi członkowie straży miejskiej. Szkoli się ich w wypatrywaniu zagrożeń, obezwładnianiu przestępców i wykonywaniu rozkazów.</p><hr /><p>Większe społeczności polegają na ludziach, którzy mają uprawnienia i umiejętności niezbędne do interpretowania i egzekwowania prawa. Niektórzy wywiązują się z tych obowiązków sprawiedliwie, inni zaś postępują bezwzględnie i okrutnie, wymierzając surowe kary każdemu, kogo nie stać na wykupienie sobie łaski.</p>",
+            "sensesDetails": "(+8 do znajdowania ukrytych przedmiotów)",
             "items": {
                 "Fist": {
                     "name": "Pięść"
@@ -4560,7 +4560,7 @@
                     "name": "Kusza"
                 },
                 "+1 Bonus on Perception to Find Concealed Objects": {
-                    "name": "+1 premia do Percepcji za znajdowanie ukrytych przedmiotów"
+                    "name": "Premia +1 do testów Percepcji na znajdowanie ukrytych przedmiotów"
                 },
                 "Legal Lore": {
                     "name": "Wiedza o Prawie"
@@ -4689,7 +4689,7 @@
                     "name": "Okultystyczne Zaklęcia Przygotowane"
                 },
                 "Witch Hex Spells": {
-                    "name": "Zaklęcia Uroków Wiedźmy"
+                    "name": "Uroki Wiedźmy"
                 },
                 "Daze": {
                     "name": "Oszołomienie",
@@ -4991,7 +4991,7 @@
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Za każdym razem, gdy oddział się porusza, gracz przesuwa jeden z jego segmentów, a pozostałe segmenty podążają za nim. Na koniec ruchu możesz pogrupować pozostałe segmenty sąsiadujące z tym, który przesunąłeś, według własnego uznania, pod warunkiem, że żaden z nich nie przesunie się dalej niż poruszający się segment. Jeśli zdecydujesz się nie przesuwać oddziału na żadną odległość, możesz zamiast tego zmienić pozycję wszystkich segmentów, o ile jeden z nich pozostanie na miejscu.</p>"
+                    "description": "<p>Ilekroć oddział się porusza, przemieść jeden z jego segmentów, a pozostałe podążą za nim. Na koniec ruchu możesz dowolnie rozmieścić pozostałe segmenty tak, by sąsiadowały z przemieszczonym segmentem, o ile żaden z nich nie pokona większej odległości niż on. Jeśli postanowisz nie przemieszczać oddziału, możesz zamiast tego zmienić układ wszystkich segmentów, pod warunkiem że jeden z nich pozostanie na miejscu.</p>"
                 },
                 "Join the Fray": {
                     "name": "Dołącz do Walki",
@@ -5012,7 +5012,7 @@
         },
         "Hellknight Cavalry Brigade": {
             "name": "Brygada Kawalerii Piekielnych Rycerzy",
-            "publicNotes": "<p>Brygada kawalerii Piekielnych Rycerzy składa się z kilku Piekielnych Rycerzy i jednego chorążego polowego, wszyscy ubrani w charakterystyczne zbroje swojego zakonu i uzbrojeni w lance. Chorąży przemawia w imieniu brygady, przesłuchując napotkanych podróżnych i wydając rozkazy. Brygada Piekielnych Rycerzy zazwyczaj stacjonuje w twierdzy lub innej fortyfikacji kontrolującej obszar o promieniu jednego dnia jazdy we wszystkich kierunkach – około 25 mil. Misje na większe odległości są możliwe, ale wymagają znacznego wsparcia logistycznego.</p><hr /><p>Wojsko służy do obrony i walki w imieniu narodów i może być szkolone i rozmieszczane na różne sposoby.</p>",
+            "publicNotes": "<p>Brygada kawalerii Piekielnych Rycerzy składa się z kilku Piekielnych Rycerzy i jednego polowego maraliktora. Wszyscy noszą charakterystyczne zbroje swojego zakonu i władają kopiami. Maraliktor przemawia w imieniu brygady, wypytuje napotkanych podróżnych i wykrzykuje rozkazy. Brygada Piekielnych Rycerzy zwykle stacjonuje w twierdzy lub innej warowni, skąd kontroluje okolicę w promieniu jednego dnia jazdy konnej, czyli około 25 mil. Wyprawy w dalsze strony są możliwe, ale wymagają znacznego wsparcia logistycznego.</p><hr /><p>Wojsko służy obronie narodów i walce w ich imieniu. Można je szkolić i wykorzystywać w boju na różne sposoby.</p>",
             "hpDetails": "obrona oddziału",
             "speedsDetails": "pionierski bieg, ruch oddziału",
             "items": {
@@ -5022,11 +5022,11 @@
                 },
                 "Troop Defenses": {
                     "name": "Obrona Oddziału",
-                    "description": "<p><strong>Progi</strong> 90 (3 segmentów), 45 (2 segmenty)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
+                    "description": "<p><strong>Progi</strong> 90 (3 segmenty), 45 (2 segmenty)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Za każdym razem, gdy oddział się porusza, gracz przesuwa jeden z jego segmentów, a pozostałe segmenty podążają za nim. Na koniec ruchu możesz pogrupować pozostałe segmenty sąsiadujące z tym, który przesunąłeś, według własnego uznania, pod warunkiem, że żaden z nich nie przesunie się dalej niż poruszający się segment. Jeśli zdecydujesz się nie przesuwać oddziału na żadną odległość, możesz zamiast tego zmienić pozycję wszystkich segmentów, o ile jeden z nich pozostanie na miejscu.</p>"
+                    "description": "<p>Ilekroć oddział się porusza, przemieść jeden z jego segmentów, a pozostałe podążą za nim. Na koniec ruchu możesz dowolnie rozmieścić pozostałe segmenty tak, by sąsiadowały z przemieszczonym segmentem, o ile żaden z nich nie pokona większej odległości niż on. Jeśli postanowisz nie przemieszczać oddziału, możesz zamiast tego zmienić układ wszystkich segmentów, pod warunkiem że jeden z nich pozostanie na miejscu.</p>"
                 },
                 "Arrow Volley": {
                     "name": "Salwa Strzał",
@@ -5051,7 +5051,7 @@
         },
         "Hero Hunter": {
             "name": "Łowca Bohaterów",
-            "publicNotes": "<p>Niektórzy łowcy znudzeni są prostymi bestiami i potworami. Dla nich najlepszym łupem jest doświadczony w boju wojownik.</p><hr /><p>Złoczyńcy dążą do osiągnięcia samolubnych i okrutnych celów, nie zważając na nikogo, kto stanie im na drodze.</p>",
+            "publicNotes": "<p>Niektórym łowcom nudzą się zwykłe bestie i potwory. Dla nich najlepszą zdobyczą jest zaprawiony w bojach wojownik.</p><hr /><p>Złoczyńcy dążą do egoistycznych i okrutnych celów, tratując każdego, kto stanie im na drodze.</p>",
             "skills": {
                 "survival": {
                     "special": {
@@ -5072,25 +5072,25 @@
                     "name": "Ręczna Kusza"
                 },
                 "Prepared Trapper": {
-                    "name": "Przygotowany Tropiciel",
-                    "description": "<p>Łowca bohaterów nosi materiały potrzebne do stworzenia dwóch @UUID[Compendium.pf2e.equipment-srd.Item.AFX1V0Go9DqPWBlN]{Pułapek alarmowych}, dwóch @UUID[Compendium.pf2e.equipment-srd.Item.TFnr9Gq7VXPJu0GQ]{Sideł chwytania}, jednych @UUID[Compendium.pf2e.equipment-srd.Item.j9G3tnrKQ1N1dLzN]{Sideł zaczepnego haka} oraz jednych @UUID[Compendium.pf2e.equipment-srd.Item.a2XaerM1KkPyLIPM]{Sideł oszołomienia}. Łowca bohaterów uzupełnia zużyte zapasy za każdym razem, gdy dokonuje codziennych przygotowań.</p>"
+                    "name": "Zapobiegliwy Sidlarz",
+                    "description": "<p>Łowca bohaterów ma przy sobie materiały potrzebne do Wytworzenia dwóch pułapek typu @UUID[Compendium.pf2e.equipment-srd.Item.AFX1V0Go9DqPWBlN]{Sidła Alarmowe}, dwóch typu @UUID[Compendium.pf2e.equipment-srd.Item.TFnr9Gq7VXPJu0GQ]{Sidła Chwytania}, jednej typu @UUID[Compendium.pf2e.equipment-srd.Item.j9G3tnrKQ1N1dLzN]{Sidła Zaczepnego Haka} i jednej typu @UUID[Compendium.pf2e.equipment-srd.Item.a2XaerM1KkPyLIPM]{Sidła Oszołomienia}. Łowca bohaterów uzupełnia zużyte zapasy podczas każdych codziennych przygotowań.</p>"
                 },
                 "Nimble Dodge": {
                     "name": "Zwinny Unik",
-                    "description": "<p><strong>Wyzwalacz</strong> Łowca bohaterów zostaje zaatakowany w walce wręcz lub z dystansu przez widocznego napastnika.</p><hr /><p><strong>Efekt</strong> Łowca bohaterów otrzymuje premię okolicznościową +2 do KP przeciwko atakowi, który ją wywołał.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Napastnik, którego łowca bohaterów widzi, obiera go za cel ataku wręcz lub dystansowego.</p><hr /><p><strong>Efekt</strong> Łowca bohaterów zyskuje premię okolicznościową +2 do KP przeciwko atakowi, który wyzwolił reakcję.</p>"
                 },
                 "Deadly Snares": {
                     "name": "Zabójcze Sidła",
-                    "description": "<p>Łowca bohaterów Wytwarza sidła, których wytworzenie normalnie zajęłoby 1 minutę lub mniej. ST Ukrycia potrzebne do zlokalizowania sideł oraz ST potrzebne do ich unieszkodliwienia za pomocą Złodziejstwa są równe ST Wytwarzania łowcy bohaterów, jeśli jest ono wyższe niż ST sideł.</p>"
+                    "description": "<p>Łowca bohaterów Wytwarza sidła, których Wytworzenie zajęłoby zwykle najwyżej 1 minutę. Jeśli ST Rzemiosła łowcy bohaterów jest wyższe od ST sideł, zastępuje ono zarówno ST Ukrycia potrzebne do wykrycia sideł, jak i ST ich unieszkodliwienia za pomocą Złodziejstwa.</p>"
                 },
                 "Felling Shot": {
                     "name": "Podcinający Strzał",
-                    "description": "<p>Łowca bohaterów wykonuje Atak z dystansu. Jeśli trafi i zada obrażenia latającemu celowi, cel spadnie z wysokości do 120 stóp, ale nie odniesie żadnych obrażeń w wyniku upadku. Stworzenie nie może latać, @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Skakać}, lewitować ani w inny sposób opuścić ziemi do końca następnej tury łowcy bohaterów.</p>"
+                    "description": "<p>Łowca bohaterów wykonuje Atak dystansowy. Jeśli trafi lecący cel i zada mu obrażenia, cel spada nawet o 120 stóp, lecz nie otrzymuje obrażeń od upadku. Do końca następnej tury łowcy bohaterów stworzenie nie może wykonywać Latania ani akcji @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Skok}, lewitować ani w inny sposób odrywać się od ziemi.</p>"
                 },
                 "Hunter's Precision": {
                     "name": "Myśliwska Precyzja",
-                    "description": "<p>Łowca bohaterów wie, jak polować i zabijać każdą zwierzynę. W tej pozycji wszystkie Ataki łowcy bohaterów zadają dodatkowe 2k8 obrażeń precyzyjnych, a zasięg Ataków bronią dystansową jest o 20 stóp większy niż normalnie. Jeśli łowca trafi krytycznie Atakiem bronią, cel otrzymuje również 2k6 obrażeń od krwawienia.</p>",
-                    "selfEffect": "Stance: Hunter's Precision"
+                    "description": "<p>Łowca bohaterów potrafi wytropić i zabić każdą zwierzynę. W tej postawie wszystkie jego Ataki zadają dodatkowe 2k8 obrażeń precyzyjnych, a przyrost zasięgu jego Ataków bronią dystansową jest o 20 stóp większy niż zwykle. Jeśli łowca trafi krytycznie Atakiem bronią, cel otrzymuje też 2k6 ciągłych obrażeń od krwawienia.</p>",
+                    "selfEffect": "Postawa: Myśliwska Precyzja"
                 }
             }
         },
@@ -5228,7 +5228,7 @@
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Za każdym razem, gdy oddział się porusza, gracz przesuwa jeden z jego segmentów, a pozostałe segmenty podążają za nim. Na koniec ruchu możesz pogrupować pozostałe segmenty sąsiadujące z tym, który przesunąłeś, według własnego uznania, pod warunkiem, że żaden z nich nie przesunie się dalej niż poruszający się segment. Jeśli zdecydujesz się nie przesuwać oddziału na żadną odległość, możesz zamiast tego zmienić pozycję wszystkich segmentów, o ile jeden z nich pozostanie na miejscu.</p>"
+                    "description": "<p>Ilekroć oddział się porusza, przemieść jeden z jego segmentów, a pozostałe podążą za nim. Na koniec ruchu możesz dowolnie rozmieścić pozostałe segmenty tak, by sąsiadowały z przemieszczonym segmentem, o ile żaden z nich nie pokona większej odległości niż on. Jeśli postanowisz nie przemieszczać oddziału, możesz zamiast tego zmienić układ wszystkich segmentów, pod warunkiem że jeden z nich pozostanie na miejscu.</p>"
                 },
                 "Coordinated Strikes": {
                     "name": "Skoordynowane Ataki",
@@ -5411,15 +5411,15 @@
         },
         "Infernal Registrar": {
             "name": "Piekielny Sekretarz",
-            "publicNotes": "<p>Piekielny sekretarz jest śmiertelnym przedstawicielem piekielnej biurokracji. Ma dostęp do kopii wszystkich piekielnych umów podpisanych przez mieszkańców swojego świata i potrafi poruszać się po intrygach wielu piekielnych diabłów. Może udzielić specjalnego dostępu – za odpowiednią cenę.</p><hr /><p>Większe społeczeństwa polegają na osobach posiadających władzę i zdolność interpretowania oraz egzekwowania prawa. Niektórzy wykonują te obowiązki sprawiedliwie, ale inni są surowi i okrutni, nakładając surowe kary na każdego, kto nie jest w stanie zapłacić za łaskę.</p>",
-            "allSavesBonus": "+2 okoliczności do wszystkich rzutów obronnych przeciwko strachowi",
+            "publicNotes": "<p>Piekielny sekretarz jest śmiertelnym przedstawicielem biurokracji Piekła. Ma dostęp do kopii wszystkich piekielnych kontraktów podpisanych przez mieszkańców swojego świata i umie poruszać się w gąszczu intryg niezliczonych diabłów Piekła. Za odpowiednią cenę może zapewnić szczególny dostęp do piekielnych zasobów.</p><hr /><p>Większe społeczeństwa polegają na osobach, które mają uprawnienia i umiejętności niezbędne do interpretowania i egzekwowania prawa. Niektóre wykonują te obowiązki sprawiedliwie, inne są surowe i okrutne, wymierzając dotkliwe kary każdemu, kogo nie stać, by zapłacić za łaskę.</p>",
+            "allSavesBonus": "premia okolicznościowa +2 do wszystkich rzutów obronnych przeciwko strachowi",
             "sensesDetails": "(+33 do Wyczucia Motywu)",
             "items": {
                 "Divine Innate Spells": {
                     "name": "Boskie Zaklęcia Wrodzone"
                 },
                 "Translate (At Will)": {
-                    "name": "Tłumaczenie (Do woli)"
+                    "name": "Tłumaczenie (do woli)"
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
@@ -5442,37 +5442,37 @@
                     "name": "+14 do Wyczucia Motywu"
                 },
                 "Contract Specialist": {
-                    "name": "Specjalista Kontraktów",
-                    "description": "<p>W przypadku spotkań dotyczących umów i transakcji z Piekłem, piekielny sekretarz stanowi wyzwanie na poziomie 18.</p>"
+                    "name": "Specjalista od Kontraktów",
+                    "description": "<p>W spotkaniach dotyczących kontraktów i interesów z Piekłem piekielny sekretarz stanowi wyzwanie 18. poziomu.</p>"
                 },
                 "Death is a Promotion": {
                     "name": "Śmierć to Awans",
-                    "description": "<p>Piekielny sekretarz nie boi się śmierci, ponieważ podpisał piekielną umowę, zgodnie z którą po przybyciu jego duszy do piekła zostanie natychmiast awansowany do rangi średniego rangą diabła. Jest niewrażliwy na wszystkie testy Zastraszania dla @UUID[Compendium.pf2e.actionspf2e.Item.tHCqgwjtQtzNqVvd]{Przymuszenia} związane z groźbami śmierci.</p>"
+                    "description": "<p>Piekielny sekretarz nie boi się śmierci. Podpisał piekielny kontrakt gwarantujący mu natychmiastowy awans na diabła średniej rangi, gdy tylko jego dusza trafi do Piekła. Jest niewrażliwy na wszystkie testy Zastraszania w ramach akcji @UUID[Compendium.pf2e.actionspf2e.Item.tHCqgwjtQtzNqVvd]{Przymuszenie}, które polegają na grożeniu mu śmiercią.</p>"
                 },
                 "Friends in Low Places": {
                     "name": "Przyjaciele z Niższych Sfer",
-                    "description": "<p>Chociaż diabły nie szanują większości śmiertelników, szanują urząd piekielnego sekretarza. Żadne stworzenie o cesze diabła na poziomie 18 lub niższym nie zaatakuje świadomie i dobrowolnie piekielnego sekretarza.</p>"
+                    "description": "<p>Choć diabły nie szanują większości śmiertelników, mają szacunek dla urzędu piekielnego sekretarza. Żadne stworzenie z cechą diabeł na poziomie 18. lub niższym nie zaatakuje piekielnego sekretarza świadomie i z własnej woli.</p>"
                 },
                 "Technically Correct": {
                     "name": "Technicznie Poprawny",
-                    "description": "<p>Piekielny sekretarz używa swojego modyfikatora Wiedzy o Prawie do wszystkich testów Oszustwa, aby [[/act lie statistic=legal-lore]]{Kłamać}.</p>"
+                    "description": "<p>Piekielny sekretarz używa modyfikatora Wiedzy o Prawie we wszystkich testach Oszustwa w ramach akcji [[/act lie statistic=legal-lore]]{Kłamstwo}.</p>"
                 },
                 "+2 Circumstance to All Saves vs. Fear": {
-                    "name": "+2 Okoliczności do wszystkich Rzutów Obronnych przeciwko Strachowi"
+                    "name": "Premia okolicznościowa +2 do wszystkich rzutów obronnych przeciwko strachowi"
                 },
                 "A Favor for a Favor": {
                     "name": "Przysługa za Przysługę",
-                    "description": "<p>The infernal registrar has the authority to make limited infernal contracts with other mortals. They summon a contract with the legal language they desire. Detecting @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} clauses in the contract requires a successful @Check[society|dc:43] or a @Check[legal-lore|dc:38] check. Once signed, the contract vanishes into the infernal filing system in Hell. The infernal registrar cannot grant any boons beyond their own personal power (usually limited to information, advice, or access to elements of the infernal bureaucracy).</p>"
+                    "description": "<p>Piekielny sekretarz ma prawo zawierać z innymi śmiertelnikami piekielne kontrakty o ograniczonym zakresie. Przywołuje kontrakt sformułowany w wybranym przez siebie języku prawniczym. Wykrycie w kontrakcie klauzul ze stanem @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} wymaga sukcesu w teście @Check[society|dc:43] lub @Check[legal-lore|dc:38]. Po podpisaniu kontrakt znika w piekielnych archiwach w Piekle. Sekretarz nie może przyznać żadnych dobrodziejstw wykraczających poza jego osobiste możliwości (zwykle ograniczonych do informacji, porad lub dostępu do poszczególnych ogniw piekielnej biurokracji).</p>"
                 },
                 "Request Document": {
-                    "name": "Wniosek o udostępnienie Dokumentu",
-                    "description": "<p>Piekielny sekretarz składa wniosek o wezwanie kopii dowolnej piekielnej umowy podpisanej przez konkretną istotę. Musi posiadać wystarczającą ilość informacji, aby jednoznacznie zidentyfikować osobę, która podpisała umowę. Piekielny sekretarz próbuje wykonać test @Check[legal-lore]{Wiedzy o Prawie} o ST równym trudnemu ST poziomu danej istoty. Piekielny sekretarz nigdy nie obiecuje w umowach, które zawiera, pomyślnego wykorzystania tej zdolności. Każda umowa zazwyczaj obejmuje jedną próbę. Każda przywołana kopia jest po prostu kopią, nie ma wpływu na oryginalną umowę, jeśli zostanie zniszczona lub zmieniona, i zniknie, jeśli zostanie zabrana dalej niż 20 stóp od piekielnego sekretarza.</p><hr /><p><strong>Krytyczny Sukces</strong> Kopia umowy pojawia się przed piekielnym sekretarzem po 10 minutach.</p>\n<p><strong>Sukces</strong> Kopia umowy pojawia się przed piekielnym sekretarzem po upływie 1 godziny.</p>\n<p><strong>Porażka</strong> Próba kończy się niepowodzeniem, ale piekielny sekretarz może spróbować ponownie po 24 godzinach.</p>\n<p><strong>Krytyczna Porażka</strong> Próba kończy się niepowodzeniem, a piekielny sekretarz nie może ponownie podjąć próby dla wymienionej istoty przez okres 1 roku.</p>"
+                    "name": "Wniosek o Dokument",
+                    "description": "<p>Piekielny sekretarz wnosi o przywołanie kopii dowolnego piekielnego kontraktu podpisanego przez określone stworzenie. Musi wiedzieć wystarczająco dużo, aby jednoznacznie ustalić tożsamość osoby, która go podpisała. Piekielny sekretarz wykonuje test @Check[legal-lore] o trudnym ST dla poziomu danego stworzenia. W zawieranych umowach nigdy nie obiecuje, że użycie tej zdolności się powiedzie. Każda umowa dotyczy zwykle jednej próby. Przywołany dokument jest tylko kopią. Zniszczenie go lub zmodyfikowanie nie wpływa na oryginał. Kopia znika po oddaleniu jej o więcej niż 20 stóp od piekielnego sekretarza.</p><hr /><p><strong>Krytyczny Sukces</strong> Po 10 minutach przed piekielnym sekretarzem pojawia się kopia kontraktu.</p>\n<p><strong>Sukces</strong> Po 1 godzinie przed piekielnym sekretarzem pojawia się kopia kontraktu.</p>\n<p><strong>Porażka</strong> Próba się nie udaje, ale piekielny sekretarz może spróbować ponownie po 24 godzinach.</p>\n<p><strong>Krytyczna Porażka</strong> Próba się nie udaje, a piekielny sekretarz przez 1 rok nie może ponowić próby dotyczącej wskazanego stworzenia.</p>"
                 },
                 "Legal Lore": {
                     "name": "Wiedza o Prawie"
                 },
                 "Scribe Lore": {
-                    "name": "Wiedza Skryby"
+                    "name": "Wiedza o Skrybach"
                 }
             }
         },
@@ -5641,8 +5641,8 @@
         },
         "Jailer": {
             "name": "Strażnik Więzienny",
-            "publicNotes": "<p>Głównym obowiązkiem strażnika więziennego jest zapobieganie ucieczkom więźniów. Strażnicy często muszą używać siły lub groźby użycia siły, aby utrzymać porządek wśród podopiecznych, ponieważ nawet najstaranniej wykonane cele, kajdany lub łańcuchy mogą z czasem ulec zniszczeniu, a więźniowie, którzy są zdeterminowani, aby podjąć próbę ucieczki, mogą je pokonać.</p><hr /><p>Większe społeczeństwa polegają na osobach posiadających władzę i zdolność interpretowania oraz egzekwowania prawa. Niektórzy wykonują te obowiązki sprawiedliwie, ale inni są surowi i okrutni, nakładając surowe kary na każdego, kto nie jest w stanie zapłacić za łaskę.</p>",
-            "sensesDetails": "(+10 do znajdowania zasłoniętych obiektów)",
+            "publicNotes": "<p>Głównym obowiązkiem strażnika więziennego jest zapobieganie ucieczkom więźniów. By utrzymać podopiecznych w ryzach, strażnicy często muszą używać siły lub grozić jej użyciem. Nawet najstaranniej wykonane cele, kajdany czy łańcuchy mogą bowiem z czasem ulec wytrwałym wysiłkom więźniów zdecydowanych na ucieczkę.</p><hr /><p>Większe społeczności polegają na ludziach, którzy mają uprawnienia i umiejętności niezbędne do interpretowania i egzekwowania prawa. Niektórzy wywiązują się z tych obowiązków sprawiedliwie, inni zaś postępują bezwzględnie i okrutnie, wymierzając surowe kary każdemu, kogo nie stać na wykupienie sobie łaski.</p>",
+            "sensesDetails": "(+10 do znajdowania ukrytych przedmiotów)",
             "items": {
                 "Keyring": {
                     "name": "Kółko na Klucze"
@@ -5660,19 +5660,19 @@
                     "name": "Kusza"
                 },
                 "+1 Bonus on Perception to Find Concealed Objects": {
-                    "name": "+1 premia do Percepcji za znajdowanie ukrytych przedmiotów"
+                    "name": "Premia +1 do testów Percepcji na znajdowanie ukrytych przedmiotów"
                 },
                 "Efficient Capture": {
                     "name": "Sprawne Pojmanie",
-                    "description": "<p><strong>Requirements</strong> The jailer has manacles in hand and is adjacent to a creature</p>\n<hr />\n<p><strong>Effect</strong> The jailer attempts to bind the creature's wrists or ankles with the manacles. If the jailer succeeds at an attack roll with a @Check[efficient-capture|against:ac]{+9} modifier against the target's AC, they apply the manacles.</p>"
+                    "description": "<p><strong>Wymagania</strong> Strażnik więzienny trzyma w dłoni kajdany i sąsiaduje ze stworzeniem.</p>\n<hr />\n<p><strong>Efekt</strong> Strażnik więzienny próbuje skuć stworzeniu nadgarstki lub kostki. Jeśli uzyska sukces w rzucie ataku z modyfikatorem @Check[efficient-capture|against:ac]{+9} przeciwko KP celu, zakłada mu kajdany.</p>"
                 },
                 "Intimidating Strike": {
                     "name": "Zastraszający Atak",
-                    "description": "<p>Strażnik więzienny wykonuje Atak wręcz. Jeśli trafi i zada obrażenia, cel jest @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1} lub @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2} przy trafieniu krytycznym.</p>"
+                    "description": "<p>Strażnik więzienny wykonuje Atak wręcz. Jeśli trafi i zada obrażenia, cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}, a w przypadku trafienia krytycznego stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2}.</p>"
                 },
                 "Subdue Prisoners": {
                     "name": "Poskromić Więźniów",
-                    "description": "<p>Strażnik więzienny nie otrzymuje normalnej kary za wykonanie ataku nieśmiercionośnego podczas ataku maczugą.</p>"
+                    "description": "<p>Gdy strażnik więzienny atakuje maczugą, nie otrzymuje zwykłej kary za wykonywanie ataku nieśmiercionośnego.</p>"
                 }
             }
         },
@@ -5916,11 +5916,11 @@
         },
         "Knight": {
             "name": "Rycerz",
-            "publicNotes": "<p>Elitarni wojownicy z najniższych rang szlacheckich, rycerze są dumnymi czempionami swojego dworu. W przeciwieństwie do innych szlachciców, rycerze muszą zasłużyć na swój tytuł poprzez lojalność i siłę broni, a nie dziedziczenie. Ideały takie jak rycerskość, honor i cnota kojarzą się z rycerzami, ale nie wszyscy spełniają te romantyczne standardy.</p><hr /><p>Mieszkańcy szlacheckiego dworu są najpotężniejszymi ludźmi w cywilizacji, obdarzeni bogactwem, pozycją społeczną i władzą przewyższającą zwykłych ludzi.</p>",
+            "publicNotes": "<p>Rycerze to elitarni wojownicy wywodzący się z najniższych warstw szlachty, dumni czempioni swego dworu. W odróżnieniu od pozostałych szlachciców nie dziedziczą tytułu, lecz muszą na niego zasłużyć lojalnością i sprawnością w walce. Z rycerzami kojarzą się takie ideały jak rycerskość, honor i cnota, choć nie wszyscy dorastają do tych romantycznych wyobrażeń.</p><hr /><p>Mieszkańcy szlacheckiego dworu należą do najpotężniejszych ludzi w danej cywilizacji. Bogactwem, pozycją społeczną i władzą górują nad prostym ludem.</p>",
             "acDetails": "(27 z podniesioną tarczą)",
             "items": {
                 "Full Plate (with Livery)": {
-                    "name": "Pełna Zbroja Płytowa (z barwami)"
+                    "name": "Pełna Zbroja Płytowa (w barwach służbowych)"
                 },
                 "SKNDXRZ1DxdqkB6f": {
                     "name": "Miecz Bękarci"
@@ -5951,7 +5951,7 @@
                     "description": "<p>Rycerz wykonuje Bieg lub Kroki. Podczas tego ruchu może wykonać akcję Interakcja, aby zamienić dzierżenie miecza bękarciego w dwóch rękach na dzierżenie go w jednej ręce, a w drugiej dzierżenie tarczy lub odwrotnie. Ta akcja Interakcja nie wywołuje reakcji, które mogą być wywołane przez akcje manipulacji.</p>"
                 },
                 "Warding Shift": {
-                    "name": "Zmiana Warty",
+                    "name": "Osłona Sojusznika",
                     "description": "<p><strong>Wymagania</strong> Rycerz znajduje się w sąsiedztwie chętnego sojusznika.</p><hr /><p><strong>Efekt</strong> Rycerz przesuwa sąsiedniego chętnego sojusznika o 5 stóp w dowolnym kierunku i może wejść na miejsce opuszczone przez sojusznika.</p>"
                 },
                 "Warfare Lore": {
@@ -6157,7 +6157,7 @@
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Za każdym razem, gdy oddział się porusza, gracz przesuwa jeden z jego segmentów, a pozostałe segmenty podążają za nim. Na koniec ruchu możesz pogrupować pozostałe segmenty sąsiadujące z tym, który przesunąłeś, według własnego uznania, pod warunkiem, że żaden z nich nie przesunie się dalej niż poruszający się segment. Jeśli zdecydujesz się nie przesuwać oddziału na żadną odległość, możesz zamiast tego zmienić pozycję wszystkich segmentów, o ile jeden z nich pozostanie na miejscu.</p>"
+                    "description": "<p>Ilekroć oddział się porusza, przemieść jeden z jego segmentów, a pozostałe podążą za nim. Na koniec ruchu możesz dowolnie rozmieścić pozostałe segmenty tak, by sąsiadowały z przemieszczonym segmentem, o ile żaden z nich nie pokona większej odległości niż on. Jeśli postanowisz nie przemieszczać oddziału, możesz zamiast tego zmienić układ wszystkich segmentów, pod warunkiem że jeden z nich pozostanie na miejscu.</p>"
                 },
                 "Bolt Salvo": {
                     "name": "Salwa Bełtów",
@@ -6360,7 +6360,7 @@
         },
         "Mage Killer": {
             "name": "Zabójca Magów",
-            "publicNotes": "<p>Kiedy dowództwo potrzebuje wyeliminować wroga rzucającego zaklęcia w trakcie bitwy, wysyła zabójcę magów.</p><hr /><p>Niezależnie od tego, czy są zatrudniani do prowadzenia wojny, ochrony karawany, czy infiltracji nie do zdobycia fortecy, w całym Golarionie jest mnóstwo pracy dla najemników.</p>",
+            "publicNotes": "<p>Gdy naczelne dowództwo musi w samym środku bitwy wyeliminować wrogiego maga, do akcji wkracza zabójca magów.</p><hr /><p>W całym Golarionie dla najemników nie brakuje pracy. Wynajmuje się ich do prowadzenia wojen, ochrony karawan lub przenikania do twierdz uchodzących za niezdobyte.</p>",
             "skills": {
                 "athletics": {
                     "special": {
@@ -6385,11 +6385,11 @@
                 },
                 "Spell Dodge": {
                     "name": "Unikanie Zaklęć",
-                    "description": "<p><strong>Wyzwalacz</strong> Zabójca magów jest celem zaklęcia.</p><hr /><p><strong>Efekt</strong> Zabójca magów otrzymuje premię okolicznościową +2 do KP i rzutów obronnych przeciwko zaklęciu wywołującemu efekt.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Zabójczyni magów staje się celem zaklęcia.</p><hr /><p><strong>Efekt</strong> Zabójczyni magów zyskuje premię okolicznościową +2 do KP i rzutów obronnych przeciwko zaklęciu, które wywołało reakcję.</p>"
                 },
                 "Spell Interception": {
                     "name": "Przechwytywanie Zaklęć",
-                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie znajdujące się w odległości 10 stóp od zabójcy magów Rzuca zaklęcie</p><hr /><p><strong>Efekt</strong> Zabójca magów wykonuje Atak wręcz lub rzuca sztyletem w kierunku stworzenia, które wywołało efekt. Jeśli trafi, zaklęcie zostaje przerwane.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie w promieniu 10 stóp od zabójczyni magów Rzuca Zaklęcie.</p><hr /><p><strong>Efekt</strong> Zabójczyni magów wykonuje Atak wręcz lub Atak rzuconym sztyletem przeciwko stworzeniu, które wywołało reakcję. Jeśli trafi, przerywa zaklęcie.</p>"
                 },
                 "Magical Static": {
                     "name": "Magiczna Statyczność",
@@ -6397,11 +6397,11 @@
                 },
                 "Shift Energy Runes": {
                     "name": "Zmienne Runy Energii",
-                    "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p><hr /><p><strong>Efekt</strong> Zabójca magów zmienia magiczne środki zaradcze w runach na swojej zbroi. Zmieniają oni swoją odporność na wybrany rodzaj energii (kwas, zimno, elektryczność, ogień, moc, dźwięk, witalność lub pustka).</p>"
+                    "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p><hr /><p><strong>Efekt</strong> Zabójczyni magów zmienia magiczne zabezpieczenia w runach swojego pancerza. Wybiera nowy rodzaj energii, na który jest odporna (kwas, zimno, elektryczność, ogień, moc, dźwięk, witalność lub pustka).</p>"
                 },
                 "Sudden Charge": {
                     "name": "Nagła Szarża",
-                    "description": "<p>Zabójca magów wykonuje Bieg dwukrotnie. Jeśli zakończy ruch w zasięgu walki wręcz co najmniej jednego wroga, może wykonać Atak wręcz przeciwko niemu.</p>"
+                    "description": "<p>Zabójczyni magów wykonuje dwa Biegi. Jeśli zakończy ruch w zasięgu walki wręcz z co najmniej jednym wrogiem, może wykonać przeciwko niemu Atak wręcz.</p>"
                 }
             }
         },
@@ -6674,7 +6674,7 @@
         },
         "Mercenary Band": {
             "name": "Oddział Najemników",
-            "publicNotes": "<p>Niektóre oddziały doświadczonych żołnierzy cieszą się znakomitą reputacją, a w ich szeregach znajdują się legendarni wojownicy. Inne są znane ze swoich okrutnych czynów i oportunistycznych zdrad.</p><hr /><p>Niezależnie od tego, czy są zatrudniani do prowadzenia wojny, ochrony karawany, czy infiltracji nie do zdobycia fortecy, w całym Golarionie jest mnóstwo pracy dla najemników.</p>",
+            "publicNotes": "<p>Niektóre oddziały doświadczonych żołnierzy okryły się wielką sławą, a w ich szeregach służą legendarni wojownicy. O innych szepcze się z powodu ich okrucieństw i zdrad popełnianych przy każdej nadarzającej się okazji.</p><hr /><p>Czy to na wojnie, czy przy ochronie karawany, czy podczas przenikania do niedostępnej twierdzy, najemnikom w całym Golarionie nie brakuje pracy.</p>",
             "speedsDetails": "ruch oddziału",
             "items": {
                 "Troop Defenses": {
@@ -6683,7 +6683,7 @@
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Za każdym razem, gdy oddział się porusza, gracz przesuwa jeden z jego segmentów, a pozostałe segmenty podążają za nim. Na koniec ruchu możesz pogrupować pozostałe segmenty sąsiadujące z tym, który przesunąłeś, według własnego uznania, pod warunkiem, że żaden z nich nie przesunie się dalej niż poruszający się segment. Jeśli zdecydujesz się nie przesuwać oddziału na żadną odległość, możesz zamiast tego zmienić pozycję wszystkich segmentów, o ile jeden z nich pozostanie na miejscu.</p>"
+                    "description": "<p>Ilekroć oddział się porusza, przemieść jeden z jego segmentów, a pozostałe podążą za nim. Na koniec ruchu możesz dowolnie rozmieścić pozostałe segmenty tak, by sąsiadowały z przemieszczonym segmentem, o ile żaden z nich nie pokona większej odległości niż on. Jeśli postanowisz nie przemieszczać oddziału, możesz zamiast tego zmienić układ wszystkich segmentów, pod warunkiem że jeden z nich pozostanie na miejscu.</p>"
                 },
                 "Let 'em Have It!": {
                     "name": "Niech sobie biorą!",
@@ -6698,7 +6698,7 @@
                     "description": "<p><strong>Wymagania</strong> Ostatnią akcją oddziału było „Niech sobie biorą!”, a co najmniej jedna istota nie zdała rzutu obronnego.</p><hr /><p><strong>Efekt</strong> Oddział najemników próbuje [[/act steal]] jeden przedmiot od każdego wroga, który nie wykonał rzutu obronnego, nawet jeśli wróg ten walczy lub jest w stanie gotowości.</p>"
                 },
                 "Military Lore": {
-                    "name": "Wiedza Militarna"
+                    "name": "Wiedza o Wojskowości"
                 }
             }
         },
@@ -7143,7 +7143,7 @@
                 },
                 "Hooded Robe": {
                     "name": "Szata z Kapturem",
-                    "description": "<p>Ubranie odkrywcy jest na tyle wytrzymałe, że można je wzmocnić w celu ochrony, nawet jeśli nie jest to zbroja. Występuje w wielu postaciach, choć najpopularniejsze rodzaje przypominają szaty duchowne, mnisie lub czarodziejskie, ponieważ członkowie wszystkich trzech klas raczej unikają noszenia zbroi.</p>"
+                    "description": "<p>Choć ubranie odkrywcy nie jest pancerzem, jest na tyle wytrzymałe, że można je wzmocnić, by zapewniało ci ochronę. Może wyglądać bardzo różnie, ale najczęściej przypomina szaty kapłana, strój mnicha lub szaty czarodzieja, bo przedstawiciele tych trzech klas zwykle unikają noszenia pancerzy.</p>"
                 },
                 "Xo7vz0G7GjTFg4yo": {
                     "name": "Lekka Buława"
@@ -7367,7 +7367,7 @@
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Za każdym razem, gdy oddział się porusza, gracz przesuwa jeden z jego segmentów, a pozostałe segmenty podążają za nim. Na koniec ruchu możesz pogrupować pozostałe segmenty sąsiadujące z tym, który przesunąłeś, według własnego uznania, pod warunkiem, że żaden z nich nie przesunie się dalej niż poruszający się segment. Jeśli zdecydujesz się nie przesuwać oddziału na żadną odległość, możesz zamiast tego zmienić pozycję wszystkich segmentów, o ile jeden z nich pozostanie na miejscu.</p>"
+                    "description": "<p>Ilekroć oddział się porusza, przemieść jeden z jego segmentów, a pozostałe podążą za nim. Na koniec ruchu możesz dowolnie rozmieścić pozostałe segmenty tak, by sąsiadowały z przemieszczonym segmentem, o ile żaden z nich nie pokona większej odległości niż on. Jeśli postanowisz nie przemieszczać oddziału, możesz zamiast tego zmienić układ wszystkich segmentów, pod warunkiem że jeden z nich pozostanie na miejscu.</p>"
                 },
                 "Chant of Dominance": {
                     "name": "Hymn Dominacji",
@@ -7465,7 +7465,7 @@
             }
         },
         "Palace Guard": {
-            "name": "Straż Pałacowa",
+            "name": "Strażnik Pałacowy",
             "publicNotes": "<p>Często młodsze potomstwo drobnej szlachty lub osoby pochodzące z długich linii zaufanych pracowników, strażnicy pałacowi są odpowiedzialni za ochronę rodziny królewskiej i jej wewnętrznej twierdzy. Ich dni wypełnia pilnowanie drzwi, eskortowanie szlachty i zapewnianie jak największego bezpieczeństwa osobom, za które są odpowiedzialni.</p><hr /><p>Mieszkańcy szlacheckiego dworu są najpotężniejszymi ludźmi w cywilizacji, obdarzeni bogactwem, pozycją społeczną i władzą przewyższającą zwykłych ludzi.</p>",
             "sensesDetails": "(+14 przy rzucie na Inicjatywę)",
             "items": {
@@ -7628,7 +7628,7 @@
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Za każdym razem, gdy oddział się porusza, gracz przesuwa jeden z jego segmentów, a pozostałe segmenty podążają za nim. Na koniec ruchu możesz pogrupować pozostałe segmenty sąsiadujące z tym, który przesunąłeś, według własnego uznania, pod warunkiem, że żaden z nich nie przesunie się dalej niż poruszający się segment. Jeśli zdecydujesz się nie przesuwać oddziału na żadną odległość, możesz zamiast tego zmienić pozycję wszystkich segmentów, o ile jeden z nich pozostanie na miejscu.</p>"
+                    "description": "<p>Ilekroć oddział się porusza, przemieść jeden z jego segmentów, a pozostałe podążą za nim. Na koniec ruchu możesz dowolnie rozmieścić pozostałe segmenty tak, by sąsiadowały z przemieszczonym segmentem, o ile żaden z nich nie pokona większej odległości niż on. Jeśli postanowisz nie przemieszczać oddziału, możesz zamiast tego zmienić układ wszystkich segmentów, pod warunkiem że jeden z nich pozostanie na miejscu.</p>"
                 },
                 "Hurl Javelins": {
                     "name": "Rzucanie Oszczepami",
@@ -8115,7 +8115,7 @@
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Za każdym razem, gdy oddział się porusza, gracz przesuwa jeden z jego segmentów, a pozostałe segmenty podążają za nim. Na koniec ruchu możesz pogrupować pozostałe segmenty sąsiadujące z tym, który przesunąłeś, według własnego uznania, pod warunkiem, że żaden z nich nie przesunie się dalej niż poruszający się segment. Jeśli zdecydujesz się nie przesuwać oddziału na żadną odległość, możesz zamiast tego zmienić pozycję wszystkich segmentów, o ile jeden z nich pozostanie na miejscu.</p>"
+                    "description": "<p>Ilekroć oddział się porusza, przemieść jeden z jego segmentów, a pozostałe podążą za nim. Na koniec ruchu możesz dowolnie rozmieścić pozostałe segmenty tak, by sąsiadowały z przemieszczonym segmentem, o ile żaden z nich nie pokona większej odległości niż on. Jeśli postanowisz nie przemieszczać oddziału, możesz zamiast tego zmienić układ wszystkich segmentów, pod warunkiem że jeden z nich pozostanie na miejscu.</p>"
                 },
                 "Troop Spellcasting": {
                     "name": "Rzucanie Zaklęć przez Oddział",
@@ -8520,7 +8520,7 @@
                 },
                 "Bravery": {
                     "name": "Odwaga",
-                    "description": "<p>Gdy Kapitan Statku w ramach rzutu obronnego na Wolę przeciwko efektowi strachu wyrzuci sukces, zamiast tego otrzymuje krytyczny sukces. Dodatkowo, za każdym razem gdy staje się @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL], zmniejsza wartość tego stanu o 1.</p>"
+                    "description": "<p>Gdy kapitan statku wyrzuci sukces w rzucie obronnym na Wolę przeciwko efektowi strachu, uzyskuje zamiast tego krytyczny sukces. Ponadto za każdym razem, gdy zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony}, zmniejsz jego wartość o 1.</p>"
                 },
                 "Dual Disarm": {
                     "name": "Podwójne Rozbrojenie",
@@ -8528,7 +8528,7 @@
                 },
                 "No Quarter!": {
                     "name": "Nie Brać Jeńców!",
-                    "description": "<p>The captain orders their shipmates to fight without mercy. All allied creatures of equal or lower level within 20 feet of the ship captain gain a +1 status bonus to attack rolls and damage rolls until the end of the ship captain's next turn.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.TjRZbd52qWPjTbNT]{Effect: No Quarter!}</p>"
+                    "description": "<p>Kapitan rozkazuje załodze walczyć bez litości. Wszystkie sojusznicze stworzenia na poziomie równym poziomowi Kitari lub niższym, znajdujące się w promieniu 20 stóp od niej, zyskują premię statusową +1 do rzutów ataku i obrażeń do końca następnej tury Kitari.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.TjRZbd52qWPjTbNT]{Efekt: Nie Brać Jeńców!}</p>"
                 },
                 "Sailing Lore": {
                     "name": "Wiedza o Żeglarstwie"
@@ -8763,12 +8763,12 @@
         },
         "Spirit Binder": {
             "name": "Spirit Binder",
-            "publicNotes": "<p>Ghosts and other spirits swirl around the spirit binder, creating a constant aura of flickering faces and forms.</p><hr /><p>Hidden secrets and occult powers have an irresistible lure for many. Since the majority of these NPCs are spellcasters, consider using alternative spell lists to adjust their themes.</p>",
+            "publicNotes": "<p>Wokół wiążącego duchy wirują zjawy i inne duchy, tworząc nieustającą aurę migoczących twarzy i sylwetek.</p><hr /><p>Ukryte tajemnice i moce okultystyczne mają dla wielu nieodparty urok. Ponieważ większość tych BN rzuca zaklęcia, rozważ użycie innych list zaklęć, by dostosować je do charakteru postaci.</p>",
             "skills": {
                 "diplomacy": {
                     "special": {
                         "0": {
-                            "label": "z duchami"
+                            "label": "w kontaktach z duchami"
                         }
                     }
                 }
@@ -8778,7 +8778,7 @@
                     "name": "Okultystyczne Zaklęcia Spontaniczne"
                 },
                 "Interplanar Teleport (to or from the Ethereal Plane only)": {
-                    "name": "Interplanar Teleport (to or from the Ethereal Plane only)"
+                    "name": "Planarna Teleportacja (tylko na Plan Eteryczny lub z niego)"
                 },
                 "Darkness": {
                     "name": "Ciemność",
@@ -8789,30 +8789,30 @@
                     "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Ghost Claw": {
-                    "name": "Ghost Claw"
+                    "name": "Widmowy Pazur"
                 },
                 "Spirit Pitch": {
-                    "name": "Spirit Pitch",
+                    "name": "Rzut Duchem",
                     "description": "<p><span class=\"action-glyph\">2</span></p>"
                 },
                 "Spiritsense": {
                     "name": "Wyczucie Duchów",
-                    "description": "<p>The spirit binder can sense the spirits of creatures, including living creatures, most non-mindless undead, and haunts within the listed range. Since spiritsense detects spiritual essence, not physical bodies, it can detect spirits projected by spells (such as @UUID[Compendium.pf2e.spells-srd.Item.0873MWM0qKDDv81O]{Projekcja Obrazu}) or possessing otherwise soulless objects. It can't detect soulless bodies, constructs, or objects, and like most senses, it doesn't penetrate through solid objects.</p>"
+                    "description": "<p>Wiążący duchy wyczuwa we wskazanym zasięgu duchy stworzeń, w tym żywych istot, większości nieumarłych obdarzonych umysłem oraz nawiedzeń. Ponieważ Wyczucie Duchów wykrywa duchową esencję, a nie fizyczne ciała, pozwala wykryć duchy będące projekcjami zaklęć (takich jak @UUID[Compendium.pf2e.spells-srd.Item.0873MWM0qKDDv81O]{Projekcja Obrazu}) lub władające przedmiotami, które same nie mają duszy. Nie wykrywa pozbawionych duszy ciał, konstruktów ani przedmiotów i jak większość zmysłów nie przenika przez lite przeszkody.</p>"
                 },
                 "Haunting Spirits": {
-                    "name": "Haunting Spirits",
-                    "description": "<p>30 feet. The spirits bound by a spirit binder swirl around, lashing out at their foes. An enemy that enters or starts its turn in the aura must succeed at a @Check[will|dc:27|options:area-effect,damaging-effect,inflicts:frightened] save or take @Damage[3d6[spirit]|options:area-damage] damage and be @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1} (double damage and @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2} on a critical failure).</p>"
+                    "name": "Nawiedzające Duchy",
+                    "description": "<p>30 stóp. Duchy ujarzmione przez wiążącego duchy wirują wokół niego, smagając wrogów. Wróg, który wchodzi w aurę lub rozpoczyna w niej turę, musi odnieść sukces w rzucie obronnym @Check[will|dc:27|options:area-effect,damaging-effect,inflicts:frightened], inaczej otrzymuje @Damage[3d6[spirit]|options:area-damage] obrażeń i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1} (w razie krytycznej porażki podwójne obrażenia i stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2}).</p>"
                 },
                 "Spirit Scrying": {
-                    "name": "Spirit Scrying",
-                    "description": "<p>The spirit binder's scrying spells can target or detect spirits on other planes as though the spirits were in the Universe.</p>"
+                    "name": "Jasnowidzenie Duchów",
+                    "description": "<p>Zaklęcia jasnowidzenia wiążącego duchy mogą wykrywać duchy na innych planach lub obierać je za cel tak, jakby duchy te znajdowały się we Wszechświecie.</p>"
                 },
                 "Succumb to the Void": {
-                    "name": "Succumb to the Void",
-                    "description": "<p>The spirit binder taps into the more nefarious spirits of the Void, becoming something morbid and cruel. For [[/gmr 1d4 #rounds]]{1d4 rounds}, their resistance, aura of spirits, Strikes, and spirit spells change their damage type from spirit damage to void damage and replace their spirit trait with the void trait.</p>"
+                    "name": "Poddanie się Pustce",
+                    "description": "<p>Wiążący duchy czerpie moc z bardziej nikczemnych duchów Pustki, przybierając makabryczną i okrutną postać. Przez [[/gmr 1d4 #rundy]]{1k4 rund} jego odporność, aura duchów, Ataki i zaklęcia duchowe zmieniają rodzaj obrażeń z duchowych na obrażenia od pustki, a cechę duchowe zastępują cechą pustka.</p>"
                 },
                 "Spirits Lore": {
-                    "name": "Spirits Lore"
+                    "name": "Wiedza o Duchach"
                 }
             }
         },
@@ -9171,7 +9171,7 @@
                     "description": "<p>Nad obszarem tworzy się olbrzymia chmura burzowa, która przynosi deszcz i wichurę. Wiatr nakłada karę okolicznościową –4 na fizyczne ataki dystansowe. Dla latających stworzeń powietrze w obszarze stanowi bardzo trudny teren. Rzucając zaklęcie, a w kolejnych rundach Podtrzymując je po raz pierwszy w danej rundzie, możesz wybrać jeden z poniższych efektów burzy. Nie możesz wybrać tego samego efektu dwa razy z rzędu.</p>\n<ul>\n<li><strong>Zamieć</strong> Zacinający śnieg zadaje @Damage[4d8[cold]] obrażeń każdemu stworzeniu w chmurze lub pod nią bez rzutu obronnego. Wszystko w chmurze i pod nią ma z powodu śnieżycy stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}, a całe podłoże staje się trudnym terenem.</li>\n<li><strong>Grad</strong> Każde stworzenie w chmurze lub pod nią otrzymuje @Damage[4d10[bludgeoning]] obrażeń (podstawowy rzut obronny na Wytrwałość).</li>\n<li><strong>Piorun</strong> Wybierz do 10 stworzeń w chmurze lub pod nią, w które uderzą pioruny. Każde otrzymuje @Damage[7d6[electricity]] obrażeń (podstawowy rzut obronny na Refleks).</li>\n<li><strong>Tornado</strong> W chmurze lub pod nią pojawia się trąba powietrzna o kształcie zbliżonym do walca o promieniu 30 stóp. Każde stworzenie w jej wnętrzu zostaje wyrzucone o 40 stóp w górę.</li>\n</ul>\n<hr />\n<p><strong>Wzmocnienie (10.)</strong> Zasięg wzrasta do 2 000 stóp, a promień wybuchu wyznaczającego obszar chmury do 1 000 stóp.</p>"
                 },
                 "+2 Greater Striking Handwraps of Mighty Blows": {
-                    "name": "Większe Owijki Potężnych Ciosów Uderzeń +2"
+                    "name": "Owijki Potężnych Ciosów +2 z Większą Runą Uderzeń"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -10150,8 +10150,8 @@
         },
         "Watch Officer": {
             "name": "Oficer Straży",
-            "publicNotes": "<p>Often leading a small team of lower-ranking guards, watch officers patrol their assigned areas to maintain order and enforce laws. Watch officers get the job done, though their methods aren't always gentle or kind.</p><hr /><p>Larger societies rely on those with the authority and the ability to interpret and enforce laws. Some carry out these duties fairly, but others are harsh and cruel, imposing severe punishments on anyone unable to pay for clemency.</p>",
-            "acDetails": "(21 z podniesioną tarczą)",
+            "publicNotes": "<p>Oficerowie straży patrolują przydzielone im obszary, pilnując porządku i egzekwując prawo. Często dowodzą małym oddziałem strażników niższych stopniem. Są skuteczni, choć ich metody nie zawsze można nazwać łagodnymi czy życzliwymi.</p><hr /><p>Większe społeczności polegają na ludziach, którzy mają uprawnienia i umiejętności niezbędne do interpretowania i egzekwowania prawa. Niektórzy wywiązują się z tych obowiązków sprawiedliwie, inni zaś postępują bezwzględnie i okrutnie, wymierzając surowe kary każdemu, kogo nie stać na wykupienie sobie łaski.</p>",
+            "acDetails": "(21 z uniesioną tarczą)",
             "sensesDetails": "(+9 to Sense Motive)",
             "items": {
                 "qu7Gla2a7DxXInkc": {
@@ -10164,19 +10164,19 @@
                     "name": "Kusza"
                 },
                 "+1 to Sense Motive": {
-                    "name": "+1 do Wyczucia Motywu"
+                    "name": "Premia +1 do Wyczucia Motywu"
                 },
                 "Air of Authority": {
                     "name": "Powiew Władzy",
-                    "description": "<p>10 feet. Creatures in the aura who are the same or lower level than the watch officer take a -2 status penalty to their Will DC against the watch officer's attempts to [[/act coerce]] or [[/act demoralize]] them.</p>"
+                    "description": "<p>10 stóp. Stworzenia w aurze na poziomie równym poziomowi oficera straży lub niższym otrzymują karę statusową –2 do ST Woli przeciwko podejmowanym przez niego próbom wykonania akcji [[/act coerce]] lub [[/act demoralize]].</p>"
                 },
                 "Bravery": {
                     "name": "Odwaga",
-                    "description": "<p>Gdy oficer straży w ramach rzutu obronnego na Wolę przeciwko efektowi strachu wyrzuci sukces, zamiast tego otrzymuje krytyczny sukces. Dodatkowo, za każdym razem gdy staje się @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL], zmniejsza wartość tego stanu o 1.</p>"
+                    "description": "<p>Gdy oficer straży wyrzuci sukces w rzucie obronnym na Wolę przeciwko efektowi strachu, uzyskuje zamiast tego krytyczny sukces. Ponadto za każdym razem, gdy zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony}, zmniejsz jego wartość o 1.</p>"
                 },
                 "Sudden Charge": {
                     "name": "Nagła Szarża",
-                    "description": "<p><strong>Frequency</strong> once per round</p><hr /><p><strong>Effect</strong> The watch officer Strides twice. If they end their movement within melee reach of at least one enemy, they can make a melee Strike against that enemy.</p>"
+                    "description": "<p><strong>Częstotliwość</strong> raz na rundę</p><hr /><p><strong>Efekt</strong> Oficer straży wykonuje dwa Biegi. Jeśli zakończy ruch w zasięgu walki wręcz z co najmniej jednym wrogiem, może wykonać przeciwko temu wrogowi Atak wręcz.</p>"
                 },
                 "Legal Lore": {
                     "name": "Wiedza o Prawie"
@@ -10185,7 +10185,7 @@
         },
         "Watchmage": {
             "name": "Watchmage",
-            "publicNotes": "<p>A watchmage uses a mix of magic and martial training to enforce the law. They magically detect invisible criminals, locate stolen property, and counter illegal spells.</p><hr /><p>Larger societies rely on those with the authority and the ability to interpret and enforce laws. Some carry out these duties fairly, but others are harsh and cruel, imposing severe punishments on anyone unable to pay for clemency.</p>",
+            "publicNotes": "<p>Mag straży łączy magię z wyszkoleniem bojowym, by stać na straży prawa. Za pomocą magii wykrywa niewidzialnych przestępców, odnajduje skradzione mienie i przeciwdziała nielegalnym zaklęciom.</p><hr /><p>Większe społeczeństwa polegają na osobach, które mają uprawnienia i umiejętności niezbędne do interpretowania i egzekwowania prawa. Niektóre wykonują te obowiązki sprawiedliwie, inne są surowe i okrutne, wymierzając dotkliwe kary każdemu, kogo nie stać, by zapłacić za łaskę.</p>",
             "items": {
                 "Arcane Prepared Spells": {
                     "name": "Tajemne Zaklęcia Przygotowane"
@@ -10200,7 +10200,7 @@
                 },
                 "Spellbook": {
                     "name": "Księga Zaklęć",
-                    "description": "<p>Contains all prepared spells plus @UUID[Compendium.pf2e.spells-srd.Item.gPvtmKMRpg9I9D7H]{Wiązanie Ziemią}, @UUID[Compendium.pf2e.spells-srd.Item.0qaqksrGGDj74HXE]{Światło Objawienia}, @UUID[Compendium.pf2e.spells-srd.Item.o4lRVTwSxnOOn5vl]{Sen}, @UUID[Compendium.pf2e.spells-srd.Item.KcLVELhCUcKXxiKE]{Wiatr w Plecy}.</p>\n<p>A spellbook holds the written knowledge necessary to learn and prepare various spells, a necessity for wizards (who typically get one for free) and a useful luxury for other spellcasters looking to learn additional spells. Each spellbook can hold up to 100 spells. The Price listed is for a blank spellbook.</p>"
+                    "description": "<p>Księga zawiera wszystkie przygotowane zaklęcia oraz @UUID[Compendium.pf2e.spells-srd.Item.gPvtmKMRpg9I9D7H]{Wiązanie Ziemią}, @UUID[Compendium.pf2e.spells-srd.Item.0qaqksrGGDj74HXE]{Światło Objawienia}, @UUID[Compendium.pf2e.spells-srd.Item.o4lRVTwSxnOOn5vl]{Sen} i @UUID[Compendium.pf2e.spells-srd.Item.KcLVELhCUcKXxiKE]{Wiatr w Plecy}.</p>\n<p>W księdze zaklęć zapisuje się wiedzę niezbędną do nauki i przygotowywania różnych zaklęć. Czarodzieje nie mogą się bez niej obejść i zwykle otrzymują jeden egzemplarz za darmo. Dla innych osób władających magią, które chcą poznać dodatkowe zaklęcia, księga stanowi przydatny luksus. Mieści do 100 zaklęć. Podana cena dotyczy pustej księgi zaklęć.</p>"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -10209,20 +10209,20 @@
                     "name": "Krótki Łuk"
                 },
                 "Arcane Watch": {
-                    "name": "Arcane Watch",
-                    "description": "<p>The watchmage can either @UUID[Compendium.pf2e.actionspf2e.Item.EwgTZBWsc8qKaViP]{Dochodzenie} or @UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU]{Przeszukiwanie} while using the @UUID[Compendium.pf2e.actionspf2e.Item.Yb0C1uLzeHrVLl7a]{Wykrycie Magii} exploration activity.</p>"
+                    "name": "Tajemna Warta",
+                    "description": "<p>Mag straży może wykonywać @UUID[Compendium.pf2e.actionspf2e.Item.EwgTZBWsc8qKaViP]{Dochodzenie} lub @UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU]{Przeszukiwanie}, jednocześnie korzystając z aktywności eksploracyjnej @UUID[Compendium.pf2e.actionspf2e.Item.Yb0C1uLzeHrVLl7a]{Wykrycie Magii}.</p>"
                 },
                 "Counter Escape": {
-                    "name": "Counter Escape",
-                    "description": "<p><strong>Trigger</strong> A creature Casts a Spell with the teleportation trait or as a reaction</p><hr /><p><strong>Effect</strong> The watchmage expends a spell slot of the same rank or higher as the trigger creature's spell and attempts to counteract the triggering spell (counteract modifier [[/r 1d20+11 #Counteract]]{+11}).</p>"
+                    "name": "Udaremnienie Ucieczki",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie Rzuca Zaklęcie z cechą teleportacja lub rzuca zaklęcie w ramach reakcji.</p><hr /><p><strong>Efekt</strong> Mag straży zużywa komórkę zaklęcia o randze równej lub wyższej od rangi zaklęcia stworzenia, które wyzwoliło reakcję, i próbuje przeciwdziałać temu zaklęciu (modyfikator przeciwdziałania [[/r 1d20+11 #Przeciwdziałanie]]{+11}).</p>"
                 },
                 "Eldritch Arms": {
-                    "name": "Eldritch Arms",
-                    "description": "<p>In a brief ritual that takes 10 minutes, the watchmage chooses a single weapon or unarmed attack through which they can focus their magic. Strikes the watchmage makes with that weapon are magical and deal 1d6 additional force damage.</p>"
+                    "name": "Niesamowity Oręż",
+                    "description": "<p>Podczas krótkiego rytuału trwającego 10 minut mag straży wybiera jedną broń lub jeden atak bez broni, przez które może skupiać swoją magię. Ataki wykonywane przez maga straży tą bronią są magiczne i zadają dodatkowe 1k6 obrażeń od mocy.</p>"
                 },
                 "Spellbound Strike": {
-                    "name": "Spellbound Strike",
-                    "description": "<p><strong>Requirements</strong> The watchmage is wielding the weapon chosen with Eldritch Arms</p><hr /><p><strong>Effect</strong> The watchmage Casts a Spell that takes 1 or 2 actions to cast, imbuing that spell into the weapon. The watchmage Strikes with the required weapon. This counts as two attacks for the watchmage's multiple attack penalty. On a hit, the target is also affected by the spell, though the target gets any normal defenses allowed by the spell.</p>\n<p>If the spell is targeted, it targets the creature that was hit and no one else. If the spell is an area, the target must be in the area. A burst is centered on a corner of the target's square if the target is Medium or smaller, or the corner of a square closest to the creature's center if it's Large or larger. A cone or line emits from a square of the watchmage's choice adjacent to the target.</p>"
+                    "name": "Atak Nasycony Zaklęciem",
+                    "description": "<p><strong>Wymagania</strong> Mag straży dzierży broń wybraną za pomocą Niesamowitego Oręża.</p><hr /><p><strong>Efekt</strong> Mag straży Rzuca Zaklęcie wymagające 1 lub 2 akcji, nasycając nim broń. Wykonuje Atak wymaganą bronią. Na potrzeby kary maga straży za wielokrotny atak liczy się to jako dwa ataki. Po trafieniu na cel działa także zaklęcie, choć cel ma prawo do wszystkich zwykłych form obrony, jakie dopuszcza zaklęcie.</p>\n<p>Jeśli zaklęcie wymaga wskazania celu, jego jedynym celem jest trafione stworzenie. Jeśli jest obszarowe, cel musi się znaleźć w jego obszarze. Środkiem wybuchu jest róg pola celu, jeśli jest on Średni lub mniejszy, albo róg pola położony najbliżej środka przestrzeni stworzenia, jeśli jest ono Duże lub większe. Stożek lub linia wychodzi z wybranego przez maga straży pola sąsiadującego z celem.</p>"
                 },
                 "Legal Lore": {
                     "name": "Wiedza o Prawie"
@@ -10252,7 +10252,7 @@
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Za każdym razem, gdy oddział się porusza, gracz przesuwa jeden z jego segmentów, a pozostałe segmenty podążają za nim. Na koniec ruchu możesz pogrupować pozostałe segmenty sąsiadujące z tym, który przesunąłeś, według własnego uznania, pod warunkiem, że żaden z nich nie przesunie się dalej niż poruszający się segment. Jeśli zdecydujesz się nie przesuwać oddziału na żadną odległość, możesz zamiast tego zmienić pozycję wszystkich segmentów, o ile jeden z nich pozostanie na miejscu.</p>"
+                    "description": "<p>Ilekroć oddział się porusza, przemieść jeden z jego segmentów, a pozostałe podążą za nim. Na koniec ruchu możesz dowolnie rozmieścić pozostałe segmenty tak, by sąsiadowały z przemieszczonym segmentem, o ile żaden z nich nie pokona większej odległości niż on. Jeśli postanowisz nie przemieszczać oddziału, możesz zamiast tego zmienić układ wszystkich segmentów, pod warunkiem że jeden z nich pozostanie na miejscu.</p>"
                 },
                 "Bash Heads": {
                     "name": "Bash Heads",
@@ -10332,7 +10332,7 @@
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Za każdym razem, gdy oddział się porusza, gracz przesuwa jeden z jego segmentów, a pozostałe segmenty podążają za nim. Na koniec ruchu możesz pogrupować pozostałe segmenty sąsiadujące z tym, który przesunąłeś, według własnego uznania, pod warunkiem, że żaden z nich nie przesunie się dalej niż poruszający się segment. Jeśli zdecydujesz się nie przesuwać oddziału na żadną odległość, możesz zamiast tego zmienić pozycję wszystkich segmentów, o ile jeden z nich pozostanie na miejscu.</p>"
+                    "description": "<p>Ilekroć oddział się porusza, przemieść jeden z jego segmentów, a pozostałe podążą za nim. Na koniec ruchu możesz dowolnie rozmieścić pozostałe segmenty tak, by sąsiadowały z przemieszczonym segmentem, o ile żaden z nich nie pokona większej odległości niż on. Jeśli postanowisz nie przemieszczać oddziału, możesz zamiast tego zmienić układ wszystkich segmentów, pod warunkiem że jeden z nich pozostanie na miejscu.</p>"
                 },
                 "Among the Trees": {
                     "name": "Among the Trees",
@@ -10413,13 +10413,13 @@
                     "name": "Kostur Ognia"
                 },
                 "Unyielding Purpose": {
-                    "name": "Unyielding Purpose",
+                    "name": "Niezłomna Determinacja",
                     "description": "<p><strong>Trigger</strong> The world ender would be reduced to 0 HP</p>\n<p><strong>Requirements</strong> The world ender has a @UUID[Compendium.pf2e.spells-srd.Item.O7ZEqWjwdKyo2CUv]{Erupcja Wulkaniczna} spell remaining</p><hr /><p><strong>Effect</strong> The world ender refuses to let their destructive dream go unrealized, stabilizing at 1 HP just long enough to cast <em>volcanic eruption</em>, centered on themself. They die, immolated in the eruption.</p>"
                 },
                 "Monologue": {
-                    "name": "Monologue",
+                    "name": "Monolog",
                     "description": "<p><strong>Frequency</strong> once per round</p><hr /><p><strong>Effect</strong> Throughout combat, the world ender ceaselessly expounds upon the righteous reasons for their destructive aims and the futility of their enemies' efforts to stop them. They gain a +1 status bonus to Will saves and a +2 status bonus to damage rolls with their spells. Each time they take this action again, the bonuses increase by 1 and 2, respectively. The monologue ends (and the bonuses are lost) if the world ender becomes unable to act or speak, or if they end their turn without having taken this action.</p>",
-                    "selfEffect": "Effect: Monologue"
+                    "selfEffect": "Efekt: Monolog"
                 },
                 "Overwhelming Energy": {
                     "name": "Przytłaczająca Energia",

@@ -519,7 +519,7 @@
                     "description": "<p>Chimera zionie stożkiem lub linią, która zadaje 9k6 obrażeń wszystkim istotom w okolicy (rzut obronny ST 26 typu wskazanego poniżej). Smocza głowa chimery jest powiązana z jedną z tradycji magii, która określa obszar jej Smoczego Zionięcia, rodzaj zadawanych przez niego obrażeń oraz rzut obronny pozwalający go uniknąć. Atrybut ten zyskuje powiązane cechy.</p>\n<p>Chimera nie może ponownie użyć Smoczego Zionięcia przez [[/gmr 1d4 #Recharge Dragon Breath]]{1k4 rund}.</p>\n<ul>\n<li><strong>Tajemny</strong> @Template[line|distance:60] z @Damage[9d6[force]]{moc} (@Check[reflex|dc:26|basic])</li>\n<li><strong>Boski</strong> @Template[line|distance:60] z @Damage[9d6[spirit]]{duchowe} (@Check[reflex|dc:26|basic]); atrybut ten może być również cechy święty lub nieświęty.</li>\n<li><strong>Okultystyczny</strong> @Template[cone|distance:30] z @Damage[9d6[mental]]{mentalne} (@Check[will|dc:26|basic])</li>\n<li><strong>Pierwotny</strong> @Template[cone|distance:30] z @Damage[9d6[acid]]{kwas}, @Damage[9d6[cold]]{zimno}, @Damage[9d6[electricity]]{elektryczność}, @Damage[9d6[fire]]{ogień}, lub @Damage[9d6[sonic]]{dźwiękowe} (@Check[reflex|dc:26|basic]); lub @Damage[9d6[poison]]{trucizna} (@Check[fortitude|dc:26|basic])\n</li>\n</ul>"
                 },
                 "Three-Headed Strike": {
-                    "name": "Trójgłowe Uderzenie",
+                    "name": "Atak Trzema Głowami",
                     "description": "<p>Chimera wykonuje Atak smoczymi szczękami, lwimi szczękami i kozimi rogami, każdy z karą -2, celując w inne stworzenie. Te ataki liczą się jako jeden w kontekście kary za wielokrotny atak, a kara nie zwiększa się, dopóki chimera nie wykona wszystkich trzech ataków.</p>"
                 }
             }
@@ -600,7 +600,7 @@
                     "name": "Aerekostes"
                 },
                 "Void Bolt": {
-                    "name": "Void Bolt"
+                    "name": "Pocisk Pustki"
                 },
                 "Death Grip": {
                     "name": "Uścisk Śmierci",
@@ -822,7 +822,7 @@
                     "name": "Żuchwy"
                 },
                 "Smoke Susceptibility": {
-                    "name": "Smoke Susceptibility",
+                    "name": "Wrażliwość na Dym",
                     "description": "<p>A gigantic bee drone is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 round if it starts its turn in smoke.</p>"
                 },
                 "Lift and Drop": {
@@ -842,7 +842,7 @@
                     "name": "Żądło"
                 },
                 "Smoke Susceptibility": {
-                    "name": "Smoke Susceptibility",
+                    "name": "Wrażliwość na Dym",
                     "description": "<p>A gigantic bee guard is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 round if it starts its turn in smoke.</p>"
                 },
                 "Bee Line": {
@@ -942,11 +942,11 @@
                     "name": "Pierwotne Zaklęcia Wrodzone"
                 },
                 "Vanishing Tracks (Constant)": {
-                    "name": "Vanishing Tracks (Constant)",
+                    "name": "Znikające Ślady (stałe)",
                     "description": "<p>Zacierasz pozostawiane ślady. ST testów na Tropienie cię zyskuje premię statusową +4 lub staje się równy twojemu ST zaklęć. Zastosuj wyższą wartość.</p>\n<hr />\n<p><strong>Wzmocnienie (2.)</strong> Czas trwania wydłuża się do 8 godzin.</p>\n<p><strong>Wzmocnienie (4.)</strong> Czas trwania wydłuża się do 8 godzin. Zaklęcie ma zasięg 20 stóp i obejmuje emanację o promieniu 20 stóp. W tym obszarze możesz wybrać do 10 stworzeń, na które zadziała.</p>"
                 },
                 "Antlers": {
-                    "name": "Poroża"
+                    "name": "Poroże"
                 },
                 "Hoof": {
                     "name": "Kopyto"
@@ -969,7 +969,7 @@
                 },
                 "Trample": {
                     "name": "Tratowanie",
-                    "description": "<p>Medium or smaller, hoof, @Check[reflex|dc:18|basic]</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>"
+                    "description": "<p>Średni lub mniejszy, kopyto, @Check[reflex|dc:18|basic]</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>"
                 }
             }
         },
@@ -995,7 +995,7 @@
                     "description": "<p>The keribos' heads howl together in a discordant chorus. Every non-keribos within a @Template[type:emanation|distance:30] takes @Damage[6d6[mental]|options:area-damage] damage and must attempt a @Check[will|dc:21|options:area-effect,damaging-effect,inflicts:frightened] save. After the save, the creature is temporarily immune to all Choruses of Baying for 24 hours.</p><hr /><p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> The creature takes full damage and is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2}.</p>"
                 },
                 "Vicious Mauling": {
-                    "name": "Vicious Mauling",
+                    "name": "Brutalne Rozszarpanie",
                     "description": "<p>The keribos makes a number of Strikes up to its number of heads, each against a different target. These attacks count toward the keribos' multiple attack penalty, but the multiple attack penalty doesn't increase until after the keribos makes all its attacks.</p>"
                 },
                 "Worry": {
@@ -1230,7 +1230,7 @@
             },
             "items": {
                 "Claw": {
-                    "name": "Pazur"
+                    "name": "Szczypce"
                 },
                 "Death Frenzy": {
                     "name": "Szał Śmierci",
@@ -1299,7 +1299,7 @@
                     "description": "<p>The hippogriff deals an additional 1d6 precision damage on its next Strike whenever it uses an action to Stride or Fly 10 or more feet.</p>"
                 },
                 "Flying Strafe": {
-                    "name": "Latający Ostrzał",
+                    "name": "Atak z Powietrza",
                     "description": "<p>Hipogryf leci z szybkością lotu i wykonuje dwa ataki szponami w dowolnym momencie tego ruchu. Każdy atak musi być wymierzony w inną istotę. Ataki otrzymują normalną karę za wielokrotny atak.</p>"
                 },
                 "Mythic Power": {
@@ -1422,7 +1422,7 @@
                     "description": "<p>Omorphos's heads howl in a discordant chorus; a creature immune to other keribos' Chorus of Baying, though such creatures gain a +2 circumstance bonus to their save. Each non-keribos within a @Template[type:emanation|distance:30] takes @Damage[6d8[mental]|options:area-damage] damage and must attempt a @Check[will|dc:23|options:area-effect,damaging-effect,inflicts:frightened] save. After the save, the creature is temporarily immune to all Choruses of Baying for 24 hours.</p><hr /><p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> The creature takes full damage and is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2}.</p>"
                 },
                 "Vicious Mauling": {
-                    "name": "Vicious Mauling",
+                    "name": "Brutalne Rozszarpanie",
                     "description": "<p>Omorphos makes five Strikes, each against a different target. These attacks count toward Omorphos's multiple attack penalty, but the multiple attack penalty doesn't increase until after they make all their attacks.</p>"
                 },
                 "Worry": {
@@ -1450,7 +1450,7 @@
                     "description": "<p>Like normal objects, a painted griffon has Hardness. This Hardness reduces any damage it takes by an amount equal to the Hardness. Once a painted griffon is reduced to less than half its Hit Points, or immediately upon being damaged by a critical hit, its construct armor breaks, removing the Hardness and reducing its Armor Class to 19.</p>"
                 },
                 "Flying Strafe": {
-                    "name": "Latający Ostrzał",
+                    "name": "Atak z Powietrza",
                     "description": "<p>The painted griffon Flies up to its fly Speed and makes two talon Strikes at any point during that movement. Each Strike must target a different creature. The attacks take the normal multiple attack penalty.</p>"
                 },
                 "Pounce": {
@@ -1604,7 +1604,7 @@
                     "name": "Pierwotne Zaklęcia Wrodzone"
                 },
                 "Tidal Surge (At Will)": {
-                    "name": "Przypływ (Do woli)"
+                    "name": "Przypływ (do woli)"
                 },
                 "Aqueous Fist": {
                     "name": "Wodna Pięść"
@@ -1932,7 +1932,7 @@
         "Sedacthy Scout": {
             "name": "Sedaktus Zwiadowca",
             "publicNotes": "<p>Zwiadowcy, zwykle młode sedaktusy, przemierzają ocean w poszukiwaniu zwierzęcych sług lub wychodzą na ląd, by polować. Zwiadowcy polujący na powierzchni zmuszają krokodyle i węże do służby, podczas gdy ci pod wodą preferują węgorze elektryczne i hipokampy.</p>\n<hr />\n<p>Sedaktusy to amfibie, rybopodobne humanoidy, które czają się w oceanach Golarionu i są znane z tego, że prowadzą swoich zwierzęcych sług na brzeg, aby pożerać osoby oddychające powietrzem. Kiedy cała wioska rybacka znika w ciągu jednej nocy, sedaktusy są pierwszymi podejrzanymi. Sedaktusy szczycą się tym, że są naturalnymi przywódcami, a ich ambicje ogranicza jedynie ścisłe przestrzeganie hierarchii. Pozycja sedaktusa zależy od siły zwierzęcych sług, których zmuszają do służby, a także od ich męstwa, które udowadniają podczas polowań i bitew z obcymi.</p>",
-            "languagesDetails": "Morska Mowa",
+            "languagesDetails": "morska mowa",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
@@ -1951,7 +1951,7 @@
                 },
                 "Sea Speech": {
                     "name": "Morska Mowa",
-                    "description": "<p>Sedaktus mówiący po talasku może być rozumiany przez każde zwierzę, które posiada szybkość pływania lub cechę amfibii lub wody. Spędzając tydzień na regularnej interakcji z takim zwierzęciem, sedaktus może uczynić je trwale pomocnym.</p>"
+                    "description": "<p>Sedaktusa mówiącego w języku thalassycznym rozumie każde zwierzę, które ma Szybkość pływania lub cechę ziemnowodny albo wodny. Jeśli sedaktus przez tydzień utrzymuje regularny kontakt z takim zwierzęciem, może sprawić, że na stałe stanie się ono pomocne.</p>"
                 },
                 "Wavesense (Imprecise) 30 feet": {
                     "name": "Wyczucie Fal (Nieprecyzyjne) 30 stóp"
@@ -1992,7 +1992,7 @@
         "Skeletal Champion": {
             "name": "Szkieletowy Mistrz",
             "publicNotes": "<p>Szkielety te zachowują spryt, który posiadały za życia.</p>\n<hr />\n<p>Ożywione szkielety są jednymi z najpopularniejszych rodzajów nieumarłych.</p>",
-            "acDetails": "(21 z podniesioną tarczą)",
+            "acDetails": "(21 z uniesioną tarczą)",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Zt8BUJFZqLXrMtIH": {
@@ -2066,7 +2066,7 @@
             "descriptionHazard": "<p>Feeling the presence of creatures on its backside, the Granite Ox swishes its stone tail to swat them away.</p><p><strong>Escaping</strong> The PCs overcome this hazard by moving out of the area that the Ox's tail can reach. A PC escapes (and is not subject to tail Strikes) by ascending the Ox's sloped back, traveling a distance based on the result of the PC's Reflex save from the Shaken Loose hazard. PCs can Climb up the Ox's back with a successful @Check[athletics|dc:24] check or—by finding and scrambling up improvised paths—a @Check[acrobatics|dc:26], @Check[perception|dc:26], or @Check[survival|dc:26] check. With a successful @Check[acrobatics|dc:20] check, a flying PC can ascend half their fly Speed (or their full Speed on a critical success). PCs can attempt to Disable the hazard whether or not they're in range of the tail.</p>",
             "items": {
                 "Tail Swat": {
-                    "name": "Tail Swat",
+                    "name": "Smagnięcie Ogonem",
                     "description": "<p><strong>Trigger</strong> A creature lands near the base of the Granite Ox's tail</p><hr /><p><strong>Effect</strong> The Granite Ox makes a tail Strike against the triggering creature. The hazard then rolls initiative.</p>"
                 },
                 "Tail": {
@@ -2096,7 +2096,7 @@
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Za każdym razem, gdy oddział się porusza, gracz przesuwa jeden z jego segmentów, a pozostałe segmenty podążają za nim. Na koniec ruchu możesz pogrupować pozostałe segmenty sąsiadujące z tym, który przesunąłeś, według własnego uznania, pod warunkiem, że żaden z nich nie przesunie się dalej niż poruszający się segment. Jeśli zdecydujesz się nie przesuwać oddziału na żadną odległość, możesz zamiast tego zmienić pozycję wszystkich segmentów, o ile jeden z nich pozostanie na miejscu.</p>"
+                    "description": "<p>Ilekroć oddział się porusza, przemieść jeden z jego segmentów, a pozostałe podążą za nim. Na koniec ruchu możesz dowolnie rozmieścić pozostałe segmenty tak, by sąsiadowały z przemieszczonym segmentem, o ile żaden z nich nie pokona większej odległości niż on. Jeśli postanowisz nie przemieszczać oddziału, możesz zamiast tego zmienić układ wszystkich segmentów, pod warunkiem że jeden z nich pozostanie na miejscu.</p>"
                 },
                 "Lower Pikes": {
                     "name": "Lower Pikes",
@@ -2430,7 +2430,7 @@
                     "description": "<p>The drake is immune to damage caused by the miasma.</p>"
                 },
                 "Reactive Strike (Fangs Only)": {
-                    "name": "Reaktywne Uderzenie (Tylko kły)"
+                    "name": "Reaktywne Uderzenie (Tylko Kły)"
                 },
                 "Draconic Frenzy": {
                     "name": "Smoczy Szał",

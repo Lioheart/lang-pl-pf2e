@@ -156,7 +156,7 @@
                 "athletics": {
                     "special": {
                         "0": {
-                            "label": "do pływania"
+                            "label": "do Pływania"
                         }
                     }
                 }
@@ -349,7 +349,7 @@
                     "name": "Boskie Zaklęcia Wrodzone"
                 },
                 "Plane Shift (Self Only)": {
-                    "name": "Plane Shift (Self Only)",
+                    "name": "Przeniesienie Między Planami (tylko na siebie)",
                     "description": "<p>Ty i twoi sojusznicy przekraczacie bariery między planami egzystencji. Cele przenoszą się na inny plan, np. na Plan Ognia, do Podświata lub do Zewnętrznych Szczelin. Musisz mieć konkretne informacje o planie docelowym i użyć jako ogniska zaklęcia magicznego kamertonu wykonanego z materiału pochodzącego z tego planu. Kamertony do większości znanych planów są niepospolite, podobnie jak samo zaklęcie Przeniesienie Między Planami. Kamertony do mniej znanych planów i półplanów często są rzadkie. Zaklęcie jest bardzo nieprecyzyjne. Wybierz jeden z celów. Pojawiacie się w odległości 1k20 × 25 mil od miejsca, w którym ten cel zakończył swój ostatni pobyt na danym planie. Jeśli wszystkie cele podróżują tam po raz pierwszy, pojawiacie się w losowym miejscu na tym planie. Przeniesienie Między Planami nie zapewnia podróży powrotnej, choć ponowne rzucenie tego zaklęcia pozwala wrócić na poprzedni plan, o ile nie przeszkodzą wam wyjątkowe okoliczności.</p>",
                     "target": "na siebie"
                 },
@@ -825,7 +825,7 @@
                 },
                 "Calm Emotions": {
                     "name": "Uspokojenie Emocji",
-                    "description": "<p>You forcibly calm creatures in the area, soothing them into a nonviolent state; each creature must attempt a Will save.</p>\n<hr /><p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> Calming urges impose a -1 status penalty to the creature's attack rolls.</p>\n<p><strong>Failure</strong> Any emotion effects that would affect the creature are suppressed and the creature can't use hostile actions. If the target is subject to hostility from any other creature, it ceases to be affected by calm emotions.</p>\n<p><strong>Critical Failure</strong> As failure, but hostility doesn't end the effect.</p>"
+                    "description": "<p>Magicznie tłumisz agresję stworzeń w obszarze. Każde z nich musi wykonać rzut obronny na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie traci ochotę do walki i otrzymuje karę statusową –1 do rzutów na atak.</p>\n<p><strong>Porażka</strong> Zaklęcie tłumi wszystkie efekty emocji, które miałyby wpłynąć na stworzenie. Stworzenie nie może podejmować wrogich działań. Jeśli jakiekolwiek inne stworzenie podejmie wobec niego wrogie działanie, uspokojenie emocji przestaje na nie działać.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, lecz wrogie działania wobec celu nie kończą efektu.</p>"
                 },
                 "Gust of Wind (At will)": {
                     "name": "Gust of Wind (At will)",
@@ -861,7 +861,7 @@
         "Cairn Linnorm": {
             "name": "Cairn Linnorm",
             "publicNotes": "<p>Cairn linnorms are disturbing, even by linnorm standards. They make their homes in necropolises, burial grounds, and the sites of immense and gory battles. Some point out that cairn linnorms feast on shambling undead and thus provide a service to the living, but these beasts are not choosy and will happily consume any creature, whether or not it draws breath.</p>\n<p>Some tales state that cairn linnorms will not-or cannot-enter a tomb without the permission of a descendant of the deceased (or the permission of the deceased itself, in the instance that it has risen from the dead). Likewise, once a cairn linnorm has entered a tomb, it won't leave until it has secured permission to do so. Whether such legends are true or not is anyone's guess; nevertheless, reports of a cairn linnorm in the vicinity are harrowing enough to dissuade even the most foolhardy grave robber from peeking into too many crypts or mausoleums.</p>",
-            "hpDetails": "regeneracja 15 (dezaktywowana przez zimne żelazo)",
+            "hpDetails": "regeneracja 15 (wyłączana przez zimne żelazo)",
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "items": {
                 "Primal Innate Spells": {
@@ -885,7 +885,7 @@
                     "name": "Ogon"
                 },
                 "Regeneration 15 (Deactivated by Cold Iron)": {
-                    "name": "Regeneracja 15 (dezaktywowana przez Zimne Żelazo)"
+                    "name": "Regeneracja 15 (wyłączana przez zimne żelazo)"
                 },
                 "Attack of Opportunity (Tail Only)": {
                     "name": "Atak Okazyjny (Tylko Ogon)",
@@ -1100,7 +1100,7 @@
                 },
                 "Phantom Pain": {
                     "name": "Fantomowy Ból",
-                    "description": "<p>Illusory pain wracks the target, dealing 2d4 mental damage and @Damage[1d4[persistent,mental]]. The target must attempt a Will save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes full initial damage but no @UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{Trwałe Obrażenia}, and the spell ends immediately.</p>\n<p><strong>Failure</strong> The target takes full initial and Persistent Damage, and the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}. If the target recovers from being Sickened, the Persistent Damage ends and the spell ends.</p>\n<p><strong>Critical Failure</strong> As failure, but the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2}.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d4 and the Persistent Damage by 1d4.</p>"
+                    "description": "<p>Iluzoryczny ból wstrząsa celem, zadając 2k4 obrażeń mentalnych i @Damage[1d4[persistent,mental]] obrażeń. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Cel otrzymuje pełne obrażenia początkowe, ale nie otrzymuje @UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{Trwałych Obrażeń}, a zaklęcie natychmiast się kończy.</p>\n<p><strong>Porażka</strong> Cel otrzymuje pełne obrażenia początkowe i trwałe oraz zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Gdy Mdłości ustąpią, trwałe obrażenia i zaklęcie się kończą.</p>\n<p><strong>Krytyczna Porażka</strong> Jak porażka, ale cel ma @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k4, a obrażenia trwałe o 1k4.</p>"
                 },
                 "Air Walk (Constant)": {
                     "name": "Powietrzny Spacer (stałe)"
@@ -1496,7 +1496,7 @@
         "Fjord Linnorm": {
             "name": "Fjord Linnorm",
             "publicNotes": "<p>Fjord linnorms make their homes in damp caves behind ice-cold waterfalls in the river-veined coastal reaches of the north. While they may appear graceful as they swim up the fjords for which they're named, they are as vile as any other of their species and take pleasures in capsizing river boats before gobbling up their terrified crews.</p>",
-            "hpDetails": "regeneracja 10 (dezaktywowana przez zimne żelazo)",
+            "hpDetails": "regeneracja 10 (wyłączana przez zimne żelazo)",
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "items": {
                 "Primal Innate Spells": {
@@ -1520,7 +1520,7 @@
                     "name": "Ogon"
                 },
                 "Regeneration 10 (Deactivated by Cold Iron)": {
-                    "name": "Regeneracja 10 (dezaktywowana przez Zimne Żelazo)"
+                    "name": "Regeneracja 10 (wyłączana przez zimne żelazo)"
                 },
                 "Attack of Opportunity (Tail Only)": {
                     "name": "Atak Okazyjny (Tylko Ogon)",
@@ -1745,7 +1745,7 @@
         },
         "Giant Snapping Turtle": {
             "name": "Olbrzymi Żółw Kajmanowy",
-            "publicNotes": "<p>If the regular-sized snapping turtle is foul-tempered, then the giant snapping turtle seems to be willfully violent toward anything that dares intrude upon its domain. Measuring over 20 feet long and weighing thousands of pounds, this creature is capable of swallowing a humanoid whole. Swamp-dwelling societies, particularly boggards and lizardfolk, have often tried to domesticate giant snapping turtles to serve as powerful guardians, but in most cases the casualties pile up quickly. Those unfortunate enough to be swallowed whole by a giant snapping turtle find that even the creature's stomach is somewhat armored, making it difficult to cut through.</p>",
+            "publicNotes": "<p>Jeśli zwyczajnego żółwia jaszczurowatego można nazwać zrzędliwym, to jego olbrzymi krewniak zdaje się umyślnie napadać na każdego, kto ośmieli się wtargnąć na jego terytorium. Mierzy ponad 20 stóp długości, waży tysiące funtów i potrafi połknąć humanoida w całości. Mieszkańcy bagien, zwłaszcza boggardzi i jaszczuroludzie, nieraz próbowali oswoić olbrzymie żółwie jaszczurowate, by zyskać potężnych strażników. W większości przypadków szybko rosła jednak liczba ofiar. Nieszczęśnicy połknięci w całości przez takiego żółwia odkrywają, że nawet jego żołądek pokrywa swego rodzaju pancerz, przez który trudno się przebić.</p>",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
@@ -3023,7 +3023,7 @@
                     "name": "Ogon"
                 },
                 "Electrolocation": {
-                    "name": "Electrolocation",
+                    "name": "Elektrolokacja",
                     "description": "<p>A manta ray in water can use its electrolocation as an imprecise sense at the listed range to detect living creatures that are in the same body of water as itself.</p>"
                 },
                 "Strafing Rush": {
@@ -3141,25 +3141,25 @@
         },
         "Melody On The Wind": {
             "name": "Melody On The Wind",
-            "publicNotes": "<p>This cloud of song and sound has been caught by the wind and carried across the air. While the melody on the wind might enjoy the beauty of music, it is by nature a destructive elemental force.</p>",
+            "publicNotes": "<p>Wiatr porwał tę chmurę pieśni i dźwięków i poniósł ją w przestworza. Choć melodia niesiona wiatrem potrafi cieszyć się pięknem muzyki, z natury jest niszczycielską siłą żywiołów.</p>",
             "speedsDetails": "szybkość ruchów",
             "items": {
                 "Wind Gust": {
-                    "name": "Wind Gust"
+                    "name": "Podmuch Wiatru"
                 },
                 "Solid Refrain": {
-                    "name": "Solid Refrain"
+                    "name": "Materialny Refren"
                 },
                 "Hostile Duet": {
-                    "name": "Hostile Duet",
+                    "name": "Wrogi Duet",
                     "description": "<p><strong>Trigger</strong> A hostile creature within 30 feet creates an effect with the auditory trait that provides bonuses to itself or its allies</p>\n<hr />\n<p><strong>Effect</strong> The melody on the wind recreates the auditory effect, gaining the bonuses for itself and its allies as long as the original effect persists.</p>"
                 },
                 "Retune": {
-                    "name": "Retune",
+                    "name": "Przestrojenie",
                     "description": "<p><strong>Trigger</strong> The melody on the wind is targeted by a spell with the auditory trait</p>\n<hr />\n<p><strong>Effect</strong> The melody on the wind attempts to counteract the spell. If it succeeds, the spell effect is caught in a blast of wind that sweeps it back to its origin, affecting the caster. Targets of the triggering effect other than the melody on the wind are still affected normally.</p>"
                 },
                 "Mesmerizing Melody": {
-                    "name": "Mesmerizing Melody",
+                    "name": "Hipnotyzująca Melodia",
                     "description": "<p>The melody on the wind sings in a sonorous chorus. Any creature in a @Template[emanation|distance:30] must attempt a @Check[will|dc:30] save to resist becoming fascinated by the melody on the wind. A creature that succeeds at its save is temporarily immune for 24 hours.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Zafascynowany} for 1 round.</p>\n<p><strong>Failure</strong> The creature is fascinated for [[/gmr 1d4 #rounds]]{1d4 rounds}.</p>"
                 },
                 "Swiftness": {
@@ -4646,7 +4646,7 @@
         "Shoal Linnorm": {
             "name": "Shoal Linnorm",
             "publicNotes": "<p>Shoal linnorms occupy rocky shoreline shallows and slither along lonely coastlines. While they do not intentionally seek out large settlements, these linnorms nonetheless beleaguer fishers headed out from small coastal towns, and they may even follow skiffs back to their home port to appraise the town's defenses and plan a raid. Shoal linnorms tend to hunt large prey, both underwater and on land. Their preferred quarries includes giant squid and grizzly bears-meals rich in fat, which the linnorms metabolize into the fiery steam that courses through their veins.</p>",
-            "hpDetails": "regeneracja 10 (dezaktywowana przez zimne żelazo)",
+            "hpDetails": "regeneracja 10 (wyłączana przez zimne żelazo)",
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "items": {
                 "Primal Innate Spells": {
@@ -4670,7 +4670,7 @@
                     "name": "Ogon"
                 },
                 "Regeneration 10 (Deactivated by Cold Iron)": {
-                    "name": "Regeneracja 10 (dezaktywowana przez Zimne Żelazo)"
+                    "name": "Regeneracja 10 (wyłączana przez zimne żelazo)"
                 },
                 "Attack of Opportunity (Tail Only)": {
                     "name": "Atak Okazyjny (Tylko Ogon)",
@@ -4693,7 +4693,7 @@
         "Shocker Lizard": {
             "name": "Elektryczna Jaszczurka",
             "publicNotes": "<p>These brightly colored reptiles share the rough size and pack mentality of guard dogs, roaming in small groups. Shocker lizards have specialized glands under their scales that accumulate static electricity, and they can unleash blasts of lightning strong enough to harm significantly larger foes. Though they're meek and docile when encountered alone, shocker lizards are significantly more aggressive in packs, when they can amplify each other's electrical attacks.</p>\n<p>Shocker lizards are notoriously difficult to domesticate because they're dangerously hostile as part of a pack, but will also swiftly wither and die if kept alone in captivity without constant attention. A shocker lizard is 3 feet long and weighs 25 pounds.</p>",
-            "sensesDetails": "greater electrolocation 20 feet",
+            "sensesDetails": "większa elektrolokacja 20 stóp",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
@@ -4702,7 +4702,7 @@
                     "name": "Wstrząs Elektryczny"
                 },
                 "Greater Electrolocation": {
-                    "name": "Greater Electrolocation",
+                    "name": "Większa Elektrolokacja",
                     "description": "<p>A shocker lizard can sense minute electrical charges in living creatures, which it can use as a precise sense at a range of 20 feet. This distance increases to 100 feet against any creature that has used an electricity effect within the last minute.</p>"
                 },
                 "Amplify Voltage": {
@@ -5168,7 +5168,7 @@
                 },
                 "Grim Tendrils": {
                     "name": "Ponure Macki",
-                    "description": "<p>Tendrils of darkness curl out from your fingertips and race through the air. You deal 2d4 void damage and @Damage[(@item.level)[bleed]] damage to living creatures in the line. Each living creature in the line must attempt a Fortitude save.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half the void damage and no persistent bleed damage.</p>\n<p><strong>Failure</strong> The creature takes full damage.</p>\n<p><strong>Critical Failure</strong> The creature takes double void damage and double persistent bleed damage.</p><hr /><p><strong>Heightened (+1)</strong> The void damage increases by 2d4, and the persistent bleed damage increases by 1.</p>"
+                    "description": "<p>Z czubków twoich palców wystrzeliwują macki ciemności i wijąc się, mkną przez powietrze. Żywym stworzeniom na linii działania zaklęcia zadajesz 2k4 obrażeń od pustki i @Damage[(@item.level)[bleed]] obrażeń. Każde z tych stworzeń musi wykonać rzut obronny na Wytrwałość.</p><hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń od pustki i nie otrzymuje trwałych obrażeń od krwawienia.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia od pustki i podwójne trwałe obrażenia od krwawienia.</p><hr /><p><strong>Wzmocnienie (+1)</strong> Obrażenia od pustki wzrastają o 2k4, a trwałe obrażenia od krwawienia o 1.</p>"
                 },
                 "Illusory Disguise": {
                     "name": "Iluzoryczne Przebranie",
@@ -5315,7 +5315,7 @@
                     "name": "Żądło"
                 },
                 "Electrolocation": {
-                    "name": "Electrolocation",
+                    "name": "Elektrolokacja",
                     "description": "<p>A stingray in water can use its electrolocation as an imprecise sense at the listed range to detect living creatures that are in the same body of water as itself.</p>"
                 },
                 "Stingray Venom": {
@@ -5414,7 +5414,7 @@
         "Taiga Linnorm": {
             "name": "Taiga Linnorm",
             "publicNotes": "<p>Taiga linnorms are covered in hundreds of quill-like black spines as sharp as spears. Wise hunters native to linnorm-infested lands know to watch for spines stuck in the bark of conifers-a sure sign that a taiga linnorm has recently passed through. Sometimes this means of tracking isn't enough to avoid an encounter, however; taiga linnorms, like their tarn and tor brethren, are skilled stalkers. They prefer to lurk in half-frozen bogs or swampy marshlands with their heads poking just above the water's surface, ever watchful for unwary prey.</p>",
-            "hpDetails": "regeneracja 15 (dezaktywowana przez zimne żelazo)",
+            "hpDetails": "regeneracja 15 (wyłączana przez zimne żelazo)",
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "items": {
                 "Primal Innate Spells": {
@@ -5438,7 +5438,7 @@
                     "name": "Ogon"
                 },
                 "Regeneration 15 (Deactivated by Cold Iron)": {
-                    "name": "Regeneracja 15 (dezaktywowana przez Zimne Żelazo)"
+                    "name": "Regeneracja 15 (wyłączana przez zimne żelazo)"
                 },
                 "Attack of Opportunity (Tail Only)": {
                     "name": "Atak Okazyjny (Tylko Ogon)",
@@ -5502,7 +5502,7 @@
         "Thunderbird": {
             "name": "Gromowładny",
             "publicNotes": "<p>Thunderbirds bring storms on their wings. In times of drought, they are welcomed. Other times, they are offered gifts in hopes they might leave before flooding begins. When angered, they call down hurricanes and lay waste to entire villages, so many settlements conduct extensive rites to appease and honor local thunderbirds.</p>\n<p>Thunderbird parents carry their newly hatched offspring to hidden mountaintop nests, where the young are struck by their first bolts of lightning and learn the mysteries of the storm.</p>",
-            "sensesDetails": "widzenie poprzez burzę",
+            "sensesDetails": "widzenie przez burzę",
             "items": {
                 "Control Weather": {
                     "name": "Kontrolowanie Pogody",
@@ -5518,7 +5518,7 @@
                     "name": "Grom"
                 },
                 "Stormsight": {
-                    "name": "Widzenie poprzez burzę",
+                    "name": "Widzenie przez Burzę",
                     "description": "<p>Wind, precipitation, and clouds don't impair a thunderbird's vision; it ignores the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition from storms, mist, precipitation, and the like.</p>"
                 },
                 "Reactive Shock": {
@@ -5534,7 +5534,7 @@
                     "description": "<p>The thunderbird spreads their wings and blasts their foe with thunderous bolts of lightning. Each creature in a @Template[emanation|distance:30] takes @Damage[6d6[electricity],6d6[sonic]|options:area-damage]{6d6 electricity damage and 6d6 sonic damage} (@Check[reflex|dc:30|basic|options:area-effect] save). The thunderbird can't use Lightning Blast for [[/gmr 1d4 #Recharge Lightning Blast]]{1d4 rounds}.</p>"
                 },
                 "Stormflight": {
-                    "name": "Stormflight",
+                    "name": "Lot w Burzy",
                     "description": "<p>A thunderbird can move in wind with ease. They don't treat wind as difficult terrain or need to @UUID[Compendium.pf2e.actionspf2e.Item.Qf1ylAbdVi1rkc8M]{Manewr w locie} in high winds.</p>"
                 },
                 "Thunderstrike": {
@@ -5656,7 +5656,7 @@
                 },
                 "Circle of Protection (Against evil only)": {
                     "name": "Circle of Protection (Against evil only)",
-                    "description": "<p>You ward a creature and those nearby against a specified alignment. Choose chaotic, evil, good, or lawful; this spell gains the opposing trait. Creatures in the area gain a +1 status bonus to AC against attacks by creatures of the chosen alignment and to saves against effects from such creatures. This bonus increases to +3 against effects from such creatures that directly control the target and attacks made by summoned creatures of the chosen alignment. Summoned creatures of the chosen alignment can't willingly enter the area without succeeding at a Will save; repeated attempts use the first save result.</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The duration increases to 1 hour.</p>"
+                    "description": "<p>Chronisz dotknięte stworzenie i pobliskie istoty przed stworzeniami o określonym charakterze. Wybierz charakter chaotyczny, zły, dobry lub praworządny. Zaklęcie zyskuje cechę przeciwną do wybranej. Stworzenia w obszarze zyskują premię statusową +1 do KP przeciwko atakom stworzeń o wybranym charakterze oraz do rzutów obronnych przeciwko ich efektom. Premia wzrasta do +3 przeciwko efektom tych stworzeń, które zapewniają bezpośrednią kontrolę nad celem, a także przeciwko atakom przyzwanych stworzeń o wybranym charakterze. Takie przyzwane stworzenia mogą dobrowolnie wejść w obszar tylko po udanym rzucie obronnym na Wolę. Przy kolejnych próbach stosuje się wynik pierwszego rzutu.</p>\n<hr />\n<p><strong>Wzmocnienie (4.)</strong> Czas trwania wzrasta do 1 godziny.</p>"
                 },
                 "Heal": {
                     "name": "Leczenie",
@@ -6288,7 +6288,7 @@
                 },
                 "Phantom Pain": {
                     "name": "Fantomowy Ból",
-                    "description": "<p>Illusory pain wracks the target, dealing 2d4 mental damage and @Damage[1d4[persistent,mental]]. The target must attempt a Will save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes full initial damage but no @UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{Trwałe Obrażenia}, and the spell ends immediately.</p>\n<p><strong>Failure</strong> The target takes full initial and Persistent Damage, and the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}. If the target recovers from being Sickened, the Persistent Damage ends and the spell ends.</p>\n<p><strong>Critical Failure</strong> As failure, but the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2}.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d4 and the Persistent Damage by 1d4.</p>"
+                    "description": "<p>Iluzoryczny ból wstrząsa celem, zadając 2k4 obrażeń mentalnych i @Damage[1d4[persistent,mental]] obrażeń. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Cel otrzymuje pełne obrażenia początkowe, ale nie otrzymuje @UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{Trwałych Obrażeń}, a zaklęcie natychmiast się kończy.</p>\n<p><strong>Porażka</strong> Cel otrzymuje pełne obrażenia początkowe i trwałe oraz zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Gdy Mdłości ustąpią, trwałe obrażenia i zaklęcie się kończą.</p>\n<p><strong>Krytyczna Porażka</strong> Jak porażka, ale cel ma @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k4, a obrażenia trwałe o 1k4.</p>"
                 },
                 "Dimension Door": {
                     "name": "Drzwi Wymiarów",
@@ -6541,7 +6541,7 @@
                 "survival": {
                     "special": {
                         "0": {
-                            "label": "podczas tropienia"
+                            "label": "podczas Tropienia"
                         }
                     }
                 }

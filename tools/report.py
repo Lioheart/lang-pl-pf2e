@@ -25,6 +25,13 @@ REVIEWED_BESTIARIES = (
     "curtain-call-bestiary",
     "dawn-of-the-frogs",
     "extinction-curse-bestiary",
+    "fall-of-plaguestone-bestiary",
+    "feybound-bestiary",
+    "fists-of-the-ruby-phoenix-bestiary",
+    "gatewalkers-bestiary",
+    "hellbreakers-bestiary",
+    "hells-destiny-bestiary",
+    "howl-of-the-wild-bestiary",
 )
 
 # Osobne działy zachowują różne znaczenia tego samego angielskiego hasła.

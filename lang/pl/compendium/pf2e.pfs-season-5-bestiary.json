@@ -368,16 +368,16 @@
                     "name": "Smuga Światła"
                 },
                 "Blend with Light": {
-                    "name": "Łączenie ze Światłem",
+                    "name": "Wtopienie się w Światło",
                     "description": "<p><strong>Wyzwalacz</strong> Czający się w świetle wykonuje akcję ruchu</p>\n<p><strong>Wymagania</strong> Czający się w świetle znajduje się w obszarze jasnego światła</p>\n<hr />\n<p><strong>Efekt</strong> Czający się w świetle staje się @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny} dopóki nie wejdzie w obszar przyćmionego światła lub ciemności, lub dopóki nie wykona wrogiej akcji.</p>"
                 },
                 "Lurker's Glow": {
-                    "name": "Blask Skradacza",
+                    "name": "Blask Czyhającego",
                     "description": "<p>A creature that takes damage from a lurker in light's mote of light must attempt a @Check[will|dc:22] save.</p>\n<hr />\n<p><strong>Success</strong> The creature is unaffected and is temporarily immune to lurker's glow for 24 hours.</p>\n<p><strong>Failure</strong> The creature is lined in golden light for 1 minute and can't be @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} during this time. If the creature becomes @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}, it is concealed rather than being @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty}.</p>\n<p><strong>Critical Failure</strong> As failure, but the creature sheds bright light in a 20-foot emanation for the duration of the effect. In addition, the creature is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} on its first turn after failing this save.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.6E8bOkwFzFuQ3ZAw]{Effect: Lurker's Glow (Critical Failure)}</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Czający się w Świetle zadaje dodatkowe 2k6 obrażeń precyzyjnych istotom @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym}.</p>"
+                    "description": "<p>Ataki czyhającego w świetle zadają dodatkowe 2k6 obrażeń precyzyjnych stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
                 }
             }
         },
@@ -499,7 +499,7 @@
                 },
                 "Scholarly Robes": {
                     "name": "Scholarly Robes",
-                    "description": "<p>Ubranie odkrywcy jest na tyle wytrzymałe, że można je wzmocnić w celu ochrony, nawet jeśli nie jest to zbroja. Występuje w wielu postaciach, choć najpopularniejsze rodzaje przypominają szaty duchowne, mnisie lub czarodziejskie, ponieważ członkowie wszystkich trzech klas raczej unikają noszenia zbroi.</p>"
+                    "description": "<p>Choć ubranie odkrywcy nie jest pancerzem, jest na tyle wytrzymałe, że można je wzmocnić, by zapewniało ci ochronę. Może wyglądać bardzo różnie, ale najczęściej przypomina szaty kapłana, strój mnicha lub szaty czarodzieja, bo przedstawiciele tych trzech klas zwykle unikają noszenia pancerzy.</p>"
                 },
                 "Spell Component Pouch": {
                     "name": "Torba na Komponenty Zaklęć",
@@ -715,7 +715,7 @@
                     "description": "<p>An assassins' guild grenadier carries 2 infused @UUID[Compendium.pf2e.equipment-srd.Item.SgtqZxt26BdjUmEB]{Kolba Kwasu (Średnia)}, 2 infused @UUID[Compendium.pf2e.equipment-srd.Item.gWr4q4HiyGhETA8H]{Ogień Alchemiczny (Średni)}, and 2 infused @UUID[Compendium.pf2e.equipment-srd.Item.nVvH1ZcM7OwIVIs8]{Fiolka Mrozu (Średnia)}. These items last for 24 hours, or until the next time they make their daily preparations.</p>"
                 },
                 "Far Lob": {
-                    "name": "Far Lob",
+                    "name": "Daleki Rzut",
                     "description": "<p>The grenadier's bombs have a range increment of 30 feet (instead of 20 feet).</p>"
                 },
                 "Quick Bomber": {
@@ -2689,7 +2689,7 @@
                 },
                 "Scholarly Robes": {
                     "name": "Scholarly Robes",
-                    "description": "<p>Ubranie odkrywcy jest na tyle wytrzymałe, że można je wzmocnić w celu ochrony, nawet jeśli nie jest to zbroja. Występuje w wielu postaciach, choć najpopularniejsze rodzaje przypominają szaty duchowne, mnisie lub czarodziejskie, ponieważ członkowie wszystkich trzech klas raczej unikają noszenia zbroi.</p>"
+                    "description": "<p>Choć ubranie odkrywcy nie jest pancerzem, jest na tyle wytrzymałe, że można je wzmocnić, by zapewniało ci ochronę. Może wyglądać bardzo różnie, ale najczęściej przypomina szaty kapłana, strój mnicha lub szaty czarodzieja, bo przedstawiciele tych trzech klas zwykle unikają noszenia pancerzy.</p>"
                 },
                 "Spell Component Pouch": {
                     "name": "Torba na Komponenty Zaklęć",
@@ -2874,7 +2874,7 @@
                     "description": "<p>The tough robber leads an extra 1d6 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} creatures.</p>"
                 },
                 "Stunning Critical": {
-                    "name": "Stunning Critical",
+                    "name": "Ogłuszające Trafienie Krytyczne",
                     "description": "<p>When the experienced robber deals damage on a critical hit, the target is knocked back 10 feet and must succeed at a @Check[fortitude|dc:20] save or be @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}. On a critical failure, the target also falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
                 }
             }
@@ -3745,7 +3745,7 @@
             "items": {
                 "Tanglefoot Bag (Lesser)": {
                     "name": "Plączący Worek (Mniejszy)",
-                    "description": "<p><strong>Activate</strong> <span class=\"action-glyph\">1</span> Strike</p>\n<hr />\n<p>A tanglefoot bag is filled with sticky substances. When you hit a creature with a tanglefoot bag, that creature takes a –10-foot status penalty to its Speeds for 1 minute. The Escape DC is 17 ([[/act escape dc=17]]).</p>\n<p>On a critical hit, a creature in contact with a solid surface becomes stuck to the surface and @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} for 1 round, and a creature flying via wings has its wings tangled, causing it to fall safely to the ground and become unable to Fly again for 1 round. Tanglefoot bags are not effective when used on a creature that is in water.</p>\n<p>The target can end any effects by Escaping or spending a total of 3 actions to carefully remove the sticky substances. These Interact actions don't have to be consecutive, and other creatures can provide the actions as well.</p>",
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">1</span> Atak</p>\n<hr />\n<p>Plączący worek jest wypełniony lepkimi substancjami. Stworzenie, które trafisz takim workiem, otrzymuje karę statusową –10 stóp do swoich Szybkości na 1 minutę. ST Uwolnienia wynosi 17 ([[/act escape dc=17]]).</p>\n<p>Przy trafieniu krytycznym stworzenie dotykające stałej powierzchni przykleja się do niej i otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} na 1 rundę. Stworzeniu latającemu za pomocą skrzydeł sklejają się skrzydła, przez co bezpiecznie opada na ziemię i przez 1 rundę nie może ponownie Latać. Plączące worki nie działają na stworzenia znajdujące się w wodzie.</p>\n<p>Cel może usunąć wszystkie efekty za pomocą Uwolnienia lub poświęcić łącznie 3 akcje Interakcja na staranne usunięcie lepkich substancji. Akcje te nie muszą następować kolejno i mogą je wykonywać także inne stworzenia.</p>",
                     "rules": {
                         "0": {
                             "title": "TYPES.Item.effect"
@@ -3807,7 +3807,7 @@
             "items": {
                 "Tanglefoot Bag (Lesser)": {
                     "name": "Plączący Worek (Mniejszy)",
-                    "description": "<p><strong>Activate</strong> <span class=\"action-glyph\">1</span> Strike</p>\n<hr />\n<p>A tanglefoot bag is filled with sticky substances. When you hit a creature with a tanglefoot bag, that creature takes a –10-foot status penalty to its Speeds for 1 minute. The Escape DC is 17 ([[/act escape dc=17]]).</p>\n<p>On a critical hit, a creature in contact with a solid surface becomes stuck to the surface and @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} for 1 round, and a creature flying via wings has its wings tangled, causing it to fall safely to the ground and become unable to Fly again for 1 round. Tanglefoot bags are not effective when used on a creature that is in water.</p>\n<p>The target can end any effects by Escaping or spending a total of 3 actions to carefully remove the sticky substances. These Interact actions don't have to be consecutive, and other creatures can provide the actions as well.</p>",
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">1</span> Atak</p>\n<hr />\n<p>Plączący worek jest wypełniony lepkimi substancjami. Stworzenie, które trafisz takim workiem, otrzymuje karę statusową –10 stóp do swoich Szybkości na 1 minutę. ST Uwolnienia wynosi 17 ([[/act escape dc=17]]).</p>\n<p>Przy trafieniu krytycznym stworzenie dotykające stałej powierzchni przykleja się do niej i otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} na 1 rundę. Stworzeniu latającemu za pomocą skrzydeł sklejają się skrzydła, przez co bezpiecznie opada na ziemię i przez 1 rundę nie może ponownie Latać. Plączące worki nie działają na stworzenia znajdujące się w wodzie.</p>\n<p>Cel może usunąć wszystkie efekty za pomocą Uwolnienia lub poświęcić łącznie 3 akcje Interakcja na staranne usunięcie lepkich substancji. Akcje te nie muszą następować kolejno i mogą je wykonywać także inne stworzenia.</p>",
                     "rules": {
                         "0": {
                             "title": "TYPES.Item.effect"
@@ -3880,7 +3880,7 @@
                     "name": "Czakri"
                 },
                 "Deflecting Gale": {
-                    "name": "Deflecting Gale",
+                    "name": "Wicher Odbijający Pociski",
                     "description": "<p><strong>Trigger</strong> Zibini is the target of a physical ranged attack</p>\n<p><strong>Requirements</strong> Zibini is aware of the attack</p>\n<hr />\n<p><strong>Effect</strong> A swift gale whips up between Zibini and the source of the ranged attack, giving Zibini a +2 status bonus to AC against the triggering attack. If the attack misses, the wind deflected it. The wind can't deflect unusually large or heavy ranged projectiles (such as boulders or ballista bolts).</p>"
                 }
             }
@@ -3896,7 +3896,7 @@
                     "name": "Czakri"
                 },
                 "Deflecting Gale": {
-                    "name": "Deflecting Gale",
+                    "name": "Wicher Odbijający Pociski",
                     "description": "<p><strong>Trigger</strong> Zibini is the target of a physical ranged attack</p>\n<p><strong>Requirements</strong> Zibini is aware of the attack</p>\n<hr />\n<p><strong>Effect</strong> A swift gale whips up between Zibini and the source of the ranged attack, giving Zibini a +2 status bonus to AC against the triggering attack. If the attack misses, the wind deflected it. The wind can't deflect unusually large or heavy ranged projectiles (such as boulders or ballista bolts).</p>"
                 },
                 "Flurry of Kicks": {
@@ -4131,7 +4131,7 @@
         "Orcish Demonologist": {
             "name": "Orcish Demonologist",
             "publicNotes": "<p>Demonologists can pull a creature from the Abyss and bend it to their will... for a time.</p>\n<hr />\n<p>Those initiated into the hidden truths and forbidden secrets of the world are forever transformed-or so they claim. To the cynical, a mystic is nothing more than a charlatan or zealot. Others profess to sense an aura around such luminaries and treat them with reverence, lest they offend some harbinger of unspeakable doom.</p>",
-            "blurb": "Variant demonologist",
+            "blurb": "Wariant demonologa",
             "skills": {
                 "diplomacy": {
                     "special": {
@@ -5346,7 +5346,7 @@
         "Studied Orcish Demonologist": {
             "name": "Studied Orcish Demonologist",
             "publicNotes": "<p>Demonologists can pull a creature from the Abyss and bend it to their will... for a time.</p>\n<hr />\n<p>Those initiated into the hidden truths and forbidden secrets of the world are forever transformed-or so they claim. To the cynical, a mystic is nothing more than a charlatan or zealot. Others profess to sense an aura around such luminaries and treat them with reverence, lest they offend some harbinger of unspeakable doom.</p>",
-            "blurb": "Variant demonologist",
+            "blurb": "Wariant demonologa",
             "skills": {
                 "diplomacy": {
                     "special": {
@@ -5753,7 +5753,7 @@
                     "description": "<p>Each head deals an extra 1d6 damage of a type matching the head's breath weapon.</p>"
                 },
                 "Three-Headed Strike": {
-                    "name": "Trójgłowe Uderzenie",
+                    "name": "Atak Trzema Głowami",
                     "description": "<p><strong>Frequency</strong> once per turn</p>\n<hr />\n<p><strong>Effect</strong> The three-headed goat makes a Strike with each of its heads, each at a –2 penalty and targeting a different creature. These Strikes count as two attacks for the three-headed goat's multiple attack penalty, and the penalty doesn't increase until after it has made all three attacks</p>"
                 }
             }

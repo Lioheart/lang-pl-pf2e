@@ -141,9 +141,9 @@
             }
         },
         "Aquatic Viper Vine": {
-            "name": "Aquatic Viper Vine",
+            "name": "Wodne Żmijowe Pnącze",
             "publicNotes": "<p>Żarłoczny, mięsożerny drapieżnik, żmijowa winorośl, posiada pojedynczy ogromny kwiat wyrastający z gęstego, liściastego splątania wężopodobnych pnączy. Kiedy roślina wyczuje zbliżającą się odpowiednią zdobycz dzięki swojemu wrażliwemu, płytko zakopanemu systemowi korzeniowemu, unosi się niczym rozdrażniony wąż i rozwija swój jaskrawo zabarwiony kwiat, co powoduje uwolnienie chmury odurzającego pyłku. Upowszechnione opowieści głoszą, że żmijowa winorośl potrafi zwabiać ofiary w swoje szpony poprzez hipnotyczny ruch, jednak w rzeczywistości efekt ten jest spowodowany przez tę niewidzialną, bezwonną chmurę pyłku.</p>\n<p>Ponieważ żmijowa winorośl czerpie pożywienie z konsumpcji stworzeń, a nie poprzez wchłanianie wilgoci i gleby, wykształciła prymitywną zdolność poruszania się i może przeciągać się po ziemi za pomocą swoich mackopodobnych korzeni. Posiada również formę prymitywnej inteligencji, co pozwala jej nie tylko rozróżniać różne rodzaje zdobyczy i podejmować ograniczone decyzje taktyczne, ale także unikać stworzeń, które są szczególnie duże lub wyglądają na niebezpieczne.</p>\n<p>Obszar wokół terenów łowieckich żmijowej winorośli jest często usiany częściowo pożartymi szczątkami ofiar. Nie jest rzadkością napotkanie gnijących ciał dzikich zwierząt, niefortunnych poszukiwaczy przygód, a nawet olbrzymów w bezpośredniej okolicy rośliny, wraz z porzuconymi skarbami pozostawionymi na ciałach. Żmijowa winorośl rzadko wraca do zwłok stworzenia, które wcześniej zabiła, preferując polowanie na świeże mięso.</p>",
-            "blurb": "Wariant żmijowej winorośli",
+            "blurb": "Wariant żmijowego pnącza",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
@@ -156,15 +156,15 @@
                 },
                 "Cold Vulnerability": {
                     "name": "Podatność na Zimno",
-                    "description": "<p>Gdy żmijowa winorośl zostanie wystawiona na działanie zimna, ogarnia ją letarg, stając się @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniona 1} na [[/gmr 1d4 #rounds]]{1k4 rund}.</p>"
+                    "description": "<p>Gdy na żmijowe pnącze działa efekt zimna, ogarnia je odrętwienie i zyskuje ono stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} na [[/gmr 1d4 #rundy]]{1k4 rund}.</p>"
                 },
                 "Captivating Pollen": {
-                    "name": "Zachwycający Pyłek",
+                    "name": "Zniewalający Pyłek",
                     "description": "<p>The viper vine releases a @Template[emanation|distance:60] of invisible pollen that stays in the air for 5 rounds unless dispersed by a moderate or stronger wind. Each creature that enters or starts its turn in the area must attempt a @Check[will|dc:33|options:area-effect,inflicts:sickened,inflicts:fascinated,inflicts:stupefied] save or be captivated.</p>\n<p>The viper vine can't use Captivating Pollen for [[/gmr 1d4 #Recharge Captivating Pollen]]{1d4 rounds}.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected and is temporarily immune to Captivating Pollen for 24 hours.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Zafascynowany}, and it must spend each of its actions to move closer to the viper vine as expediently as possible while avoiding obvious dangers. If a captivated creature is adjacent to the viper vine, it stays still and doesn't act. It ceases to be fascinated if it's no longer in the pollen aura at the end of its turn.</p>\n<p><strong>Critical Failure</strong> As failure, plus the creature is @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2} for 24 hours.</p>"
                 },
                 "Constrict": {
                     "name": "Zaciskanie",
-                    "description": "<p>@Damage[(3d8+8)[bludgeoning]] damage, @Check[fortitude|dc:33|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
+                    "description": "<p>@Damage[(3d8+8)[bludgeoning]] obrażeń, @Check[fortitude|dc:33|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
                 }
             }
         },
@@ -879,7 +879,7 @@
                 },
                 "Spellwrack (At will)": {
                     "name": "Zniekształcenie Magii (Do woli)",
-                    "description": "<p>You cause any spells cast on the target to spill out their energy in harmful surges. The target must attempt a Will save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> Whenever the target becomes affected by a spell with a duration, the target takes @Damage[2d12[persistent,force]] damage. Each time it takes persistent force damage from spellwrack, it reduces the remaining duration of spells affecting it by 1 round. Only a successful Arcana check against your spell DC can help the target recover from the @UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{Trwałe Obrażenia}; the curse and the Persistent Damage end after 1 minute.</p>\n<p><strong>Failure</strong> As success, but the curse and Persistent Damage do not end on their own.</p>\n<p><strong>Critical Failure</strong> As failure, but the persistent force damage is 4d12.</p>"
+                    "description": "<p>Sprawiasz, że zaklęcia rzucane na cel uwalniają energię w postaci niszczycielskich wyładowań. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Za każdym razem, gdy cel zostaje objęty działaniem zaklęcia o określonym czasie trwania, otrzymuje @Damage[2d12[persistent,force]] obrażeń. Ilekroć otrzymuje trwałe obrażenia od mocy ze Zniekształcenia Magii, pozostały czas działania każdego zaklęcia, które na niego wpływa, skraca się o 1 rundę. Tylko udany test Arkanów przeciwko twojemu ST zaklęć pozwala celowi zakończyć te @UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{Trwałe Obrażenia}. Klątwa i trwałe obrażenia ustępują po 1 minucie.</p>\n<p><strong>Porażka</strong> Jak przy sukcesie, ale klątwa i trwałe obrażenia nie kończą się samoistnie.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale trwałe obrażenia od mocy wynoszą 4k12.</p>"
                 },
                 "Geas": {
                     "name": "Geas",
@@ -989,8 +989,8 @@
                     "description": "<p><strong>Suit</strong> Hammer (Str)</p>\n<p><strong>Alignment</strong> lawful evil</p>\n<hr />\n<p><em>The Fiend</em> represents the inevitability of great calamities and pervasive dangers. As long as you have <em>The Fiend</em> invested, when you repeat a non-Strike action you previously took in the same round, you gain a +2 item bonus to checks to perform that action. This increases to a +3 item bonus if you are at least 17th level.</p>\n<p><strong>Activate</strong> <span class=\"action-glyph\">2</span> envision, Interact</p>\n<p><strong>Frequency</strong> once per day</p>\n<hr />\n<p><strong>Effect</strong> You wave the card to create a vision of destruction around you; you cast @UUID[Compendium.pf2e.spells-srd.Item.0XP2XOxT9VSiXFDr]{Fantazmatyczna Klęska}, except the area is a @Template[emanation|distance:20]. The rank of the spell is one-half your level, rounded down (minimum 6th level), and the save DC is your class DC. You are immune to the effects of your own phantasmal calamity.</p>"
                 },
                 "Potion of Flying (Standard)": {
-                    "name": "Mikstura Latania (Standard)",
-                    "description": "<p>Po wypiciu tego musującego napoju zyskujesz Szybkość lotu 40 stóp, efekt trwa 1 minutę.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.Mf9EBLhYmZerf0nS]{Efekt: Mikstura Latania (Standard)}</p>"
+                    "name": "Mikstura Latania (Standardowa)",
+                    "description": "<p>Po wypiciu tej musującej mikstury zyskujesz Szybkość latania 40 stóp na 1 minutę.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.Mf9EBLhYmZerf0nS]{Efekt: Mikstura Latania (Standardowa)}</p>"
                 },
                 "Td4ZWdQhTgBNT889": {
                     "name": "Miecz Bękarci"
@@ -1138,7 +1138,7 @@
                     "description": "<p>Dowiadujesz się, jak nazywa się miejsce, w którym dokładnie znajduje się cel. Poznajesz nazwy budynku, miejscowości i kraju, a także nazwę planu egzystencji. Możesz obrać za cel stworzenie tylko wtedy, gdy zdarzyło ci się widzieć je osobiście, masz należący do niego ważny przedmiot lub część jego ciała. Aby obrać za cel przedmiot, musisz mieć jego fragment lub wcześniej go dotknąć. Ustalenie Położenia automatycznie pokonuje zabezpieczenia przed wykrywaniem i magią wróżbiarską, jeśli ich poziom jest niższy niż ranga zaklęcia. Dzieje się tak nawet wtedy, gdy normalnie mogłyby je powstrzymać.</p>"
                 },
                 "Plane Shift (Self Only)": {
-                    "name": "Plane Shift (Self Only)",
+                    "name": "Przeniesienie Między Planami (tylko na siebie)",
                     "description": "<p>Ty i twoi sojusznicy przekraczacie bariery między planami egzystencji. Cele przenoszą się na inny plan, np. na Plan Ognia, do Podświata lub do Zewnętrznych Szczelin. Musisz mieć konkretne informacje o planie docelowym i użyć jako ogniska zaklęcia magicznego kamertonu wykonanego z materiału pochodzącego z tego planu. Kamertony do większości znanych planów są niepospolite, podobnie jak samo zaklęcie Przeniesienie Między Planami. Kamertony do mniej znanych planów i półplanów często są rzadkie. Zaklęcie jest bardzo nieprecyzyjne. Wybierz jeden z celów. Pojawiacie się w odległości 1k20 × 25 mil od miejsca, w którym ten cel zakończył swój ostatni pobyt na danym planie. Jeśli wszystkie cele podróżują tam po raz pierwszy, pojawiacie się w losowym miejscu na tym planie. Przeniesienie Między Planami nie zapewnia podróży powrotnej, choć ponowne rzucenie tego zaklęcia pozwala wrócić na poprzedni plan, o ile nie przeszkodzą wam wyjątkowe okoliczności.</p>",
                     "target": "1 chętne stworzenie lub do 8 chętnych stworzeń trzymających się za ręce"
                 },
@@ -1316,7 +1316,7 @@
                 },
                 "Spellwrack (At will)": {
                     "name": "Zniekształcenie Magii (Do woli)",
-                    "description": "<p>You cause any spells cast on the target to spill out their energy in harmful surges. The target must attempt a Will save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> Whenever the target becomes affected by a spell with a duration, the target takes @Damage[2d12[persistent,force]] damage. Each time it takes persistent force damage from spellwrack, it reduces the remaining duration of spells affecting it by 1 round. Only a successful Arcana check against your spell DC can help the target recover from the @UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{Trwałe Obrażenia}; the curse and the Persistent Damage end after 1 minute.</p>\n<p><strong>Failure</strong> As success, but the curse and Persistent Damage do not end on their own.</p>\n<p><strong>Critical Failure</strong> As failure, but the persistent force damage is 4d12.</p>"
+                    "description": "<p>Sprawiasz, że zaklęcia rzucane na cel uwalniają energię w postaci niszczycielskich wyładowań. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Za każdym razem, gdy cel zostaje objęty działaniem zaklęcia o określonym czasie trwania, otrzymuje @Damage[2d12[persistent,force]] obrażeń. Ilekroć otrzymuje trwałe obrażenia od mocy ze Zniekształcenia Magii, pozostały czas działania każdego zaklęcia, które na niego wpływa, skraca się o 1 rundę. Tylko udany test Arkanów przeciwko twojemu ST zaklęć pozwala celowi zakończyć te @UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{Trwałe Obrażenia}. Klątwa i trwałe obrażenia ustępują po 1 minucie.</p>\n<p><strong>Porażka</strong> Jak przy sukcesie, ale klątwa i trwałe obrażenia nie kończą się samoistnie.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale trwałe obrażenia od mocy wynoszą 4k12.</p>"
                 },
                 "Geas": {
                     "name": "Geas",
@@ -1455,7 +1455,7 @@
                     "name": "Zauroczenie (do woli)"
                 },
                 "Detect Alignment (At Will)": {
-                    "name": "Detect Alignment (At Will)",
+                    "name": "Wykrycie Charakteru (do woli)",
                     "description": "<p>Twoje oczy rozbłyskują, gdy wyczuwasz aury charakteru. Wybierz chaos, zło, dobro lub praworządność. Wykrywasz aury odpowiadające wybranemu aspektowi charakteru. Dowiadujesz się jedynie, czy są obecne. Możesz pominąć stworzenia i efekty, o których wiesz, że mają taki charakter.</p>\n<p>Aurę charakteru mają tylko stworzenia na poziomie 6. lub wyższym. To ograniczenie nie dotyczy postaci rzucających zaklęcia boskie, nieumarłych ani istot ze Sfery Zewnętrznej.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Poznajesz położenie i siłę każdej aury.</p>"
                 },
                 "Shadow Essence (Applied to Bolts)": {
@@ -1708,7 +1708,7 @@
                 "athletics": {
                     "special": {
                         "0": {
-                            "label": "do wspinania lub pływania"
+                            "label": "do Wspinaczki lub Pływania"
                         }
                     }
                 }
@@ -1793,7 +1793,7 @@
                 },
                 "Spellwrack (At will)": {
                     "name": "Zniekształcenie Magii (Do woli)",
-                    "description": "<p>You cause any spells cast on the target to spill out their energy in harmful surges. The target must attempt a Will save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> Whenever the target becomes affected by a spell with a duration, the target takes @Damage[2d12[persistent,force]] damage. Each time it takes persistent force damage from spellwrack, it reduces the remaining duration of spells affecting it by 1 round. Only a successful Arcana check against your spell DC can help the target recover from the @UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{Trwałe Obrażenia}; the curse and the Persistent Damage end after 1 minute.</p>\n<p><strong>Failure</strong> As success, but the curse and Persistent Damage do not end on their own.</p>\n<p><strong>Critical Failure</strong> As failure, but the persistent force damage is 4d12.</p>"
+                    "description": "<p>Sprawiasz, że zaklęcia rzucane na cel uwalniają energię w postaci niszczycielskich wyładowań. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Za każdym razem, gdy cel zostaje objęty działaniem zaklęcia o określonym czasie trwania, otrzymuje @Damage[2d12[persistent,force]] obrażeń. Ilekroć otrzymuje trwałe obrażenia od mocy ze Zniekształcenia Magii, pozostały czas działania każdego zaklęcia, które na niego wpływa, skraca się o 1 rundę. Tylko udany test Arkanów przeciwko twojemu ST zaklęć pozwala celowi zakończyć te @UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{Trwałe Obrażenia}. Klątwa i trwałe obrażenia ustępują po 1 minucie.</p>\n<p><strong>Porażka</strong> Jak przy sukcesie, ale klątwa i trwałe obrażenia nie kończą się samoistnie.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale trwałe obrażenia od mocy wynoszą 4k12.</p>"
                 },
                 "Geas": {
                     "name": "Geas",
@@ -1951,7 +1951,7 @@
                     "name": "Pierwotne Zaklęcia Wrodzone"
                 },
                 "Plane Shift (Self Only)": {
-                    "name": "Plane Shift (Self Only)",
+                    "name": "Przeniesienie Między Planami (tylko na siebie)",
                     "description": "<p>Ty i twoi sojusznicy przekraczacie bariery między planami egzystencji. Cele przenoszą się na inny plan, np. na Plan Ognia, do Podświata lub do Zewnętrznych Szczelin. Musisz mieć konkretne informacje o planie docelowym i użyć jako ogniska zaklęcia magicznego kamertonu wykonanego z materiału pochodzącego z tego planu. Kamertony do większości znanych planów są niepospolite, podobnie jak samo zaklęcie Przeniesienie Między Planami. Kamertony do mniej znanych planów i półplanów często są rzadkie. Zaklęcie jest bardzo nieprecyzyjne. Wybierz jeden z celów. Pojawiacie się w odległości 1k20 × 25 mil od miejsca, w którym ten cel zakończył swój ostatni pobyt na danym planie. Jeśli wszystkie cele podróżują tam po raz pierwszy, pojawiacie się w losowym miejscu na tym planie. Przeniesienie Między Planami nie zapewnia podróży powrotnej, choć ponowne rzucenie tego zaklęcia pozwala wrócić na poprzedni plan, o ile nie przeszkodzą wam wyjątkowe okoliczności.</p>",
                     "target": "1 chętne stworzenie lub do 8 chętnych stworzeń trzymających się za ręce"
                 },
@@ -2315,24 +2315,24 @@
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Ataki tej istoty zadają dodatkowe 2k6 precyzyjnych obrażeń istotom @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym}.</p>"
+                    "description": "<p>Zabójca zadaje stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dodatkowe 2k6 obrażeń precyzyjnych.</p>"
                 }
             }
         },
         "Mighty Bul-Gae": {
             "name": "Mighty Bul-Gae",
-            "publicNotes": "<p>Bul-gaes are manifestations of the eclipsed sun and moon. They resemble large canines, though their coloration and features change as they exercise their powers over heat and cold. Depending on whether they have most recently unleashed their lunar or solar powers, a bul-gae resembles either a crimson hound wreathed in flames or a cerulean, frostbitten fox, respectively.</p>\n<p>Legends say that the first bul-gae attempted to steal the sun from the sky. As they bit down on the burning sphere, though, the bul-gae was badly burned. Having failed, they then tried to retrieve the moon, but when they touched the moon the bul-gae froze solid and fell to the ground. The descendants of that bul-gae forever hone their powers of flame and ice so that they may one day succeed where their ancestor failed.</p>",
+            "publicNotes": "<p>Bul-gae są uosobieniem zaćmionego słońca i księżyca. Przypominają duże psowate, lecz ich ubarwienie i wygląd zmieniają się, gdy korzystają z władzy nad gorącem i zimnem. Po użyciu mocy księżyca bul-gae przypomina szkarłatnego psa gończego spowitego płomieniami. Po użyciu mocy słońca wygląda jak pokryty szronem błękitny lis.</p>\n<p>Według legend pierwszy bul-gae próbował skraść z nieba słońce. Gdy jednak wbił zęby w płonącą kulę, dotkliwie się poparzył. Po tym niepowodzeniu spróbował przynieść księżyc, lecz gdy go dotknął, zamarzł na kość i spadł na ziemię. Potomkowie tego bul-gae nieustannie doskonalą swoją władzę nad ogniem i lodem, by pewnego dnia dokonać tego, co nie udało się ich przodkowi.</p>",
             "blurb": "Variant bul‑gae",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
                 },
                 "Shadow Leap": {
-                    "name": "Shadow Leap",
-                    "description": "<p><strong>Requirements</strong> The bul-gae is in dim light or darkness</p>\n<hr />\n<p><strong>Effect</strong> The bul-gae dives into a shadow and reappears from a shadow within 40 feet.</p>"
+                    "name": "Skok w Cień",
+                    "description": "<p><strong>Wymagania</strong> Bul-gae znajduje się w przyćmionym świetle lub ciemności.</p>\n<hr />\n<p><strong>Efekt</strong> Bul-gae nurkuje w cieniu i wyłania się z cienia w odległości do 40 stóp.</p>"
                 },
                 "Eclipse Aura": {
-                    "name": "Eclipse Aura",
+                    "name": "Aura Zaćmienia",
                     "description": "<p>100 feet. Light and shadows morph strangely around the bul-gae. A creature attempting to create a light effect within the aura must attempt a @Check[flat|dc:5]. On a failure, the attempt fails, the effect is lost, and the DC to counteract darkness effects within the aura is increased by 1.</p>"
                 },
                 "Solar Flare": {
@@ -2340,12 +2340,12 @@
                     "description": "<p><strong>Trigger</strong> The bul-gae takes damage</p>\n<hr />\n<p><strong>Effect</strong> The bul-gae releases a solar flare in a @Template[emanation|distance:30]. Each creature in the area takes @Damage[6d8[fire]|options:area-damage] damage (@Check[reflex|dc:38|basic|options:area-effect] save). On a critical failure, a creature also takes @Damage[2d10[persistent,fire]] damage. After using this ability, the bul-gae's flames cool and they can't use Solar Flare again until after they have used Lunar Burst.</p>"
                 },
                 "Lunar Burst": {
-                    "name": "Lunar Burst",
+                    "name": "Księżycowy Wybuch",
                     "description": "<p>The bul-gae releases a blast of otherworldly frost that deals @Damage[6d8[cold]|options:area-damage] damage to each creature in a @Template[emanation|distance:10] (@Check[reflex|dc:38|basic|options:area-effect] save). On a critical failure, a creature also becomes @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 2}. After using this ability, the bul-gae's flames heat up and they can't use Lunar Burst again until after they have used Solar Flare.</p>"
                 },
                 "Thermal Mastery": {
-                    "name": "Thermal Mastery",
-                    "description": "<p>The bul-gae has total control over the powers of cold and fire. Each time it attacks with its jaws, it can choose to have the additional damage be either cold damage or fire damage.</p>"
+                    "name": "Panowanie nad Temperaturą",
+                    "description": "<p>Bul-gae w pełni panuje nad mocami zimna i ognia. Za każdym razem, gdy atakuje szczękami, może wybrać, czy dodatkowe obrażenia będą obrażeniami od zimna, czy od ognia.</p>"
                 }
             }
         },
@@ -2701,7 +2701,7 @@
                 },
                 "Gate": {
                     "name": "Brama",
-                    "description": "<p>You tear open a rift to another plane, creating a portal that creatures can travel through in either direction. This portal is vertical and circular, with a radius of 40 feet. The portal appears at a location of your choice on the destination plane, assuming you have a clear idea of both the destination's location on the plane and what the destination looks like. If you attempt to create a gate into or out of the realm of a deity or another powerful being, that being can prevent the gate from forming.</p>"
+                    "description": "<p>Rozdzierasz zasłonę między planami i tworzysz portal, przez który stworzenia mogą podróżować w obie strony. Portal ma kształt pionowego koła o promieniu 40 stóp. Na planie docelowym pojawia się we wskazanym przez ciebie miejscu, o ile dokładnie wiesz, gdzie się ono znajduje i jak wygląda. Jeśli próbujesz otworzyć bramę do królestwa bóstwa lub innej potężnej istoty albo z niego wyjść za pomocą bramy, istota ta może uniemożliwić jej powstanie.</p>"
                 },
                 "Foresight": {
                     "name": "Przewidywanie",
@@ -4450,7 +4450,7 @@
                     "description": "<p>Cel ogarnia nieodparta potrzeba tańca. Na czas trwania zaklęcia zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} i nie może wykonywać reakcji. Akcje z cechą „ruch” może przeznaczać wyłącznie na taniec. W tym celu wykonuje Bieg na odległość do połowy swojej Szybkości.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Efekt nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Zaklęcie trwa 3 rundy. W każdej turze cel musi poświęcić na taniec co najmniej 1 akcję.</p>\n<p><strong>Porażka</strong> Zaklęcie trwa 1 minutę. W każdej turze cel musi poświęcić na taniec co najmniej 2 akcje.</p>\n<p><strong>Krytyczna Porażka</strong> Zaklęcie trwa 1 minutę. W każdej turze cel musi poświęcić na taniec wszystkie akcje.</p>"
                 },
                 "Plane Shift (Self Only)": {
-                    "name": "Plane Shift (Self Only)",
+                    "name": "Przeniesienie Między Planami (tylko na siebie)",
                     "description": "<p>Ty i twoi sojusznicy przekraczacie bariery między planami egzystencji. Cele przenoszą się na inny plan, np. na Plan Ognia, do Podświata lub do Zewnętrznych Szczelin. Musisz mieć konkretne informacje o planie docelowym i użyć jako ogniska zaklęcia magicznego kamertonu wykonanego z materiału pochodzącego z tego planu. Kamertony do większości znanych planów są niepospolite, podobnie jak samo zaklęcie Przeniesienie Między Planami. Kamertony do mniej znanych planów i półplanów często są rzadkie. Zaklęcie jest bardzo nieprecyzyjne. Wybierz jeden z celów. Pojawiacie się w odległości 1k20 × 25 mil od miejsca, w którym ten cel zakończył swój ostatni pobyt na danym planie. Jeśli wszystkie cele podróżują tam po raz pierwszy, pojawiacie się w losowym miejscu na tym planie. Przeniesienie Między Planami nie zapewnia podróży powrotnej, choć ponowne rzucenie tego zaklęcia pozwala wrócić na poprzedni plan, o ile nie przeszkodzą wam wyjątkowe okoliczności.</p>",
                     "target": "1 chętne stworzenie lub do 8 chętnych stworzeń trzymających się za ręce"
                 },
@@ -5260,7 +5260,7 @@
                     "description": "<p>Zyskujesz Szybkość lotu równą twojej Szybkości. Musisz zakończyć turę na stałym podłożu, inaczej spadasz.</p>\n<hr />\n<p><strong>Wzmocnienie (6.)</strong> Na koniec swojej tury możesz wykonać test @Check[acrobatics|dc:30], aby znaleźć oparcie w powietrzu. Przy sukcesie nie spadasz.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.5MI2c9IgxfSeGZQo]{Efekt Zaklęcia: Wietrzny Skok}</p>"
                 },
                 "Abundant Step": {
-                    "name": "Abundant Step"
+                    "name": "Krok Obfitości"
                 },
                 "Dimension Door": {
                     "name": "Drzwi Wymiarów",
@@ -5280,7 +5280,7 @@
                     "description": "<p>You unleash your ki as a powerful blast of force that deals 2d6 force damage.</p>\n<p>If you use 2 actions to cast ki blast, increase the size of the cone to 30 feet and the damage to 3d6.</p>\n<p>If you use 3 actions to cast ki blast, increase the size of the cone to 60 feet and the damage to 4d6.</p>\n<p>Each creature in the area must attempt a Fortitude saving throw.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is pushed 5 feet.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is pushed 10 feet.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d6, or by 2d6 if you use 2 or 3 actions.</p>"
                 },
                 "Wholeness of Body": {
-                    "name": "Wholeness of Body"
+                    "name": "Pełnia Ciała"
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
@@ -5299,7 +5299,7 @@
                     "description": "<p>Skupiasz ki, by nadać swoim atakom magiczną moc. Wykonaj Atak bez broni lub Grad Ciosów (nadal możesz użyć tylko jednej akcji z cechą rozmach na turę).</p>\n<p>Zyskujesz premię statusową +1 do rzutów na atak w ramach tej akcji, a każdy z tych Ataków zadaje dodatkowo 1k6 obrażeń. Przy każdym Ataku zdecyduj, czy zadajesz dodatkowe obrażenia od mocy, praworządne (tylko jeśli masz praworządny charakter), negatywne czy pozytywne.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8olfnTmWh0GGPDqX]{Efekt Zaklęcia: Wewnętrzny Wstrząs}</p>\n<hr />\n<p><strong>Wzmocnienie (+4)</strong> Dodatkowe obrażenia wzrastają o 1k6.</p>"
                 },
                 "Unseen Servant (At Will)": {
-                    "name": "Unseen Servant (At Will)",
+                    "name": "Niewidzialny Sługa (do woli)",
                     "description": "<p>Przywołujesz niewidzialnego sługę, któremu możesz wydawać rozkazy w ramach Podtrzymywania zaklęcia. Sługa wykonuje twoje polecenia do końca działania zaklęcia. Zaklęcie kończy się, gdy jego Punkty Wytrzymałości spadną do 0 lub gdy przestaniesz Podtrzymywać zaklęcie. Niewidzialny sługa zyskuje cechę „przywołany”.</p>\n<hr />\n<p>@UUID[Compendium.pf2e.pathfinder-bestiary.Actor.j7NNPfZwD19BwSEZ]{Fantazmatyczny Sługus} (bez charakteru)</p>"
                 },
                 "+1 Striking Handwraps of Mighty Blows": {

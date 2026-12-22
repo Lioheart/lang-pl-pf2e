@@ -727,6 +727,90 @@ Nazwy 162 kart z [Klątwy Wymierania](lang/pl/compendium/pf2e.extinction-curse-b
 | Xulgath Bilebearer / Xulgath Gutrager / Xulgath Thoughtmaw | Xulgath Nosiciel Żółci / Xulgath Trzewioszał / Xulgath Pożeracz Myśli | Nosiciel używa żółci, trzewioszał atakuje przełykiem, a pożeracz myśli wydziera wrogom wiedzę. |
 | Defensive Assault / Focused Assault | Obronne Natarcie / Skoncentrowane Natarcie | Pierwsza zdolność Urushil daje premię do KP i odsyła do efektu o tej samej nazwie. Druga pozwala marilith zaatakować jeden cel wszystkimi trzymanymi broniami. |
 
+## Upadek Kamienia Plagi
+
+W [bestiariuszu przygody](lang/pl/compendium/pf2e.fall-of-plaguestone-bestiary.json) tytuł odpowiada przeszłości „Uchodźca (Upadek Kamienia Plagi)”. [Indeks EN → PL](glossary.json) zawiera nazwy wszystkich 24 kart.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Alchemical Drudge / Empathy Link | Alchemiczny Służek / Empatyczna Więź | Tę samą więź z twórcą ma Behemot. |
+| Blood Ooze / Bloodlash Bush / Vine Lasher | Krwawy Szlam / Krzew Krwawych Biczy / Biczujące Pnącze | Szlam ukrywa się w zwłokach, a krzew i pnącze początkowo wyglądają jak zwykłe zarośla. |
+| Lightning Rattle | Grzechot Pioruna | Na karcie Olbrzymiego Węża Błyskawic etykieta rzutu brzmi „Odnowienie Grzechotu Pioruna”. |
+| Spear Launcher / Spear | Wyrzutnia Włóczni / Włócznia | W tej przygodzie ciężka kusza wystrzeliwuje drewnianą włócznię. W „Świcie Żab” ten sam klucz oznacza Wystrzał z Kuszy. |
+| Tanglefoot Bag / Glue Bomb | Plączący Worek / Kleista Bomba | Vilree ma na karcie nazwę sprzed Remastera. Odsyłacz w Alchemii prowadzi do współczesnej Kleistej Bomby. |
+
+## Związani z Fey
+
+W [bestiariuszu Feybound](lang/pl/compendium/pf2e.feybound-bestiary.json) tytuł nawiązuje do przeszłości „Związany z Fey”.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Bagman / Bagman's Sack | Workarz / Worek Workarza | Worek ma osobne wpisy jako pojemnik i zdolność. Zasady obu są identyczne. |
+| Elixir of Restored Youth / Fat Extractor | Eliksir Przywróconej Młodości / Wytapianie Tłuszczu | Karta przedmiotu ujawnia graczowi tylko zmianę wyglądu. Pełne działanie opisano w notatce MG i na karcie zdolności. |
+| Spring-Heeled Jack / Vault | Skaczący Postrach / Sus | Sus pozwala na ruch także pionowo. W opisach Małej Miłości i Poszarpanej Peleryny Jacka wyłącznie Skaczący Postrach może zastąpić nim Skok. |
+| Wild Hunt / Wild Hunt Monarch | Dziki Gon / Monarcha Dzikiego Gonu | „Dziki gon” w ograniczeniu Pierwotnego Zewu oznacza cechę przywoływanego stworzenia. |
+
+## Pięści Rubinowego Feniksa
+
+[Wpisy turniejowe](lang/pl/compendium/pf2e.fists-of-the-ruby-phoenix-bestiary.json) zachowują dawne nazwy zaklęć i przedmiotów. Etykieta odsyłacza wskazuje aktualny wpis w docelowym kompendium.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Erhu Bow / Bow Basher | Smyczek Erhu / Uderzenie Smyczkiem | Razu walczy smyczkiem instrumentu. Nasunięcie futerału zmienia rodzaj obrażeń na kłute. |
+| Inspire Heroics / Inspire Courage / Inspire Defense | Inspiracja do Bohaterstwa / Natchnienie Odwagą / Inspirująca Obrona | Odsyłacze do współczesnych zaklęć prowadzą do Hymnu Odwagi i Jednoczącego Hymnu. |
+| Arms of Balance / Golarion's Finest | Ramiona Równowagi / Najlepsi z Golarionu | Nazwa karty zawiera drużynę i imię. Żeton pokazuje samo imię. |
+| Worldsphere / Glass Lighthouse | Światosfera / Szklana Latarnia | Światosfery są dziełami Syndary Rzeźbiarza. |
+| Broken Rebus / Shake Apart | Pęknięty Rebus / Wstrząsy | Wstrząsy mogą ponownie zagrozić ustabilizowanej budowli po upływie wylosowanej liczby rund. |
+
+## Wędrowcy Bram
+
+W [bestiariuszu przygody](lang/pl/compendium/pf2e.gatewalkers-bestiary.json) nazwy na kartach odpowiadają nazwom użytym w opisie zagrożenia, jego rutynie i warunkach ponownego uaktywnienia.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Elder Thing / Elder Thing Researcher | Starsza Istota / Starsza Istota Badaczka | Obie nazwy dotyczą przedstawicieli tego samego gatunku. |
+| Blackfrost / Blackfrost Breath | Czarny Mróz / Oddech Czarnego Mrozu | Nazwa oddechu i etykieta odnowienia są zgodne ze słownikiem zdolności rodowych. |
+| Oaksteward / Untamed Shift | Strażnik Dębu / Nieposkromiona Zmiana | Używaj nazwy ze zbioru efektów bestiariusza. |
+| Anchor / Attached Anchor | Kotwica / Uwiązana Kotwica | Majtek używa fizycznej kotwicy. Akcja „Zakotwiczenie” ma inne znaczenie. |
+| Glacial Gust / Mermaid's Tears | Lodowaty Podmuch / Łzy Syreny | Podmuch tworzy trudny teren na pokładzie statku. Późniejszy krzyk roztrzaskuje lód. |
+
+## Łamacze Piekieł
+
+[Bestiariusz Łamaczy Piekieł](lang/pl/compendium/pf2e.hellbreakers-bestiary.json) korzysta z nazw zakonu Boskiego Pazura i Sióstr Złotej Erynii znanych z atutów oraz ekwipunku.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Hellbreakers League / Hellknight Armiger | Liga Łamaczy Piekieł / Giermek Piekielnych Rycerzy | Liga i Piekielni Rycerze mają odrębne nazwy i oznaczenia. |
+| Evoke Fault | Ujawnienie Słabego Punktu | Brakknap korzysta z efektu bestiariusza o tej samej nazwie. |
+| Bleeding Heart of Urgathoa / Warshard | Krwawiące Serce Urgathoi / Wojenny Odłamek | Serce Illcayny działa jak Symbol Konfliktu (Większy). Zdolność określa dodatkowe ograniczenie dostrojenia. |
+| Pulse of Fear / Vitality of Hell | Puls Strachu / Witalność Piekła | Gdy Odrzut Rytuału dysponuje już tylko jedną akcją, nadal może obdarzać Witalnością Piekła. |
+| Quill | Pióro | U velavi chodzi o przybór do pisania. Na kartach stworzeń porośniętych kolcami używaj nazwy „Kolec”. |
+
+## Przeznaczenie Piekła
+
+[Bestiariusz Przeznaczenia Piekła](lang/pl/compendium/pf2e.hells-destiny-bestiary.json) rozwija słownictwo z Łamaczy Piekieł. Nazwy oddziałów pojawiają się także w opisach zagrożeń.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Inferno Gate / Diabolic Vigor | Brama Inferna / Diabelski Wigor | W zasięgu bramy diabeł oblężniczy i jego armie zyskują różne wartości regeneracji. |
+| Dottari Excruciator Division / Crowncrusher Riot | Dywizja Oprawców Dottari / Zamieszki Kruszycieli Koron | Dottari to straż miejska Cheliaxu. W rutynie zamieszek tłum ciska w nią ciężkimi przedmiotami. |
+| Soporific Touch / Soporific Strike | Usypiający Dotyk | W opisie odwołania do ataku używaj nazwy zdolności z karty. |
+| Eternal Eruption of Droskar's Crag / Frozen Lava of Droskar's Crag | Wieczna Erupcja z Urwiska Droskara / Zastygła Lawa z Urwiska Droskara | Pierwszy przedmiot odtwarza się po użyciu. Drugi określa efekt aktywacji. |
+| Oath Howler / Oathsense | Wyjec Przekleństw / Wyczucie Przekleństw | Wyjec wykrywa bluźnierstwa i przekleństwa. |
+
+## Zew Dziczy
+
+[Bestiariusz Zewu Dziczy](lang/pl/compendium/pf2e.howl-of-the-wild-bestiary.json) korzysta z wariantów zdolności hydry i strażników opisanych w [słowniku zdolności rodowych](lang/pl/compendium/pf2e.bestiary-family-ability-glossary.json).
+
+| EN | PL | Użycie |
+|---|---|---|
+| Barded Manticore / Desert Manticore | Opancerzona Mantykora / Pustynna Mantykora | Pierwsza z nich wykorzystuje obrobiony metal do stworzenia pancerza. |
+| Fangtooth School / Giant Fangtooth | Ławica Anoplogastrów / Olbrzymi Anoplogaster | Ławica i pojedyncza olbrzymia ryba mają osobne karty. |
+| Decapod Dinghy / Claw | Krab Łodziowy / Szczypce | Na karcie kraba używaj „Szczypiec”, a u mantykory „Pazura”. |
+| Kettle Up / Boiling | Podgrzewanie Wody / Wrzenie | Flynkett składa fałdy skóry w czajnik. Wrzenie wywołuje gwizd i zwiększa obrażenia przy rozlaniu zawartości. |
+| Stargut Hydra / Skymetal Metamorphosis | Hydra Gwiezdnobrzucha / Metamorfoza Gwiezdnego Metalu | W podpisach siedmiu odsyłaczy wystarczą nazwy metali, np. „Adamantyna” i „Sykatyt”. |
+| Warden of Peaks and Skies / Warden's Crown | Strażniczka Szczytów i Niebios / Korona Strażnika | Nazwa postaci uwzględnia żeńskie zaimki w opisach zdolności. Korona Strażnika to wspólna zdolność czworga strażników. |
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |

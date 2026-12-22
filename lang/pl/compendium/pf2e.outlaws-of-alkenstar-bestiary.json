@@ -372,7 +372,7 @@
                 },
                 "Elixir of Life (Minor)": {
                     "name": "Eliksir Życia (Pomniejszy)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<hr />\n<p>Eliksiry życia przyspieszają naturalne procesy leczenia i system odpornościowy żywych istot. Po wypiciu tego eliksiru odzyskujesz @Damage[1d6[healing]] Punktów Wytrzymałości i zyskuje premię +1 do rzutów obronnych przeciwko chorobom i truciznom na 10 minut.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lPRuIRbu0rHBkoKY]{Efekt: Eliksir Życia}</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p>Eliksir życia przyspiesza naturalne procesy gojenia i wzmacnia układ odpornościowy żywego stworzenia. Po wypiciu eliksiru odzyskujesz @Damage[1d6[healing]] PW i zyskujesz premię z przedmiotu +1 do rzutów obronnych przeciwko chorobom i truciznom na 10 minut.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lPRuIRbu0rHBkoKY]{Efekt: Eliksir Życia}</p>"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -387,7 +387,7 @@
                     "name": "Bolas"
                 },
                 "Weeping Wounds": {
-                    "name": "Weeping Wounds",
+                    "name": "Sączące się Rany",
                     "description": "<p>The fluid in Bristlebane's pustules is harmful to other creatures. Whenever a creature hits Bristlebane with a melee attack, the attacker must succeed at a @Check[reflex|dc:14] save or take @Damage[1[acid]] damage (@Damage[2[acid]] damage on a critical failure).</p>"
                 },
                 "Express Meal": {
@@ -452,7 +452,7 @@
             "name": "Captured Dezullon",
             "publicNotes": "<p>Dezullons are dangerous carnivorous pitcher plants that dwell in forested regions with thick canopies. They hunt for meat along the forest's understory when not sunning themselves in the boughs above. Dezullons are smart enough to notice that some creatures are attracted by shiny things, and sometimes use such objects to set up ambushes. To assume that the dezullon's ambulations are slow simply because the creature has a root structure is a foolish mistake; many an adventurer has been crushed to death by this surprisingly agile plant. In addition, these dangerous plants are expert climbers, making their pursuit even more difficult to escape from.</p>\n<p>A hungry dezullon keeps prey off-balance by spilling its putrid, psychoactive digestive juices from its central pitcher. In addition to being highly acidic, the enzymes in a dezullon's digestive tract, once expelled, inflict a victim with powerful hallucinations and amnesia. This secondary effect makes dezullons highly sought after in some circles, including avid drug users, experimental doctors, and criminals who deal in poisons.</p>\n<p>Many varieties of dezullon exist, including lumbering giants of incredible size, those that have tiny, cup-shaped pitchers that proliferate along lengths of creeping ivy like suckers on a squid's tentacles, and others with hundreds of blood-red, razor-sharp leaves that protrude from the inside of their pitchers like a leech's teeth. This latter variety is especially dangerous, since the leaves can all but eviscerate creatures that become ensconced inside their pitchers.</p>",
             "blurb": "Weak dezullon",
-            "hpDetails": "regeneracja 15 (dezaktywowane przez ogień)",
+            "hpDetails": "regeneracja 15 (wyłączana przez ogień)",
             "skills": {
                 "stealth": {
                     "special": {
@@ -470,7 +470,7 @@
                     "name": "Kwasowa Kula"
                 },
                 "Regeneration 15 (Deactivated by Fire)": {
-                    "name": "Regeneracja 15 (Dezaktywowane przez Ogień)"
+                    "name": "Regeneracja 15 (wyłączana przez ogień)"
                 },
                 "Stench": {
                     "name": "Smród",
@@ -541,7 +541,7 @@
                     "name": "Kolec"
                 },
                 "Three-Headed": {
-                    "name": "Three-Headed",
+                    "name": "Trzy Głowy",
                     "description": "<p>Any ability that would sever a chimera's head (such as a critical hit with a @UUID[Compendium.pf2e.equipment-srd.Item.6xaxxKfvXED6LfIY]{Runa Dekapitacji} Weapon) severs one head at random. Losing a head doesn't kill a chimera (as long as it has one head left), but it does prevent it from making Strikes with the lost head or using the head's Breath Weapon.</p>"
                 },
                 "Breath Weapon": {
@@ -553,7 +553,7 @@
                     "description": "<p>The manticore flings up to two spikes from its tail, targeting either two different creatures or a single creature. If the manticore targets two different creatures, these creatures must be within 20 feet of one another, and the manticore makes a separate Strike against each; this counts as only one Strike for the manticore's multiple attack penalty, and the penalty doesn't increase until after both attacks. If the manticore fires both spikes at the same creature, it makes a single Strike. If the attack hits, it deals the damage of a single spike, but the target is pinned in place, rendering it @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony}. A creature that succeeds at a @Check[athletics|dc:25] check (attempted as a single action) can pull the spike free.</p>\n<p>A manticore can hurl no more than 12 spikes in 24 hours.</p>"
                 },
                 "Three-Headed Strike": {
-                    "name": "Trójgłowe Uderzenie",
+                    "name": "Atak Trzema Głowami",
                     "description": "<p>Chimera wykonuje Atak smoczymi szczękami, lwimi szczękami i kozimi rogami, każdy z karą -2, celując w inne stworzenie. Te ataki liczą się jako jeden w kontekście kary za wielokrotny atak, a kara nie zwiększa się, dopóki chimera nie wykona wszystkich trzech ataków.</p>"
                 },
                 "Triple Opportunity": {
@@ -615,7 +615,7 @@
             "items": {
                 "Artisan's Tools (Brewing)": {
                     "name": "Artisan's Tools (Brewing)",
-                    "description": "<p>Do tworzenia przedmiotów z surowców za pomocą umiejętności Rzemiosło potrzebujesz odpowiednich narzędzi. Różne zestawy są potrzebne do różnych prac, co ustala Mistrz Gry; na przykład narzędzia kowalskie różnią się od narzędzi stolarza.</p>"
+                    "description": "<p>Tych narzędzi potrzebujesz do wytwarzania przedmiotów z surowców za pomocą Rzemiosła. MG określa, jakiego zestawu wymaga dana praca. Na przykład kowal używa innych narzędzi niż stolarz.</p>"
                 },
                 "Leg": {
                     "name": "Noga"
@@ -760,7 +760,7 @@
             "items": {
                 "Artisan's Tools": {
                     "name": "Narzędzia Rzemieślnika",
-                    "description": "<p>Do tworzenia przedmiotów z surowców za pomocą umiejętności Rzemiosło potrzebujesz odpowiednich narzędzi. Różne zestawy są potrzebne do różnych prac, co ustala Mistrz Gry; na przykład narzędzia kowalskie różnią się od narzędzi stolarza.</p>"
+                    "description": "<p>Tych narzędzi potrzebujesz do wytwarzania przedmiotów z surowców za pomocą Rzemiosła. MG określa, jakiego zestawu wymaga dana praca. Na przykład kowal używa innych narzędzi niż stolarz.</p>"
                 },
                 "Buzz-Saw Blade": {
                     "name": "Buzz-Saw Blade"
@@ -1642,7 +1642,7 @@
                     "description": "<p>When the sand sentry takes fire or lightning damage, its outer layer of sand fuses into sheets of hardened glass for 1 minute. This increases the sand sentry's AC to 26 and grants it resistance 5 to acid, cold, electricity, fire, force, piercing, and slashing damage. A sand sentry can't use earth glide while glass armor is active.</p>"
                 },
                 "Blinding Sand": {
-                    "name": "Blinding Sand",
+                    "name": "Oślepiający Piasek",
                     "description": "<p>When the sand sentry critically hits with a fist Strike, the target is @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} for 1 round.</p>"
                 },
                 "Earth Glide": {
@@ -1677,7 +1677,7 @@
                     "description": "<p>Nixbrix's custom armor, which only he knows how to operate, grants him physical resistance. Once Nixbrix is reduced to fewer than half his Hit Points, or immediately upon being damaged by a critical hit, his custom armor breaks, causing the following effects: his Armor Class is reduced to 20, he loses his physical resistance, he can't use his really big gun, and his buzz-saw knuckles no longer cause persistent bleed damage.</p>"
                 },
                 "Leap Away": {
-                    "name": "Leap Away",
+                    "name": "Odskok",
                     "description": "<p><strong>Trigger</strong> Nixbrix is targeted with a ranged attack</p>\n<p>Nixbrix Leaps up to 10 feet vertically and 30 feet horizontally, and he gains a +2 circumstance bonus to AC against the triggering attack.</p>"
                 },
                 "xq9ba8de18jr2xxs": {
@@ -1930,7 +1930,7 @@
                 },
                 "Shifting Sand": {
                     "name": "Zmienne Piaski",
-                    "description": "<p>You cause the surface to heave. The area becomes difficult terrain and any tracks in the area are destroyed by the churning ground. Creatures standing in the area take a -1 status penalty to Acrobatics checks to @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Balansowanie} and @UUID[Compendium.pf2e.actionspf2e.Item.21WIfSu7Xd7uKqV8]{Przedzieranie się} and Athletics checks to @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{Skok wzwyż} and @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{Skok w dal}. The first time each round you Sustain the Spell, you can move the churning area up to 10 feet in any direction. Creatures immobilized by the spell are carried along with the shifting sand in the same direction, if possible; this movement is forced movement. Creatures that enter or begin their turn standing in the shifting sand must attempt a Reflex save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected and ignores the area's difficult terrain and penalty to skill checks until the end of its turn.</p>\n<p><strong>Success</strong> The creature ignores the area's penalty to skill checks until the end of its turn.</p>\n<p><strong>Failure</strong> The creature is affected normally by the spell this turn.</p>\n<p><strong>Critical Failure</strong> The creature becomes @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} within the spell's area until it Escapes. If the creature was already immobilized by shifting sands, it also falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>\n<hr />\n<p><strong>Heightened (5th)</strong> The status penalty increases to -2 and the spell's range increases to 60 feet.</p>\n<p><strong>Heightened (7th)</strong> The status penalty increases to -3, the spell's range increases to 60 feet, and the spell's area increases to a 30-foot burst.</p>\n<p><strong>Heightened (9th)</strong> The status penalty increases to -4, the spell's range increases to 60 feet, and the spell's area increases to a 40-foot burst.</p>"
+                    "description": "<p>Wzburzasz podłoże. Obszar staje się trudnym terenem, a ruch ziemi zaciera wszystkie ślady. Stojące tu stworzenia otrzymują karę statusową –1 do testów Akrobatyki w ramach akcji @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Balansowanie} i @UUID[Compendium.pf2e.actionspf2e.Item.21WIfSu7Xd7uKqV8]{Przedzieranie się} oraz testów Atletyki w ramach akcji @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{Skok wzwyż} i @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{Skok w dal}. Gdy po raz pierwszy w rundzie Podtrzymujesz zaklęcie, możesz przesunąć wzburzony obszar do 10 stóp w dowolnym kierunku. Stworzenia, którym zaklęcie nadało stan Unieruchomiony, w miarę możliwości przesuwają się wraz z piaskiem w tym samym kierunku. Jest to ruch wymuszony. Stworzenia wchodzące na piasek lub rozpoczynające turę, stojąc na nim, wykonują rzut obronny na Refleks.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie działa na stworzenie. Do końca tury ignoruje ono trudny teren i karę do testów umiejętności w tym obszarze.</p>\n<p><strong>Sukces</strong> Do końca swojej tury stworzenie ignoruje karę do testów umiejętności w tym obszarze.</p>\n<p><strong>Porażka</strong> W tej turze zaklęcie działa na stworzenie normalnie.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} w obszarze, dopóki się nie Uwolni. Jeśli zaklęcie już je unieruchomiło, zyskuje też stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>\n<hr />\n<p><strong>Wzmocnienie (5.)</strong> Kara statusowa wzrasta do –2, a zasięg do 60 stóp.</p>\n<p><strong>Wzmocnienie (7.)</strong> Kara statusowa wzrasta do –3, zasięg do 60 stóp, a obszar do wybuchu o promieniu 30 stóp.</p>\n<p><strong>Wzmocnienie (9.)</strong> Kara statusowa wzrasta do –4, zasięg do 60 stóp, a obszar do wybuchu o promieniu 40 stóp.</p>"
                 },
                 "Noxious Vapors": {
                     "name": "Szkodliwe Opary",
@@ -2099,7 +2099,7 @@
                 },
                 "Elixir of Life (Minor)": {
                     "name": "Eliksir Życia (Pomniejszy)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<hr />\n<p>Eliksiry życia przyspieszają naturalne procesy leczenia i system odpornościowy żywych istot. Po wypiciu tego eliksiru odzyskujesz @Damage[1d6[healing]] Punktów Wytrzymałości i zyskuje premię +1 do rzutów obronnych przeciwko chorobom i truciznom na 10 minut.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lPRuIRbu0rHBkoKY]{Efekt: Eliksir Życia}</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p>Eliksir życia przyspiesza naturalne procesy gojenia i wzmacnia układ odpornościowy żywego stworzenia. Po wypiciu eliksiru odzyskujesz @Damage[1d6[healing]] PW i zyskujesz premię z przedmiotu +1 do rzutów obronnych przeciwko chorobom i truciznom na 10 minut.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lPRuIRbu0rHBkoKY]{Efekt: Eliksir Życia}</p>"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -2194,8 +2194,8 @@
                     "description": "<p>Kreeth-Ni can communicate with bats and use Diplomacy to [[/act make-an-impression]] on bats and [[/act request]] things from bats.</p>"
                 },
                 "Wrath of Spurned Hospitality": {
-                    "name": "Gniew Naruszonej Gościnności",
-                    "description": "<p>Nyktera, której gościnność została nadwyrężona, wpada w szał z powodu naruszenia fundamentalnego aspektu swojej natury Fey. Musi zdać test @Check[will|dc:20] lub nieświadomie zacząć atakować winowajcę. Na końcu każdej swojej tury może, jeśli zechce, podjąć kolejny rzut obronny Woli, aby zakończyć efekt; w przeciwnym razie efekt trwa, dopóki winowajca nie zostanie obezwładniony lub nie oddali się od nyktery. Tak długo, jak trwa jej sprawiedliwa furia, nyktera zyskuje premię statusu +2 do rzutów ataku i obrażeń przy Atakach pięścią.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.he0QiJSgJWNeIoxt]{Efekt: Gniew Naruszonej Gościnności}</p>"
+                    "name": "Gniew za Wzgardzenie Gościnnością",
+                    "description": "<p>Nadużycie gościnności nyktery godzi w samą istotę jej natury fey i wprawia ją w gniew. Musi wykonać rzut obronny @Check[will|dc:20]. W razie porażki wbrew własnej woli zaczyna atakować zdrajcę. Pod koniec każdej swojej tury może ponowić rzut obronny na Wolę, jeśli chce zakończyć efekt. W przeciwnym razie efekt trwa do chwili, gdy zdrajca zostanie obezwładniony lub oddali się od nyktery. Dopóki trwa jej słuszny gniew, nyktera zyskuje premię statusową +2 do rzutów na atak i obrażenia przy wykonywaniu Ataków pięścią.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.he0QiJSgJWNeIoxt]{Efekt: Gniew za Wzgardzenie Gościnnością}</p>"
                 }
             }
         },
@@ -2335,7 +2335,7 @@
                     "description": "<p>W pierwszej rundzie walki stworzenia, które jeszcze nie wykonały akcji, są @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięte} dla pustynnego smoczydła.</p>"
                 },
                 "Push 5 feet": {
-                    "name": "Push 5 feet"
+                    "name": "Popchnięcie o 5 stóp"
                 }
             }
         },
@@ -2388,7 +2388,7 @@
             "items": {
                 "9YL8nBbbHZl7eqG2": {
                     "name": "Topór Dwuręczny",
-                    "description": "<p>Ten duży topór bojowy jest zbyt ciężki, by władać nim jedną ręką. Wiele toporów dwuręcznych posiada dwa ostrza i często są one \"brodate\", z hakiem u dołu, aby zwiększyć siłę cięcia.</p>"
+                    "description": "<p>Ten potężny topór bojowy jest za ciężki, by władać nim jedną ręką. Wiele toporów dwuręcznych ma dwa ostrza. Często są one „brodate”, czyli zakończone u dołu hakiem, który zwiększa siłę cięcia.</p>"
                 },
                 "qXMpQcdrpm3l454K": {
                     "name": "Topór Dwuręczny"
@@ -2953,7 +2953,7 @@
                 },
                 "Tanglefoot Bag (Lesser) [Infused]": {
                     "name": "Tanglefoot Bag (Lesser) [Infused]",
-                    "description": "<p><strong>Activate</strong> <span class=\"action-glyph\">1</span> Strike</p>\n<hr />\n<p>A tanglefoot bag is filled with sticky substances. When you hit a creature with a tanglefoot bag, that creature takes a –10-foot status penalty to its Speeds for 1 minute. The Escape DC is 17 ([[/act escape dc=17]]).</p>\n<p>On a critical hit, a creature in contact with a solid surface becomes stuck to the surface and @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} for 1 round, and a creature flying via wings has its wings tangled, causing it to fall safely to the ground and become unable to Fly again for 1 round. Tanglefoot bags are not effective when used on a creature that is in water.</p>\n<p>The target can end any effects by Escaping or spending a total of 3 actions to carefully remove the sticky substances. These Interact actions don't have to be consecutive, and other creatures can provide the actions as well.</p>",
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">1</span> Atak</p>\n<hr />\n<p>Plączący worek jest wypełniony lepkimi substancjami. Stworzenie, które trafisz takim workiem, otrzymuje karę statusową –10 stóp do swoich Szybkości na 1 minutę. ST Uwolnienia wynosi 17 ([[/act escape dc=17]]).</p>\n<p>Przy trafieniu krytycznym stworzenie dotykające stałej powierzchni przykleja się do niej i otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} na 1 rundę. Stworzeniu latającemu za pomocą skrzydeł sklejają się skrzydła, przez co bezpiecznie opada na ziemię i przez 1 rundę nie może ponownie Latać. Plączące worki nie działają na stworzenia znajdujące się w wodzie.</p>\n<p>Cel może usunąć wszystkie efekty za pomocą Uwolnienia lub poświęcić łącznie 3 akcje Interakcja na staranne usunięcie lepkich substancji. Akcje te nie muszą następować kolejno i mogą je wykonywać także inne stworzenia.</p>",
                     "rules": {
                         "0": {
                             "title": "TYPES.Item.effect"
@@ -2973,7 +2973,7 @@
                 },
                 "Crafter's Eyepiece": {
                     "name": "Okular Rzemieślnika",
-                    "description": "<p>This rugged metal eyepiece etched with square patterns is designed to be worn over a single eye. Twisting the lens reveals a faint three-dimensional outline of an item you plan to build or repair, with helpful labels on the component parts.</p>\n<p>While worn, this eyepiece gives you a +1 item bonus to Crafting checks. When you Repair an item, increase the Hit Points restored by 15 per proficiency rank instead of 10.</p>"
+                    "description": "<p>Ten solidny metalowy okular zdobi grawerowany wzór kwadratów. Nosi się go na jednym oku. Po obróceniu soczewki ukazuje się niewyraźny trójwymiarowy zarys przedmiotu, który zamierzasz zbudować lub naprawić, wraz z przydatnymi opisami poszczególnych części.</p>\n<p>Gdy nosisz okular, zyskujesz premię z przedmiotu +1 do testów Rzemiosła. Gdy Naprawiasz przedmiot, zwiększ liczbę przywracanych mu PW o 15 za każdy stopień biegłości zamiast o 10.</p>"
                 },
                 "Formula Book": {
                     "name": "Księga Receptur",
@@ -3011,7 +3011,7 @@
                     "description": "<p>Shoma Lyzerius carries 2 @UUID[Compendium.pf2e.equipment-srd.Item.SgtqZxt26BdjUmEB]{Kolba Kwasu (Średnia)}, 2 @UUID[Compendium.pf2e.equipment-srd.Item.97QyNEOAyYLdGaYc]{Błyskawica w butelce (Średnia)}, 2 @UUID[Compendium.pf2e.equipment-srd.Item.TZUskLT7yvP7N2co]{Eliksir Życia (Mniejszy)}, 6 moderate lyzerium vials, and 2 @UUID[Compendium.pf2e.equipment-srd.Item.T6Appwwl6nUl56Xj]{Tanglefoot Bag (Lesser)}. These items last for 24 hours, or until the next time he makes his daily preparations. He can spend an action to create an additional dose of any one of these items, or any of the items listed as formulas in his book.</p>"
                 },
                 "Far Lob": {
-                    "name": "Far Lob",
+                    "name": "Daleki Rzut",
                     "description": "<p>Lyzerius's bombs have a range increment of 30 feet (instead of 20 feet).</p>"
                 },
                 "Firebug": {
@@ -3069,7 +3069,7 @@
                 "stealth": {
                     "special": {
                         "0": {
-                            "label": "do ukrywania"
+                            "label": "do Ukrywania"
                         }
                     }
                 }
@@ -3112,7 +3112,7 @@
                     "name": "Bolas"
                 },
                 "Weeping Wounds": {
-                    "name": "Weeping Wounds",
+                    "name": "Sączące się Rany",
                     "description": "<p>The fluid in a Sludgespine's pustules is harmful to other creatures. Whenever a creature hits a Sludgespine killer with a melee attack, the attacker must succeed at a @Check[reflex|dc:14] save or take @Damage[1[acid]] damage (@Damage[2[acid]] damage on a critical failure).</p>"
                 },
                 "Pack Attack": {
@@ -3454,7 +3454,7 @@
             "items": {
                 "uRbxnNECHStUJeH0": {
                     "name": "Topór Dwuręczny",
-                    "description": "<p>Ten duży topór bojowy jest zbyt ciężki, by władać nim jedną ręką. Wiele toporów dwuręcznych posiada dwa ostrza i często są one \"brodate\", z hakiem u dołu, aby zwiększyć siłę cięcia.</p>"
+                    "description": "<p>Ten potężny topór bojowy jest za ciężki, by władać nim jedną ręką. Wiele toporów dwuręcznych ma dwa ostrza. Często są one „brodate”, czyli zakończone u dołu hakiem, który zwiększa siłę cięcia.</p>"
                 },
                 "H7cZ5tGRxMQ3K4wQ": {
                     "name": "Topór Dwuręczny"

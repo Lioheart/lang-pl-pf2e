@@ -166,12 +166,24 @@ class DescriptionTests(unittest.TestCase):
                         self.assertEqual(value, glossary[effects][text])
                     for code in re.findall(r"@Localize\[([^\]]+)\]", text):
                         self.assertTrue(ui[tuple(code.split("."))].strip(), code)
+                    # Opcje wyboru bliźniaka to imiona postaci.
+                    if (pack == "fists-of-the-ruby-phoenix-bestiary" and key == "Ki Adept (Ahmoza Twins)"
+                            and path[-3:] in {("suboptions", "0", "label"), ("suboptions", "1", "label")}
+                            and text in {"Manyala", "Rijana"}):
+                        self.assertEqual(value, text)
+                        continue
                     # Imiona, nazwy własne i tytuł zawierający sam kod mogą zostać bez zmian.
                     if path[-1] == "title" and (
                         text.startswith("@Localize[") or text == "TYPES.Item.effect" or
+                        text == '<span class="action-glyph">F</span> {item|name}' or
                         re.fullmatch(r"""{item\|name} <span class=(["'])(?:action-glyph|pf2-icon)\1>[1-3FR]</span>""", text)
                     ):
                         self.assertEqual(text, value)
+                    elif path[-1] == "description" and re.fullmatch(
+                        r'<p><span class="action-glyph">[1-3FR]</span></p>', text
+                    ):
+                        # Np. Rzut Duchem ma w źródle wyłącznie koszt akcji.
+                        self.assertEqual(value, text, path)
                     elif path[-1] not in {"name", "tokenName"}:
                         self.assertNotEqual(text, value, path)
                         self.assertEqual(list(issues(text, value)), [], path)
@@ -503,6 +515,94 @@ class DescriptionTests(unittest.TestCase):
             self.assertEqual(local["name"], other["name"])
             self.assertNotEqual(local["description"], other["description"])
         self.assertIn("[[/r 1d4]]", croupier["items"]["Roll the Bones"]["description"])
+
+    def test_plaguestone_abilities(self):
+        pack = read(ROOT / "lang/pl/compendium/pf2e.fall-of-plaguestone-bestiary.json")
+        entries = pack["entries"]
+        trick = entries["Hallod"]["items"]["Dirty Trick"]
+        self.assertIn(trick["description"].replace("\n<hr />\n", ""), trick["rules"]["0"]["text"])
+        self.assertIn("#Odnowienie Grzechotu Pioruna]]",
+                      entries["Giant Lightning Serpent"]["items"]["Lightning Rattle"]["description"])
+        self.assertEqual(entries["The Behemoth"]["items"]["Empathy Link"]["name"],
+                         entries["Alchemical Drudge"]["items"]["Empathy Link"]["name"])
+
+    def test_feybound_abilities(self):
+        entries = read(ROOT / "lang/pl/compendium/pf2e.feybound-bestiary.json")["entries"]
+        items = entries["Bagman"]["items"]
+        elixir = items["jlJE3W8LoQQzAOOm"]
+        ability = items["dizcjiY0C8yZypCR"]
+        self.assertEqual(elixir["name"], ability["name"])
+        self.assertEqual(ability["description"],
+                         elixir["description"].removesuffix("</p>") + " " + elixir["gmNote"].removeprefix("<p>"))
+        stab = entries["Spring-Heeled Jack"]["items"]["Malicious Stab"]
+        for rule in stab["rules"].values():
+            self.assertTrue(rule["label"].startswith(stab["name"] + " ("))
+
+    def test_ruby_phoenix_variants(self):
+        pack = read(ROOT / "lang/pl/compendium/pf2e.fists-of-the-ruby-phoenix-bestiary.json")
+        entries = pack["entries"]
+        razu = entries["Razu"]["items"]
+        self.assertEqual(razu["Erhu Bow"]["name"], "Smyczek Erhu")
+        self.assertEqual(razu["+3 Greater Striking Erhu Bow"]["description"], razu["Bow Basher"]["description"])
+        bag = entries["Blue Viper (Level 20)"]["items"]["Tanglefoot Bag (Major) (Infused)"]
+        self.assertIn("+2", bag["description"])
+        self.assertIn("37", bag["description"])
+        self.assertEqual(entries["Collapsing Structure"]["routine"].count("#cele]]"), 2)
+
+    def test_gatewalkers_gear(self):
+        pack = read(ROOT / "lang/pl/compendium/pf2e.gatewalkers-bestiary.json")
+        entries = pack["entries"]
+        swabbie = entries["Capstan Swabbie"]["items"]
+        self.assertEqual(sum(it["name"] == "Kotwica" for it in swabbie.values()), 3)
+        keys = entries["Valmar"]["items"]["Keys"]["gmNote"]
+        self.assertIn("<strong>E2</strong>", keys)
+        self.assertIn("<strong>E12</strong>", keys)
+        self.assertIn("{Ożywione Sny}", entries["Dream-Poisoned Door"]["descriptionHazard"])
+
+    def test_hellbreakers_abilities(self):
+        pack = read(ROOT / "lang/pl/compendium/pf2e.hellbreakers-bestiary.json")
+        entries = pack["entries"]
+        fault = entries["Brakknap"]["items"]["Evoke Fault"]
+        self.assertEqual(fault["selfEffect"], "Efekt: " + fault["name"])
+        items = entries["Illcayna Alonnor"]["items"]
+        heart, effect = items["yv9pzOssNyhsrK3Z"], items["pXsNYef3IV97NIee"]
+        self.assertEqual(heart["name"], effect["name"])
+        self.assertNotEqual(heart["description"], effect["description"])
+        self.assertIn("Symbol Konfliktu (Większy)", heart["description"])
+        self.assertIn("Symbol Konfliktu (Większy)", effect["description"])
+
+    def test_collapsing_buildings(self):
+        root = ROOT / "lang/pl/compendium"
+        egorian = read(root / "pf2e.hells-destiny-bestiary.json")
+        tournament = read(root / "pf2e.fists-of-the-ruby-phoenix-bestiary.json")
+        for pack, key, change, limit in (
+            (egorian, "Collapsing Egorian Building", "maleje o 4", "do 0"),
+            (tournament, "Collapsing Structure", "wzrasta o 4", "do co najmniej 21"),
+        ):
+            with self.subTest(key=key):
+                disable = pack["entries"][key]["disable"]
+                self.assertIn(change, disable)
+                self.assertIn("przy krytycznym sukcesie o 8", disable)
+                self.assertIn(f"{limit} stabilizuje budowlę", disable)
+
+    def test_howl_of_the_wild_variants(self):
+        root = ROOT / "lang/pl/compendium"
+        entries = read(root / "pf2e.howl-of-the-wild-bestiary.json")["entries"]
+        spells = read(root / "pf2e.spells-srd.json")["entries"]
+        spring = entries["Warden of Peaks and Skies"]["items"]["Soothing Spring"]
+        self.assertEqual(spring["name"], spells["Soothing Spring"]["name"])
+        self.assertIn("jak osiem Średnich", spring["description"])
+        self.assertIn("jak cztery Średnie", spells["Soothing Spring"]["description"])
+        self.assertEqual(entries["Decapod Dinghy"]["items"]["Claw"]["name"], "Szczypce")
+        self.assertEqual(entries["Barded Manticore"]["items"]["Claw"]["name"], "Pazur")
+
+        hydra = entries["Stargut Hydra"]["items"]["Skymetal Metamorphosis"]
+        families = read(ROOT / "glossary.json")["Bestiariusz – Słownik Zdolności Rodowych"]
+        metals = {value.rsplit(" (", 1)[1].removesuffix(")") for key, value in families.items()
+                  if key.startswith("(Stargut Hydra) Skymetal Metamorphosis (")}
+        self.assertEqual(len(metals), 7)
+        for metal in metals:
+            self.assertIn("]{" + metal + "}", hydra["description"])
 
     def test_repeated_bestiary_descriptions(self):
         # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.

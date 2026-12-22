@@ -133,7 +133,7 @@
                 },
                 "Fabricated Truth": {
                     "name": "Sfabrykowana Prawda",
-                    "description": "<p>Choose a single statement you want the targets to believe. The fact could be narrow, such as \"a dragon is circling overhead and wants to kill me\"; wide-reaching, such as \"all humanoids are disguised abominations\"; or conceptual, such as \"if I don't live a kinder life, I'll be punished in the afterlife.\" The targets' experiences color how they react to this \"truth\" and how their behavior changes. If the statement changes what they perceive, they treat the change as a sudden revelation.</p>\n<p>The effect of the spell depends on the targets' Will saves. If a target is already subject to <em>fabricated truth</em>, your spell tries to counteract it. If the counteract check fails, the outcome of the target's saving throw can't be worse than a success.</p>\n<hr />\n<p><strong>Critical Success</strong> The target doesn't believe the statement, and it knows you tried to trick it.</p>\n<p><strong>Success</strong> The target doesn't believe the statement or realize you tried to trick it.</p>\n<p><strong>Failure</strong> The target believes the statement for a duration of 1 week.</p>\n<p><strong>Critical Failure</strong> The target believes the statement with unlimited duration.</p>"
+                    "description": "<p>Wybierz jedno stwierdzenie, w które mają uwierzyć cele. Może dotyczyć konkretnej sytuacji („Nad głową krąży smok i chce mnie zabić”), mieć szeroki zasięg („Wszystkie humanoidy to potworności w przebraniu”) albo wyrażać abstrakcyjną ideę („Jeśli nie zacznę żyć życzliwiej, po śmierci spotka mnie kara”). Doświadczenia celów wpływają na ich reakcję na tę „prawdę” i na zmianę ich zachowania. Jeśli stwierdzenie zmienia to, co postrzegają, odbierają tę zmianę jako nagłe objawienie.</p>\n<p>Efekt zaklęcia zależy od wyników rzutów obronnych celów na Wolę. Jeśli cel jest już pod wpływem <em>sfabrykowanej prawdy</em>, twoje zaklęcie próbuje jej przeciwdziałać. Przy porażce w teście przeciwdziałania wynik rzutu obronnego celu nie może być gorszy niż sukces.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel nie wierzy w stwierdzenie i wie, że próbujesz go oszukać.</p>\n<p><strong>Sukces</strong> Cel nie wierzy w stwierdzenie i nie zdaje sobie sprawy z próby oszustwa.</p>\n<p><strong>Porażka</strong> Cel wierzy w stwierdzenie przez 1 tydzień.</p>\n<p><strong>Krytyczna Porażka</strong> Cel wierzy w stwierdzenie bezterminowo.</p>"
                 },
                 "Time Stop": {
                     "name": "Zatrzymanie Czasu",
@@ -655,7 +655,7 @@
                 },
                 "Calm Emotions": {
                     "name": "Uspokojenie Emocji",
-                    "description": "<p>You forcibly calm creatures in the area, soothing them into a nonviolent state; each creature must attempt a Will save.</p>\n<hr /><p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> Calming urges impose a -1 status penalty to the creature's attack rolls.</p>\n<p><strong>Failure</strong> Any emotion effects that would affect the creature are suppressed and the creature can't use hostile actions. If the target is subject to hostility from any other creature, it ceases to be affected by calm emotions.</p>\n<p><strong>Critical Failure</strong> As failure, but hostility doesn't end the effect.</p>"
+                    "description": "<p>Magicznie tłumisz agresję stworzeń w obszarze. Każde z nich musi wykonać rzut obronny na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie traci ochotę do walki i otrzymuje karę statusową –1 do rzutów na atak.</p>\n<p><strong>Porażka</strong> Zaklęcie tłumi wszystkie efekty emocji, które miałyby wpłynąć na stworzenie. Stworzenie nie może podejmować wrogich działań. Jeśli jakiekolwiek inne stworzenie podejmie wobec niego wrogie działanie, uspokojenie emocji przestaje na nie działać.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, lecz wrogie działania wobec celu nie kończą efektu.</p>"
                 },
                 "Charm": {
                     "name": "Zauroczenie",
@@ -715,7 +715,7 @@
         },
         "Pageant Troupe": {
             "name": "Pageant Troupe",
-            "publicNotes": "<p>Terra-cotta warriors guard the tombs of ancient rulers, where they stand vigil, animating only when intruders break in to pilfer riches or defile the tomb itself. Each warrior is meticulously crafted from clay and given unique features.</p>\n<hr />\n<p>These constructed warriors can work together as a trained group to repel intruders.</p>",
+            "publicNotes": "<p>Terakotowi wojownicy pełnią straż w grobowcach dawnych władców. Ożywają tylko wtedy, gdy intruzi wdzierają się do środka, by zrabować skarby lub zbezcześcić sam grobowiec. Każdego wojownika starannie ulepiono z gliny i obdarzono niepowtarzalnymi rysami.</p>\n<hr />\n<p>Ci skonstruowani wojownicy potrafią wspólnie odpierać intruzów niczym wyszkolony oddział.</p>",
             "hpDetails": "obrona oddziału",
             "languagesDetails": "(nie mówi w żadnym języku)",
             "items": {
@@ -732,12 +732,12 @@
                     "description": "<p><strong>Thresholds</strong> 160 (3 segments), 80 (2 segments)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
                 },
                 "Strike as One": {
-                    "name": "Strike as One",
+                    "name": "Wspólny Atak",
                     "description": "<p><span class=\"action-glyph\">1</span> to <span class=\"action-glyph\">3</span></p>\n<p><strong>Frequency</strong> once per round</p>\n<hr />\n<p><strong>Effect</strong> The garrison makes a melee attack against each enemy in a @Template[emanation|distance:5] (@Check[reflex|dc:30|basic|options:area-effect] save). The damage depends on the number of actions.</p>\n<p><span class=\"action-glyph\">1</span> @Damage[(2d8+2)[bludgeoning]|options:area-damage] damage.</p>\n<p><span class=\"action-glyph\">2</span> @Damage[(8d8+12)[bludgeoning]|options:area-damage] damage.</p>\n<p><span class=\"action-glyph\">3</span> @Damage[(4d8+15)[bludgeoning]|options:area-damage] damage.</p>"
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Whenever a troop Strides, it first Forms Up as a free action to condense into a 20-foot-by-20-foot area (minus any missing squares), then moves up to its Speed. This works just like a Gargantuan creature moving; for instance, if any square enters difficult terrain, the extra movement cost applies to the whole troop.</p>"
+                    "description": "<p>Ilekroć oddział wykonuje Bieg, najpierw w ramach darmowej akcji używa Ustawienia w Szyku, by skupić się na obszarze o wymiarach 20 na 20 stóp (pomniejszonym o brakujące pola), po czym przemieszcza się na odległość do swojej Szybkości. Obowiązują te same zasady co przy ruchu Ogromnego stworzenia. Na przykład jeśli którekolwiek pole oddziału wejdzie na trudny teren, dodatkowy koszt ruchu dotyczy całego oddziału.</p>"
                 }
             }
         },
@@ -815,7 +815,7 @@
                     "name": "Zauroczenie (do woli)"
                 },
                 "Hair": {
-                    "name": "Hair"
+                    "name": "Włosy"
                 },
                 "Sinuous Initiative": {
                     "name": "Sinuous Initiative",
@@ -980,11 +980,11 @@
                 },
                 "Calm Emotions": {
                     "name": "Uspokojenie Emocji",
-                    "description": "<p>You forcibly calm creatures in the area, soothing them into a nonviolent state; each creature must attempt a Will save.</p>\n<hr /><p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> Calming urges impose a -1 status penalty to the creature's attack rolls.</p>\n<p><strong>Failure</strong> Any emotion effects that would affect the creature are suppressed and the creature can't use hostile actions. If the target is subject to hostility from any other creature, it ceases to be affected by calm emotions.</p>\n<p><strong>Critical Failure</strong> As failure, but hostility doesn't end the effect.</p>"
+                    "description": "<p>Magicznie tłumisz agresję stworzeń w obszarze. Każde z nich musi wykonać rzut obronny na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie traci ochotę do walki i otrzymuje karę statusową –1 do rzutów na atak.</p>\n<p><strong>Porażka</strong> Zaklęcie tłumi wszystkie efekty emocji, które miałyby wpłynąć na stworzenie. Stworzenie nie może podejmować wrogich działań. Jeśli jakiekolwiek inne stworzenie podejmie wobec niego wrogie działanie, uspokojenie emocji przestaje na nie działać.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, lecz wrogie działania wobec celu nie kończą efektu.</p>"
                 },
                 "Resist Energy": {
                     "name": "Odporność na Energię",
-                    "description": "<p>A shield of elemental energy protects a creature against one type of energy damage. Choose acid, cold, electricity, fire, or sonic damage. The target and its gear gain resistance 5 against the damage type you chose.</p>\n<hr />\n<p><strong>Heightened (4th)</strong> The resistance increases to 10, and you can target up to two creatures.</p>\n<p><strong>Heightened (7th)</strong> The resistance increases to 15, and you can target up to five creatures.</p>"
+                    "description": "<p>Tarcza energii żywiołów chroni istotę przed jednym rodzajem obrażeń energetycznych. Wybierz obrażenia od kwasu, zimna, elektryczności, ognia lub dźwięku. Cel i jego ekwipunek zyskują odporność 5 na wybrany typ obrażeń.</p>\n<hr />\n<p><strong>Wzmocnienie (4.)</strong> Odporność wzrasta do 10, a celem mogą być maksymalnie dwie istoty.</p>\n<p><strong>Wzmocnienie (7.)</strong> Odporność wzrasta do 15. Możesz wtedy obrać za cel do pięciu stworzeń.</p>"
                 },
                 "Bane": {
                     "name": "Zguba",

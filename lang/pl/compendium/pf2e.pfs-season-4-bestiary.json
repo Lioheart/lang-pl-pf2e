@@ -272,7 +272,7 @@
                     "name": "Zauroczenie (do woli)"
                 },
                 "Detect Alignment (At Will)": {
-                    "name": "Detect Alignment (At Will)",
+                    "name": "Wykrycie Charakteru (do woli)",
                     "description": "<p>Twoje oczy rozbłyskują, gdy wyczuwasz aury charakteru. Wybierz chaos, zło, dobro lub praworządność. Wykrywasz aury odpowiadające wybranemu aspektowi charakteru. Dowiadujesz się jedynie, czy są obecne. Możesz pominąć stworzenia i efekty, o których wiesz, że mają taki charakter.</p>\n<p>Aurę charakteru mają tylko stworzenia na poziomie 6. lub wyższym. To ograniczenie nie dotyczy postaci rzucających zaklęcia boskie, nieumarłych ani istot ze Sfery Zewnętrznej.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Poznajesz położenie i siłę każdej aury.</p>"
                 },
                 "Claw": {
@@ -394,11 +394,11 @@
                 },
                 "Swift Sneak": {
                     "name": "Błyskawiczne Skradanie się",
-                    "description": "<p>Skrytobójca może poruszać się z pełną szybkością, gdy @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skrada się}.</p>"
+                    "description": "<p>Gdy zabójca wykonuje akcję @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradanie się}, może poruszać się z pełną Szybkością.</p>"
                 },
                 "Deny Advantage": {
                     "name": "Pozbawienie Przewagi",
-                    "description": "<p>Zabójca nie jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dla istot 8. poziomu lub niższego, które są @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryte}, @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryte}, atakują z zaskoczenia lub używają @UUID[Compendium.pf2e.classfeatures.Item.w6rMqmGzhUahdnA7]{Ataku Zaskoczenia}.</p>"
+                    "description": "<p>Zabójca nie ma stanu @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec stworzeń 8. lub niższego poziomu, które mają stan @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} lub @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty}, flankują go albo korzystają ze zdolności @UUID[Compendium.pf2e.classfeatures.Item.w6rMqmGzhUahdnA7]{Atak z Zaskoczenia}.</p>"
                 },
                 "Poison Weapon": {
                     "name": "Zatruwanie Broni",
@@ -406,11 +406,11 @@
                 },
                 "Quick Draw": {
                     "name": "Szybkie Dobycie Broni",
-                    "description": "<p>Zabójca wykonuje @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interakcję}, aby wyciągnąć broń, a następnie @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Atakuje} tą bronią.</p>"
+                    "description": "<p>Zabójca wykonuje akcję @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interakcja}, by dobyć broni, po czym wykonuje nią @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Atak}.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Ataki tej istoty zadają dodatkowe 2k6 precyzyjnych obrażeń istotom @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym}.</p>"
+                    "description": "<p>Zabójca zadaje stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dodatkowe 2k6 obrażeń precyzyjnych.</p>"
                 },
                 "Surprise Attack": {
                     "name": "Atak z Zaskoczenia",
@@ -1338,7 +1338,7 @@
                 },
                 "Artisan's Tools": {
                     "name": "Narzędzia Rzemieślnika",
-                    "description": "<p>Do tworzenia przedmiotów z surowców za pomocą umiejętności Rzemiosło potrzebujesz odpowiednich narzędzi. Różne zestawy są potrzebne do różnych prac, co ustala Mistrz Gry; na przykład narzędzia kowalskie różnią się od narzędzi stolarza.</p>"
+                    "description": "<p>Tych narzędzi potrzebujesz do wytwarzania przedmiotów z surowców za pomocą Rzemiosła. MG określa, jakiego zestawu wymaga dana praca. Na przykład kowal używa innych narzędzi niż stolarz.</p>"
                 },
                 "u3RFdo6uA3yPenzC": {
                     "name": "Lekki Młot"
@@ -1572,7 +1572,7 @@
         "Charlatan (PFS 4-05)": {
             "name": "Charlatan (PFS 4-05)",
             "tokenName": "Szarlatan",
-            "publicNotes": "<p>Charlatans use pretense and misdirection to swindle money and other valuables from the credulous and confused. Selling snake oil (literally or figuratively), distracting marks to pick their pockets, or faking mediumship are classic grifts.</p>\n<hr />\n<p>Some criminals are the desperate who have no option but to break the law to survive, while others choose a life of crime for thrills, forming gangs or underworld guilds that specialize in certain illegal ventures.</p>",
+            "publicNotes": "<p>Szarlatani posługują się pozorami i podstępem, by wyłudzać pieniądze i kosztowności od łatwowiernych i zdezorientowanych. Do klasycznych sztuczek należą handel cudownymi specyfikami (czasem dosłownie olejem z węża), odwracanie uwagi ofiar, by opróżnić im kieszenie, czy udawanie medium.</p>\n<hr />\n<p>Niektórzy przestępcy to desperaci, którzy muszą łamać prawo, żeby przeżyć. Inni wybierają życie poza prawem dla dreszczyku emocji i tworzą gangi lub gildie przestępcze wyspecjalizowane w konkretnych nielegalnych przedsięwzięciach.</p>",
             "items": {
                 "Occult Spontaneous Spells": {
                     "name": "Okultystyczne Zaklęcia Spontaniczne"
@@ -1641,11 +1641,11 @@
                 },
                 "Versatile Performance": {
                     "name": "Wszechstronne Występy",
-                    "description": "<p>The charlatan can use Performance instead of Diplomacy to [[/act make-an-impression statistic=performance]] and instead of Intimidation to [[/act demoralize statistic=performance]]. They can also use an acting Performance instead of Deception to [[/act impersonate statistic=performance]].</p>"
+                    "description": "<p>Szarlatanka może użyć Występów zamiast Dyplomacji do akcji [[/act make-an-impression statistic=performance]] i zamiast Zastraszania do akcji [[/act demoralize statistic=performance]]. Może też użyć aktorstwa w ramach Występów zamiast Oszustwa do akcji [[/act impersonate statistic=performance]].</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Szarlatan zadaje dodatkowe obrażenia precyzyjne 1k6 @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} stworzeniom.</p>"
+                    "description": "<p>Szarlatanka zadaje stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dodatkowe 1k6 obrażeń precyzyjnych.</p>"
                 },
                 "Underworld Lore": {
                     "name": "Wiedza o Półświatku"
@@ -1903,7 +1903,7 @@
                     "name": "Mouth Beam"
                 },
                 "bp9QNOVfnvq3b2N5": {
-                    "name": "Barbed Net"
+                    "name": "Kolczasta Sieć"
                 },
                 "Telepathy 30 feet": {
                     "name": "Telepatia 30 stóp"
@@ -2158,7 +2158,7 @@
                     "description": "<p>@Check[reflex|dc:25|options:damaging-effect,inflicts:grabbed,inflicts:slowed], @Damage[2d6[force],3d4[fire]] damage, [[/act escape dc=25]], Rupture 15</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Engulf]</p>"
                 },
                 "Unstable Magic": {
-                    "name": "Unstable Magic",
+                    "name": "Niestabilna Magia",
                     "description": "<p>A roiling incant is as much a mass of unstable magic as it is a creature. Is isn't living or undead, nor is it even a construct. It can't be healed or @UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{Repaired} and is destroyed at 0 Hit Points, though it naturally recovers a number of Hit Points equal to its level × its Constitution modifier (@Damage[42[healing]] for most depleted roiling incants) each day.</p>\n<p>Each time a roiling incant casts one of its non-cantrip spells, it drains its own magic to do so, taking @Damage[5[force]] damage.</p>"
                 }
             }
@@ -2323,7 +2323,7 @@
                 },
                 "Elemental Toss": {
                     "name": "Rzut Żywiołem",
-                    "description": "<p>With a flick of your wrist, you fling a chunk of your elemental matter at your foe. Make a spell attack roll, dealing 1d8 bludgeoning damage (or fire damage if your element is fire) on a success, and double damage on a critical success. This spell has your element's trait.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d8.</p>"
+                    "description": "<p>Ruchem nadgarstka ciskasz we wroga bryłą materii swojego żywiołu. Wykonaj rzut na atak zaklęciem. Przy sukcesie zadajesz 1k8 obrażeń obuchowych (lub od ognia, jeśli twoim żywiołem jest ogień), a przy krytycznym sukcesie podwójne obrażenia. Zaklęcie ma cechę twojego żywiołu.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k8.</p>"
                 },
                 "Heal": {
                     "name": "Leczenie",
@@ -2389,7 +2389,7 @@
                 },
                 "Elemental Toss": {
                     "name": "Rzut Żywiołem",
-                    "description": "<p>With a flick of your wrist, you fling a chunk of your elemental matter at your foe. Make a spell attack roll, dealing 1d8 bludgeoning damage (or fire damage if your element is fire) on a success, and double damage on a critical success. This spell has your element's trait.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d8.</p>"
+                    "description": "<p>Ruchem nadgarstka ciskasz we wroga bryłą materii swojego żywiołu. Wykonaj rzut na atak zaklęciem. Przy sukcesie zadajesz 1k8 obrażeń obuchowych (lub od ognia, jeśli twoim żywiołem jest ogień), a przy krytycznym sukcesie podwójne obrażenia. Zaklęcie ma cechę twojego żywiołu.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k8.</p>"
                 },
                 "nes5qm4JSCIRqpWl": {
                     "name": "Leczenie",
@@ -2635,7 +2635,7 @@
         },
         "Elite Animate Dream (PFS 4-11)": {
             "name": "Elite Animate Dream (PFS 4-11)",
-            "tokenName": "Animate Dream",
+            "tokenName": "Ożywiony Sen",
             "publicNotes": "<p>Ożywiony sen powstaje z gromadzących się przez stulecia luźnych strzępów marzeń i snów, które pozostawiają po sobie uśpione umysły wędrujące przez Wymiar Snów. Zazwyczaj fragmenty te same się rozwiewają, lecz gdy śniący uciekają przed koszmarami na jawę, pozostałości ich snów mogą zyskać własne, nadnaturalne życie. Niewiele w nich rozumu. Dążą tylko do tego, by rosnąć, wyszukując i wchłaniając podobne strzępy snów. Gdy zbierze się ich dość, łączą się w przerażającą postać ożywionego snu.</p>\n<p>Ożywione sny miewają najrozmaitszy wygląd, ale większość przybiera kształt z grubsza przypominający ciało istoty, w której umyśle się zrodziły. Najczęściej spotyka się ożywione sny powstałe z marzeń sennych humanoidów. One również mają humanoidalną sylwetkę, choć koszmarnie zniekształconą, z dodatkowymi poskręcanymi kończynami i przerażającymi rysami. W tych postaciach ożywione sny wydostają się ze Śnienia na jawę. Dopiero wtedy odkrywają, że nie mają jak wrócić i że dręczy je nieustanny głód, który mogą zaspokoić tylko nowe koszmary.</p>\n<p>Ożywiony sen żywi się grozą, którą podsycają koszmary i lęk. Swoimi nadnaturalnymi zdolnościami wzbudza te uczucia w umysłach ofiar, rzucając na każdą z nich klątwę, która na stałe wiąże go z jej snami. Odtąd ofiarę dręczą najrozmaitsze nawracające koszmary. W miarę jak koszmary się powtarzają, coraz trudniej jest jej czuwać. W końcu zapada w przeklęty sen, z którego nie może się już obudzić. Z takich ofiar ożywiony sen czerpie strach w najczystszej postaci, dlatego są jego ulubionym pokarmem.</p>\n<p>Ożywiony sen może przetrwać dzięki unoszącemu się w otoczeniu lękowi, jaki budzą zwykłe koszmary, lecz te słabsze lęki nie dają mu pełnej satysfakcji i często skłaniają go do szukania nowych ofiar. Pozbawiony źródła strachu ożywiony sen nie umrze z głodu, ale będzie coraz bardziej gwałtowny i zdesperowany. Najczęściej spotyka się właśnie wygłodniałe ożywione sny, które musiały porzucić subtelne metody i zacząć zdobywać pożywienie w bardziej oczywisty sposób. Zwykle są to jednak najsłabsi przedstawiciele swego rodzaju. Te ożywione sny, które w metafizycznym sensie utuczyły się na strachu, przeważnie zawdzięczają to upodobaniu do jednego motywu koszmarów, na przykład pogrzebania żywcem, porwania przez morskie fale lub pożarcia przez dzikie bestie. Często zwiększają swoją moc za pomocą wrodzonych zaklęć nawiązujących do tego samego motywu.</p>",
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "languagesDetails": "telepatia 100 stóp",
@@ -3201,7 +3201,7 @@
                 },
                 "wSGmAT3ciB7uLXoe": {
                     "name": "Bottled Lightning (Lesser) (Infused)",
-                    "description": "<p><strong>Aktywuj</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Błyskawice w butelkach są wypełnione lotnymi odczynnikami, które wytwarzają podmuch elektryczności, gdy zostaną wystawione na działanie powietrza. Błyskawica w butelce zadaje 1k6 obrażeń od elektryczności i 1 obrażenie od rozprysku elektryczności. Przy trafieniu cel staje się @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do początku twojej następnej tury.</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Błyskawica w butelce zawiera lotne odczynniki, które w kontakcie z powietrzem wywołują gwałtowne wyładowanie elektryczne. Zadaje 1k6 obrażeń od elektryczności i 1 pkt. obrażeń rozpryskowych od elektryczności. Przy trafieniu cel otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do początku twojej następnej tury.</p>"
                 },
                 "1kzfqcU4yMR8Evgt": {
                     "name": "Frost Vial (Lesser) (Infused)",
@@ -3419,7 +3419,7 @@
         },
         "Faded Animate Dream": {
             "name": "Faded Animate Dream",
-            "tokenName": "Animate Dream",
+            "tokenName": "Ożywiony Sen",
             "publicNotes": "<p>Ożywiony sen powstaje z gromadzących się przez stulecia luźnych strzępów marzeń i snów, które pozostawiają po sobie uśpione umysły wędrujące przez Wymiar Snów. Zazwyczaj fragmenty te same się rozwiewają, lecz gdy śniący uciekają przed koszmarami na jawę, pozostałości ich snów mogą zyskać własne, nadnaturalne życie. Niewiele w nich rozumu. Dążą tylko do tego, by rosnąć, wyszukując i wchłaniając podobne strzępy snów. Gdy zbierze się ich dość, łączą się w przerażającą postać ożywionego snu.</p>\n<p>Ożywione sny miewają najrozmaitszy wygląd, ale większość przybiera kształt z grubsza przypominający ciało istoty, w której umyśle się zrodziły. Najczęściej spotyka się ożywione sny powstałe z marzeń sennych humanoidów. One również mają humanoidalną sylwetkę, choć koszmarnie zniekształconą, z dodatkowymi poskręcanymi kończynami i przerażającymi rysami. W tych postaciach ożywione sny wydostają się ze Śnienia na jawę. Dopiero wtedy odkrywają, że nie mają jak wrócić i że dręczy je nieustanny głód, który mogą zaspokoić tylko nowe koszmary.</p>\n<p>Ożywiony sen żywi się grozą, którą podsycają koszmary i lęk. Swoimi nadnaturalnymi zdolnościami wzbudza te uczucia w umysłach ofiar, rzucając na każdą z nich klątwę, która na stałe wiąże go z jej snami. Odtąd ofiarę dręczą najrozmaitsze nawracające koszmary. W miarę jak koszmary się powtarzają, coraz trudniej jest jej czuwać. W końcu zapada w przeklęty sen, z którego nie może się już obudzić. Z takich ofiar ożywiony sen czerpie strach w najczystszej postaci, dlatego są jego ulubionym pokarmem.</p>\n<p>Ożywiony sen może przetrwać dzięki unoszącemu się w otoczeniu lękowi, jaki budzą zwykłe koszmary, lecz te słabsze lęki nie dają mu pełnej satysfakcji i często skłaniają go do szukania nowych ofiar. Pozbawiony źródła strachu ożywiony sen nie umrze z głodu, ale będzie coraz bardziej gwałtowny i zdesperowany. Najczęściej spotyka się właśnie wygłodniałe ożywione sny, które musiały porzucić subtelne metody i zacząć zdobywać pożywienie w bardziej oczywisty sposób. Zwykle są to jednak najsłabsi przedstawiciele swego rodzaju. Te ożywione sny, które w metafizycznym sensie utuczyły się na strachu, przeważnie zawdzięczają to upodobaniu do jednego motywu koszmarów, na przykład pogrzebania żywcem, porwania przez morskie fale lub pożarcia przez dzikie bestie. Często zwiększają swoją moc za pomocą wrodzonych zaklęć nawiązujących do tego samego motywu.</p>",
             "blurb": "Weak Animate Dream",
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
@@ -3706,7 +3706,7 @@
                     "name": "Szczęki"
                 },
                 "Opportune Bite": {
-                    "name": "Opportune Bite",
+                    "name": "Okazyjne Ugryzienie",
                     "description": "<p><strong>Trigger</strong> A creature within the great wolf's reach critically fails a Strike against it</p><hr /><p><strong>Effect</strong> The great wolf makes a jaws Strike against the triggering creature.</p>"
                 },
                 "Sudden Charge": {
@@ -3931,7 +3931,7 @@
             "name": "Grim Rictus Bridge Guard",
             "publicNotes": "<p>Strażnicy to szeregowi członkowie straży miejskiej, wyszkoleni do szukania kłopotów, likwidowania przestępców i wykonywania rozkazów. Są oni w stanie stawić czoła tylko najbardziej początkującym poszukiwaczom przygód i przestępcom, ale z czasem osada jest w stanie zebrać ich wystarczającą liczbę, by zneutralizować większość zagrożeń.</p>\n<hr />\n<p>Większe społeczeństwa polegają na tych, którzy mają władzę i zdolność do interpretowania i egzekwowania prawa. W społeczeństwach o dobrym nastawieniu urzędnicy ci wykonują swoje obowiązki sprawiedliwie. W społeczeństwach neutralnych i złych urzędnicy ci mogą być surowi i okrutni (ze zmienionym charakterem, aby to odzwierciedlić), nakładając surowe kary na tych, którzy nie są w stanie zapłacić za litość.</p>",
             "blurb": "Variant guard",
-            "sensesDetails": "(+8 do znajdowania zasłoniętych obiektów)",
+            "sensesDetails": "(+8 do znajdowania ukrytych przedmiotów)",
             "items": {
                 "i6RGiBt0UOTBg3go": {
                     "name": "Maczuga"
@@ -4141,7 +4141,7 @@
                     "name": "Włócznia"
                 },
                 "Sonic Screech": {
-                    "name": "Sonic Screech",
+                    "name": "Dźwiękowy Wrzask",
                     "description": "<p>The harpy wailer unleashes blast of sound that deals @Damage[10d6[sonic]|options:area-damage] damage in a @Template[line|distance:60] (@Check[reflex|dc:27|basic|options:area-effect]). She can't use Sonic Screech again for [[/gmr 1d4 #Recharge Sonic Screech]]{1d4 rounds}.</p>"
                 },
                 "Captivating Song": {
@@ -4465,7 +4465,7 @@
                 "athletics": {
                     "special": {
                         "0": {
-                            "label": "do wspinania lub pływania"
+                            "label": "do Wspinaczki lub Pływania"
                         }
                     }
                 }
@@ -5197,7 +5197,7 @@
                     "name": "Mouth Beam"
                 },
                 "bp9QNOVfnvq3b2N5": {
-                    "name": "Barbed Net"
+                    "name": "Kolczasta Sieć"
                 },
                 "Telepathy 30 feet": {
                     "name": "Telepatia 30 stóp"
@@ -5372,7 +5372,7 @@
             "items": {
                 "InRtCxbhS6HJi1kR": {
                     "name": "Topór Dwuręczny",
-                    "description": "<p>Ten duży topór bojowy jest zbyt ciężki, by władać nim jedną ręką. Wiele toporów dwuręcznych posiada dwa ostrza i często są one \"brodate\", z hakiem u dołu, aby zwiększyć siłę cięcia.</p>"
+                    "description": "<p>Ten potężny topór bojowy jest za ciężki, by władać nim jedną ręką. Wiele toporów dwuręcznych ma dwa ostrza. Często są one „brodate”, czyli zakończone u dołu hakiem, który zwiększa siłę cięcia.</p>"
                 },
                 "9KFKSYQInYw7RRFw": {
                     "name": "Topór Dwuręczny"
@@ -5415,8 +5415,8 @@
                     "name": "Okultystyczne Zaklęcia Skupienia"
                 },
                 "Inspire Defense": {
-                    "name": "Inspire Defense",
-                    "description": "<p>You inspire yourself and your allies to protect themselves more effectively. You and all allies in the area gain a +1 status bonus to AC and saving throws, as well as resistance equal to half the spell's rank to physical damage.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.DLwTvjjnqs2sNGuG]{Spell Effect: Rallying Anthem}</p>"
+                    "name": "Inspirująca Obrona",
+                    "description": "<p>Zagrzewasz siebie i sojuszników do skuteczniejszej obrony. Ty i wszyscy sojusznicy w obszarze zyskujecie premię statusową +1 do KP i rzutów obronnych oraz odporność na obrażenia fizyczne równą połowie rangi zaklęcia.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.DLwTvjjnqs2sNGuG]{Efekt Zaklęcia: Jednoczący Hymn}</p>"
                 },
                 "Sound Burst": {
                     "name": "Wybuch Dźwięku",
@@ -5525,8 +5525,8 @@
                     "name": "Wampiryczny Dotyk"
                 },
                 "Inspire Defense": {
-                    "name": "Inspire Defense",
-                    "description": "<p>You inspire yourself and your allies to protect themselves more effectively. You and all allies in the area gain a +1 status bonus to AC and saving throws, as well as resistance equal to half the spell's rank to physical damage.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.DLwTvjjnqs2sNGuG]{Spell Effect: Rallying Anthem}</p>"
+                    "name": "Inspirująca Obrona",
+                    "description": "<p>Zagrzewasz siebie i sojuszników do skuteczniejszej obrony. Ty i wszyscy sojusznicy w obszarze zyskujecie premię statusową +1 do KP i rzutów obronnych oraz odporność na obrażenia fizyczne równą połowie rangi zaklęcia.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.DLwTvjjnqs2sNGuG]{Efekt Zaklęcia: Jednoczący Hymn}</p>"
                 },
                 "Sound Burst": {
                     "name": "Wybuch Dźwięku",
@@ -5631,7 +5631,7 @@
                 },
                 "Elemental Toss": {
                     "name": "Rzut Żywiołem",
-                    "description": "<p>With a flick of your wrist, you fling a chunk of your elemental matter at your foe. Make a spell attack roll, dealing 1d8 bludgeoning damage (or fire damage if your element is fire) on a success, and double damage on a critical success. This spell has your element's trait.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d8.</p>"
+                    "description": "<p>Ruchem nadgarstka ciskasz we wroga bryłą materii swojego żywiołu. Wykonaj rzut na atak zaklęciem. Przy sukcesie zadajesz 1k8 obrażeń obuchowych (lub od ognia, jeśli twoim żywiołem jest ogień), a przy krytycznym sukcesie podwójne obrażenia. Zaklęcie ma cechę twojego żywiołu.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k8.</p>"
                 },
                 "Produce Flame (Bludgeoning, Water)": {
                     "name": "Produce Flame (Bludgeoning, Water)",
@@ -5685,7 +5685,7 @@
                 },
                 "Elemental Toss": {
                     "name": "Rzut Żywiołem",
-                    "description": "<p>With a flick of your wrist, you fling a chunk of your elemental matter at your foe. Make a spell attack roll, dealing 1d8 bludgeoning damage (or fire damage if your element is fire) on a success, and double damage on a critical success. This spell has your element's trait.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1d8.</p>"
+                    "description": "<p>Ruchem nadgarstka ciskasz we wroga bryłą materii swojego żywiołu. Wykonaj rzut na atak zaklęciem. Przy sukcesie zadajesz 1k8 obrażeń obuchowych (lub od ognia, jeśli twoim żywiołem jest ogień), a przy krytycznym sukcesie podwójne obrażenia. Zaklęcie ma cechę twojego żywiołu.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k8.</p>"
                 },
                 "Heal": {
                     "name": "Leczenie",
@@ -6162,7 +6162,7 @@
             "name": "Skeletal Pathfinder Veteran",
             "publicNotes": "<p>These skeletons retain the cunning they possessed in life.</p>\n<hr />\n<p>Made from bones held together by foul necromancy, skeletons are among the most common types of undead, found haunting old dungeons and forgotten cemeteries.</p>",
             "blurb": "Variant skeletal champion",
-            "acDetails": "(21 z podniesioną tarczą)",
+            "acDetails": "(21 z uniesioną tarczą)",
             "hpDetails": "leczenie pustką",
             "items": {
                 "urkJDAyWOlhfr4ST": {
@@ -6867,7 +6867,7 @@
                 },
                 "Explorer's Clothing": {
                     "name": "Ubranie Odkrywcy",
-                    "description": "<p>Ubranie odkrywcy jest na tyle wytrzymałe, że można je wzmocnić w celu ochrony, nawet jeśli nie jest to zbroja. Występuje w wielu postaciach, choć najpopularniejsze rodzaje przypominają szaty duchowne, mnisie lub czarodziejskie, ponieważ członkowie wszystkich trzech klas raczej unikają noszenia zbroi.</p>"
+                    "description": "<p>Choć ubranie odkrywcy nie jest pancerzem, jest na tyle wytrzymałe, że można je wzmocnić, by zapewniało ci ochronę. Może wyglądać bardzo różnie, ale najczęściej przypomina szaty kapłana, strój mnicha lub szaty czarodzieja, bo przedstawiciele tych trzech klas zwykle unikają noszenia pancerzy.</p>"
                 },
                 "Living Hair": {
                     "name": "Żyjące Włosy"
@@ -7219,11 +7219,11 @@
                     "name": "Smuga Światła"
                 },
                 "Blend with Light": {
-                    "name": "Łączenie ze Światłem",
+                    "name": "Wtopienie się w Światło",
                     "description": "<p><strong>Wyzwalacz</strong> Czający się w świetle wykonuje akcję ruchu</p>\n<p><strong>Wymagania</strong> Czający się w świetle znajduje się w obszarze jasnego światła</p>\n<hr />\n<p><strong>Efekt</strong> Czający się w świetle staje się @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny} dopóki nie wejdzie w obszar przyćmionego światła lub ciemności, lub dopóki nie wykona wrogiej akcji.</p>"
                 },
                 "Lurker's Glow": {
-                    "name": "Blask Skradacza",
+                    "name": "Blask Czyhającego",
                     "description": "<p>A creature that takes damage from a lurker in light's mote of light must attempt a @Check[will|dc:20] save.</p>\n<hr />\n<p><strong>Success</strong> The creature is unaffected and is temporarily immune to lurker's glow for 24 hours.</p>\n<p><strong>Failure</strong> The creature is lined in golden light for 1 minute and can't be @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} during this time. If the creature becomes @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}, it is concealed rather than being @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty}.</p>\n<p><strong>Critical Failure</strong> As failure, but the creature sheds bright light in a 20-foot emanation for the duration of the effect. In addition, the creature is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} on its first turn after failing this save.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.6E8bOkwFzFuQ3ZAw]{Effect: Lurker's Glow (Critical Failure)}</p>"
                 },
                 "Ritual Gate": {
@@ -7232,7 +7232,7 @@
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Czający się w Świetle zadaje dodatkowe 2k6 obrażeń precyzyjnych istotom @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym}.</p>"
+                    "description": "<p>Ataki czyhającego w świetle zadają dodatkowe 2k6 obrażeń precyzyjnych stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
                 }
             }
         },

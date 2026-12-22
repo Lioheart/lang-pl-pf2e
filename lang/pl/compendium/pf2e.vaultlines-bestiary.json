@@ -745,7 +745,7 @@
                 },
                 "Shadow Blast": {
                     "name": "Wybuch Cieni",
-                    "description": "<p><strong>Obszar</strong> różnie</p>\n<p><strong>Obrona</strong> @Check[reflex|basic|options:area-effect] lub @Check[will|basic|options:area-effect] (wybiera cel zaklęcia)</p><hr /><p>Przekształcasz cienistą substancję Podświata w eksplozję. Wybierz obrażenia @Damage[(@item.rank+1)d8[acid]|options:area-damage], @Damage[(@item.rank+1)d8[bludgeoning]|options:area-damage], @Damage[(@item.rank+1)d8[cold]|options:area-damage], @Damage[(@item.rank+1)d8[electricity]|options:area-damage], @Damage[(@item.rank+1)d8[fire]|options:area-damage], @Damage[(@item.rank+1)d8[force]|options:area-damage], @Damage[(@item.rank+1)d8[piercing]|options:area-damage], @Damage[(@item.rank+1)d8[slashing]|options:area-damage], @Damage[(@item.rank+1)d8[sonic]|options:area-damage], or @Damage[(@item.rank+1)d8[spirit]|options:area-damage] i obszar @Template[cone|distance:30], a @Template[burst|distance:15] w zasięgu 120 stóp, lub a @Template[line|distance:50]. Wybuch zadaje 6k8 obrażeń wybranego typu każdej istocie w obszarze.</p><hr /><p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k8.</p>"
+                    "description": "<p><strong>Obszar</strong> zmienny</p>\n<p><strong>Obrona</strong> @Check[reflex|basic|options:area-effect] lub @Check[will|basic|options:area-effect] (wybiera cel)</p><hr /><p>Z cienistej materii Podświata kształtujesz wybuch. Wybierz rodzaj obrażeń spośród @Damage[(@item.rank+1)d8[acid]|options:area-damage], @Damage[(@item.rank+1)d8[bludgeoning]|options:area-damage], @Damage[(@item.rank+1)d8[cold]|options:area-damage], @Damage[(@item.rank+1)d8[electricity]|options:area-damage], @Damage[(@item.rank+1)d8[fire]|options:area-damage], @Damage[(@item.rank+1)d8[force]|options:area-damage], @Damage[(@item.rank+1)d8[piercing]|options:area-damage], @Damage[(@item.rank+1)d8[slashing]|options:area-damage], @Damage[(@item.rank+1)d8[sonic]|options:area-damage] lub @Damage[(@item.rank+1)d8[spirit]|options:area-damage]. Następnie wybierz obszar, którym może być @Template[cone|distance:30], @Template[burst|distance:15] w odległości do 120 stóp albo @Template[line|distance:50]. Wybuch zadaje każdemu stworzeniu na obszarze 6k8 obrażeń wybranego rodzaju.</p><hr /><p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k8.</p>"
                 },
                 "Caphorite Crown": {
                     "name": "Caphorite Crown"
@@ -797,7 +797,7 @@
         "Deathless Smith": {
             "name": "Deathless Smith",
             "blurb": "Zmora (wariant)",
-            "hpDetails": "podsycana złośliwość, leczenie pustką",
+            "hpDetails": "siła ze złośliwości, leczenie pustką",
             "items": {
                 "Leather Apron": {
                     "name": "Skórzany Fartuch",
@@ -818,11 +818,11 @@
                 },
                 "Final Spite": {
                     "name": "Ostateczna Złośliwość",
-                    "description": "<p><strong>Wyzwalacz</strong> Wartość Punktów Wytrzymałości zmory zostaje zredukowana do 0.</p>\n<hr />\n<p><strong>Efekt</strong> Zmora wykonuje atak, zanim zostanie zniszczona. Ten atak może zadać niszczącą złośliwość, ale podsycana złośliwość nie ma zastosowania.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Liczba Punktów Wytrzymałości zmory spada do 0</p>\n<hr />\n<p><strong>Efekt</strong> Zmora wykonuje Atak, zanim ulegnie zniszczeniu. Atak ten może nałożyć Niszczycielską Złośliwość, ale nie działa przy nim Siła ze Złośliwości.</p>"
                 },
                 "Fueled by Spite": {
                     "name": "Siła ze Złośliwości",
-                    "description": "<p>Za każdym razem, gdy istota traci Punkty Wytrzymałości z powodu klątwy niszczącej złośliwości zadanej przez zmorę, zmora zyskuje 3 tymczasowe Punkty Wytrzymałości.</p>"
+                    "description": "<p>Za każdym razem, gdy stworzenie traci Punkty Wytrzymałości wskutek nałożonej przez zmorę klątwy Niszczycielskiej Złośliwości, zmora zyskuje 3 tymczasowe Punkty Wytrzymałości.</p>"
                 },
                 "Void Healing": {
                     "name": "Leczenie Pustką"
@@ -866,8 +866,8 @@
                     "name": "Reaktywne Uderzenie"
                 },
                 "Three-Headed": {
-                    "name": "Three-Headed",
-                    "description": "<p>Any ability that would sever a greater chimera's head (such as a critical hit with a @UUID[Compendium.pf2e.equipment-srd.Item.6xaxxKfvXED6LfIY]{Runa Dekapitacji} weapon) severs one head at random. Losing a head doesn't kill a chimera (as long as it has at least one head left), but it does prevent it from making Strikes with the lost head or using any abilities granted by the head.</p>"
+                    "name": "Trzy Głowy",
+                    "description": "<p>Każda zdolność, która odcięłaby głowę większej chimery (na przykład trafienie krytyczne bronią z @UUID[Compendium.pf2e.equipment-srd.Item.6xaxxKfvXED6LfIY]{Runą Dekapitacji}), odcina jedną losowo wybraną głowę. Utrata głowy nie zabija chimery (o ile pozostała jej choć jedna głowa), lecz uniemożliwia wykonywanie Ataków utraconą głową i używanie zdolności, które ta głowa zapewniała.</p>"
                 },
                 "Fire Breath": {
                     "name": "Ogniste Zionięcie",
@@ -875,15 +875,15 @@
                 },
                 "Multiple Reactions": {
                     "name": "Wiele Reakcji",
-                    "description": "<p>A greater chimera gains 2 extra reactions each round that it can use only to make Reactive Strikes. It must use a different head for each reaction, and it can't use more than one on the same triggering action. If it loses one of its heads, it also loses one of these extra reactions.</p>"
+                    "description": "<p>Większa chimera zyskuje co rundę 2 dodatkowe reakcje, których może używać wyłącznie do wykonywania Reaktywnych Uderzeń. Do każdej reakcji musi użyć innej głowy i nie może użyć więcej niż jednej reakcji na tę samą akcję wyzwalającą. Jeśli straci jedną z głów, traci też jedną z dodatkowych reakcji.</p>"
                 },
                 "Storm Blast": {
                     "name": "Storm Blast",
                     "description": "<p>Doomcrier's thunderbird head blasts its foes with peals of thunder and crackling bolts of lightning. Each creature in a @Template[type:emanation|distance:30] takes @Damage[8d6[electricity],8d6[sonic]|options:area-damage] damage (@Check[reflex|dc:36|basic] save). Doomcrier can't use Lightning Blast for [[/gmr 1d4 #rounds]]{1d4 rounds}.</p>"
                 },
                 "Three-Headed Strike": {
-                    "name": "Trójgłowe Uderzenie",
-                    "description": "<p>The greater chimera makes a Strike with each of its heads, each at a –2 penalty and targeting a different creature. These Strikes count as only one attack for the greater chimera's multiple attack penalty, and the penalty doesn't increase until after it has made all three attacks.</p>"
+                    "name": "Atak Trzema Głowami",
+                    "description": "<p>Większa chimera wykonuje Atak każdą głową, za każdym razem z karą –2 i przeciwko innemu stworzeniu. Na potrzeby kary chimery za wielokrotny atak te Ataki liczą się jako jeden atak, a kara wzrasta dopiero po wykonaniu wszystkich trzech ataków.</p>"
                 },
                 "Vision of Doom": {
                     "name": "Vision of Doom",
@@ -1321,7 +1321,7 @@
                     "description": "<p>A geomantic incant is powered by elemental earth energy. Any time it would be affected by another creature's spell that has the earth trait, it regains Hit Points equal to the rank of the spell.</p>"
                 },
                 "Unstable Magic": {
-                    "name": "Unstable Magic",
+                    "name": "Niestabilna Magia",
                     "description": "<p>A roiling incant is as much a mass of unstable magic as it is a creature. Is isn't living or undead, nor is it even a construct. It can't be healed or @UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{Repaired} and is destroyed at 0 Hit Points, though it naturally recovers a number of Hit Points equal to its @Damage[(@actor.level*@actor.system.abilities.con.mod)[healing]]{level × its Constitution modifier} each day.</p>\n<p>Each time a roiling incant casts one of its non-cantrip spells, it drains its own magic to do so, taking @Damage[5[force]] damage.</p>"
                 }
             }
@@ -1692,7 +1692,7 @@
             "name": "Monofilamental",
             "publicNotes": "<p>A monofilamental is a floating bubble made of glowing, crystalline strands. From this complex web of interconnected threads, a highly ordered intelligence emerges, one capable of turning each of its delicate skeins into an unbreakable, serrating lash.</p>\n<p>Drifting through the Darklands on subterranean air currents, a monofilamental looks as delicate as a soap bubble or spider web. In fact, the psychic intelligence that animates the monofilamental exerts an unbreakable mental control over each of its strands, granting them unrivaled tensile strength. A single monofilamental thread can slice through steel or stone, to say nothing of the flesh and bone toward which the construct unerringly drifts. If monofilamental thread could be harvested, it would both be a powerful tool and a fearsome weapon; when a monofilamental dies, however, so too does the mental force that fortifies each thread.</p><h2>Collective Network</h2><p>Although intelligent, monofilamentals are spun by—and exist only to serve—a species of non-sapient spiders native to the Plane of Earth. Working collectively through instinct, clusters of these extraplanar spiders spin webs of unmatched complexity, some of which awaken to sentience as monofilamentals. Once created, a monofilamental bends its brilliant psychic intellect toward a narrow purpose: fetching meat for its arachnid creators.</p>",
             "allSavesBonus": "self-control",
-            "languagesDetails": "telepatia 100 stóp, prawdziwa mowa",
+            "languagesDetails": "telepatia 100 stóp, uniwersalna mowa",
             "items": {
                 "Primal Innate Spells": {
                     "name": "Pierwotne Zaklęcia Wrodzone"
@@ -1744,7 +1744,7 @@
             "items": {
                 "peWn6fPkrusTqv0X": {
                     "name": "Skalpel",
-                    "description": "<p>Krótka broń biała, trzymana w jednej ręce i używana do zadawania ciosów w walce wręcz. Może być również rzucona w przeciwnika.</p>"
+                    "description": "<p>Ta niewielka, jednoręczna broń biała służy do zadawania pchnięć w walce z bliska. Można nią również rzucać.</p>"
                 },
                 "Overseer's Robes": {
                     "name": "Overseer's Robes",
@@ -1841,7 +1841,7 @@
                     "description": "<p>Granted by @UUID[Compendium.pf2e.spells-srd.Item.qsNeG9KZpODSACMq]{Przewidywanie}</p>\n<p>You gain a +2 status bonus to initiative rolls and aren't off-guard against undetected creatures or when flanked.</p>"
                 },
                 "Spell Effect: Fly": {
-                    "name": "Efekt Zaklęcia: Latanie",
+                    "name": "Efekt Zaklęcia: Lot",
                     "description": "<p>Granted by @UUID[Compendium.pf2e.spells-srd.Item.A2JfEKe6BZcTG1S8]{Lot}</p>\n<p>You gain a fly Speed equal to your Speed or 20 feet, whichever is greater.</p>"
                 },
                 "Spell Effect: Haste": {
@@ -1982,7 +1982,7 @@
             "items": {
                 "+1 Striking Scalpel": {
                     "name": "+1 Striking Scalpel",
-                    "description": "<p>Krótka broń biała, trzymana w jednej ręce i używana do zadawania ciosów w walce wręcz. Może być również rzucona w przeciwnika.</p>"
+                    "description": "<p>Ta niewielka, jednoręczna broń biała służy do zadawania pchnięć w walce z bliska. Można nią również rzucać.</p>"
                 },
                 "dqW8DEKOG6jGfBeq": {
                     "name": "Mikstura Wypaczająca Ciało"
@@ -2408,19 +2408,19 @@
                 },
                 "Frightful Presence": {
                     "name": "Przerażająca Obecność",
-                    "description": "<p>90 feet. @Check[will|dc:38|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
+                    "description": "<p>90 stóp. @Check[will|dc:38|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
                 },
                 "Instinctive Teleportation": {
-                    "name": "Instinctive Teleportation",
-                    "description": "<p><strong>Trigger</strong> The thruneosaurus takes damage from a holy effect</p><hr /><p><strong>Effect</strong> The thruneosaurus teleports to an open space within 60 feet it can see, along with any creatures it has swallowed whole.</p>"
+                    "name": "Instynktowna Teleportacja",
+                    "description": "<p><strong>Wyzwalacz</strong> Thruneozaur otrzymuje obrażenia od świętego efektu.</p><hr /><p><strong>Efekt</strong> Thruneozaur teleportuje się na widoczne wolne miejsce w promieniu 60 stóp wraz ze wszystkimi stworzeniami, które połknął w całości.</p>"
                 },
                 "Hellfire Blast": {
-                    "name": "Hellfire Blast",
-                    "description": "<p>The thruneosaurus channels sulfurous hellfire in one of three ways. The thruneosaurus chooses the effect, but it can't make the same choice in two consecutive rounds.</p><ul><li><strong>Blistering Sun</strong> (divine, fire, unholy) The thruneosaurus ignites an orb of hellfire between its horns that radiates heat in a @Template[emanation|distance:30], dealing @Damage[2d8[persistent,fire]] damage.</li><li><strong>Choking Fumes</strong> (divine, poison, unholy) The thruneosaurus exhales a @Template[cone|distance:60] of sulfurous smoke that deals @Damage[6d8[poison]|options:area-damage] damage (@Check[fortitude|dc:38|traits:divine,poison,unholy|basic|options:area-effect] save). Creatures that fail their saves are @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2}.</li><li><strong>Fiery Beam</strong> (divine, fire, unholy) A @Template[line|distance:120] of hellish flame erupts from the thruneosaurus's eyes, dealing @Damage[6d10[fire]|options:area-damage] damage (@Check[reflex|dc:38|traits:divine,fire,unholy|basic|options:area-effect] save).</li></ul>"
+                    "name": "Wybuch Piekielnego Ognia",
+                    "description": "<p>Thruneozaur kieruje siarkowym ogniem piekielnym na jeden z trzech sposobów. Sam wybiera efekt, ale nie może wybrać tego samego w dwóch kolejnych rundach.</p><ul><li><strong>Palące Słońce</strong> (boski, ogień, nieświęty) Thruneozaur rozpala między rogami kulę ognia piekielnego, która promieniuje gorącem na obszarze @Template[emanation|distance:30], zadając @Damage[2d8[persistent,fire]] obrażeń.</li><li><strong>Duszące Opary</strong> (boski, trucizna, nieświęty) Thruneozaur wydycha na obszarze @Template[cone|distance:60] siarkowy dym, który zadaje @Damage[6d8[poison]|options:area-damage] obrażeń (@Check[fortitude|dc:38|traits:divine,poison,unholy|basic|options:area-effect]). Stworzenia, które poniosą porażkę w rzucie obronnym, zyskują stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}.</li><li><strong>Ognisty Promień</strong> (boski, ogień, nieświęty) Z oczu thruneozaura buchają piekielne płomienie, które na obszarze @Template[line|distance:120] zadają @Damage[6d10[fire]|options:area-damage] obrażeń (@Check[reflex|dc:38|traits:divine,fire,unholy|basic|options:area-effect]).</li></ul>"
                 },
                 "Trample": {
                     "name": "Tratowanie",
-                    "description": "<p>Huge or smaller, foot, @Check[reflex|dc:38|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>"
+                    "description": "<p>Wielki lub mniejszy, stopa, @Check[reflex|dc:38|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>"
                 },
                 "Grab": {
                     "name": "Złapanie"
@@ -2493,7 +2493,7 @@
                     "name": "Zaklęcia Skupienia Mnicha"
                 },
                 "Ghostly Fist": {
-                    "name": "Ghostly Fist"
+                    "name": "Widmowa Pięść"
                 },
                 "(Ghost) Rejuvenation": {
                     "name": "(Ghost) Rejuvenation",
@@ -2512,7 +2512,7 @@
                     "description": "<p><strong>Wymagania</strong> Wielki mistrz ma co najmniej 1 Punkt Skupienia</p><hr /><p><strong>Efekt</strong> Wielki mistrz rzuca @UUID[Compendium.pf2e.spells-srd.Item.Ovvflf5aFbmBxqq8]{Dotyk śmierci} (wydając 1 Punkt Skupienia, jak zwykle). Za każdym razem, gdy cel próbuje wykonać rzut obronny na Wytrwałość przeciwko temu <em>dotykowi śmierci</em>, mistrz otrzymuje @Damage[40] punktów obrażeń i zostaje na stałe @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1}. Jeśli cel odniesie krytyczny sukces, otrzymuje @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszenie 1}; jeśli odniesie sukces lub poniesie porażkę, stan ogłuszenia, który otrzymuje, zostaje zwiększony o 1, a wszelkie obrażenia, które otrzymuje, zostają zwiększone o 40.</p>"
                 },
                 "One-Millimeter Punch": {
-                    "name": "Atomowy Cios Pięścią",
+                    "name": "Cios z Odległości Milimetra",
                     "description": "<p><span class=\"action-glyph\">2</span> lub <span class=\"action-glyph\">3</span></p><hr /><p>Wielki mistrz wykonuje pojedynczy, starannie kontrolowany Atak bez broni, który zadaje 2 dodatkowe kości obrażeń lub 4 dodatkowe kości, jeśli wielki mistrz poświęcił na to 3 akcje. Jeśli zadaje to obrażenia celowi, wielki mistrz może zdecydować, że cel musi wykonać rzut obronny @Check[fortitude|dc:38].</p><hr /><p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na cel.</p>\n<p><strong>Sukces</strong> Cel zostaje cofnięty o 5 stóp do tyłu.</p>\n<p><strong>Porażka</strong> Cel zostaje cofnięty o 10 stóp.</p>\n<p><strong>Krytyczna Porażka</strong> Cel zostaje cofnięty o 10 stóp za każdą akcję, którą mistrz poświęcił na wykonanie Atomowego Ciosu Pięścią.</p>"
                 },
                 "Powerful Fists": {
@@ -2644,7 +2644,7 @@
         "Tenazki": {
             "name": "Tenazki",
             "blurb": "Male serpentfolk cultist",
-            "languagesDetails": "telepatia 100 stóp, prawdziwa mowa",
+            "languagesDetails": "telepatia 100 stóp, uniwersalna mowa",
             "items": {
                 "Divine Innate Spells": {
                     "name": "Boskie Zaklęcia Wrodzone"
@@ -2659,7 +2659,7 @@
                     "name": "Rozmycie (Tylko na siebie, do woli)"
                 },
                 "Harm (At Will)": {
-                    "name": "Krzywda (Do woli)"
+                    "name": "Krzywda (do woli)"
                 },
                 "Illusory Disguise (At Will)": {
                     "name": "Iluzoryczne Przebranie (do woli)"
@@ -3058,17 +3058,17 @@
             "blurb": "Variant giant tardigrade",
             "items": {
                 "Stylet": {
-                    "name": "Stylet"
+                    "name": "Sztylet Gębowy"
                 },
                 "Pincers": {
                     "name": "Pincers"
                 },
                 "Eyespots": {
-                    "name": "Eyespots",
+                    "name": "Plamki Oczne",
                     "description": "<p>A warpigrade can't see anything beyond 30 feet.</p>"
                 },
                 "Tun State": {
-                    "name": "Tun State",
+                    "name": "Stan Beczułki",
                     "description": "<p><strong>Trigger</strong> The warpigrade would be reduced to 0 Hit Points or would die due to starvation, suffocation, or similar environmental causes</p>\n<p><strong>Frequency</strong> once per week</p>\n<p><strong>Requirements</strong> The warpigrade isn't already in tun state</p><hr /><p><strong>Effect</strong> The warpigrade doesn't die but instead remains at 1 Hit Point and curls into a dry ball, called a tun. While in this tun state, the warpigrade is @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}, doesn't need to eat, drink, or breathe, and doubles its resistance to 20. It remains in tun state indefinitely until covered in significant amounts of water, at which point it begins to rehydrate, gaining regeneration 5. The regeneration persists until it reaches maximum Hit Points. The warpigrade then exits its tun state.</p>"
                 },
                 "Ingest Aspect": {
@@ -3076,7 +3076,7 @@
                     "description": "<p><strong>Requirements</strong> The warpigrade has a creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} with its pincers</p><hr /><p><strong>Effect</strong> The warpigrade makes a stylet Strike. If it succeeds, the warpigrade attempts to absorb some of the victim's essence. The creature attempts a @Check[fortitude|dc:33] save.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature becomes @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} or @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} (determine randomly) for 1 round. If the creature becomes clumsy, the warpigrade gains a +1 status bonus to its AC and Reflex save for 1 round; if the creature becomes enfeebled, the warpigrade instead gains the bonus to its attack and damage rolls.</p>\n<p><strong>Failure</strong> As success, except if the creature is already clumsy or enfeebled, the condition value and corresponding status bonus increase by 1 (to a maximum of 4), and the effect lasts for 1 minute.</p>\n<p><strong>Critical Failure</strong> As failure, except the condition value and status bonus increase by 2.</p>"
                 },
                 "Vacuum Mouth": {
-                    "name": "Vacuum Mouth",
+                    "name": "Zasysanie",
                     "description": "<p><strong>Requirements</strong> The warpigrade doesn't have a target @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}</p><hr /><p><strong>Effect</strong> The warpigrade draws in air with its mouth. All creatures in a @Template[cone|distance:20] must succeed at a @Check[reflex|dc:30|options:area-effect,forced-movement] save or be pulled adjacent to the warpigrade. The warpigrade chooses one creature that failed its save, Grabbing the target in its claws and making a stylet Strike.</p>"
                 },
                 "Grab": {
@@ -3378,7 +3378,7 @@
                     "name": "Speak with Animals (Reptiles Only, Constant)"
                 },
                 "Heal (At Will)": {
-                    "name": "Leczenie (Do woli)"
+                    "name": "Leczenie (do woli)"
                 },
                 "Spell Effect: Unfettered Movement": {
                     "name": "Efekt Zaklęcia: Nieskrępowany Ruch",
