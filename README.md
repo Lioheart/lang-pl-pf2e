@@ -211,6 +211,17 @@ W PF2e 8.7.2 występują rozbieżności, które mogą mieć znaczenie podczas gr
 - W **Chwytających Żuwaczkach** mrówek opis wskazuje Szał Żuwaczek zgodnie z wymaganiami akcji. W oryginale zdolność odsyła w tym miejscu do samej siebie.
 - **Pospiesznie Zastawione Pułapki** koboldów nakładają karę statusową –5 stóp do Szybkości podczas krwawienia. Rodzaj kary odpowiada regule `FlatModifier` w [efekcie pułapek](lang/pl/compendium/pf2e.bestiary-effects.json). W angielskim opisie akcji widnieje *enhancement penalty*.
 
+### Blog Paizo
+
+[Bestiariusz z bloga Paizo](lang/pl/compendium/pf2e.blog-bestiary.json) zawiera 31 kart i 297 osadzonych wpisów. Sprawdzono 181 opisów, siedem notatek publicznych i jedną prywatną, 111 odsyłaczy UUID, pięć odwołań do interfejsu oraz sześć podpisów rzutów po `#`. [Glosariusz](GLOSARIUSZ.md#blog-paizo) wyjaśnia gry słów z primaaprilisowych wpisów.
+
+W dwóch opisach w PF2e 8.7.2 brakuje nazw zdolności. W polskiej wersji uzupełniono je na podstawie kart i odpowiadających im atutów.
+
+- Po **Skuleniu się** Duhgik napastnik zyskuje na 24 godziny niewrażliwość na tę reakcję Duhgik.
+- Urok może zużyć dzienne użycie **Krystalicznego Pyłu**, aby zachować dzienne użycie **Wyprzedzającej Rekonfiguracji**.
+
+W opisach **Tłuszczu** i **Niewidzialnego Sługi** zachowano oryginalną treść nawiasów kwadratowych, w tym `[4 contiguous 5-foot squares]` i `[No Alignment]`. W księdze zaklęć Morlibinta podpisy odsyłaczy odpowiadają obecnym nazwom zaklęć, a lista przygotowanych zaklęć zachowuje starsze nazwy z karty.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

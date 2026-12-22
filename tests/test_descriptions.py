@@ -264,6 +264,37 @@ class DescriptionTests(unittest.TestCase):
             self.assertIn(rifles["items"][item]["name"], note)
         self.assertTrue(note.endswith(rifles["items"]["Bullet Smog"]["description"].removeprefix("<p>")))
 
+    def test_blog_bestiary_abilities(self):
+        entries = read(ROOT / "lang/pl/compendium/pf2e.blog-bestiary.json")["entries"]
+        families = read(ROOT / "glossary.json")["Bestiariusz – Słownik Zdolności Rodowych"]
+        warden = entries["Divine Warden of Brigh"]["items"]
+        for ability in ("Divine Destruction", "Divine Domain Spells", "Faith Bound",
+                        "Faithful Weapon", "Instrument of Faith"):
+            self.assertEqual(families[f"(Divine Warden) {ability}"], f"(Boski Strażnik) {warden[ability]['name']}")
+
+        feat = read(ROOT / "lang/pl/compendium/pf2e.feats-srd.json")["entries"]["Cringe"]
+        reaction = entries["Duhgik"]["items"]["Cringe"]
+        self.assertEqual(reaction["name"], feat["name"])
+        for ability in (feat, reaction):
+            self.assertIn(ability["name"], ability["description"])
+
+        # Trzy reakcje i opis przywołania wymieniają tę samą zdolność.
+        centaur = entries["Nonsequitaur"]["items"]
+        for ability in ("At Least That's Over", "Forget about Me?",
+                        "You Should Have Paid Attention to the Centaur", "MORE! CENTAURS!"):
+            self.assertIn(centaur["MORE! CENTAURS!"]["name"], centaur[ability]["description"])
+
+        cat = entries["Rt5rrmn"]["items"]
+        for name in ("b9000", "g7ujik", "Rt5rrmn Yyumn", "Yidsfh"):
+            self.assertEqual(cat[name]["name"], name)
+        self.assertIn(cat["g7ujik"]["name"], cat["Yidsfh"]["description"])
+        self.assertIn(cat["But I'm Adorable"]["name"], cat["Extra Reverberation"]["description"])
+
+        monk = entries["Zhang Yong"]["items"]
+        wraps = monk["+2 Axiomatic Striking Handwraps of Mighty Blows"]
+        self.assertEqual(wraps["rules"]["0"]["label"], wraps["rules"]["1"]["title"])
+        self.assertEqual(monk["Greater Ghost Charge"]["name"], monk["Ghost Charge (Greater)"]["name"])
+
     def test_repeated_bestiary_descriptions(self):
         # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.
         root = ROOT / "lang"

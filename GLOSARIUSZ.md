@@ -604,6 +604,23 @@ W nazwie `[Two Actions] Strumień Wody` zachowaj angielskie oznaczenie liczby ak
 
 W PF2e 8.7.2 polecenie `@Check[reflex|dc:21|basic]` wyświetla „Podstawowy rzut obronny (Refleks)”. W tekście obok polecenia wystarczy podać, kto wykonuje rzut. W podpisach rzutów odnawiających zionięcia odmieniaj nazwę zdolności, np. `[[/gmr 1d4 #Odnowienie Zionięcia Piekielnym Ogniem]]{1k4 rund}`.
 
+## Blog Paizo
+
+Nazwy 31 postaci i stworzeń z [bloga Paizo](lang/pl/compendium/pf2e.blog-bestiary.json) znajdziesz w dziale „Bestiariusz – Blog Paizo” w [indeksie EN → PL](glossary.json). W primaaprilisowych wpisach nazwy często pomagają zrozumieć żart.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Blarghest / Slack of Opportunity | Blarghest / Lenistwo Okazyjne | Gra słów nawiązująca do Ataku Okazyjnego. Przeciwnik traci ochotę na wykonanie akcji. |
+| Demom / Ground Target | Demama / Szlaban! | Stworzenie, które poniesie porażkę w rzucie obronnym, musi siedzieć w namiocie. |
+| Nonsequitaur / MORE! CENTAURS! | Nonsensotaur / WIĘCEJ! CENTAURÓW! | Trzy reakcje przywołują kolejnego nonsensotaura. Ten też może przywołać następnego. |
+| Floolf / Nosferotter | Puchowilk / Wydrampir | Szczeniąt puchowilka broni się za cenę życia. Wydrampir wydaje Pisk Zagłady. |
+| Weredigo / wendigo / hoodigo | Gdziedigo / wendigo / ktodigo | Cała trójka tworzy sabat. Udręka Gdziedigo utrudnia ofierze wybór dania. |
+| Wordsmith / Forge Onomatopoeia | Kowal Słów / Wykuwanie Onomatopei | Atak młotem wykuwa słowa takie jak „TRZASK!”. Atak dystansowy nosi nazwę „BRZDĘK!”. |
+| Quick Change | Szybka Przemiana | Chea przybiera postać hybrydową. Atut związany ze zmianą tożsamości ma osobną nazwę „Szybka Podmiana”. |
+| Divine Warden of Brigh / Clockwork Wand | Boski Strażnik Brigh / Mechaniczna Różdżka | Zdolności strażnika znajdziesz w słowniku zdolności rodowych pod hasłami z dopiskiem `(Divine Warden)`. Różdżka występuje jako przedmiot i jako zdolność. |
+
+Na karcie Rt5rrmna zachowaj pisownię `b9000`, `g7ujik`, `Rt5rrmn Yyumn` i `Yidsfh`. Opis Yidsfh odwołuje się do dwóch Ataków g7ujik. Dodatkowy Pogłos pozwala użyć reakcji „Ale ja jestem uroczy!” jeszcze raz.
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |
