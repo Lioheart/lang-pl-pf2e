@@ -252,6 +252,18 @@ W PF2e 8.7.2 klucz karty ma pisownię `Seldeg Bhedlis`. Pozostał bez zmian, aby
 
 Nazwy zdolności Brumesgartha pochodzą z karty Lisza Pokrytego Runami w [Księdze Umarłych](lang/pl/compendium/pf2e.book-of-the-dead-bestiary.json). Opisy zachowują parametry z przygody. [Glosariusz](GLOSARIUSZ.md#szpony-tyrana) wyjaśnia m.in. różnice między oboma mostami i sposobami wyboru ofiary.
 
+### Korona Króla Koboldów
+
+[Bestiariusz Korony Króla Koboldów](lang/pl/compendium/pf2e.crown-of-the-kobold-king-bestiary.json) zawiera 27 kart postaci i stworzeń oraz 15 zagrożeń. Sprawdzono 228 osadzonych wpisów, w tym 156 opisów, oraz 10 notatek publicznych. Zachowano 122 odsyłacze UUID i 3 odwołania do interfejsu. Wszystkie trzy podpisy rzutów po `#` przetłumaczono na polski.
+
+W PF2e 8.7.2 kilka opisów wymaga uwzględnienia kontekstu karty.
+
+- **Stół do Ćwiartowania** ma Pancerz Konstruktu. W angielskim opisie dwukrotnie pojawia się ożywiona zbroja. Polski opis odnosi się do stołu i zachowuje Twardość 8 oraz spadek KP do 18.
+- **Drazmorg Potępiony** jest zmorą. W ostatnim zdaniu Wyssania Życia w oryginale pojawia się `wraith` zamiast `wight`. W przekładzie zachowano ten sam rodzaj nieumarłego w całej zdolności.
+- **Thoqqua** ma na karcie tylko Atak dziobem, choć Krytyczny Zapłon w źródle wymaga trafienia krytycznego Atakiem ciałem. Przekład zachowuje zapisany warunek. O zastosowaniu zdolności przy ataku dziobem decyduje MG.
+
+[Glosariusz](GLOSARIUSZ.md#korona-króla-koboldów) zestawia dawne nazwy zaklęć z aktualnymi nazwami w odsyłaczach Merlokrepa i Narlynarka.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

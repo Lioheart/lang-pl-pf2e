@@ -21,6 +21,7 @@ REVIEWED_BESTIARIES = (
     "blood-lords-bestiary",
     "book-of-the-dead-bestiary",
     "claws-of-the-tyrant-bestiary",
+    "crown-of-the-kobold-king-bestiary",
 )
 
 # Osobne działy zachowują różne znaczenia tego samego angielskiego hasła.

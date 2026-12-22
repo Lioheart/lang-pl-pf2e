@@ -381,6 +381,31 @@ class DescriptionTests(unittest.TestCase):
             for ability in ("Divine Destruction", "Faithful Weapon", "Instrument of Faith"):
                 self.assertEqual(warden[ability]["name"], families[f"(Divine Warden) {ability}"].split(") ", 1)[1])
 
+    def test_crown_of_the_kobold_king_abilities(self):
+        root = ROOT / "lang/pl/compendium"
+        entries = read(root / "pf2e.crown-of-the-kobold-king-bestiary.json")["entries"]
+        glossary = read(ROOT / "glossary.json")
+        edgewatch = read(root / "pf2e.agents-of-edgewatch-bestiary.json")["entries"]
+        for creature in ("Grick", "Vargouille"):
+            self.assertEqual(entries[creature]["name"], edgewatch[creature]["name"])
+
+        # Dwa warianty niewskrzeszonego mają te same nazwy, ale różne warunki użycia zdolności.
+        mistake = read(root / "pf2e.bastion-of-blasphemies-bestiary.json")["entries"]["The Mistake"]
+        disciples = entries["The Disciples"]
+        for ability in ("Rise Again", "Agonized Howl", "Awful Approach"):
+            self.assertEqual(disciples["items"][ability]["name"], mistake["items"][ability]["name"])
+        self.assertIn("#Odnowienie Wycia Męki]]", disciples["items"]["Agonized Howl"]["description"])
+        self.assertIn("#Odnowienie Odrażającego Podejścia]]", disciples["items"]["Awful Approach"]["description"])
+
+        spawn = entries["Drazmorg The Damned"]["items"]["Wight Spawn"]
+        self.assertIn("{" + spawn["name"] + "}", spawn["description"])
+        self.assertIn("#Przemiana w " + spawn["name"] + "]]", spawn["description"])
+
+        # Karta króla zachowuje starszą nazwę. Odsyłacz prowadzi do zaklęcia po remasterze.
+        king = entries["King Merlokrep"]["items"]
+        self.assertEqual(king["Magic Missile"]["name"], "Magiczny Pocisk")
+        self.assertIn("{" + glossary["Zaklęcia"]["Force Barrage"] + "}", king["Signature Spells"]["description"])
+
     def test_repeated_bestiary_descriptions(self):
         # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.
         root = ROOT / "lang"

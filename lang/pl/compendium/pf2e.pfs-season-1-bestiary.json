@@ -1487,14 +1487,14 @@
                 },
                 "Final Spite": {
                     "name": "Ostateczna Złośliwość",
-                    "description": "<p><strong>Trigger</strong> The wight is reduced to 0 Hit Points.</p>\n<hr />\n<p><strong>Effect</strong> The wight makes a Strike before being destroyed. It doesn't gain any temporary HP from drain life on this Strike.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Liczba PW zmory spada do 0.</p>\n<hr />\n<p><strong>Efekt</strong> Zmora wykonuje Atak, zanim ulegnie zniszczeniu. Przy tym Ataku nie zyskuje tymczasowych PW z Wyssania Życia.</p>"
                 },
                 "Drain Life": {
                     "name": "Wyssanie Życia",
                     "description": "<p>When the wight damages a living creature with its claw Strike, the wight gains 3 temporary Hit Points and the creature must succeed at a @Check[fortitude|dc:17|options:inflicts:drained] save or become @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}. Further damage dealt by the wraith increases the amount of drain by 1 on a failed save to a maximum of drained 4.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.LRIYUFQ7FE9H4RWD]{Effect: Drain Life}</p>"
                 },
                 "Wight Spawn": {
-                    "name": "Pomiot Zjawy",
+                    "name": "Pomiot Zmory",
                     "description": "<p>A living humanoid slain by a wight's claw Strike rises as a wight after [[/gmr 1d4 #rounds]]{1d4 rounds}.</p>\n<p>This wight spawn is under the command of the wight that killed it. It doesn't have Drain Life or and becomes @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} for as long as it is a wight spawn. If the creator of the wight spawn dies, the wight spawn becomes a full-fledged, autonomous wight; it regains its free will, gains Drain Life and Wight Spawn, and is no longer clumsy.</p>"
                 }
             }
@@ -5589,7 +5589,7 @@
                 },
                 "Consume Flesh": {
                     "name": "Pożarcie Ciała",
-                    "description": "<p><strong>Requirements</strong> The ghoul is adjacent to the corpse of a creature that died within the last hour.</p>\n<hr />\n<p><strong>Effect</strong> The ghoul devours a chunk of the corpse and regains @Damage[3d6[healing]] Hit Points.</p>\n<p>It can regain Hit Points from any given corpse only once.</p>"
+                    "description": "<p><strong>Wymagania</strong> Ghul sąsiaduje ze zwłokami stworzenia, które zmarło w ciągu ostatniej godziny.</p>\n<hr />\n<p><strong>Efekt</strong> Ghul pożera kawałek zwłok i odzyskuje @Damage[3d6[healing]] PW.</p>\n<p>Z tych samych zwłok może odzyskać PW tylko raz.</p>"
                 },
                 "Ghast Fever": {
                     "name": "Gorączka Ghastów",

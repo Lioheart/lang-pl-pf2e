@@ -666,6 +666,21 @@ Nazwy 42 kart ze [Szponów Tyrana](lang/pl/compendium/pf2e.claws-of-the-tyrant-b
 | Undead Murder / Swarming Hunger | Stado Nieumarłych Wron / Głód Stada | Słowo `murder` oznacza tu stado wron. W opisie ataku występują dzioby i szpony. |
 | Twist of Fate / Reorder Reality | Zrządzenie Losu / Przekształcenie Rzeczywistości | Ponowne zasilenie rytuału przez Seldega wyzwala reakcję zagrożenia. |
 
+## Korona Króla Koboldów
+
+Nazwy 42 kart z [Korony Króla Koboldów](lang/pl/compendium/pf2e.crown-of-the-kobold-king-bestiary.json) znajdziesz w dziale „Bestiariusz – Korona Króla Koboldów” w [indeksie EN → PL](glossary.json).
+
+| EN | PL | Użycie |
+|---|---|---|
+| Dark Talon Kobold / Flying Talon | Kobold z plemienia Mrocznego Szponu / Latający Szpon | Latający Szpon występuje jako broń i dwa ataki. Wszystkie trzy wpisy mają osobne identyfikatory. |
+| Ashen Guardian / Shadow Spawn / Steal Shadow | Popielny Strażnik / Cienisty Pomiot / Kradzież Cienia | Pomiot powstaje z cienia oderwanego od żywego stworzenia. |
+| Drazmorg The Damned / Drain Life / Wight Spawn | Drazmorg Potępiony / Wyssanie Życia / Pomiot Zmory | Podpis rzutu `#Przemiana w Pomiot Zmory` określa czas do powstania pomiotu. |
+| Id Ooze / Pseudopod | Szlam Id / Nibynóżka | Świadomy szlam id potrafi wydawać rozkazy bezmyślnym szlamom. |
+| The Disciples / Unrisen | Uczniowie / Niewskrzeszony | Uczniowie to jedno stworzenie. Ponowne Powstanie, Wycie Męki i Odrażające Podejście występują też na karcie Pomyłki w Bastionie Bluźnierstw. |
+| Obscured Pitfalls / Pitfall / Trip | Zamaskowane Doły / Wpadnięcie do Dołu / Potknięcie | Duży dół grozi upadkiem z wysokości, mały grozi skręceniem kostki. Akcja Atletyki o nazwie `Trip` to „Przewracanie”. |
+| Magic Missile / Force Barrage | Magiczny Pocisk / Salwa Mocy | Pierwsza nazwa widnieje na liście zaklęć Merlokrepa. Druga odpowiada celowi odsyłacza w Zaklęciach Popisowych. |
+| Wand of Spider Climb / Gecko Grip | Różdżka Pajęczej Wspinaczki / Chwyt Gekona | Różdżka Narlynarka zachowuje dawną nazwę. W opisie odsyła do obecnego zaklęcia. |
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |

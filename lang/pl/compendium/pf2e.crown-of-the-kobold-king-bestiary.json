@@ -1,5 +1,5 @@
 {
-    "label": "Bestiariusz – Crown of the Kobold King",
+    "label": "Bestiariusz – Korona Króla Koboldów",
     "mapping": {
         "name": "name",
         "publicNotes": "system.details.publicNotes",
@@ -34,8 +34,8 @@
     },
     "entries": {
         "Albino Giant Bat": {
-            "name": "Albino Giant Bat",
-            "blurb": "Variant giant bat",
+            "name": "Olbrzymi Nietoperz Albinos",
+            "blurb": "Wariant olbrzymiego nietoperza",
             "items": {
                 "Fangs": {
                     "name": "Kły"
@@ -44,19 +44,19 @@
                     "name": "Skrzydła"
                 },
                 "Echolocation (Precise) 40 feet": {
-                    "name": "Echolokacja (Precyzyjne) 40 stóp",
-                    "description": "<p>Nietoperz może używać słuchu jako precyzyjnego zmysłu w wymienionym zakresie.</p>"
+                    "name": "Echolokacja (Precyzyjna) 40 stóp",
+                    "description": "<p>W podanym zasięgu nietoperz może używać słuchu jako zmysłu precyzyjnego.</p>"
                 },
                 "Wing Thrash": {
                     "name": "Łopot Skrzydeł",
-                    "description": "<p><strong>Trigger</strong> An adjacent enemy damages the giant bat.</p>\n<hr />\n<p><strong>Effect</strong> The bat makes one or two wing Strikes-one against the triggering creature and one against another adjacent creature.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Sąsiadujący wróg zadaje obrażenia olbrzymiemu nietoperzowi.</p>\n<hr />\n<p><strong>Efekt</strong> Nietoperz wykonuje jeden lub dwa Ataki skrzydłami. Pierwszy kieruje przeciwko stworzeniu, które wyzwoliło reakcję, a drugi przeciwko innemu sąsiadującemu stworzeniu.</p>"
                 }
             }
         },
         "Ashen Guardian": {
-            "name": "Ashen Guardian",
-            "publicNotes": "<p>Tajemniczy nieumarli znani jako cienie czają się w ciemnych miejscach i żywią się tymi, którzy zbytnio oddalają się od światła. Ci, którzy pertraktują z cieniami, zazwyczaj trzymając je na dystans za pomocą świecącej broni, mogą poznać wielkie sekrety, ponieważ są idealnymi szpiegami.</p>",
-            "blurb": "Variant Shadow",
+            "name": "Popielny Strażnik",
+            "publicNotes": "<p>Tajemniczy nieumarli zwani cieniami czają się w mroku i żywią tymi, którzy zapuszczą się zbyt daleko od światła. Cienie są znakomitymi szpiegami, toteż kto zdoła nawiązać z nimi pertraktacje, może poznać pilnie strzeżone tajemnice. Podczas rozmowy zwykle trzyma się je na dystans za pomocą świetlistej broni.</p>",
+            "blurb": "Wariant cienia",
             "items": {
                 "Shadow Hand": {
                     "name": "Cienista Dłoń"
@@ -67,7 +67,7 @@
                 },
                 "Shadow Spawn": {
                     "name": "Cienisty Pomiot",
-                    "description": "<p>Kiedy cień istoty zostanie wydarty przez Kradzież Cienia, to staje się on @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.clzHAfegb9Rn6DOe]{Cienistym Pomiotem} pod dowództwem cienia, który go stworzył. Ten pomiot cienia nie posiada zdolności Kradzież Cienia i jest stale oraz nieuleczalnie @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2}. Jeśli istota, od której pochodzi cienisty pomiot, zginie, to pomiot stanie się pełnoprawnym, autonomicznym cieniem. Jeśli istota pozbędzie się stanu @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony}, to jej cień powraca do niej, a cienisty pomiot zostaje unicestwiony.</p>"
+                    "description": "<p>Gdy Kradzież Cienia odrywa cień od stworzenia, powstaje z niego @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.clzHAfegb9Rn6DOe]{Cienisty Pomiot} pod rozkazami cienia, który go stworzył. Cienisty pomiot nie ma zdolności Kradzież Cienia i na stałe zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2}, którego nie można wyleczyć. Jeśli stworzenie, od którego oderwano pomiot, umrze, pomiot staje się pełnoprawnym, niezależnym cieniem. Jeśli stworzenie utraci stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony}, jego cień do niego wraca, a cienisty pomiot znika.</p>"
                 },
                 "Slink in Shadows": {
                     "name": "Przemykanie w Cieniach",
@@ -75,43 +75,43 @@
                 },
                 "Steal Shadow": {
                     "name": "Kradzież Cienia",
-                    "description": "<p><strong>Wymagania</strong> Cień trafił żywą istotę Atakiem Cienistej Dłoni podczas swojej poprzedniej akcji.</p>\n<hr />\n<p><strong>Efekt</strong> Cień przyciąga cień celu, sprawiając, że istota jest @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiona 1}. Kumuluje się to z innymi osłabieniami spowodowanymi przez cienie, do maksymalnie Osłabienia 4. Jeśli zwiększy to wartość Osłabienia istoty do 3 lub więcej, cień celu zostanie oddzielony od jego ciała. Osłabienie spowodowane Kradzieżą Cienia zmniejsza się o 1 co godzinę.</p>"
+                    "description": "<p><strong>Wymagania</strong> W ramach poprzedniej akcji cień trafił żywe stworzenie Atakiem cienistą dłonią.</p>\n<hr />\n<p><strong>Efekt</strong> Nieumarły szarpie cień celu, przez co stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1}. Wartość tego stanu sumuje się z wartościami stanu Osłabiony wywołanego przez inne cienie, maksymalnie do stanu Osłabiony 4. Jeśli wartość stanu Osłabiony wzrośnie w ten sposób do 3 lub więcej, cień celu oddziela się od jego ciała. Wartość stanu Osłabiony wywołanego Kradzieżą Cienia maleje o 1 co godzinę.</p>"
                 }
             }
         },
         "Avalanche Doors": {
-            "name": "Avalanche Doors",
-            "hpDetails": "BT 25",
-            "disable": "<p>@Check[thievery|dc:22] (trained) to detach the trigger from the doors and lock them in place</p>",
+            "name": "Miażdżące Wrota",
+            "hpDetails": "PU 25",
+            "disable": "<p>@Check[thievery|dc:22] (trening), by odłączyć mechanizm wyzwalający od wrót i zablokować je w miejscu.</p>",
             "stealth": "<p>(ekspert)</p>",
-            "descriptionHazard": "<p>The double door is a false door; when triggered, the door slams downward like a drawbridge to crush anyone standing before it.</p>",
+            "descriptionHazard": "<p>Dwuskrzydłowe wrota są atrapą. Po uruchomieniu pułapki opadają niczym most zwodzony, by zmiażdżyć wszystkich, którzy przed nimi stoją.</p>",
             "items": {
                 "Topple Forward": {
-                    "name": "Topple Forward",
-                    "description": "<p><strong>Trigger</strong> Someone attempts to open the doors, or the doors take enough damage to become broken;</p>\n<p><strong>Effect</strong> The heavy metal doors are spring-loaded to slam downward, dropping like a drawbridge to smash all creatures in a @Template[square|distance:10]{10-foot-square} before the doors. All creatures in this area must attempt a @Check[reflex|dc:21|options:area-effect,damaging-effect,inflicts:immobilized,inflicts:prone] save.</p><hr /><p><strong>Critical Success</strong> The creature lurches to the side and takes no damage-move the creature to a square of the creature's choice adjacent to the trap's area of effect.</p>\n<p><strong>Success</strong> The creature takes @Damage[3d8[bludgeoning]] damage and is pushed into an adjacent square just outside the trap's area.</p>\n<p><strong>Failure</strong> The creature takes @Damage[6d8[bludgeoning]] damage, is pushed into an adjacent square just outside the trap's area, and falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} in that square.</p>\n<p><strong>Critical Failure</strong> The creature takes @Damage[12d8[bludgeoning]] damage and is knocked prone. The heavy doors pin the creature to the ground, @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Immobilizing} it ([[/act escape dc=22]]). A non-immobilized character can lift the doors by Forcing them open with a successful @Check[athletics|dc:22] check so that an immobilized character can crawl to safety.</p>"
+                    "name": "Upadek w Przód",
+                    "description": "<p><strong>Wyzwalacz</strong> Ktoś próbuje otworzyć wrota lub otrzymują one dość obrażeń, by zyskać stan Popsuty.</p>\n<p><strong>Efekt</strong> Ciężkie metalowe wrota opadają pod naporem sprężyn jak most zwodzony. Miażdżą wszystkie stworzenia na obszarze w kształcie @Template[square|distance:10]{kwadratu o boku 10 stóp} tuż przed wrotami. Wszystkie stworzenia na tym obszarze muszą wykonać rzut obronny @Check[reflex|dc:21|options:area-effect,damaging-effect,inflicts:immobilized,inflicts:prone].</p><hr /><p><strong>Krytyczny Sukces</strong> Stworzenie uskakuje w bok i nie otrzymuje obrażeń. Przesuń je na wybrane przez nie pole sąsiadujące z obszarem działania pułapki.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje @Damage[3d8[bludgeoning]] obrażeń i zostaje wypchnięte na sąsiednie pole tuż poza obszarem pułapki.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje @Damage[6d8[bludgeoning]] obrażeń, zostaje wypchnięte na sąsiednie pole tuż poza obszarem pułapki i zyskuje na tym polu stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje @Damage[12d8[bludgeoning]] obrażeń i zyskuje stan Przewrócony. Ciężkie wrota przygniatają je do podłoża, przez co zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} ([[/act escape dc=22]]). Postać bez stanu Unieruchomiony może podnieść wrota dzięki udanemu testowi @Check[athletics|dc:22] w ramach akcji Siłowe Otwarcie. Pozwala to unieruchomionej postaci odczołgać się w bezpieczne miejsce.</p>"
                 }
             }
         },
         "Charge of the Spear Legion": {
-            "name": "Charge of the Spear Legion",
-            "disable": "<p>@Check[thievery|dc:20] to deactivate the triggering pressure plate near the northern door</p>",
-            "reset": "<p>After 1 minute, the chamber rights itself and resets the trap.</p>",
+            "name": "Szarża Legionu Włóczników",
+            "disable": "<p>@Check[thievery|dc:20], by unieszkodliwić płytę naciskową przy północnych drzwiach, która uruchamia pułapkę.</p>",
+            "reset": "<p>Po upływie 1 minuty komnata wraca do poziomu, a pułapka ponownie się uzbraja.</p>",
             "stealth": "<p>(ekspert)</p>",
-            "descriptionHazard": "<p>When triggered, the room lurches suddenly on its side, causing those in the room to slide down toward the double line of spears on the west wall while the statues on the east slide down on a pulley-and-roller system to smash into the victims.</p>",
+            "descriptionHazard": "<p>Po uruchomieniu pułapki komnata gwałtownie przechyla się na bok. Wszyscy w środku zsuwają się ku dwóm rzędom włóczni na zachodniej ścianie. Jednocześnie ze wschodniej strony na ofiary suną posągi zawieszone na układzie bloczków i rolek.</p>",
             "items": {
                 "Shift Sideways": {
-                    "name": "Shift Sideways",
-                    "description": "<p><strong>Trigger</strong> A Small or larger creature approaches within 15 feet of the double door to area <strong>D9</strong>.</p>\n<p><strong>Effect</strong> The entire room rotates, its west half descending as its right half rises, forming a 45º slope down to the west. All creatures in the room fall @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} and slide toward the west wall (a creature adjacent to the north or south wall can attempt to arrest this fall with a DC 20 check to @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycenie Krawędzi}) and take @Damage[(2d6 + 5)[piercing]] damage (@Check[reflex|dc:20|basic]) as they land among the spears. At the same time, the warhammer-wielding statues to the east slide downward on chains to smash into the lower wall; each person in the trap is subjected to a sliding statue Strike.</p>"
+                    "name": "Przechył na Bok",
+                    "description": "<p><strong>Wyzwalacz</strong> Małe lub większe stworzenie zbliża się na 15 stóp lub mniej do dwuskrzydłowych drzwi prowadzących do obszaru <strong>D9</strong>.</p>\n<p><strong>Efekt</strong> Cała komnata się obraca. Jej zachodnia połowa opada, a wschodnia się unosi, przez co podłoga nachyla się pod kątem 45° ku zachodowi. Wszystkie stworzenia w komnacie zyskują stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} i zsuwają się ku zachodniej ścianie (stworzenie sąsiadujące z północną lub południową ścianą może spróbować powstrzymać upadek, wykonując test o ST 20 w ramach akcji @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycenie Krawędzi}). Gdy wpadają na włócznie, otrzymują @Damage[(2d6 + 5)[piercing]] obrażeń (@Check[reflex|dc:20|basic]). Jednocześnie ze wschodniej strony komnaty zsuwają się po łańcuchach posągi dzierżące młoty bojowe i uderzają w niżej położoną ścianę. Każda osoba w pułapce staje się celem Ataku sunącego posągu.</p>"
                 },
                 "Sliding Statue": {
-                    "name": "Sliding Statue"
+                    "name": "Sunący Posąg"
                 }
             }
         },
         "Cilios": {
             "name": "Cilios",
             "publicNotes": "<p>Większość mumii powstała z woli okrutnych i samolubnych panów, którzy chcieli, by po śmierci strzegły ich grobowców przed intruzami. Tradycyjny sposób tworzenia mumii strażnika wymaga wiele pracy i okrucieństwa. Zaczyna się na długo przed śmiercią nieszczęśnika, którego czeka przemiana. Zgodnie z rytuałem ofiarę pozbawia się pożywnego jadła. Zamiast niego podaje się jej osobliwe przyprawy, środki konserwujące i trucizny, które mają przyspieszyć wysychanie ciała. W ostatnich stadiach mumifikacji ofiara nie może się poruszyć, ale z bolesną jasnością zdaje sobie sprawę ze wszystkiego, co się z nią dzieje. Usuwa się jej zbędne już wnętrzności, po czym owija ją pogrzebowymi bandażami i składa w sarkofagu obłożonym nekromantycznymi zaklęciami. Tam czeka na intruzów, którzy mogą się pojawić dopiero w odległej przyszłości. Istnieją oczywiście inne sposoby, by stworzyć mumię strażnika z ciała osoby już zmarłej. Ci jednak, którzy pragną, by tacy plugawi nieumarli strzegli ich po śmierci, często uważają uzyskane w ten sposób mumie za gorsze. Ich zdaniem nieodzowną częścią zabiegu jest męka umierania podczas mumifikacji.</p>\n<p>Bez względu na sposób powstania mumia strażnik to więcej niż pusta powłoka z ciała i kości. Zachowuje wypaczone strzępy dawnego umysłu. Z dawnego życia pozostaje jej tylko tyle wspomnień, by podsycać gniew i zawiść wobec tych, którzy nadal żyją. Przez stulecia oczekiwania w krypcie na okazję do działania ten palący gniew wciąż narasta. Gdy więc rabusie grobowców lub poszukiwacze przygód budzą mumie strażników, większość z nich nie cofnie się przed niczym, by urządzić upragnioną rzeź.</p>\n<hr />\n<p>W wielu kulturach mumifikuje się zmarłych w dobrej wierze. Nieumarłe mumie powstają jednak za sprawą plugawych rytuałów, zwykle po to, by pełnić wieczną, czujną straż.</p>",
-            "blurb": "Variant male mummy guardian",
+            "blurb": "Mężczyzna, wariant mumii strażnika",
             "hpDetails": "leczenie pustką",
             "languagesDetails": "dowolny pradawny język",
             "items": {
@@ -123,14 +123,14 @@
                     "description": "<p>30 stóp. Żywe stworzenia mają stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}, dopóki przebywają w aurze rozpaczy mumii strażnika. Na tym obszarze nie mogą w naturalny sposób otrząsnąć się ze strachu, ale pozbywają się go natychmiast po opuszczeniu aury. Gdy stworzenie po raz pierwszy wchodzi na ten obszar, musi wykonać rzut obronny @Check[will|dc:22] (z uwzględnieniem kary wynikającej ze stanu Przestraszony). W razie porażki zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} na 1 rundę. Następnie stworzenie zyskuje tymczasową niewrażliwość na 24 godziny.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.1bOSJ2LbEC28aI9f]{Efekt: Rozpacz}</p>"
                 },
                 "Blinding Rot": {
-                    "name": "Blinding Rot",
-                    "description": "<p>Cilios's fist Strikes expose those they damage to blinding rot. This disease and any damage from it can't be healed until this curse is removed. A creature killed by blinding rot turns to dust and can't be resurrected except by a 7th-rank @UUID[Compendium.pf2e.spells-srd.Item.kqhPt9344UkcGVYO]{Wskrzeszenie} ritual or similar magic.</p>\n<p><strong>Saving Throw</strong> @Check[fortitude|dc:22]</p>\n<hr />\n<p><strong>Stage 1</strong> carrier with no ill effect (1 minute)</p>\n<p><strong>Stage 2</strong> @Damage[4d6[void]] damage and @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} (1 day)</p>\n<p><strong>Stage 3</strong> @Damage[4d6[void]] damage and @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} (1 day)</p>"
+                    "name": "Oślepiająca Zgnilizna",
+                    "description": "<p>Stworzenia, którym Cilios zadaje obrażenia Atakami pięścią, są narażone na oślepiającą zgniliznę. Dopóki nie usunie się tej klątwy, nie można wyleczyć choroby ani zadanych przez nią obrażeń. Stworzenie zabite przez oślepiającą zgniliznę obraca się w pył. Można je wskrzesić wyłącznie za pomocą rytuału @UUID[Compendium.pf2e.spells-srd.Item.kqhPt9344UkcGVYO]{Wskrzeszenie} 7. rangi lub podobnej magii.</p>\n<p><strong>Rzut obronny</strong> @Check[fortitude|dc:22]</p>\n<hr />\n<p><strong>Stadium 1</strong> bezobjawowe nosicielstwo (1 minuta)</p>\n<p><strong>Stadium 2</strong> @Damage[4d6[void]] obrażeń i stan @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} (1 dzień)</p>\n<p><strong>Stadium 3</strong> @Damage[4d6[void]] obrażeń i stan @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} (1 dzień)</p>"
                 }
             }
         },
         "Dark Talon Kobold": {
-            "name": "Dark Talon Kobold",
-            "blurb": "Kobold rogue",
+            "name": "Kobold z plemienia Mrocznego Szponu",
+            "blurb": "Kobold, łotr",
             "skills": {
                 "crafting": {
                     "special": {
@@ -143,7 +143,7 @@
             "items": {
                 "nSVMCPyncRPXu4Zo": {
                     "name": "Latający Szpon",
-                    "description": "<p>This weapon consists of a three-pronged barbed hook attached to a length of chain. It can be used as a melee weapon to stab at foes or hurled as a ranged weapon. Some kobolds are particularly fond of using flying talons, especially as a sort of badge of office above those who serve them.</p>"
+                    "description": "<p>Latający szpon to trójzębny hak z zadziorami przymocowany do łańcucha. Można nim zadawać pchnięcia w walce wręcz lub miotać nim na odległość. Niektórzy koboldzi szczególnie upodobali sobie tę broń, zwłaszcza jako oznakę władzy nad podwładnymi.</p>"
                 },
                 "jctpBQWuFFttiT6k": {
                     "name": "Latający Szpon"
@@ -153,20 +153,20 @@
                 },
                 "No Retreat": {
                     "name": "Bez Odwrotu",
-                    "description": "<p><strong>Frequency</strong> once per day</p>\n<p><strong>Requirement</strong> The Dark Talon kobold is adjacent to at least one enemy, and the Dark Talon has fewer than 12 Hit Points</p><hr /><p><strong>Effect</strong> The Dark Talon shrieks in fury and regains @Damage[2d6[healing]] Hit Points.</p>"
+                    "description": "<p><strong>Częstotliwość</strong> raz dziennie</p>\n<p><strong>Wymagania</strong> Kobold z plemienia Mrocznego Szponu sąsiaduje z co najmniej jednym wrogiem i ma mniej niż 12 PW.</p><hr /><p><strong>Efekt</strong> Kobold wrzeszczy z wściekłości i odzyskuje @Damage[2d6[healing]] PW.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>A Dark Talon kobold deals an additional 1d6 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} creatures.</p>"
+                    "description": "<p>Kobold z plemienia Mrocznego Szponu zadaje stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dodatkowo 1k6 obrażeń precyzyjnych.</p>"
                 }
             }
         },
         "Darkmantle": {
-            "name": "Darkmantle",
-            "publicNotes": "<p>These dark blue or black mollusk-like creatures have a similar appearance to an octopus, save that they have only six tentacles, all of which are connected by a thick leathery shroud. While darkmantle aren't a particularly good climber, they excel at clinging and can clutch onto a cave roof for days, patiently waiting to ambush any prey that walks below them with a disorienting blob of darkness. When clinging to a cave roof, and with their bulbous red eyes closed down to squints, darkmantles in ambush look similar to stalactites. Their preferred hunting method works best on creatures without darkvision, so they frequent ruins aboveground or shallow caves not far from the outside world. When darkmantles sense prey, they shed darkness down onto their prey before dropping away from the ceiling to flap quickly down to their victim, whereupon these beasts clutch and squeeze with their thick, muscular tentacles. Despite the shape of darkmantles, their bodies's texture is more like thick leather or even rubber-they can't cause damage with their spike-shaped bodies by dropping down onto other creatures.</p>\n<p>Darkmantles have a swift life cycle-their young grow to maturity in a matter of months, and most of these creatures die of old age after living for only a few years. As a result, generations of darkmantles quickly accrue, and over the years, they've developed a similarly rapid propensity to adapt to new locations. Aquatic caverns, for example, might be infested with darkmantles that can swim instead of fly; on the other hand, icy caverns would've led to darkmantles that developed white or pale blue colorations, and these specimens might produce blasts of obscuring fog instead of darkness. The deepest, darkest reaches of the Darklands are rumored to host darkmantles of incredible size, capable of smothering multiple human-sized victims simultaneously. These deep-dwelling darkmantles have the capacity to shed more powerful darkness that can plunge even creatures with darkvision into inky blackness- darkness in which these deep-dwelling creatures can, of course, still see well within.</p>",
+            "name": "Mroczny Płaszcz",
+            "publicNotes": "<p>Te granatowe lub czarne stworzenia o cechach mięczaków przypominają ośmiornice, mają jednak tylko sześć macek połączonych grubą, skórzastą błoną. Mroczne płaszcze kiepsko się wspinają, ale znakomicie trzymają się podłoża. Potrafią całymi dniami wisieć u sklepienia jaskini, cierpliwie czekając, aż pod nimi przejdzie zdobycz, którą zaskoczą i zdezorientują kłębem ciemności. Gdy tak czatują, przywierając do sklepienia i mrużąc wyłupiaste czerwone oczy, do złudzenia przypominają stalaktyty. Ten sposób polowania najlepiej sprawdza się w starciu ze stworzeniami pozbawionymi widzenia w ciemności, dlatego mroczne płaszcze często zasiedlają ruiny na powierzchni lub płytkie jaskinie blisko wyjścia. Gdy mroczny płaszcz wyczuje zdobycz, spowija ją mrokiem, po czym odrywa się od sklepienia i szybko sfruwa ku ofierze. Oplata ją grubymi, umięśnionymi mackami i ściska. Choć ciało mrocznego płaszcza ma kształt kolca, w dotyku przypomina grubą skórę, a nawet gumę. Samym upadkiem na inne stworzenie nie może więc zadać mu obrażeń.</p>\n<p>Cykl życiowy mrocznych płaszczy jest krótki. Młode osiągają dojrzałość w ciągu kilku miesięcy, a większość osobników umiera ze starości już po kilku latach. Pokolenia szybko następują po sobie, a z biegiem lat mroczne płaszcze nauczyły się równie szybko przystosowywać do nowych siedlisk. Zalane pieczary mogą się na przykład roić od mrocznych płaszczy, które zamiast latać potrafią pływać. W jaskiniach lodowych wykształciły się z kolei białe lub bladobłękitne odmiany, które czasem zamiast mroku wyrzucają z siebie kłęby gęstej mgły. Podobno w najgłębszych i najmroczniejszych zakątkach Mrocznych Ziem żyją mroczne płaszcze tak ogromne, że potrafią udusić naraz kilka ofiar wielkości człowieka. Roztaczają tak nieprzeniknioną ciemność, że nawet stworzenia z widzeniem w ciemności ogarnia atramentowa czerń. Same mroczne płaszcze z głębin widzą w niej oczywiście doskonale.</p>",
             "items": {
                 "Tentacles": {
-                    "name": "Tentacles"
+                    "name": "Macki"
                 },
                 "Tremorsense (Precise) 60 feet": {
                     "name": "Wyczucie Drgań (Precyzyjne) 60 stóp"
@@ -176,39 +176,39 @@
                     "description": "<p>@Damage[1d8[bludgeoning]] obrażeń, @Check[fortitude|dc:17|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
                 },
                 "Shed Darkness": {
-                    "name": "Shed Darkness",
-                    "description": "<p>The darkmantle sheds an inky blob of black fluid from the folds of its body. It can shed this blob horizontally to a distance of up to 30 feet, or simply let it fall up to 120 feet below itself (shed darkness that falls more than 120 feet before striking a surface evaporates without effect). When the blob of darkness lands, it explodes into a @Template[burst|distance:10] of darkness that prevents light from penetrating or emanating within the area. Light doesn't enter this area, and any non-magical light sources, such as a torch or lantern, don't emanate any light while inside the area, even if their light radius would extend beyond the darkness. This also suppresses magical light of 1st level or lower but has no effect on magical light from 2nd-rank or higher spells. From the outside, it appears as a globe of pure darkness. The darkmantle can't shed darkness again for 24 hours.</p>"
+                    "name": "Wyrzut Ciemności",
+                    "description": "<p>Z fałd ciała mrocznego płaszcza wydobywa się kropla czarnej jak atrament cieczy. Mroczny płaszcz może wystrzelić ją poziomo na odległość do 30 stóp lub po prostu pozwolić jej spaść do 120 stóp w dół (jeśli kropla ciemności spadnie o więcej niż 120 stóp, zanim uderzy w jakąś powierzchnię, wyparuje bez żadnego efektu). Przy uderzeniu kropla eksploduje, wypełniając obszar @Template[burst|distance:10] ciemnością, która nie przepuszcza światła ani nie pozwala go emitować. Światło nie przenika do tego obszaru, a niemagiczne źródła światła, takie jak pochodnia czy latarnia, nie świecą w jego obrębie, nawet jeśli ich światło sięgałoby poza obszar ciemności. Ciemność tłumi też magiczne światło 1. poziomu lub niższego, ale nie wpływa na magiczne światło zaklęć 2. lub wyższej rangi. Z zewnątrz wygląda jak kula nieprzeniknionego mroku. Mroczny płaszcz nie może ponownie użyć Wyrzutu Ciemności przez 24 godziny.</p>"
                 }
             }
         },
         "Dismemberment Table": {
-            "name": "Dismemberment Table",
-            "blurb": "Variant animated object",
-            "acDetails": "18 when broken",
+            "name": "Stół do Ćwiartowania",
+            "blurb": "Wariant ożywionego przedmiotu",
+            "acDetails": "18 przy stanie Popsuty",
             "items": {
                 "Blade": {
                     "name": "Ostrze"
                 },
                 "Strap": {
-                    "name": "Strap"
+                    "name": "Pas"
                 },
                 "Construct Armor (Hardness 8)": {
                     "name": "Pancerz Konstruktu (Twardość 8)",
-                    "description": "<p>Podobnie jak zwykłe przedmioty, ożywiony pancerz posiada Twardość. Redukuje ona wszelkie obrażenia, które pancerz otrzymuje, o wartość równą Twardości. Gdy Punkty Wytrzymałości ożywionego pancerza zostaną zredukowane do mniej niż połowy lub natychmiast po otrzymaniu obrażeń w wyniku trafienia krytycznego, konstrukcja jego pancerza pęka, a Klasa Pancerza zostaje zredukowana do 18.</p>"
+                    "description": "<p>Ożywiony stół ma Twardość tak jak zwykłe przedmioty. Zmniejsza ona wszystkie otrzymywane przez niego obrażenia o swoją wartość. Gdy liczba PW ożywionego stołu spadnie poniżej połowy maksimum lub gdy otrzyma on obrażenia od trafienia krytycznego, pancerz konstruktu natychmiast pęka, a Klasa Pancerza stołu spada do 18.</p>"
                 },
                 "Haunted": {
                     "name": "Nawiedzony",
-                    "description": "<p>The dismemberment table is powered by unquiet spirits, and it takes damage from vitality energy as if it were undead. Vitality energy bypasses the table's hardness.</p>"
+                    "description": "<p>Stół do ćwiartowania napędzają niespokojne duchy. Otrzymuje on obrażenia od energii witalności, jakby był nieumarłym. Energia witalności omija Twardość stołu.</p>"
                 },
                 "Disabling Strike": {
-                    "name": "Disabling Strike",
-                    "description": "<p>The dismemberment table attempts a blade Strike on a single target that it has @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}. If this Strike hits, the blade cuts deep into one of the target's limbs. The target must attempt a @Check[fortitude|dc:22|options:damaging-effect,inflicts:clumsy] save.</p><hr /><p><strong>Critical Success</strong> The creature suffers no additional effect.</p>\n<p><strong>Success</strong> The creature takes @Damage[1d6[bleed]] damage.</p>\n<p><strong>Failure</strong> The creature takes @Damage[2d6[bleed]] damage and is @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1}. This clumsy condition ends once the creature is restored to full Hit Points.</p>\n<p><strong>Critical Failure</strong> As failure, but @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2}.</p>"
+                    "name": "Okaleczający Atak",
+                    "description": "<p>Stół do ćwiartowania próbuje wykonać Atak ostrzem przeciwko jednemu celowi, który ma względem niego stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}. Przy trafieniu ostrze wbija się głęboko w jedną z kończyn celu. Cel musi wykonać rzut obronny @Check[fortitude|dc:22|options:damaging-effect,inflicts:clumsy].</p><hr /><p><strong>Krytyczny Sukces</strong> Stworzenie nie odczuwa dodatkowych skutków.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje @Damage[1d6[bleed]] obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje @Damage[2d6[bleed]] obrażeń i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1}. Stan Niezdarny ustępuje, gdy stworzenie odzyska wszystkie PW.</p>\n<p><strong>Krytyczna Porażka</strong> Jak w przypadku porażki, ale stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2}.</p>"
                 }
             }
         },
         "Drazmorg The Damned": {
-            "name": "Drazmorg The Damned",
-            "blurb": "Male variant wight necromancer",
+            "name": "Drazmorg Potępiony",
+            "blurb": "Nekromanta, wariant zmory",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Arcane Prepared Spells": {
@@ -266,19 +266,19 @@
                 },
                 "Final Spite": {
                     "name": "Ostateczna Złośliwość",
-                    "description": "<p><strong>Trigger</strong> The wight is reduced to 0 Hit Points.</p>\n<hr />\n<p><strong>Effect</strong> The wight makes a Strike before being destroyed. It doesn't gain any temporary HP from drain life on this Strike.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Liczba PW zmory spada do 0.</p>\n<hr />\n<p><strong>Efekt</strong> Zmora wykonuje Atak, zanim ulegnie zniszczeniu. Przy tym Ataku nie zyskuje tymczasowych PW z Wyssania Życia.</p>"
                 },
                 "Drain Life": {
                     "name": "Wyssanie Życia",
-                    "description": "<p>When the wight damages a living creature with its claw Strike, the wight gains 3 temporary Hit Points and the creature must succeed at a @Check[fortitude|dc:25|options:inflicts:drained] save or become @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}. Further damage dealt by the wraith increases the amount of drain by 1 on a failed save to a maximum of drained 4.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.LRIYUFQ7FE9H4RWD]{Effect: Drain Life}</p>"
+                    "description": "<p>Gdy zmora zada żywemu stworzeniu obrażenia Atakiem pazurem, zyskuje 3 tymczasowe PW, a stworzenie musi wykonać rzut obronny @Check[fortitude|dc:25|options:inflicts:drained]. W razie porażki zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 1}. Ilekroć zmora ponownie zada stworzeniu obrażenia, porażka w rzucie obronnym zwiększa wartość stanu Wysączony o 1, maksymalnie do stanu Wysączony 4.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.LRIYUFQ7FE9H4RWD]{Efekt: Wyssanie Życia}</p>"
                 },
                 "Raise Bone Wall": {
-                    "name": "Raise Bone Wall",
-                    "description": "<p><strong>Frequency</strong> once per day</p>\n<p><strong>Requirements</strong> Drazmorg is in the Lower Vault of Droskar's Crucible</p><hr /><p><strong>Effect</strong> Drazmorg draws upon the necromantic energy that infuses the area and causes a tangled wall of bones to rise from the ground. The wall is 5 feet thick, 10 feet wide, and 10 feet tall; once created, it's permanent until Drazmorg uses this ability again, whereupon a previously created bone wall (such as the one at area <strong>G2</strong>) crumbles. The bone wall has AC 10, Hardness 10, and 25 Hit Points. It's immune to critical hits and precision damage, and it heals damage to itself at a rate of @Damage[2d6[healing]]{2d6 Hit Points} at the end of a round. Everything on each side of the wall has greater cover from creatures on the opposite side, and the wall can't be moved through. A destroyed section of the wall of bones can be moved through freely and no longer heals damage. A creature caught in a space when a bone wall is created must attempt a @Check[reflex|dc:25|options:damaging-effect,inflicts:prone] save.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected, and the bone wall fails to form in any square occupied by that creature.</p>\n<p><strong>Success</strong> The creature is forced into an adjacent square of its choice as the bone wall forms in its previous space.</p>\n<p><strong>Failure</strong> As success, but the creature is also knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>\n<p><strong>Critical Failure</strong> As failure, but the creature also takes @Damage[4d6[piercing],4d6[bludgeoning]] damage from the force of being struck by the bone wall.</p>"
+                    "name": "Wzniesienie Ściany Kości",
+                    "description": "<p><strong>Częstotliwość</strong> raz dziennie</p>\n<p><strong>Wymagania</strong> Drazmorg znajduje się w Dolnym Skarbcu Tygla Droskara.</p><hr /><p><strong>Efekt</strong> Drazmorg czerpie z nekromantycznej energii przenikającej to miejsce i sprawia, że z ziemi wyrasta ściana ze splecionych kości. Ma ona 5 stóp grubości, 10 stóp szerokości i 10 stóp wysokości. Ściana istnieje do chwili, gdy Drazmorg ponownie użyje tej zdolności. Wówczas poprzednio utworzona ściana kości (na przykład ta w obszarze <strong>G2</strong>) rozsypuje się. Ściana kości ma KP 10, Twardość 10 i 25 PW. Jest niewrażliwa na trafienia krytyczne i obrażenia precyzyjne, a na koniec każdej rundy odzyskuje @Damage[2d6[healing]]{2k6 PW}. Wszystko po obu stronach ściany ma większą osłonę przed stworzeniami po przeciwnej stronie. Ściana jest nieprzekraczalna. Zniszczony odcinek ściany nie odzyskuje już PW i można przez niego swobodnie przechodzić. Stworzenie na polu, na którym powstaje ściana kości, musi wykonać rzut obronny @Check[reflex|dc:25|options:damaging-effect,inflicts:prone].</p><hr /><p><strong>Krytyczny Sukces</strong> Efekt nie działa na stworzenie, a ściana kości nie powstaje na żadnym z zajmowanych przez nie pól.</p>\n<p><strong>Sukces</strong> Stworzenie zostaje wypchnięte na wybrane przez siebie sąsiednie pole, a ściana kości powstaje w miejscu, które zajmowało.</p>\n<p><strong>Porażka</strong> Jak w przypadku sukcesu, ale stworzenie zyskuje też stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>\n<p><strong>Krytyczna Porażka</strong> Jak w przypadku porażki, ale stworzenie otrzymuje też @Damage[4d6[piercing],4d6[bludgeoning]] obrażeń od uderzenia ściany kości.</p>"
                 },
                 "Wight Spawn": {
-                    "name": "Pomiot Zjawy",
-                    "description": "<p>A living humanoid slain by a wight's claw Strike rises as a @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.DBTbqI9QQRtlJwWh]{Wight Spawn} after [[/gmr 1d4 #Wight Spawn Transformation]]{1d4 rounds}. This wight spawn is under the command of the wight that killed it. It doesn't have Drain Life or Wight Spawn and becomes @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} for as long as it is a wight spawn. If the creator of the wight spawn dies, the wight spawn becomes a full-fledged, autonomous wight; it regains its free will, gains Drain Life and Wight Spawn, and is no longer clumsy.</p>"
+                    "name": "Pomiot Zmory",
+                    "description": "<p>Żywy humanoid zabity Atakiem pazurem zmory powstaje jako @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.DBTbqI9QQRtlJwWh]{Pomiot Zmory} po upływie [[/gmr 1d4 #Przemiana w Pomiot Zmory]]{1k4 rund}. Pomiot podlega rozkazom zmory, która go zabiła. Dopóki jest pomiotem zmory, nie ma zdolności Wyssanie Życia ani Pomiot Zmory i pozostaje w stanie @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2}. Gdy jego stwórczyni zginie, pomiot staje się w pełni samodzielną zmorą. Odzyskuje wolną wolę, zyskuje zdolności Wyssanie Życia i Pomiot Zmory oraz traci stan Niezdarny.</p>"
                 },
                 "Academia Lore": {
                     "name": "Wiedza Akademicka"
@@ -287,7 +287,7 @@
         },
         "Edgrin Galesong": {
             "name": "Edgrin Galesong",
-            "blurb": "Male halfling bard",
+            "blurb": "Niziołek, bard",
             "items": {
                 "Occult Spontaneous Spells": {
                     "name": "Okultystyczne Zaklęcia Spontaniczne"
@@ -344,17 +344,17 @@
                     "description": "<p>Ciskasz w cel znajdującym się w zasięgu luźnym przedmiotem o Masie 1 lub mniejszej, którego nikt nie trzyma ani nie nosi. Wykonaj rzut na atak zaklęciem przeciwko celowi. Jeśli trafisz, zadajesz obrażenia obuchowe, kłute lub cięte, zależnie od rodzaju przedmiotu. Obrażenia wynoszą 1k6 plus modyfikator twojego atrybutu rzucania zaklęć. Cechy i właściwości magiczne przedmiotu nie wpływają na atak ani na obrażenia.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zadajesz podwójne obrażenia.</p>\n<p><strong>Sukces</strong> Zadajesz pełne obrażenia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1k6.</p>"
                 },
                 "Broken Lute": {
-                    "name": "Broken Lute"
+                    "name": "Popsuta Lutnia"
                 },
                 "Dirty Clothes": {
-                    "name": "Dirty Clothes"
+                    "name": "Brudne Ubranie"
                 },
                 "Fist": {
                     "name": "Pięść"
                 },
                 "niCrZquLisStvyev": {
                     "name": "Wiedza Barda",
-                    "description": "<p>Edgrin can Recall Knowledge on any subject with a +7 modifier.</p>"
+                    "description": "<p>Edgrin może Przywoływać Wiedzę na dowolny temat z modyfikatorem +7.</p>"
                 },
                 "nlOFCMECKU352pNf": {
                     "name": "Wiedza Barda"
@@ -362,36 +362,36 @@
             }
         },
         "Explosive Crystal Spheres": {
-            "name": "Explosive Crystal Spheres",
-            "hpDetails": "BT 27",
-            "disable": "<p>@Check[thievery|dc:25] (expert) to locate and deface tiny activation runes located at one of the six locations that spawn crystal spheres, or @Check[arcana|dc:28] (expert) or @Check[occultism|dc:28] (expert) to manipulate the magical energy at one of those locations to render the spheres inert, or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (3rd rank; counteract DC 22) to counteract one of the crystal sphere spawn points</p>",
-            "routine": "<p>(6 actions) On each of the trap's actions, a crystal sphere that hasn't yet taken an action during the turn either flies 25 feet toward the closest creature in the Outer Ring (if no creature is within 25 feet), or it attacks a visible creature within 25 feet (the crystal spheres can sense targets via darkvision). If a crystal sphere attacks a target, that target takes @Damage[1d6[force]] damage (@Check[reflex|dc:24|basic]) as the sphere hits them and bursts. A creature can be attacked by multiple spheres in a turn, but a sphere always targets the closest target. Once a sphere attacks and bursts, it vanishes but respawns at its spawn point at the start of the next turn and continues its routine. A sphere that has been destroyed or had its spawn point disabled vanishes and doesn't continue to respawn and attack, and the trap loses 1 action for each sphere destroyed or disabled in this way.</p>",
+            "name": "Wybuchowe Kryształowe Kule",
+            "hpDetails": "PU 27",
+            "disable": "<p>@Check[thievery|dc:25] (ekspert), by odnaleźć i zatrzeć drobne runy aktywujące w jednym z sześciu miejsc, w których pojawiają się kryształowe kule, @Check[arcana|dc:28] (ekspert) lub @Check[occultism|dc:28] (ekspert), by tak pokierować magiczną energią w jednym z tych miejsc, aby unieszkodliwić kule, albo @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (3. ranga, ST przeciwdziałania 22), by przeciwdziałać magii jednego z tych miejsc.</p>",
+            "routine": "<p>(6 akcji) W ramach każdej akcji pułapki działa jedna kryształowa kula, która w tej turze nie wykonała jeszcze akcji. Jeśli w promieniu 25 stóp nie ma żadnego stworzenia, kula leci 25 stóp w stronę najbliższego stworzenia w Zewnętrznym Pierścieniu. W przeciwnym razie atakuje widoczne stworzenie w odległości do 25 stóp (kule mają widzenie w ciemności). Atakująca kula uderza w cel i wybucha, zadając mu @Damage[1d6[force]] obrażeń (@Check[reflex|dc:24|basic]). Każda kula zawsze wybiera najbliższy cel, więc w jednej turze kilka kul może zaatakować to samo stworzenie. Po ataku i wybuchu kula znika. Na początku następnej tury pojawia się ponownie w swoim punkcie początkowym i kontynuuje rutynę. Jeśli ktoś zniszczy kulę lub unieszkodliwi jej punkt początkowy, kula znika, przestaje się odradzać i już nie atakuje. Za każdą tak zniszczoną lub unieszkodliwioną kulę pułapka traci 1 akcję.</p>",
             "stealth": "<p>(ekspert)</p>",
-            "descriptionHazard": "<p>Shimmering, glyph-graven, two-foot-diameter crystalline spheres shimmer and condense in the air, launching with explosive force at intruders.</p>",
+            "descriptionHazard": "<p>W powietrzu z migotliwej poświaty wyłaniają się kryształowe kule o średnicy dwóch stóp. Na ich powierzchni wyryto glify. Kule z ogromną siłą wystrzeliwują w stronę intruzów.</p>",
             "items": {
                 "Manifest Crystal Sphere": {
-                    "name": "Manifest Crystal Sphere",
-                    "description": "<p><strong>Trigger</strong> Three or more creatures remain in the Outer Ring for 6 seconds or longer;</p>\n<p><strong>Effect</strong> Six spheres of crystal, each measuring 2 feet in diameter, manifest from thin air and begin quickly floating toward intruders. A sphere manifests at each of the points on the map indicated with a small numeral (labeled 1 through 6); the trap then rolls initiative.</p>"
+                    "name": "Pojawienie się Kryształowej Kuli",
+                    "description": "<p><strong>Wyzwalacz</strong> Co najmniej trzy stworzenia pozostają w Zewnętrznym Pierścieniu przez 6 sekund lub dłużej.</p>\n<p><strong>Efekt</strong> Znikąd wyłania się sześć kryształowych kul o średnicy 2 stóp każda. Kule szybko suną w powietrzu ku intruzom. W każdym z punktów oznaczonych na mapie małą cyfrą (od 1 do 6) pojawia się jedna kula. Następnie pułapka wykonuje rzut na inicjatywę.</p>"
                 }
             }
         },
         "Falling Debris": {
             "name": "Spadające Odłamki",
-            "disable": "<p>@Check[thievery|dc:17] to disarm the trap through a cracked-open door, or <span class=\"action-glyph\">3</span> Interact to open the door slowly without triggering the trap</p>",
-            "descriptionHazard": "<p>A net filled with stones and a small anvil crashes down on someone who steps into the room.</p>",
+            "disable": "<p>@Check[thievery|dc:17], by rozbroić pułapkę przez uchylone drzwi, lub <span class=\"action-glyph\">3</span> Interakcja, by powoli otworzyć drzwi bez uruchamiania pułapki.</p>",
+            "descriptionHazard": "<p>Na osobę wchodzącą do pomieszczenia spada sieć wypełniona kamieniami i małym kowadłem.</p>",
             "items": {
                 "Drop Debris": {
-                    "name": "Drop Debris",
-                    "description": "<p><strong>Trigger</strong> A creature opens the door without taking care to avoid triggering the trap;</p>\n<p><strong>Effect</strong> The net drops a dozen hefty stones and a small but quite hard anvil onto the creature, inflicting @Damage[3d6[bludgeoning]] damage (@Check[reflex|dc:17|basic]). The sound of this trap going off alerts Gurtlekep in area <strong>C8</strong>.</p>"
+                    "name": "Zrzucenie Odłamków",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie nieostrożnie otwiera drzwi, uruchamiając pułapkę.</p>\n<p><strong>Efekt</strong> Z sieci spada na stworzenie tuzin ciężkich kamieni i małe, lecz bardzo twarde kowadło, zadając @Damage[3d6[bludgeoning]] obrażeń (@Check[reflex|dc:17|basic]). Hałas uruchomionej pułapki alarmuje Gurtlekepa w obszarze <strong>C8</strong>.</p>"
                 }
             }
         },
         "Foolish Hunter": {
-            "name": "Foolish Hunter",
+            "name": "Nieroztropny Łowca",
             "items": {
                 "Hip flasks": {
-                    "name": "Hip flasks",
-                    "description": "<p>Filled with cheap ale and wine</p>"
+                    "name": "Piersiówki",
+                    "description": "<p>Napełnione tanim piwem i winem.</p>"
                 },
                 "BW1Ne4PM0I1tZcvG": {
                     "name": "Sztylet"
@@ -400,8 +400,8 @@
                     "name": "Krótki Łuk"
                 },
                 "Slightly Drunk": {
-                    "name": "Slightly Drunk",
-                    "description": "<p>When first encountered, the hunters are slightly drunk and take a -1 penalty to all checks until they sober up.</p>"
+                    "name": "Lekko Pijany",
+                    "description": "<p>Podczas pierwszego spotkania łowcy są lekko pijani. Dopóki nie wytrzeźwieją, otrzymują karę –1 do wszystkich testów.</p>"
                 },
                 "Hunting Lore": {
                     "name": "Wiedza o Myślistwie"
@@ -410,7 +410,7 @@
         },
         "Grick": {
             "name": "Grik",
-            "publicNotes": "<p>Przypominające robaki griki sieją postrach w jaskiniach i tunelach, w których żyją, czając się w pobliżu ruchliwych podziemnych korytarzy lub podziemnych miast, by w odpowiednim momencie wyskoczyć z ciemności i schwytać ofiarę. Ofiary grik rzadko zjadaj na miejscu. Zamiast tego griki zaciągają świeże pożywienie do swojej kryjówki w ciasnej norze lub wysoko na półce jaskiniowej, gdzie spożywają swoje łupy małymi kęsami, w swoim własnym tempie.</p>\n<p>Pochodzenie grików pozostaje nieznane. Chociaż stworzenia te dysponują podstawową inteligencją, nie mają żadnej struktury społecznej, o której można by mówić. Większość grików spotyka się pojedynczo. Nawet w tych przypadkach, gdy nieszczęśni podróżnicy napotykają kilka grików w małych grupach, nie wydaje się, by te griki komunikowały się lub współpracowały; zamiast tego każdy z nich atakuje indywidualny cel i wycofuje się ze swoją zdobyczą, gdy tylko uda mu się pokonać przeciwnika. Griki są sprawnymi drapieżnikami, a ponadto posiadają dziwnie odporną na broń skórę, co czyni je szczególnie niebezpiecznymi dla nieprzygotowanych. Wielu początkujących poszukiwaczy przygód padło ofiarą ataków grików tylko dlatego, że nie byli w stanie zadać tym stworzeniom obrażeń swoją niemagiczną bronią. Ci, którzy znają griki (zwłaszcza krasnoludy, morlokowie i xulgathowie), wiedzą, że najlepszą strategią radzenia sobie z nimi, gdy nie ma się dostępu do magicznej broni, jest wycofanie się i czekanie na potężniejsze lub magiczne posiłki.</p>\n<p>Griki wykorzystują swoje ciemne ubarwienie i umiejętność wspinania się po ścianach, by pozostać niewidocznymi, dopóki nie będą gotowe do przeprowadzenia zasadzki. Zdarza się, że gdy w danym rejonie zaczyna brakować pożywienia, griki wychodzą na powierzchnię i przemierzają dzikie tereny w poszukiwaniu ofiar, jednak takie wyprawy podejmują niemal zawsze z konieczności i trwają one tylko tyle, ile zajmuje im znalezienie wejść do nowych podziemnych legowisk. Stworzenia te preferują ciemność i komfort dachu nad głową; unikają otwartego nieba i robią wszystko, by między nimi a pustą otchłanią nad głową znajdowała się osłona drzew, niskich chmur lub budynków.</p>\n<p>Niektóre społeczności z Krain Mroku próbowały wykorzystywać griki jako strażników, a nawet zwierzęta juczne, ale ich inteligencja – co najwyżej przeciętna – wystarcza im, by uparcie opierać się próbom „wytrenowania”, a nawet żywić do nich urazę. Najlepszym, na co mogą sobie pozwolić większość społeczności, jest dbanie o zadowolenie grikiego strażnika poprzez zapewnienie mu dobrego wyżywienia i komfortowych warunków.</p>",
+            "publicNotes": "<p>Robakowate griki sieją postrach w jaskiniach i tunelach, które zamieszkują. Czatują w pobliżu uczęszczanych podziemnych przejść i miast, gotowe w każdej chwili wychynąć z mroku i porwać zdobycz. Rzadko pożerają ofiary na miejscu. Świeży łup wloką do legowiska w ciasnej norze lub na wysoko położonej półce skalnej w pieczarze. Tam bez pośpiechu zjadają go kęs po kęsie.</p>\n<p>Pochodzenie grików pozostaje zagadką. Choć stworzenia te wykazują zaczątki inteligencji, trudno u nich mówić o jakiejkolwiek organizacji społecznej. Najczęściej spotyka się je pojedynczo. Nawet gdy pechowi wędrowcy natkną się na kilka grików naraz, nic nie wskazuje na to, by bestie porozumiewały się ze sobą lub współdziałały. Każda wybiera sobie jedną ofiarę, atakuje ją i wycofuje się ze zdobyczą, gdy tylko powali przeciwnika. Griki są sprawnymi drapieżnikami, a ich skóra wykazuje niezwykłą odporność na ciosy bronią, przez co są szczególnie groźne dla nieprzygotowanych podróżnych. Wielu początkujących poszukiwaczy przygód padło ofiarą grików tylko dlatego, że niemagiczna broń nie mogła ich zranić. Ci, którzy dobrze znają te stworzenia, zwłaszcza krasnoludy, morloki i xulgathy, wiedzą, że gdy brak magicznej broni, najlepiej się wycofać i poczekać na wsparcie silniejszych sojuszników lub kogoś władającego magią.</p>\n<p>Ciemne ubarwienie i zdolność wspinania się po ścianach pozwalają grikom pozostać w ukryciu aż do chwili ataku z zasadzki. Gdy w okolicy zabraknie pożywienia, griki czasem wychodzą na powierzchnię i przemierzają dzicz w poszukiwaniu zdobyczy. Niemal zawsze zmusza je do tego konieczność. Wracają pod ziemię, gdy tylko znajdą wejście do nowego legowiska. Najlepiej czują się w mroku, pod osłoną skalnego stropu. Unikają otwartego nieba i robią wszystko, by od bezkresnej pustki nad głową oddzielały je korony drzew, niskie chmury lub dachy budynków.</p>\n<p>Niektóre ludy Mrocznych Ziem próbowały wykorzystać griki jako strażników, a nawet zwierzęta juczne. Choć griki nie grzeszą rozumem, mają go dość, by uparcie opierać się próbom „tresury”, a nawet żywić urazę do treserów. Większość ludów może co najwyżej zadbać o to, by grik pełniący straż był syty i miał wygodne legowisko.</p>",
             "languagesDetails": "nie mówi w żadnym języku",
             "skills": {
                 "stealth": {
@@ -429,14 +429,14 @@
                     "name": "Macka"
                 },
                 "Gripping Tentacle": {
-                    "name": "Chwytne Macki",
-                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie znajdujące się w zasięgu grika wykonuje akcję ruchu lub opuszcza pole podczas wykonywanej akcji ruchu</p>\n<p><strong>Efekt</strong> Grik wykonuje atak macką na cel. Jeśli atak zakończy się trafieniem krytycznym, a czynnością wyzwalającą była akcja ruchu, grik przerywa tę akcję.</p>"
+                    "name": "Chwytna Macka",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie w zasięgu grika wykonuje akcję ruchu lub opuszcza pole w trakcie takiej akcji.</p>\n<p><strong>Efekt</strong> Grik wykonuje Atak macką przeciwko celowi. Jeśli trafi krytycznie, a reakcję wyzwoliła akcja ruchu, grik przerywa tę akcję.</p>"
                 }
             }
         },
         "Grimbal": {
             "name": "Grimbal",
-            "blurb": "Male dwarf ghost",
+            "blurb": "Duch krasnoluda",
             "hpDetails": "leczenie pustką, odrodzenie",
             "items": {
                 "Ghostly Hand": {
@@ -447,17 +447,17 @@
                 },
                 "Rejuvenation": {
                     "name": "Odrodzenie",
-                    "description": "<p>Restoring Grimbal's head from area <strong>F4</strong> to his remains in this room allows him to move on to the afterlife.</p>"
+                    "description": "<p>Grimbal może odejść w zaświaty, gdy ktoś przyniesie jego głowę z obszaru <strong>F4</strong> i połączy ją z resztą szczątków w tym pomieszczeniu.</p>"
                 },
                 "Drain Mind": {
-                    "name": "Drain Mind",
-                    "description": "<p>When Grimbal damages a living creature with his ghostly hand Strike, the ghost gains 5 temporary Hit Points, and the creature must succeed at a @Check[will|dc:24|options:inflicts:stupefied] save or become @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1}. Further damage dealt by the ghost increases this stupefied value by 1 on a failed save to a maximum of stupefied 4. Each time a creature affected by drain mind gets a full night's rest, decrease its stupefied value caused by drain mind by 1.</p>"
+                    "name": "Wyssanie Umysłu",
+                    "description": "<p>Gdy Grimbal zada żywemu stworzeniu obrażenia Atakiem widmową ręką, duch zyskuje 5 tymczasowych PW, a stworzenie musi wykonać rzut obronny @Check[will|dc:24|options:inflicts:stupefied]. W razie porażki zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}. Ilekroć duch ponownie zada stworzeniu obrażenia, porażka w rzucie obronnym zwiększa wartość stanu Ogłupiony o 1, maksymalnie do stanu Ogłupiony 4. Po każdej pełnej nocy odpoczynku stworzenia objętego Wyssaniem Umysłu zmniejsz o 1 wartość stanu Ogłupiony wywołanego przez tę zdolność.</p>"
                 }
             }
         },
         "Gurtlekep": {
             "name": "Gurtlekep",
-            "blurb": "Male kobold lookout",
+            "blurb": "Kobold, wartownik",
             "skills": {
                 "crafting": {
                     "special": {
@@ -483,18 +483,18 @@
                     "name": "Sztylet"
                 },
                 "Knife 'n Run": {
-                    "name": "Knife 'n Run",
-                    "description": "<p><strong>Requirements</strong> Gurtlekep is adjacent to at least one enemy and holds a dagger in a hand</p>\n<hr />\n<p><strong>Effect</strong> Gurtlekep Strides up to his Speed plus 5 feet and then attempts a ranged Strike with his held dagger. He must end this movement in a space that isn't adjacent to any enemy.</p>"
+                    "name": "Bieg i Rzut Sztyletem",
+                    "description": "<p><strong>Wymagania</strong> Gurtlekep sąsiaduje z co najmniej jednym wrogiem i trzyma w dłoni sztylet.</p>\n<hr />\n<p><strong>Efekt</strong> Gurtlekep wykonuje Bieg na odległość do swojej Szybkości powiększonej o 5 stóp, a następnie próbuje wykonać Atak dystansowy trzymanym sztyletem. Musi zakończyć ruch na polu, które nie sąsiaduje z żadnym wrogiem.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Gurtlekep deals an additional 1d6 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} creatures.</p>"
+                    "description": "<p>Gurtlekep zadaje stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dodatkowo 1k6 obrażeń precyzyjnych.</p>"
                 }
             }
         },
         "Hymmir Urath": {
             "name": "Hymmir Urath",
-            "blurb": "Male human barbarian ghoul",
+            "blurb": "Ghul, za życia człowiek i barbarzyńca",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Jaws": {
@@ -505,19 +505,19 @@
                 },
                 "Consume Flesh": {
                     "name": "Pożarcie Ciała",
-                    "description": "<p><strong>Requirements</strong> The ghoul is adjacent to the corpse of a creature that died within the last hour.</p>\n<hr />\n<p><strong>Effect</strong> The ghoul devours a chunk of the corpse and regains @Damage[3d6[healing]] Hit Points.</p>\n<p>It can regain Hit Points from any given corpse only once.</p>"
+                    "description": "<p><strong>Wymagania</strong> Ghul sąsiaduje ze zwłokami stworzenia, które zmarło w ciągu ostatniej godziny.</p>\n<hr />\n<p><strong>Efekt</strong> Ghul pożera kawałek zwłok i odzyskuje @Damage[3d6[healing]] PW.</p>\n<p>Z tych samych zwłok może odzyskać PW tylko raz.</p>"
                 },
                 "Ghoul Fever": {
                     "name": "Gorączka Ghuli",
                     "description": "<p><strong>Rzut obronny</strong> @Check[fortitude|dc:22]</p>\n<hr />\n<p><strong>Stadium 1</strong> bezobjawowe nosicielstwo (1 dzień)</p>\n<p><strong>Stadium 2</strong> @Damage[2d6[void]] obrażeń i odzyskiwanie o połowę mniej PW z każdego leczenia (1 dzień)</p>\n<p><strong>Stadium 3</strong> jak w stadium 2 (1 dzień)</p>\n<p><strong>Stadium 4</strong> @Damage[2d6[void]] obrażeń i brak korzyści z leczenia (1 dzień)</p>\n<p><strong>Stadium 5</strong> jak w stadium 4 (1 dzień)</p>\n<p><strong>Stadium 6</strong> śmierć i powstanie jako @UUID[Compendium.pf2e.pathfinder-bestiary.Actor.LHHgGSs0ELCR4CYK]{Ghul} o najbliższej północy.</p>"
                 },
                 "Gnaw and Chew": {
-                    "name": "Gnaw and Chew",
-                    "description": "<p><strong>Requirements</strong> Hymmir is in a hungry rage</p>\n<hr />\n<p><strong>Effect</strong> Hymmir attempts a jaws Strike. If he hits, he chews at his target and inflicts an additional 1d6 slashing damage. Hymmir regains @Damage[3d6[healing]] Hit Points.</p>"
+                    "name": "Gryzienie i Żucie",
+                    "description": "<p><strong>Wymagania</strong> Hymmir jest w Szale Głodu.</p>\n<hr />\n<p><strong>Efekt</strong> Hymmir próbuje wykonać Atak szczękami. Jeśli trafi, wgryza się w ciało celu i zadaje dodatkowo 1k6 obrażeń ciętych. Hymmir odzyskuje @Damage[3d6[healing]] PW.</p>"
                 },
                 "Hungry Rage": {
-                    "name": "Hungry Rage",
-                    "description": "<p><strong>Trigger</strong> Hymmir damages a living creature with his jaws Strike</p><hr /><p><strong>Effect</strong> The taste of flesh and blood throws Hymmir into a violent rage. He gains 9 temporary Hit Points, deals an additional 2 damage with melee Strikes, and takes a -1 penalty to AC for 1 minute.</p>",
+                    "name": "Szał Głodu",
+                    "description": "<p><strong>Wyzwalacz</strong> Hymmir zadaje żywemu stworzeniu obrażenia Atakiem szczękami.</p><hr /><p><strong>Efekt</strong> Smak mięsa i krwi wprawia Hymmira w gwałtowny szał. Na 1 minutę zyskuje 9 tymczasowych PW, zadaje Atakami wręcz dodatkowe 2 punkty obrażeń i otrzymuje karę –1 do KP.</p>",
                     "selfEffect": "Efekt: Szał"
                 },
                 "Paralysis": {
@@ -530,9 +530,9 @@
             }
         },
         "Id Ooze": {
-            "name": "Id Ooze",
-            "publicNotes": "<p>Not all oozes are mindless predators capable of little more than ambushing and consuming prey. The id ooze is a thinking, calculating creature with the capacity to carry out complex plots and plans-not always to secure a meal. Left to its own devices, an id ooze is just as content to spend decades or even centuries in introspective philosophical pursuits as it is to crawl through the underground rivers and moist caverns it prefers to call home.</p>\n<p>An id ooze can derive sustenance from the consumption of organic material, but without easy access to plants or animals to eat, they can subsist in a state of semi-hibernation for centuries while slowly absorbing residual psychic energies in locations that have been host to powerful emotions, such as long-standing temples that once hosted generations of worshippers, settlements that endured horrific wars or devastating disasters, or even just the home of a powerful occult spellcaster whose thoughts left marks upon the walls long after they moved on.</p>\n<p>An id ooze prefers water but is equally at home on land. The slimy creature appears as a patch of water until it attacks, when its gelatinous body piles up on itself to form a single pseudopod that strikes like an angry snake.</p>",
-            "languagesDetails": "(can't speak any language); telepathy 60 ft",
+            "name": "Szlam Id",
+            "publicNotes": "<p>Nie wszystkie szlamy są bezrozumnymi drapieżnikami, które potrafią jedynie czatować na zdobycz i ją pożerać. Szlam id to istota myśląca i wyrachowana. Potrafi snuć i wprowadzać w życie zawiłe plany i intrygi, a ich celem nie zawsze jest zdobycie posiłku. Pozostawiony samemu sobie szlam id potrafi spędzić dziesiątki, a nawet setki lat na zgłębianiu własnej natury i rozważaniach filozoficznych. Sprawia mu to tyle samo przyjemności co wędrówki po podziemnych rzekach i wilgotnych pieczarach, w których najchętniej się osiedla.</p>\n<p>Szlam id może się żywić materią organiczną. Jeśli jednak trudno mu o rośliny lub zwierzęta, może przetrwać całe stulecia w półśnie, powoli wchłaniając resztki energii psychicznej w miejscach, które były świadkami silnych emocji. Może to być prastara świątynia, w której modliły się niegdyś całe pokolenia wiernych, osada doświadczona przez okrutne wojny lub niszczycielskie klęski, a nawet zwykły dom potężnego czarującego okultystycznego, którego myśli odcisnęły na ścianach ślad, który pozostał na długo po jego odejściu.</p>\n<p>Szlam id woli wodę, ale równie dobrze czuje się na lądzie. Do chwili ataku wygląda jak kałuża wody. Wówczas jego galaretowate ciało spiętrza się i tworzy jedną nibynóżkę, która uderza niczym rozjuszony wąż.</p>",
+            "languagesDetails": "(nie mówi w żadnym języku), telepatia 60 stóp",
             "skills": {
                 "stealth": {
                     "special": {
@@ -566,30 +566,30 @@
                     "name": "Telepatia 60 stóp"
                 },
                 "Id Ooze Acid": {
-                    "name": "Id Ooze Acid",
-                    "description": "<p>An id ooze's acid damages only metal and organic materials, not stone.</p>"
+                    "name": "Kwas Szlamu Id",
+                    "description": "<p>Kwas szlamu id uszkadza wyłącznie metal i materiały organiczne. Nie działa na kamień.</p>"
                 },
                 "Manipulate Ooze": {
-                    "name": "Manipulate Ooze",
-                    "description": "<p><strong>Frequency</strong> once per turn</p>\n<p><strong>Effect</strong> The id ooze manipulates the senses and impulses within a mindless ooze of the id ooze's level or lower within 30 feet, issuing it telepathic orders to undertake a specific action. The orders must be simple, such as a directive to attack a specific target in preference to another, or to hold ground in a spot to protect a location, or even to adjust its positioning and body to form crude shapes or symbols. A manipulated ooze performs the direction to the best of its ability on its next turn, after which it returns to its normal behavior.</p>"
+                    "name": "Manipulowanie Szlamem",
+                    "description": "<p><strong>Częstotliwość</strong> raz na turę</p>\n<p><strong>Efekt</strong> Szlam id wpływa na zmysły i odruchy bezmyślnego szlamu na swoim lub niższym poziomie w odległości do 30 stóp i telepatycznie nakazuje mu wykonać określoną czynność. Rozkazy muszą być proste. Szlam id może na przykład nakazać innemu szlamowi zaatakować jeden cel zamiast drugiego, pozostać na miejscu, by strzec danego obszaru, a nawet zmienić położenie i ułożyć ciało w proste kształty lub symbole. W swojej następnej turze poddany manipulacji szlam wykonuje rozkaz najlepiej, jak potrafi, po czym wraca do zwykłego zachowania.</p>"
                 },
                 "Motion Sense 60 feet": {
                     "name": "Wyczucie Ruchu 60 stóp",
-                    "description": "<p>An id ooze can sense nearby creatures through vibration and air or water movement.</p>"
+                    "description": "<p>Szlam id wyczuwa pobliskie stworzenia dzięki drganiom i ruchom powietrza lub wody.</p>"
                 },
                 "Puddled Ambush": {
                     "name": "Zasadzka w Kałuży",
-                    "description": "<p><strong>Trigger</strong> A creature enters or interacts with a space occupied by an id ooze</p>\n<p><strong>Requirements</strong> Initiative hasn't yet been rolled</p>\n<p><strong>Effect</strong> The id ooze automatically notices the creature, then makes a pseudopod Strike against one creature adjacent to itself before rolling initiative.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie wchodzi na pole zajmowane przez szlam id lub wchodzi w interakcję z tym polem.</p>\n<p><strong>Wymagania</strong> Nie wykonano jeszcze rzutu na inicjatywę.</p>\n<p><strong>Efekt</strong> Szlam id automatycznie zauważa stworzenie, po czym jeszcze przed rzutem na inicjatywę wykonuje Atak nibynóżką przeciwko jednemu z sąsiadujących z nim stworzeń.</p>"
                 },
                 "Constrict": {
                     "name": "Zaciskanie",
-                    "description": "<p>@Damage[(1d4+8)[bludgeoning],1d6[acid]]{1d4+8 bludgeoning plus 1d6 acid}, @Check[fortitude|dc:25|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
+                    "description": "<p>@Damage[(1d4+8)[bludgeoning],1d6[acid]]{1k4+8 obrażeń obuchowych i 1k6 obrażeń od kwasu}, @Check[fortitude|dc:25|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
                 }
             }
         },
         "Jekkajak": {
             "name": "Jekkajak",
-            "blurb": "Female kobold sorcerer",
+            "blurb": "Koboldka, czarowniczka",
             "items": {
                 "Divine Spontaneous Spells": {
                     "name": "Boskie Zaklęcia Spontaniczne"
@@ -636,20 +636,20 @@
                 },
                 "Hat of Disguise (Greater)": {
                     "name": "Kapelusz Przebrania (Większy)",
-                    "description": "<p>This ordinary-looking hat allows you to cloak yourself in illusions.</p>\n<p><strong>Activate</strong> <span class=\"action-glyph\">2</span> Interact</p>\n<p><strong>Frequency</strong> any number of times per day</p>\n<hr />\n<p><strong>Effect</strong> The hat casts a 2nd-rank @UUID[Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo]{Iluzoryczne Przebranie} spell on you. While setting up the disguise, you can magically alter the hat to appear as a comb, ribbon, helm, or other piece of headwear.</p>"
+                    "description": "<p>Ten niepozorny kapelusz pozwala ci okryć się iluzją.</p>\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> Interakcja</p>\n<p><strong>Częstotliwość</strong> dowolną liczbę razy dziennie</p>\n<hr />\n<p><strong>Efekt</strong> Kapelusz rzuca na ciebie zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo]{Iluzoryczne Przebranie} 2. rangi. Tworząc przebranie, możesz magicznie zmienić wygląd kapelusza, by przypominał grzebień, wstążkę, hełm lub inne nakrycie głowy.</p>"
                 },
                 "WCUda5XvwBhqaRJq": {
                     "name": "Ostrze Rozpruwacza Serc"
                 },
                 "Smoky Retreat": {
                     "name": "Odwrót w Dymie",
-                    "description": "<p><strong>Frequency</strong> once per hour</p>\n<p><strong>Requirements</strong> Jekkajak is adjacent to at least one enemy</p><hr /><p><strong>Effect</strong> Jekkajak squeals in fright as she exhales a noxious cloud of stinking smoke. This smoke fills a @Template[emanation|distance:10] around her and grants @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Concealment} to all creatures within the smoke. In addition, any non-kobold starting their turn in the smoke must succeed at a @Check[fortitude|dc:21|options:area-effect,inflicts:sickened] save or become @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} by the foul smoke (or @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical failure). Once created, the cloud of smoke is immobile and persists for 3 rounds. Jekkajak can move up to her Speed, but she must end her movement in a space that isn't adjacent to any enemies. This is a 2nd-rank spell that requires a somatic component.</p>"
+                    "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p>\n<p><strong>Wymagania</strong> Jekkajak sąsiaduje z co najmniej jednym wrogiem.</p><hr /><p><strong>Efekt</strong> Jekkajak piszczy ze strachu, wydychając obłok szkodliwego, cuchnącego dymu. Dym wypełnia wokół niej obszar @Template[emanation|distance:10] i zapewnia @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięcie} wszystkim znajdującym się w nim stworzeniom. Ponadto każde stworzenie, które nie jest koboldem i zaczyna turę w dymie, musi wykonać rzut obronny @Check[fortitude|dc:21|options:area-effect,inflicts:sickened]. W razie porażki z powodu odoru zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} (w razie krytycznej porażki stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}). Obłok dymu pozostaje nieruchomy i utrzymuje się przez 3 rundy. Jekkajak może przemieścić się na odległość do swojej Szybkości, ale musi zakończyć ruch na polu, które nie sąsiaduje z żadnym wrogiem. To zaklęcie 2. rangi wymagające składnika somatycznego.</p>"
                 }
             }
         },
         "Kapmek": {
             "name": "Kapmek",
-            "blurb": "Male kobold slurk-trainer",
+            "blurb": "Kobold, treser siorbaków",
             "items": {
                 "Black Adder Venom": {
                     "name": "Jad Czarnej Żmii",
@@ -666,27 +666,27 @@
                 },
                 "Hurried Retreat": {
                     "name": "Pośpieszny Odwrót",
-                    "description": "<p><strong>Requirements</strong> Kapmek is adjacent to at least one enemy.</p>\n<hr />\n<p><strong>Effect</strong> Kapmek Strides up to his Speed plus 5 feet and gains a +2 circumstance bonus to AC against reactions triggered by this movement. He must end this movement in a space that's not adjacent to any enemy.</p>"
+                    "description": "<p><strong>Wymagania</strong> Kapmek sąsiaduje z co najmniej jednym wrogiem.</p>\n<hr />\n<p><strong>Efekt</strong> Kapmek wykonuje Bieg na odległość do swojej Szybkości powiększonej o 5 stóp i zyskuje premię okolicznościową +2 do KP przeciwko reakcjom wyzwolonym tym ruchem. Musi zakończyć ruch na polu, które nie sąsiaduje z żadnym wrogiem.</p>"
                 },
                 "Quick Poison Dip": {
-                    "name": "Quick Poison Dip",
-                    "description": "<p><strong>Trigger</strong> Kapmek loads his crossbow while he carries a dose of poison</p>\n<hr />\n<p><strong>Effect</strong> As he loads his crossbow, Kapmek can dip the crossbow bolt into a dose of carried poison as part of the action taken to load his crossbow.</p>"
+                    "name": "Szybkie Zanurzenie w Truciźnie",
+                    "description": "<p><strong>Wyzwalacz</strong> Kapmek ładuje kuszę i ma przy sobie dawkę trucizny.</p>\n<hr />\n<p><strong>Efekt</strong> W ramach akcji ładowania kuszy Kapmek może zanurzyć bełt w dawce trucizny, którą ma przy sobie.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Kapmek deals an additional 1d6 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} creatures.</p>"
+                    "description": "<p>Kapmek zadaje stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dodatkowo 1k6 obrażeń precyzyjnych.</p>"
                 }
             }
         },
         "Kerrdremak": {
             "name": "Kerrdremak",
-            "blurb": "Male kobold witch",
+            "blurb": "Kobold z klasy wiedźmy",
             "items": {
                 "Divine Prepared Spells": {
                     "name": "Boskie Zaklęcia Przygotowane"
                 },
                 "Hex Cantrips": {
-                    "name": "Hex Cantrips"
+                    "name": "Uroki (sztuczki)"
                 },
                 "Command": {
                     "name": "Rozkaz",
@@ -715,20 +715,20 @@
                 },
                 "Stoke the Heart": {
                     "name": "Podsycaj Serce",
-                    "description": "<p>Intense fervor fills the target creature, empowering their blows. The target gains a +2 status bonus to damage rolls. Once this spell ends, the target becomes temporarily immune for 1 minute.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The status bonus to damage increases by 1.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.TpVkVALUBrBQjULn]{Spell Effect: Stoke the Heart}</p>"
+                    "description": "<p>Stworzenie ogarnia płomienny zapał, który dodaje siły jego ciosom. Cel zyskuje premię statusową +2 do rzutów na obrażenia. Gdy zaklęcie dobiegnie końca, cel na 1 minutę zyskuje na nie tymczasową niewrażliwość.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Premia statusowa do obrażeń wzrasta o 1.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.TpVkVALUBrBQjULn]{Efekt Zaklęcia: Podsycaj Serce}</p>"
                 },
                 "sB6AZ7CPD7ayOULU": {
                     "name": "Sztylet"
                 },
                 "Whispering Retreat": {
-                    "name": "Whispering Retreat",
-                    "description": "<p><strong>Requirements</strong> Kerrdremak is adjacent to at least one enemy;</p>\n<p><strong>Effect</strong> Kerrdremak whispers under his breath, and one adjacent enemy must attempt a @Check[will|dc:17|options:inflicts:frightened] save or become @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1} as they hear a whispering voice just behind them that claims to know when the target will die; the target is then temporarily immune to Whispering Retreat for 1 hour. Kerrdremak then Strides, and this movement doesn't trigger reactions from frightened creatures. He must end this movement in a space that isn't adjacent to any enemy.</p>"
+                    "name": "Szeptany Odwrót",
+                    "description": "<p><strong>Wymagania</strong> Kerrdremak sąsiaduje z co najmniej jednym wrogiem.</p>\n<p><strong>Efekt</strong> Kerrdremak szepcze pod nosem. Jeden z sąsiadujących z nim wrogów słyszy tuż za plecami głos, który szepcze, że zna godzinę jego śmierci. Wróg musi wykonać rzut obronny @Check[will|dc:17|options:inflicts:frightened]. W razie porażki zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}. Następnie cel na 1 godzinę zyskuje tymczasową niewrażliwość na Szeptany Odwrót. Kerrdremak wykonuje Bieg. Ruch ten nie wyzwala reakcji przestraszonych stworzeń. Kerrdremak musi zakończyć ruch na polu, które nie sąsiaduje z żadnym wrogiem.</p>"
                 }
             }
         },
         "Kieragan Skross": {
             "name": "Kieragan Skross",
-            "blurb": "Greater herexen",
+            "blurb": "Większy hereksen",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Divine Prepared Spells": {
@@ -750,7 +750,7 @@
                     "description": "<p>Twój władczy dotyk osłabia siłę woli celu i ułatwia przejęcie nad nim kontroli. Cel wykonuje rzut obronny na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} do końca twojej bieżącej tury.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} do końca twojej następnej tury.</p>\n<p><strong>Krytyczna Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} na 1 minutę.</p>"
                 },
                 "Defiled Religious Symbol of Droskar": {
-                    "name": "Defiled Religious Symbol of Droskar",
+                    "name": "Sprofanowany Symbol Religijny Droskara",
                     "description": "<p>Ten kawałek drewna lub srebra zdobi wizerunek symbolizujący bóstwo. Niektóre osoby rzucające zaklęcia boskie, na przykład kapłani, mogą używać symbolu religijnego swojego bóstwa jako boskiego lokusu przy korzystaniu z wybranych zdolności i rzucaniu niektórych zaklęć. Aby użyć symbolu religijnego, musisz trzymać go w jednej ręce.</p>"
                 },
                 "mctdbJ6ODpRpV6RN": {
@@ -761,17 +761,17 @@
                 },
                 "Final Blasphemy": {
                     "name": "Ostateczne Bluźnierstwo",
-                    "description": "<p>When the herexen is destroyed, it explodes in a wave of void energy with the effects of a 3-action 4th-rank @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz]{Krzywda} spell (@Check[fortitude|dc:26|basic]).</p>\n<p>The herexen is destroyed, so it doesn't gain any Hit Points from this use of <em>harm</em>, and it doesn't need to have any <em>harm</em> spells remaining to use this ability.</p>"
+                    "description": "<p>Gdy hereksen zostaje zniszczony, wybucha falą energii pustki o efektach zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz]{Krzywda} 4. rangi rzuconego za 3 akcje (@Check[fortitude|dc:26|basic]).</p>\n<p>Zniszczony hereksen nie odzyskuje PW dzięki temu użyciu <em>Krzywdy</em>. Może użyć tej zdolności, nawet jeśli wyczerpał już wszystkie zaklęcia <em>Krzywda</em>.</p>"
                 },
                 "Heretic's Smite": {
                     "name": "Ugodzenie Heretyka",
-                    "description": "<p>While wielding the favored weapon of its former deity (such as a dagger for an ex-Pharasmin herexen), the herexen's Strikes deal an additional @Damage[2d6[spirit]] damage against creatures that can cast divine spells.</p>"
+                    "description": "<p>Gdy hereksen włada ulubioną bronią swojego dawnego bóstwa (np. sztyletem w przypadku dawnego wyznawcy Pharasmy), jego Ataki zadają dodatkowe @Damage[2d6[spirit]] obrażeń stworzeniom potrafiącym rzucać zaklęcia boskie.</p>"
                 }
             }
         },
         "King Merlokrep": {
-            "name": "King Merlokrep",
-            "blurb": "Male kobold king",
+            "name": "Król Merlokrep",
+            "blurb": "Król koboldów",
             "skills": {
                 "crafting": {
                     "special": {
@@ -831,37 +831,37 @@
                     "description": "<p>Unosisz magiczną tarczę z czystej mocy. Liczy się to jako akcja Podniesienie Tarczy i zapewnia ci premię okolicznościową +1 do KP do początku twojej następnej tury. Nie potrzebujesz do tego wolnej ręki.</p>\n<p>W czasie działania zaklęcia możesz użyć magicznej tarczy do reakcji @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}. Tarcza ma Twardość 5. Po użyciu Bloku Tarczą zaklęcie się kończy i przez 10 minut nie możesz rzucić go ponownie. W odróżnieniu od zwykłego Bloku Tarczą reakcję zapewnianą przez zaklęcie możesz wykorzystać także przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}.</p>\n<p>Wzmocnienie zaklęcia zwiększa Twardość tarczy.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Efekt Zaklęcia: Tarcza}</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Tarcza ma Twardość 10.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Tarcza ma Twardość 15.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Tarcza ma Twardość 20.</p>\n<p><strong>Wzmocnienie (9. ranga)</strong> Tarcza ma Twardość 25.</p>"
                 },
                 "Gold Horn Bangles": {
-                    "name": "Gold Horn Bangles"
+                    "name": "Złote Obręcze na Rogi"
                 },
                 "Gold Lip Ring": {
-                    "name": "Gold Lip Ring"
+                    "name": "Złoty Kolczyk do Wargi"
                 },
                 "Red and Gold Satin Cloak": {
-                    "name": "Red and Gold Satin Cloak",
-                    "description": "<p>This oversized red and gold satin cloak has a crude painting of a gold dragon on the back.</p>"
+                    "name": "Czerwono-złoty Satynowy Płaszcz",
+                    "description": "<p>Z tyłu tego przydużego płaszcza z czerwono-złotej satyny widnieje niezdarnie namalowany złoty smok.</p>"
                 },
                 "Battle Axe": {
                     "name": "Topór Bojowy"
                 },
                 "DC 27 on Emotion Spells": {
-                    "name": "DC 27 on Emotion Spells",
-                    "description": "<p>King Merlokrep's emotion spells have a spell DC of 27.</p>"
+                    "name": "ST 27 zaklęć z cechą „emocje”",
+                    "description": "<p>ST zaklęć króla Merlokrepa z cechą „emocje” wynosi 27.</p>"
                 },
                 "Imperious Retreat": {
-                    "name": "Imperious Retreat",
-                    "description": "<p><strong>Requirements</strong> King Merlokrep is adjacent to at least one enemy</p>\n<hr />\n<p><strong>Effect</strong> King Merlokrep whips his fabulous satin cloak into the face of an adjacent creature and attempts an @Check[intimidation|defense:will] check against that creature's Will DC. On a success, the creature is humiliated and distracted by the act and is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} until the end of King Merlokrep's next turn. King Merlokrep then Strides up to his Speed and gains a +2 circumstance bonus to AC against reactions triggered by this movement. He must end this movement in a space that isn't adjacent to any enemy.</p>"
+                    "name": "Władczy Odwrót",
+                    "description": "<p><strong>Wymagania</strong> Król Merlokrep sąsiaduje z co najmniej jednym wrogiem.</p>\n<hr />\n<p><strong>Efekt</strong> Król Merlokrep smaga sąsiadujące z nim stworzenie po twarzy swoim wspaniałym satynowym płaszczem i wykonuje test @Check[intimidation|defense:will] przeciwko ST Woli tego stworzenia. W razie sukcesu upokorzone i zdekoncentrowane stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do końca następnej tury króla Merlokrepa. Następnie król Merlokrep wykonuje Bieg na odległość do swojej Szybkości i zyskuje premię okolicznościową +2 do KP przeciwko reakcjom wyzwolonym tym ruchem. Musi zakończyć ruch w miejscu, w którym nie sąsiaduje z żadnym wrogiem.</p>"
                 },
                 "Signature Spells": {
                     "name": "Zaklęcia Popisowe",
-                    "description": "<p>King Merlokrep can cast any of his signature spells (@UUID[Compendium.pf2e.spells-srd.Item.sxQZ6yqTn0czJxVd]{Kula Ognia}, @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii}, and @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Magic Missile}) as heightened versions freely.</p>"
+                    "description": "<p>Król Merlokrep może dowolnie wzmacniać przy rzucaniu każde ze swoich zaklęć popisowych (@UUID[Compendium.pf2e.spells-srd.Item.sxQZ6yqTn0czJxVd]{Kula Ognia}, @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} i @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy}).</p>"
                 },
                 "Rise From Death": {
-                    "name": "Rise From Death",
-                    "description": "<p>If King Merlokrep is slain, the Crown of the Kobold King glows brighter with an awful yellow radiance; this light slithers down inside the dead kobold's flesh, emanating from within as his body begins to twitch and writhe. If the Crown is allowed to remain on his head for 3 rounds, King Merlokrep rises from death as an undead Kobold King-this restores him to full hit points and grants him the Undead trait (along with void healing and susceptibility to vitality energy). Once the undead king is defeated, he remains destroyed-the absorbed energy of the Third Seal allows him to Rise from Death only once. If the Crown is removed before 3 rounds pass, the light winks out, and the energy absorbed by the Third Seal dissipates harmlessly.</p>"
+                    "name": "Powrót zza Grobu",
+                    "description": "<p>Gdy król Merlokrep ginie, Korona Króla Koboldów rozbłyska silniejszym, złowrogim żółtym światłem. Blask wpełza w ciało martwego kobolda i rozświetla je od wewnątrz, a zwłoki zaczynają drgać i wić się w konwulsjach. Jeśli Korona pozostanie na jego głowie przez 3 rundy, król Merlokrep powstaje z martwych jako nieumarły Król Koboldów. Odzyskuje wszystkie PW i zyskuje cechę „nieumarły” wraz z leczeniem pustką i podatnością na energię witalności. Pokonanie nieumarłego króla niszczy go na zawsze, gdyż pochłonięta energia Trzeciej Pieczęci pozwala mu tylko raz skorzystać z Powrotu zza Grobu. Jeśli ktoś zdejmie Koronę przed upływem 3 rund, blask gaśnie, a energia pochłonięta przez Trzecią Pieczęć rozprasza się, nie wyrządzając szkody.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>King Merlokrep deals an additional 1d6 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} creatures.</p>"
+                    "description": "<p>Król Merlokrep zadaje dodatkowe 1k6 obrażeń precyzyjnych stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
                 },
                 "Mining Lore": {
                     "name": "Wiedza o Górnictwie"
@@ -870,7 +870,7 @@
         },
         "Lekmek": {
             "name": "Lekmek",
-            "blurb": "Male kobold bully",
+            "blurb": "Kobold, osiłek",
             "skills": {
                 "crafting": {
                     "special": {
@@ -885,12 +885,12 @@
                     "name": "Kilof Dwuręczny"
                 },
                 "Bark Command": {
-                    "name": "Bark Command",
-                    "description": "<p><strong>Requirements</strong> Lekmek hasn't attempted a Strike on this turn yet</p>\n<hr />\n<p><strong>Effect</strong> Lekmek barks a command to a lower-level kobold within 30 feet. That kobold can immediately take a Stride or Strike action.</p>"
+                    "name": "Szczekliwy Rozkaz",
+                    "description": "<p><strong>Wymagania</strong> Lekmek nie próbował jeszcze wykonać Ataku w tej turze.</p>\n<hr />\n<p><strong>Efekt</strong> Lekmek wydaje szczekliwy rozkaz koboldowi niższego poziomu w promieniu 30 stóp. Ten kobold może natychmiast wykonać Bieg lub Atak.</p>"
                 },
                 "False Retreat": {
-                    "name": "Fałszywy Odwrót",
-                    "description": "<p><strong>Requirements</strong> Lekmek is adjacent to at least one enemy</p>\n<hr />\n<p><strong>Effect</strong> Lekmek Strides, as if he were attempting to run away but is actually attempting to open a foe up for an attack. If Lekmek's Stride triggers a reaction, he can attempt a greatpick Strike (using his highest attack modifier) on the creature that takes this reaction. If he does so, Lekmek gains a +1 circumstance bonus on his attack roll.</p>"
+                    "name": "Pozorowany Odwrót",
+                    "description": "<p><strong>Wymagania</strong> Lekmek sąsiaduje z co najmniej jednym wrogiem.</p>\n<hr />\n<p><strong>Efekt</strong> Lekmek wykonuje Bieg, pozorując ucieczkę, by sprowokować wroga do odsłonięcia się. Jeśli Bieg Lekmeka wyzwoli reakcję, Lekmek może wykonać Atak kilofem dwuręcznym przeciwko stworzeniu, które użyło tej reakcji. Korzysta przy tym ze swojego najwyższego modyfikatora ataku i zyskuje premię okolicznościową +1 do rzutu na atak.</p>"
                 },
                 "Mining Lore": {
                     "name": "Wiedza o Górnictwie"
@@ -898,34 +898,34 @@
             }
         },
         "Lodestone Trap": {
-            "name": "Lodestone Trap",
-            "hpDetails": "BT 15",
-            "disable": "<p>@Check[thievery|dc:18] to unhook the pressure plates from the trap, or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (2nd rank, counteract DC 18) to counteract the trap</p>",
-            "reset": "<p>At the end of a round in which there are no creatures standing on the floor or stuck to the lodestone, the trap deactivates. The vargouilles return to their alcoves, and the doors close. The trap resets automatically after 1 minute.</p>",
-            "routine": "<p>(1 action) On its initiative, the trap exerts a strong magnetic pull on the doors, causing the north and west doors to open if they're closed, or causing the south and east doors to close if they're open. A character can open or close a door against this pull with a successful @Check[athletics|dc:18] check to @UUID[Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx]{Siłowe Otwarcie} the door. At the same time, any character in the room who wears primarily metal armor must attempt a @Check[reflex|dc:18|options:area-effect,forced-movement,inflicts:prone,inflicts:restrained] save (characters in medium metal armor suffer a -1 circumstance penalty to this save, and characters in heavy metal armor suffer a -2 circumstance penalty).</p><hr><p><strong>Critical Success</strong> The PC is unaffected.</p><p><strong>Success</strong> The PC resists the pull but treats the room as difficult terrain.</p><p><strong>Failure</strong> The PC treats the room as difficult terrain and is knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. A PC who's already prone suffers a critical failure instead.</p><p><strong>Critical Failure</strong> As failure, but the PC is also pulled 5 feet toward the lodestone. A PC who is adjacent to the lodestone instead becomes stuck to it and is @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony} as long as the trap continues its routine ([[/act escape dc=18]]).</p>",
-            "descriptionHazard": "<p>The magical lodestone discharges bolts of electricity that also magnetize metal in the room.</p>",
+            "name": "Pułapka z Magnetytem",
+            "hpDetails": "PU 15",
+            "disable": "<p>@Check[thievery|dc:18], by odłączyć płyty naciskowe od pułapki, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (2. ranga, ST przeciwdziałania 18), by przeciwdziałać jej magii.</p>",
+            "reset": "<p>Pułapka wyłącza się na koniec rundy, w której żadne stworzenie nie stoi na podłodze, a magnetyt nikogo nie przytrzymuje. Vargouille wracają do swoich wnęk, a drzwi się zamykają. Po upływie 1 minuty pułapka automatycznie uzbraja się ponownie.</p>",
+            "routine": "<p>(1 akcja) W swojej turze pułapka wytwarza silne pole magnetyczne, które przyciąga drzwi. Północne i zachodnie drzwi otwierają się, jeśli były zamknięte, a południowe i wschodnie zamykają się, jeśli były otwarte. Aby wbrew tej sile otworzyć lub zamknąć drzwi, postać musi wykonać udany test @Check[athletics|dc:18] w ramach akcji @UUID[Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx]{Siłowe Otwarcie}. Jednocześnie każda postać w pomieszczeniu, która nosi zbroję wykonaną głównie z metalu, musi wykonać rzut obronny @Check[reflex|dc:18|options:area-effect,forced-movement,inflicts:prone,inflicts:restrained]. Do tego rzutu postać w średniej metalowej zbroi otrzymuje karę okolicznościową –1, a postać w ciężkiej metalowej zbroi karę okolicznościową –2.</p><hr><p><strong>Krytyczny Sukces</strong> Efekt nie działa na postać.</p><p><strong>Sukces</strong> Postać opiera się przyciąganiu, ale traktuje pomieszczenie jako trudny teren.</p><p><strong>Porażka</strong> Postać traktuje pomieszczenie jako trudny teren i zostaje powalona, zyskując stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Jeśli postać już była przewrócona, ponosi krytyczną porażkę.</p><p><strong>Krytyczna Porażka</strong> Jak przy porażce, a ponadto postać zostaje przyciągnięta o 5 stóp w stronę magnetytu. Postać, która już z nim sąsiaduje, przywiera do niego i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, dopóki pułapka wykonuje swoją rutynę ([[/act escape dc=18]]).</p>",
+            "descriptionHazard": "<p>Z magicznego magnetytu biją błyskawice, które dodatkowo magnesują metalowe przedmioty w pomieszczeniu.</p>",
             "items": {
                 "Magneto-Electric Pulse": {
-                    "name": "Magneto-Electric Pulse",
-                    "description": "<p><strong>Trigger</strong> A single Medium or two or more Small creatures end their turn inside the room.</p>\n<p><strong>Effect</strong> A pulse of electricity discharges from the lodestone to strike all four doors, with smaller arcs of electricity lancing out to strike all creatures in the room. The south and east doors slam shut, while the north and west doors fly open, releasing two vargouilles into the room. All creatures in the room take @Damage[2d6[electricity]] damage (@Check[reflex|dc:18|basic]). The trap then rolls initiative.</p>"
+                    "name": "Impuls Magnetoelektryczny",
+                    "description": "<p><strong>Wyzwalacz</strong> Jedno Średnie stworzenie lub co najmniej dwa Małe stworzenia kończą turę w pomieszczeniu.</p>\n<p><strong>Efekt</strong> Z magnetytu wystrzeliwuje impuls elektryczny i uderza w drzwi po wszystkich czterech stronach pomieszczenia. Mniejsze łuki elektryczne rażą wszystkie stworzenia w pomieszczeniu. Południowe i wschodnie drzwi zatrzaskują się, a północne i zachodnie otwierają się na oścież, wpuszczając do środka parę vargouille. Wszystkie stworzenia w pomieszczeniu otrzymują @Damage[2d6[electricity]] obrażeń (@Check[reflex|dc:18|basic]). Następnie pułapka wykonuje rzut na inicjatywę.</p>"
                 }
             }
         },
         "Loose Slab": {
-            "name": "Loose Slab",
-            "disable": "<p>@Check[crafting|dc:20] (expert) to shore up the track so that it functions as intended, or @Check[thievery|dc:18] (trained) to wedge the slab in place to immobilize it</p>",
+            "name": "Obluzowana Płyta",
+            "disable": "<p>@Check[crafting|dc:20] (ekspert), by wzmocnić prowadnicę i przywrócić jej sprawność, lub @Check[thievery|dc:18] (trening), by unieruchomić płytę klinem.</p>",
             "stealth": "<p>(trening)</p>",
-            "descriptionHazard": "<p>The stone slab tears free from its track with the ear-piercing sound of failing metal.</p>",
+            "descriptionHazard": "<p>Z przeszywającym uszy zgrzytem pękającego metalu kamienna płyta wypada z prowadnicy.</p>",
             "items": {
                 "Falling Slab": {
-                    "name": "Falling Slab",
-                    "description": "<p><strong>Trigger</strong> A creature attempts to move the slab</p>\n<p><strong>Effect</strong> The slab rips free from its track and falls, slamming down in one direction while it kicks up twisted metal debris in the other. All creatures adjacent to the slab take @Damage[3d6[bludgeoning],3d6[piercing]|options:area-damage] damage (@Check[reflex|dc:20|basic|options:area-effect]).</p>"
+                    "name": "Spadająca Płyta",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie próbuje przesunąć płytę.</p>\n<p><strong>Efekt</strong> Płyta wyrywa się z prowadnicy i z hukiem upada w jedną stronę, wyrzucając w przeciwną stronę pogięte odłamki metalu. Wszystkie stworzenia sąsiadujące z płytą otrzymują @Damage[3d6[bludgeoning],3d6[piercing]|options:area-damage] obrażeń (@Check[reflex|dc:20|basic|options:area-effect]).</p>"
                 }
             }
         },
         "Narlynark": {
             "name": "Narlynark",
-            "blurb": "Male kobold druid",
+            "blurb": "Kobold, druid",
             "items": {
                 "Primal Prepared Spells": {
                     "name": "Pierwotne Zaklęcia Przygotowane"
@@ -956,83 +956,83 @@
                     "target": "1 stworzenie"
                 },
                 "Wand of Spider Climb (Level 2)": {
-                    "name": "Wand of Spider Climb (Level 2)",
-                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.5KobTMrZeZxuXMgl]{Chwyt Gekona}</p><hr /><p>This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.</p>\n<p><strong>Activate</strong> Cast a Spell</p>\n<p><strong>Frequency</strong> once per day, plus overcharge</p>\n<hr />\n<p><strong>Effect</strong> You Cast the Spell at the indicated level.</p>\n<p><strong>Craft Requirements</strong> Supply a listed-level casting of the spell.</p>\n<hr />\n<p><em>Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.</em></p>"
+                    "name": "Różdżka Pajęczej Wspinaczki (2. ranga)",
+                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.5KobTMrZeZxuXMgl]{Chwyt Gekona}</p><hr /><p>Ta pałeczka ma około stopy długości i zawiera jedno zaklęcie. Jej wygląd zwykle nawiązuje do zaklęcia, które w niej zamknięto.</p>\n<p><strong>Aktywacja</strong> Rzuć Zaklęcie</p>\n<p><strong>Częstotliwość</strong> raz dziennie oraz po przeciążeniu</p>\n<hr />\n<p><strong>Efekt</strong> Rzucasz zaklęcie wskazanej rangi.</p>\n<p><strong>Wymagania przy wytwarzaniu</strong> Zapewnij jedno rzucenie zaklęcia wskazanej rangi.</p>\n<hr />\n<p><em>Aby utworzyć zwój lub różdżkę z wybranym zaklęciem, przeciągnij to zaklęcie z kompendium lub przeglądarki kompendiów do ekwipunku postaci gracza, BN lub aktora typu Łup.</em></p>"
                 },
                 "WUczY8hfOf5BNw1A": {
                     "name": "Sierp"
                 },
                 "Wild Retreat": {
-                    "name": "Wild Retreat",
-                    "description": "<p><strong>Frequency</strong> once per hour</p>\n<p><strong>Requirements</strong> Narlynark is adjacent to at least one enemy;</p>\n<hr />\n<p><strong>Effect</strong> Narlynark shrieks in terror, a sound that quickly transitions from a kobold cry to the shrill cry of a bird. A pair of feathery wings grows from his back and his feet turn into bird talons. As he leaps into the air to flee, his talons lash out-one adjacent enemy of Narlynark's choice takes @Damage[(3d6 + 6)[slashing]] damage (@Check[reflex|dc:22|basic]). Narlynark can then fly up to 35 feet away. He must end his movement in a space that isn't adjacent to any enemies, and if he doesn't end the movement on the ground, he falls to the ground as his wings vanish and his feet return to normal.</p>"
+                    "name": "Dziki Odwrót",
+                    "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p>\n<p><strong>Wymagania</strong> Narlynark sąsiaduje z co najmniej jednym wrogiem.</p>\n<hr />\n<p><strong>Efekt</strong> Narlynark wrzeszczy z przerażenia, a jego koboldzi krzyk szybko przechodzi w przenikliwy ptasi skrzek. Z pleców wyrasta mu para pierzastych skrzydeł, a stopy zmieniają się w ptasie szpony. Zrywając się do lotu, by uciec, uderza szponami. Jeden sąsiadujący z nim wróg wybrany przez Narlynarka otrzymuje @Damage[(3d6 + 6)[slashing]] obrażeń (@Check[reflex|dc:22|basic]). Następnie Narlynark może odlecieć na odległość do 35 stóp. Musi zakończyć ruch w miejscu, w którym nie sąsiaduje z żadnym wrogiem. Jeśli nie zakończy ruchu na ziemi, spada na nią, gdyż skrzydła znikają, a stopy wracają do dawnej postaci.</p>"
                 }
             }
         },
         "Obscured Pitfalls": {
-            "name": "Obscured Pitfalls",
-            "disable": "<p>This hazard can't be disabled, merely avoided.</p>",
-            "stealth": "<p>Either DC 18 or 0 if the eyes covering an area that obscures a pitfall are destroyed.</p>",
-            "descriptionHazard": "<p>A layer of disembodied eyes obscures a pitfall in the floor that's either deep enough for a human to fall into, or narrow enough to cause a painful fall.</p>",
+            "name": "Zamaskowane Doły",
+            "disable": "<p>Tego zagrożenia nie da się unieszkodliwić. Można je jedynie ominąć.</p>",
+            "stealth": "<p>ST 18 lub 0, jeśli zniszczono oczy zasłaniające dół.</p>",
+            "descriptionHazard": "<p>Warstwa luźno rozsypanych gałek ocznych skrywa dół w podłodze. Większe doły są na tyle głębokie, że może do nich wpaść człowiek. W węższych łatwo się potknąć i boleśnie przewrócić.</p>",
             "items": {
                 "Pitfall": {
-                    "name": "Zapadnia",
-                    "description": "<p><strong>Trigger</strong> A creature walks into a large pit's square;</p>\n<p><strong>Effect</strong> The triggering creature falls into the pit but can attempt a @Check[reflex|dc:18] save to @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycenie Krawędzi} to avoid falling. On a failure, a creature falls 20 feet into an eye-filled pit. The eyes cushion the fall so the 20-foot fall inflicts only @Damage[5[bludgeoning]|options:fall-damage] damage, but they also completely obscure vision; a character is effectively blind as long as they remain in the pit. The walls of the pit are slick, though a character can @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Wspinanie} them with a successful @Check[athletics|dc:25] check.</p>"
+                    "name": "Wpadnięcie do Dołu",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie wchodzi na pole z dużym dołem.</p>\n<p><strong>Efekt</strong> Stworzenie wpada do dołu, ale może wykonać rzut obronny @Check[reflex|dc:18], by @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycić Krawędź} i uniknąć upadku. W razie porażki spada 20 stóp w głąb dołu pełnego oczu. Oczy amortyzują upadek z wysokości 20 stóp, więc stworzenie otrzymuje tylko @Damage[5[bludgeoning]|options:fall-damage] obrażeń. Oczy całkowicie przesłaniają też widok. Dopóki postać jest w dole, traktuj ją tak, jakby miała stan Oślepiony. Ściany dołu są śliskie, ale postać może się po nich @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Wspiąć}, jeśli odniesie sukces w teście @Check[athletics|dc:25].</p>"
                 },
                 "Trip": {
-                    "name": "Przewracanie",
-                    "description": "<p><strong>Trigger</strong> A creature walks into a small pit's square</p>\n<p><strong>Effect</strong> The triggering creature must succeed at a @Check[reflex|dc:18|options:inflicts:prone,inflicts:clumsy] save or fall @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} (on a critical failure, the creature also twists its ankle and becomes @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} until it receives any amount of healing).</p>"
+                    "name": "Potknięcie",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie wchodzi na pole z małym dołem.</p>\n<p><strong>Efekt</strong> Stworzenie musi wykonać rzut obronny @Check[reflex|dc:18|options:inflicts:prone,inflicts:clumsy]. W razie porażki upada i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. W razie krytycznej porażki dodatkowo skręca kostkę i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} do czasu, aż odzyska dowolną liczbę PW w wyniku leczenia.</p>"
                 }
             }
         },
         "Pendulum Blades": {
-            "name": "Pendulum Blades",
-            "disable": "<p>@Check[thievery|dc:20] to jam the gears and prevent the trap from being activated</p>",
+            "name": "Wahadłowe Ostrza",
+            "disable": "<p>@Check[thievery|dc:20], by zablokować koła zębate i uniemożliwić uruchomienie pułapki.</p>",
             "stealth": "<p>(ekspert)</p>",
-            "descriptionHazard": "<p>Several swinging pendulums mounted with razor-sharp blades extend from the ceiling and slice into the room below.</p>",
+            "descriptionHazard": "<p>Z sufitu wysuwa się kilka wahadeł z ostrymi jak brzytwa klingami. Kołyszące się ostrza przecinają przestrzeń komnaty.</p>",
             "items": {
                 "Swinging Blades": {
-                    "name": "Swinging Blades",
-                    "description": "<p><strong>Trigger</strong> This trap must be manually activated by a creature adjacent to the southwest gear stack;</p>\n<p><strong>Effect</strong> Blades swing down to strike at all creatures in area <strong>F2</strong> before wrenching to a frozen halt against the opposite walls. All creatures in the central part of this room take @Damage[(6d6 + 3)[slashing]] damage (@Check[reflex|dc:20|basic]).</p>"
+                    "name": "Śmigające Ostrza",
+                    "description": "<p><strong>Wyzwalacz</strong> Pułapkę musi uruchomić ręcznie stworzenie sąsiadujące z południowo-zachodnim zespołem kół zębatych.</p>\n<p><strong>Efekt</strong> Ostrza zataczają łuk w dół, uderzając we wszystkie stworzenia na obszarze <strong>F2</strong>, po czym gwałtownie zatrzymują się na przeciwległych ścianach. Wszystkie stworzenia w środkowej części tego pomieszczenia otrzymują @Damage[(6d6 + 3)[slashing]] obrażeń (@Check[reflex|dc:20|basic]).</p>"
                 }
             }
         },
         "Phantom Mold": {
-            "name": "Phantom Mold",
-            "disable": "<p>@Check[survival|dc:18] to remove the mold without triggering the spores</p>",
+            "name": "Widmowa Pleśń",
+            "disable": "<p>@Check[survival|dc:18], by usunąć pleśń, nie uwalniając zarodników.</p>",
             "stealth": "<p>(ekspert)</p>",
-            "descriptionHazard": "<p>A burst of pale gray spores sprays into the air.</p>",
+            "descriptionHazard": "<p>W powietrze bucha obłok bladoszarych zarodników.</p>",
             "items": {
                 "Spore Burst": {
                     "name": "Wybuch Zarodników",
-                    "description": "<p><strong>Trigger</strong> The moldy books are moved or the mold takes any damage;</p>\n<p><strong>Effect</strong> All creatures within 10 feet of the mold patch are exposed to phantom mold spores.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Ktoś porusza spleśniałe księgi lub pleśń otrzymuje jakiekolwiek obrażenia.</p>\n<p><strong>Efekt</strong> Wszystkie stworzenia w promieniu 10 stóp od skupiska pleśni są narażone na działanie zarodników widmowej pleśni.</p>"
                 },
                 "Phantom Mold Spores": {
-                    "name": "Phantom Mold Spores",
-                    "description": "<p>Any penalties to Perception from this poison persist for 1 hour after the poison's duration ends (this effect can be removed before then by any effect that neutralizes poison);</p>\n<p><strong>Saving Throw</strong> @Check[fortitude|dc:18];</p>\n<p><strong>Maximum Duration</strong> 4 rounds;</p>\n<p><strong>Stage 1</strong> @Damage[1d6[poison]] damage;</p>\n<p><strong>Stage 2</strong> @Damage[1d6[poison]] damage, and the victim takes a -1 status penalty on visual Perception checks as strange shadows and flittering movement appear in their peripheral vision;</p>\n<p><strong>Stage 3</strong> as stage 2, but a -2 status penalty.</p>"
+                    "name": "Zarodniki Widmowej Pleśni",
+                    "description": "<p>Wszelkie kary do Percepcji wywołane tą trucizną utrzymują się przez 1 godzinę po zakończeniu jej działania. Wcześniej można je usunąć za pomocą dowolnego efektu neutralizującego truciznę.</p>\n<p><strong>Rzut obronny</strong> @Check[fortitude|dc:18]</p>\n<p><strong>Maksymalny czas trwania</strong> 4 rundy</p>\n<p><strong>Stadium 1</strong> @Damage[1d6[poison]] obrażeń</p>\n<p><strong>Stadium 2</strong> @Damage[1d6[poison]] obrażeń. Ofiara kątem oka dostrzega dziwne cienie i przemykające kształty, przez co otrzymuje karę statusową –1 do testów Percepcji opartych na wzroku.</p>\n<p><strong>Stadium 3</strong> jak w stadium 2, ale kara statusowa wynosi –2.</p>"
                 }
             }
         },
         "Pit of Toil": {
-            "name": "Pit of Toil",
-            "disable": "<p>@Check[crafting|dc:21] (expert) to shame the pit by miming skilled artistry, or @Check[religion|dc:18] (trained) to exorcise the haunt.</p>",
-            "routine": "<p>(1 action; divine, necromancy) As the dwarves continue to chant and grasp at the living, the pit infuses all living creatures inside it with the ache and pain a body endures after hours of constant toil. Each living creature in the pit must attempt a @Check[fortitude|dc:18|traits:divine,necromancy|options:damaging-effect,inflicts:enfeebled,inflicts:fatigued] save.</p><hr><p><strong>Critical Success</strong> The creature suffers no ill effect and is thereafter immune to the pit of toil's routine.</p><p><strong>Success</strong> The creature suffers no ill effect.</p><p><strong>Failure</strong> The creature takes @Damage[2d6[void]] damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} for 1 round.</p><p><strong>Critical Failure</strong> The creature takes @Damage[4d6[void]] damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony}.</p>",
-            "descriptionHazard": "<p>As ghostly, ectoplasm-dripping figures of dwarves work all around, the body of a living creature within the pit begins to ache with the pains of countless hours of back-breaking toil.</p>",
+            "name": "Dół Harówki",
+            "disable": "<p>@Check[crafting|dc:21] (ekspert), by zręcznymi gestami naśladować pracę mistrza rzemiosła i zawstydzić duchy w dole, lub @Check[religion|dc:18] (trening), by odprawić egzorcyzmy i przepędzić nawiedzenie.</p>",
+            "routine": "<p>(1 akcja, boski, nekromancja) Krasnoludy wciąż śpiewają i próbują chwytać żywych. Wszystkie żywe stworzenia w dole odczuwają ból i łamanie w kościach jak po wielu godzinach nieprzerwanej harówki. Każde z nich musi wykonać rzut obronny @Check[fortitude|dc:18|traits:divine,necromancy|options:damaging-effect,inflicts:enfeebled,inflicts:fatigued].</p><hr><p><strong>Krytyczny Sukces</strong> Stworzenie nie odczuwa żadnych skutków i od tej chwili jest niewrażliwe na rutynę Dołu Harówki.</p><p><strong>Sukces</strong> Stworzenie nie odczuwa żadnych skutków.</p><p><strong>Porażka</strong> Stworzenie otrzymuje @Damage[2d6[void]] obrażeń i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} na 1 rundę.</p><p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje @Damage[4d6[void]] obrażeń i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony}.</p>",
+            "descriptionHazard": "<p>Wokół pracują widmowe postacie krasnoludów, z których ścieka ektoplazma. Żywe stworzenie w dole zaczyna odczuwać w całym ciele ból, jak po niezliczonych godzinach katorżniczej pracy.</p>",
             "items": {
                 "Invite Toil": {
-                    "name": "Invite Toil",
-                    "description": "<p><strong>Trigger</strong> A living creature enters the pit</p>\n<hr />\n<p><strong>Effect</strong> The surrounding dwarven shapes begin to chant in Dwarven, encouraging newcomers to join them as they grasp for them with their cold, incorporeal hands. The pit of toil rolls initiative.</p>"
+                    "name": "Wezwanie do Harówki",
+                    "description": "<p><strong>Wyzwalacz</strong> Żywe stworzenie wchodzi do dołu.</p>\n<hr />\n<p><strong>Efekt</strong> Otaczające dół postacie krasnoludów zaczynają śpiewać w swoim języku, zachęcając przybyszów, by do nich dołączyli. Jednocześnie próbują ich pochwycić zimnymi, bezcielesnymi dłońmi. Dół Harówki rzuca na inicjatywę.</p>"
                 }
             }
         },
         "Spike Thrower": {
-            "name": "Spike Thrower",
-            "disable": "<p>@Check[thievery|dc:18] to jam the gears and prevent the trap from being activated</p>",
+            "name": "Miotacz Kolców",
+            "disable": "<p>@Check[thievery|dc:18], by zablokować koła zębate i uniemożliwić uruchomienie pułapki.</p>",
             "stealth": "<p>(ekspert)</p>",
-            "descriptionHazard": "<p>Slats in the ceiling open and pepper the chamber below with long, metal spikes fired from the spring-loaded tubes.</p>",
+            "descriptionHazard": "<p>W suficie rozchylają się listwy, a ukryte za nimi rury ze sprężynami zasypują komnatę gradem długich metalowych kolców.</p>",
             "items": {
                 "Throw Spikes": {
-                    "name": "Throw Spikes",
-                    "description": "<p><strong>Trigger</strong> This trap must be manually activated by a creature adjacent to the southwest gear stack;</p>\n<p><strong>Effect</strong> The spike thrower makes a ranged attack against each creature in the central part of area <strong>F2</strong>.</p>"
+                    "name": "Wystrzelenie Kolców",
+                    "description": "<p><strong>Wyzwalacz</strong> Pułapkę musi uruchomić ręcznie stworzenie sąsiadujące z południowo-zachodnim zespołem kół zębatych.</p>\n<p><strong>Efekt</strong> Miotacz kolców wykonuje atak dystansowy przeciwko każdemu stworzeniu w środkowej części obszaru <strong>F2</strong>.</p>"
                 },
                 "Spike": {
                     "name": "Kolec"
@@ -1040,33 +1040,33 @@
             }
         },
         "Tallow Guardian": {
-            "name": "Tallow Guardian",
-            "publicNotes": "<p>A tallow guardian typically appears as a vaguely humanoid-shaped mass of tallow or wax, its surface constantly melting, running down its body, and then hardening only to be reabsorbed into the central mass. The tallow guardian's face seems constantly on the verge of melting into a shapeless blob, yet the unsettling construct can still sense the world around it with ease.</p>",
+            "name": "Łojowy Strażnik",
+            "publicNotes": "<p>Łojowy strażnik zwykle wygląda jak bryła łoju lub wosku, w której ledwie można rozpoznać zarysy humanoidalnej sylwetki. Jej powierzchnia nieustannie się topi. Strużki spływają po ciele i twardnieją, po czym znów wchłania je główna masa. Twarz tego niepokojącego konstruktu wygląda, jakby za chwilę miała się rozpłynąć w bezkształtną plamę, a mimo to strażnik bez trudu dostrzega, co się wokół niego dzieje.</p>",
             "items": {
                 "Fist": {
                     "name": "Pięść"
                 },
                 "Molten Wax": {
-                    "name": "Molten Wax",
-                    "description": "<p>All persistent fire damage caused by a tallow guardian comes from globs of molten hot tallow that cling to its foes. This tallow cools automatically after 4 rounds, or immediately if the creature takes any cold damage; once the tallow cools, the persistent fire damage ends.</p>"
+                    "name": "Stopiony Wosk",
+                    "description": "<p>Wszystkie trwałe obrażenia od ognia zadawane przez łojowego strażnika pochodzą z bryłek gorącego, stopionego łoju, które przywierają do ciał wrogów. Łój stygnie samoczynnie po 4 rundach lub natychmiast, jeśli stworzenie otrzyma jakiekolwiek obrażenia od zimna. Gdy łój ostygnie, trwałe obrażenia od ognia ustają.</p>"
                 },
                 "Melt": {
-                    "name": "Melt",
-                    "description": "<p>If a tallow guardian takes any fire damage, its body melts somewhat and becomes even more difficult to damage. Until the end of its next turn, its resistance to slashing and piercing damage increases to 10, and its resistance to bludgeoning damage increases to 5.</p>"
+                    "name": "Topnienie",
+                    "description": "<p>Gdy łojowy strażnik otrzyma jakiekolwiek obrażenia od ognia, jego ciało częściowo się topi i jeszcze trudniej je uszkodzić. Do końca jego następnej tury odporność strażnika na obrażenia cięte i kłute wzrasta do 10, a na obrażenia obuchowe do 5.</p>"
                 },
                 "Slowed by Cold": {
-                    "name": "Slowed by Cold",
-                    "description": "<p>If a tallow guardian takes any cold damage, it loses the benefits granted by melt and becomes @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1}.</p>"
+                    "name": "Spowolnienie Zimnem",
+                    "description": "<p>Gdy łojowy strażnik otrzyma jakiekolwiek obrażenia od zimna, traci korzyści płynące z Topnienia i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1}.</p>"
                 },
                 "Encase": {
-                    "name": "Encase",
-                    "description": "<p>The tallow guardian attempts to pull a Medium or smaller creature it has @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} into its body. The tallow guardian attempts an @Check[athletics|defense:reflex] check opposed by the grabbed creature's Reflex DC. If it succeeds, it encases the creature with its body. An encased creature is grabbed, is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1}, and must hold its breath or start suffocating. It takes @Damage[2d6[fire]] damage from the tallow guardian's molten hot wax when it's first encased, and at the end of each of its turns while it's encased.</p>\n<p>A tallow guardian can only have one encased creature at a time; if a tallow guardian encases a new creature, a previously encased creature is forced out of its body into an adjacent square of the creature's choice.</p>\n<p>An encased creature can break free with a successful DC 22 check to [[/act escape dc=22]]. An encased creature can attack the tallow guardian, but only with unarmed attacks or with weapons of light Bulk or less. The tallow guardian is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} against the attack. If the tallow guardian takes 7 or more bludgeoning or slashing damage from an encased creature, the creature wrenches itself free. A creature that gets free by either method can immediately breathe and exits the tallow guardian's space, but it continues to take @Damage[1d6[persistent,fire]] damage from the molten wax that clings to its body.</p>\n<p>If a tallow guardian is destroyed, any creature it has encased is automatically released as the guardian's body collapses into a shapeless mound of tallow.</p>"
+                    "name": "Zatopienie w Łoju",
+                    "description": "<p>Łojowy strażnik próbuje wciągnąć do wnętrza swojego ciała Średnie lub mniejsze stworzenie, które za jego sprawą ma stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}. Wykonuje test @Check[athletics|defense:reflex] przeciwko ST Refleksu pochwyconego stworzenia. W razie sukcesu zatapia je w swoim ciele. Zatopione stworzenie ma stany Pochwycony i @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} oraz musi wstrzymać oddech, inaczej zaczyna się dusić. W chwili zatopienia i na koniec każdej swojej tury, dopóki pozostaje zatopione, otrzymuje @Damage[2d6[fire]] obrażeń od gorącego, stopionego wosku łojowego strażnika.</p>\n<p>Łojowy strażnik może mieć w swoim ciele tylko jedno zatopione stworzenie naraz. Gdy zatopi kolejne, poprzednie zostaje wypchnięte na wybrane przez siebie sąsiednie pole.</p>\n<p>Zatopione stworzenie może się wyrwać, odnosząc sukces w teście o ST 22 w ramach akcji [[/act escape dc=22]]. Może atakować łojowego strażnika wyłącznie bez broni lub bronią o lekkiej lub znikomej Masie. Łojowy strażnik ma względem takiego ataku stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}. Jeśli otrzyma od zatopionego stworzenia co najmniej 7 obrażeń obuchowych lub ciętych, stworzenie wyrywa się na wolność. Niezależnie od sposobu uwolnienia stworzenie może natychmiast zaczerpnąć tchu i opuszcza przestrzeń łojowego strażnika, ale nadal otrzymuje @Damage[1d6[persistent,fire]] obrażeń od stopionego wosku, który przywarł do jego ciała.</p>\n<p>Gdy łojowy strażnik ulega zniszczeniu, jego ciało zamienia się w bezkształtną stertę łoju, a zatopione w nim stworzenie zostaje automatycznie uwolnione.</p>"
                 }
             }
         },
         "The Disciples": {
-            "name": "The Disciples",
-            "publicNotes": "<p>An unrisen is a mangled conglomeration of splintered bones, decaying organs, and rotting flesh, created when a ritual such as resurrect goes catastrophically wrong. Immense care must be taken, for if the ritual is a critical failure, an unrisen can be the result—as many a ritualist has learned to their horror.</p>\n<p>Unrisen are barely intelligent, aware only of the agony constantly inflicted by their flawed creation and their resentment for the living. They tend to attack the casters involved in the botched ritual first before lashing out at everyone else around them. Though an unrisen's twisted form is unrecognizable as the intended target of the resurrection, its wordless howls are often disturbingly similar to the deceased's voice. If an unrisen is destroyed before it can rise again, it's reduced to a handful of metallic blue-green salts referred to as essential salts.</p>",
+            "name": "Uczniowie",
+            "publicNotes": "<p>Niewskrzeszony to zniekształcona masa pogruchotanych kości, rozkładających się narządów i gnijącego mięsa. Powstaje, gdy rytuał taki jak Wskrzeszenie kończy się katastrofą. Odprawiając taki rytuał, trzeba zachować najwyższą ostrożność. Jak niejeden rytualista przekonał się ku swemu przerażeniu, skutkiem krytycznej porażki może być powstanie niewskrzeszonego.</p>\n<p>Niewskrzeszeni mają ledwie ślad rozumu. Odczuwają tylko nieustanną mękę, na którą skazał ich nieudany rytuał, oraz niechęć do żywych. Zazwyczaj najpierw atakują czarujących, którzy uczestniczyli w rytuale, a potem rzucają się na wszystkich wokół. W pokręconym ciele niewskrzeszonego nie sposób rozpoznać istoty, którą próbowano przywrócić do życia, lecz w jego bezsłownym wyciu często pobrzmiewa niepokojąco znajomy głos zmarłego. Jeśli uda się zniszczyć niewskrzeszonego, zanim ponownie powstanie, pozostaje po nim garść niebieskozielonych kryształków o metalicznym połysku, zwanych solami esencji.</p>",
             "blurb": "Wariant niewskrzeszonego",
             "hpDetails": "leczenie pustką",
             "languagesDetails": "(nie mówi w żadnym języku)",
@@ -1082,40 +1082,40 @@
                 },
                 "Rise Again": {
                     "name": "Ponowne Powstanie",
-                    "description": "<p>If the Disciples is reduced to 0 Hit Points by means other than fire damage, disintegration, or its resurrection vulnerability, it returns to unlife at the start of its next turn. It has 45 Hit Points and is @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} in the space in which it was destroyed. The Disciples can't be returned by this ability again for 1 hour.</p>"
+                    "description": "<p>Jeśli PW Uczniów spadną do 0 z przyczyny innej niż obrażenia od ognia, dezintegracja lub ich podatność na wskrzeszenie, Uczniowie powracają do nieżycia na początku swojej następnej tury. Pojawiają się w miejscu, w którym zostali zniszczeni, z 45 PW i stanem @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Przez 1 godzinę zdolność ta nie może ponownie przywrócić Uczniów do nieżycia.</p>"
                 },
                 "Agonized Howl": {
                     "name": "Wycie Męki",
-                    "description": "<p>The unrisen howls in pain at its cursed existence. Creatures within a @Template[emanation|distance:30] take @Damage[6d8[mental]|options:area-damage] damage (@Check[will|dc:25|basic|options:area-effect]). The unrisen can't use Agonized Howl again for [[/gmr 1d4 #Recharge Agonized Howl]]{1d4 rounds}.</p>"
+                    "description": "<p>Niewskrzeszony wyje z bólu, jaki sprawia mu jego przeklęta egzystencja. Stworzenia na obszarze @Template[emanation|distance:30] otrzymują @Damage[6d8[mental]|options:area-damage] obrażeń (@Check[will|dc:25|basic|options:area-effect]). Niewskrzeszony nie może ponownie użyć Wycia Męki przez [[/gmr 1d4 #Odnowienie Wycia Męki]]{1k4 rund}.</p>"
                 },
                 "Awful Approach": {
                     "name": "Odrażające Podejście",
-                    "description": "<p>The unrisen reshapes its grotesque form to move swiftly. It Strides twice. Any living creature that can see the unrisen during this movement must succeed at a @Check[fortitude|dc:22|traits:mental,visual|options:inflicts:sickened] save or be @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical failure). This is a mental and visual effect. The unrisen can't use Awful Approach again for [[/gmr 1d4 #Recharge Awful Approach]]{1d4 rounds}.</p>"
+                    "description": "<p>Niewskrzeszony zmienia kształt swojego groteskowego ciała, by szybciej się poruszać. Dwukrotnie wykonuje Bieg. Każde żywe stworzenie, które widzi niewskrzeszonego w trakcie tego ruchu, musi wykonać rzut obronny @Check[fortitude|dc:22|traits:mental,visual|options:inflicts:sickened]. W razie porażki zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} (przy krytycznej porażce @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}). Jest to efekt mentalny i wzrokowy. Niewskrzeszony nie może ponownie użyć Odrażającego Podejścia przez [[/gmr 1d4 #Odnowienie Odrażającego Podejścia]]{1k4 rund}.</p>"
                 }
             }
         },
         "The Last Crucible": {
-            "name": "The Last Crucible",
-            "hpDetails": "BT 29 to smash a 5-ft-sq hole in the wall; Spout H 13; Spout HP 20 (BT 10)",
-            "disable": "<p>@Check[thievery|dc:28] (expert) to disable the main pressure plate at area <strong>H4a</strong> and deactivate the trap entirely (this causes the obsidian walls to retract up into the ceiling as well), @Check[thievery|dc:25] (trained) to disable one of the three lava spouts, or Athletics DC 28 (trained) to [[/act force-open dc=28]] a fallen obsidian wall</p>",
-            "reset": "<p>The Last Crucible deactivates and resets 10 minutes after it has no target creatures (because the creatures either left area <strong>H4</strong> or died). Any thoqquas that still live sense the magma river at area <strong>H6</strong> and eventually make their way north to that area to swim away.</p>",
-            "routine": "<p>(3 actions) The trap loses 1 action per disabled spout each turn. On each action, a different spout located at one of the three areas marked <strong>H4c</strong> spews a gout of lava at the closest non-thoqqua target in its line of sight; these spouts use magical sensors that have darkvision and a Perception DC of 25. Originally, agents of the abbot would come through here after the trap was triggered, deactivate it, and clean out the hardened blobs of lava and dead bodies that remained, but the amount of time it would take for this trap to clog tunnels with cooled lava makes tracking that slow accretion over the course of this adventure unnecessary.</p>",
+            "name": "Ostatni Tygiel",
+            "hpDetails": "PU 29, by wybić w ścianie kwadratowy otwór o boku 5 stóp. Każda dysza ma Twardość 13 i 20 PW (PU 10)",
+            "disable": "<p>@Check[thievery|dc:28] (ekspert), by unieszkodliwić główną płytę naciskową w obszarze <strong>H4a</strong> i wyłączyć całą pułapkę (obsydianowe ściany również wsuną się wtedy z powrotem w sufit), @Check[thievery|dc:25] (trening), by unieszkodliwić jedną z trzech dysz wyrzucających lawę, lub Atletyka ST 28 (trening), by wykonać akcję [[/act force-open dc=28]] na opuszczonej obsydianowej ścianie.</p>",
+            "reset": "<p>Gdy wszystkie stworzenia opuszczą obszar <strong>H4</strong> lub zginą, Ostatni Tygiel traci ostatni cel. Po upływie 10 minut pułapka wyłącza się i ponownie uzbraja. Ocalałe thoqqui wyczuwają rzekę magmy w obszarze <strong>H6</strong>. Po pewnym czasie ruszają na północ ku rzece i odpływają.</p>",
+            "routine": "<p>(3 akcje) Za każdą unieszkodliwioną dyszę pułapka traci 1 akcję na turę. W ramach każdej akcji inna dysza w jednym z trzech miejsc oznaczonych jako <strong>H4c</strong> wyrzuca strumień lawy w stronę najbliższego widocznego celu, pomijając thoqqui. Dysze korzystają z magicznych czujników, które mają widzenie w ciemności i ST Percepcji 25. Niegdyś po uruchomieniu pułapki przychodzili tu wysłannicy opata, wyłączali ją i usuwali bryły zastygłej lawy oraz zwłoki. Wypełnienie tuneli zastygłą lawą zajęłoby pułapce tak wiele czasu, że podczas tej przygody nie trzeba śledzić stopniowego narastania jej warstw.</p>",
             "stealth": "<p>(ekspert)</p>",
-            "descriptionHazard": "<p>Magically hardened sheets of obsidian drop down over the room's exits while the machinery within taps into wells of magma to begin spewing lava-and monsters-into the maze.</p>",
+            "descriptionHazard": "<p>Na wyjścia z komnaty opadają płyty z magicznie utwardzonego obsydianu. Tymczasem mechanizmy wewnątrz komnaty otwierają dostęp do podziemnych zbiorników magmy i zaczynają wyrzucać do labiryntu lawę, a wraz z nią potwory.</p>",
             "items": {
                 "Drop the Wall": {
-                    "name": "Drop the Wall",
-                    "description": "<p><strong>Trigger</strong> Four or more Small or larger creatures walk onto the pressure plate at area <strong>H4a</strong>;</p>\n<hr />\n<p><strong>Effect</strong> A magically hardened sheet of obsidian drops down like a portcullis in the western and northern entrances to this room that lead to areas <strong>H3</strong> and <strong>H5</strong>, respectively. Any creatures standing in one of these squares takes @Damage[(4d6 + 4)[bludgeoning]|options:area-damage] damage from the falling wall (@Check[reflex|dc:24|basic|options:area-effect]) and then decides what side of the wall they want to be on. At the same moment, four thoqquas that have spent centuries in hibernation awaken and emerge from vents into area <strong>H4b</strong>. The trap then rolls initiative, as do the thoqquas.</p>"
+                    "name": "Opuszczenie Ściany",
+                    "description": "<p><strong>Wyzwalacz</strong> Co najmniej cztery stworzenia Małego lub większego rozmiaru wchodzą na płytę naciskową na obszarze <strong>H4a</strong>.</p>\n<hr />\n<p><strong>Efekt</strong> Zachodnie wejście do komnaty prowadzi do obszaru <strong>H3</strong>, a północne do obszaru <strong>H5</strong>. W obu wejściach niczym brony opadają płyty z magicznie utwardzonego obsydianu. Każde stworzenie stojące na jednym z tych pól otrzymuje @Damage[(4d6 + 4)[bludgeoning]|options:area-damage] obrażeń od spadającej ściany (@Check[reflex|dc:24|basic|options:area-effect]), po czym wybiera, po której stronie ściany chce się znaleźć. W tej samej chwili cztery thoqqui budzą się po wiekach hibernacji i wychodzą z otworów wentylacyjnych na obszar <strong>H4b</strong>. Następnie pułapka i thoqqui rzucają na inicjatywę.</p>"
                 },
                 "Lava Gout": {
-                    "name": "Lava Gout",
+                    "name": "Strumień Lawy",
                     "description": "<p>Bez kary za wielokrotny atak.</p>"
                 }
             }
         },
         "Thoqqua": {
             "name": "Thoqqua",
-            "publicNotes": "<p>Thoqquas are cantankerous creatures of fire and slag. Their bodies generate incredible heat that allows them to burrow or melt through most surfaces, even solid rock. Thoqquas are native to the vast ash deserts and lava fields of the Plane of Fire. There, they consume ore and minerals, which their furnace-like bodies then smelt into armor plates that grant the creatures their armored forms.</p>\n<p>These creatures' foremost body segment tapers into a straight, hornlike beak that glows with a blistering heat. Steam and smoke constantly hiss from their joints, and from a distance, thoqquas can be mistaken for strange metallic constructs. Adult thoqquas are 5 feet long and weigh 200 pounds.</p>\n<p>Thoqquas are dangerous to approach-they attack without thinking when startled or frustrated. If they don't immediately chase away intruders within their territory, then they might gradually come to view that area as property and even guard it. Mephits seem to understand this curious thoqqua thought process, occasionally brokering deals with the magma worms. The mephits claim that the mountain- sized ancestors of modern thoqquas were servants of the elemental lords and dug the first volcanoes in the young worlds of the Material Plane. These \"progenitor worms\" then retired to the worlds' cores, where their heat warms the planets even today. Thoqquas on the Material Plane do congregate around volcanoes-though whether this tendency is to protect a mineral-rich food site or sacred place, or simply out of comfort, depends on the thoqqua in question.</p>",
+            "publicNotes": "<p>Thoqqui to kłótliwe stworzenia z ognia i żużlu. Ich ciała wydzielają tak potężny żar, że potrafią przekopać się lub wytopić sobie drogę przez niemal każde podłoże, nawet litą skałę. Stworzenia te pochodzą z rozległych popielnych pustyń i pól lawy na Planie Ognia. Tam żywią się rudami metali i minerałami. Ich ciała działają jak piece hutnicze, wytapiając z pożywienia płyty, które tworzą pancerz tych stworzeń.</p>\n<p>Przedni segment ciała thoqqui zwęża się w prosty, podobny do rogu dziób, który aż świeci od żaru. Ze stawów bezustannie wydobywają się z sykiem para i dym, toteż z daleka można wziąć thoqquę za osobliwy metalowy konstrukt. Dorosła thoqqua mierzy 5 stóp długości i waży 200 funtów.</p>\n<p>Zbliżanie się do thoqqui jest niebezpieczne. Zaskoczona lub rozdrażniona atakuje bez namysłu. Jeśli od razu nie przepędzi intruzów ze swojego terytorium, z czasem może zacząć uważać ten teren za swoją własność, a nawet go strzec. Mefity zdają się rozumieć ten osobliwy tok myślenia i czasem pośredniczą w zawieraniu układów z tymi magmowymi czerwami. Według mefitów przodkowie tych stworzeń byli wielcy jak góry, służyli władcom żywiołów i wydrążyli pierwsze wulkany na młodych światach Planu Materialnego. Potem te „praczerwie” wycofały się do jąder owych światów, gdzie ich żar do dziś ogrzewa planety. Na Planie Materialnym thoqqui rzeczywiście gromadzą się wokół wulkanów. Jedne strzegą tam obfitych złóż minerałów, którymi się żywią, inne chronią święte miejsca, a jeszcze inne po prostu dobrze się tam czują.</p>",
             "languagesDetails": "(nie mówi w żadnym języku)",
             "skills": {
                 "stealth": {
@@ -1131,107 +1131,107 @@
                     "name": "Dziób"
                 },
                 "Molten Body": {
-                    "name": "Molten Body",
-                    "description": "<p>A thoqqua's body is hot enough to melt stone. A creature who grabs a thoqqua, is @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} by a thoqqua, or critically fails a melee Strike with an unarmed attack or agile weapon takes @Damage[1d4[fire]] damage (@Check[reflex|dc:15|basic]).</p>"
+                    "name": "Rozżarzone Ciało",
+                    "description": "<p>Ciało thoqqui jest tak gorące, że topi kamień. Stworzenie, które pochwyci thoqquę, za jej sprawą zyska stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub poniesie krytyczną porażkę przy wymierzonym w nią Ataku wręcz bez broni lub bronią z cechą „zwinny”, otrzymuje @Damage[1d4[fire]] obrażeń (@Check[reflex|dc:15|basic]).</p>"
                 },
                 "Reactive Thrash": {
-                    "name": "Reactive Thrash",
-                    "description": "<p><strong>Trigger</strong> A creature within the thoqqua's reach hits the thoqqua with a melee Strike</p>\n<p><strong>Effect</strong> The thoqqua instinctively thrashes into the attack, pressing its molten hot scales forward. The attacker must attempt a @Check[reflex|dc:15] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The attacker is unaffected.</p>\n<p><strong>Success</strong> The attacker takes @Damage[1d4[fire]] damage.</p>\n<p><strong>Failure</strong> The attacker takes @Damage[2d4[fire]] damage.</p>\n<p><strong>Critical Failure</strong> As failure, but the weapon used to Strike the thoqqua becomes broken unless the weapon is made of metal, has more than 10 Hardness, or is resistant to or immune to fire.</p>"
+                    "name": "Odruchowe Szarpnięcie",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie w zasięgu thoqqui trafia ją Atakiem wręcz.</p>\n<p><strong>Efekt</strong> Thoqqua odruchowo rzuca się w stronę ciosu, nadstawiając rozżarzone łuski. Napastnik musi wykonać rzut obronny @Check[reflex|dc:15].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na napastnika.</p>\n<p><strong>Sukces</strong> Napastnik otrzymuje @Damage[1d4[fire]] obrażeń.</p>\n<p><strong>Porażka</strong> Napastnik otrzymuje @Damage[2d4[fire]] obrażeń.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale broń, którą napastnik trafił thoqquę, zyskuje stan Popsuty, chyba że jest wykonana z metalu, ma Twardość powyżej 10 albo ma odporność lub niewrażliwość na ogień.</p>"
                 },
                 "Critical Ignition": {
                     "name": "Krytyczny Zapłon",
-                    "description": "<p>On a critical hit with a body Strike, a thoqqua inflicts an additional @Damage[1d6[persistent,fire]] damage.</p>"
+                    "description": "<p>Przy trafieniu krytycznym Atakiem ciałem thoqqua zadaje dodatkowe @Damage[1d6[persistent,fire]] obrażeń.</p>"
                 },
                 "Starving": {
-                    "name": "Starving",
-                    "description": "<p>A thoqqua feeds on a combination of raw stone, ore, and heat. When denied these nourishments, a thoqqua won't perish from starvation, but it does grow less armored as it's forced to absorb and weaken its armored body plates. A starved thoqqua's Armor Class is reduced by 2, but it gains a +1 circumstance bonus on all attack rolls.</p>"
+                    "name": "Głodowanie",
+                    "description": "<p>Thoqqua żywi się surową skałą, rudą i ciepłem. Pozbawiona tego pokarmu nie ginie z głodu, ale musi wchłaniać płyty własnego pancerza, przez co je osłabia. Klasa Pancerza wygłodzonej thoqqui spada o 2, ale thoqqua zyskuje premię okolicznościową +1 do wszystkich rzutów na atak.</p>"
                 }
             }
         },
         "Toxic Furnace": {
-            "name": "Toxic Furnace",
-            "hpDetails": "Furnace BT 28, Vent Hardness 10, Vent HP 18 (BT 9)",
-            "disable": "<p>@Check[thievery|dc:25] (trained) to render one of the vents useless, or @Check[athletics|dc:25] to wrench and bend a vent until it no longer functions</p>",
-            "reset": "<p>The trap resets after 1 minute, during which it sees no creatures to target.</p>",
-            "routine": "<p>(3 actions) The trap loses 1 action for each disabled vent. On each of the trap's actions, a vent spews a gout of boiling toxin at a living creature in sight of it. It can't target a single creature more than once per round, so if there aren't enough viable targets for all 3 actions, the trap loses those unspent actions.</p>",
+            "name": "Toksyczny Piec",
+            "hpDetails": "Piec ma PU 28. Każda dysza ma Twardość 10 i 18 PW (PU 9)",
+            "disable": "<p>@Check[thievery|dc:25] (trening), by unieszkodliwić jedną z dysz, lub @Check[athletics|dc:25], by ją wykręcić i wygiąć tak, aby przestała działać.</p>",
+            "reset": "<p>Pułapka uzbraja się ponownie, gdy przez 1 minutę nie widzi żadnego stworzenia, które mogłaby obrać za cel.</p>",
+            "routine": "<p>(3 akcje) Za każdą unieszkodliwioną dyszę pułapka traci 1 akcję. W ramach każdej akcji pułapki jedna z dysz wyrzuca strumień wrzącej toksyny w stronę widocznego dla niej żywego stworzenia. Pułapka może obrać dane stworzenie za cel tylko raz na rundę. Jeśli zabraknie celów do wykonania wszystkich 3 akcji, niewykorzystane akcje przepadają.</p>",
             "stealth": "<p>(ekspert)</p>",
-            "descriptionHazard": "<p>The smoking furnace begins to hiss and click, and its vents swivel and adjust to spew toxic fumes in the direction of intruders.</p>",
+            "descriptionHazard": "<p>Dymiący piec zaczyna syczeć i szczękać. Jego dysze obracają się i ustawiają tak, by wyrzucić trujące opary w stronę intruzów.</p>",
             "items": {
                 "Spew Toxins": {
-                    "name": "Spew Toxins",
-                    "description": "<p><strong>Trigger</strong> A visible living creature enters the room, or a Stealthy creature fails to remain @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} from the toxic furnace with a @Check[stealth|dc:25] check (the trap's sensors have darkvision and lifesense);</p>\n<p><strong>Effect</strong> One of the toxic furnace's vents swivels to aim at the triggering creature and then spews a gout of boiling toxin at the target. The toxic furnace then rolls initiative.</p>"
+                    "name": "Wyrzut Toksyn",
+                    "description": "<p><strong>Wyzwalacz</strong> Do pomieszczenia wchodzi żywe stworzenie widoczne dla toksycznego pieca lub skradające się stworzenie traci względem pieca stan @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} wskutek porażki w teście @Check[stealth|dc:25]. Czujniki pułapki mają widzenie w ciemności i wyczucie życia.</p>\n<p><strong>Efekt</strong> Jedna z dysz toksycznego pieca obraca się w kierunku stworzenia, które wyzwoliło reakcję, i oblewa je strumieniem wrzącej toksyny. Następnie toksyczny piec wykonuje rzut na inicjatywę.</p>"
                 },
                 "Boiling Toxin": {
-                    "name": "Boiling Toxin"
+                    "name": "Wrząca Toksyna"
                 }
             }
         },
         "Trapped Elevator": {
-            "name": "Trapped Elevator",
-            "disable": "<p>@Check[thievery|dc:18] (trained) to lock the releasing mechanisms in place, or @Check[crafting|dc:20] to rig additional supports for the cauldron (this activity requires 10 minutes of work)</p>",
-            "reset": "<p>Creatures can still fall down the shaft even after the cauldron is released, but the cauldron must be reset manually.</p>",
+            "name": "Winda z Pułapką",
+            "disable": "<p>@Check[thievery|dc:18] (trening), by zablokować mechanizmy zwalniające, lub @Check[crafting|dc:20], by zamontować dodatkowe podpory kotła (ta aktywność wymaga 10 minut pracy).</p>",
+            "reset": "<p>Nawet po zwolnieniu kotła stworzenia nadal mogą wpaść do szybu. Sam kocioł trzeba ręcznie zamocować z powrotem.</p>",
             "stealth": "<p>(ekspert)</p>",
-            "descriptionHazard": "<p>An oversized cauldron rigged as an elevator suddenly drops 30 feet if it's overloaded.</p>",
+            "descriptionHazard": "<p>Ogromny kocioł przerobiony na windę w razie przeciążenia gwałtownie spada o 30 stóp.</p>",
             "items": {
                 "Release the Cauldron": {
-                    "name": "Release the Cauldron",
-                    "description": "<p><strong>Trigger</strong> More than one Medium or more than two Small creatures are inside the cauldron when it is activated to lower;</p>\n<p><strong>Effect</strong> The cauldron releases from its anchor points on the chains and drops 30 feet to area <strong>E1</strong>; any creatures within take 15 points of bludgeoning damage in the fall. A creature can attempt to @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycenie Krawędzi} to avoid falling by clinging to a chain.</p>"
+                    "name": "Zwolnienie Kotła",
+                    "description": "<p><strong>Wyzwalacz</strong> W chwili uruchomienia mechanizmu opuszczającego kocioł w jego wnętrzu znajduje się więcej niż jedno Średnie stworzenie lub więcej niż dwa Małe stworzenia.</p>\n<p><strong>Efekt</strong> Kocioł odczepia się od mocowań na łańcuchach i spada 30 stóp na obszar <strong>E1</strong>. Wszystkie stworzenia w jego wnętrzu otrzymują w wyniku upadku 15 punktów obrażeń obuchowych. Stworzenie może spróbować @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycić Krawędź}, by uczepić się łańcucha i uniknąć upadku.</p>"
                 }
             }
         },
         "Ulizmila's Cauldron": {
-            "name": "Ulizmila's Cauldron",
-            "publicNotes": "<p>While Ulizmila is long gone, her animated cauldron remains a dangerous guardian of the hut. The mindless construct lurches to life and attacks anyone who dares to enter, pursuing intruders all the way to the clearing's edge before returning to its place inside the hut. When the cauldron attacks, it \"bites\" at enemies by snapping at them with its hinged lid while its inner surfaces swiftly heat up to cook anything Small it can \"gulp\" down.</p>\n<hr />\n<p>Granted a semblance of life through the use of rituals or other strange magic, animated objects take many forms and serve a variety of uses. A few examples of typical animated objects are listed below. Many of these creatures serve as guardians, surprising unsuspecting adventurers when they suddenly attack. Others serve as idle distractions for the exceptionally rich, simple servants created to handle odd jobs, and the like.</p>",
+            "name": "Kocioł Ulizmili",
+            "publicNotes": "<p>Choć Ulizmili od dawna tu nie ma, jej ożywiony kocioł wciąż jest groźnym strażnikiem chaty. Bezrozumny konstrukt zrywa się do ataku na każdego, kto ośmieli się wejść do środka. Ściga intruzów aż na skraj polany, po czym wraca na swoje miejsce w chacie. Atakując, kocioł „kąsa” wrogów, kłapiąc pokrywą osadzoną na zawiasach. Jego wnętrze błyskawicznie się rozgrzewa, by ugotować każde Małe stworzenie, które zdoła „połknąć”.</p>\n<hr />\n<p>Rytuały i inne osobliwe formy magii nadają przedmiotom pozory życia. Ożywione przedmioty przybierają najróżniejsze kształty i mają wiele zastosowań. Poniżej przedstawiono kilka typowych przykładów. Wiele z tych stworzeń pełni straż i zaskakuje niczego niespodziewających się poszukiwaczy przygód nagłym atakiem. Inne służą najbogatszym za zabawki dla zabicia czasu, wyręczają swoich twórców w drobnych pracach lub wykonują podobne zadania.</p>",
             "acDetails": "(13 przy stanie Popsuty), pancerz konstruktu",
             "items": {
                 "Lid": {
-                    "name": "Lid"
+                    "name": "Pokrywa"
                 },
                 "Construct Armor (Hardness 9)": {
                     "name": "Pancerz Konstruktu (Twardość 9)",
-                    "description": "<p>Podobnie jak zwykłe przedmioty, ożywiony przedmiot posiada Twardość. Redukuje ona wszelkie obrażenia, które przedmiot otrzymuje, o wartość równą Twardości. Gdy Punkty Wytrzymałości ożywionego przedmiotu zostaną zredukowane do mniej niż połowy lub natychmiast po otrzymaniu obrażeń w wyniku trafienia krytycznego, konstrukcja jego pancerza pęka, a Klasa Pancerza zostaje zredukowana do podanej wartości.</p>"
+                    "description": "<p>Ożywiony przedmiot ma Twardość tak jak zwykłe przedmioty. Wszystkie otrzymywane przez niego obrażenia zmniejszają się o wartość Twardości. Gdy liczba PW ożywionego przedmiotu spadnie poniżej połowy lub gdy przedmiot otrzyma obrażenia od trafienia krytycznego, jego pancerz konstruktu natychmiast pęka, a Klasa Pancerza spada do podanej wartości.</p>"
                 },
                 "Swallow Whole": {
                     "name": "Połknięcie w Całości",
-                    "description": "<p>Small, @Damage[2d6[fire]], Rupture 3</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.SwallowWhole]</p>"
+                    "description": "<p>Mały, @Damage[2d6[fire]] obrażeń, Rozerwanie 3</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.SwallowWhole]</p>"
                 }
             }
         },
         "Unsafe Stairs": {
             "name": "Niebezpieczne Schody",
-            "disable": "<p>@Check[crafting|dc:16] aby szybko sklecić podpory, zapobiegające zawaleniu się schodów.</p>",
-            "descriptionHazard": "<p>Trzeszczące schody niepokojąco skrzypią i uginają się, gdy wchodzi na nie stworzenie Małe lub większe.</p>",
+            "disable": "<p>@Check[crafting|dc:16], by naprędce podeprzeć schody i zapobiec ich zawaleniu.</p>",
+            "descriptionHazard": "<p>Gdy po rozklekotanych schodach zaczyna wchodzić Małe lub większe stworzenie, stopnie niepokojąco trzeszczą i uginają się pod jego ciężarem.</p>",
             "items": {
                 "Collapse": {
                     "name": "Zawalenie",
-                    "description": "<p><strong>Trigger</strong> Małe lub większe stworzenie próbuje wspiąć się po schodach;</p>\n<p><strong>Effect</strong> Schody wykonują @Check[flat|dc:8] (jeśli zagrożenie wyzwoliło Małe stworzenie) lub @Check[flat|dc:16] (jeśli zagrożenie wyzwoliło Średnie stworzenie lub wiele Małych stworzeń). W przypadku niepowodzenia schody się zawalają. Wszystkie stworzenia będące na schodach spadają i otrzymują @Damage[(2d6 + 3)[bludgeoning]] obrażeń obuchowych od zawalającego się rumowiska (@Check[reflex|dc:16|basic]).</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie Małego lub większego rozmiaru próbuje wejść po schodach.</p>\n<p><strong>Efekt</strong> Schody wykonują @Check[flat|dc:8] (jeśli zagrożenie wyzwoliło jedno Małe stworzenie) lub @Check[flat|dc:16] (jeśli wyzwoliło je Średnie stworzenie lub kilka Małych stworzeń). W razie porażki schody się zawalają. Wszystkie stworzenia na schodach spadają i otrzymują @Damage[(2d6 + 3)[bludgeoning]] obrażeń od spadającego gruzu (@Check[reflex|dc:16|basic]).</p>"
                 }
             }
         },
         "Vargouille": {
             "name": "Vargouille",
-            "publicNotes": "<p>Vargouilles are scavengers from the swamps of Abaddon, where they flop and flap through strange and haunted skies in constant search of fresh souls to torment. In this daemonic nightmare realm, vargouilles play a role similar to that of a raven or vulture, although they augment these roles with a malevolent delight in causing pain and anguish that no scavenger bird could ever hope to match. A vargouille is larger than a human head, typically between 12 and 20 inches high with a 15- to 35-inch wingspan. While vargouilles aren't natives of the Material Plane, they can be found there nevertheless, occupying graveyards, ancient battlefields, or anywhere one can find remnants of death and decay.</p>",
+            "publicNotes": "<p>Vargouille to padlinożercy z bagien Abaddonu. Na tle osobliwego, nawiedzonego nieba trzepoczą skrzydłami i miotają się w nieustannej pogoni za świeżymi duszami, które mogłyby dręczyć. W tej koszmarnej krainie daemonów pełnią podobną rolę jak kruki czy sępy, przy czym żaden padlinożerny ptak nie dorówna im pod względem złośliwej radości, jaką czerpią z zadawania bólu i udręki. Vargouille przerasta rozmiarami ludzką głowę. Zwykle mierzy od 12 do 20 cali wysokości, a rozpiętość jego skrzydeł wynosi od 15 do 35 cali. Choć vargouille pochodzą spoza Planu Materialnego, można je spotkać również tutaj. Zamieszkują cmentarze, dawne pola bitew i wszelkie inne miejsca, gdzie przetrwały ślady śmierci i rozkładu.</p>",
             "items": {
                 "Bite": {
                     "name": "Ugryzienie"
                 },
                 "Tenacious Wounds": {
-                    "name": "Tenacious Wounds",
-                    "description": "<p>A creature who takes poison damage from a vargouille must succeed at a @Check[fortitude|dc:18] save or be cursed. The cursed creature can't regain HP except via magic, and anyone Casting a Spell to heal the creature must succeed at a DC 18 counteract check or the healing has no effect. The vargouille's counteract rank is equal to its creature level. A creature can attempt a new @Check[fortitude|dc:18] save once per day (typically when it makes its daily preparations) to end this curse. The curse ends automatically if the creature is healed to maximum HP.</p>"
+                    "name": "Niegojące się Rany",
+                    "description": "<p>Stworzenie, które otrzyma od vargouille obrażenia od trucizny, musi wykonać rzut obronny @Check[fortitude|dc:18]. W razie porażki pada ofiarą klątwy. Przeklęte stworzenie może odzyskiwać PW tylko za pomocą magii. Każdy, kto Rzuca Zaklęcie, by je uleczyć, musi odnieść sukces w teście przeciwdziałania o ST 18, inaczej leczenie nie działa. Ranga przeciwdziałania jest równa poziomowi vargouille. Raz dziennie, zwykle podczas codziennych przygotowań, stworzenie może ponowić rzut obronny @Check[fortitude|dc:18], by zakończyć klątwę. Klątwa ustaje automatycznie, gdy leczenie przywróci stworzeniu wszystkie PW.</p>"
                 },
                 "Vargouille's Kiss": {
-                    "name": "Vargouille's Kiss",
-                    "description": "<p><strong>Requirements</strong> The vargouille is adjacent to a @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}, @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}, or willing humanoid creature</p>\n<p><strong>Effect</strong> The vargouille nuzzles up against a helpless or willing humanoid creature in a parody of a lover's kiss-the creature must then attempt a saving throw or begin an unsettling transformation into a vargouille. The sickened, stupefied, and unconscious conditions from Vargouille's Kiss don't improve on their own until the disease is cured. This disease can't progress in stage as long as the victim is in sunlight or in the area of a 3rd-rank or higher light effect.</p>\n<p><strong>Saving Throw</strong> @Check[fortitude|dc:18]</p>\n<p><strong>Stage 1</strong> no ill effect (2 hours)</p>\n<p><strong>Stage 2</strong> victim's hair falls out, @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (2 hours)</p>\n<p><strong>Stage 3</strong> victim's ears elongate into winglike shapes and their teeth grow tangled and sharp, @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} (2 hours)</p>\n<p><strong>Stage 4</strong> as Stage 3, but the victim falls unconscious (2 hours)</p>\n<p><strong>Stage 5</strong> death, and the victim's head transforms into a new vargouille that detaches from the body and flies off to spread evil on its own.</p>"
+                    "name": "Pocałunek Vargouille",
+                    "description": "<p><strong>Wymagania</strong> Vargouille sąsiaduje z humanoidem, który ma stan @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} lub @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} albo dobrowolnie poddaje się pocałunkowi.</p>\n<p><strong>Efekt</strong> Vargouille przytula się do bezbronnego lub chętnego humanoida, parodiując pocałunek kochanków. Stworzenie musi wykonać rzut obronny. W razie porażki zaczyna się jego niepokojąca przemiana w vargouille. Dopóki choroba nie zostanie wyleczona, wywołane Pocałunkiem Vargouille stany Mdłości, Ogłupiony i Nieprzytomny nie ustępują ani nie słabną samoistnie. Choroba nie może przejść do kolejnego stadium, dopóki ofiara przebywa w świetle słonecznym lub na obszarze działania efektu z cechą „światło” rangi 3. lub wyższej.</p>\n<p><strong>Rzut obronny</strong> @Check[fortitude|dc:18]</p>\n<p><strong>Stadium 1</strong> brak szkodliwych efektów (2 godziny)</p>\n<p><strong>Stadium 2</strong> ofierze wypadają włosy, stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} (2 godziny)</p>\n<p><strong>Stadium 3</strong> uszy ofiary wydłużają się i przybierają kształt skrzydeł, a zęby krzywią się i wyostrzają, stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} (2 godziny)</p>\n<p><strong>Stadium 4</strong> jak w stadium 3, ale ofiara traci przytomność (2 godziny)</p>\n<p><strong>Stadium 5</strong> śmierć. Głowa ofiary przemienia się w vargouille, odrywa się od ciała i odlatuje, by samodzielnie szerzyć zło.</p>"
                 },
                 "Vargouille's Shriek": {
-                    "name": "Vargouille's Shriek",
-                    "description": "<p>The vargouille distends its jaw awfully and emits an unnerving shriek. All creatures within @Template[emanation|distance:60]{60 feet} who can see and hear the vargouille must attempt a @Check[fortitude|dc:15|options:inflicts:paralyzed] save.</p>\n<p><strong>Success</strong> The creature is unaffected and is temporarily immune to Vargouille's Shriek for 24 hours.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} until the end of its next turn.</p>\n<p><strong>Critical Failure</strong> The creature is paralyzed. It can attempt a new save at the end of each of its turns, and the DC cumulatively decreases by 1 on each such save.</p>"
+                    "name": "Wrzask Vargouille",
+                    "description": "<p>Vargouille rozwiera szczęki na przerażającą szerokość i wydaje niepokojący wrzask. Wszystkie stworzenia w promieniu @Template[emanation|distance:60]{60 stóp}, które widzą i słyszą vargouille, muszą wykonać rzut obronny @Check[fortitude|dc:15|options:inflicts:paralyzed].</p>\n<p><strong>Sukces</strong> Efekt nie działa na stworzenie, które na 24 godziny zyskuje tymczasową niewrażliwość na Wrzask Vargouille.</p>\n<p><strong>Porażka</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} do końca swojej następnej tury.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie zyskuje stan Sparaliżowany. Na koniec każdej swojej tury może ponowić rzut obronny. Każdy kolejny rzut ma ST o 1 niższy od poprzedniego.</p>"
                 }
             }
         },
         "Ygrik": {
             "name": "Ygrik",
-            "blurb": "Male kobold jailer",
+            "blurb": "Kobold, strażnik więzienny",
             "skills": {
                 "crafting": {
                     "special": {
@@ -1244,11 +1244,11 @@
             "items": {
                 "JqoFuvsQkcIiLEc2": {
                     "name": "Latający Szpon",
-                    "description": "<p>This weapon consists of a three-pronged barbed hook attached to a length of chain. It can be used as a melee weapon to stab at foes or hurled as a ranged weapon. Some kobolds are particularly fond of using flying talons, especially as a sort of badge of office above those who serve them.</p>"
+                    "description": "<p>Latający szpon to trójzębny hak z zadziorami przymocowany do łańcucha. Można nim zadawać pchnięcia w walce wręcz lub miotać nim na odległość. Niektórzy koboldzi szczególnie upodobali sobie tę broń, zwłaszcza jako oznakę władzy nad podwładnymi.</p>"
                 },
                 "Keys": {
                     "name": "Klucze",
-                    "gmNote": "<p>To prisoner cages</p>"
+                    "gmNote": "<p>Do klatek z więźniami</p>"
                 },
                 "KbRqOltAvvC8OuSC": {
                     "name": "Latający Szpon"
@@ -1257,12 +1257,12 @@
                     "name": "Latający Szpon"
                 },
                 "Intimidating Retreat": {
-                    "name": "Intimidating Retreat",
-                    "description": "<p><strong>Requirements</strong> Ygrik is adjacent to at least one enemy and at least one ally;</p>\n<p><strong>Effect</strong> Ygrik commands an adjacent ally to fight harder and threatens dire punishment if the ally fails to obey; that ally gains a +1 circumstance bonus to its next melee Strike attack roll, as long as that attack is made before the start of Ygrik's next turn. Ygrik then Strides up to his Speed and gains a +2 circumstance bonus to AC against reactions triggered by this movement. He must end this movement in a space that isn't adjacent to any enemy.</p>"
+                    "name": "Zastraszający Odwrót",
+                    "description": "<p><strong>Wymagania</strong> Ygrik sąsiaduje z co najmniej jednym wrogiem i co najmniej jednym sojusznikiem.</p>\n<p><strong>Efekt</strong> Ygrik rozkazuje sąsiadującemu z nim sojusznikowi walczyć zacieklej i grozi mu surową karą za nieposłuszeństwo. Sojusznik zyskuje premię okolicznościową +1 do rzutu na atak przy następnym Ataku wręcz, o ile wykona go przed początkiem następnej tury Ygrika. Następnie Ygrik wykonuje Bieg na odległość do swojej Szybkości i zyskuje premię okolicznościową +2 do KP przeciwko reakcjom wyzwolonym tym ruchem. Musi zakończyć ruch w miejscu, w którym nie sąsiaduje z żadnym wrogiem.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Ygrik deals an additional 1d6 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} creatures.</p>"
+                    "description": "<p>Ygrik zadaje dodatkowe 1k6 obrażeń precyzyjnych stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
                 }
             }
         }
