@@ -172,8 +172,8 @@
         },
         "Amalgamite": {
             "name": "Amalgamite",
-            "publicNotes": "<p>Teleportation magic can prove a difficult undertaking, even for experienced spellcasters. It requires precise calculation and timing, knowledge of the intended destination, and meticulous control over surging conjuration magics. A mistake in even the most minute element of such a spell can lead to disastrous results for those involved. When a particularly powerful spellcaster makes an error of this kind, either through arrogance or simple misjudgment, they might transform into an amalgamite.</p>\n<p>A mass of flesh and misaligned limbs, an amalgamite is the warped body of a former spellcaster, sometimes joined with another version of itself to incorporate additional limbs or other irregularities. They're still alive, but they have become aberrants mentally and physically, with only the vaguest memories of their previous existence, which makes them a dangerous and bewildering foe. Their weird, warped anatomy constantly shifts and regrows, allowing the creatures to shrug off physical blows save those that pierce through its flesh and into its core being.</p>\n<p>The magical residue of an amalgamite's creation radiates from it, seeping into and destabilizing any living beings that get too close. Infected creatures then further spread the amalgamite's aura among larger groups of allies and foes alike. The amalgamite uses this power to manipulate and confuse their enemies, whom they can teleport into traps, force into confrontations with other enemies, or draw close into striking range with their own odd appendages.</p>",
-            "hpDetails": "Regeneration 10 (deactivated by piercing)",
+            "publicNotes": "<p>Magia teleportacji bywa wyzwaniem nawet dla doświadczonych czarujących. Wymaga precyzyjnych obliczeń, doskonałego wyczucia czasu, znajomości celu podróży i ścisłej kontroli nad gwałtownymi przypływami magii przywołań. Nawet najdrobniejszy błąd przy rzucaniu takiego zaklęcia może mieć katastrofalne skutki dla wszystkich uczestników. Gdy wyjątkowo potężny czarujący popełni taki błąd, czy to z pychy, czy przez błędną ocenę sytuacji, może przemienić się w amalgamita.</p>\n<p>Amalgamit to zniekształcone ciało dawnego czarującego, kłąb mięsa i nieprawidłowo połączonych kończyn. Czasem zrasta się z inną wersją samego siebie, zyskując dodatkowe kończyny lub inne osobliwości w budowie ciała. Amalgamit wciąż żyje, ale zarówno ciałem, jak i umysłem stał się aberracją. Zachował zaledwie mgliste wspomnienia dawnego życia, co czyni z niego niebezpiecznego i nieprzewidywalnego przeciwnika. Jego przedziwne, wypaczone ciało nieustannie zmienia kształt i odrasta, dzięki czemu niewiele sobie robi z fizycznych ciosów, chyba że przebiją się przez tkanki i dosięgną samego rdzenia jego istoty.</p>\n<p>Pozostałości magii, która dała początek amalgamitowi, promieniują z jego ciała, przenikają do żywych istot, które podejdą zbyt blisko, i destabilizują je. Zarażone stworzenia roznoszą potem aurę amalgamita wśród coraz liczniejszych grup sojuszników i wrogów. Amalgamit wykorzystuje tę moc, by manipulować przeciwnikami i wprowadzać ich w błąd. Może teleportować ich w pułapki, zmuszać do starcia z innymi wrogami lub ściągać w zasięg ciosu własnych osobliwych kończyn.</p>",
+            "hpDetails": "Regeneracja 10 (wyłączana przez obrażenia kłute)",
             "items": {
                 "Occult Innate Spells": {
                     "name": "Okultystyczne Zaklęcia Wrodzone"
@@ -187,32 +187,32 @@
                     "description": "<p>Błyskawicznie przenosisz się z Planu Materialnego na Plan Eteryczny i z powrotem. Zyskujesz odporność 5 na wszystkie obrażenia poza obrażeniami od mocy. Możesz Podtrzymać zaklęcie, by zniknąć i pojawić się ponownie w odległości 10 stóp w losowym kierunku ustalonym przez MG. Ten ruch nie wyzwala reakcji. Na koniec swojej tury znikasz i pojawiasz się ponownie w ten sam sposób.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.ZlsuhS9J0S3PuvCO]{Efekt Zaklęcia: Migotanie}</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Odporność wzrasta o 3.</p>"
                 },
                 "Limb": {
-                    "name": "Limb"
+                    "name": "Kończyna"
                 },
                 "Warping Ray": {
-                    "name": "Warping Ray"
+                    "name": "Promień Wypaczenia"
                 },
                 "Regeneration 10 (Deactivated by Piercing)": {
                     "name": "Regeneracja 10 (wyłączana przez obrażenia kłute)"
                 },
                 "Destabilizing Field": {
-                    "name": "Destabilizing Field",
-                    "description": "<p>40 feet. A creature that begins its turn within the area feels its body begin to stretch and must succeed at a @Check[fortitude|dc:33] save or become destabilized.</p>\n<p>A destabilized creature emits a 10-foot destabilizing field aura and becomes @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}. The destabilization ends when the creature is no longer sickened.</p>\n<p>A creature that succeeds at its saving throw against the aura is temporarily immune to all destabilizing fields for 1 minute.</p>"
+                    "name": "Pole Destabilizacji",
+                    "description": "<p>40 stóp. Stworzenie, które zaczyna turę w tym obszarze, czuje, jak jego ciało zaczyna się rozciągać. Musi odnieść sukces w rzucie obronnym @Check[fortitude|dc:33] albo ulega destabilizacji.</p>\n<p>Zdestabilizowane stworzenie emituje aurę Pola Destabilizacji o zasięgu 10 stóp i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Destabilizacja ustępuje, gdy stworzenie traci stan Mdłości.</p>\n<p>Stworzenie, które odniesie sukces w rzucie obronnym przeciwko aurze, zyskuje tymczasową niewrażliwość na wszystkie Pola Destabilizacji na 1 minutę.</p>"
                 },
                 "Displace": {
-                    "name": "Displace",
-                    "description": "<p><strong>Trigger</strong> The amalgamite is hit by a Strike.</p>\n<hr />\n<p><strong>Effect</strong> The amalgamite Repositions itself or Transposes itself with another creature. If the amalgamite successfully changes its location, it and any Transposed creature take half damage from the triggering Strike.</p>"
+                    "name": "Przesunięcie",
+                    "description": "<p><strong>Wyzwalacz</strong> Atak trafia amalgamita.</p>\n<hr />\n<p><strong>Efekt</strong> Amalgamit używa Przemieszczenia lub zamienia się miejscami z innym stworzeniem za pomocą Transpozycji. Jeśli amalgamit zdoła zmienić położenie, zarówno on, jak i stworzenie objęte Transpozycją otrzymują połowę obrażeń od Ataku, który wyzwolił reakcję.</p>"
                 },
                 "Reposition": {
                     "name": "Przemieszczenie",
-                    "description": "<p>The amalgamite teleports into an unoccupied space it can see within 50 feet.</p>"
+                    "description": "<p>Amalgamit teleportuje się na niezajęte pole, które widzi w odległości do 50 stóp.</p>"
                 },
                 "Transpose": {
                     "name": "Transpozycja",
-                    "description": "<p>The amalgamite chooses up to two destabilized creatures they can see within 50 feet and swaps their positions, or moves a single such creature to an unoccupied space they can see within range. If the amalgamite chooses two creatures, they can choose their self as one of these creatures, but both targets must be the same size.</p>\n<p>An unwilling creature can attempt a @Check[will|dc:33] save. If either target succeeds at this saving throw, both are unaffected.</p>"
+                    "description": "<p>Amalgamit wybiera do dwóch zdestabilizowanych stworzeń widocznych w odległości do 50 stóp i zamienia je miejscami lub przenosi jedno takie stworzenie na widoczne, niezajęte pole w zasięgu. Gdy wybiera dwa stworzenia, jednym z nich może być on sam, ale oba cele muszą mieć ten sam rozmiar.</p>\n<p>Stworzenie, które nie chce się przemieścić, może wykonać rzut obronny @Check[will|dc:33]. Jeśli choć jeden z celów odniesie sukces w tym rzucie, efekt nie działa na żaden z nich.</p>"
                 },
                 "Lore (Any One Subcategory)": {
-                    "name": "Lore (Any One Subcategory)"
+                    "name": "Wiedza (dowolna jedna dziedzina)"
                 }
             }
         },
@@ -918,7 +918,7 @@
         },
         "Divine Warden Of Nethys": {
             "name": "Divine Warden Of Nethys",
-            "publicNotes": "<p>This divine warden serves Nethys, the neutral god of magic. It uses its divine gift to defend temples or shrines of @UUID[Compendium.pf2e.deities.Item.9EKyWmjLUu42evxC]{Nethys}.</p>\n<hr />\n<p>Created through complex rituals performed by a faith's adherents, divine wardens have been imbued with a fraction of the power that courses through a champion or cleric of a particular deity. This divine spark allows the divine warden to serve as the protector for a temple, shrine, or other holy site. Such guardians aren't intrinsically bound to a fixed location, but they rarely leave the temple or site over which they watch.</p>\n<p>Most divine wardens have been crafted from clay, stone, wood, or similar materials and typically have features that resemble a deity or a deity's herald. Divine wardens often have other abilities typically exhibited by constructs, such as armor plating, the ability to disguise themselves as statues, or other similar benefits.</p>\n<p>The faithful worshippers who craft divine wardens typically animate the constructs using a special ritual in which the followers beseech their deity to empower the guardian. The divine mandate that imbues a divine warden with power also allows the sentinel to recognize enemies of its deity and prevents the construct from attacking other members of the faith, unless these patrons choose to attack it first.</p>\n<p>In rare cases or particularly dire times, a deity might create a divine warden by directly animating an existing statue or idol to aid faithful followers. These divine guardians are most likely to be found outside of their original locations, assisting displaced congregations or pursuing those who might harm the faithful.</p>",
+            "publicNotes": "<p>Ten boski strażnik służy Nethysowi, neutralnemu bogu magii. Wykorzystuje swój boski dar do obrony świątyń i kapliczek @UUID[Compendium.pf2e.deities.Item.9EKyWmjLUu42evxC]{Nethysa}.</p>\n<hr />\n<p>Wyznawcy bóstwa tworzą boskich strażników za pomocą złożonych rytuałów, napełniając ich cząstką mocy, która płynie przez czempiona lub kapłana tego bóstwa. Dzięki tej boskiej iskrze strażnik może chronić świątynię, kapliczkę lub inne święte miejsce. Nic z natury nie wiąże go z konkretnym miejscem, choć rzadko opuszcza świątynię lub teren powierzony jego pieczy.</p>\n<p>Większość boskich strażników powstaje z gliny, kamienia, drewna lub podobnych materiałów. Zwykle mają rysy bóstwa lub jego herolda. Często dysponują też innymi atutami typowymi dla konstruktów, takimi jak płyty pancerza czy zdolność udawania posągów.</p>\n<p>Wierni zazwyczaj ożywiają wykonany przez siebie konstrukt podczas specjalnego rytuału, w którym proszą swoje bóstwo o obdarzenie strażnika mocą. Boskie posłannictwo, z którego strażnik czerpie siłę, pozwala mu też rozpoznawać wrogów bóstwa i zabrania mu atakować współwyznawców, chyba że sami zaatakują go pierwsi.</p>\n<p>W rzadkich przypadkach lub w szczególnie ciężkich czasach bóstwo może samo stworzyć boskiego strażnika, ożywiając istniejący posąg lub wizerunek kultowy, by wspomóc wiernych. To właśnie takich strażników najczęściej spotyka się z dala od miejsca ich powstania, gdy pomagają wygnanym ze swych siedzib wspólnotom lub ścigają tych, którzy chcą skrzywdzić wiernych.</p>",
             "items": {
                 "Divine Innate Spells": {
                     "name": "Boskie Zaklęcia Wrodzone"
@@ -2067,8 +2067,8 @@
                     "name": "Telepatia 500 stóp"
                 },
                 "Temporal Sense": {
-                    "name": "Temporal Sense",
-                    "description": "<p>A siktempora can always roll Dimension of Time Lore for initiative. When it does, it gains a +2 circumstance bonus to the roll.</p>"
+                    "name": "Wyczucie Czasu",
+                    "description": "<p>Siktempora zawsze może wykonać rzut na inicjatywę z użyciem Wiedzy o Wymiarze Czasu. Zyskuje wówczas premię okolicznościową +2 do tego rzutu.</p>"
                 },
                 "Regeneration 50 (Deactivated by Holy, Mental, Orichalcum)": {
                     "name": "Regeneration 50 (Deactivated by Holy, Mental, Orichalcum)"
@@ -2094,7 +2094,7 @@
                     "description": "<p><strong>Frequency</strong> once per round</p>\n<p><strong>Requirements</strong> The hatred siktempora has a creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}</p><hr /><p><strong>Effect</strong> The hatred siktempora tightens their garrote, dealing @Damage[5d10[bludgeoning]] damage to each creature they're Grabbing. Each creature grabbed by the siktempora must attempt a @Check[fortitude|dc:40|options:damaging-effect,inflicts:restrained] save.</p><hr /><p><strong>Critical Success</strong> The creature takes no damage.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and can't breathe or speak while it remains grabbed; it must hold its breath or begin suffocating.</p>\n<p><strong>Critical Failure</strong> As failure, but double damage and the creature becomes @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony} and can't speak for 1 round after it's no longer grabbed.</p>"
                 },
                 "Dimension of Time Lore": {
-                    "name": "Dimension of Time Lore"
+                    "name": "Wiedza o Wymiarze Czasu"
                 }
             }
         },
@@ -2625,33 +2625,33 @@
         },
         "Kuchisake-Onna": {
             "name": "Kuchisake-Onna",
-            "publicNotes": "<p>A kuchisake-onna, or slit-mouthed woman, is a tall, masked figure who moves with an eerie grace. These horrors are infamous for trapping hapless mortals and asking them, \"Am I pretty?\" A \"no\" response leads to a gruesome death wrought by the silver scissors the kuchisake-onna carries. A \"yes\" prompts them to remove their mask, revealing the scars and cuts running from ear to ear, giving the impression of a terrible, ever-present grin. They then open their mouth to reveal sharp, needle-like teeth and ask another question: \"Even now?\" A \"no\" leads to the same gory death, while a \"yes\" prompts them to use their silver scissors and make the same cuts on the target's face while repeating: \"Then I will make you like me.\"</p>\n<p>There are a handful of methods to weasel out of this otherwise no-win scenario. Answering noncommittally, saying the kuchisake-onna looks \"okay,\" or throwing several small, countable objects like rice or candy often provides enough time to run while the monster is distracted. Few are foolish enough to attack the kuchisake-onna, and those that live to tell the tale speak of a flashing flurry of scissor blades that match even a swordmaster's prowess.</p>",
+            "publicNotes": "<p>Kuchisake-onna, czyli kobieta o rozciętych ustach, to wysoka postać w masce, która porusza się z niesamowitą gracją. Te potwory słyną z tego, że zapędzają nieszczęsnych śmiertelników w pułapkę i pytają „Czy jestem ładna?”. Kto odpowie „nie”, ginie straszliwą śmiercią od srebrnych nożyc, które kuchisake-onna nosi przy sobie. Gdy słyszy „tak”, zdejmuje maskę. Od ucha do ucha ciągną się blizny i rozcięcia, które układają się w upiorny, wieczny uśmiech. Wtedy rozwiera usta, ukazuje ostre jak igły zęby i pyta „Nawet teraz?”. Odpowiedź „nie” oznacza tę samą krwawą śmierć. Jeśli jednak ofiara powie „tak”, kuchisake-onna wycina jej srebrnymi nożycami takie same rany na twarzy, powtarzając „W takim razie upodobnię cię do siebie”.</p>\n<p>Z tej pozornie beznadziejnej sytuacji można się wykręcić na kilka sposobów. Wymijająca odpowiedź, stwierdzenie, że kuchisake-onna wygląda „w porządku”, albo rzucenie na ziemię garści drobiazgów, które można policzyć, choćby ziaren ryżu czy cukierków, często odwraca uwagę potwora na tyle długo, by uciec. Niewielu jest na tyle nierozważnych, by zaatakować kuchisake-onnę. Ci, którzy uszli z życiem, opowiadają o błyskawicznej serii cięć połyskującymi ostrzami nożyc, godnej mistrza szermierki.</p>",
             "items": {
                 "V3rzyrOOf8B6y3I2": {
-                    "name": "Silver Scissors"
+                    "name": "Srebrne Nożyce"
                 },
                 "BX7sT7k5GNZuI9hc": {
-                    "name": "Silver Scissors"
+                    "name": "Srebrne Nożyce"
                 },
                 "Compulsive Counting": {
-                    "name": "Compulsive Counting",
-                    "description": "<p>When numerous small items are scattered before the kuchisake-onna, they compulsively begins to count them. The kuchisake-onna becomes @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} to all creatures for [[/gmr 1d4 #Duration Off-Guard]]{1d4 rounds}.</p>"
+                    "name": "Przymus Liczenia",
+                    "description": "<p>Gdy ktoś rozsypie przed kuchisake-onną wiele drobnych przedmiotów, musi ona zacząć je liczyć. Kuchisake-onna zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} względem wszystkich stworzeń na [[/gmr 1d4 #Czas trwania odsłonięcia]]{1k4 rund}.</p>"
                 },
                 "Am I Pretty?": {
-                    "name": "Am I Pretty?",
-                    "description": "<p>The kuchisake-onna asks a single adjacent target, \"Am I pretty?\" The target must attempt a @Check[will|dc:35|traits:mental] save. If it fails, it is @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} for 1 round, and if it critically fails, it is @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} for 1 round, though still able to respond to the question; this is a mental effect.</p>\n<p>If the target responds \"No\", the kuchisake-onna makes two silver scissors Strikes against the target. If the target responds \"Yes\", the kuchisake-onna makes no Strikes this turn and must use Even Now? as their next action (waiting until the first action of their next turn, if necessary). If the target otherwise responds in a confusing or noncommittal manner, the kuchisake-onna becomes @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} to all creatures for 1 round but can otherwise act normally.</p>"
+                    "name": "Czy Jestem Ładna?",
+                    "description": "<p>Kuchisake-onna wybiera jeden sąsiadujący z nią cel i pyta go „Czy jestem ładna?”. Cel musi wykonać rzut obronny @Check[will|dc:35|traits:mental]. W razie porażki zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} na 1 rundę, a w razie krytycznej porażki stan @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} na 1 rundę. Nadal może jednak odpowiedzieć na pytanie. Jest to efekt mentalny.</p>\n<p>Jeśli cel odpowie „nie”, kuchisake-onna wykonuje przeciwko niemu dwa Ataki srebrnymi nożycami. Jeśli odpowie „tak”, kuchisake-onna nie wykonuje w tej turze żadnych Ataków, a jej następną akcją musi być „Nawet Teraz?”. W razie potrzeby czeka z tym do pierwszej akcji w następnej turze. Jeśli odpowiedź celu jest niejasna lub wymijająca, kuchisake-onna zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} względem wszystkich stworzeń na 1 rundę, ale poza tym może działać normalnie.</p>"
                 },
                 "Even Now?": {
-                    "name": "Even Now?",
-                    "description": "<p><strong>Requirements</strong> An adjacent creature previously targeted by Am I Pretty? answered \"Yes\"</p>\n<hr />\n<p><strong>Effect</strong> The kuchisake-onna takes off their mask, revealing their slit face and asking, \"Even now?\" The target must attempt a @Check[will|dc:35|traits:mental] save.</p>\n<p>If it fails, it is @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} for 1 round, and if it critically fails, it is @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} for 1 round, though still able to respond to the question; this is a mental effect.</p>\n<p>Whether the target responds \"Yes\" or \"No\", the kuchisake-onna makes two silver scissors Strikes against the target.</p>"
+                    "name": "Nawet Teraz?",
+                    "description": "<p><strong>Wymagania</strong> Sąsiadujące stworzenie, które było celem akcji „Czy Jestem Ładna?”, odpowiedziało „tak”.</p>\n<hr />\n<p><strong>Efekt</strong> Kuchisake-onna zdejmuje maskę, odsłania rozciętą twarz i pyta „Nawet teraz?”. Cel musi wykonać rzut obronny @Check[will|dc:35|traits:mental].</p>\n<p>W razie porażki zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} na 1 rundę, a w razie krytycznej porażki stan @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} na 1 rundę. Nadal może jednak odpowiedzieć na pytanie. Jest to efekt mentalny.</p>\n<p>Niezależnie od tego, czy cel odpowie „tak”, czy „nie”, kuchisake-onna wykonuje przeciwko niemu dwa Ataki srebrnymi nożycami.</p>"
                 },
                 "Lingering Enmity": {
-                    "name": "Lingering Enmity",
-                    "description": "<p>The kuchisake-onna's silver scissors Strikes are manifestations of the toxic malice that created them and vanish when the kuchisake-onna is destroyed.</p>\n<p>When the kuchisake-onna has less than half their maximum Hit Points remaining, this concentrated enmity begins to leak out and make their attacks more vicious. Their silver scissors Strikes deal 6d6 persistent bleed damage.</p>\n<hr />\n<p><em>Note: Due to a later published errata this persistent damage is doubled on a critical hit. Due to the high damage potential for this creature's level that interaction may not be intended.</em></p>"
+                    "name": "Nieprzemijająca Wrogość",
+                    "description": "<p>Srebrne nożyce, którymi kuchisake-onna wykonuje Ataki, są przejawem trawiącej ją złośliwości, z której się zrodziła. Gdy kuchisake-onna ulega zniszczeniu, nożyce znikają.</p>\n<p>Gdy kuchisake-onnie pozostaje mniej niż połowa maksymalnych PW, nagromadzona w niej wrogość zaczyna się sączyć na zewnątrz, a jej ataki stają się brutalniejsze. Ataki srebrnymi nożycami zadają 6k6 trwałych obrażeń od krwawienia.</p>\n<hr />\n<p><em>Uwaga! Zgodnie z opublikowaną później erratą te trwałe obrażenia podwajają się przy trafieniu krytycznym. Ze względu na wyjątkowo wysokie obrażenia, jakie może w ten sposób zadać stworzenie tego poziomu, możliwe, że taki efekt nie był zamierzony.</em></p>"
                 },
                 "Rend": {
                     "name": "Rozrywanie",
-                    "description": "<p>Silver Scissors</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Rend]</p>"
+                    "description": "<p>Srebrne nożyce</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Rend]</p>"
                 }
             }
         },
@@ -3278,8 +3278,8 @@
                     "description": "<p>A love siktempora can provide verbal components and auditory performances for their composition spells even though they can't speak. They do so without needing to make noise, as all creatures within range of their telepathy hear the components in their mind. However, the siktempora can do so only as long as at least one other creature with an Intelligence modifier of +0 or higher is within the range of their telepathy.</p>"
                 },
                 "Temporal Sense": {
-                    "name": "Temporal Sense",
-                    "description": "<p>A siktempora can always roll Dimension of Time Lore for initiative. When it does, it gains a +2 circumstance bonus to the roll.</p>"
+                    "name": "Wyczucie Czasu",
+                    "description": "<p>Siktempora zawsze może wykonać rzut na inicjatywę z użyciem Wiedzy o Wymiarze Czasu. Zyskuje wówczas premię okolicznościową +2 do tego rzutu.</p>"
                 },
                 "Regeneration 50 (Deactivated by Mental, Orichalcum, or Unholy)": {
                     "name": "Regeneration 50 (Deactivated by Mental, Orichalcum, or Unholy)"
@@ -3305,7 +3305,7 @@
                     "description": "<p>The love siktempora casts @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Hymn Odwagi} or @UUID[Compendium.pf2e.spells-srd.Item.bH0kPuf7UKxRvi2P]{Jednoczący Hymn}. It increases the area to a @Template[emanation|distance:200] and increases the status bonuses the cantrip provides to +2.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.uFi8GhPkYY3ti40N]{Effect: Inspire Courage (Love Siktempora)}</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.MKC2ne315YiCUiWd]{Effect: Inspire Defense (Love Siktempora)}</p>"
                 },
                 "Dimension of Time Lore": {
-                    "name": "Dimension of Time Lore"
+                    "name": "Wiedza o Wymiarze Czasu"
                 }
             }
         },
@@ -3664,7 +3664,7 @@
             "publicNotes": "<p>Creatures born of intense pain and suffering, the armless, six-legged misery siktemporas are some of the most numerous of their kind since misery is as ubiquitous an experience as living. They're also the most proactive of siktemporas, seeking to propagate the misery from which they spawn. They delight in opportunities to travel to the Material Plane, where misery is so woefully prevalent and easily multiplied.</p>\n<hr />\n<p>In the Dimension of Time, intense emotions are more than just ethereal feelings. They accumulate over time, from things like the critical mass of emotion caused by a historic event or a settlement passing down a powerful sentiment for generations. These accretions eventually give birth to siktemporas. Each siktempora feels, with all their being, a singular intense emotion linked to the circumstances that spawned them. A rare few, however, are created when an emotionally invested creature attempts to travel to the Dimension of Time or interferes with the flow of time, which can create paradoxes or manipulate past events.</p>\n<p>Siktemporas usually isolate themselves on the Dimension of Time in mindscapes infused with the emotion that created them, but some travel to other planes. These wanderers long to indulge in more of their core emotion or to engender more of that feeling, thus perpetuating their own kind.</p>",
             "hpDetails": "regeneration 40 (deactivated by mental, orichalcum, or vitality)",
             "speedsDetails": "powietrzny spacer",
-            "languagesDetails": "(can't speak any language), telepathy 300 feet",
+            "languagesDetails": "(nie potrafi mówić w żadnym języku), telepatia 300 stóp",
             "items": {
                 "Occult Innate Spells": {
                     "name": "Okultystyczne Zaklęcia Wrodzone"
@@ -3691,8 +3691,8 @@
                     "name": "Telepatia 300 stóp"
                 },
                 "Temporal Sense": {
-                    "name": "Temporal Sense",
-                    "description": "<p>A siktempora can always roll Dimension of Time Lore for initiative. When it does, it gains a +2 circumstance bonus to the roll.</p>"
+                    "name": "Wyczucie Czasu",
+                    "description": "<p>Siktempora zawsze może wykonać rzut na inicjatywę z użyciem Wiedzy o Wymiarze Czasu. Zyskuje wówczas premię okolicznościową +2 do tego rzutu.</p>"
                 },
                 "Regeneration 40 (Deactivated by Mental, Orichalcum, or Vitality)": {
                     "name": "Regeneration 40 (Deactivated by Mental, Orichalcum, or Vitality)"
@@ -3714,7 +3714,7 @@
                     "description": "<p>The misery siktempora assails the mind of one creature within 100 feet with a wail of anguish and torment that deals @Damage[8d6[mental]] damage (@Check[will|dc:32|basic|options:inflicts:confused] save).</p>\n<p>On a failed save, the target is also @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} for the first action of its next turn (or for 1 round on a critical failure).</p>"
                 },
                 "Dimension of Time Lore": {
-                    "name": "Dimension of Time Lore"
+                    "name": "Wiedza o Wymiarze Czasu"
                 }
             }
         },
@@ -4243,7 +4243,7 @@
         },
         "Palace Skelm": {
             "name": "Palace Skelm",
-            "publicNotes": "<p>Skelms crave power, and the palace skelms who stalk the halls where such power concentrates are among the most dangerous of their kind. They assume titles that allow them maximum freedom to punish or hurt others with minimal oversight: any vindictive guard captain, tyrannical viceroy, or needlessly cruel magistrate could be or become a palace skelm. They delight in the wealth and status of their positions, garbing themselves in ornate finery that reflects their station.</p>\n<p>Palace skelms ingratiate themselves with powerful individuals and gather followers by stoking fears of losing long-held or hard-earned power-especially power gained through illicit means. They undermine their enemies by encouraging competition, jealousy, and outright paranoia by way of magic and false messages. These skelms possess an unnatural ability to twist spoken words and worm their manipulative magic into others' speech, sowing confusion and hatred that might explode into violence.</p>\n<p>A political upheaval is a palace skelm's greatest fear and opportunity alike, upsetting the balance of power he has built but providing countless new opportunities to sow hatred and evil. This conflicting goal leads palace skelms to self-sabotage and undermine their own efforts more than any other skelm.</p>\n<hr />\n<p>Rage-filled skelms are drawn to any settlement with more than a few hundred souls. Using magical disguises and leveraging societal norms to their benefit, these antlered monsters crave fearful respect and brutally punish any who dare disagree with their lofty opinions, even in the slightest degree. Although quite dangerous on their own, skelms are at their deadliest when leading an angry mob. Their cruel and exploitative nature has made their name synonymous with villainy.</p>\n<p>An existing skelm can transform any evil humanoid who's overwhelmed with rage into one of their kind. Skelms heap enraging humiliation on potential new brothers as a form of indoctrination, convincing these recruits that some other person or group is responsible for their misery. This practice ensures skelms begin their new existence with sufficient vitriol to plot their revenge.</p>\n<p>Many newly forged skelms carry on their lives in the roles they held as mortals; and in fact, these roles often shape the type of skelm they become. Skelms can arise among members of nearly any ancestry, though they're more common among cultures with deeply entrenched gender roles, unjust hierarchies, and those that don't offer healthy ways to experience and process anger.</p>",
+            "publicNotes": "<p>Skelmy łakną władzy. Do najniebezpieczniejszych należą skelmy pałacowe, które przemykają po korytarzach w samych ośrodkach władzy. Zabiegają o urzędy dające im jak największą swobodę karania i krzywdzenia innych przy jak najmniejszym nadzorze. Każdy mściwy kapitan straży, despotyczny namiestnik czy bez powodu okrutny sędzia może być pałacowym skelmem albo z czasem się nim stać. Skelmy rozkoszują się bogactwem i prestiżem, jakie niesie ze sobą urząd, a swoją pozycję podkreślają wystawnymi strojami.</p>\n<p>Pałacowe skelmy wkradają się w łaski możnych i zjednują sobie zwolenników, podsycając w nich lęk przed utratą władzy sprawowanej od pokoleń lub zdobytej z wielkim trudem, zwłaszcza jeśli zdobyto ją nieuczciwie. Za pomocą magii i fałszywych wiadomości osłabiają swoich wrogów, wzniecając wśród nich rywalizację, zazdrość, a nawet istną paranoję. Potrafią w nadnaturalny sposób przeinaczać cudze słowa i wplatać w nie swoją zwodniczą magię. Sieją tym zamęt i nienawiść, które w każdej chwili mogą przerodzić się w przemoc.</p>\n<p>Przewrót polityczny to dla pałacowego skelma zarazem największy koszmar i życiowa szansa. Burzy misternie zbudowany układ sił, ale stwarza niezliczone okazje do szerzenia zła i nienawiści. Rozdarte między tymi sprzecznymi dążeniami skelmy pałacowe częściej niż inne skelmy same niweczą owoce własnych starań.</p>\n<hr />\n<p>Pełne wściekłości skelmy ciągną do każdej osady liczącej więcej niż kilkuset mieszkańców. Te potwory o rozłożystych porożach posługują się magicznymi przebraniami i obracają normy społeczne na swoją korzyść. Pragną budzić lęk i szacunek. Brutalnie karzą każdego, kto choćby w drobiazgu ośmieli się podważyć ich napuszone sądy. Pojedynczy skelm jest groźny, ale najwięcej ofiar może pochłonąć jego gniew, gdy stanie na czele rozwścieczonego tłumu. Okrucieństwo i skłonność do wyzyskiwania innych sprawiły, że słowo „skelm” stało się synonimem łotra.</p>\n<p>Skelm może przemienić w pobratymca każdego złego humanoida, którego ogarnęła wściekłość. Aby urobić przyszłych braci, skelmy raz po raz ich upokarzają, doprowadzając ich do furii i wmawiając im, że winę za ich niedolę ponosi ktoś inny lub cała grupa ludzi. Dzięki temu nowo powstałym skelmom już u progu nowego życia nie brakuje żółci, by knuć zemstę.</p>\n<p>Wiele świeżo przemienionych skelmów nadal pełni te same funkcje co za życia. Często to właśnie one przesądzają o tym, jakim rodzajem skelma stanie się dana osoba. Skelmy mogą wywodzić się z niemal każdego ludu. Najczęściej pojawiają się jednak w kulturach, które sztywno wyznaczają role płciowe, utrwalają niesprawiedliwe hierarchie lub nie dają sposobności do przeżywania gniewu i radzenia sobie z nim w zdrowy sposób.</p>",
             "allSavesBonus": "-2 to all saves vs. emotion effects",
             "languagesDetails": "języki",
             "items": {
@@ -4304,7 +4304,7 @@
                     "name": "-2 to All Saves vs. Emotion Effects"
                 },
                 "Corrupt Speech": {
-                    "name": "Corrupt Speech",
+                    "name": "Przekręcenie Słów",
                     "description": "<p><strong>Trigger</strong> The skelm hears a creature speak within 30 feet</p>\n<hr />\n<p><strong>Effect</strong> The skelm sows paranoia by putting treacherous words on another's lips. The skelm whispers up to 12 words and attempts a @Check[deception|defense:perception] check against the Perception DC of a creature other than the triggering creature within 30 feet.</p>\n<hr />\n<p><strong>Critical Success</strong> The target hears the skelm's words as if they were spoken by the triggering creature. This can alter linguistic effects. The skelm also casts @UUID[Compendium.pf2e.spells-srd.Item.Mkbq9xlAUxHUHyR2]{Paranoja} or @UUID[Compendium.pf2e.spells-srd.Item.qwlh6aDgi86U3Q7H]{Sugestia} on the target, if he likes.</p>\n<p><strong>Success</strong> As critical success, except the skelm can't cast <em>paranoia</em> or <em>suggestion</em>.</p>\n<p><strong>Failure</strong> The target doesn't hear the skelm's words, and they have no effect.</p>\n<p><strong>Critical Failure</strong> The target hears the skelm speak the words.</p>"
                 },
                 "Change Shape": {
@@ -5966,8 +5966,8 @@
                     "description": "<p><strong>Trigger</strong> A creature within the triumph siktempora's reach uses an action that would restore Hit Points</p>\n<hr />\n<p><strong>Effect</strong> The triumph siktempora makes a glorious fist Strike against the triggering creature. On a critical success, this Strike also disrupts the triggering action.</p>"
                 },
                 "Temporal Sense": {
-                    "name": "Temporal Sense",
-                    "description": "<p>A siktempora can always roll Dimension of Time Lore for initiative. When it does, it gains a +2 circumstance bonus to the roll.</p>"
+                    "name": "Wyczucie Czasu",
+                    "description": "<p>Siktempora zawsze może wykonać rzut na inicjatywę z użyciem Wiedzy o Wymiarze Czasu. Zyskuje wówczas premię okolicznościową +2 do tego rzutu.</p>"
                 },
                 "Uncanny Pounce": {
                     "name": "Niesamowity Podskok",
@@ -5982,7 +5982,7 @@
                     "description": "<p>The triumph siktempora flashes their disarming grin at one creature within 15 feet. The target takes @Damage[10d8[mental]] damage (@Check[will|dc:34|basic] save). On a failure, the target's attacks against the triumph siktempora also become nonlethal until the end of the target's next turn.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.uZ5yEWZK9PSlsLyn]{Effect: Winning Smile}</p>"
                 },
                 "Dimension of Time Lore": {
-                    "name": "Dimension of Time Lore"
+                    "name": "Wiedza o Wymiarze Czasu"
                 }
             }
         },

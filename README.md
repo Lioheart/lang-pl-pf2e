@@ -264,6 +264,18 @@ W PF2e 8.7.2 kilka opisów wymaga uwzględnienia kontekstu karty.
 
 [Glosariusz](GLOSARIUSZ.md#korona-króla-koboldów) zestawia dawne nazwy zaklęć z aktualnymi nazwami w odsyłaczach Merlokrepa i Narlynarka.
 
+### Wezwanie zza Kurtyny
+
+[Bestiariusz Wezwania zza Kurtyny](lang/pl/compendium/pf2e.curtain-call-bestiary.json) obejmuje 61 kart postaci i stworzeń oraz 13 zagrożeń. Sprawdzono 703 osadzone wpisy, w tym 383 opisy, a także 44 notatki publiczne. Zachowano 434 odsyłacze UUID i 24 odwołania do interfejsu. Wszystkie 22 etykiety rzutów po `#` są po polsku.
+
+W źródłach PF2e 8.7.2 warto zwrócić uwagę na trzy karty.
+
+- **Boski Strażnik Arshei** ma na karcie cep i zaklęcia domen Arshei. Notatka publiczna wymienia Nethysa i odsyła do jego karty. Przekład zachowuje tę rozbieżność oraz oryginalny identyfikator bóstwa.
+- **Odrodzona Nemezis** może użyć Cofnięcia Zniszczeń. Przy porażce w rzucie na Refleks podpis podaje 4k10 obrażeń obuchowych, 2k10 kłutych i 2k10 ciętych. Kliknięcie rzutu w Foundry wykonuje polecenie z oryginału, czyli po 4k10 każdego typu.
+- **Ostatnia Heroldka** ma inną wersję Złośliwego Cienia niż ta w kompendium zaklęć. Na jej karcie obrażenia wynoszą 1k10 plus modyfikator atrybutu rzucania zaklęć. W kompendium wynoszą 2k10.
+
+[Glosariusz](GLOSARIUSZ.md#wezwanie-zza-kurtyny) zestawia nazwy masek Norgorbera, żetonów kapłanów i zdolności Nemezis.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

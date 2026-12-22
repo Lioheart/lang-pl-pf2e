@@ -681,6 +681,22 @@ Nazwy 42 kart z [Korony Króla Koboldów](lang/pl/compendium/pf2e.crown-of-the-k
 | Magic Missile / Force Barrage | Magiczny Pocisk / Salwa Mocy | Pierwsza nazwa widnieje na liście zaklęć Merlokrepa. Druga odpowiada celowi odsyłacza w Zaklęciach Popisowych. |
 | Wand of Spider Climb / Gecko Grip | Różdżka Pajęczej Wspinaczki / Chwyt Gekona | Różdżka Narlynarka zachowuje dawną nazwę. W opisie odsyła do obecnego zaklęcia. |
 
+## Wezwanie zza Kurtyny
+
+Nazwy 74 kart z [Wezwania zza Kurtyny](lang/pl/compendium/pf2e.curtain-call-bestiary.json) znajdziesz w dziale „Bestiariusz – Wezwanie zza Kurtyny” w [indeksie EN → PL](glossary.json). Tytuł przygody jest zgodny z nazwą panteonu w kompendium bóstw.
+
+| EN | PL | Użycie |
+|---|---|---|
+| Mask of Blackfingers / Mask of Father Skinsaw | Maska Czarnych Palców / Maska Ojca Skóropruja | Na żetonach po nazwie „Maska Norgorbera” podaj w nawiasie aspekt bóstwa. |
+| Mask of Gray Master / Mask of the Reaper | Maska Szarego Mistrza / Maska Żniwiarza | W nazwie ostatniej maski występuje skrócony przydomek Żniwiarza Reputacji. Runa Przywołania Maski przywołuje Maskę Szarego Mistrza. |
+| Karumzek Priest / Karumzek Venom | Kapłan Karumzek / Jad Karumzeka | Żeton ma wspólną nazwę dla trzech wariantów. Na karcie w nawiasie podaj nazwę zaklęcia z różdżki. |
+| A History of Secrets / Skinsaw Eye | Dzieje Sekretów / Oko Skóropruja | W ekwipunku Delaraiusa znajdują się tekst operetki i symbol religijny. Oko występuje także jako zdolność. |
+| Facade / Manifest Facade | Fasada / Manifestacja Fasady | Fasada to imię eidolona Fentona Vilorgo. |
+| Brainchild / Persistence of Memory | Wytwór Wyobraźni / Trwałość Pamięci | W podpisie rzutu na czas powrotu stworzenia użyj nazwy zdolności. W kodzie źródłowym po `#` występuje pisownia `Persistance of Memory`. |
+| Nemesis / Risen Nemesis / Undo Destruction | Nemezis / Odrodzona Nemezis / Cofnięcie Zniszczeń | Odbudowa zniszczonej części opery to zdolność Odrodzonej Nemezis. |
+| Mocking Puppets / Puppet Attack | Szydercze Marionetki / Atak Marionetek | Nazwa akcji darmowej występuje też w opisie przebiegu tury nawiedzenia. |
+| Skull Peeler / Tanglebones / Shanty Chanter | Czaszkołup / Kościosplot / Szantysta | Księżniczka Słodziutka to czaszkołup, a Brzytwokość to kościosplot. Szantyści to nadmorskie fey. |
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |

@@ -102,7 +102,7 @@
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "speedsDetails": "nieskrępowany ruch",
             "sensesDetails": "wyczucie entropii (nieprecyzyjne) 60 stóp",
-            "languagesDetails": "Telepatia 100 stóp, Prawdomówność",
+            "languagesDetails": "Telepatia 100 stóp, Uniwersalna Mowa",
             "items": {
                 "Divine Innate Spells": {
                     "name": "Boskie Zaklęcia Wrodzone"
@@ -319,8 +319,8 @@
         },
         "Celasik": {
             "name": "Celasik",
-            "publicNotes": "<p>Appearing as beautiful, well-dressed humans, jorogumo lurk in the high mountains and prey on travelers. These evil creatures can fully change into a giant spider or sprout spider legs from their backs, and they often keep giant spiders as pets. Jorogumo usually eat their prey, but some humanoids meet an even more gruesome fate as living incubators for jorogumo eggs. Though most jorogumos are solitary creatures, some have taken up worship of Norgorber and serve as valuable allies to thieves' guilds following that god's guise as the Gray Master.</p>",
-            "blurb": "Female variant jorogumo",
+            "publicNotes": "<p>Jorogumo pod postacią pięknych, elegancko ubranych ludzi czają się wysoko w górach i polują na podróżnych. Te złe istoty potrafią zmienić się całkowicie w olbrzymiego pająka lub sprawić, by z pleców wyrosły im pajęcze odnóża. Często też hodują olbrzymie pająki jako domowych ulubieńców. Jorogumo zwykle zjadają swoje ofiary, lecz niektóre humanoidy spotyka jeszcze straszliwszy los, gdy stają się żywymi inkubatorami jaj jorogumo. Choć większość jorogumo prowadzi samotniczy tryb życia, niektóre zaczęły czcić Norgorbera i stały się cennymi sojuszniczkami gildii złodziei oddających mu cześć pod postacią Szarego Mistrza.</p>",
+            "blurb": "Jorogumo, kobieta (wariant)",
             "languagesDetails": "języki",
             "items": {
                 "Occult Innate Spells": {
@@ -339,8 +339,8 @@
                     "name": "Zauroczenie (do woli)"
                 },
                 "Summon Animal (Spiders Only)": {
-                    "name": "Summon Animal (Spiders Only)",
-                    "description": "<p>You summon a creature that has the animal trait and whose level is –1 to fight for you.</p>\n<hr />\n<p><strong>Heightened</strong> As listed in the @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.8gcp880pEWZ9VPnF]{summon} trait.</p>"
+                    "name": "Przyzwanie Zwierzęcia (tylko pająki)",
+                    "description": "<p>Przywołujesz stworzenie na poziomie –1 z cechą Zwierzę, by walczyło po twojej stronie.</p>\n<hr />\n<p><strong>Wzmocnienie</strong> Zgodnie z opisem cechy @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.8gcp880pEWZ9VPnF]{przywołanie}.</p>"
                 },
                 "Jaws": {
                     "name": "Szczęki"
@@ -352,20 +352,20 @@
                     "name": "Pajęczyna"
                 },
                 "Darting Legs": {
-                    "name": "Darting Legs",
-                    "description": "<p><strong>Requirements</strong> The jorogumo has their spider legs extended or has Changed Shape</p>\n<p><strong>Trigger</strong> The jorogumo is targeted with an attack</p>\n<hr />\n<p><strong>Effect</strong> The jorogumo raises a leg, gaining a +2 circumstance bonus to AC against the triggering attack.</p>"
+                    "name": "Błyskawiczne Odnóża",
+                    "description": "<p><strong>Wymagania</strong> Jorogumo ma wysunięte pajęcze odnóża lub użyła Zmiany Kształtu.</p>\n<p><strong>Wyzwalacz</strong> Jorogumo staje się celem ataku.</p>\n<hr />\n<p><strong>Efekt</strong> Jorogumo unosi odnóże, zyskując premię okolicznościową +2 do KP przeciwko atakowi, który wyzwolił reakcję.</p>"
                 },
                 "Change Shape": {
                     "name": "Zmiana Kształtu",
-                    "description": "<p>The jorogumo takes on the appearance of any Small or Medium spider. This doesn't change their Speed or Strikes.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
+                    "description": "<p>Jorogumo przybiera wygląd dowolnego Małego lub Średniego pająka. Nie zmienia to jej Szybkości ani Ataków.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
                 },
                 "Jorogumo Venom": {
-                    "name": "Jorogumo Venom",
+                    "name": "Jad Jorogumo",
                     "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:32]</p>\n<hr />\n<p><strong>Maximum Duration</strong> 4 hours</p>\n<p><strong>Stage 1</strong> @Damage[3d6[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} (1 round)</p>\n<p><strong>Stage 2</strong> @Damage[3d6[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2} (1 round)</p>\n<p><strong>Stage 3</strong> @Damage[4d6[poison]] damage and Stupefied 2 (1 round)</p>\n<p><strong>Stage 4</strong> @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} for [[/gmr 1d4 #Duration Paralyzed]]{1d4 hours}</p>"
                 },
                 "Spider Legs": {
-                    "name": "Spider Legs",
-                    "description": "<p><strong>Requirements</strong> The jorogumo is in humanoid form</p>\n<hr />\n<p><strong>Effect</strong> Eight large spider legs sprout from the jorogumo's back, granting them a 40-foot climb Speed and allowing them to use the Darting Legs reaction.</p>"
+                    "name": "Pajęcze Odnóża",
+                    "description": "<p><strong>Wymagania</strong> Jorogumo ma postać humanoida.</p>\n<hr />\n<p><strong>Efekt</strong> Z pleców jorogumo wyrasta osiem wielkich pajęczych odnóży. Jorogumo zyskuje Szybkość wspinaczki 40 stóp i może korzystać z reakcji Błyskawiczne Odnóża.</p>"
                 },
                 "Web Trap": {
                     "name": "Pułapka z Pajęczyny",
@@ -1534,7 +1534,7 @@
                 },
                 "Wall of Force": {
                     "name": "Ściana Mocy",
-                    "description": "<p>You form an @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny} wall of pure magical force up to 50 feet long and up to 20 feet high. The wall has no discernible thickness. You must create the wall in an unbroken open space so its edges don't pass through any creatures or objects, or the spell is lost. The wall has AC 10, Hardness 30, and 60 Hit Points, and it's immune to critical hits and precision damage. The wall blocks physical effects from passing through it, and because it's made of force, it blocks incorporeal and ethereal creatures as well. Teleportation effects can pass through the barrier, as can visual effects (since the wall is invisible). Wall of force is immune to counteracting effects of its level or lower, but the wall is automatically destroyed by a @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{Dezintegracja} spell of any rank.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The Hit Points of the wall increases by 20.</p>"
+                    "description": "<p>Tworzysz ścianę z czystej magicznej mocy, która ma stan @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny}, długość do 50 stóp i wysokość do 20 stóp. Jej grubość jest niedostrzegalna. Musisz ją utworzyć w nieprzerwanej wolnej przestrzeni, tak aby jej krawędzie nie przecinały żadnych stworzeń ani przedmiotów. W przeciwnym razie zaklęcie przepada. Ściana ma KP 10, Twardość 30 i 60 PW oraz niewrażliwość na trafienia krytyczne i obrażenia precyzyjne. Zatrzymuje efekty fizyczne, a ponieważ składa się z mocy, blokuje również stworzenia bezcielesne i eteryczne. Przez barierę mogą przenikać efekty teleportacji, a także efekty wzrokowe, gdyż ściana jest niewidzialna. Ściana Mocy jest niewrażliwa na efekty przeciwdziałania jej poziomu lub niższego, ale zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{Dezintegracja} dowolnej rangi automatycznie ją niszczy.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Liczba PW ściany wzrasta o 20.</p>"
                 },
                 "Spirit Tendril": {
                     "name": "Spirit Tendril"

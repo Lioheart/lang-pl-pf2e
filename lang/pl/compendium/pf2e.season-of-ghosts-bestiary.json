@@ -791,7 +791,7 @@
             "name": "Heh Shan-Bao (Level 13)",
             "tokenName": "Heh Shan-Bao",
             "publicNotes": "<p>A rumor can become so vivid and persistent that it comes to life, creating a brainchild—a living illusion that hatches from an intense belief in a remorseless and implacable killer. Often, these rumors are borne from victims of a @UUID[Compendium.pf2e.spells-srd.Item.Jmxru8zMdYMRuO5n]{Wizja Śmierci} spell. A brainchild's capabilities grow when they pursue a believer but deflate against skeptics, making them only as dangerous as one believes them to be. A simple drive to stalk, terrify, and kill propels a brainchild, but the creature might also exhibit other behaviors ascribed to them through gossip.</p>",
-            "languagesDetails": "telepatia 100 stóp, język uniwersalny",
+            "languagesDetails": "telepatia 100 stóp, uniwersalny język",
             "items": {
                 "Occult Innate Spells": {
                     "name": "Okultystyczne Zaklęcia Wrodzone"
@@ -809,11 +809,11 @@
                     "name": "Telepatia 100 stóp"
                 },
                 "Universal Language": {
-                    "name": "Universal Language",
-                    "description": "<p>Anything spoken by the brainchild is perceived by the listener in its native language.</p>"
+                    "name": "Uniwersalny Język",
+                    "description": "<p>Każdy słuchacz słyszy słowa wytworu wyobraźni w swoim ojczystym języku.</p>"
                 },
                 "Urban Legend": {
-                    "name": "Urban Legend",
+                    "name": "Miejska Legenda",
                     "description": "<p>A brainchild is sustained only by the reputation that precedes them. Mindless creatures are immune to a brainchild and can't perceive them.</p>\n<p>The brainchild's size, features, and items, as well as the appearance of their attacks, match what the foes perceiving them expect. If foes expect to see different things, the brainchild chooses which to manifest. If any creature that can perceive the brainchild believes the brainchild has one of the abilities below, the brainchild has that ability.</p>\n<p>A creature can @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukanie} or @UUID[Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw]{Wyczucie Motywu} (against the brainchild's Deception DC) to attempt to disbelieve an individual ability. If at any point no creature perceiving the brainchild believes in the ability, the brainchild loses that ability immediately. If foes expect different particulars, such as one believing the brainchild is immune to fire and another believing they're immune to divinations, the brainchild chooses one to have.</p><ul><li><strong>@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.j2wsK6IsW5yMW1jW]{Tremorsense}</strong> (imprecise) 100 feet</li><li><strong>Immunity</strong> to one damage type, magic school, or condition</li><li><strong>Weakness</strong> 15 to one damage type other than mental</li><li><strong>Resistance</strong> 15 to physical damage, with an exception for either cold iron or silver</li><li><strong>@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.etMnv73EIdEZrYYu]{Frightful Presence}</strong> (aura, emotion, fear, mental) 100 feet, DC 28</li><li><strong>1d6 Extra Slashing Damage</strong> on Strikes</li><li><strong>Additional Spells</strong> @UUID[Compendium.pf2e.spells-srd.Item.0XP2XOxT9VSiXFDr]{Fantazmatyczna Klęska}</li></ul>"
                 },
                 "Fear of Flutes": {
@@ -825,8 +825,8 @@
                     "description": "<p>100 feet. @Check[will|dc:30|options:area-effect,inflicts:frightened]</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
                 },
                 "Persistence of Memory": {
-                    "name": "Persistence of Memory",
-                    "description": "<p>When a brainchild is destroyed, it returns if anyone still fully believes it exists, re-forming within 100 feet of any believer after [[/br 2d4 #Persistance of Memory]]{2d4 days}.</p>"
+                    "name": "Trwałość Pamięci",
+                    "description": "<p>Jeśli po zniszczeniu wytworu wyobraźni ktokolwiek nadal głęboko wierzy w jego istnienie, wytwór powraca. Po upływie [[/br 2d4 #Trwałość Pamięci]]{2k4 dni} odtwarza się w promieniu 100 stóp od jednej z wierzących w niego osób.</p>"
                 },
                 "Steal Soul": {
                     "name": "Kradzież Duszy",
@@ -2074,7 +2074,7 @@
         },
         "Ren Mei Li": {
             "name": "Ren Mei Li",
-            "publicNotes": "<p>Appearing as beautiful, well-dressed humans, jorogumo lurk in the high mountains and prey on travelers. These evil creatures can fully change into a giant spider or sprout spider legs from their backs, and they often keep giant spiders as pets. Jorogumo usually eat their prey, but some humanoids meet an even more gruesome fate as living incubators for jorogumo eggs. Though most jorogumos are solitary creatures, some have taken up worship of Norgorber and serve as valuable allies to thieves' guilds following that god's guise as the Gray Master.</p>",
+            "publicNotes": "<p>Jorogumo pod postacią pięknych, elegancko ubranych ludzi czają się wysoko w górach i polują na podróżnych. Te złe istoty potrafią zmienić się całkowicie w olbrzymiego pająka lub sprawić, by z pleców wyrosły im pajęcze odnóża. Często też hodują olbrzymie pająki jako domowych ulubieńców. Jorogumo zwykle zjadają swoje ofiary, lecz niektóre humanoidy spotyka jeszcze straszliwszy los, gdy stają się żywymi inkubatorami jaj jorogumo. Choć większość jorogumo prowadzi samotniczy tryb życia, niektóre zaczęły czcić Norgorbera i stały się cennymi sojuszniczkami gildii złodziei oddających mu cześć pod postacią Szarego Mistrza.</p>",
             "blurb": "Female jorogumo",
             "languagesDetails": "uniwersalna mowa",
             "items": {
@@ -2097,15 +2097,15 @@
                     "name": "Pajęczyna"
                 },
                 "Darting Legs": {
-                    "name": "Darting Legs",
-                    "description": "<p><strong>Requirements</strong> The jorogumo has their spider legs extended or has Changed Shape</p>\n<p><strong>Trigger</strong> The jorogumo is targeted with an attack</p>\n<hr />\n<p><strong>Effect</strong> The jorogumo raises a leg, gaining a +2 circumstance bonus to AC against the triggering attack.</p>"
+                    "name": "Błyskawiczne Odnóża",
+                    "description": "<p><strong>Wymagania</strong> Jorogumo ma wysunięte pajęcze odnóża lub użyła Zmiany Kształtu.</p>\n<p><strong>Wyzwalacz</strong> Jorogumo staje się celem ataku.</p>\n<hr />\n<p><strong>Efekt</strong> Jorogumo unosi odnóże, zyskując premię okolicznościową +2 do KP przeciwko atakowi, który wyzwolił reakcję.</p>"
                 },
                 "Change Shape": {
                     "name": "Zmiana Kształtu",
                     "description": "<p>The jorogumo takes on the appearance of any Small or Medium spider. This doesn't change their Speed or Strikes.</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
                 },
                 "Jorogumo Venom": {
-                    "name": "Jorogumo Venom",
+                    "name": "Jad Jorogumo",
                     "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:37]</p>\n<p><strong>Maximum Duration</strong> 4 hours</p>\n<p><strong>Stage 1</strong> @Damage[3d6[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} (1 round)</p>\n<p><strong>Stage 2</strong> @Damage[3d6[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2} (1 round)</p>\n<p><strong>Stage 3</strong> @Damage[4d6[poison]] damage and stupefied 2 (1 round)</p>\n<p><strong>Stage 4</strong> @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} (2d4 hours)</p>"
                 },
                 "Silver Mistwalk": {
@@ -2113,12 +2113,12 @@
                     "description": "<p><strong>Requirements</strong> Ren Mei Li is currently located within the boundaries of her domain in Shenmen</p>\n<p><strong>Frequency</strong> once per hour</p><hr /><p><strong>Effect</strong> A swirling vortex of silver mist rises up from Ren Mei Li's feet to wrap around her body like a slowly rotating tornado, then instantly transports her and any items she's wearing and holding from her current space to a clear space anywhere within her domain in Shenmen that she's visited before, provided she knows its relative location and distance from her. Since Ren Mei Li has visited Willowshore's ruins in the past, she can appear anywhere in the town using this ability, but she generally avoids directly appearing inside a structure if she isn't expected.</p>"
                 },
                 "Spider Legs": {
-                    "name": "Spider Legs",
-                    "description": "<p><strong>Requirements</strong> The jorogumo is in humanoid form</p>\n<hr />\n<p><strong>Effect</strong> Eight large spider legs sprout from the jorogumo's back, granting them a 40-foot climb Speed and allowing them to use the Darting Legs reaction.</p>"
+                    "name": "Pajęcze Odnóża",
+                    "description": "<p><strong>Wymagania</strong> Jorogumo ma postać humanoida.</p>\n<hr />\n<p><strong>Efekt</strong> Z pleców jorogumo wyrasta osiem wielkich pajęczych odnóży. Jorogumo zyskuje Szybkość wspinaczki 40 stóp i może korzystać z reakcji Błyskawiczne Odnóża.</p>"
                 },
                 "Web Trap": {
                     "name": "Pułapka z Pajęczyny",
-                    "description": "<p>A creature hit by the jorogumo's web attack is @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} and stuck to the nearest surface, preventing the creature from moving.</p>\n<p>The DC to [[/act escape dc=37]] or [[/act force-open dc=37]] the web trap is 37.</p>"
+                    "description": "<p>Stworzenie trafione atakiem pajęczyną jorogumo zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} i przykleja się do najbliższej powierzchni, przez co nie może się poruszać.</p>\n<p>ST akcji [[/act escape dc=37]] lub [[/act force-open dc=37]] w odniesieniu do pułapki z pajęczyny wynosi 37.</p>"
                 }
             }
         },
@@ -2454,7 +2454,7 @@
                     "description": "<p><strong>Trigger</strong> The PCs enter or otherwise interact with the building and its contents</p><hr /><p><strong>Effect</strong> A spiritual disruptor manifests at both locations marked <strong>A4</strong>. Both hazards then roll initiative.</p>"
                 },
                 "Speed 20 feet": {
-                    "name": "Speed 20 feet"
+                    "name": "Szybkość 20 stóp"
                 },
                 "Smoking Torch": {
                     "name": "Smoking Torch"

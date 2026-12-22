@@ -406,6 +406,43 @@ class DescriptionTests(unittest.TestCase):
         self.assertEqual(king["Magic Missile"]["name"], "Magiczny Pocisk")
         self.assertIn("{" + glossary["Zaklęcia"]["Force Barrage"] + "}", king["Signature Spells"]["description"])
 
+    def test_curtain_call_abilities(self):
+        root = ROOT / "lang/pl/compendium"
+        entries = read(root / "pf2e.curtain-call-bestiary.json")["entries"]
+        glossary = read(ROOT / "glossary.json")
+        norgorber = read(root / "pf2e.deities.json")["entries"]["Norgorber"]["description"]
+        for aspect in ("Blackfingers", "Father Skinsaw", "Gray Master", "Reaper of Reputation"):
+            self.assertIn(entries[aspect]["name"], norgorber)
+        for aspect in ("Blackfingers", "Father Skinsaw", "Gray Master", "the Reaper"):
+            mask = entries[f"Mask of {aspect}"]
+            suffix = mask["name"].removeprefix("Maska ")
+            self.assertEqual(mask["tokenName"], f"Maska Norgorbera (Aspekt {suffix})")
+            self.assertEqual(mask["items"]["Faith Tattoo (True)"]["name"],
+                             glossary["Ekwipunek"]["Faith Tattoo (True)"])
+
+        # Różdżka odróżnia warianty kapłana na liście, a żeton ma wspólną nazwę.
+        for spell in ("Dispel Magic", "Divine Immolation", "Eclipse Burst"):
+            priest = entries[f"Karumzek Priest ({spell})"]
+            name = glossary["Zaklęcia"][spell]
+            self.assertEqual(priest["tokenName"], "Kapłan Karumzek")
+            self.assertEqual(priest["name"], f"{priest['tokenName']} ({name})")
+            self.assertIn("{" + name + "}", priest["items"][f"Wand of {spell} (Rank 7)"]["description"])
+
+        warden = entries["Arshean Warden"]["items"]
+        for ability in ("Divine Destruction", "Faith Bound", "Faithful Weapon", "Instrument of Faith"):
+            expected = glossary["Bestiariusz – Słownik Zdolności Rodowych"][f"(Divine Warden) {ability}"]
+            self.assertEqual(warden[ability]["name"], expected.split(") ", 1)[1])
+
+        for actor, ability in (("Blackfingers", "Consumed by Bloodlust"), ("Furnerico", "Feast on Illness"),
+                               ("Vorens", "Dueling Dance")):
+            action = entries[actor]["items"][ability]
+            self.assertEqual(action["selfEffect"], f"Efekt: {action['name']}")
+
+        undo = entries["Risen Nemesis"]["items"]["Undo Destruction"]
+        self.assertIn("#Odnowienie Cofnięcia Zniszczeń]]", undo["description"])
+        puppets = entries["Mocking Puppets"]
+        self.assertIn(puppets["items"]["Puppet Attack"]["name"], puppets["routine"])
+
     def test_repeated_bestiary_descriptions(self):
         # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.
         root = ROOT / "lang"

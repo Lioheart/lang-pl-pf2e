@@ -707,8 +707,8 @@
         },
         "Crowncrusher Bulwark": {
             "name": "Crowncrusher Bulwark",
-            "publicNotes": "<p>Kamienny bastion to spowolniona i stabilna konstrukcja, zazwyczaj wyrzeźbiona z marmuru lub granitu. Często są one tworzone jako dzieła sztuki w stanie spoczynku, więc niektórzy magiczni rzemieślnicy zatrudniają mistrzów rzeźbiarstwa, aby zapewnić, że ich konstrukcje są pięknymi posągami. Starsze kamienne bastiony mogą być zwietrzałe, z porysowanymi lub popękanymi powierzchniami lub brakującymi nosami i palcami, ale takie zwietrzenie jest w dużej mierze kosmetyczne i nie wpływa negatywnie na funkcjonalność bastionu.</p>",
-            "blurb": "Variant stone bulwark",
+            "publicNotes": "<p>Kamienne bastiony to powolne, lecz niezawodne konstrukty, zwykle wykuwane w marmurze lub granicie. Często w spoczynku mają służyć za dzieła sztuki, dlatego niektórzy rzemieślnicy parający się magią zatrudniają mistrzów dłuta, by ich konstrukty były pięknymi posągami. Na starszych kamiennych bastionach czasem widać ślady erozji. Ich powierzchnia bywa wytarta lub popękana, niektórym brakuje nosów lub palców. Zwykle jednak cierpi na tym sam wygląd bastionu, a uszkodzenia nie przeszkadzają mu w działaniu.</p>",
+            "blurb": "Wariant kamiennego bastionu",
             "items": {
                 "Fist": {
                     "name": "Pięść"
@@ -718,15 +718,15 @@
                 },
                 "Statuary Aura": {
                     "name": "Posągowa Aura",
-                    "description": "<p>20 stóp.</p>\n<p>Skały z marmuru magicznie wyłaniają się z ziemi w aurze. Chronią one sojuszników bastionu, dając każdemu z nich standardową @UUID[Compendium.pf2e.other-effects.Item.I9lfZUiCwMiGogVi]{Osłonę}. Kamienie te mogą być używane do rzucania kamieniami.</p>\n<p>Aura ta aktywuje się automatycznie na początku pierwszej tury kamiennego bastionu w walce i dezaktywuje się po jej zakończeniu.</p>"
+                    "description": "<p>20 stóp.</p>\n<p>Na obszarze aury z ziemi w magiczny sposób wyrastają marmurowe głazy. Chronią sojuszników bastionu, zapewniając każdemu z nich standardową @UUID[Compendium.pf2e.other-effects.Item.I9lfZUiCwMiGogVi]{Osłonę}. Głazów tych można używać do Rzutu Kamieniem.</p>\n<p>Aura uaktywnia się automatycznie na początku pierwszej tury kamiennego bastionu w walce i przestaje działać po zakończeniu walki.</p>"
                 },
                 "Binding Stone": {
                     "name": "Kamień Wiążący",
-                    "description": "<p>Każda istota trafiona pięścią kamiennego bastionu lub atakiem kamienia zostaje dotknięta zaklęciem @UUID[Compendium.pf2e.spells-srd.Item.gPvtmKMRpg9I9D7H] z rzutem obronnym @Check[fortitude|dc:30].</p>"
+                    "description": "<p>Gdy kamienny bastion trafia stworzenie Atakiem pięścią lub kamieniem, stworzenie musi wykonać rzut obronny @Check[fortitude|dc:30] przeciwko zaklęciu @UUID[Compendium.pf2e.spells-srd.Item.gPvtmKMRpg9I9D7H]{Wiązanie Ziemią}.</p>"
                 },
                 "Inexorable March": {
                     "name": "Niepowstrzymany Marsz",
-                    "description": "<p>Kamienny bastion wykonuje Bieg z szybkością równą jego Szybkości, odpychając każdą istotę, w której przestrzeń się porusza i zadając jej obrażenia, jeśli spróbuje ona zatrzymać jego ruch. Stworzenie może próbować zagrodzić mu drogę, wykonując rzut obronny @Check[fortitude|dc:34]. W przypadku sukcesu krytycznego, istota stawiająca opór nie otrzymuje żadnych obrażeń; w przeciwnym razie otrzymuje obrażenia jak przy uderzeniu pięścią konstrukta.</p>"
+                    "description": "<p>Kamienny bastion wykonuje Bieg na odległość do swojej Szybkości. Spycha z drogi każde stworzenie, w którego przestrzeń wkracza, i zadaje mu obrażenia, jeśli próbuje ono zatrzymać jego ruch. Stworzenie może zagrodzić mu drogę, odnosząc sukces w rzucie obronnym @Check[fortitude|dc:34]. Tylko przy krytycznym sukcesie unika obrażeń. W każdym innym przypadku otrzymuje obrażenia jak przy trafieniu pięścią konstruktu.</p>"
                 },
                 "Throw Rock": {
                     "name": "Rzut Kamieniem"
@@ -1746,25 +1746,25 @@
                     "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Limb": {
-                    "name": "Limb"
+                    "name": "Kończyna"
                 },
                 "Warping Ray": {
-                    "name": "Warping Ray"
+                    "name": "Promień Wypaczenia"
                 },
                 "Regeneration 10 (Deactivated by Piercing)": {
                     "name": "Regeneracja 10 (wyłączana przez obrażenia kłute)"
                 },
                 "Destabilizing Field": {
-                    "name": "Destabilizing Field",
+                    "name": "Pole Destabilizacji",
                     "description": "<p>40 feet.</p>\n<p>A creature that begins its turn within the area feels its body begin to stretch and must succeed at a @Check[fortitude|dc:33] save or become destabilized. A destabilized creature emits a 10-foot destabilizing field aura and becomes @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}. The destabilization ends when the creature is no longer sickened. A creature that succeeds at its saving throw against the aura is temporarily immune to all destabilizing fields for 1 minute.</p>"
                 },
                 "Displace": {
-                    "name": "Displace",
+                    "name": "Przesunięcie",
                     "description": "<p><strong>Trigger</strong> The amalgamite is hit by a Strike</p><hr /><p><strong>Effect</strong> The amalgamite Repositions itself or Transposes itself with another creature. If the amalgamite successfully Transposes its location, it and any transposed creature take half damage from the triggering Strike.</p>"
                 },
                 "Reposition": {
                     "name": "Przemieszczenie",
-                    "description": "<p>The amalgamite teleports into an unoccupied space it can see within 50 feet.</p>"
+                    "description": "<p>Amalgamit teleportuje się na niezajęte pole, które widzi w odległości do 50 stóp.</p>"
                 },
                 "Transpose": {
                     "name": "Transpozycja",
@@ -2248,7 +2248,7 @@
                     "name": "Przepowiednia (Do woli, zobacz Piekielne Inwestycje)"
                 },
                 "Mind Probe (At Will)": {
-                    "name": "Sondowanie Umysłu (Do woli)"
+                    "name": "Sondowanie Umysłu (do woli)"
                 },
                 "Sending (At Will)": {
                     "name": "Wysłanie (Do woli)"
@@ -3546,7 +3546,7 @@
                     "name": "Kamień"
                 },
                 "Displace": {
-                    "name": "Displace",
+                    "name": "Przesunięcie",
                     "description": "<p><strong>Trigger</strong> The amalgamite is hit by a Strike</p><hr /><p><strong>Effect</strong> The amalgamite Repositions itself or Transposes itself with another creature. If the amalgamite successfully Transposes its location, it and any transposed creature take half damage from the triggering Strike.</p>"
                 },
                 "Ferocity": {
@@ -3562,7 +3562,7 @@
                 },
                 "Reposition": {
                     "name": "Przemieszczenie",
-                    "description": "<p>The amalgamite teleports into an unoccupied space it can see within 50 feet.</p>"
+                    "description": "<p>Amalgamit teleportuje się na niezajęte pole, które widzi w odległości do 50 stóp.</p>"
                 },
                 "Throw Rock": {
                     "name": "Rzut Kamieniem"
