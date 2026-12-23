@@ -45,7 +45,7 @@
     "entries": {
         "Ankhrav": {
             "name": "Ankhrav",
-            "publicNotes": "<p>Te grzebiące w ziemi potwory wielkości konia zazwyczaj unikają gęsto zaludnionych obszarów, takich jak miasta, ale upodobanie ankhravów do zwierząt gospodarskich i humanoidalnego mięsa sprawia, że stworzenia te nie pozostają długo w głębokiej dziczy. Zdesperowani rolnicy, których pola zostały zaatakowane przez ankhravy, często nie mają innego wyjścia, jak tylko szukać wsparcia u poszukiwaczy przygód.</p>\n<hr />\n<p>Ankhrav to ogromne, grzebiące i owadożerne drapieżniki, uważane przez mieszkańców wiejskich obszarów świata za zbyt powszechną plagę.</p>",
+            "publicNotes": "<p>Te ryjące w ziemi potwory wielkości konia zwykle omijają gęsto zaludnione miejsca, takie jak miasta. Upodobanie ankhravów do mięsa zwierząt gospodarskich i humanoidów sprawia jednak, że nie zagrzewają długo miejsca na odludziu. Zdesperowanym rolnikom, których pola opanowały ankhravy, często nie pozostaje nic innego, jak poszukać pomocy u poszukiwaczy przygód.</p>\n<hr />\n<p>Ankhravy to olbrzymie, owadopodobne drapieżniki ryjące w ziemi. Mieszkańcy wsi na całym świecie uważają je za aż nazbyt częstą plagę.</p>",
             "items": {
                 "Mandibles": {
                     "name": "Żuchwy"
@@ -57,18 +57,18 @@
                     "name": "Wyczucie Drgań (nieprecyzyjne) 30 stóp"
                 },
                 "Armor-Rending Bite": {
-                    "name": "Ugryzienie niszczące Pancerz",
-                    "description": "<p>Ankhrav wykonuje Atak żuchwą; jeśli Atak trafi, pancerz celu otrzymuje obrażenia, a obrażenia od kwasu omijają twardość pancerza.</p>"
+                    "name": "Ugryzienie Rozrywające Pancerz",
+                    "description": "<p>Ankhrav wykonuje Atak żuwaczkami. Przy trafieniu obrażenia otrzymuje pancerz celu, a obrażenia od kwasu pomijają Twardość pancerza.</p>"
                 },
                 "Spray Acid": {
                     "name": "Rozprysk Kwasu",
-                    "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p>\n<hr />\n<p><strong>Efekt</strong> Ankhrav wypluwa kwas w @Template[cone|distance:30], zadając @Damage[3d6[acid],1d6[persistent,acid]|options:area-damage]{3k6 obrażeń od kwasu i 1k6 trwałych obrażeń od kwasu}. (rzut obronny @Check[reflex|dc:20|basic|options:area-effect]).</p>"
+                    "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p>\n<hr />\n<p><strong>Efekt</strong> Ankhrav wypluwa kwas na obszar @Template[cone|distance:30], zadając @Damage[3d6[acid],1d6[persistent,acid]|options:area-damage]{3k6 obrażeń od kwasu i 1k6 trwałych obrażeń od kwasu} (@Check[reflex|dc:20|basic|options:area-effect]).</p>"
                 }
             }
         },
         "Ankhrav Hive Mother": {
-            "name": "Ankhrav Matka Ula",
-            "publicNotes": "<p>Matki roju Ankhrav to przerażające drapieżniki, które można łatwo odróżnić od typowych ankhrav nie tylko ze względu na ich większy rozmiar, ale także obecność dużej pary ostrych jak brzytwa ramion przypominających te u modliszki.</p>\n<hr />\n<p>Ankhrav to ogromne, grzebiące i owadożerne drapieżniki, uważane przez mieszkańców wiejskich obszarów świata za zbyt powszechną plagę.</p>",
+            "name": "Matka Roju Ankhravów",
+            "publicNotes": "<p>Matki roju ankhravów to groźne drapieżniki. Od zwykłych ankhravów łatwo je odróżnić po większych rozmiarach i parze potężnych, ostrych jak brzytwy odnóży przypominających odnóża modliszki.</p>\n<hr />\n<p>Ankhravy to olbrzymie, owadopodobne drapieżniki ryjące w ziemi. Mieszkańcy wsi na całym świecie uważają je za aż nazbyt częstą plagę.</p>",
             "items": {
                 "Mandibles": {
                     "name": "Żuchwy"
@@ -83,16 +83,16 @@
                     "name": "Reaktywne Uderzenie"
                 },
                 "Armor-Rending Bite": {
-                    "name": "Ugryzienie niszczące Pancerz",
-                    "description": "<p>Matka roju wykonuje Atak żuchwą; jeśli Atak trafi, pancerz celu otrzymuje obrażenia, a obrażenia od kwasu omijają twardość pancerza.</p>"
+                    "name": "Ugryzienie Rozrywające Pancerz",
+                    "description": "<p>Matka roju wykonuje Atak żuwaczkami. Przy trafieniu obrażenia otrzymuje pancerz celu, a obrażenia od kwasu pomijają Twardość pancerza.</p>"
                 },
                 "Frenzy Pheromone": {
                     "name": "Feromon Szału",
-                    "description": "<p>Matka roju uwalnia feromon, który sprawia, że wszystkie inne ankhrav w promieniu @Template[emanation|distance:100] stają się @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Przyspieszone} do początku następnej tury matki roju i mogą użyć dodatkowej akcji tylko do akcji Przekopywania, Biegu lub Ataku.</p>\n<p>Matka roju nie może ponownie uwolnić feromonu przez [[/gmr 1d4 #Recharge Frenzy Pheromone]]{1k4 rundy}.</p>"
+                    "description": "<p>Matka roju uwalnia feromon, który nadaje wszystkim pozostałym ankhravom na obszarze @Template[emanation|distance:100] stan @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Przyspieszony} do początku następnej tury matki roju. Dodatkową akcję mogą wykorzystać wyłącznie na Przekopywanie, Bieg lub Atak.</p>\n<p>Matka roju nie może ponownie uwolnić feromonu przez [[/gmr 1d4 #Odnowienie Feromonu Szału]]{1k4 rund}.</p>"
                 },
                 "Spray Acid": {
                     "name": "Rozprysk Kwasu",
-                    "description": "<p>Matka roju wypluwa kwas w @Template[cone|distance:60], zadając @Damage[8d6[acid],1d6[persistent,acid]|options:area-damage]{8k6 obrażeń od kwasu i 1k6 trwałych obrażeń od kwasu}. (rzut obronny @Check[reflex|dc:26|basic|options:area-effect]).</p>\n<p>Nie może ponownie wypluć kwasu przez [[/gmr 1d4 #Recharge Spray Acid]]{1k4 rundy}.</p>"
+                    "description": "<p>Matka roju wypluwa kwas na obszar @Template[cone|distance:60], zadając @Damage[8d6[acid],1d6[persistent,acid]|options:area-damage]{8k6 obrażeń od kwasu i 1k6 trwałych obrażeń od kwasu} (@Check[reflex|dc:26|basic|options:area-effect]).</p>\n<p>Nie może ponownie wypluć kwasu przez [[/gmr 1d4 #Odnowienie Rozprysku Kwasu]]{1k4 rund}.</p>"
                 }
             }
         },
@@ -716,7 +716,7 @@
         },
         "Flood Ghoul": {
             "name": "Flood Ghoul",
-            "publicNotes": "<p>Ghule łowcy to wygłodniałe nieumarłe, które nawiedzają cmentarze i zjadają zwłoki.</p>\n<hr />\n<p>Niewiele stworzeń jest bardziej wszechobecnych w złowieszczych miejscach, takich jak samotne cmentarze i zrujnowane krypty, niż żywiący się ciałem nieumarli znani jako ghule.</p>",
+            "publicNotes": "<p>Ghule tropiciele to wygłodniali nieumarli, którzy nawiedzają cmentarze i pożerają zwłoki.</p>\n<hr />\n<p>Na odludnych cmentarzach, w zrujnowanych kryptach i innych złowrogich miejscach mało które stworzenia spotyka się równie często jak ghule, nieumarłych żywiących się mięsem.</p>",
             "blurb": "Wariant ghula",
             "hpDetails": "leczenie pustką",
             "items": {
@@ -869,7 +869,7 @@
         },
         "Graveknight (Umbra)": {
             "name": "Graveknight (Umbra)",
-            "tokenName": "Graveknight",
+            "tokenName": "Grobowy Rycerz",
             "publicNotes": "<p>Grobowi rycerze to wojownicy, którzy za sprawą przeklętej zbroi powrócili jako nieumarli.</p>",
             "hpDetails": "odrodzenie, leczenie pustką",
             "items": {
@@ -887,23 +887,23 @@
                 },
                 "Sacrilegious Aura": {
                     "name": "Aura Świętokradztwa",
-                    "description": "<p>30 stóp.</p>\n<p>Kiedy istota w aurze używa zaklęcia lub zdolności z cechą witalności, grobowy rycerz automatycznie podejmuje próbę przeciwdziałania temu efektowi, z modyfikatorem [[/r 1d20+17 #Counteract]]{+17}.</p>"
+                    "description": "<p>30 stóp.</p>\n<p>Gdy stworzenie w aurze używa zaklęcia lub zdolności z cechą witalność, grobowy rycerz automatycznie próbuje im przeciwdziałać, stosując modyfikator przeciwdziałania [[/r 1d20+17 #Przeciwdziałanie]]{+17}.</p>"
                 },
                 "Devastating Blast": {
                     "name": "Niszczycielski Wybuch",
-                    "description": "<p>Grobowy rycerz uwalnia @Template[cone|distance:30] energii. Istoty w obszarze otrzymują @Damage[11d6[cold]|options:area-damage] obrażeń rzute obronnym na @Check[reflex|dc:29|basic|options:area-effect].</p>\n<p>Rycerz może używać tej zdolności raz na [[/gmr 1d4 #Recharge Devastating Blast]]{1k4 rundy}.</p>"
+                    "description": "<p>Grobowy rycerz uwalnia energię na obszarze @Template[cone|distance:30]. Stworzenia na tym obszarze otrzymują @Damage[11d6[cold]|options:area-damage] obrażeń (@Check[reflex|dc:29|basic|options:area-effect]).</p>\n<p>Grobowy rycerz może użyć tej zdolności raz na [[/gmr 1d4 #Odnowienie Niszczycielskiego Wybuchu]] rund.</p>"
                 },
                 "Graveknight's Curse": {
                     "name": "Klątwa Grobowego Rycerza",
-                    "description": "<p>Klątwa ta dotyka każdego, kto nosi zbroję grobowego rycerza przez co najmniej 1 godzinę.</p>\n<p><strong>Rzut Obronny</strong> @Check[will|dc:33] rzut obronny</p>\n<p><strong>Początek</strong> 1 godzina</p>\n<p><strong>Etap 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Potępiony 1} i nie może usunąć pancerza (1 dzień)</p>\n<p><strong>Etap 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Potępiony 2}, –kara statusowa 10 stóp do Szybkości i nie może usunąć pancerza (1 dzień)</p>\n<p><strong>Etap 3</strong> umiera i przekształca się w zbroję grobowego rycerza.</p>"
+                    "description": "<p>Klątwa dotyka każdego, kto nosi zbroję grobowego rycerza przez co najmniej 1 godzinę.</p>\n<p><strong>Rzut obronny</strong> @Check[will|dc:33]</p>\n<p><strong>Okres utajenia</strong> 1 godzina</p>\n<p><strong>Stadium 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Potępiony 1} i niemożność zdjęcia zbroi (1 dzień)</p>\n<p><strong>Stadium 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Potępiony 2}, kara statusowa –10 stóp do wszystkich Szybkości i niemożność zdjęcia zbroi (1 dzień)</p>\n<p><strong>Stadium 3</strong> śmierć i przemiana w grobowego rycerza, do którego należała zbroja.</p>"
                 },
                 "Phantom Mount": {
                     "name": "Widmowy Wierzchowiec",
-                    "description": "<p>PW 58; KP 27, Wytr +17, Ref +15, Wola +14</p>\n<hr />\n<p>Grobowy rycerz przywołuje @UUID[Compendium.pf2e.spells-srd.Item.WPKJOhEihhcIm2uQ]{Cudownego Wierzchowca} o randze zwiększonej do rangi równej połowie poziomu grobowego rycerza. W przeciwieństwie do <em>fantomowego rumaka</em>, premia do KP i rzutu obronnego rumaka jest o 4 niższa od premii grobowego rycerza, a rumak ma jedną trzecią Punktów Wytrzymałości grobowego rycerza (w zaokrągleniu w dół).</p>\n<p>Jeśli rumak zostanie zniszczony, grobowy rycerz musi odczekać 1 godzinę przed ponownym użyciem tej zdolności.</p>"
+                    "description": "<p>PW 58, KP 27, Wytr +17, Ref +15, Wola +14</p>\n<hr />\n<p>Grobowy rycerz przyzywa nadprzyrodzonego wierzchowca jak za pomocą zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.WPKJOhEihhcIm2uQ]{Cudowny Wierzchowiec} wzmocnionego do rangi równej połowie poziomu grobowego rycerza. W odróżnieniu od efektu zaklęcia <em>Cudowny Wierzchowiec</em> KP rumaka i jego premie do rzutów obronnych są o 4 niższe od odpowiednich wartości grobowego rycerza, a rumak ma jedną trzecią PW grobowego rycerza (w zaokrągleniu w dół).</p>\n<p>Jeśli rumak zostanie zniszczony, grobowy rycerz musi odczekać 1 godzinę przed ponownym użyciem tej zdolności.</p>"
                 },
                 "Ruinous Weapons": {
                     "name": "Zgubna Broń",
-                    "description": "<p>Any weapon the graveknight wields or unarmed attack the graveknight uses gains the effects of the <em>frost</em> weapon rune, in addition to a <em>+1 striking</em> weapon rune.</p>"
+                    "description": "<p>Każda broń, którą włada grobowy rycerz, i każdy jego atak bez broni zyskują efekty <em>Runy Mrozu</em> oraz właściwości broni <em>+1 z Runą Uderzeń</em>.</p>"
                 },
                 "Weapon Master": {
                     "name": "Mistrz Broni"
@@ -951,7 +951,7 @@
                     "description": "<p><strong>Trigger</strong> A creature within the hold sergeant's melee reach is hit by a melee attack by one of the hold sergeant's allies</p><hr /><p><strong>Effect</strong> The hold sergeant makes a Strike against the triggering creature.</p>"
                 },
                 "Bark Orders": {
-                    "name": "Wykrzykiwanie Rozkazów",
+                    "name": "Wyszczekane Rozkazy",
                     "description": "<p>Bellowing mightily, the hold sergeant gives themself and all orc allies within 60 feet a +1 status bonus to attack and damage rolls until the start of the hold sergeant's next turn.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.PvOaRjOnUrPkfbxe]{Effect: Bark Orders (Hold Sergeant)}</p>"
                 }
             }
@@ -1137,11 +1137,11 @@
                 },
                 "Fan the Flames": {
                     "name": "Podsycenie Płomieni",
-                    "description": "<p>The animated furnace opens its door and fans its flames in a @Template[cone|distance:30] that deals @Damage[5d6[fire]|options:area-damage] damage (@Check[reflex|dc:28|basic|options:area-effect] save).</p>"
+                    "description": "<p>Ożywiony piec otwiera drzwi i roznieca płomienie na obszarze @Template[cone|distance:30], zadając @Damage[5d6[fire]|options:area-damage] obrażeń (@Check[reflex|dc:28|basic|options:area-effect]).</p>"
                 },
                 "Swallow Whole": {
                     "name": "Połknięcie w Całości",
-                    "description": "<p>Large, @Damage[(2d8+9)[fire]], Rupture 15</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.SwallowWhole]</p>"
+                    "description": "<p>Duży, @Damage[(2d8+9)[fire]], Rozerwanie 15</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.SwallowWhole]</p>"
                 }
             }
         },
@@ -1402,7 +1402,7 @@
                 },
                 "Swallow Whole": {
                     "name": "Połknięcie w Całości",
-                    "description": "<p>Large, @Damage[(2d8+8)[bludgeoning]] damage, Rupture 22</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.SwallowWhole]</p>"
+                    "description": "<p>Duży, @Damage[(2d8+8)[bludgeoning]] obrażeń, Rozerwanie 22</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.SwallowWhole]</p>"
                 }
             }
         },
@@ -1441,7 +1441,7 @@
                     "name": "Phantom Javelin"
                 },
                 "Walk the Ethereal Line": {
-                    "name": "Spacer po Eterycznej Linie",
+                    "name": "Kroczenie po Granicy Eteru",
                     "description": "<p>The One Eye phantom walks the thin line between the Ethereal Plane and the Universe in order to exist on both planes simultaneously. They can shift back to solely on the Ethereal Plane by using this ability again.</p>"
                 },
                 "Atonement for the Damned": {
@@ -1755,7 +1755,7 @@
                     "description": "<p>The palpares Burrows to create a @Template[emanation|distance:30]{30-foot radius} sloping pit centered on itself that's 10 feet deep at the center. All creatures in the area must attempt a @Check[reflex|dc:30] save.</p><hr /><p><strong>Critical Success</strong> The creature is moved by tremors to a square outside the edge of the pit.</p>\n<p><strong>Success</strong> As critical success, but the creature is also @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} for 1 round.</p>\n<p><strong>Failure</strong> The creature falls 10 feet into the pit and is knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>\n<p><strong>Critical Failure</strong> As failure, and the creature is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>"
                 },
                 "Venomous Bite": {
-                    "name": "Venomous Bite",
+                    "name": "Jadowite Ugryzienie",
                     "description": "<p><strong>Requirements</strong> The palpares has a creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}</p><hr /><p><strong>Effect</strong> The palpares uses its mandibles to inject venom, dealing @Damage[3d8[acid]] damage and exposes the creature to palpares venom.</p>"
                 }
             }
@@ -2126,7 +2126,7 @@
                 },
                 "Wrestle": {
                     "name": "Zapasy",
-                    "description": "<p>Tygrys wykonuje Atak pazurem przeciwko istocie, która jest przez niego @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycona}. Jeśli atak trafi, ta istota zostaje @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócona}.</p>"
+                    "description": "<p>Tygrys wykonuje Atak pazurem przeciwko stworzeniu, któremu nadał stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}. Przy trafieniu stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
                 },
                 "Grab": {
                     "name": "Złapanie"
@@ -2197,7 +2197,7 @@
         },
         "Tooth Fairy Leader": {
             "name": "Tooth Fairy Leader",
-            "publicNotes": "<p>Samotne wróżki zazwyczaj potrzebują kilku minut pracy i śpiącej lub skrępowanej osoby, aby wyrwać ząb.</p>\n<hr />\n<p>Zębowe wróżki pojawiają się, gdy ząb dziecka (lub, rzadziej, całe dziecko) zostanie zakopany na terenie pełnym energii wróżek. Wylęgając się z zakopanych zębów jak larwy z jaja, zębowe wróżki budują prymitywne szczypce z czegokolwiek, co znajdą, a następnie udają się na polowanie na więcej zębów — niezależnie od chęci właścicieli.</p>",
+            "publicNotes": "<p>Samotna wróżka zwykle potrzebuje kilku minut wytężonej pracy, żeby wyrwać ząb, a jej ofiara musi spać lub być unieruchomiona.</p>\n<hr />\n<p>Wróżki zębuszki rodzą się tam, gdzie w ziemi przesyconej mocą fey zakopano dziecięcy ząb lub, rzadziej, całe dziecko. Wykluwają się z zakopanych zębów niczym larwy z jaj. Ze wszystkiego, co wpadnie im w ręce, sporządzają prymitywne obcęgi, po czym ruszają na łowy po kolejne zęby, nie pytając ich właścicieli o zgodę.</p>",
             "blurb": "Variant tooth fairy",
             "items": {
                 "Primal Innate Spells": {
@@ -2224,12 +2224,12 @@
                     "name": "Kło-Ostrze"
                 },
                 "Plaque Burst": {
-                    "name": "Próchnica Odłamkowa",
+                    "name": "Wybuch Płytki Nazębnej",
                     "description": "<p>When killed, a tooth fairy bursts into sticky, foul-smelling white dust. Each creature in a @Template[emanation|distance:5] must succeed at a @Check[fortitude|dc:19] save or become @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical failure).</p>"
                 },
                 "Tooth Tug": {
-                    "name": "Wyrwiząb",
-                    "description": "<p><strong>Wymagania</strong> Ostatnią akcją wróżki zębuszki był udany Atak obcęgami przeciwko istocie posiadającej zęby</p><hr /><p><strong>Efekt</strong> Wróżka zębuszka wykonuje test @Check[thievery|defense:fortitude] przeciwko ST Wytrwałości istoty, zadając @Damage[2[bleed]] obrażeń przy każdym wyniku innym niż krytyczna porażka. Przy krytycznym sukcesie dodatkowo wyrywa jeden z zębów celu.</p>\n<p>Jeśli istota traci ząb, otrzymuje karę statusu –1 do testów umiejętności opartych na Charyzmie i musi wykonać test @Check[flat|dc:5], aby Rzucić Zaklęcie, chyba że czar posiada cechę subtelny. Efekty te trwają 1 dzień lub do momentu, gdy skradziony ząb zostanie zwrócony, a cel odzyska przynajmniej 1 Punkt Wytrzymałości.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.4q8Of8NM9DC8kWyK]{Efekt: Wyrwiząb}</p>"
+                    "name": "Wyrwanie Zęba",
+                    "description": "<p><strong>Wymagania</strong> Ostatnią akcją wróżki zębuszki był udany Atak szczypcami przeciwko stworzeniu, które ma zęby.</p><hr /><p><strong>Efekt</strong> Wróżka zębuszka wykonuje test @Check[thievery|defense:fortitude] przeciwko ST Wytrwałości stworzenia. Przy każdym wyniku poza krytyczną porażką zadaje @Damage[2[bleed]] obrażeń. Przy krytycznym sukcesie wyrywa też celowi jeden ząb.</p>\n<p>Jeśli stworzenie straci ząb, ponosi karę statusową –1 do testów umiejętności opartych na Charyzmie i musi odnieść sukces w teście @Check[flat|dc:5], by Rzucić Zaklęcie, chyba że zaklęcie ma cechę subtelny. Efekty te trwają 1 dzień lub do chwili, gdy cel odzyska skradziony ząb i co najmniej 1 PW.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.4q8Of8NM9DC8kWyK]{Efekt: Wyrwanie Zęba}</p>"
                 }
             }
         },
@@ -2296,7 +2296,7 @@
         },
         "Troll": {
             "name": "Troll",
-            "publicNotes": "<p>Leśne trolle to gibkie olbrzymy, które grasują na obrzeżach cywilizacji. Polegają na swojej niesamowitej sile, aby obezwładnić wrogów swoimi okrutnymi pazurami i zębatymi paszczami. Te trolle mają od 12 do 16 stóp wzrostu, choć wolą się garbić dla wygody i uśpienia wrogów w fałszywym poczuciu bezpieczeństwa. Trolle są prawdziwymi stworzeniami lasu, głęboko związanymi ciałem i krwią z zielonymi siedliskami, które uważają za swoje terytorium. Kiedy leśny troll zostaje zabity, jego ciało zamienia się w poczerniałą bryłę węgla drzewnego, często wciąż żarzącą się węglem. Mimo to stworzenia te wędrują dalej i szerzej niż większość ich krewnych, do tego stopnia, że są pierwszymi stworzeniami, o których myśli zwykły człowiek, gdy słyszy słowo „troll”.</p>\n<hr />\n<p>Żarłoczne, okrutne, niezwyciężone brutale: tak wieśniacy opisują przerażające potwory znane jako trolle. Korzenie tych opowieści są bez wątpienia prawdziwe. Ciało trolli odrasta w nieskończoność, a jeśli nie zostanie przycięte, może nawet wyrosnąć z niego nienaturalna kończyna lub dodatkowa głowa. Jednak nawet w procesie obżarstwa trolle znajdują okazje do drwienia ze swoich ofiar i zadawania im drobnych okrucieństw.</p>\n<p>Zdolność trolli do przetrwania jest tak silna, że wierzą one, iż nawet najmniejszy skrawek ciała powoli zregeneruje się do nowej formy, cierpiąc, gdy wszystkie moce ziemi są gromadzone, aby je ożywić. Pomimo bólu, trolle mówią o tej niepodważalnej witalności jako o błogosławieństwie od ich stwórcy. Niewiele trolli słyszało śmiech demonów, które twierdzą, że stwórca przeklął trolle i zrzucił je z wyżyn, wiążąc je tak, by nigdy nie mogły się już podnieść.</p>\n<p>Trolle wolą pozostać samotnikami, zachowując dla siebie każdy skrawek pożywienia. W rzadkich przypadkach, stary i potężny troll staje na czele grupy trolli. Tacy przywódcy posiadają wystarczająco dużo sprytu, aby poprowadzić swoje hordy do niszczycielskich najazdów i masakr, a ich obecność trwale zmienia otaczający ekosystem. To powiązanie z otoczeniem jest często niezrozumianym aspektem rodzaju trolli i rośnie wraz z wiekiem i potęgą trolla. Nie oznacza to, że trolle są dzielnymi obrońcami przyrody. Są złośliwe i terytorialne, i będą niszczyć swoje terytorium w nieskończoność, jeśli oznacza to więcej jedzenia na jeden dzień.</p>",
+            "publicNotes": "<p>Leśne trolle to kościste, długonogie olbrzymy, które grasują na obrzeżach cywilizacji. Dzięki niewiarygodnej sile obezwładniają wrogów groźnymi pazurami i paszczami pełnymi zębów. Mierzą od 12 do 16 stóp, ale wolą chodzić zgarbione, bo tak im wygodniej, a przy okazji usypiają czujność przeciwników. To prawdziwe dzieci lasu, ciałem i krwią związane z zielonymi ostępami, które uznają za swoje terytorium. Kiedy leśny troll ginie, jego ciało przemienia się w czarne, często jeszcze żarzące się bryły węgla drzewnego. Mimo tej więzi leśne trolle zapuszczają się dalej i wędrują po rozleglejszych obszarach niż większość pobratymców. To właśnie one jako pierwsze przychodzą zwykłym ludziom na myśl, gdy słyszą słowo „troll”.</p>\n<hr />\n<p>Śliniące się, okrutne i niezwyciężone brutale – tak wieśniacy zwykle opisują budzące grozę trolle. Opowieści te niewątpliwie mają źródło w prawdzie. Ciało trolla bezustannie odrasta, a jeśli go nie przycinać, potrafi wypuścić nawet pokraczne kończyny lub dodatkowe głowy. Tak niepohamowany wzrost idzie w parze z nienasyconym głodem. Nawet gdy trolle opychają się do woli, znajdują czas, by drwić ze zdobyczy i dla zabawy zadawać jej ból.</p>\n<p>Trolle mają tak niezwykłą zdolność przetrwania, że wierzą, iż nawet z najdrobniejszego strzępu ich ciała powoli odrośnie nowa postać. Wierzą też, że cierpią, gdy wokół gromadzą się wszystkie siły ziemi, by przywrócić je do życia. Mimo tego bólu uważają swą niezniszczalną żywotność za błogosławieństwo stwórcy. Niewiele trolli słyszało szyderczy śmiech demonów, które utrzymują, że stwórca przeklął trolle i strącił je z wyżyn, a potem spętał, by nigdy już się nie podniosły.</p>\n<p>Trolle wolą żyć samotnie, by każdy kęs pożywienia zachować dla siebie. Z rzadka stary, potężny troll staje na czele gromady pobratymców. Tacy wodzowie są dość przebiegli, by prowadzić hordy na niszczycielskie wyprawy łupieżcze i urządzać rzezie. Sama ich obecność trwale zmienia okoliczny ekosystem. Niewielu rozumie tę więź trolli z otoczeniem, która zacieśnia się wraz z wiekiem i potęgą trolla. Daleko im jednak do dzielnych obrońców przyrody. Są zajadłe i zaciekle bronią swego terytorium, ale gotowe są je spustoszyć na zawsze, jeśli dzięki temu choć przez jeden dzień będą miały więcej jedzenia.</p>",
             "hpDetails": "regeneracja 20 (wyłączana przez elektryczność lub ogień)",
             "items": {
                 "9M5IJ547oNa1OJLm": {
@@ -2314,18 +2314,18 @@
                 },
                 "Easily Misled": {
                     "name": "Łatwowierność",
-                    "description": "<p>Leśny troll otrzymuje karę okolicznościową -4 do ST Percepcji przeciwko testom Oszustwa.</p>"
+                    "description": "<p>Leśny troll otrzymuje karę okolicznościową –4 do ST Percepcji przeciwko testom Oszustwa.</p>"
                 },
                 "Regeneration 20 (Deactivated by Electricity or Fire)": {
                     "name": "Regeneracja 20 (wyłączana przez elektryczność lub ogień)"
                 },
                 "Furious Flailing": {
                     "name": "Wściekłe Wymachy",
-                    "description": "<p><strong>Wyzwalacz</strong> Leśny troll otrzymuje obrażenia od elektryczności lub ognia</p>\n<hr />\n<p><strong>Efekt</strong> Troll wykonuje atak pazurami na losowej istocie w jego zasięgu. Jeśli troll ma trwałe obrażenia od ognia, próbuje wykonać @Check[flat|dc:15], aby je usunąć.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Leśny troll otrzymuje obrażenia od elektryczności lub ognia.</p>\n<hr />\n<p><strong>Efekt</strong> Troll wykonuje Atak pazurem przeciwko losowemu stworzeniu w swoim zasięgu. Jeśli troll otrzymuje trwałe obrażenia od ognia, wykonuje test @Check[flat|dc:15], aby je usunąć.</p>"
                 },
                 "Chase Prey": {
                     "name": "Pogoń za Ofiarą",
-                    "description": "<p>Leśny troll pędzi do przodu na czworakach, Biegnąc, a następnie wykonując dwa ataki pazurami.</p>"
+                    "description": "<p>Leśny troll rzuca się naprzód na czworakach, wykonując Bieg, a następnie dwa Ataki pazurem.</p>"
                 },
                 "Rend": {
                     "name": "Rozrywanie",
@@ -2633,7 +2633,7 @@
         },
         "Yagrekash": {
             "name": "Yagrekash",
-            "publicNotes": "<p>Einherjar are mighty warriors chosen by valkyries from the ranks of those slain in terrible and legendary battles. Forged from the souls of the greatest warriors, the implacable einherjar serve as the foot soldiers of pantheons, skilled in handto-hand combat and slaying giants.</p>\n<p>Einherjar often come from warrior cultures, including Ulfen vikings (like the einherji represented in this entry), particularly fierce pirates from the Shackles, and even Osirian conquerors. They can be chosen from wherever war and might hold sway; many deities who hold the call of battle and the pursuit of physical power more sacred than concepts of good and evil might count einherjar warriors and valkyrie choosers of the slain among their chosen servitors. For example, Gorum, Besmara, and Sekhmet have all elevated fallen worshippers as einherjar. Einherjar dedicated to different deities often wield weapons or possess varying cosmetic appearances based on their deity's preferred weapon and their place of death; however, they're universally stalwart, implacable, and efficiently deadly. Einherjar with two-handed weapons or who arise from other backgrounds often have different abilities in place of Jotun Slayer and Instant Repair.</p>",
+            "publicNotes": "<p>Einherjar to potężni wojownicy, których walkirie wybierają spośród poległych w straszliwych, legendarnych bitwach. Powstają z dusz największych wojowników i służą jako nieustępliwa piechota panteonów. Są biegli w walce wręcz i zabijaniu olbrzymów.</p>\n<p>Einherjar często wywodzą się z wojowniczych kultur. Są wśród nich ulfeńscy wikingowie (jak opisany tu einherji), szczególnie zajadli piraci z Kajdan, a nawet osiriońscy zdobywcy. Można ich wybrać wszędzie tam, gdzie królują wojna i siła. Niejedno bóstwo, dla którego zew bitwy i dążenie do fizycznej potęgi są świętsze niż pojęcia dobra i zła, zalicza do swych wybranych sług zarówno wojowników einherjar, jak i wybierające poległych walkirie. Do godności einherjar wynosili swoich poległych wyznawców między innymi Gorum, Besmara i Sekhmet. Oręż i wygląd poszczególnych wojowników mogą się różnić zależnie od ulubionej broni ich bóstwa i miejsca śmierci. Wszyscy są jednak nieugięci, nieustępliwi i zabójczo skuteczni. Einherjar walczący bronią dwuręczną lub wywodzący się z innych środowisk często mają inne zdolności w miejsce Pogromcy Jotunów i Błyskawicznej Naprawy.</p>",
             "blurb": "Variant einherji",
             "items": {
                 "Champion Devotion Spells": {
@@ -2660,7 +2660,7 @@
                     "name": "Pięść"
                 },
                 "Challenge Foe": {
-                    "name": "Challenge Foe",
+                    "name": "Wyzwanie Przeciwnika",
                     "description": "<p>Yagrekash challenges one creature she can see to single combat, attempting to [[/act demoralize]] that target. This target remains her foe until it's defeated, it flees, or the encounter ends. Yagrekash gains a circumstance bonus to damage equal to her number of weapon damage dice against her designated foe but takes an equivalent circumstance penalty to damage against any other creature.</p>",
                     "selfEffect": "Efekt: Wyzwanie Przeciwnika"
                 },

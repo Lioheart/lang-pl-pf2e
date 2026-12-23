@@ -38,7 +38,7 @@
     },
     "entries": {
         "Amalgamite": {
-            "name": "Amalgamite",
+            "name": "Amalgamit",
             "publicNotes": "<p>Magia teleportacji bywa wyzwaniem nawet dla doświadczonych czarujących. Wymaga precyzyjnych obliczeń, doskonałego wyczucia czasu, znajomości celu podróży i ścisłej kontroli nad gwałtownymi przypływami magii przywołań. Nawet najdrobniejszy błąd przy rzucaniu takiego zaklęcia może mieć katastrofalne skutki dla wszystkich uczestników. Gdy wyjątkowo potężny czarujący popełni taki błąd, czy to z pychy, czy przez błędną ocenę sytuacji, może przemienić się w amalgamita.</p>\n<p>Amalgamit to zniekształcone ciało dawnego czarującego, kłąb mięsa i nieprawidłowo połączonych kończyn. Czasem zrasta się z inną wersją samego siebie, zyskując dodatkowe kończyny lub inne osobliwości w budowie ciała. Amalgamit wciąż żyje, ale zarówno ciałem, jak i umysłem stał się aberracją. Zachował zaledwie mgliste wspomnienia dawnego życia, co czyni z niego niebezpiecznego i nieprzewidywalnego przeciwnika. Jego przedziwne, wypaczone ciało nieustannie zmienia kształt i odrasta, dzięki czemu niewiele sobie robi z fizycznych ciosów, chyba że przebiją się przez tkanki i dosięgną samego rdzenia jego istoty.</p>\n<p>Pozostałości magii, która dała początek amalgamitowi, promieniują z jego ciała, przenikają do żywych istot, które podejdą zbyt blisko, i destabilizują je. Zarażone stworzenia roznoszą potem aurę amalgamita wśród coraz liczniejszych grup sojuszników i wrogów. Amalgamit wykorzystuje tę moc, by manipulować przeciwnikami i wprowadzać ich w błąd. Może teleportować ich w pułapki, zmuszać do starcia z innymi wrogami lub ściągać w zasięg ciosu własnych osobliwych kończyn.</p>",
             "hpDetails": "Regeneracja 10 (wyłączana przez obrażenia kłute)",
             "items": {
@@ -56,69 +56,69 @@
                 },
                 "Destabilizing Field": {
                     "name": "Pole Destabilizacji",
-                    "description": "<p>40 feet. A creature that begins its turn within the area feels its body begin to stretch and must succeed at a @Check[fortitude|dc:33] save or become destabilized. A destabilized creature emits a 10-foot destabilizing field aura and becomes @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}. The destabilization ends when the creature is no longer sickened. A creature that succeeds at its saving throw against the aura is temporarily immune to all destabilizing fields for 1 minute.</p>"
+                    "description": "<p>40 stóp. Stworzenie, które zaczyna turę w tym obszarze, czuje, jak jego ciało zaczyna się rozciągać. Musi odnieść sukces w rzucie obronnym @Check[fortitude|dc:33] albo ulega destabilizacji. Zdestabilizowane stworzenie emituje aurę Pola Destabilizacji o zasięgu 10 stóp i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Destabilizacja ustępuje, gdy stworzenie traci stan Mdłości. Stworzenie, które odniesie sukces w rzucie obronnym przeciwko aurze, zyskuje tymczasową niewrażliwość na wszystkie Pola Destabilizacji na 1 minutę.</p>"
                 },
                 "Displace": {
                     "name": "Przesunięcie",
-                    "description": "<p><strong>Trigger</strong> The amalgamite is hit by a Strike</p><hr /><p><strong>Effect</strong> The amalgamite Relocates or Transposes themself with another creature. If the amalgamite successfully changes location, they and any Transposed creature take half damage from the triggering Strike.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Atak trafia amalgamita.</p><hr /><p><strong>Efekt</strong> Amalgamit używa Przemieszczenia lub zamienia się miejscami z innym stworzeniem za pomocą Transpozycji. Jeśli amalgamit zdoła zmienić położenie, zarówno on, jak i stworzenie objęte Transpozycją otrzymują połowę obrażeń od Ataku, który wyzwolił reakcję.</p>"
                 },
                 "Relocate": {
-                    "name": "Relocate",
-                    "description": "<p>The amalgamite teleports into an unoccupied space they can see within 50 feet.</p>"
+                    "name": "Przemieszczenie",
+                    "description": "<p>Amalgamit teleportuje się na niezajęte pole, które widzi w odległości do 50 stóp.</p>"
                 },
                 "Transpose": {
                     "name": "Transpozycja",
-                    "description": "<p>The amalgamite teleports up to two destabilized creatures within 50 feet that they can see. They can either move a single creature to an unoccupied space or swap the positions of two creatures of the same size. If the amalgamite swaps two creatures, they can choose their self as one target. An unwilling creature can attempt a @Check[will|dc:33] save. If either target succeeds at this saving throw, both are unaffected.</p>"
+                    "description": "<p>Amalgamit teleportuje do dwóch zdestabilizowanych stworzeń, które widzi w odległości do 50 stóp. Może przenieść jedno stworzenie na niezajęte pole albo zamienić miejscami dwa stworzenia tego samego rozmiaru. W tym drugim przypadku jednym z celów może być on sam. Stworzenie, które nie chce się przemieścić, może wykonać rzut obronny @Check[will|dc:33]. Jeśli choć jeden z celów odniesie sukces w tym rzucie, efekt nie działa na żaden z nich.</p>"
                 },
                 "Lore (Any One Subcategory)": {
-                    "name": "Wiedza (dowolna jedna dziedzina)"
+                    "name": "Wiedza (dowolna podkategoria)"
                 }
             }
         },
         "Bounding Hounds": {
-            "name": "Bounding Hounds",
-            "hpDetails": "60 HP per hound",
-            "disable": "<p>@Check[nature|dc:36|name:Calm Hound] (expert) to calm each hound, or @Check[occultism|dc:38|name:Banish Hound] (master) to banish each hound</p>",
+            "name": "Pędzące Ogary",
+            "hpDetails": "60 PW na każdego ogara",
+            "disable": "<p>@Check[nature|dc:36|name:Calm Hound] (ekspert), aby uspokoić ogara, lub @Check[occultism|dc:38|name:Banish Hound] (mistrz), aby go wygnać. Każdy ogar wymaga osobnego testu.</p>",
             "reset": "<p>1 godzina</p>",
-            "routine": "<p>(9 actions) The trap loses 3 actions each round for each hound disabled. Each hound uses three actions to Stride 40 feet after creatures in the room, passing through corporeal creatures during this movement if possible. Each creature the hound moves through during its movement takes @Damage[(2d8 + 7)[void]] damage (@Check[reflex|dc:37|traits:damaging-effect] negates). A creature can only be damaged by each hound once each round, no matter how many times the hound moves through their space.</p>",
-            "descriptionHazard": "<p>Three phantom hounds chase down intruders, damaging any they pass through.</p>",
+            "routine": "<p>(9 akcji) Za każdego unieszkodliwionego ogara pułapka traci 3 akcje na rundę. Każdy ogar zużywa trzy akcje na Bieg na odległość 40 stóp w pogoni za stworzeniami w pomieszczeniu. Jeśli to możliwe, przenika przy tym przez cielesne stworzenia. Każde stworzenie, przez które przeniknie, otrzymuje @Damage[(2d8 + 7)[void]] obrażeń (sukces w rzucie obronnym @Check[reflex|dc:37|traits:damaging-effect] pozwala ich uniknąć). Każdy ogar może zadać danemu stworzeniu obrażenia tylko raz na rundę, niezależnie od tego, ile razy przebiegnie przez zajmowaną przez nie przestrzeń.</p>",
+            "descriptionHazard": "<p>Trzy widmowe ogary ścigają intruzów, zadając obrażenia każdemu, przez kogo przenikną.</p>",
             "items": {
                 "Bay": {
                     "name": "Wycie",
-                    "description": "<p><strong>Trigger</strong> A creature enters the area</p><hr /><p><strong>Effect</strong> The hounds manifest and bay loudly, dealing @Damage[(3d10 + 16)[sonic]] damage to all creatures within 30 feet of the hounds (@Check[fortitude|dc:33|basic]). On a failed check, a creature is additionally @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2}. The trap then rolls initiative.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie wchodzi w obszar działania pułapki.</p><hr /><p><strong>Efekt</strong> Ogary ukazują się i głośno wyją, zadając @Damage[(3d10 + 16)[sonic]] obrażeń wszystkim stworzeniom w promieniu 30 stóp od nich (@Check[fortitude|dc:33|basic]). Przy porażce w rzucie obronnym stworzenie zyskuje dodatkowo stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2}. Następnie pułapka rzuca na inicjatywę.</p>"
                 }
             }
         },
         "Call of the Void": {
-            "name": "Call of the Void",
-            "disable": "<p>@Check[occultism|dc:34|name:Expel Magical Compulsion] or @Check[arcana|dc:36|name:Expel Magical Compulsion] to expel the magical compulsion from the current island and from any of the red ropes directly attached to it, darkening the rope in color. The Echo also automatically disables the hazard from any island he's standing on, and any of the red ropes directly attached to it, when he Reconstitutes from Thought on that island.</p>",
-            "reset": "<p>The call of the void persists as long as the Echo exists, though it doesn't activate until the Echo has rolled initiative. The hazard resets each day.</p>",
-            "routine": "<p>(1 action) The call targets all creatures adjacent to a ledge or on one of the red ropes and tugs at their minds. A creature who has already fallen this round is immune.</p>",
-            "stealth": "<p>(expert) to notice a slight tugging feeling</p>",
-            "descriptionHazard": "<p>A supernatural compulsion to leap into the unknown exerts itself on anyone who approaches the ledge.</p>",
+            "name": "Zew Pustki",
+            "disable": "<p>@Check[occultism|dc:34|name:Expel Magical Compulsion] lub @Check[arcana|dc:36|name:Expel Magical Compulsion], aby usunąć magiczny przymus z wyspy, na której się znajdujesz, oraz ze wszystkich czerwonych lin bezpośrednio do niej przymocowanych. Liny te ciemnieją. Gdy Echo używa na wyspie Odtworzenia z Myśli, automatycznie unieszkodliwia zagrożenie na tej wyspie oraz na wszystkich czerwonych linach bezpośrednio do niej przymocowanych.</p>",
+            "reset": "<p>Zew Pustki utrzymuje się, dopóki istnieje Echo, ale uaktywnia się dopiero po rzucie Echa na inicjatywę. Zagrożenie powraca do stanu gotowości każdego dnia.</p>",
+            "routine": "<p>(1 akcja) Zew Pustki wdziera się do umysłów wszystkich stworzeń, które sąsiadują z krawędzią lub stoją na jednej z czerwonych lin. Stworzenie, które już spadło w tej rundzie, jest niewrażliwe na ten efekt.</p>",
+            "stealth": "<p>(ekspert), aby wyczuć, że coś cię lekko pociąga</p>",
+            "descriptionHazard": "<p>Każdy, kto zbliży się do krawędzi, odczuwa nadnaturalny przymus skoku w nieznane.</p>",
             "items": {
                 "Leap into the Unknown": {
-                    "name": "Leap into the Unknown",
-                    "description": "<p><strong>Trigger</strong> A creature enters a square adjacent to the ledge of an island or steps onto one of the red ropes</p>\n<hr />\n<p><strong>Effect</strong> The call of the void tugs at the mind of intruders, compelling them to leap off the ledge. The creature must succeed at a @Check[will|dc:34] save or @Check[acrobatics|dc:32|traits:action:balance] check to @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Balansowanie} or else drop off the ledge. If the creature falls off, it drops 100 feet, loops through the closed space of the mindscape, and lands in the square it fell from, taking falling damage as normal (usually @Damage[50[bludgeoning]|options:fall-damage] damage). The call of the void then rolls initiative.</p>"
+                    "name": "Skok w Nieznane",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie wchodzi na pole sąsiadujące z krawędzią wyspy lub staje na jednej z czerwonych lin.</p>\n<hr />\n<p><strong>Efekt</strong> Zew Pustki wdziera się do umysłów intruzów i zmusza ich do skoku z krawędzi. Stworzenie musi odnieść sukces w rzucie obronnym @Check[will|dc:34] lub w teście @Check[acrobatics|dc:32|traits:action:balance] w ramach akcji @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Balansowanie}. W przeciwnym razie spada z krawędzi. Pokonuje wówczas 100 stóp w dół, zatacza pętlę w zamkniętej przestrzeni krajobrazu umysłu i ląduje na polu, z którego spadło. Otrzymuje normalne obrażenia od upadku (zwykle @Damage[50[bludgeoning]|options:fall-damage] obrażeń). Następnie Zew Pustki rzuca na inicjatywę.</p>"
                 }
             }
         },
         "Clone Mirrors": {
-            "name": "Clone Mirrors",
-            "hpDetails": "per mirror",
-            "disable": "<p>@Check[thievery|dc:28|name:Reposition Mirror|traits:action:disable-a-device] (expert) to reposition each mirror, or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (3rd rank; counteract DC 25) to counteract each mirror</p>",
+            "name": "Lustra Powielające",
+            "hpDetails": "na każde lustro",
+            "disable": "<p>@Check[thievery|dc:28|name:Reposition Mirror|traits:action:disable-a-device] (ekspert), aby zmienić ustawienie lustra, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (3. ranga, ST przeciwdziałania 25), aby przeciwdziałać jego magii. Każde lustro trzeba unieszkodliwić osobno.</p>",
             "reset": "<p>Pułapka uzbraja się ponownie po 1 dniu.</p>",
-            "routine": "<p>(2 actions) This trap loses 1 action for each mirror disabled. Each mirror uses 1 action to Spawn a @UUID[Compendium.pf2e.pathfinder-dark-archive.Actor.ICdVjs6JEs0YAefl]{Reflection} of a creature reflected in the mirror. The hazard can have a maximum of four reflections spawned at once.</p>",
-            "descriptionHazard": "<p>Two opposing mirrors spawn endless illusory duplicates of creatures in the hall.</p>",
+            "routine": "<p>(2 akcje) Za każde unieszkodliwione lustro pułapka traci 1 akcję. Każde lustro zużywa 1 akcję, aby stworzyć @UUID[Compendium.pf2e.pathfinder-dark-archive.Actor.ICdVjs6JEs0YAefl]{Odbicie} jednego ze stworzeń, które się w nim odbijają. Jednocześnie mogą istnieć najwyżej cztery odbicia stworzone przez tę pułapkę.</p>",
+            "descriptionHazard": "<p>Dwa ustawione naprzeciw siebie lustra bez końca tworzą iluzoryczne kopie stworzeń znajdujących się w korytarzu.</p>",
             "items": {
                 "Spawn Reflection": {
-                    "name": "Spawn Reflection",
-                    "description": "<p><strong>Trigger</strong> A creature is reflected in the mirror</p>\n<hr />\n<p><strong>Effect</strong> The mirror creates a @UUID[Compendium.pf2e.pathfinder-dark-archive.Actor.ICdVjs6JEs0YAefl]{Reflection} of the triggering creature, which Steps out of the mirror and into the hall. The trap then rolls initiative.</p>"
+                    "name": "Stworzenie Odbicia",
+                    "description": "<p><strong>Wyzwalacz</strong> W lustrze odbija się stworzenie.</p>\n<hr />\n<p><strong>Efekt</strong> Lustro tworzy @UUID[Compendium.pf2e.pathfinder-dark-archive.Actor.ICdVjs6JEs0YAefl]{Odbicie} stworzenia, które wywołało reakcję. Odbicie wykonuje Krok, wychodząc z lustra na korytarz. Następnie pułapka rzuca na inicjatywę.</p>"
                 }
             }
         },
         "Cocoon of Lucid Potential": {
-            "name": "Cocoon of Lucid Potential",
+            "name": "Kokon Świadomego Potencjału",
             "languagesDetails": "(nie mówi w żadnym języku)",
             "items": {
                 "Occult Spontaneous Spells": {
@@ -126,15 +126,15 @@
                 },
                 "Telekinetic Bombardment": {
                     "name": "Telekinetyczne Bombardowanie",
-                    "description": "<p>You grasp a piece of the landscape-such as a tree, carriage, or piece of masonry-and lob it in your foe's direction. Your missile crashes down in either a 10-foot burst (for most missiles) or a 30-foot line (for something long and tall, like a tree or a ship's mast), dealing 14d6 bludgeoning damage and turning its area into difficult terrain as it breaks into rubble. All creatures in the area must attempt a Reflex save. If the area is a line, it doesn't have to start from your square but can instead start anywhere in range, as long as the entire area remains within range.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage, is knocked prone, and is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                    "description": "<p>Chwytasz coś z otoczenia, na przykład drzewo, powóz lub fragment muru, i ciskasz tym w kierunku wroga. Większość pocisków uderza w obszarze wybuchu o promieniu 10 stóp. Długie, wysokie obiekty, takie jak drzewo czy maszt okrętu, uderzają wzdłuż linii o długości 30 stóp. Pocisk zadaje 14k6 obrażeń obuchowych i rozpada się na szczątki, które zmieniają obszar w trudny teren. Wszystkie stworzenia w obszarze muszą wykonać rzut obronny na Refleks. Linia może zaczynać się w dowolnym punkcie w zasięgu, o ile cała się w nim mieści. Nie musi zaczynać się na twoim polu.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia i zyskuje stany Przewrócony i @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 1}.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k6.</p>"
                 },
                 "Etheric Shards": {
                     "name": "Eteryczne Odłamki",
-                    "description": "<p>You reach out and sow glittering splinters of force throughout the area, otherworldly caltrops of will and ectoplasm. The area is difficult terrain, even to flying or incorporeal creatures. Any creature that moves through the area takes 1d4 piercing damage per square traversed, with a basic Reflex save made at the end of each move action they take through the area.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The spell's area increases by 5 feet, and the piercing damage increases by 1.</p>"
+                    "description": "<p>Wyciągasz dłoń i rozsiewasz na całym obszarze lśniące odłamki mocy, nieziemskie kolczatki z siły woli i ektoplazmy. Obszar stanowi trudny teren nawet dla stworzeń latających lub bezcielesnych. Każde stworzenie poruszające się po tym obszarze otrzymuje 1k4 obrażeń kłutych za każde przebyte pole. Na koniec każdej akcji ruchu przez ten obszar wykonuje podstawowy rzut obronny na Refleks.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Obszar zaklęcia zwiększa się o 5 stóp, a obrażenia kłute wzrastają o 1.</p>"
                 },
                 "Sea of Thought": {
                     "name": "Morze Myśli",
-                    "description": "<p>You cover the area in a sloshing torrent of semi-solidified thought, roughly ankle high. The area becomes difficult terrain, similarly to a shallow bog. Each round that a creature starts its turn in the area, it must attempt a Fortitude save against the shifting waves of thought. On a failure, it takes a –10-foot circumstance penalty to its Speeds until it leaves the area, and on a critical failure, it is also knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The radius of the spell's area increases by 5 feet.</p>"
+                    "description": "<p>Zalewasz obszar falującą, półpłynną masą myśli sięgającą kostek. Obszar staje się trudnym terenem jak płytkie bagno. W każdej rundzie stworzenie rozpoczynające turę w obszarze wykonuje rzut obronny na Wytrwałość przeciwko zmiennym falom myśli. Przy porażce otrzymuje karę okolicznościową –10 stóp do wszystkich Szybkości do opuszczenia obszaru, a przy krytycznej porażce dodatkowo zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Promień obszaru zaklęcia wzrasta o 5 stóp.</p>"
                 },
                 "Darkness": {
                     "name": "Ciemność",
@@ -147,151 +147,151 @@
                 },
                 "Phase Bolt": {
                     "name": "Fazowy Pocisk",
-                    "description": "<p>You point your finger and project a bolt of magical energy that stutters in and out of phase until it reaches the target. Make a ranged spell attack roll against your target's AC; if the target has any circumstance bonuses to AC (such as from a shield or cover), reduce that bonus by 2 for this attack. On a success, you deal 3d4 piercing damage. On a critical success, the target takes double damage.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The bolt's damage increases by 1d4.</p>"
+                    "description": "<p>Wskazujesz palcem cel i wystrzeliwujesz pocisk magicznej energii, który raz po raz przesuwa się w fazie, aż dosięgnie celu. Wykonaj rzut na dystansowy atak zaklęciem przeciwko KP celu. Jeśli cel ma premię okolicznościową do KP (np. z tarczy lub osłony), zmniejsz ją o 2 na potrzeby tego ataku. W razie sukcesu zadajesz 3k4 obrażeń kłutych. Przy krytycznym sukcesie cel otrzymuje podwójne obrażenia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia pocisku wzrastają o 1k4.</p>"
                 },
                 "Psychic Scream": {
                     "name": "Psychiczny Krzyk"
                 },
                 "Anchored in Silk": {
-                    "name": "Anchored in Silk",
-                    "description": "<p>The cocoon is incapable of movement beyond slight wriggling in place. It has no Speed and can't move or be moved, even through means such as teleportation, as the Weaver's threads tether it in place physically and astrally. The cocoon casts any spells psychically, substituting verbal and somatic components for expressions of pure unbridled will and removing the manipulate trait from its Cast a Spell action.</p>"
+                    "name": "Jedwabne Więzy",
+                    "description": "<p>Kokon może jedynie lekko wić się w miejscu. Nie ma Szybkości i nie może się przemieszczać. Nie można go też poruszyć, nawet za pomocą teleportacji, ponieważ nici Tkacza przytwierdzają go do miejsca zarówno fizycznie, jak i astralnie. Kokon rzuca wszystkie zaklęcia mocą umysłu. Zastępuje składniki werbalne i somatyczne przejawami czystej, nieskrępowanej woli, a jego akcja Rzuć Zaklęcie traci cechę manipulacja.</p>"
                 },
                 "Give of Oneself": {
-                    "name": "Give of Oneself",
-                    "description": "<p><strong>Trigger</strong> The Weaver would be reduced to 0 Hit Points</p>\n<hr />\n<p><strong>Effect</strong> The cocoon's vitality is linked to the Weaver's. It loses @Damage[30[untyped]] Hit Points, restoring @Damage[15[healing]] Hit Points to the Weaver. It can use this ability even if it would otherwise be unable to act.</p>"
+                    "name": "Dar z Siebie",
+                    "description": "<p><strong>Wyzwalacz</strong> Liczba PW Tkacza miałaby spaść do 0.</p>\n<hr />\n<p><strong>Efekt</strong> Siły życiowe kokonu i Tkacza są ze sobą powiązane. Kokon traci @Damage[30[untyped]] PW, przywracając Tkaczowi @Damage[15[healing]] PW. Może użyć tej zdolności nawet wtedy, gdy w innych okolicznościach nie mógłby działać.</p>"
                 },
                 "In There Somewhere": {
-                    "name": "In There Somewhere",
-                    "description": "<p>Killia's individuality still rests within the cocoon, yet trying to resist assimilation. If a PC succeeds at a @Check[diplomacy|dc:32] check on the cocoon, the cocoon takes @Damage[5d6[mental]] damage and is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1} as Killia's consciousness fights the Weaver. The cocoon can't be affected in this way more than once per turn.</p>"
+                    "name": "Gdzieś Tam w Środku",
+                    "description": "<p>Gdzieś w głębi kokonu Killia wciąż zachowuje własną tożsamość i walczy, by nie dać się wchłonąć. Jeśli BG odniesie sukces w teście @Check[diplomacy|dc:32] wobec kokonu, świadomość Killii podejmuje walkę z Tkaczem, przez co kokon otrzymuje @Damage[5d6[mental]] obrażeń i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 1}. Na kokon można w ten sposób wpłynąć najwyżej raz na turę.</p>"
                 },
                 "Of Same Essence": {
-                    "name": "Of Same Essence",
-                    "description": "<p>The cocoon and the Weaver share the same essence. Its spells never affect the Weaver if they would harm him, and the Weaver can ignore the any of the cocoon's active spell effects if he desires (such as @UUID[Compendium.pf2e.spells-srd.Item.tSosbMsftXcRaQgT]{Morze Myśli}).</p>"
+                    "name": "Wspólna Esencja",
+                    "description": "<p>Kokon i Tkacz dzielą tę samą esencję. Zaklęcia kokonu nigdy nie działają na Tkacza, jeśli miałyby mu zaszkodzić. Tkacz może też wedle uznania ignorować dowolne trwające efekty zaklęć kokonu (takich jak @UUID[Compendium.pf2e.spells-srd.Item.tSosbMsftXcRaQgT]{Morze Myśli}).</p>"
                 }
             }
         },
         "Confounding Portal": {
-            "name": "Confounding Portal",
-            "disable": "<p>@Check[thievery|dc:17|name:Scratch Out Runes|traits:action:disable-a-device] to scratch out the runes, or @Check[arcana|dc:16|name:Destroy the Runes] to destroy the runes</p>",
-            "reset": "<p>The trap resets after 1 round.</p>",
-            "descriptionHazard": "<p>Tiny runes carved around a doorframe or on a hall's walls surreptitiously confound creatures into circling the room or hallway they attempted to exit or pass through.</p>",
+            "name": "Zwodniczy Portal",
+            "disable": "<p>@Check[thievery|dc:17|name:Scratch Out Runes|traits:action:disable-a-device], aby zdrapać runy, lub @Check[arcana|dc:16|name:Destroy the Runes], aby je zniszczyć.</p>",
+            "reset": "<p>Po upływie 1 rundy pułapka znów jest gotowa do działania.</p>",
+            "descriptionHazard": "<p>Drobne runy wyryte wokół framugi drzwi lub na ścianach korytarza niepostrzeżenie zwodzą stworzenia. Każde, które próbuje opuścić pomieszczenie lub przejść korytarzem, zaczyna krążyć w kółko.</p>",
             "items": {
                 "Confounding Misdirection": {
-                    "name": "Confounding Misdirection",
-                    "description": "<p><strong>Trigger</strong> A creature passes through the rune-carved doorway or hallway</p>\n<hr />\n<p><strong>Effect</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} by the illusions and directed back into the room they attempted to exit through another doorway or back to the hallway's beginning. This feels no different to the triggering creature than walking through the doorway or hallway, and onlookers are similarly befuddled. A creature who succeeds at a @Check[will|dc:19] save resists this illusion and exits the room or proceeds down the hall without being misdirected.</p>"
+                    "name": "Zmylenie Drogi",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie przechodzi przez drzwi lub korytarz z wyrytymi runami.</p>\n<hr />\n<p><strong>Efekt</strong> Iluzje sprawiają, że stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} i innymi drzwiami wraca do pomieszczenia, które próbowało opuścić, lub na początek korytarza. Stworzeniu, które wywołało reakcję, wydaje się, że zwyczajnie przechodzi przez drzwi lub korytarz. Obserwatorzy ulegają temu samemu złudzeniu. Stworzenie, które odniesie sukces w rzucie obronnym @Check[will|dc:19], opiera się iluzji i bez przeszkód wychodzi z pomieszczenia lub idzie dalej korytarzem.</p>"
                 }
             }
         },
         "Constricting Hall": {
-            "name": "Constricting Hall",
-            "disable": "<p>@Check[thievery|dc:28|name:Stabilize Wall|traits:action:disable-a-device] (trained) to stabilize each wall, or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (4th rank; counteract DC 26) to counteract each wall</p>",
+            "name": "Zaciskający się Korytarz",
+            "disable": "<p>@Check[thievery|dc:28|name:Stabilize Wall|traits:action:disable-a-device] (trening), aby ustabilizować ścianę, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (4. ranga, ST przeciwdziałania 26), aby przeciwdziałać jej magii. Każdą ścianę trzeba unieszkodliwić osobno.</p>",
             "reset": "<p>Pułapka uzbraja się ponownie po 1 godzinie.</p>",
-            "routine": "<p>(4 actions) This trap loses 1 action each round for each wall that has been disabled. Each wall uses 1 action to slam back and forth rapidly, pummeling one creature in the hall with a wall Strike. On a hit, the target is additionally knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. The walls distribute the attacks as evenly as possible among creatures in the hall, and the Strikes don't apply the trap's multiple attack penalty.</p>",
-            "descriptionHazard": "<p>A hall's four walls become fluid and elastic when a creature reaches the hall's midpoint.</p>",
+            "routine": "<p>(4 akcje) Za każdą unieszkodliwioną ścianę pułapka traci 1 akcję na rundę. Każda ściana zużywa 1 akcję, by gwałtownie wysunąć się i cofnąć, wykonując Atak ścianą przeciwko jednemu stworzeniu w korytarzu. Przy trafieniu cel dodatkowo zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Ściany rozdzielają ataki możliwie równomiernie między stworzenia w korytarzu. Do tych Ataków nie stosuje się kary pułapki za wielokrotny atak.</p>",
+            "descriptionHazard": "<p>Gdy stworzenie dociera do połowy korytarza, wszystkie cztery ściany stają się płynne i sprężyste.</p>",
             "items": {
                 "Lose Form": {
-                    "name": "Lose Form",
-                    "description": "<p><strong>Trigger</strong> A creature reaches the hall's midpoint</p>\n<hr />\n<p><strong>Effect</strong> The hall's walls lose their rigidity, becoming fluid and elastic. The hall becomes difficult terrain, and each creature in the hall is knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} unless they succeed at a @Check[reflex|dc:26] save. The trap then rolls initiative.</p>"
+                    "name": "Utrata Kształtu",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie dociera do połowy korytarza.</p>\n<hr />\n<p><strong>Efekt</strong> Ściany korytarza tracą sztywność, stają się płynne i sprężyste. Korytarz staje się trudnym terenem, a każde znajdujące się w nim stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, chyba że odniesie sukces w rzucie obronnym @Check[reflex|dc:26]. Następnie pułapka rzuca na inicjatywę.</p>"
                 },
                 "Wall": {
-                    "name": "Wall"
+                    "name": "Ściana"
                 }
             }
         },
         "Darkside Mirror": {
-            "name": "Mroczne Lustro",
+            "name": "Lustro Mrocznej Strony",
             "hpDetails": "Dopóki żyje choć jeden lustrzany sobowtór, zwierciadła nie można uszkodzić.",
-            "disable": "<p>@Check[thievery|dc:34] (legendary) to retrieve a creature from the other dimension within 10 minutes of the switch (possible only if their mirror duplicate is dead), @Check[thievery|dc:39] (master) to permanently disable the mirror once all mirror duplicates are dead, or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (7th rank; counteract DC 32) to counteract the mirror for 1 minute and prevent additional replacements during that time.</p>",
-            "reset": "<p>The mirror is always ready to absorb creatures into the other dimension. Ten minutes after a creature is sucked into the mirror, if an ally doesn't rescue the creature, it reaches the other dimension. In the mirror dimension, it counts as a mirror duplicate. These dimensions are alternate realities, not planes, so even spells like @UUID[Compendium.pf2e.spells-srd.Item.5bTt2CvYHPvaR7QQ]{Planarna Teleportacja} can't reach them.</p>",
-            "routine": "<p>(1 action) The mirror absorbs another reflected creature and replaces it with a mirror duplicate. A mirror duplicate attacks on their own initiative, using the same statistics as the original creature, but they hate all other non-duplicate creatures. A mirror duplicate can spend 3 actions in contact with the mirror to return to their original dimension and release the duplicated creature.</p>",
+            "disable": "<p>@Check[thievery|dc:34] (legenda), aby w ciągu 10 minut od zamiany sprowadzić stworzenie z powrotem z innego wymiaru (możliwe tylko po śmierci jego lustrzanego sobowtóra), @Check[thievery|dc:39] (mistrz), aby trwale unieszkodliwić lustro po śmierci wszystkich lustrzanych sobowtórów, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (7. ranga, ST przeciwdziałania 32), aby na 1 minutę przeciwdziałać magii lustra i zapobiec kolejnym zamianom w tym czasie.</p>",
+            "reset": "<p>Lustro jest zawsze gotowe, by pochłaniać stworzenia i przenosić je do innego wymiaru. Jeśli sojusznik nie uratuje wciągniętego do lustra stworzenia, po dziesięciu minutach trafia ono do innego wymiaru. W lustrzanym wymiarze uznaje się je za lustrzanego sobowtóra. Wymiary te stanowią alternatywne rzeczywistości i nie są planami, więc nie da się do nich dotrzeć nawet za pomocą takich zaklęć jak @UUID[Compendium.pf2e.spells-srd.Item.5bTt2CvYHPvaR7QQ]{Planarna Teleportacja}.</p>",
+            "routine": "<p>(1 akcja) Lustro pochłania kolejne odbijające się w nim stworzenie i zastępuje je lustrzanym sobowtórem. Sobowtór atakuje na własnej inicjatywie i ma takie same statystyki jak pierwowzór, ale nienawidzi wszystkich stworzeń, które same nie są sobowtórami. Dotykając lustra, może poświęcić 3 akcje, by powrócić do swojego wymiaru i uwolnić stworzenie, którego miejsce zajął.</p>",
             "stealth": "<p>(mistrz), by zauważyć, że lustro nie jest zwyczajne</p>",
-            "descriptionHazard": "<p>A magic mirror replaces characters with malicious mirror duplicates from another dimension.</p>",
+            "descriptionHazard": "<p>Magiczne lustro zastępuje postacie wrogimi lustrzanymi sobowtórami z innego wymiaru.</p>",
             "items": {
                 "Reflection of Malice": {
-                    "name": "Reflection of Malice",
-                    "description": "<p><strong>Trigger</strong> A creature is reflected in the mirror</p><hr /><p><strong>Effect</strong> The mirror absorbs the creature, replacing it with a malicious mirror duplicate (@Check[reflex|dc:34] to avoid being absorbed into the mirror), and rolls initiative.</p>"
+                    "name": "Odbicie Złośliwości",
+                    "description": "<p><strong>Wyzwalacz</strong> W lustrze odbija się stworzenie.</p><hr /><p><strong>Efekt</strong> Lustro pochłania stworzenie i zastępuje je wrogim lustrzanym sobowtórem (sukces w rzucie obronnym @Check[reflex|dc:34] pozwala uniknąć pochłonięcia przez lustro). Następnie lustro rzuca na inicjatywę.</p>"
                 }
             }
         },
         "Disorienting Illusions": {
-            "name": "Disorienting Illusions",
-            "disable": "<p>@Check[crafting|dc:17|name:Calculate the Room's Dimensions] (trained) to calculate the room's dimensions despite the illusions, or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (1st rank; counteract DC 17) to counteract the illusions</p>",
+            "name": "Dezorientujące Iluzje",
+            "disable": "<p>@Check[crafting|dc:17|name:Calculate the Room's Dimensions] (trening), aby obliczyć rzeczywiste wymiary pomieszczenia mimo iluzji, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (1. ranga, ST przeciwdziałania 17), aby przeciwdziałać iluzjom.</p>",
             "reset": "<p>Pułapka uzbraja się ponownie po 1 minucie.</p>",
-            "descriptionHazard": "<p>Illusions cloaking this chamber cause its walls and all its contents to appear tilted, irregular, and in motion.</p>",
+            "descriptionHazard": "<p>Iluzje spowijające komnatę sprawiają, że ściany i wszystko, co się w niej znajduje, wydają się przekrzywione, nieforemne i w ciągłym ruchu.</p>",
             "items": {
                 "Disorient": {
-                    "name": "Disorient",
-                    "description": "<p><strong>Trigger</strong> A creature enters the room</p>\n<hr />\n<p><strong>Effect</strong> Illusions cause the appearance of the room and the objects inside it to constantly warp, shift, bend, and distort for 1 minute. Each creature in the room while it's distorting must attempt a @Check[perception|dc:17] check.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature disbelieves the illusions and is unaffected.</p>\n<p><strong>Success</strong> The creature disbelieves the illusions but still sees them. It treats the room as difficult terrain.</p>\n<p><strong>Failure</strong> The creature is fooled by the illusions. It treats the room as difficult terrain and becomes @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}. As long as it remains in the room, it can't reduce its sickened value below 1.</p>\n<p><strong>Critical Failure</strong> As failure, but each time the creature Archive attempts a move action, it must succeed at a @Check[flat|dc:5] or they lose the action, and on a critical failure, it also falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
+                    "name": "Dezorientacja",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie wchodzi do pomieszczenia.</p>\n<hr />\n<p><strong>Efekt</strong> Przez 1 minutę za sprawą iluzji pomieszczenie i znajdujące się w nim przedmioty zdają się bezustannie wypaczać, przesuwać, wyginać i odkształcać. Każde stworzenie przebywające w tym czasie w pomieszczeniu musi wykonać test @Check[perception|dc:17].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Stworzenie przejrzało iluzje i nie podlega ich działaniu.</p>\n<p><strong>Sukces</strong> Stworzenie przejrzało iluzje, ale wciąż je widzi. Traktuje pomieszczenie jako trudny teren.</p>\n<p><strong>Porażka</strong> Stworzenie ulega iluzjom. Traktuje pomieszczenie jako trudny teren i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Dopóki pozostaje w pomieszczeniu, nie może zmniejszyć wartości stanu Mdłości poniżej 1.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale za każdym razem, gdy stworzenie próbuje wykonać akcję ruchu, musi odnieść sukces w teście @Check[flat|dc:5], inaczej traci tę akcję. Przy krytycznej porażce w tym teście zyskuje dodatkowo stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
                 }
             }
         },
         "Distortion Mirror": {
-            "name": "Distortion Mirror",
-            "disable": "<p>@Check[thievery|dc:38|name:Deface the Mirror|traits:action:disable-a-device] (master) to deface the mirror's pane, or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (7th rank; counteract DC 36) to dispel the mirror or counteract the transformation</p>",
+            "name": "Krzywe Zwierciadło",
+            "disable": "<p>@Check[thievery|dc:38|name:Deface the Mirror|traits:action:disable-a-device] (mistrz), aby uszkodzić taflę zwierciadła, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (7. ranga, ST przeciwdziałania 36), aby rozproszyć magię zwierciadła lub przeciwdziałać przemianie.</p>",
             "reset": "<p>Pułapka uzbraja się ponownie po 1 dniu.</p>",
-            "stealth": "<p>0 to notice the mirror</p>",
-            "descriptionHazard": "<p>Fun-house mirrors distort a viewer's reflection, painfully reshaping their body to match what appears in the reflected images.</p>",
+            "stealth": "<p>0, aby zauważyć zwierciadło</p>",
+            "descriptionHazard": "<p>Krzywe zwierciadła zniekształcają odbicie przeglądającego się w nich stworzenia. Jego ciało boleśnie zmienia kształt, aż zaczyna wyglądać tak jak w odbiciu.</p>",
             "items": {
                 "Painful Transformation": {
-                    "name": "Painful Transformation",
-                    "description": "<p><strong>Trigger</strong> A creature is reflected in the mirror</p><hr /><p><strong>Effect</strong> The triggering creature's body is painfully squished, stretched, and distorted to match their reflection. The creature takes @Damage[(6d10 + 30)[force]] damage and must attempt a @Check[fortitude|dc:39|traits:damaging-effect] save.</p><hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes half damage and is @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} and @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} for 1 round.</p>\n<p><strong>Failure</strong> The target takes full damage and is @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} and @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} for 4 rounds.</p>\n<p><strong>Critical Failure</strong> The target takes double damage and is clumsy 2 and enfeebled 2 for 1 minute. As long as the creature is clumsy or enfeebled, it additionally takes a –10-foot status penalty to its Speeds.</p>\n<p>When the effects of this trap end, the triggering creature's transformation ends, and its body reverts to its natural form.</p>"
+                    "name": "Bolesna Przemiana",
+                    "description": "<p><strong>Wyzwalacz</strong> W zwierciadle odbija się stworzenie.</p><hr /><p><strong>Efekt</strong> Ciało stworzenia, które wywołało reakcję, boleśnie się kurczy, rozciąga i wykrzywia, aż przybiera kształt swojego odbicia. Stworzenie otrzymuje @Damage[(6d10 + 30)[force]] obrażeń i musi wykonać rzut obronny @Check[fortitude|dc:39|traits:damaging-effect].</p><hr /><p><strong>Krytyczny Sukces</strong> Efekt nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel otrzymuje połowę obrażeń i zyskuje stany @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} i @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} na 1 rundę.</p>\n<p><strong>Porażka</strong> Cel otrzymuje pełne obrażenia i zyskuje stany @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} i @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2} na 4 rundy.</p>\n<p><strong>Krytyczna Porażka</strong> Cel otrzymuje podwójne obrażenia i zyskuje stany Niezdarny 2 i Osłabiony 2 na 1 minutę. Dopóki stworzenie ma stan Niezdarny lub Osłabiony, ponosi dodatkowo karę statusową –10 stóp do wszystkich Szybkości.</p>\n<p>Gdy ustają efekty pułapki, przemiana stworzenia, które wywołało reakcję, dobiega końca i jego ciało odzyskuje naturalną postać.</p>"
                 }
             }
         },
         "Entrapping Chair": {
-            "name": "Entrapping Chair",
-            "disable": "<p>@Check[thievery|dc:23|name:Disrupt the Tracks|traits:action:disable-a-device] (expert) to disrupt the tracks</p>",
-            "reset": "<p>The trap resets automatically over 2 rounds if the chair is unoccupied.</p>",
-            "stealth": "<p>(0 to notice the chair)</p>",
-            "descriptionHazard": "<p>A chair on concealed tracks surges forward, knocking a creature into the chair's seat and trapping them in place with clamping armrests.</p>",
+            "name": "Fotel Pułapka",
+            "disable": "<p>@Check[thievery|dc:23|name:Disrupt the Tracks|traits:action:disable-a-device] (ekspert), aby uszkodzić prowadnice.</p>",
+            "reset": "<p>Jeśli fotel jest pusty, pułapka automatycznie wraca do stanu gotowości w ciągu 2 rund.</p>",
+            "stealth": "<p>(0, aby zauważyć fotel)</p>",
+            "descriptionHazard": "<p>Fotel gwałtownie rusza do przodu po ukrytych prowadnicach. Podcina stworzeniu nogi, a gdy to wpada na siedzisko, podłokietniki zaciskają się i unieruchamiają ofiarę.</p>",
             "items": {
                 "Take a Seat!": {
-                    "name": "Take a Seat!",
-                    "description": "<p><strong>Trigger</strong> A creature steps on the track</p><hr /><p><strong>Effect</strong> The chair rockets forward along the track and slams into the triggering creature, dealing @Damage[(3d8 + 15)[bludgeoning]] damage. A creature who succeeds at a @Check[reflex|dc:22|traits:damaging-effect] save takes no damage and moves out of the chair's path into a random adjacent square not containing the track. A creature who fails this saving throw is knocked into the chair's seat and captured by the armrests, becoming @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} (@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony} on a critical failure; [[/act escape dc=26]]).</p>"
+                    "name": "Proszę Siadać!",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie staje na prowadnicach.</p><hr /><p><strong>Efekt</strong> Fotel pędzi po prowadnicach i uderza w stworzenie, które wywołało reakcję, zadając mu @Damage[(3d8 + 15)[bludgeoning]] obrażeń. Stworzenie, które odniesie sukces w rzucie obronnym @Check[reflex|dc:22|traits:damaging-effect], nie otrzymuje obrażeń i usuwa się z drogi fotela na losowe sąsiednie pole, przez które nie przebiegają prowadnice. Przy porażce siła uderzenia rzuca stworzenie na siedzisko, a podłokietniki je chwytają. Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} (przy krytycznej porażce @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}). Może spróbować wykonać akcję [[/act escape dc=26]].</p>"
                 }
             }
         },
         "Exhaling Portal": {
-            "name": "Exhaling Portal",
-            "disable": "<p>@Check[thievery|dc:30|name:Scratch Out Runes|traits:action:disable-a-device] (expert) twice to scratch out the runes, or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (5th rank; counteract DC 30) to counteract the planar runes; @Check[athletics|dc:32|name:Shut the Door] to shut the door if it's open (using Athletics only stops the trap, it doesn't fully disable it)</p>",
-            "reset": "<p>Pułapka resetuje się po zamknięciu drzwi.</p>",
-            "routine": "<p>(1 action) The trap uses 1 action to blow powerful winds down the hall. Each creature in the hall must attempt a @Check[fortitude|dc:32] save with the same results as Gust. If this forced movement would cause a creature to collide with a solid object or fall downstairs or out a window, that creature takes an additional @Damage[(2d10 + 11)[bludgeoning]] damage (or @Damage[20[bludgeoning]|options:fall-damage] damage due to a fall).</p>",
-            "descriptionHazard": "<p>Magic runes carved into a doorframe connect a door to the Plane of Air when opened, blowing creatures down the connecting hall.</p>",
+            "name": "Portal Podmuchu",
+            "disable": "<p>Dwa udane testy @Check[thievery|dc:30|name:Scratch Out Runes|traits:action:disable-a-device] (ekspert), aby zdrapać runy, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (5. ranga, ST przeciwdziałania 30), aby przeciwdziałać runom planarnym. Test @Check[athletics|dc:32|name:Shut the Door] pozwala zamknąć otwarte drzwi (użycie Atletyki jedynie wstrzymuje działanie pułapki i nie unieszkodliwia jej całkowicie).</p>",
+            "reset": "<p>Zamknięcie drzwi przywraca pułapkę do stanu gotowości.</p>",
+            "routine": "<p>(1 akcja) Pułapka zużywa 1 akcję, aby posłać wzdłuż korytarza potężne wichry. Każde stworzenie w korytarzu musi wykonać rzut obronny @Check[fortitude|dc:32] o takich samych skutkach jak przy Podmuchu. Jeśli wskutek tego wymuszonego ruchu stworzenie uderzyłoby w twardy przedmiot, spadło ze schodów lub wypadło przez okno, otrzymuje dodatkowo @Damage[(2d10 + 11)[bludgeoning]] obrażeń (lub @Damage[20[bludgeoning]|options:fall-damage] obrażeń w razie upadku).</p>",
+            "descriptionHazard": "<p>Gdy drzwi się otwierają, magiczne runy wyryte we framudze łączą je z Planem Powietrza. Gwałtowny podmuch porywa stworzenia w głąb przyległego korytarza.</p>",
             "items": {
                 "Gust": {
                     "name": "Podmuch",
-                    "description": "<p><strong>Trigger</strong> A creature opens the door</p>\n<hr />\n<p><strong>Effect</strong> The hall is buffeted by powerful winds for as long as the door remains open. A creature must succeed at a @Check[athletics|dc:32] check to move toward the door. A creature who fails at this check is pushed back 5 feet and falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>\n<p>Additionally, the triggering creature is blasted by a powerful gust of wind and must attempt a @Check[fortitude|dc:32] save. The trap then rolls initiative.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is pushed back 5 feet.</p>\n<p><strong>Failure</strong> The creature is pushed back 10 feet.</p>\n<p><strong>Critical Failure</strong> The creature is pushed back 10 feet and knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie otwiera drzwi.</p>\n<hr />\n<p><strong>Efekt</strong> Dopóki drzwi pozostają otwarte, w korytarzu szaleje potężny wiatr. Aby poruszyć się w stronę drzwi, stworzenie musi odnieść sukces w teście @Check[athletics|dc:32]. Przy porażce zostaje odepchnięte o 5 stóp i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>\n<p>Ponadto w stworzenie, które wywołało reakcję, uderza potężny podmuch wiatru. Stworzenie musi wykonać rzut obronny @Check[fortitude|dc:32]. Następnie pułapka rzuca na inicjatywę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie zostaje odepchnięte o 5 stóp.</p>\n<p><strong>Porażka</strong> Stworzenie zostaje odepchnięte o 10 stóp.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie zostaje odepchnięte o 10 stóp i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
                 }
             }
         },
         "False Floor": {
-            "name": "False Floor",
-            "disable": "<p>Succeeding on a @Check[perception|dc:21] check against the Stealth DC of 21 (including the check to find the trap) disbelieves the illusory floor, or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (2nd rank; counteract DC 18) to dispel the illusory floor; <em>dispel magic</em> (2nd rank; counteract DC 20) to dispel the magical silence</p>",
-            "reset": "<p>The trap resets after 1 round.</p>",
-            "stealth": "<p>(trained; or 0 if the illusory floor is dispelled)</p>",
-            "descriptionHazard": "<p>The floor in this chamber is an illusion, which conceals a 40-foot drop to the true floor below. Additionally, the area beneath the floor is magically silenced-no sound is audible within nor does sound leave this space.</p>",
+            "name": "Pozorna Podłoga",
+            "disable": "<p>Udany test @Check[perception|dc:21] przeciwko ST Ukrycia 21 (w tym test wykrycia pułapki) pozwala przejrzeć iluzję podłogi. Zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (2. ranga, ST przeciwdziałania 18) pozwala rozproszyć iluzję podłogi, a zaklęcie <em>Rozproszenie Magii</em> (2. ranga, ST przeciwdziałania 20) pozwala rozproszyć magiczną ciszę.</p>",
+            "reset": "<p>Po upływie 1 rundy pułapka znów jest gotowa do działania.</p>",
+            "stealth": "<p>(trening lub 0 po rozproszeniu iluzji podłogi)</p>",
+            "descriptionHazard": "<p>Podłoga w tej komnacie to iluzja. Prawdziwa podłoga znajduje się 40 stóp niżej. Przestrzeń pod pozorną podłogą jest ponadto magicznie wyciszona. Wewnątrz panuje zupełna cisza i żaden dźwięk nie wydostaje się na zewnątrz.</p>",
             "items": {
                 "Drop": {
-                    "name": "Upuść",
-                    "description": "<p><strong>Trigger</strong> A creature walks onto the illusory floor</p><hr /><p><strong>Effect</strong> The triggering creature falls through the illusory floor and takes falling damage (typically @Damage[20[bludgeoning]|options:fall-damage] damage). That creature can use the @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycenie Krawędzi} reaction to avoid falling. The DC to [[/act climb dc=20]] the walls or [[/act grab-an-edge dc=20]] is 20.</p>"
+                    "name": "Upadek",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie wchodzi na iluzoryczną podłogę.</p><hr /><p><strong>Efekt</strong> Stworzenie, które wywołało reakcję, przenika przez iluzoryczną podłogę i otrzymuje obrażenia od upadku (zwykle @Damage[20[bludgeoning]|options:fall-damage] obrażeń). Może użyć reakcji @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycenie Krawędzi}, by uniknąć upadku. ST akcji [[/act climb dc=20]] po ścianach lub akcji [[/act grab-an-edge dc=20]] wynosi 20.</p>"
                 }
             }
         },
         "False Step Floor": {
-            "name": "False Step Floor",
-            "disable": "<p>@Check[thievery|dc:28|name:Disrupt the Magical Energy|traits:action:disable-a-device] (trained) to disrupt the magical energy, or @Check[arcana|dc:27|name:Realign the Magic] or @Check[occultism|dc:27|name:Realign the Magic] (trained) to realign the magical energy</p>",
-            "reset": "<p>The trap resets after 1 round.</p>",
-            "descriptionHazard": "<p>Each time a creature enters the room, it slips through the floor, tumbles through an interdimensional void, and falls back into the room through the ceiling, landing on the floor.</p>",
+            "name": "Podłoga Fałszywego Kroku",
+            "disable": "<p>@Check[thievery|dc:28|name:Disrupt the Magical Energy|traits:action:disable-a-device] (trening), aby zakłócić przepływ magicznej energii, albo @Check[arcana|dc:27|name:Realign the Magic] lub @Check[occultism|dc:27|name:Realign the Magic] (trening), aby przywrócić jej właściwy przepływ.</p>",
+            "reset": "<p>Po upływie 1 rundy pułapka znów jest gotowa do działania.</p>",
+            "descriptionHazard": "<p>Za każdym razem, gdy stworzenie wchodzi do pomieszczenia, przenika przez podłogę, koziołkuje w międzywymiarowej pustce, po czym wpada z powrotem do pomieszczenia przez sufit i ląduje na podłodze.</p>",
             "items": {
                 "False Step": {
-                    "name": "False Step",
-                    "description": "<p><strong>Trigger</strong> A creature enters the room and steps onto the floor</p>\n<p><strong>Effect</strong> The creature slips through the floor; it tumbles through an interdimensional void before falling back into the room through the ceiling and landing on the floor. The triggering creature takes @Damage[40[bludgeoning]|options:fall-damage] damage from the fall. That creature can try to [[/act grab-an-edge dc=24]] to avoid falling.</p>"
+                    "name": "Fałszywy Krok",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie wchodzi do pomieszczenia i staje na podłodze.</p>\n<p><strong>Efekt</strong> Stworzenie przenika przez podłogę, koziołkuje w międzywymiarowej pustce, po czym wpada z powrotem do pomieszczenia przez sufit i ląduje na podłodze. W wyniku upadku otrzymuje @Damage[40[bludgeoning]|options:fall-damage] obrażeń. Aby uniknąć upadku, stworzenie może spróbować wykonać akcję [[/act grab-an-edge dc=24]].</p>"
                 }
             }
         },
         "K. H. W.'s Echo": {
-            "name": "K. H. W.'s Echo",
-            "hpDetails": "destabilized form",
+            "name": "Echo K. H. W.",
+            "hpDetails": "niestabilna postać",
             "items": {
                 "6LPHouUKdhwChveQ": {
                     "name": "Rzutka Linowa"
@@ -300,37 +300,37 @@
                     "name": "Rzutka Linowa"
                 },
                 "Destabilized Form": {
-                    "name": "Destabilized Form",
-                    "description": "<p>When the Echo has fewer than 140 Hit Points, his form destabilizes, large chunks disintegrating from his face, limbs, and torso. White moths constantly stream from the missing spaces, creating a @Template[emanation|distance:10] that deals @Damage[6d6[mental]|options:area-damage] damage with a @Check[will|dc:34|basic|options:area-effect].</p>\n<p>As long as the aura persists, he can dissolve into moths and re-form at another location within 15 feet as a free action at the beginning of each of his turns; this has the occult and teleportation traits.</p>"
+                    "name": "Niestabilna Postać",
+                    "description": "<p>Gdy Echo ma mniej niż 140 Punktów Wytrzymałości, jego postać traci stabilność. Duże fragmenty twarzy, kończyn i tułowia rozpadają się, a z powstałych ubytków nieprzerwanie wylatują białe ćmy. Tworzą aurę o obszarze @Template[emanation|distance:10], która zadaje @Damage[6d6[mental]|options:area-damage] obrażeń (@Check[will|dc:34|basic|options:area-effect]).</p>\n<p>Dopóki aura się utrzymuje, na początku każdej swojej tury Echo może w ramach darmowej akcji rozpaść się na rój ciem i przybrać dawną postać w innym miejscu w promieniu 15 stóp. Ta akcja ma cechy okultystyczny i teleportacja.</p>"
                 },
                 "Reactive Strike (Special)": {
                     "name": "Reaktywne Uderzenie (Specjalne)",
-                    "description": "<p>The Echo has reach 15 for the purpose of determining when Reactive Strike triggers and when making Reactive Strikes.</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.ReactiveStrike]</p>"
+                    "description": "<p>Przy ustalaniu, kiedy Echo może użyć Reaktywnego Uderzenia, oraz przy wykonywaniu Reaktywnych Uderzeń jego zasięg wręcz wynosi 15 stóp.</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.ReactiveStrike]</p>"
                 },
                 "Astral Spindel Implement": {
-                    "name": "Astral Spindel Implement",
-                    "description": "<p>The Echo carries a drop spindle that constantly spins red astral thread, which is both his thaumaturgic implement and weapon. If his <em>rope dart</em> is lost or broken, he can re-form it with an Interact action. If he critically succeeds at a <em>rope dart</em> Strike, overwhelming thoughts and figments flow down the thread into the target's mind. The target becomes @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} for 1 round.</p>",
+                    "name": "Utensylium – Astralne Wrzeciono",
+                    "description": "<p>Echo nosi wrzeciono, które nieustannie przędzie czerwoną astralną nić. Służy mu ono zarazem jako utensylium taumaturga i broń. Gdy Echo straci <em>rzutkę linową</em> lub gdy ulegnie ona uszkodzeniu, może ją odtworzyć za pomocą akcji Interakcja. Przy krytycznym sukcesie w Ataku <em>rzutką linową</em> wzdłuż nici do umysłu celu napływa przytłaczająca fala myśli i urojeń. Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} na 1 rundę.</p>",
                     "rules": {
                         "0": {
-                            "text": "If he critically succeeds at a rope dart Strike, overwhelming thoughts and figments flow down the thread into the target's mind. The target becomes @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} for 1 round."
+                            "text": "Przy krytycznym sukcesie w Ataku rzutką linową wzdłuż nici do umysłu celu napływa przytłaczająca fala myśli i urojeń. Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} na 1 rundę."
                         }
                     }
                 },
                 "Astral Thread Control": {
-                    "name": "Astral Thread Control",
-                    "description": "<p><strong>Frequency</strong> once per round</p>\n<p><strong>Requirements</strong> The Echo's previous action was a successful thrown rope dart Strike</p>\n<hr />\n<p><strong>Effect</strong> The Echo flicks his wrist and makes a follow-up thrown rope dart Strike at a different target within 30 feet of the first target, using the same multiple attack penalty as his previous Strike. Regardless of whether his attack hits, he then retrieves the weapon.</p>"
+                    "name": "Kontrola Astralnej Nici",
+                    "description": "<p><strong>Częstotliwość</strong> raz na rundę</p>\n<p><strong>Wymagania</strong> Poprzednią akcją Echa był udany Atak dystansowy rzutką linową.</p>\n<hr />\n<p><strong>Efekt</strong> Szybkim ruchem nadgarstka Echo wyprowadza kolejny Atak dystansowy rzutką linową. Wybiera inny cel w promieniu 30 stóp od pierwszego. Do tego Ataku stosuje tę samą karę za wielokrotny atak co do poprzedniego. Następnie odzyskuje broń bez względu na to, czy trafiło.</p>"
                 },
                 "Contingency Oathday-Nine-Rova": {
-                    "name": "Contingency Oathday-Nine-Rova",
-                    "description": "<p><strong>Frequency</strong> once per day</p>\n<p><strong>Trigger</strong> The Echo's turn begins and he's stunned, slowed, @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany}, @UUID[Compendium.pf2e.conditionitems.Item.9qGBRpbX9NEwtAAr]{Kontrolowany}, @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony}, @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}, @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}, @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, or otherwise can't act</p>\n<hr />\n<p><strong>Effect</strong> The Echo has set up numerous contingencies in the event he's compromised. Talismans on his body shatter, counteracting the triggering effect. The Echo can use this free action even if he can't act.</p>"
+                    "name": "Zabezpieczenie „Dzień Przysięgi, dziewiąty Rovy”",
+                    "description": "<p><strong>Częstotliwość</strong> raz dziennie</p>\n<p><strong>Wyzwalacz</strong> Echo rozpoczyna turę, mając stan Ogłuszony, Spowolniony, @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany}, @UUID[Compendium.pf2e.conditionitems.Item.9qGBRpbX9NEwtAAr]{Kontrolowany}, @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony}, @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}, @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, albo z innego powodu nie może działać.</p>\n<hr />\n<p><strong>Efekt</strong> Echo przygotowało liczne zabezpieczenia na wypadek, gdyby ktoś je obezwładnił. Talizmany na jego ciele roztrzaskują się, przeciwdziałając efektowi, który wywołał tę akcję. Echo może użyć tej darmowej akcji nawet wtedy, gdy nie może działać.</p>"
                 },
                 "Reconstitute from Thought": {
-                    "name": "Reconstitute from Thought",
-                    "description": "<p><strong>Requirements</strong> The Echo is standing on one of the eight large islands of the map, and the island hasn't darkened</p><hr /><p><strong>Effect</strong> The Echo throws his rope dart into the island and uses it to absorb mental essence from the mindscape, repairing himself. He regains @Damage[45[healing]] Hit Points and the island turns a desaturated gray for 1 day, preventing future absorption and disabling the @UUID[Compendium.pf2e.pathfinder-dark-archive.Actor.0AdtolhMWrPlzVZY]{Call of the Void} hazard on that island.</p>"
+                    "name": "Odtworzenie z Myśli",
+                    "description": "<p><strong>Wymagania</strong> Echo stoi na jednej z ośmiu dużych wysp na mapie, a wyspa ta jeszcze nie pociemniała.</p><hr /><p><strong>Efekt</strong> Echo ciska rzutką linową w wyspę i za jej pośrednictwem pochłania mentalną esencję krajobrazu umysłu, by odbudować swoje ciało. Odzyskuje @Damage[45[healing]] PW, a wyspa na 1 dzień traci barwy i szarzeje. Uniemożliwia to dalsze pochłanianie esencji i unieszkodliwia na tej wyspie zagrożenie @UUID[Compendium.pf2e.pathfinder-dark-archive.Actor.0AdtolhMWrPlzVZY]{Zew Pustki}.</p>"
                 },
                 "Spindle's Web": {
-                    "name": "Spindle's Web",
-                    "description": "<p>The Echo's spindle revolves faster and faster until it's a blur, lashing red threads in every direction. The threads deal @Damage[7d6[slashing],7d6[mental]|options:area-damage]{7d6 slashing damage and 7d6 mental damage} to all creatures in a @Template[emanation|distance:30], with a @Check[reflex|dc:34|basic|options:area-effect]. If a creature fails its save, the threads awaken the mindscape anchor within it, affecting it differently based on which anchor that creature used to gain access to the center of the mindscape. (If there is a PC who didn't absorb a mindscape anchor, for instance because there are more than four PCs in the party, then use the anchor of the PC closest to them.)</p>\n<p>The Echo then can't use Spindle's Web for [[/gmr 1d4 #Recharge Spindle's Web]]{1d4 rounds}.</p><ul><li><strong>Lantern</strong> The lantern outlines the creature with searing @UUID[Compendium.pf2e.spells-srd.Item.0qaqksrGGDj74HXE]{Światło Objawienia} that deals @Damage[2d6[persistent,fire]] damage.</li><li><strong>Mirror</strong> The mirror reflects the creature to another location, teleporting them to a clear space within 25 feet of their current location.</li><li><strong>Chalice</strong> The chalice drains life force, granting the Echo temporary HP equal to half the damage dealt.</li><li><strong>Tome</strong> The tome floods the creature's mind with information; the target is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 round.</li></ul>"
+                    "name": "Sieć Wrzeciona",
+                    "description": "<p>Wrzeciono Echa wiruje coraz szybciej, aż zaciera się jego zarys, a czerwone nici smagają we wszystkich kierunkach. Nici zadają @Damage[7d6[slashing],7d6[mental]|options:area-damage]{7k6 obrażeń ciętych i 7k6 obrażeń mentalnych} wszystkim stworzeniom na obszarze @Template[emanation|distance:30] (@Check[reflex|dc:34|basic|options:area-effect]). Gdy stworzenie poniesie porażkę w rzucie obronnym, nici budzą w nim kotwicę krajobrazu umysłu. Efekt zależy od tego, której kotwicy stworzenie użyło, by dostać się do centrum krajobrazu umysłu. (Jeśli któryś z BG nie wchłonął kotwicy, na przykład dlatego, że w drużynie jest więcej niż czterech BG, zastosuj efekt kotwicy najbliższego mu BG).</p>\n<p>Echo nie może potem ponownie użyć Sieci Wrzeciona przez [[/gmr 1d4 #Odnowienie Sieci Wrzeciona]]{1k4 rund}.</p><ul><li><strong>Latarnia</strong> Latarnia obrysowuje sylwetkę stworzenia palącym blaskiem zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.0qaqksrGGDj74HXE]{Światło Objawienia}, który zadaje @Damage[2d6[persistent,fire]] obrażeń.</li><li><strong>Lustro</strong> Lustro przenosi odbicie stworzenia w inne miejsce, teleportując je na wolne pole w promieniu 25 stóp od jego obecnej pozycji.</li><li><strong>Kielich</strong> Kielich wysysa siłę życiową, zapewniając Echu tymczasowe PW w liczbie równej połowie zadanych obrażeń.</li><li><strong>Tom</strong> Tom zalewa umysł stworzenia potokiem informacji. Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} na 1 rundę.</li></ul>"
                 },
                 "Esoteric Lore": {
                     "name": "Wiedza Ezoteryczna"
@@ -370,20 +370,20 @@
             }
         },
         "Mirror Door": {
-            "name": "Mirror Door",
-            "disable": "<p>@Check[thievery|dc:18|name:Open the Door|traits:action:disable-a-device] to open the door while viewing the reflection</p>",
-            "reset": "<p>Pułapka resetuje się po zamknięciu drzwi.</p>",
-            "descriptionHazard": "<p>The reflection of a wall shows a phantom door where none exists. This door can only be manipulated while viewed through the mirror's reflection.</p>",
+            "name": "Lustrzane Drzwi",
+            "disable": "<p>@Check[thievery|dc:18|name:Open the Door|traits:action:disable-a-device], aby otworzyć drzwi, patrząc na ich odbicie.</p>",
+            "reset": "<p>Zamknięcie drzwi przywraca pułapkę do stanu gotowości.</p>",
+            "descriptionHazard": "<p>W lustrzanym odbiciu ściany widać widmowe drzwi, których w rzeczywistości tam nie ma. Można nimi poruszać tylko wtedy, gdy patrzy się na ich odbicie w lustrze.</p>",
             "items": {
                 "Appear": {
-                    "name": "Appear",
-                    "description": "<p><strong>Trigger</strong> A creature views the wall through a mirror's reflection</p>\n<hr />\n<p><strong>Effect</strong> A door appears in the mirror's reflection of the wall. The triggering creature can open and manipulate this door only as long as they view it through the mirror and only by succeeding at a @Check[thievery|dc:18|name:Disable the Trap|traits:action:disable-a-device] check to disable the trap.</p>"
+                    "name": "Pojawienie się",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie ogląda w lustrze odbicie ściany.</p>\n<hr />\n<p><strong>Efekt</strong> W lustrzanym odbiciu ściany pojawiają się drzwi. Stworzenie, które uruchomiło pułapkę, może je otworzyć lub w inny sposób nimi poruszać tylko wtedy, gdy patrzy na nie w lustrze i wykona udany test @Check[thievery|dc:18|name:Disable the Trap|traits:action:disable-a-device] w celu unieszkodliwienia pułapki.</p>"
                 }
             }
         },
         "Mother Mitera": {
-            "name": "Mother Mitera",
-            "hpDetails": "crystal vitality link",
+            "name": "Matka Mitera",
+            "hpDetails": "kryształowa więź witalna",
             "items": {
                 "Primal Prepared Spells": {
                     "name": "Pierwotne Zaklęcia Przygotowane"
@@ -392,7 +392,7 @@
                     "name": "Ceremonialne Szaty"
                 },
                 "Crystal Flower Crown": {
-                    "name": "Crystal Flower Crown"
+                    "name": "Korona z Kryształowych Kwiatów"
                 },
                 "IWLtNJgGKZE4sql1": {
                     "name": "Sztylet"
@@ -401,20 +401,20 @@
                     "name": "Sztylet"
                 },
                 "Crystal Vitality Link": {
-                    "name": "Crystal Vitality Link",
-                    "description": "<p>The power of the island links Mitera's vitality to her followers. As long as any of the three quartz formations are intact, whenever Mitera takes damage, any of her followers within 10 miles lose the same amount of HP.</p>"
+                    "name": "Kryształowa Więź Witalna",
+                    "description": "<p>Moc wyspy wiąże siły życiowe Mitery z siłami jej wyznawców. Dopóki przynajmniej jedna z trzech formacji kwarcu pozostaje nienaruszona, za każdym razem, gdy Mitera otrzymuje obrażenia, każdy z jej wyznawców w promieniu 10 mil traci tyle samo PW.</p>"
                 },
                 "Ascension is Near": {
-                    "name": "Ascension is Near",
-                    "description": "<p><strong>Frequency</strong> once per ascension ritual</p><hr /><p><strong>Effect</strong> Mitera activates the moonflower link with her followers. Any followers within @Template[emanation|distance:30]{30 feet} who failed their saving throw against the moonflower tea become @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}. Anyone who critically failed and did not receive an antidote explodes (this is about half of Mitera's congregation if the PCs didn't successfully administer the antidote). If anyone's body explodes, Mitera gains 30 temporary HP and is @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Przyspieszony} for 3 rounds; she can use this additional action each round only for Strike and Stride actions.</p>"
+                    "name": "Wniebowstąpienie Jest Blisko",
+                    "description": "<p><strong>Częstotliwość</strong> raz na rytuał wniebowstąpienia</p><hr /><p><strong>Efekt</strong> Mitera uaktywnia więź z wyznawcami powstałą za sprawą księżycowego kwiatu. Wszyscy wyznawcy w promieniu @Template[emanation|distance:30]{30 stóp}, którzy ponieśli porażkę w rzucie obronnym przeciwko naparowi z księżycowego kwiatu, zyskują stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Każdy, kto poniósł krytyczną porażkę i nie otrzymał odtrutki, eksploduje (jeśli BG nie zdołali podać odtrutki, spotyka to około połowy wiernych Mitery). Jeśli czyjeś ciało eksploduje, Mitera zyskuje 30 tymczasowych PW i stan @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Przyspieszony} na 3 rundy. Dodatkową akcję w każdej rundzie może wykorzystać wyłącznie na Atak lub Bieg.</p>"
                 },
                 "Ludovica Lore": {
-                    "name": "Ludovica Lore"
+                    "name": "Wiedza o Ludovice"
                 }
             }
         },
         "Quartz-Spawned Shadow": {
-            "name": "Quartz-Spawned Shadow",
+            "name": "Cień Zrodzony z Kwarcu",
             "publicNotes": "<p>Tajemniczy nieumarli zwani cieniami czają się w mroku i żywią tymi, którzy zapuszczą się zbyt daleko od światła. Cienie są znakomitymi szpiegami, toteż kto zdoła nawiązać z nimi pertraktacje, może poznać pilnie strzeżone tajemnice. Podczas rozmowy zwykle trzyma się je na dystans za pomocą świetlistej broni.</p>",
             "items": {
                 "Shadow Hand": {
@@ -425,8 +425,8 @@
                     "description": "<p>Przedmiot emitujący magiczne światło (np. za sprawą zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.WBmvzNDfpwka3qT4]{Światło}) uznaje się za magiczny, gdy służy do atakowania cienia.</p>"
                 },
                 "Crystal Siphon": {
-                    "name": "Crystal Siphon",
-                    "description": "<p><strong>Requirements</strong> The shadow and the target are both within 40 feet of the crystal that spawned the shadow, and the crystal isn't covered or obstructed</p>\n<hr />\n<p><strong>Effect</strong> Shadows in the shape of tendrils curl around the target, drawing out a portion of the target's vitality and siphoning it into the crystal. The target takes @Damage[4d6[void]] damage (@Check[fortitude|dc:21|basic]). On a failure, they are also @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1}. This enfeebled condition is cumulative with other enfeebled conditions from quartz-spawned shadows, to a maximum of enfeebled 4. If Crystal Siphon increases the creature's enfeebled value to 3 or more, the target's shadow is pulled entirely into the shadow's crystal.</p>\n<p>While the target's shadow is trapped, they feel an @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialny} tether linking them to the crystal, and they become @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} whenever they are more than 40 feet away from it. The enfeebled condition from Crystal Siphon can't be reduced until the crystal is broken; if the crystal is broken, the effect immediately ends.</p>"
+                    "name": "Wyssanie przez Kryształ",
+                    "description": "<p><strong>Wymagania</strong> Zarówno cień, jak i cel znajdują się w promieniu 40 stóp od kryształu, z którego zrodził się cień. Kryształ nie jest zakryty ani nic go nie przesłania.</p>\n<hr />\n<p><strong>Efekt</strong> Cieniste wici oplatają cel, wysysają część jego sił życiowych i przekazują je kryształowi. Cel otrzymuje @Damage[4d6[void]] obrażeń (@Check[fortitude|dc:21|basic]). Przy porażce zyskuje też stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1}. Wartości stanu Osłabiony nadane przez cienie zrodzone z kwarcu sumują się do maksymalnej wartości 4. Jeśli Wyssanie przez Kryształ zwiększy wartość stanu Osłabiony u stworzenia do 3 lub więcej, kryształ, z którego zrodził się napastnik, wciąga w całości cień ofiary.</p>\n<p>Dopóki cień celu pozostaje uwięziony, cel czuje łączącą go z kryształem @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{niewidzialną} więź i ma stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1}, ilekroć znajduje się dalej niż 40 stóp od kryształu. Wartości stanu Osłabiony wywołanego Wyssaniem przez Kryształ nie można zmniejszyć, dopóki kryształ nie zostanie rozbity. Rozbicie kryształu natychmiast kończy efekt.</p>"
                 },
                 "Slink in Shadows": {
                     "name": "Przemykanie w Cieniach",
@@ -435,15 +435,15 @@
             }
         },
         "Reflected Desires": {
-            "name": "Reflected Desires",
-            "disable": "<p>@Check[thievery|dc:18|name:Shroud the Mirror|traits:action:disable-a-device] (trained) to shroud the mirror without looking at it, or @Check[occultism|dc:17|name:Erect Mental Barriers] (trained) to erect mental barriers</p>",
-            "reset": "<p>The trap resets after 1 round.</p>",
-            "stealth": "<p>(0 to notice the mirror)</p>",
-            "descriptionHazard": "<p>This mirror reflects the viewer's deepest desires.</p>",
+            "name": "Odbite Pragnienia",
+            "disable": "<p>@Check[thievery|dc:18|name:Shroud the Mirror|traits:action:disable-a-device] (trening), aby zasłonić lustro bez spoglądania w nie, lub @Check[occultism|dc:17|name:Erect Mental Barriers] (trening), aby wznieść bariery mentalne.</p>",
+            "reset": "<p>Po upływie 1 rundy pułapka znów jest gotowa do działania.</p>",
+            "stealth": "<p>(0, aby zauważyć lustro)</p>",
+            "descriptionHazard": "<p>W tym lustrze każdy widzi odbicie swoich najskrytszych pragnień.</p>",
             "items": {
                 "Tempt": {
                     "name": "Kuszenie",
-                    "description": "<p><strong>Trigger</strong> A creature looks into the mirror</p><hr /><p><strong>Effect</strong> The triggering creature sees themselves enjoying their deepest desires in the mirror's reflection, becoming @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Zafascynowany} (@Check[will|dc:20|options:inflicts:fascinated] negates). This fascination ends automatically when the mirror is broken or covered up.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie spogląda w lustro.</p><hr /><p><strong>Efekt</strong> W lustrzanym odbiciu stworzenie widzi siebie w chwili spełnienia swoich najskrytszych pragnień i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Zafascynowany} (udany rzut obronny @Check[will|dc:20|options:inflicts:fascinated] neguje efekt). Rozbicie lub zasłonięcie lustra automatycznie kończy tę fascynację.</p>"
                 }
             }
         },
@@ -451,72 +451,72 @@
             "name": "Odbicie",
             "items": {
                 "Reflected Weapon": {
-                    "name": "Reflected Weapon"
+                    "name": "Broń z Odbicia"
                 },
                 "Reflection Routine": {
-                    "name": "Reflection Routine",
-                    "description": "<p>Each reflection has 2 actions which it uses to Step, Stride, or Strike (in any combination). Reflections can act on the same turn they're created.</p>"
+                    "name": "Rutyna Odbicia",
+                    "description": "<p>Każde odbicie ma 2 akcje, które może przeznaczyć na Krok, Bieg lub Atak w dowolnej kombinacji. Odbicia mogą działać w tej samej turze, w której powstały.</p>"
                 }
             }
         },
         "Shrinking Hall": {
-            "name": "Shrinking Hall",
-            "disable": "<p>@Check[thievery|dc:21|name:Jam the Scales|traits:action:disable-a-device] (trained) to jam the scales built into the floor</p>",
-            "reset": "<p>After 10 minutes without weight being placed on this hall's floor, this trap resets, returning the hall to its original size.</p>",
-            "descriptionHazard": "<p>This hallway is designed to shrink as creatures traverse it, making access to the door at the hall's end impossible.</p>",
+            "name": "Kurczący się Korytarz",
+            "disable": "<p>@Check[thievery|dc:21|name:Jam the Scales|traits:action:disable-a-device] (trening), aby zablokować wagi wbudowane w podłogę.</p>",
+            "reset": "<p>Jeśli przez 10 minut nic nie obciąża podłogi korytarza, pułapka ponownie się uzbraja, a korytarz odzyskuje pierwotne wymiary.</p>",
+            "descriptionHazard": "<p>Korytarz skonstruowano tak, by kurczył się, gdy przemierzają go stworzenia, uniemożliwiając im dotarcie do drzwi na jego końcu.</p>",
             "items": {
                 "Shrink": {
-                    "name": "Pomniejszenie",
-                    "description": "<p><strong>Trigger</strong> 100 pounds of weight or more is placed on the hallway's floor</p>\n<hr />\n<p><strong>Effect</strong> The hall's last 40 feet of walls angle inward, causing the hall to shrink and contract down, reaching 6 inches in height and width at the hall's far end and completely blocking access to the hall's exit door for anything but a Tiny creature Squeezing.</p>"
+                    "name": "Skurczenie",
+                    "description": "<p><strong>Wyzwalacz</strong> Obciążenie podłogi w korytarzu osiąga co najmniej 100 funtów.</p>\n<hr />\n<p><strong>Efekt</strong> Na ostatnich 40 stopach korytarza ściany pochylają się do środka. Korytarz stopniowo zwęża się i obniża, aż na samym końcu ma zaledwie 6 cali wysokości i tyle samo szerokości. Do drzwi wyjściowych może się dostać jedynie Malutkie stworzenie wykonujące akcję Przeciskanie się.</p>"
                 }
             }
         },
         "Shrouded Assailant": {
-            "name": "Shrouded Assailant",
-            "hpDetails": "duchowe",
-            "disable": "<p>@Check[thievery|dc:43|name:Steal the Cloth|traits:action:disable-a-device] (master) to steal the cloth before the spirit manifests, or @Check[athletics|dc:47|name:Pull the Cloth Off] to pull the cloth off the spirit after it manifests</p>",
-            "reset": "<p>The haunt is reset when the mirror is covered again.</p>",
-            "routine": "<p>(3 actions) The spirit uses 3 actions to Step, fly 60 feet, or Strike, in any order. On a successful Strike the spirit's target is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}, and on a critical success, the target is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2}.</p>",
-            "descriptionHazard": "<p>A spirit steps out of a covered mirror, pulling off and becoming shrouded in the cloth, which reveals the mirror. The shrouded figure attacks the living until the cloth is yanked off, which banishes the formless spirit.</p>",
+            "name": "Spowity Napastnik",
+            "hpDetails": "duch",
+            "disable": "<p>@Check[thievery|dc:43|name:Steal the Cloth|traits:action:disable-a-device] (mistrz), aby wykraść tkaninę, zanim duch się objawi, lub @Check[athletics|dc:47|name:Pull the Cloth Off], aby zerwać ją z ducha, gdy już się objawi.</p>",
+            "reset": "<p>Nawiedzenie może się ponownie uaktywnić, gdy lustro znów zostanie zasłonięte.</p>",
+            "routine": "<p>(3 akcje) Duch wykorzystuje 3 akcje, by w dowolnej kolejności wykonywać Krok, Lot na odległość 60 stóp lub Atak. Jeśli Atak zakończy się sukcesem, cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}, a przy krytycznym sukcesie stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2}.</p>",
+            "descriptionHazard": "<p>Z zasłoniętego lustra wychodzi duch. Ściąga z lustra tkaninę i spowija się nią niczym całunem. Postać atakuje żywych, dopóki ktoś nie zerwie z niej całunu, co wypędza bezkształtnego ducha.</p>",
             "items": {
                 "Don Shroud": {
-                    "name": "Don Shroud",
-                    "description": "<p><strong>Trigger</strong> A creature enters the area</p>\n<hr />\n<p><strong>Effect</strong> The spirit steps out of the mirror, wearing the cloth as a shroud and revealing the mirror. The triggering creature is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 3} unless they succeed at a @Check[will|dc:38] save. The haunt then rolls initiative.</p>"
+                    "name": "Przywdzianie Całunu",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie wchodzi na ten obszar.</p>\n<hr />\n<p><strong>Efekt</strong> Duch wychodzi z lustra i odsłania je, okrywając się tkaniną niczym całunem. Stworzenie, które wywołało reakcję, zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 3}, chyba że odniesie sukces w rzucie obronnym @Check[will|dc:38]. Następnie nawiedzenie rzuca na inicjatywę.</p>"
                 },
                 "Shrouded Touch": {
-                    "name": "Shrouded Touch"
+                    "name": "Dotyk Całunu"
                 }
             }
         },
         "Shuffling Hall": {
-            "name": "Shuffling Hall",
-            "disable": "<p>@Check[thievery|dc:12|name:Deactivate a Plate|traits:action:disable-a-device] to deactivate one pressure plate</p>",
-            "reset": "<p>The trap resets after 1 round.</p>",
-            "descriptionHazard": "<p>Four pressure plates along this mirrored hall rotate vertically when stepped on, sending a creature on the pressure plate tipping into an adjacent featureless room while simultaneously replacing the pressure plate and walls in the hall. Each pressure plate dumps creatures into a different room.</p>",
+            "name": "Korytarz Obrotowych Płyt",
+            "disable": "<p>@Check[thievery|dc:12|name:Deactivate a Plate|traits:action:disable-a-device], aby unieszkodliwić jedną płytę naciskową.</p>",
+            "reset": "<p>Po upływie 1 rundy pułapka znów jest gotowa do działania.</p>",
+            "descriptionHazard": "<p>Wzdłuż korytarza wyłożonego lustrami rozmieszczono cztery płyty naciskowe. Gdy stworzenie nadepnie na jedną z nich, płyta obraca się w płaszczyźnie pionowej i zrzuca je do sąsiedniego pustego pomieszczenia. Jednocześnie w korytarzu płytę i ściany zastępuje nowy zestaw. Każda płyta zrzuca stworzenia do innego pomieszczenia.</p>",
             "items": {
                 "Flip": {
-                    "name": "Flip",
-                    "description": "<p><strong>Trigger</strong> A creature steps on a pressure plate</p>\n<hr />\n<p><strong>Effect</strong> The floor and adjoining wall rotate up and over on a central axle, tipping the triggering creature into an adjacent featureless room and simultaneously replacing the pressure plate and wall with another set on the same axle. The triggering creature is pushed into an adjoining room, takes @Damage[1d8[bludgeoning]] damage, and lands @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. A creature who succeeds at a @Check[reflex|dc:19|traits:damaging-effect] save takes no damage and rolls out of the way of the trap, returning to the space they were in before stepping on the pressure plate.</p>"
+                    "name": "Obrót",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie staje na płycie naciskowej.</p>\n<hr />\n<p><strong>Efekt</strong> Podłoga i przyległa ściana unoszą się i obracają wokół wspólnej osi, zrzucając stworzenie do sąsiedniego, zupełnie pustego pomieszczenia. Jednocześnie płytę naciskową i ścianę zastępuje drugi taki zestaw osadzony na tej samej osi. Wyrzucone do sąsiedniego pomieszczenia stworzenie otrzymuje @Damage[1d8[bludgeoning]] obrażeń i ląduje ze stanem @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Przy udanym rzucie obronnym @Check[reflex|dc:19|traits:damaging-effect] stworzenie unika obrażeń i przetacza się poza zasięg pułapki, wracając na pole, które zajmowało przed wejściem na płytę naciskową.</p>"
                 }
             }
         },
         "Sigil of Deepest Fears": {
-            "name": "Sigil of Deepest Fears",
-            "disable": "<p>@Check[thievery|dc:43|name:Drain the Sigil's Power|traits:action:disable-a-device] (master) to drain the sigil's power harmlessly, or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (9th rank; counteract DC 42) to counteract the sigil</p>",
+            "name": "Pieczęć Najgłębszych Lęków",
+            "disable": "<p>@Check[thievery|dc:43|name:Drain the Sigil's Power|traits:action:disable-a-device] (mistrz), aby bezpiecznie pozbawić pieczęć mocy, lub zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (9. ranga, ST przeciwdziałania 42), aby przeciwdziałać pieczęci.</p>",
             "reset": "<p>Pułapka uzbraja się ponownie po 1 dniu.</p>",
             "stealth": "<p>(mistrz)</p>",
             "descriptionHazard": "<p>Tajemny znak zmusza stworzenia do zmierzenia się z największym lękiem.</p>",
             "items": {
                 "Face Your Fear": {
                     "name": "Staw Czoła Lękowi",
-                    "description": "<p><strong>Trigger</strong> A creature moves within 10 feet of the sigil</p><hr /><p><strong>Effect</strong> All creatures within 120 feet of the sigil are affected by a @UUID[Compendium.pf2e.spells-srd.Item.MJx7DmjsWYzDZ3a4]{Fantasmagoria} spell (@Check[will|dc:40|options:area-effect,damaging-effect] save).</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie zbliża się do pieczęci na 10 stóp lub mniej.</p><hr /><p><strong>Efekt</strong> Wszystkie stworzenia w promieniu 120 stóp od pieczęci podlegają działaniu zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.MJx7DmjsWYzDZ3a4]{Fantasmagoria} (rzut obronny @Check[will|dc:40|options:area-effect,damaging-effect]).</p>"
                 }
             }
         },
         "Spectral Fang Paleohemoth": {
-            "name": "Spectral Fang Paleohemoth",
-            "tokenName": "Paleohemoth",
-            "publicNotes": "<p>Paleohemoty są zazwyczaj tworzone ze skamieniałych kości dinozaurów i innych pradawnych przedstawicieli megafauny, choć niektórzy rzemieślnicy rozszerzają definicję i zamiast tego używają magicznie skamieniałych kości smoków, a nawet gigantów. Nie przywiązane do żadnego konkretnego modelu, paleohemoty są tworzone tak, aby były jak najbardziej przerażające, a nie modele anatomicznej dokładności. Większość paleohemotów to koszmarne sauriańskie amalgamaty, których masywne ramiona kończą się kompletnymi czaszkami największych drapieżników, takich jak tyranozaury, a ich ugryzienie jest wzmocnione, by petryfikować mięso.</p>\n<p>Nienaruszone skamieniałe kości są trudne do zdobycia, a tym bardziej całe szkielety. Alternatywnym sposobem na ich zdobycie jest wynajęcie doświadczonych myśliwych lub poszukiwaczy przygód, którzy poszukają żywych dinozaurów, przyniosą kości i użyją magii, aby zamienić je w kamień. Oczywiście niektórzy puryści wolą prawdziwe skamieniałe kości i są gotowi zapłacić za ich zdobycie. Tak czy inaczej, możliwości czekają na przedsiębiorcze dusze z odpowiednimi narzędziami i kilkoma <em>obszernymi sakwami</em>.</p>\n<p>Magia, która ożywia paleohemoty, nadaje im formę modułowej elastyczności, pozwalając im zamienić mobilność na większy zasięg poprzez szybką zmianę układu kończyn. Często wiąże się to z przenoszeniem kości z nóg w celu wydłużenia ramion. Chociaż prowadzi to do nieco głupiej anatomii, jest jednak skuteczne. Zdolność ta sprawia również, że w spoczynku wyglądają jak pomieszana masa kości, przez co mogą być mylone z dekoracją, a nie strażnikami.</p>\n<p>Powody tworzenia takich konstrukcji są różne. Chociaż często kojarzone są ze strzeżeniem złych geniuszy w głębokich, ciemnych lochach, mają świetne zastosowania gdzie indziej. Bardziej eleganckie wersje mogą być wykorzystywane do ochrony prywatnych kolekcji kolekcjonerów z wyższych sfer. Thuvia świetnie wykorzystuje paleohemoty na swoich arenach konstrukcyjnych. Choć początkowo nie pozwalano im walczyć, wykorzystana luka sprawiła, że od tamtej pory są popularnym dodatkiem do aren.</p>",
+            "name": "Paleohemot Widmowego Kła",
+            "tokenName": "Paleohemot",
+            "publicNotes": "<p>Paleohemoty buduje się zwykle ze skamieniałych kości dinozaurów i innych olbrzymich zwierząt z zamierzchłych czasów. Niektórzy rzemieślnicy traktują tę zasadę dość swobodnie i sięgają po obrócone w kamień za pomocą magii kości smoków, a nawet olbrzymów. Twórców paleohemotów nie krępuje żaden ustalony wzór. Zależy im przede wszystkim na wzbudzeniu grozy, a wierność anatomii ma drugorzędne znaczenie. Większość paleohemotów to zatem koszmarne mieszaniny szczątków rozmaitych jaszczurów. Na końcach potężnych ramion mają całe czaszki szczytowych drapieżników, takich jak tyranozaury. Dzięki magicznym wzmocnieniom ich ugryzienia zamieniają ciało w kamień.</p>\n<p>Trudno znaleźć choćby nieuszkodzone skamieniałe kości, a co dopiero cały szkielet. Można więc wynająć doświadczonych łowców lub poszukiwaczy przygód, by wytropili żywe dinozaury i dostarczyli ich kości, a potem obrócić je w kamień za pomocą magii. Niektórzy puryści wolą jednak prawdziwe skamieliny i są gotowi słono za nie zapłacić. W obu przypadkach sporo może zarobić ktoś, kto ma dość przedsiębiorczości, odpowiednie narzędzia i kilka <em>Obszernych Sakw</em>.</p>\n<p>Magia ożywiająca paleohemoty pozwala im błyskawicznie zmieniać układ kończyn, by kosztem ruchliwości zwiększyć zasięg. Zwykle wydłużają ramiona, przenosząc do nich część kości z nóg. Choć wyglądają przy tym nieco komicznie, metoda jest skuteczna. Dzięki tej zdolności nieruchomy paleohemot przypomina bezładny stos kości. Łatwo wziąć go za element wystroju i nie domyślić się, że stoi na straży.</p>\n<p>Takie konstrukty tworzy się w różnych celach. Choć kojarzą się głównie z ochroną złych geniuszy w głębokich, mrocznych lochach, są przydatne także gdzie indziej. Bardziej eleganckie okazy strzegą prywatnych zbiorów kolekcjonerów z wyższych sfer. W Thuvii paleohemoty często występują na arenach walk konstruktów. Początkowo nie wolno im było walczyć, lecz odkąd ktoś wykorzystał lukę w przepisach, cieszą się wśród widzów ogromną popularnością.</p>",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
@@ -526,115 +526,115 @@
                 },
                 "Fossilization": {
                     "name": "Skamienienie",
-                    "description": "<p>The first time each round a creature takes damage from the paleohemoth's jaws, the target must attempt a @Check[fortitude|dc:32|options:inflicts:slowed,inflicts:petrified] save. If it fails and has not already been slowed by this ability, it becomes @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 minute.</p>\n<p>If the creature was already slowed by this ability, a failed save causes it to be @UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{Spetryfikowany} permanently.</p>"
+                    "description": "<p>Gdy stworzenie po raz pierwszy w danej rundzie otrzyma obrażenia od szczęk paleohemota, musi wykonać rzut obronny @Check[fortitude|dc:32|options:inflicts:slowed,inflicts:petrified]. Jeśli poniesie porażkę, a ta zdolność jeszcze go nie spowolniła, zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} na 1 minutę.</p>\n<p>Jeśli stworzenie jest już spowolnione przez tę zdolność, w razie porażki w rzucie obronnym zyskuje na stałe stan @UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{Spetryfikowany}.</p>"
                 },
                 "Incomplete": {
-                    "name": "Incomplete",
-                    "description": "<p>The spectral fang paleohemoth is missing part of its body, making it Large instead of Huge and reducing the reach of its jaws Strike to 10 feet.</p>"
+                    "name": "Niekompletny",
+                    "description": "<p>Paleohemotowi Widmowego Kła brakuje części ciała, przez co ma rozmiar Duży zamiast Wielkiego, a zasięg jego Ataku szczękami jest skrócony do 10 stóp.</p>"
                 },
                 "Reassemble": {
-                    "name": "Ponowny Montaż",
-                    "description": "<p>Paleohemot reorganizuje swoje kości, zwiększając zasięg do 25 stóp i zmniejszając szybkość do 15 stóp. Może powrócić do swojej pierwotnej postaci poprzez ponowne wykonanie tej akcji.</p>"
+                    "name": "Ponowne Złożenie",
+                    "description": "<p>Paleohemot zmienia układ własnych kości, zwiększając zasięg do 25 stóp i zmniejszając Szybkość do 15 stóp. Może wrócić do pierwotnej postaci, ponownie wykonując tę akcję.</p>"
                 }
             }
         },
         "Spirit Window": {
-            "name": "Spirit Window",
-            "hpDetails": "Hardness 35 (window)",
-            "disable": "<p>@Check[occultism|dc:48|name:Free the Spirits] (legendary) to free the spirits from the mirror, or @Check[religion|dc:48|name:Banish the Spirits] (legendary) to banish the spirits</p>",
-            "reset": "<p>The trap resets after 1 round.</p>",
-            "descriptionHazard": "<p>Spirits trapped inside a haunted window harm those who touch the window.</p>",
+            "name": "Okno Duchów",
+            "hpDetails": "Twardość 35 (okno)",
+            "disable": "<p>@Check[occultism|dc:48|name:Free the Spirits] (legenda), aby uwolnić duchy z szyby, lub @Check[religion|dc:48|name:Banish the Spirits] (legenda), aby je wypędzić.</p>",
+            "reset": "<p>Po upływie 1 rundy pułapka znów jest gotowa do działania.</p>",
+            "descriptionHazard": "<p>Duchy uwięzione w nawiedzonym oknie krzywdzą każdego, kto go dotknie.</p>",
             "items": {
                 "Siphon Soul": {
                     "name": "Wysysanie Duszy",
-                    "description": "<p><strong>Trigger</strong> A creature touches the window</p><hr /><p><strong>Effect</strong> The triggering creature takes @Damage[(8d10+44)[void]] damage with a @Check[will|dc:42|basic] save as the window attempts to steal their soul. If this damage would kill the target, the target's soul is trapped inside the window with the effects of @UUID[Compendium.pf2e.spells-srd.Item.GYmXvS9NJ7QwfWGg]{Przejęcie Duszy}.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie dotyka okna.</p><hr /><p><strong>Efekt</strong> Okno próbuje wykraść duszę stworzenia, które go dotknęło, zadając mu @Damage[(8d10+44)[void]] obrażeń (@Check[will|dc:42|basic]). Jeśli te obrażenia miałyby zabić cel, jego dusza zostaje uwięziona w oknie jak za sprawą zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.GYmXvS9NJ7QwfWGg]{Przejęcie Duszy}.</p>"
                 }
             }
         },
         "Thalassophobia Pool": {
-            "name": "Thalassophobia Pool",
-            "disable": "<p>@Check[diplomacy|dc:32|name:Calm the Pool] (master) to quell the fear and calm the pool or @Check[intimidation|dc:35|name:Scare the Pool] to give the pool something worse to fear; three successes required.</p>",
-            "reset": "<p>The trap resets once there are no moving creatures in it.</p>",
-            "routine": "<p>(3 actions) Water from the chalice increases the depth of the water by 10 feet for each action. Each time this happens, creatures in the pool are pushed 10 feet down and take @Damage[1d6[bludgeoning]] damage. As the pool has no bottom, creatures in it can fall down indefinitely; they must @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Pływanie} up to avoid drowning, but the water is especially choppy, so the Athletics DC is @Check[athletics|dc:25|traits:action:swim]. The pool never overflows. Each successful check to Disable reduces the pool's actions by 1, and once the pool is completely Disabled, the water becomes still and the Athletics DC to Swim becomes @Check[athletics|dc:10|traits:action:swim].</p>",
+            "name": "Basen Talasofobii",
+            "disable": "<p>@Check[diplomacy|dc:32|name:Calm the Pool] (mistrz), aby ukoić lęk i uspokoić basen, lub @Check[intimidation|dc:35|name:Scare the Pool], aby wzbudzić w nim strach przed czymś jeszcze gorszym. Wymagane są trzy sukcesy.</p>",
+            "reset": "<p>Pułapka ponownie się uzbraja, gdy w basenie nie ma już żadnych poruszających się stworzeń.</p>",
+            "routine": "<p>(3 akcje) Za każdą akcję woda wypływająca z kielicha zwiększa głębokość basenu o 10 stóp. Za każdym razem woda spycha znajdujące się w basenie stworzenia o 10 stóp w dół i zadaje im @Damage[1d6[bludgeoning]] obrażeń. Basen nie ma dna, więc stworzenia mogą opadać w nieskończoność. Aby nie utonąć, muszą wykonywać akcję @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Pływanie} w kierunku powierzchni. Woda jest wyjątkowo wzburzona, więc wymaga to testu @Check[athletics|dc:25|traits:action:swim]. Woda nigdy nie przelewa się przez krawędź basenu. Każdy udany test Unieszkodliwienia zmniejsza liczbę akcji basenu o 1. Po całkowitym Unieszkodliwieniu basenu woda się uspokaja, a Pływanie wymaga testu @Check[athletics|dc:10|traits:action:swim].</p>",
             "stealth": "<p>(trening)</p>",
-            "descriptionHazard": "<p>The pool sucks in creatures that fall into it, making them sink into its endless depths.</p>",
+            "descriptionHazard": "<p>Basen wciąga w swą bezdenną otchłań każde stworzenie, które do niego wpadnie.</p>",
             "items": {
                 "Downpour": {
                     "name": "Ulewa",
-                    "description": "<p><strong>Trigger</strong> A creature falls into the pool</p>\n<hr />\n<p><strong>Effect</strong> More water pours forth from the chalice. Creatures in the pool become @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1}, and they can't decrease their clumsy condition so long as they remain in the pool. The trap then rolls initiative.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie wpada do basenu.</p>\n<hr />\n<p><strong>Efekt</strong> Z kielicha wylewa się więcej wody. Stworzenia w basenie zyskują stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} i nie mogą zmniejszyć wartości stanu Niezdarny, dopóki pozostają w basenie. Następnie pułapka rzuca na inicjatywę.</p>"
                 }
             }
         },
         "The Morrowkin": {
-            "name": "The Morrowkin",
+            "name": "Jutrozrodzony",
             "items": {
                 "Claw": {
                     "name": "Pazur"
                 },
                 "Disgusted by Food": {
-                    "name": "Disgusted by Food",
-                    "description": "<p>The morrowkin eats dreams and potential, not food. A creature that spends an action to brandish food at the morrowkin automatically makes the creature @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (or increases its sickened value by 1, to a maximum of sickened 6), decreasing the morrowkin's AC, attack rolls, saves, skills, and ability DCs accordingly, as normal for the sickened condition. The morrowkin can't retch to reduce its sickened condition.</p>"
+                    "name": "Wstręt do Jedzenia",
+                    "description": "<p>Jutrozrodzony żywi się marzeniami i niewykorzystanymi możliwościami, a zwykłe jedzenie budzi w nim wstręt. Stworzenie, które poświęci akcję, by pomachać jedzeniem przed Jutrozrodzonym, automatycznie nadaje mu stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} (lub zwiększa wartość jego Mdłości o 1, maksymalnie do 6). Zgodnie z zasadami Mdłości odpowiednio obniża to KP Jutrozrodzonego, wyniki jego rzutów na atak, rzutów obronnych i testów umiejętności oraz ST jego zdolności. Jutrozrodzony nie może wywołać u siebie odruchu wymiotnego, by zmniejszyć wartość Mdłości.</p>"
                 },
                 "Endless": {
-                    "name": "Endless",
-                    "description": "<p>If reduced to 0 Hit Points or incapacitated for more than a few rounds, the morrowkin vanishes. In 1 minute, it reappears refreshed completely as if the previous battle never happened, with full HP, with all effects on it cleared, and with its Swallow Future ability ready to use again.</p>"
+                    "name": "Bez Końca",
+                    "description": "<p>Gdy PW Jutrozrodzonego spadną do 0 lub gdy zostanie obezwładniony na dłużej niż kilka rund, znika. Po 1 minucie pojawia się ponownie w pełni sił, jakby poprzednia walka nigdy się nie odbyła. Ma komplet PW, nie działa na niego żaden z wcześniejszych efektów i może znów użyć Pochłonięcia Przyszłości.</p>"
                 },
                 "Drain Potential": {
-                    "name": "Drain Potential",
-                    "description": "<p>The morrowkin tries to drain the motivation from its target, who must attempt a @Check[fortitude|dc:31] save. If the target fails, it is @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Doomed 1} (@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Doomed 2} on a critical failure) and must roll twice and use the worse result on all checks for 1 minute. Creatures wearing a hope talisman are unaffected.</p>"
+                    "name": "Wyssanie Potencjału",
+                    "description": "<p>Jutrozrodzony próbuje odebrać celowi chęć do działania. Cel musi wykonać rzut obronny @Check[fortitude|dc:31]. W razie porażki zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Potępiony 1} (przy krytycznej porażce stan @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Potępiony 2}) i przez 1 minutę przy każdym teście musi rzucać dwukrotnie i przyjmować gorszy wynik. Efekt nie działa na stworzenia noszące talizman nadziei.</p>"
                 },
                 "Swallow Future": {
-                    "name": "Swallow Future",
-                    "description": "<p><strong>Frequency</strong> once per minute</p><hr /><p><strong>Effect</strong> The morrowkin inhales and draws forth the future deeds of all creatures around it. All creatures within a @Template[type:emanation|distance:30] of the morrowkin take @Damage[(6d8+18)[mental]|options:area-damage] damage depending on their @Check[will|dc:39] save. Creatures wearing hope talismans can choose to let their hope talisman break in order to ignore the effect after seeing the result of their Will save.</p><hr /><p><strong>Critical Success</strong> The creature takes no damage.</p>\n<p><strong>Success</strong> The creature takes half damage and is @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Doomed 1}.</p>\n<p><strong>Failure</strong> The creature takes full damage and is @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Doomed 2}.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Doomed 4} (likely causing it to die immediately).</p>"
+                    "name": "Pochłonięcie Przyszłości",
+                    "description": "<p><strong>Częstotliwość</strong> raz na minutę</p><hr /><p><strong>Efekt</strong> Jutrozrodzony bierze głęboki wdech, wysysając z otaczających go stworzeń wszystko, czego miały dokonać w przyszłości. Wszystkie stworzenia w obszarze @Template[type:emanation|distance:30] wokół Jutrozrodzonego otrzymują @Damage[(6d8+18)[mental]|options:area-damage] obrażeń zależnie od wyniku rzutu obronnego @Check[will|dc:39]. Po poznaniu wyniku rzutu obronnego na Wolę stworzenie noszące talizman nadziei może pozwolić, by talizman pękł, i w ten sposób uniknąć efektu.</p><hr /><p><strong>Krytyczny Sukces</strong> Stworzenie nie otrzymuje obrażeń.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Potępiony 1}.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Potępiony 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Potępiony 4} (co prawdopodobnie oznacza natychmiastową śmierć).</p>"
                 },
                 "Tomorrow's Fury": {
-                    "name": "Tomorrow's Fury",
-                    "description": "<p>The morrowkin makes claw attacks against any number of targets within reach. The claw attacks count against the morrowkin's multiple attack penalty, but don't apply the penalty until after all attacks have been made.</p>"
+                    "name": "Furia Jutra",
+                    "description": "<p>Jutrozrodzony atakuje pazurami dowolną liczbę celów w zasięgu. Ataki pazurami wliczają się do jego kary za wielokrotny atak, ale karę stosuje się dopiero po wykonaniu wszystkich ataków.</p>"
                 }
             }
         },
         "The Weaver in Dreams": {
-            "name": "The Weaver in Dreams",
-            "speedsDetails": "Stalker in Dreams",
+            "name": "Tkacz Snów",
+            "speedsDetails": "Łowca Snów",
             "items": {
                 "Claw": {
                     "name": "Pazur"
                 },
                 "Astral Silk": {
-                    "name": "Astral Silk"
+                    "name": "Astralny Jedwab"
                 },
                 "Dreams Unraveling": {
-                    "name": "Dreams Unraveling",
-                    "description": "<p>When the Weaver has fewer than 155 Hit Points, his form partially unravels, revealing patches of pure horror acute enough to leave physical wounds. This creates a 10-foot emanation that deals @Damage[3d6[mental],3d6[slashing]|options:area-damage]{3d6 mental damage and 3d6 slashing damage}, with a @Check[will|dc:36|basic|options:area-effect]. A creature @UUID[Compendium.pf2e.actionspf2e.Item.UWdRX1VelipCzrCg]{Averting its Gaze} is immune to the aura.</p>"
+                    "name": "Rozplatanie Snów",
+                    "description": "<p>Gdy Tkacz ma mniej niż 155 PW, jego postać zaczyna się miejscami pruć, odsłaniając czystą grozę tak przejmującą, że zadaje nawet fizyczne rany. Powstaje emanacja o promieniu 10 stóp, która zadaje @Damage[3d6[mental],3d6[slashing]|options:area-damage]{3k6 obrażeń mentalnych i 3k6 obrażeń ciętych} (@Check[will|dc:36|basic|options:area-effect]). Stworzenie wykonujące akcję @UUID[Compendium.pf2e.actionspf2e.Item.UWdRX1VelipCzrCg]{Odwróć Wzrok} jest niewrażliwe na tę aurę.</p>"
                 },
                 "Nameless Nightmare": {
-                    "name": "Nameless Nightmare",
-                    "description": "<p>The Weaver has torn off his own name to become a being of fear. He is immune to linguistic effects and any effect that would impose the @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony} condition. Without a name, he is difficult for phenomena to affect; the Weaver recovers from the @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}, @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony}, and @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony} conditions at the end of his turn, and his flat check to clear persistent damage is @Check[flat|dc:5]{5}. If anyone utters, writes, or otherwise attempts to record his name, that creature automatically takes @Damage[10[mental]] damage and the attempt fails.</p>"
+                    "name": "Bezimienny Koszmar",
+                    "description": "<p>Tkacz wyrzekł się własnego imienia, by stać się ucieleśnieniem strachu. Jest niewrażliwy na efekty językowe i wszelkie efekty, które nadałyby mu stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony}. Na kogoś bez imienia trudno wpłynąć. Na koniec swojej tury Tkacz traci stany @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}, @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony} i @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony}, a ST Płaskiego Testu zakończenia trwałych obrażeń wynosi dla niego @Check[flat|dc:5]{5}. Jeśli ktoś spróbuje wypowiedzieć jego imię, zapisać je lub w inny sposób utrwalić, automatycznie otrzymuje @Damage[10[mental]] obrażeń, a próba kończy się niepowodzeniem.</p>"
                 },
                 "Stitch Into the Web": {
-                    "name": "Stitch Into the Web",
-                    "description": "<p><strong>Trigger</strong> The Weaver is moved against his will, or a creature attempts to leave a square within 20 feet of him by any means, including teleportation</p>\n<hr />\n<p><strong>Effect</strong> The Weaver's silk stitches a body in place to prevent movement. The creature stops moving and the action is disrupted. The disruption doesn't affect astral bodies.</p>"
+                    "name": "Przyszycie do Sieci",
+                    "description": "<p><strong>Wyzwalacz</strong> Tkacz zostaje przemieszczony wbrew swojej woli lub stworzenie w dowolny sposób, w tym przez teleportację, próbuje opuścić pole w promieniu 20 stóp od niego.</p>\n<hr />\n<p><strong>Efekt</strong> Jedwab Tkacza przyszywa ciało do miejsca, w którym się ono znajduje, uniemożliwiając ruch. Stworzenie zatrzymuje się, a akcja zostaje przerwana. Przerwanie nie dotyczy ciał astralnych.</p>"
                 },
                 "Separate Astral Body": {
-                    "name": "Separate Astral Body",
-                    "description": "<p>Tkacz zagłębia jedwabną nić w psychice celu i szarpie, by wyrwać jego astralną postać z ciała. Jeśli cel nie odniesie sukcesu w rzucie obronnym @Check[will|dc:36], jego astralna postać zostaje wyrwana z ciała, a na wybranym przez Tkacza polu sąsiadującym z celem pojawia się jego widmowe podobieństwo. Ciało astralne jest niewrażliwe na obrażenia fizyczne, lecz normalnie podlega efektom mentalnym, efektom mocy i efektom wymierzonym bezpośrednio w ducha. Cel pozostaje połączony ze swoim ciałem fizycznym srebrną nicią, która jest zawsze widoczna i może udaremnić próby wykonania akcji Ukrywanie. Oddzielenie od ciała astralnego nadweręża psychikę. Dopóki ciała pozostają rozdzielone, cel otrzymuje karę statusową –1 do rzutów obronnych na Wolę oraz @Damage[1d6[persistent,mental]] obrażeń. Jeśli w dowolnym momencie cel znajdzie się dalej niż 30 stóp od swojego ciała astralnego, obrażenia wzrastają do 3k6. Cel może poświęcić jedną akcję z cechą koncentracja, by przemieścić swoje ciało astralne na odległość równą swojej Szybkości. Gdy cel przestaje otrzymywać trwałe obrażenia mentalne od tej zdolności, ciało astralne natychmiast wraca do fizycznego i efekt się kończy. Jeśli cel ma przy sobie srebro, pierwsze użycie przeciwko niemu tej zdolności zawodzi, a wszystkie noszone przez niego srebrne przedmioty większe od monety matowieją. Nie niszczy to takich przedmiotów jak broń czy utensylia taumaturga, lecz nie mogą one ochronić przed tą zdolnością więcej niż raz.</p>"
+                    "name": "Oddzielenie Ciała Astralnego",
+                    "description": "<p>Tkacz zagłębia jedwabną nić w psychice celu i szarpie, by wyrwać z jego ciała astralną postać. Jeśli cel nie odniesie sukcesu w rzucie obronnym @Check[will|dc:36], jego postać astralna zostaje wyrwana z ciała, a widmowa podobizna celu pojawia się w wybranej przez Tkacza sąsiedniej przestrzeni. Ciało astralne jest niewrażliwe na obrażenia fizyczne, ale podlega na zwykłych zasadach efektom mentalnym, efektom mocy i efektom wymierzonym bezpośrednio w ducha. Z ciałem fizycznym nadal łączy je srebrny sznur, który zawsze jest widoczny i może udaremnić próby Ukrywania. Rozdzielenie ciał nadweręża psychikę. Dopóki ciała pozostają rozdzielone, cel ponosi karę statusową –1 do rzutów obronnych na Wolę i otrzymuje @Damage[1d6[persistent,mental]] obrażeń. Jeśli odległość między celem a jego ciałem astralnym kiedykolwiek przekroczy 30 stóp, obrażenia wzrastają do 3k6. Cel może za pomocą jednej akcji z cechą koncentracja przemieścić swoje ciało astralne na odległość równą swojej Szybkości. Gdy cel przestaje otrzymywać trwałe obrażenia mentalne od tej zdolności, ciało astralne gwałtownie wraca do fizycznego i efekt się kończy. Jeśli cel ma przy sobie srebro, pierwsze użycie tej zdolności przeciwko niemu kończy się niepowodzeniem, a wszystkie srebrne przedmioty większe od monety, które ma przy sobie, pokrywają się nalotem. Przedmioty takie jak broń czy utensylia taumaturga nie ulegają przez to zniszczeniu, ale nie mogą już po raz drugi ochronić celu przed tą zdolnością.</p>"
                 },
                 "Sever Astral Threads": {
-                    "name": "Sever Astral Threads",
-                    "description": "<p>The Weaver uses a claw to cut the silver cord connecting a creature's astral and physical bodies. This deals @Damage[16d6[mental]] damage to any target affected by Separate Astral Body whose physical or astral body is within 10 feet of the Weaver (@Check[will|dc:37|basic]). After being targeted by this ability, the astral body slams violently back into the target's physical body, causing the target's vision to swim and @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{blinding} them until the start of their next turn unless they critically succeeded at their saving throw.</p>"
+                    "name": "Przecięcie Astralnych Nici",
+                    "description": "<p>Tkacz przecina pazurem srebrny sznur łączący ciało astralne stworzenia z jego ciałem fizycznym. Zadaje to @Damage[16d6[mental]] obrażeń każdemu celowi pod wpływem Oddzielenia Ciała Astralnego, którego ciało fizyczne lub astralne znajduje się w promieniu 10 stóp od Tkacza (@Check[will|dc:37|basic]). Gdy Tkacz obierze stworzenie za cel tej zdolności, jego ciało astralne z impetem wraca do ciała fizycznego. Jeśli cel nie odniósł krytycznego sukcesu w rzucie obronnym, obraz rozmywa mu się przed oczami i cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} do początku swojej następnej tury.</p>"
                 },
                 "Stalker in Dreams": {
-                    "name": "Stalker in Dreams",
-                    "description": "<p><strong>Trigger</strong> The Weaver becomes @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} to all creatures within 60 feet or is not observed by any creatures within 60 feet</p><hr /><p><strong>Effect</strong> The Weaver's presence in the Universe is connected to others' perception of him, and when that perception falters, he can skitter to a new location. The Weaver teleports to an unoccupied space within 60 feet not within line of sight of any creatures within 60 feet. If the Weaver became concealed or unobserved as part of a movement action he was taking, he can resume its movement after teleporting. A creature who Averts its Gaze from the Weaver is not observing him.</p>"
+                    "name": "Łowca Snów",
+                    "description": "<p><strong>Wyzwalacz</strong> Tkacz zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} względem wszystkich stworzeń w promieniu 60 stóp albo żadne stworzenie w promieniu 60 stóp go nie obserwuje.</p><hr /><p><strong>Efekt</strong> Obecność Tkacza we Wszechświecie zależy od tego, czy inni go dostrzegają. Gdy tracą go z oczu, może przemknąć w inne miejsce. Tkacz teleportuje się do niezajętej przestrzeni w promieniu 60 stóp, której nie widzi żadne ze stworzeń w promieniu 60 stóp od niego. Jeśli podczas wykonywania akcji ruchu Tkacz zyskał stan Przysłonięty lub przestał być obserwowany, po teleportacji może kontynuować ruch. Stworzenie, które Odwraca Wzrok od Tkacza, nie obserwuje go.</p>"
                 },
                 "String Astral Body": {
-                    "name": "String Astral Body",
-                    "description": "<p>The Weaver attaches strings to a creature's astral body to move it. He forcefully moves an exposed astral body within reach of his astral silk Strike up to 20 feet, with no saving throw.</p>"
+                    "name": "Ciało Astralne na Nitkach",
+                    "description": "<p>Tkacz przytwierdza nici do ciała astralnego stworzenia, by nim poruszać. Przymusowo przemieszcza odsłonięte ciało astralne w zasięgu swojego Ataku astralnym jedwabiem o maksymalnie 20 stóp, bez rzutu obronnego.</p>"
                 }
             }
         },
         "Verdure's Moonflower": {
-            "name": "Verdure's Moonflower",
+            "name": "Księżycowy Kwiat Verdure",
             "tokenName": "Księżycowy Kwiat",
             "publicNotes": "<p>Te ogromne rośliny mają grube, sękate pnie obwieszone kwiatami uzbrojonymi w kły. Na szczycie pnia zieje paszcza zdolna połknąć w całości większość stworzeń mniejszych od księżycowego kwiatu. Księżycowe kwiaty mogą powoli przemieszczać się na potężnych korzeniach lub używać ich do ataku, ale zwykle zapuszczają je głęboko w ziemię i nieruchomo czekają na ofiarę.</p>\n<p>Choć księżycowe kwiaty nie mówią w zwykłym znaczeniu tego słowa, porozumiewają się ze sobą telepatycznie. Odkrywcy, którzy natkną się na jeden księżycowy kwiat, mogą więc być pewni, że wszystkie pozostałe w okolicy będą przygotowane na ich przybycie. Tych, którym uda się przechwycić telepatyczne przekazy księżycowego kwiatu, zalewają wizje przerażających, pradawnych dżungli, w których królują tytaniczne rośliny. Nie wiadomo, czy jest to obraz przeszłości, czy wspólny dla wszystkich księżycowych kwiatów sen o przyszłości.</p>\n<p>Księżycowe kwiaty to obce formy życia pochodzące z dawno wymarłej planety. Rozprzestrzeniły się po całej galaktyce za sprawą knowań Dominium Czerni, złowrogiej organizacji obcych istot z mrocznych przestrzeni między gwiazdami.</p>",
             "hpDetails": "szybkie leczenie 10",
@@ -663,19 +663,19 @@
                 },
                 "Pod Prison": {
                     "name": "Więzienie w Strąku",
-                    "description": "<p><strong>Requirements</strong> A creature is swallowed by the moonflower</p><hr /><p><strong>Effect</strong> The moonflower wraps the swallowed creature in a cocoon and extrudes it into an adjacent square. The creature continues to be Swallowed Whole and takes half damage from any damage dealt to the cocoon. Once the cocoon is Ruptured, it deflates and decays.</p>"
+                    "description": "<p><strong>Wymagania</strong> Księżycowy kwiat połknął stworzenie.</p><hr /><p><strong>Efekt</strong> Księżycowy kwiat owija połknięte stworzenie kokonem i wypycha je na sąsiednie pole. Stworzenie pozostaje Połknięte w Całości i otrzymuje połowę obrażeń zadawanych kokonowi. Po Rozerwaniu kokon wiotczeje i gnije.</p>"
                 },
                 "Pod Spawn": {
                     "name": "Potomstwo ze Strąka",
-                    "description": "<p>If a Small or larger creature dies within a pod prison, the pod transforms into an adult moonflower with full Hit Points after [[/gmr 1d4 #hours]]{1d4 hours} of growth. The dead creature's equipment remains inside the new moonflower and can be retrieved if the moonflower is slain.</p>"
+                    "description": "<p>Jeśli w Więzieniu w Strąku umrze Małe lub większe stworzenie, strąk rośnie przez [[/gmr 1d4 #godziny]]{1k4 godz.}, po czym zmienia się w dorosły księżycowy kwiat z kompletem PW. Ekwipunek martwego stworzenia pozostaje we wnętrzu nowego księżycowego kwiatu i można go odzyskać po zabiciu rośliny.</p>"
                 },
                 "Spray Blossoms": {
-                    "name": "Spray Blossoms",
-                    "description": "<p>The moonflower expels mind-warping petals in a @Template[type:cone|distance:30]. Creatures in the area take @Damage[4d6[mental],4d6[poison]|options:area-damage] damage (@Check[will|dc:26|basic|options:area-effect,inflicts:stupefied,inflicts:confused] save). A creature that fails is @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2} for 1 minute, and @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} for 1 round if it got a critical failure. The moonflower can't Spray Blossoms again for [[/gmr 1d4 #Recharge Spray Blossoms]]{1d4 rounds}.</p>"
+                    "name": "Rozpylenie Płatków",
+                    "description": "<p>Księżycowy kwiat wyrzuca płatki zaburzające pracę umysłu w obszarze @Template[type:cone|distance:30]. Stworzenia w tym obszarze otrzymują @Damage[4d6[mental],4d6[poison]|options:area-damage] obrażeń (@Check[will|dc:26|basic|options:area-effect,inflicts:stupefied,inflicts:confused]). W razie porażki stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 2} na 1 minutę, a przy krytycznej porażce także stan @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} na 1 rundę. Księżycowy kwiat nie może ponownie użyć Rozpylenia Płatków przez [[/gmr 1d4 #Odnowienie Rozpylenia Płatków]]{1k4 rund}.</p>"
                 },
                 "Swallow Whole": {
                     "name": "Połknięcie w Całości",
-                    "description": "<p>Large, @Damage[(2d10+10)[bludgeoning],2d6[acid]], Rupture 21</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.SwallowWhole]</p>"
+                    "description": "<p>Duży, @Damage[(2d10+10)[bludgeoning],2d6[acid]] obrażeń, Rozerwanie 21</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.SwallowWhole]</p>"
                 }
             }
         }

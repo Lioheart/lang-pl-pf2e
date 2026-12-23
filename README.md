@@ -388,6 +388,30 @@ W [bestiariuszu przygód jednostrzałowych](lang/pl/compendium/pf2e.one-shot-bes
 
 [Bestiariusz 2](lang/pl/compendium/pf2e.pathfinder-bestiary-2.json) zawiera 151 kart stworzeń i 1425 wpisów na tych kartach. Zachowano oba warianty Sieci, w tym odsyłacze w wersji Bagiennego Nartnika. W Trzęsieniu Ziemi krytyczny sukces przy zawaleniu zmniejsza obrażenia o połowę, a przy zwykłym sukcesie stworzenie dodatkowo pada na ziemię. Na karcie Leśnego Olbrzyma przedmiot o nazwie `Hide` ma typ pancerza.
 
+### Bestiariusz 3
+
+[Bestiariusz 3](lang/pl/compendium/pf2e.pathfinder-bestiary-3.json) zawiera 157 kart stworzeń i 1356 wpisów na kartach. Dobra Jagoda ghorana i Palące Światło gliminala zachowują zasady ze starszych wersji tych zaklęć. W Złocie Głupców duende tekst podaje ST 20, a polecenie testu Rzemiosła ma ST 18. Obie wartości pochodzą z wydania PF2e 8.7.2. W niepełnym zdaniu o Opanowaniu Zwłok przyjęto, że magia chroniąca zwłoki powstrzymuje rój piekielnych os.
+
+### Bestiariusz
+
+[Bestiariusz](lang/pl/compendium/pf2e.pathfinder-bestiary.json) obejmuje 165 kart i 2335 wpisów. Każdy z dziesięciu rodzajów smoków występuje w trzech kategoriach wieku, z osobnymi kartami dla wariantów czarujących. Na żetonie smoka czarującego widać ten sam wiek i rodzaj co na karcie. W przypadku zielonego smoka zwykłe Splątanie i Splątanie dostępne do woli zachowują zasady starszej wersji zaklęcia.
+
+### Mroczne Archiwum
+
+[Mroczne Archiwum](lang/pl/compendium/pf2e.pathfinder-dark-archive.json) zawiera 11 postaci i stworzeń oraz 20 zagrożeń. Lustra Powielające odsyłają do karty Odbicia. W Oknie Duchów obie metody unieszkodliwienia zachowują ST 48. W opisie uwolnienia duchów użyto słowa „szyba”, ponieważ pozostałe pola mówią o oknie. W opisie krytycznej porażki przy Dezorientujących Iluzjach pominięto słowo „Archive”, które w angielskim tekście znalazło się między podmiotem a orzeczeniem.
+
+### Monster Core 2
+
+[Monster Core 2](lang/pl/compendium/pf2e.pathfinder-monster-core-2.json) zawiera 445 kart stworzeń i jedno zagrożenie. Ciemiernik ma taki sam opis i sposoby unieszkodliwienia jak w kompendium zagrożeń. Odsyłacze w dzienniku zmian prowadzą do kart Dusz po Osądzie z nazwą odpowiedniego planu.
+
+W wydaniu PF2e 8.7.2 ostatni wynik Wodnej Otchłani powtarza nagłówek „Critical Success”. Podwójne obrażenia, przewrócenie i kara do Szybkości odpowiadają krytycznej porażce, dlatego taki nagłówek widnieje w przekładzie. W Tańcu Odwracającym Uwagę zapis „–2 circumstance bonus” odczytano jako karę okolicznościową –2. W obu przypadkach zachowano oryginalne wartości i polecenia rzutów.
+
+### Monster Core
+
+[Monster Core](lang/pl/compendium/pf2e.pathfinder-monster-core.json) zawiera 492 karty stworzeń i 4069 wpisów na kartach. Nazwy ośmiu rodzin smoków odpowiadają nazwom w słowniku zdolności rodzin. Każda rodzina ma sześć kart. Wiek i rodzaj smoka widać także na żetonie wariantu czarującego.
+
+W PF2e 8.7.2 Demoniczny Pakt brimoraka po wzmocnieniu podnosi maksymalny poziom przyzywanych demonów o 1, a [wersja z kompendium zaklęć](lang/pl/compendium/pf2e.spells-srd.json) o 2. Obie karty zachowują własne wartości. W opisach zdolności driady, czerwia jaskiniowego i rekhepa użyto nazw stworzeń z ich kart. Angielskie opisy wspominają w tych miejscach odpowiednio najadę, purpurowego czerwia i qarnę.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

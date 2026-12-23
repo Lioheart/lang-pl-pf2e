@@ -239,7 +239,7 @@
                 },
                 "Counter Performance": {
                     "name": "Kontrujący Występ",
-                    "description": "<p><strong>Trigger</strong> You or an ally within 60 feet rolls a saving throw against an auditory or visual effect.</p>\n<hr />\n<p>Your performance protects you and your allies. Roll a Performance check for a type you know—it must be an auditory performance if the trigger was auditory or a visual one for a visual trigger, and this action gains the traits for the type of performance. You and allies in the area can use the better result between your Performance check and the saving throw.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Rzut obronny przeciwko efektowi słuchowemu lub wizualnemu wykonujesz ty lub sojusznik w odległości do 60 stóp od ciebie.</p>\n<hr />\n<p>Twój występ chroni ciebie i sojuszników. Wykonaj test Występów dla znanego ci rodzaju występu. Na efekt słuchowy musisz odpowiedzieć występem słuchowym, a na wizualny – wizualnym. Ta akcja zyskuje cechy właściwe dla wybranego rodzaju występu. Ty i każdy z sojuszników w obszarze możecie wybrać lepszy z dwóch wyników – twojego testu Występów lub własnego rzutu obronnego.</p>"
                 },
                 "Daze": {
                     "name": "Oszołomienie",
@@ -250,8 +250,8 @@
                     "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Uplifting Overture": {
-                    "name": "Podnosząca na duchu Symfonia",
-                    "description": "<p>Your performance makes allies feel they can succeed at anything. This counts as having prepared to Aid your ally on a skill check of your choice. When you later use the Aid reaction, you can roll Performance instead of the normal skill check, and if you roll a failure, you get a success instead. If you are legendary in Performance, you automatically critically succeed.</p>\n<p>The GM might rule that you can't use this ability if the act of encouraging your ally would interfere with the skill check (such as a check to @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradanie się} quietly or maintain a disguise).</p>"
+                    "name": "Krzepiąca Uwertura",
+                    "description": "<p>Twój występ dodaje sojusznikom wiary, że poradzą sobie ze wszystkim. Liczy się to jako przygotowanie do Wsparcia sojusznika w wybranym przez ciebie teście umiejętności. Kiedy później użyjesz reakcji Wsparcie, możesz zamiast zwykłego testu umiejętności wykonać test Występów. Porażkę traktujesz wtedy jako sukces. Jeśli jesteś legendą we Występach, automatycznie odnosisz krytyczny sukces.</p>\n<p>MG może uznać, że nie możesz użyć tej zdolności, jeśli dodawanie otuchy sojusznikowi utrudniłoby mu test umiejętności, na przykład przy próbie cichego @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradania się} lub utrzymania pozorów w przebraniu.</p>"
                 },
                 "Chain Shirt": {
                     "name": "Koszulka Kolcza",
@@ -582,15 +582,15 @@
                     "name": "Pazur"
                 },
                 "Spiked Tail": {
-                    "name": "Spiked Tail"
+                    "name": "Kolczasty Ogon"
                 },
                 "Trackless": {
                     "name": "Bez Śladu",
-                    "description": "<p>A hodag sweeps the ground behind it with its tail as it moves, obscuring its tracks. The DCs of checks to @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Tropienie} a hodag are increased by 10.</p>"
+                    "description": "<p>Poruszając się, hodag zamiata za sobą ziemię ogonem, zacierając ślady. ST testów akcji @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Tropienie} wykonywanych w celu wytropienia hodaga wzrasta o 10.</p>"
                 },
                 "Rip and Tear": {
                     "name": "Rozdarcie i Rozerwanie",
-                    "description": "<p>The hodag makes two claw Strikes and one jaws Strike in any order.</p>"
+                    "description": "<p>Hodag wykonuje w dowolnej kolejności dwa Ataki pazurami i jeden Atak szczękami.</p>"
                 },
                 "Sickly": {
                     "name": "Sickly",
@@ -692,7 +692,7 @@
                 },
                 "Pounce": {
                     "name": "Doskok",
-                    "description": "<p>Chupacabra wykonuje Bieg i przeprowadza Atak na końcu tego ruchu. Jeśli chupacabra rozpoczęła tę akcję będąc @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryta}, pozostaje ukryta aż do momentu wykonania Ataku wynikającego z tej zdolności.</p>"
+                    "description": "<p>Chupacabra wykonuje Bieg, a na koniec ruchu Atak. Jeśli w chwili rozpoczęcia tej akcji miała stan @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty}, pozostaje ukryta aż do rozpatrzenia tego Ataku.</p>"
                 },
                 "Wing Flurry": {
                     "name": "Trzepot Skrzydeł",
@@ -925,7 +925,7 @@
         },
         "Glorkus": {
             "name": "Glorkus",
-            "publicNotes": "<p>Ghule to wygłodniałe nieumarłe, które nawiedzają cmentarze i zjadają zwłoki.</p>\n<hr />\n<p>Niewiele stworzeń jest bardziej wszechobecnych w złowieszczych miejscach, takich jak samotne cmentarze i zrujnowane krypty, niż żywiący się ciałem nieumarli znani jako ghule.</p>",
+            "publicNotes": "<p>Ghule to wiecznie głodni nieumarli, którzy grasują na cmentarzach i pożerają zwłoki.</p>\n<hr />\n<p>Na odludnych cmentarzach, w zrujnowanych kryptach i innych złowrogich miejscach mało które stworzenia spotyka się równie często jak ghule, nieumarłych żywiących się mięsem.</p>",
             "blurb": "Male goblin ghoul cleric of Kabriri",
             "hpDetails": "leczenie pustką",
             "items": {
@@ -971,7 +971,7 @@
         },
         "Goblin Ghoul": {
             "name": "Goblin Ghoul",
-            "publicNotes": "<p>Ghule to wygłodniałe nieumarłe, które nawiedzają cmentarze i zjadają zwłoki.</p>\n<hr />\n<p>Niewiele stworzeń jest bardziej wszechobecnych w złowieszczych miejscach, takich jak samotne cmentarze i zrujnowane krypty, niż żywiący się ciałem nieumarli znani jako ghule.</p>",
+            "publicNotes": "<p>Ghule to wiecznie głodni nieumarli, którzy grasują na cmentarzach i pożerają zwłoki.</p>\n<hr />\n<p>Na odludnych cmentarzach, w zrujnowanych kryptach i innych złowrogich miejscach mało które stworzenia spotyka się równie często jak ghule, nieumarłych żywiących się mięsem.</p>",
             "blurb": "Wariant ghula",
             "hpDetails": "leczenie pustką",
             "items": {
@@ -983,15 +983,15 @@
                 },
                 "Consume Flesh": {
                     "name": "Pożarcie Ciała",
-                    "description": "<p><strong>Wymagania</strong> Ghul sąsiaduje ze zwłokami istoty, która zmarła w ciągu ostatniej godziny.</p>\n<hr />\n<p><strong>Efekt</strong> Ghul pożera część zwłok i odzyskuje @Damage[1d6[healing]] Punktów Wytrzymałości.</p>\n<p>Może odzyskać Punkty Wytrzymałości z dowolnych zwłok tylko raz.</p>"
+                    "description": "<p><strong>Wymagania</strong> Ghul sąsiaduje ze zwłokami stworzenia, które zmarło w ciągu ostatniej godziny.</p>\n<hr />\n<p><strong>Efekt</strong> Ghul pożera kawałek zwłok i odzyskuje @Damage[1d6[healing]] PW.</p>\n<p>Z tych samych zwłok może odzyskać PW tylko raz.</p>"
                 },
                 "Ghoul Fever": {
                     "name": "Gorączka Ghuli",
-                    "description": "<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:15]</p>\n<hr />\n<p><strong>Etap 1</strong> nosiciel bez żadnych negatywnych skutków (1 dzień)</p>\n<p><strong>Etap 2</strong> @Damage[2d6[void]] obrażeń i odzyskuje o połowę mniej Punktów Wytrzymałości z leczenia (1 dzień)</p>\n<p><strong>Etap 3</strong> jak etap 2 (1 dzień)</p>\n<p><strong>Etap 4</strong> @Damage[2d6[void]] obrażeń i nie uzyskuje żadnych korzyści z leczenia (1 dzień)</p>\n<p><strong>Etap 5</strong> jak etap 4 (1 dzień)</p>\n<p><strong>Etap 6</strong> umiera i zmartwychwstaje jako @UUID[Compendium.pf2e.pathfinder-bestiary.Actor.LHHgGSs0ELCR4CYK]{Ghul} następnej północy.</p>"
+                    "description": "<p><strong>Rzut obronny</strong> @Check[fortitude|dc:15]</p>\n<hr />\n<p><strong>Stadium 1</strong> bezobjawowe nosicielstwo (1 dzień)</p>\n<p><strong>Stadium 2</strong> @Damage[2d6[void]] obrażeń i odzyskiwanie o połowę mniej PW z każdego leczenia (1 dzień)</p>\n<p><strong>Stadium 3</strong> jak w stadium 2 (1 dzień)</p>\n<p><strong>Stadium 4</strong> @Damage[2d6[void]] obrażeń i brak korzyści z leczenia (1 dzień)</p>\n<p><strong>Stadium 5</strong> jak w stadium 4 (1 dzień)</p>\n<p><strong>Stadium 6</strong> śmierć i powstanie jako @UUID[Compendium.pf2e.pathfinder-bestiary.Actor.LHHgGSs0ELCR4CYK]{Ghul} o najbliższej północy.</p>"
                 },
                 "Paralysis": {
                     "name": "Paraliż",
-                    "description": "<p>Any living, non-elf creature hit by a ghoul's attack must succeed at a @Check[fortitude|dc:15|options:inflicts:paralyzed] save or become @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}. It can attempt a new save at the end of each of its turns, and the DC cumulatively decreases by 1 on each such save.</p>"
+                    "description": "<p>Każde żywe stworzenie trafione atakiem ghula, z wyjątkiem elfów, musi wykonać rzut obronny @Check[fortitude|dc:15|options:inflicts:paralyzed]. W razie porażki zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}. Pod koniec każdej swojej tury może ponowić rzut obronny. Każdy kolejny rzut ma ST o 1 niższy od poprzedniego.</p>"
                 },
                 "Swift Leap": {
                     "name": "Szybki Skok"
@@ -1018,7 +1018,7 @@
         "Greedspawn": {
             "name": "Chciwościotwór",
             "publicNotes": "<p>Grzechotwory zostały stworzone przez jednego z siedmiu starożytnych czarodziejów, znanych jako władcy run, z których każdy przyjął i uosabiał jeden z siedmiu grzechów. Pierwszy grzechotwór został stworzony przez Władcę Run Gniewu, wykorzystując techniki, które od tamtego czasu wpłynęły na praktyki przeobrażania ciała. Niebawem technika używana do tworzenia grzechotworów trafiła w ręce pozostałych władców run, a choć każdy z nich próbował stworzyć swoje własne warianty, dziś gniewotwory pozostają najliczniejsze i najbardziej znane ze swojego rodzaju. Przypominając jedynie w zarysie humanoidy, z których ciała zostały uformowane, grzechotwory zazwyczaj wyglądają na przerażająco wychudzone, mają nienaturalnie długie ramiona i nogi zakończone trzema krótkimi, szponiastymi palcami. Żyły wybrzuszają się na ich ciele w krwistych wzorach, które podejrzanie przypominają pokręcone runy, a ich skóra jest blada i bezwłosa. Ich głowy są wydłużone, mają jedynie szczeliny na nos, czerwone oczy i niepokojące dolne szczęki, które rozdzielają się na pół na podbródku, odsłaniając szczypce zakończone małymi, trójpalczastymi dłońmi, otaczając długi, wijący się język. grzechotwory mają około 6-1/2 stopy wzrostu i ważą tyle, co wychudzony człowiek o podobnych rozmiarach. Zachowują się zgodnie z grzechem, z którym są związane, a ich cechy fizyczne sugerują te właściwości. Na przykład żyły chciwościotworu wydają się płynąć złotem, podczas gdy zazdrościotwory wydają się jeszcze bardziej wychudzone niż reszta ich pobratymców.</p>\n<hr />\n<p>Chciwościotwory są najwyższe spośród pomiotów grzechu, często osiągając 7 stóp wzrostu, a ich żyły mają złocisty odcień.</p>",
-            "allSavesBonus": "+1 statusu do wszystkich rzutów obronnych przeciwko magii, +4 statusu do wszystkich rzutów obronnych przeciwko mentalnym",
+            "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii, premia statusowa +4 do wszystkich rzutów obronnych przeciwko efektom mentalnym",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
@@ -1035,7 +1035,7 @@
                 },
                 "Sinful Bite": {
                     "name": "Grzeszne Ugryzienie",
-                    "description": "<p>Istota trafiona szczękami grzechotworu musi wykonać rzut obronny @Check[will|dc:18], ponieważ atakują ją grzeszne myśli.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Bez wpływu</p>\n<p><strong>Sukces</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}</p>\n<p><strong>Porażka</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}</p>\n<p><strong>Krytyczna Porażka</strong> Mdłości 2 plus @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} przez 1 minutę</p>"
+                    "description": "<p>Stworzenie trafione szczękami grzechotworu ogarniają grzeszne myśli. Musi ono wykonać rzut obronny @Check[will|dc:18].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Brak efektu.</p>\n<p><strong>Sukces</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}</p>\n<p><strong>Porażka</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}</p>\n<p><strong>Krytyczna Porażka</strong> Mdłości 2 oraz @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} na 1 minutę</p>"
                 }
             }
         },
@@ -1074,7 +1074,7 @@
         "Iazmilor": {
             "name": "Iazmilor",
             "blurb": "Grioth priest of Azathoth",
-            "languagesDetails": "Telepatia 30 stóp",
+            "languagesDetails": "telepatia 30 stóp",
             "items": {
                 "Divine Prepared Spells": {
                     "name": "Boskie Zaklęcia Przygotowane"
@@ -1120,29 +1120,29 @@
                 },
                 "Echolocation (Precise) 30 feet": {
                     "name": "Echolokacja (Precyzyjne) 30 stóp",
-                    "description": "<p>A grioth can use its hearing as a precise sense at the listed range.</p>"
+                    "description": "<p>Grioth może korzystać ze słuchu jako zmysłu precyzyjnego w podanym zasięgu.</p>"
                 },
                 "No Breath": {
                     "name": "Brak Oddechu",
-                    "description": "<p>A grioth doesn't breathe except to speak and is immune to effects that require breathing (such as an inhaled poison).</p>"
+                    "description": "<p>Grioth oddycha tylko po to, by mówić. Jest niewrażliwy na efekty wymagające oddychania (np. trucizny wziewne).</p>"
                 },
                 "Grim Curse of Azathoth": {
                     "name": "Grim Curse of Azathoth",
                     "description": "<p><strong>Frequency</strong> once per day</p>\n<hr />\n<p><strong>Effect</strong> Iazmilor invokes Azathoth's name in Aklo as he stares at a creature he can see within 30 feet. His eyes glow orange, and the target endures a brief vision of the seething chaos that churns at the center of the Material Plane and, for that instant, beholds their own insignificance in the cosmos. The target must attempt a @Check[will|dc:26] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature becomes @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} for 1 hour.</p>\n<p><strong>Failure</strong> The creature becomes stupefied 1, and the first time each night they gaze upon the night sky, they must make a @Check[will|dc:26] save or they increase the value of their stupefied condition by 1 (to a maximum of @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 4}, or they become stupefied 1 if they do not have this condition). Even if the stupefied condition is removed, the target must continue to save upon gazing upon the night sky once per night until the curse is removed.</p>\n<p><strong>Critical Failure</strong> As failure, but the target feels the weight of the cosmos when the sun sets on their homeland, wherever they may be in the Material Plane or the Great Beyond—they need not gaze upon the night sky.</p>"
                 },
                 "Grioth Venom": {
-                    "name": "Grioth Venom",
+                    "name": "Jad Griotha",
                     "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:26]</p>\n<hr />\n<p><strong>Maximum Duration</strong> 6 rounds</p>\n<p><strong>Stage 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1} (1 round)</p>\n<p><strong>Stage 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2} (1 round)</p>\n<p><strong>Stage 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 3} (1 round)</p>"
                 },
                 "Shock Mind": {
-                    "name": "Shock Mind",
+                    "name": "Wstrząs Umysłu",
                     "description": "<p>The grioth makes a Strike with a voidglass weapon.</p>\n<p>If the Strike hits, it deals an additional @Damage[4d6[mental]] damage, and the target must succeed at a @Check[will|dc:26|traits:incapacitation] save (this has the incapacitation trait) or become @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} for 1 round.</p>"
                 }
             }
         },
         "Isphinn": {
             "name": "Isphinn",
-            "publicNotes": "<p>Hailing from the Plane of Earth, shaitans are proud and brazen genies. They value physical skill and love bargaining, games of chance, and working with metal and stone. Immense gemstones and veins of precious metal crisscross their home plane, and the industrious shaitans have built a vast mercantile empire from these abundant natural resources.</p>\n<hr />\n<p>A unique type of genie exists for each Elemental Plane, and the bodies of genies are formed out of elemental matter corresponding to their native plane: djinn are formed from wind, clouds, and storms; efreet are fire made flesh; marids are beings of water; and shaitans are composed of metal, gems, and stone. Lastly, the jann are formed out of all four elements, and are the weakest of geniekind.</p>",
+            "publicNotes": "<p>Shaitany to dumne i zuchwałe dżiny z Planu Ziemi. Cenią sprawność fizyczną, uwielbiają się targować, grać w gry losowe oraz obrabiać metal i kamień. Ich rodzimy plan przecinają we wszystkich kierunkach żyły szlachetnych metali i pokłady olbrzymich klejnotów. Dzięki obfitości tych bogactw naturalnych pracowite shaitany zbudowały rozległe imperium handlowe.</p>\n<hr />\n<p>Każdy Plan Żywiołów ma własną, wyjątkową odmianę dżinów. Ich ciała powstają z materii żywiołu rodzimego planu. Dżinny rodzą się z wiatru, chmur i burz, ifryty to wcielony ogień, maridy są istotami z wody, a ciała shaitanów składają się z metalu, klejnotów i kamienia. Wreszcie dżanni powstają ze wszystkich czterech żywiołów i są najsłabsi spośród dżinów.</p>",
             "blurb": "Elite female shaitan",
             "speedsDetails": "przenikanie przez ziemię",
             "items": {
@@ -1150,7 +1150,7 @@
                     "name": "Tajemne Zaklęcia Wrodzone"
                 },
                 "Plane Shift (to Astral Plane, Elemental Planes, or Material Plane Only)": {
-                    "name": "Plane Shift (to Astral Plane, Elemental Planes, or Material Plane Only)",
+                    "name": "Przeniesienie Między Planami (tylko na Plan Astralny, Plany Żywiołów lub Plan Materialny)",
                     "description": "<p>Ty i twoi sojusznicy przekraczacie bariery między planami egzystencji. Cele przenoszą się na inny plan, np. na Plan Ognia, do Podświata lub do Zewnętrznych Szczelin. Musisz mieć konkretne informacje o planie docelowym i użyć jako ogniska zaklęcia magicznego kamertonu wykonanego z materiału pochodzącego z tego planu. Kamertony do większości znanych planów są niepospolite, podobnie jak samo zaklęcie Przeniesienie Między Planami. Kamertony do mniej znanych planów i półplanów często są rzadkie. Zaklęcie jest bardzo nieprecyzyjne. Wybierz jeden z celów. Pojawiacie się w odległości 1k20 × 25 mil od miejsca, w którym ten cel zakończył swój ostatni pobyt na danym planie. Jeśli wszystkie cele podróżują tam po raz pierwszy, pojawiacie się w losowym miejscu na tym planie. Przeniesienie Między Planami nie zapewnia podróży powrotnej, choć ponowne rzucenie tego zaklęcia pozwala wrócić na poprzedni plan, o ile nie przeszkodzą wam wyjątkowe okoliczności.</p>",
                     "target": "1 chętne stworzenie lub do 8 chętnych stworzeń trzymających się za ręce"
                 },
@@ -1182,11 +1182,11 @@
                 },
                 "Earth Glide": {
                     "name": "Przenikanie przez Ziemię",
-                    "description": "<p>The shaitan can @UUID[Compendium.pf2e.actionspf2e.Item.H6v1VgowHaKHnVlG]{Przekopywanie} through dirt and stone at its full burrow Speed, leaving no tunnels or signs of its passing.</p>"
+                    "description": "<p>Shaitan może wykonywać akcję @UUID[Compendium.pf2e.actionspf2e.Item.H6v1VgowHaKHnVlG]{Przekopywanie} w ziemi i skale z pełną Szybkością przekopywania, nie pozostawiając po sobie tuneli ani innych śladów.</p>"
                 },
                 "Shove into Stone": {
-                    "name": "Shove into Stone",
-                    "description": "<p>When the shaitan Pushes a creature into a stone barrier, the target must succeed at a @Check[reflex|dc:22] save or become merged with the barrier (as @UUID[Compendium.pf2e.spells-srd.Item.vh1RpbWfqdNC4L3P]{Jedność z Kamieniem}). The victim can attempt to [[/act escape dc=28]].</p>"
+                    "name": "Wepchnięcie w Kamień",
+                    "description": "<p>Gdy shaitan Popchnie stworzenie na kamienną przeszkodę, cel musi odnieść sukces w rzucie obronnym @Check[reflex|dc:22]. W razie porażki wtapia się w przeszkodę (jak pod wpływem zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.vh1RpbWfqdNC4L3P]{Jedność z Kamieniem}). Ofiara może spróbować wykonać akcję [[/act escape dc=28]].</p>"
                 },
                 "Push 10 feet": {
                     "name": "Popchnięcie o 10 stóp"
@@ -1640,7 +1640,7 @@
                 },
                 "Rejuvenation": {
                     "name": "Odrodzenie",
-                    "description": "<p>Ukończenie projektu maga-ducha pozwala mu przejść do zaświatów.</p>\n<hr />\n<p>Kiedy duch zostaje zniszczony, formuje się ponownie po [[/br 2d4 #days]]{2k4 dniach} w obrębie miejsca, z którym jest związany, w pełni wyleczony. Duch może zostać trwale zniszczony tylko wtedy, gdy ktoś określi powód jego istnienia i naprawi to, co uniemożliwia duchowi odpoczynek.</p>"
+                    "description": "<p>Dokończenie dzieła maga pozwala jego duchowi odejść w zaświaty.</p>\n<hr />\n<p>Zniszczony duch odradza się po [[/br 2d4 #dni]]{2k4 dni} w pełni sił w miejscu, z którym jest związany. Aby trwale zniszczyć ducha, trzeba ustalić przyczynę jego istnienia i usunąć przeszkodę, która nie pozwala mu zaznać spokoju.</p>"
                 },
                 "Frightful Moan": {
                     "name": "Przerażający Jęk",
@@ -1648,7 +1648,7 @@
                 },
                 "Telekinetic Assault": {
                     "name": "Atak Telekinetyczny",
-                    "description": "<p>Duch krzyczy z bólu i rozpaczy, a niewielkie przedmioty i szczątki wirują w obszarze @Template[emanation|distance:30]. Stworzenia w tym obszarze otrzymują @Damage[6d6[bludgeoning]|options:area-damage] obrażeń (podstawowy rzut obronny @Check[reflex|dc:29|basic|options:area-effect]).</p>"
+                    "description": "<p>Duch krzyczy z bólu i rozpaczy, a niewielkie przedmioty i szczątki wirują w obszarze @Template[emanation|distance:30]. Stworzenia w tym obszarze otrzymują @Damage[6d6[bludgeoning]|options:area-damage] obrażeń (@Check[reflex|dc:29|basic|options:area-effect]).</p>"
                 }
             }
         },
@@ -1722,7 +1722,7 @@
                 },
                 "Thoughtsense 60 feet": {
                     "name": "Wyczucie Myśli 60 stóp",
-                    "description": "<p>Gosreg wyczuwa mentalną esencję istoty jako precyzyjny zmysł o wymienionym zasięgu; nie może wyczuwać bezmyślnych istot za pomocą zmysłu myśli.</p>"
+                    "description": "<p>Gosreg wyczuwa esencję umysłową stworzeń. To zmysł precyzyjny o podanym zasięgu. Wyczucie Myśli nie pozwala mu wykrywać stworzeń bezmyślnych.</p>"
                 },
                 "+1 Status to All Saves vs. Magic": {
                     "name": "Premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii"
@@ -1743,7 +1743,7 @@
         },
         "Red Bishop": {
             "name": "Red Bishop",
-            "publicNotes": "<p>Little is known of the strange creatures known as mothmen, save that when they make themselves known, calamity is sure to follow. The mothman sees themself as an agent of fate-provided such fate is devastating and destructive. Often, those who encounter a mothman never recall the meeting, yet live on to unknowingly pursue and enable the creature's obscure plans.</p>\n<p>The name \"mothmen\" is, of course, not these creatures' own name for themselves, but an appellation granted by the fearful who glimpse them and tell harrowing tales of their sightings. They each keep their own names, or a collection for use in different situations, yet have no need for a collective word for their kind.</p>",
+            "publicNotes": "<p>O osobliwych istotach zwanych ludźmi ćmami wiadomo niewiele poza tym, że ilekroć dają o sobie znać, nieuchronnie nadchodzi nieszczęście. Człowiek ćma uważa się za wysłannika losu, o ile los ten niesie zgubę i zniszczenie. Ci, którzy spotkali człowieka ćmę, często nigdy nie przypominają sobie tego spotkania, a przez resztę życia nieświadomie realizują niejasne plany tej istoty i ułatwiają ich spełnienie.</p>\n<p>Określenie „ludzie ćmy” nie pochodzi oczywiście od samych tych istot. Tak nazwali je przerażeni świadkowie, którzy zaledwie je dostrzegli, a później snuli o spotkaniu mrożące krew w żyłach opowieści. Każdy człowiek ćma ma własne imię lub nawet kilka imion na różne okazje, lecz wspólne określenie całego ich rodzaju jest im zbyteczne.</p>",
             "blurb": "Male mothman agent of Pazuzu",
             "languagesDetails": "(nie mówi w żadnym języku), telepatia 100 stóp",
             "items": {
@@ -1787,7 +1787,7 @@
                     "name": "Telepatia 100 stóp"
                 },
                 "Portentous Gaze": {
-                    "name": "Portentous Gaze",
+                    "name": "Złowieszcze Spojrzenie",
                     "description": "<p>30 feet. When a creature ends its turn in the aura, it must attempt a @Check[will|dc:31] save. A creature that fails is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1} (or @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2} on a critical failure)</p>\n<p>The mothman can deactivate or activate this aura with a single action, which has the concentrate trait.</p>"
                 },
                 "True Temptation": {
@@ -1795,8 +1795,8 @@
                     "description": "<p><strong>Frequency</strong> three times a day</p>\n<p><strong>Trigger</strong> A creature within 30 feet of the Red Bishop speaks Pazuzu's name aloud three times with a single breath</p>\n<hr />\n<p><strong>Effect</strong> The Red Bishop casts @UUID[Compendium.pf2e.spells-srd.Item.vLA0q0WOK2YPuJs6]{Zauroczenie} on the creature. A creature with a fly speed takes a –4 circumstance penalty to the saving throw against this <em>charm</em>.</p>"
                 },
                 "Agent of Fate": {
-                    "name": "Agent of Fate",
-                    "description": "<p><strong>Frequency</strong> once per day</p>\n<hr />\n<p><strong>Effect</strong> The mothman casts any spell of 5th level or lower that normally takes 2 or fewer actions to cast, whether they have those spells in their innate spells or not.</p>\n<p>They can use this ability only if doing so steers the flow of fate in its proper course toward a disaster or otherwise significantly memorable event.</p>\n<p>What the proper flow of fate entails is determined by the GM, but some examples include casting @UUID[Compendium.pf2e.spells-srd.Item.Ucf8eynbZMfUucjE]{Iluzoryczna Scena} to coax someone to a portentous location, casting @UUID[Compendium.pf2e.spells-srd.Item.R9xqCBblkS5KE4y7]{Wysłanie} to deliver an important message to someone the exact moment they need to hear it, or casting @UUID[Compendium.pf2e.spells-srd.Item.0fYE64odlKqISzft]{Rdzewiejący Chwyt} to weaken a structure and cause some necessary calamity.</p>"
+                    "name": "Wysłannik Losu",
+                    "description": "<p><strong>Częstotliwość</strong> raz dziennie</p>\n<hr />\n<p><strong>Efekt</strong> Człowiek ćma rzuca dowolne zaklęcie 5. lub niższej rangi, którego rzucenie zwykle wymaga najwyżej 2 akcji, nawet jeśli nie należy ono do jego zaklęć wrodzonych.</p>\n<p>Może użyć tej zdolności tylko wtedy, gdy w ten sposób skieruje bieg przeznaczenia na właściwy tor, ku katastrofie lub innemu szczególnie pamiętnemu wydarzeniu.</p>\n<p>O właściwym biegu przeznaczenia decyduje MG. Człowiek ćma może na przykład rzucić zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.Ucf8eynbZMfUucjE]{Iluzoryczna Scena}, by zwabić kogoś w miejsce brzemienne w skutki, zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.R9xqCBblkS5KE4y7]{Wysłanie}, by przekazać komuś ważną wiadomość dokładnie w chwili, gdy musi ją usłyszeć, lub zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.0fYE64odlKqISzft]{Rdzewiejący Chwyt}, by osłabić konstrukcję i wywołać niezbędną katastrofę.</p>"
                 },
                 "Change Shape": {
                     "name": "Zmiana Kształtu",
@@ -1925,7 +1925,7 @@
                     "description": "<p>Za każdym razem, gdy smok uzyska trafienie krytyczne Atakiem, odzyskuje możliwość użycia Zionięcia.</p>"
                 },
                 "Thassilon Lore": {
-                    "name": "Wiedza o Thassilon"
+                    "name": "Wiedza o Thassilonie"
                 }
             }
         },
@@ -1934,7 +1934,7 @@
             "publicNotes": "<p>The speakers for the dead known as bone prophets hold an esteemed place as voices for their decapitated god. Burial rites, necromantic rituals, and the delivery of cryptic utterances supposedly whispered to them by Ydersius all fall under the dominion of these priests. Bone prophets often raise fallen aapophs as skeletons.</p>",
             "blurb": "Variant serpentfolk bone prophet",
             "allSavesBonus": "+4 statusu do Woli przeciwko mentalnym",
-            "willDetails": "; +1 status to all saves vs. magic",
+            "willDetails": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "languagesDetails": "telepatia 100 stóp",
             "items": {
                 "Divine Spontaneous Spells": {
@@ -1961,7 +1961,7 @@
                     "name": "Brzuchomówstwo (do woli)"
                 },
                 "Religious Symbol of Ydersius": {
-                    "name": "Symbol Religijny Ydersius",
+                    "name": "Symbol Religijny Ydersiusa",
                     "description": "<p>Ten kawałek drewna lub srebra zdobi wizerunek symbolizujący bóstwo. Niektóre osoby rzucające zaklęcia boskie, na przykład kapłani, mogą używać symbolu religijnego swojego bóstwa jako boskiego lokusu przy korzystaniu z wybranych zdolności i rzucaniu niektórych zaklęć. Aby użyć symbolu religijnego, musisz trzymać go w jednej ręce.</p>"
                 },
                 "Fangs": {
@@ -1977,10 +1977,10 @@
                     "name": "Premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii"
                 },
                 "+4 Status to Will Saves vs. Mental": {
-                    "name": "+4 Statusu do rzutów obronnych Woli przeciwko Mentalnym"
+                    "name": "Premia statusowa +4 do rzutów obronnych na Wolę przeciwko efektom mentalnym"
                 },
                 "Raise Serpent": {
-                    "name": "Wskrzeszenie Węża",
+                    "name": "Ożywienie Węża",
                     "description": "<p><strong>Frequency</strong> once per day</p>\n<hr />\n<p><strong>Effect</strong> The bone prophet animates corpses of snakes, serpentfolk, or similar serpentine creatures within a @Template[emanation|distance:30]. Any flesh on the bodies sloughs off, and they rise as skeletons. The bone prophet can raise one Large creature as a @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.sEgjgitJmwYYa4mV]{Skeletal Giant} or up to three Medium creatures as @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.FH58AcRBZIfrHKvv]{Skeletal Champions}; the equipment and attacks might be different depending on the corpses' possessions.</p>\n<p>These skeletons have the minion trait and are under the bone prophet's control; the bone prophet can give all these minions the same command with a single action that has the concentrate trait. Any skeletal minions that still remain after 10 minutes crumble to dust.</p>"
                 },
                 "Serpentfolk Venom": {
@@ -2072,7 +2072,7 @@
                 },
                 "Uncanny Climber": {
                     "name": "Niesamowity Wspinacz",
-                    "description": "<p>Nogi gekona olbrzymiego pozwalają mu wspinać się po praktycznie każdej powierzchni, bez względu na to, jak bardzo jest ona śliska lub stroma. Jeśli olbrzymi gekon spróbuje wykonać test Atletyki na @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Wspinaczkę} i poniesie krytyczną porażkę, otrzyma w zamian porażkę.</p>"
+                    "description": "<p>Dzięki budowie łap olbrzymi gekon może wspinać się po niemal każdej powierzchni, niezależnie od tego, jak jest śliska lub stroma. Jeśli podczas akcji @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Wspinanie} olbrzymi gekon poniesie krytyczną porażkę w teście Atletyki, zamiast tego ponosi zwykłą porażkę.</p>"
                 }
             }
         },
@@ -2264,9 +2264,9 @@
         },
         "Vekensvok's Lampad": {
             "name": "Vekensvok's Lampad",
-            "publicNotes": "<p>Lampads protect dark, hidden places underground. Not only do they defend subterranean caverns from threats, but they also safeguard well-meaning innocents from the dangers that lurk below the surface. Lampads are so-named for the wisps of magic light they often carry, guiding the lost to safety while luring threats to their doom. Lampads' mercurial nature makes their reactions difficult to predict, though they rarely demonstrate outright malice without sufficient provocation.</p>\n<hr />\n<p>Nymphs are fey guardians of nature possessed of great beauty and forms that meld breathtaking humanoid features with the natural elements they guard. Nymph queens are powerful nymphs who rule over and protect a much greater territory of untouched wilderness. For instance, a lampad might guard a beautiful underground cavern, but a lampad queen might call an entire system of caves their domain.</p>",
+            "publicNotes": "<p>Lampady chronią mroczne, ukryte miejsca pod ziemią. Bronią podziemnych jaskiń przed zagrożeniami, a niewinne istoty o dobrych zamiarach przed niebezpieczeństwami czyhającymi pod powierzchnią. Nazwę zawdzięczają ognikom magicznego światła, które często ze sobą noszą. Z ich pomocą prowadzą zagubionych w bezpieczne miejsce, a wrogów wabią ku zgubie. Ze względu na zmienną naturę lampad trudno przewidzieć ich reakcje, choć bez wyraźnej prowokacji rzadko okazują jawną złośliwość.</p>\n<hr />\n<p>Nimfy to obdarzone niezwykłą urodą strażniczki przyrody z ludu fey. Ich postacie łączą zapierające dech w piersiach humanoidalne rysy z chronionymi przez nie elementami natury. Królowe nimf to potężne nimfy, które władają znacznie rozleglejszymi połaciami nietkniętej dziczy i strzegą ich. Na przykład lampada może pilnować pięknej podziemnej groty, podczas gdy domeną królowej lampad bywa cały system jaskiń.</p>",
             "blurb": "Variant lampad",
-            "speedsDetails": "climb on stone only",
+            "speedsDetails": "wspinanie się tylko po kamieniu",
             "items": {
                 "Primal Innate Spells": {
                     "name": "Pierwotne Zaklęcia Wrodzone"
@@ -2285,22 +2285,22 @@
                     "description": "<p>Kierujesz energią witalności, by leczyć żywych lub ranić nieumarłych. Jeśli celem jest żywe stworzenie, które się na to zgadza, przywracasz mu 1k8 PW. Jeśli celem jest nieumarły, zadajesz mu tyle samo obrażeń od witalności. Może on wykonać podstawowy rzut obronny na Wytrwałość. Od liczby akcji poświęconych na rzucenie zaklęcia zależą jego cele, zasięg, obszar i inne parametry.</p>\n<p><span class=\"action-glyph\">1</span> <strong>(somatyczny)</strong> Zaklęcie ma zasięg dotykowy.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(werbalny, somatyczny)</strong> Zasięg zaklęcia wynosi 30 stóp. Jeśli leczysz żywe stworzenie, zwiększ liczbę przywracanych PW o 8.</p>\n<p><span class=\"action-glyph\">3</span> <strong>(materialny, somatyczny, werbalny)</strong> Rozpraszasz energię witalności w emanacji o promieniu 30 stóp. Zaklęcie obejmuje wszystkie żywe i nieumarłe stworzenia w tym obszarze.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Liczba przywracanych PW lub zadawane obrażenia wzrastają o 1k8. W wersji za 2 akcje liczba dodatkowo przywracanych PW wzrasta o 8.</p>"
                 },
                 "Pummeling Rubble": {
-                    "name": "Burzący Gruz",
-                    "description": "<p>A spray of heavy rocks flies through the air in front of you. The rubble deals @Damage[2d4[bludgeoning]] damage to each creature in the area. Each creature must attempt a Reflex save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is pushed 5 feet away from you.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is pushed 10 feet away from you.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> Increase the damage by 2d4.</p>"
+                    "name": "Grad Gruzu",
+                    "description": "<p>Wyrzucasz przed siebie grad ciężkich kamieni. Każde stworzenie w obszarze otrzymuje @Damage[2d4[bludgeoning]] obrażeń i musi wykonać rzut obronny na Refleks.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia i zostaje odepchnięte o 5 stóp od ciebie.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia i zostaje odepchnięte o 10 stóp od ciebie.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k4.</p>"
                 },
                 "Earthen Fist": {
-                    "name": "Earthen Fist"
+                    "name": "Ziemna Pięść"
                 },
                 "Light Wisp": {
-                    "name": "Light Wisp"
+                    "name": "Smuga Światła"
                 },
                 "Cavern Dependent": {
-                    "name": "Cavern Dependent",
-                    "description": "<p>A lampad is mystically bonded to a single cavern or other self-contained underground area and must remain within 300 feet of it.</p>\n<p>If they move beyond that range, they become @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} and are unable to recover. They must attempt a @Check[fortitude|dc:19] save every hour or increase the sickened value by 1 (to a maximum of sickened 4).</p>\n<p>After 24 hours, they become @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}, with this value increasing by 1 every additional 24 hours. A lampad can perform a 24-hour ritual to bond to a new cavern.</p>"
+                    "name": "Zależność od Jaskini",
+                    "description": "<p>Lampadę łączy mistyczna więź z jedną jaskinią lub innym wyodrębnionym obszarem pod ziemią. Musi pozostawać w promieniu 300 stóp od tego miejsca.</p>\n<p>Jeśli oddali się bardziej, zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} i nie może się go pozbyć. Co godzinę musi wykonać rzut obronny @Check[fortitude|dc:19]. Przy porażce wartość stanu Mdłości wzrasta o 1 (maksymalnie do Mdłości 4).</p>\n<p>Po 24 godzinach zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 1}, którego wartość wzrasta o 1 co kolejne 24 godziny. Lampada może odprawić 24-godzinny rytuał, by związać się z nową jaskinią.</p>"
                 },
                 "Weep": {
-                    "name": "Weep",
-                    "description": "<p><strong>Frequency</strong> once per round</p>\n<hr />\n<p><strong>Effect</strong> The lampad begins a heart-wrenching fit of weeping, inspiring sympathetic sobbing in nearby creatures. Each non-lampad creature within @Template[emanation|distance:30]{30 feet} who hears the lampad's weeping must succeed at a @Check[will|dc:20] save or be unable to use reactions for 1 round and @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} on its next turn as it sobs uncontrollably.</p>"
+                    "name": "Płacz",
+                    "description": "<p><strong>Częstotliwość</strong> raz na rundę</p>\n<hr />\n<p><strong>Efekt</strong> Lampada wybucha rozdzierającym serce płaczem, przez który pobliskie stworzenia zaczynają szlochać ze współczucia. Każde stworzenie w promieniu @Template[emanation|distance:30]{30 stóp}, które nie jest lampadą i słyszy jej płacz, musi wykonać rzut obronny @Check[will|dc:20]. Przy porażce nie może powstrzymać szlochu, przez 1 rundę nie może używać reakcji, a w swojej następnej turze ma stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1}.</p>"
                 }
             }
         },
@@ -2308,7 +2308,7 @@
             "name": "Vizmivool",
             "blurb": "Female serpentfolk cleric of Ydersius",
             "allSavesBonus": "+4 statusu do Woli przeciwko mentalnym",
-            "willDetails": "; +1 status to all saves vs. magic",
+            "willDetails": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "languagesDetails": "telepatia 100 stóp",
             "items": {
                 "Divine Prepared Spells": {
@@ -2356,7 +2356,7 @@
                     "name": "+2 Striking Serpent Dagger"
                 },
                 "Religious Symbol of Ydersius": {
-                    "name": "Symbol Religijny Ydersius",
+                    "name": "Symbol Religijny Ydersiusa",
                     "description": "<p>Ten kawałek drewna lub srebra zdobi wizerunek symbolizujący bóstwo. Niektóre osoby rzucające zaklęcia boskie, na przykład kapłani, mogą używać symbolu religijnego swojego bóstwa jako boskiego lokusu przy korzystaniu z wybranych zdolności i rzucaniu niektórych zaklęć. Aby użyć symbolu religijnego, musisz trzymać go w jednej ręce.</p>"
                 },
                 "Wand of Vampiric Feast (Rank 3)": {
@@ -2376,7 +2376,7 @@
                     "name": "Premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii"
                 },
                 "+4 Status to Will Saves vs. Mental": {
-                    "name": "+4 Statusu do rzutów obronnych Woli przeciwko Mentalnym"
+                    "name": "Premia statusowa +4 do rzutów obronnych na Wolę przeciwko efektom mentalnym"
                 },
                 "Sacrifice Pawn": {
                     "name": "Sacrifice Pawn",
@@ -2516,7 +2516,7 @@
         },
         "Ziondriel": {
             "name": "Ziondriel",
-            "publicNotes": "<p>Pierwszy proces wypaczania ciała opanowany przez drowów pozostaje zarówno ich największym sukcesem, jak i najgorszą sławą: drider. Łącząc ciało drowów z ciałem gigantycznego pająka, dridery są płciowo dymorficznymi fleshwarpami - jedynymi znanymi fleshwarpami, które są w stanie produkować młode. Podczas gdy samice driderów mają górne części tułowia eleganckich kobiet drowów z ustami wyposażonymi w ostre, zatrute kły, samce driderów mają ohydne, zmutowane oblicza, które jeszcze bardziej łączą humanoidalną formę z pająkiem; różnica w wyglądzie jest być może odzwierciedleniem matriarchalnej natury społeczeństwa drowów. W walce wszystkie dridery są równie niebezpieczne.</p>\n<p>Chociaż proces wypaczania ciała pierwotnie miał być karą dla drowów, które wypadły z łask, znaczące moce i siły uzyskane dzięki przerażającej transformacji są atrakcyjne dla niektórych drowów, a coraz większa liczba niższych rangą obywateli w miastach drowów zgłasza się na ochotnika do bolesnego zabiegu. W zamian za obowiązkowy czas służby jako strażnik, żołnierz lub inny sługa publiczny, tacy driderzy-ochotnicy mogą później prowadzić własne życie, zazwyczaj w jaskiniach znajdujących się na obrzeżach miasta. Bolesna prawda jest taka, że większość driderów nie dożywa tej nagrody, gdyż drowi mają zamiłowanie do uśmiercania swoich cielesnych niewolników lub wysyłania ich na śmiertelnie niebezpieczne misje wojenne, w których przetrwanie jest jedynie odległą możliwością.</p>\n<p>Większość driderów używa magii tajemnej, ale dobrze znani są driderzy używający magii boskiej, podczas gdy nieliczni używają magii okultystycznej lub pierwotnej. Wrodzone zaklęcia dridera pozostają takie same niezależnie od tradycji magicznej, ale ci, którzy używają różnych rodzajów magii jako przygotowanych zaklęć, mogą mieć przygotowane zupełnie inne zaklęcia niż drider przedstawiony poniżej.</p>\n<hr />\n<p>Niektóre stworzenia, zwłaszcza drowy, nie są zadowolone z samego zabijania wrogów. Rozkoszują się całkowitą degradacją swoich wrogów poprzez przerażającą technikę transformacji znaną jako fleshwarping. Chociaż proces wypaczania ciała nie został stworzony przez drowy, wielu wierzy, że to one go udoskonaliły. Drowy torturują swoich wrogów w kadziach z magicznymi odczynnikami, przekształcając ich ciała i psychikę w potworne istoty. Rekonstytucja ciała skutkuje niezliczonymi odmianami cielesnych stworów, a poniżej znajduje się tylko kilka przykładów tych okropieństw.</p>",
+            "publicNotes": "<p>Pierwszym osiągnięciem drowów w sztuce wypaczania ciał był drider. Do dziś żadna z ich późniejszych przemian nie dorównała mu ani skutecznością, ani złą sławą. Dridery powstały z połączenia ciał drowów i olbrzymich pająków. Wykazują wyraźny dymorfizm płciowy i jako jedyne spośród znanych wypaczonych mogą mieć potomstwo. Samice mają kształtne torsy drowek, a w ustach ostre, jadowite kły. Odrażające, zniekształcone twarze samców łączą w sobie jeszcze więcej cech humanoida i pająka. Być może ta różnica w wyglądzie odzwierciedla matriarchalny ustrój społeczeństwa drowów. W walce wszystkie dridery są równie groźne.</p>\n<p>Początkowo drowy karały wypaczeniem ciała tych spośród siebie, którzy popadli w niełaskę. Niektórych jednak kusi niezwykła siła i moc, jaką daje ta potworna przemiana. W miastach drowów coraz więcej mieszkańców z niższych warstw społecznych dobrowolnie poddaje się bolesnemu zabiegowi. Po odbyciu obowiązkowej służby w straży, w wojsku lub na innym publicznym stanowisku tacy ochotnicy mogą żyć po swojemu, zwykle w jaskiniach na obrzeżach miasta. Smutna prawda jest taka, że większość driderów nie dożywa tej nagrody. Drowy mają zwyczaj zadręczać wypaczonych niewolników pracą ponad siły lub wysyłać ich na wojenne wyprawy, z których mało kto wraca żywy.</p>\n<p>Większość driderów posługuje się magią tajemną. Dobrze znane są też te, które władają magią boską. Tylko nieliczne praktykują magię okultystyczną lub pierwotną. Zaklęcia wrodzone dridera są takie same bez względu na tradycję magiczną, ale drider korzystający z innej tradycji może przygotować zupełnie inne zaklęcia niż te podane poniżej.</p>\n<hr />\n<p>Niektórym stworzeniom, zwłaszcza drowom, nie wystarcza samo zabicie wroga. Rozkoszują się jego całkowitym poniżeniem za sprawą straszliwej sztuki przemiany zwanej wypaczaniem ciał. Choć drowy jej nie wynalazły, wielu uważa, że doprowadziły ją do perfekcji. Torturują wrogów w kadziach kipiących magicznymi odczynnikami, potwornie zniekształcając zarówno ich ciała, jak i umysły. Wskutek takiej przebudowy ciała powstają niezliczone odmiany wypaczonych. Poniżej opisano zaledwie kilka z tych okropności.</p>",
             "blurb": "Female variant drider",
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "items": {

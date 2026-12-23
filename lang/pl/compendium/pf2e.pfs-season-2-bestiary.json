@@ -139,7 +139,7 @@
         "Anatomical Model (1-2)": {
             "name": "Anatomical Model (1-2)",
             "tokenName": "Anatomical Model",
-            "acDetails": "(13 przy stanie Popsuty), pancerz konstruktu",
+            "acDetails": "(13 po uszkodzeniu), pancerz konstruktu",
             "items": {
                 "Slam": {
                     "name": "Uderzenie"
@@ -502,14 +502,14 @@
                 },
                 "Intimidating Display": {
                     "name": "Zastraszający Pokaz",
-                    "description": "<p>Olbrzymia jaszczurka pręgowana wykonuje Bieg. Jeśli zakończy Bieg w sąsiedztwie co najmniej jednej innej istoty, nagle pokazuje swoje kolorowe falbany na szyi i wydaje przerażający syk. Każda sąsiadująca istota musi wykonać rzut obronny @Check[will|dc:21] lub zostać @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2} (lub @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 3} w przypadku krytycznej porażki).</p>\n<p>Istota jest wówczas tymczasowo niewrażliwa na Zastraszający Pokaz przez 1 minutę.</p>"
+                    "description": "<p>Olbrzymia jaszczurka kołnierzasta wykonuje Bieg. Jeśli zakończy go w sąsiedztwie co najmniej jednego innego stworzenia, gwałtownie rozpościera barwny kołnierz wokół szyi i wydaje przeraźliwy syk. Każde sąsiadujące stworzenie musi zdać rzut obronny @Check[will|dc:21], inaczej zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2} (@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 3} przy krytycznej porażce).</p>\n<p>Następnie stworzenie zyskuje tymczasową niewrażliwość na Zastraszający Pokaz na 1 minutę.</p>"
                 }
             }
         },
         "Awakened Megalania": {
             "name": "Awakened Megalania",
             "tokenName": "Megalania",
-            "publicNotes": "<p>Megalanias, like their smaller cousins the giant monitor lizards, strike fast and use their powerful bite to grip their prey. They prefer to swallow their prey whole rather than risk others getting a bite of a hard-won meal.</p>",
+            "publicNotes": "<p>Megalanie, podobnie jak ich mniejsi krewniacy, olbrzymie warany, atakują błyskawicznie i mocnym ugryzieniem przytrzymują zdobycz. Wolą połknąć ofiarę w całości, niż ryzykować, że ktoś inny uszczknie choć kęs z trudem zdobytego posiłku.</p>",
             "skills": {
                 "stealth": {
                     "special": {
@@ -524,19 +524,19 @@
                     "name": "Szczęki"
                 },
                 "Megalania Venom": {
-                    "name": "Megalania Venom",
-                    "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:25]</p>\n<p><strong>Maximum Duration</strong> 6 rounds</p>\n<p><strong>Stage 1</strong> @Damage[1d6[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} (1 round)</p>\n<p><strong>Stage 2</strong> @Damage[2d6[poison]] damage, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2}, and @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} (1 round)</p>\n<p><strong>Stage 3</strong> @Damage[2d6[poison]] damage, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 3}, and @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} (1 round)</p>"
+                    "name": "Jad Megalanii",
+                    "description": "<p><strong>Rzut obronny</strong> @Check[fortitude|dc:25]</p>\n<p><strong>Maksymalny czas trwania</strong> 6 rund</p>\n<p><strong>Stadium 1</strong> @Damage[1d6[poison]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} (1 runda)</p>\n<p><strong>Stadium 2</strong> @Damage[2d6[poison]] obrażeń, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} i @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} (1 runda)</p>\n<p><strong>Stadium 3</strong> @Damage[2d6[poison]] obrażeń, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 3} i @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} (1 runda)</p>"
                 },
                 "Swallow Whole": {
                     "name": "Połknięcie w Całości",
-                    "description": "<p>Large, @Damage[(2d10+7)[bludgeoning]], Rupture 16</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.SwallowWhole]</p>"
+                    "description": "<p>Duży, @Damage[(2d10+7)[bludgeoning]], Rozerwanie 16</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.SwallowWhole]</p>"
                 }
             }
         },
         "Baron Utomo (3-4)": {
             "name": "Baron Utomo (3-4)",
             "tokenName": "Baron Utomo",
-            "languagesDetails": "shark commune 150 feet",
+            "languagesDetails": "więź z rekinami 150 stóp",
             "skills": {
                 "athletics": {
                     "special": {
@@ -560,27 +560,27 @@
                     "name": "Włócznia"
                 },
                 "Shark Commune 150 feet": {
-                    "name": "Shark Commune 150 feet",
-                    "description": "<p>The sea devil can communicate telepathically with sharks within range. It can communicate only simple concepts like \"come,\" \"guard,\" or \"attack.\"</p>"
+                    "name": "Więź z Rekinami 150 stóp",
+                    "description": "<p>Morski diabeł może porozumiewać się telepatycznie z rekinami w zasięgu. Potrafi przekazywać jedynie proste komunikaty, takie jak „chodź”, „pilnuj” czy „atakuj”.</p>"
                 },
                 "Wavesense 30 feet": {
-                    "name": "Wavesense 30 feet"
+                    "name": "Wyczucie Fal 30 stóp"
                 },
                 "Blood Frenzy": {
                     "name": "Krwawy Szał",
-                    "description": "<p><strong>Requirements</strong> The sea devil is not @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} or already in a frenzy</p>\n<p><strong>Trigger</strong> The sea devil deals bleed damage to a living creature.</p><hr /><p><strong>Effect</strong> The sea devil flies into a frenzy that lasts 1 minute. While frenzied, the sea devil gains a +1 status bonus to attack rolls with its claws and jaws, gains a +4 status bonus to damage rolls with its claws and jaws, gains 11 temporary HP until the end of the frenzy, and takes a -2 status penalty to AC. The sea devil can't voluntarily stop its frenzy. After its frenzy, the sea devil is @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony}.</p>",
+                    "description": "<p><strong>Wymagania</strong> Morski diabeł nie ma stanu @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} ani nie jest już w szale.</p>\n<p><strong>Wyzwalacz</strong> Morski diabeł zadaje żywemu stworzeniu obrażenia od krwawienia.</p><hr /><p><strong>Efekt</strong> Morski diabeł wpada w szał na 1 minutę. W szale zyskuje premię statusową +1 do rzutów na atak i premię statusową +4 do rzutów na obrażenia pazurami i szczękami, a także 11 tymczasowych PW do końca szału. Ponosi przy tym karę statusową –2 do KP. Morski diabeł nie może dobrowolnie przerwać szału. Gdy szał się kończy, morski diabeł zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony}.</p>",
                     "selfEffect": "Efekt: Krwawy Szał"
                 },
                 "Bloodletting": {
                     "name": "Upuszczanie Krwi",
-                    "description": "<p>When the sea devil deals piercing or slashing damage, it also deals @Damage[1d4[bleed]] if the target was @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} or if the attack was a critical hit.</p>"
+                    "description": "<p>Kiedy morski diabeł zadaje obrażenia kłute lub cięte, zadaje też @Damage[1d4[bleed]], jeśli cel miał stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} lub jeśli atak był trafieniem krytycznym.</p>"
                 }
             }
         },
         "Baron Utomo (5-6)": {
             "name": "Baron Utomo (5-6)",
             "tokenName": "Baron Utomo",
-            "languagesDetails": "shark commune 150 feet",
+            "languagesDetails": "więź z rekinami 150 stóp",
             "skills": {
                 "athletics": {
                     "special": {
@@ -604,24 +604,24 @@
                     "name": "Włócznia"
                 },
                 "Shark Commune 150 feet": {
-                    "name": "Shark Commune 150 feet",
-                    "description": "<p>The sea devil can communicate telepathically with sharks within range. It can communicate only simple concepts like \"come,\" \"guard,\" or \"attack.\"</p>"
+                    "name": "Więź z Rekinami 150 stóp",
+                    "description": "<p>Morski diabeł może porozumiewać się telepatycznie z rekinami w zasięgu. Potrafi przekazywać jedynie proste komunikaty, takie jak „chodź”, „pilnuj” czy „atakuj”.</p>"
                 },
                 "Wavesense 30 feet": {
-                    "name": "Wavesense 30 feet"
+                    "name": "Wyczucie Fal 30 stóp"
                 },
                 "Blood Frenzy": {
                     "name": "Krwawy Szał",
-                    "description": "<p><strong>Requirements</strong> The sea devil is not @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} or already in a frenzy</p>\n<p><strong>Trigger</strong> The sea devil deals bleed damage to a living creature.</p><hr /><p><strong>Effect</strong> The sea devil flies into a frenzy that lasts 1 minute. While frenzied, the sea devil gains a +1 status bonus to attack rolls with its claws and jaws, gains a +4 status bonus to damage rolls with its claws and jaws, gains 15 temporary HP until the end of the frenzy, and takes a -2 status penalty to AC. The sea devil can't voluntarily stop its frenzy. After its frenzy, the sea devil is @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony}.</p>",
+                    "description": "<p><strong>Wymagania</strong> Morski diabeł nie ma stanu @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} ani nie jest już w szale.</p>\n<p><strong>Wyzwalacz</strong> Morski diabeł zadaje żywemu stworzeniu obrażenia od krwawienia.</p><hr /><p><strong>Efekt</strong> Morski diabeł wpada w szał na 1 minutę. W szale zyskuje premię statusową +1 do rzutów na atak i premię statusową +4 do rzutów na obrażenia pazurami i szczękami, a także 15 tymczasowych PW do końca szału. Ponosi przy tym karę statusową –2 do KP. Morski diabeł nie może dobrowolnie przerwać szału. Gdy szał się kończy, morski diabeł zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony}.</p>",
                     "selfEffect": "Efekt: Krwawy Szał"
                 },
                 "Bloodletting": {
                     "name": "Upuszczanie Krwi",
-                    "description": "<p>When the sea devil deals piercing or slashing damage, it also deals @Damage[1d4[bleed]] if the target was @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} or if the attack was a critical hit.</p>"
+                    "description": "<p>Kiedy morski diabeł zadaje obrażenia kłute lub cięte, zadaje też @Damage[1d4[bleed]], jeśli cel miał stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} lub jeśli atak był trafieniem krytycznym.</p>"
                 },
                 "Hateful Tide": {
-                    "name": "Hateful Tide",
-                    "description": "<p><strong>Requirements</strong> The sea devil baron is in a blood frenzy.</p>\n<hr />\n<p><strong>Effect</strong> The sea devil baron unleashes a whirlwind of attacks against its foes, making a single melee Strike with its claws or jaws against each opponent within reach.</p>"
+                    "name": "Fala Nienawiści",
+                    "description": "<p><strong>Wymagania</strong> Baron morskich diabłów jest w Krwawym Szale.</p>\n<hr />\n<p><strong>Efekt</strong> Baron morskich diabłów zasypuje wrogów gradem ciosów, wykonując po jednym Ataku wręcz pazurami lub szczękami przeciwko każdemu przeciwnikowi w zasięgu.</p>"
                 }
             }
         },
@@ -652,15 +652,15 @@
                     "name": "Telepatia (dotyk)"
                 },
                 "Abyssal Knowledge": {
-                    "name": "Abyssal Knowledge",
+                    "name": "Wiedza Otchłani",
                     "description": "<p>When a quasit offers Aid for an Arcana or Religion check, it gets the critical success result on any success and gets the critical failure result on any failure.</p>"
                 },
                 "Virtue Aversion": {
-                    "name": "Virtue Aversion",
-                    "description": "<p>The quasit's link to a mortal soul gave it birth, but it presents a vulnerability. Once per round, a creature can present an object related to something virtuous or good in the life of the quasit's creator (such as a beloved daughter's doll) as an Interact action to automatically deal the quasit @Damage[2d6[mental]] damage.</p>"
+                    "name": "Awersja do Cnoty",
+                    "description": "<p>Więź ze śmiertelną duszą dała quasitowi życie, lecz jest też jego słabym punktem. Raz na rundę stworzenie może w ramach akcji Interakcja pokazać quasitowi przedmiot związany z czymś szlachetnym lub dobrym w życiu jego twórcy (np. lalkę ukochanej córki), by automatycznie zadać quasitowi @Damage[2d6[mental]] obrażeń.</p>"
                 },
                 "Abyssal Healing": {
-                    "name": "Abyssal Healing",
+                    "name": "Leczenie z Otchłani",
                     "description": "<p><strong>Frequency</strong> once per round</p><hr /><p><strong>Effect</strong> The quasit restores @Damage[1d6[healing]] Hit Points to itself.</p>"
                 },
                 "Barrow Quasit Venom": {
@@ -811,12 +811,12 @@
                     "name": "Wyczucie Dusz 60 stóp"
                 },
                 "Boneshatter": {
-                    "name": "Boneshatter",
+                    "name": "Pęknięcie Kości",
                     "description": "<p><strong>Trigger</strong> The ravener husk takes bludgeoning damage</p><hr />\n<p><strong>Effect</strong> The ravener's brittle bones shatter, spraying bone shards everywhere. Every creature within a @Template[emanation|distance:10]{10-foot emanation} of the ravener husk takes @Damage[6d6[piercing]|options:area-damage] damage (@Check[reflex|dc:27|basic|options:area-effect] save).</p>"
                 },
                 "Frightful Presence": {
                     "name": "Przerażająca Obecność",
-                    "description": "<p>90 feet. @Check[will|dc:27|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
+                    "description": "<p>90 stóp. @Check[will|dc:27|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
                 },
                 "Breath Weapon": {
                     "name": "Zionięcie",
@@ -826,7 +826,7 @@
         },
         "Brittle Skeletal Horse": {
             "name": "Brittle Skeletal Horse",
-            "tokenName": "Skeletal Horse",
+            "tokenName": "Koń Szkieletowy",
             "publicNotes": "<p>Szkieletowe konie są czasem wykorzystywane jako wierzchowce przez innych nieumarłych lub potwory.</p>\n<hr />\n<p>Szkielety, stworzone z kości połączonych nekromancją, są jednymi z najczęstszych rodzajów nieumarłych, nawiedzających stare lochy i zapomniane cmentarze.</p>",
             "blurb": "Variant skeletal horse",
             "hpDetails": "leczenie pustką",
@@ -836,11 +836,11 @@
                 },
                 "Gallop": {
                     "name": "Galop",
-                    "description": "<p>Koń Biegnie dwa razy, a jego Szybkość wzrasta o 10 stóp.</p>"
+                    "description": "<p>Koń wykonuje dwa Biegi, a jego Szybkość podczas tych Biegów wzrasta o 10 stóp.</p>"
                 },
                 "Undead Steed": {
                     "name": "Nieumarły Rumak",
-                    "description": "<p>Nieumarli i sprzymierzone z nimi istoty mogą @UUID[Compendium.pf2e.actionspf2e.Item.q9nbyIF0PEBqMtYe]{Rozkazywać} szkieletowym rumakiem bez konieczności wykonywania testu umiejętności.</p>"
+                    "description": "<p>Nieumarli i sprzymierzone z nimi stworzenia mogą @UUID[Compendium.pf2e.actionspf2e.Item.q9nbyIF0PEBqMtYe]{rozkazywać} szkieletowemu rumakowi bez testu umiejętności.</p>"
                 }
             }
         },
@@ -1035,11 +1035,11 @@
                     "name": "Szczypce"
                 },
                 "Scuttle": {
-                    "name": "Scuttle",
-                    "description": "<p><strong>Trigger</strong> A creature that the giant crab can see targets the crab with an attack</p>\n<hr />\n<p><strong>Effect</strong> The giant crab scuttles to the side and gains a +2 circumstance bonus to AC against the triggering attack. After the attack resolves, the crab can Stride up to its speed in a straight line as part of the reaction.</p>"
+                    "name": "Odskok w Bok",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie, które olbrzymi krab widzi, obiera go za cel ataku.</p>\n<hr />\n<p><strong>Efekt</strong> Olbrzymi krab umyka w bok i zyskuje premię okolicznościową +2 do KP przeciwko temu atakowi. Po rozpatrzeniu ataku krab może w ramach tej reakcji wykonać Bieg w linii prostej na odległość do swojej Szybkości.</p>"
                 },
                 "Vulnerable to Prone": {
-                    "name": "Vulnerable to Prone",
+                    "name": "Podatność na Przewrócenie",
                     "description": "<p>If a creature critically succeeds at a check to @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Przewracanie} the giant crab, the crab is flipped over onto its back in addition to the usual effects. A giant crab flipped onto its back has a particularly hard time defending itself; instead of taking the normal -2 circumstance penalty to AC for being @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}, it takes a -4 circumstance penalty to AC.</p>",
                     "rules": {
                         "0": {
@@ -1233,7 +1233,7 @@
             "descriptionHazard": "<p>The equilibrium of the brown mold and lava river is disturbed, creating bubbles of molten stone that burst and spew burning debris.</p>",
             "items": {
                 "Boil": {
-                    "name": "Boil",
+                    "name": "Wrzenie",
                     "description": "<p><strong>Trigger</strong> A creature disturbs the mold, typically by walking through it</p>\n<hr />\n<p><strong>Effect</strong> The hazard makes a spatter attack against the triggering creature, and then rolls initiative as the lava begins to bubble.</p>"
                 },
                 "Spatter": {
@@ -1255,7 +1255,7 @@
             "descriptionHazard": "<p>The equilibrium of the brown mold and lava river is disturbed, creating bubbles of molten stone that burst and spew burning debris.</p>",
             "items": {
                 "Boil": {
-                    "name": "Boil",
+                    "name": "Wrzenie",
                     "description": "<p><strong>Trigger</strong> A creature disturbs the mold, typically by walking through it</p>\n<hr />\n<p><strong>Effect</strong> The hazard makes a spatter attack against the triggering creature, and then rolls initiative as the lava begins to bubble.</p>"
                 },
                 "Spatter": {
@@ -1324,10 +1324,10 @@
                     "description": "<p>Clouded Quartz can see perfectly through wind and water. She never takes penalties to Perception from wind, rain, fog, or other precipitation, or from looking through water or being underwater, and such conditions don't cause anything to be @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} from her.</p>"
                 },
                 "Regeneration 20 (Deactivated by Acid or Sonic)": {
-                    "name": "Regeneration 20 (Deactivated by Acid or Sonic)"
+                    "name": "Regeneracja 20 (wyłączana przez kwas lub obrażenia dźwiękowe)"
                 },
                 "Sunlight Petrification": {
-                    "name": "Sunlight Petrification",
+                    "name": "Skamienienie w Słońcu",
                     "description": "<p>If exposed to direct sunlight, Clouded Quartz immediately becomes @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} and can't use reactions or Trample. The slowed value increases by 1 each time she ends her turn in sunlight. If Clouded Quartz's actions are reduced to 0 in this way, she becomes @UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{Spetryfikowany} until she spends at least 1 minute in darkness. Spells like @UUID[Compendium.pf2e.spells-srd.Item.a3aQxCpoj1q1NQxC]{Słoneczny Wybuch} that create magical sunlight cannot petrify Clouded Quartz, but she's slowed 1 for [[/gmr 1d4 #rounds]]{1d4 rounds} after being exposed to such an effect.</p>"
                 },
                 "Rend": {
@@ -1405,10 +1405,10 @@
                     "description": "<p>Clouded Quartz can see perfectly through wind and water. She never takes penalties to Perception from wind, rain, fog, or other precipitation, or from looking through water or being underwater, and such conditions don't cause anything to be @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} from her.</p>"
                 },
                 "Regeneration 20 (Deactivated by Acid or Sonic)": {
-                    "name": "Regeneration 20 (Deactivated by Acid or Sonic)"
+                    "name": "Regeneracja 20 (wyłączana przez kwas lub obrażenia dźwiękowe)"
                 },
                 "Sunlight Petrification": {
-                    "name": "Sunlight Petrification",
+                    "name": "Skamienienie w Słońcu",
                     "description": "<p>If exposed to direct sunlight, Clouded Quartz immediately becomes @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} and can't use reactions or Trample. The slowed value increases by 1 each time she ends her turn in sunlight. If Clouded Quartz's actions are reduced to 0 in this way, she becomes @UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{Spetryfikowany} until she spends at least 1 minute in darkness. Spells like @UUID[Compendium.pf2e.spells-srd.Item.a3aQxCpoj1q1NQxC]{Słoneczny Wybuch} that create magical sunlight cannot petrify Clouded Quartz, but she is slowed 1 for [[/gmr 1d4 #rounds]]{1d4 rounds} after being exposed to such an effect.</p>"
                 },
                 "Rend": {
@@ -1423,12 +1423,12 @@
         },
         "Cobbleswarm (B5)": {
             "name": "Cobbleswarm (B5)",
-            "tokenName": "Cobbleswarm",
+            "tokenName": "Rój Brukowców",
             "publicNotes": "<p>Cobble mites resemble squarish stones a few inches across with mouths like split geodes. Though indolent and harmless alone, they're dangerous in large groups.</p>\n<hr />\n<p>Busy road builders might unknowingly use cobble mites in construction.</p>",
             "sensesDetails": "(imprecise) 80 feet",
             "items": {
                 "Tremorsense (Precise) 40 feet, (Imprecise) 80 feet": {
-                    "name": "Wyczucie Drgań (Precyzyjne) 40 stóp, (Nieprecyzyjne) 80 stóp",
+                    "name": "Wyczucie Drgań (precyzyjne) 40 stóp, (nieprecyzyjne) 80 stóp",
                     "description": "<p>A cobbleswarm's tremorsense is a precise sense out to 40 feet and an imprecise sense out to 80 feet. A cobbleswarm can't sense anything beyond the range of its tremorsense.</p>"
                 },
                 "Clutching Cobbles": {
@@ -1441,7 +1441,7 @@
                 },
                 "Pummeling Assault": {
                     "name": "Grad Uderzeń",
-                    "description": "<p>Każdy wróg w przestrzeni roju otrzymuje @Damage[2d4[bludgeoning]] obrażeń (@Check[reflex|dc:17|basic] rzut obronny).</p>"
+                    "description": "<p>Każdy wróg na obszarze zajmowanym przez rój brukowców otrzymuje @Damage[2d4[bludgeoning]] obrażeń (@Check[reflex|dc:17|basic]).</p>"
                 }
             }
         },
@@ -1674,7 +1674,7 @@
                     "name": "Wyczucie Dusz 60 stóp"
                 },
                 "Boneshatter": {
-                    "name": "Boneshatter",
+                    "name": "Pęknięcie Kości",
                     "description": "<p><strong>Trigger</strong> The ravener husk takes bludgeoning damage</p><hr />\n<p><strong>Effect</strong> The ravener's brittle bones shatter, spraying bone shards everywhere. Every creature within a @Template[emanation|distance:10] of the ravener husk takes @Damage[5d6[piercing]|options:area-damage] damage (@Check[reflex|dc:25|basic|options:area-effect] save).</p>"
                 },
                 "Frightful Presence": {
@@ -2025,7 +2025,7 @@
                 },
                 "Mark Quarry": {
                     "name": "Naznaczenie Ofiary",
-                    "description": "<p>Pełzająca ręka może zostać przypisana do ofiary poprzez namaszczenie jej kroplą krwi ofiary. Jeśli dłoń kiedykolwiek nie ma zwierzyny, automatycznie zyskuje następną istotę, którą zrani, jako swoją zwierzynę. Ręka zyskuje premię okoliczności +1 do testów Percepcji, gdy @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szuka} swojej zwierzyny, aby wykonać test Przetrwania, gdy @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Tropi} swoją zwierzynę, a także rzuty na obrażenia, gdy trafia swoją zwierzynę.</p>",
+                    "description": "<p>Pełzającej ręce można wyznaczyć ofiarę, namaszczając rękę kroplą krwi tej ofiary. Jeśli ręka nie ma wyznaczonej ofiary, automatycznie staje się nią następne stworzenie, któremu zada obrażenia. Ręka zyskuje premię okolicznościową +1 do testów Percepcji w ramach akcji @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukanie}, testów Przetrwania w ramach akcji @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Tropienie} oraz rzutów na obrażenia Ataków przeciwko ofierze. Premia do testów dotyczy tylko poszukiwania i tropienia tej ofiary.</p>",
                     "rules": {
                         "0": {
                             "label": "Target is Marked Quarry"
@@ -2264,7 +2264,7 @@
                     "description": "<p>Drandle Dreng deals an extra 2d6 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} creatures.</p>"
                 },
                 "Tumble Behind": {
-                    "name": "Przeturlanie za plecy",
+                    "name": "Przetoczenie za Plecy",
                     "description": "<p>When Drandle Dreng successfully @UUID[Compendium.pf2e.actionspf2e.Item.21WIfSu7Xd7uKqV8]{Tumbles Through}, the foe whose space he passed through is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} against the next attack he makes before the end of his turn.</p>"
                 },
                 "Pathfinder Society Lore": {
@@ -2324,7 +2324,7 @@
                     "description": "<p>Drandle Dreng deals an extra 2d6 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} creatures.</p>"
                 },
                 "Tumble Behind": {
-                    "name": "Przeturlanie za plecy",
+                    "name": "Przetoczenie za Plecy",
                     "description": "<p>When Drandle Dreng successfully @UUID[Compendium.pf2e.actionspf2e.Item.21WIfSu7Xd7uKqV8]{Tumbles Through}, the foe whose space he passed through is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} against the next attack he makes before the end of his turn.</p>"
                 },
                 "Pathfinder Society Lore": {
@@ -2370,11 +2370,11 @@
                     "name": "Pięść"
                 },
                 "The Sea's Revenge": {
-                    "name": "The Sea's Revenge",
+                    "name": "Zemsta Morza",
                     "description": "<p>A creature that slays a draugr is subjected to a @UUID[Compendium.pf2e.spells-srd.Item.z2mfh3oPnfYqXflY]{Klątwa Marynarza} spell with a save DC of 20. The curse ends if the draugr is buried in a calm sea or after 1 week passes.</p>"
                 },
                 "Grotesque Gift": {
-                    "name": "Grotesque Gift",
+                    "name": "Makabryczny Dar",
                     "description": "<p>A draugr's attacks spatter their targets with rancid flesh and rotting seaweed. A creature damaged by a draugr's Strike must succeed at a @Check[fortitude|dc:18] save or become @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical failure).</p>"
                 },
                 "Swipe": {
@@ -2453,7 +2453,7 @@
         },
         "Ember Fox (PFS 2-14)": {
             "name": "Ember Fox (PFS 2-14)",
-            "tokenName": "Ember Fox",
+            "tokenName": "Żarzący się Lis",
             "publicNotes": "<p>Ember foxes resemble their canid namesakes, save for the flames that make their fur and the tips of their long whiskers flicker and glow.</p>",
             "languagesDetails": "(nie mówi w żadnym języku)",
             "items": {
@@ -2461,8 +2461,8 @@
                     "name": "Szczęki"
                 },
                 "Cloak in Embers": {
-                    "name": "Cloak in Embers",
-                    "description": "<p><strong>Trigger</strong> An adjacent ally is targeted by an effect that deals fire damage</p><hr /><p><strong>Effect</strong> The ember fox drapes itself across its ally, granting the ally fire resistance 10 against the incoming attack.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.ZAEn7KA7Vdb1ruIr]{Effect: Cloak in Embers}</p>"
+                    "name": "Płaszcz Żaru",
+                    "description": "<p><strong>Wyzwalacz</strong> Sąsiadujący sojusznik staje się celem efektu zadającego obrażenia od ognia.</p><hr /><p><strong>Efekt</strong> Żarzący się lis owija się wokół sojusznika, zapewniając mu odporność 10 na ogień przeciwko nadchodzącemu atakowi.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.ZAEn7KA7Vdb1ruIr]{Efekt: Płaszcz Żaru}</p>"
                 }
             }
         },
@@ -2772,12 +2772,12 @@
                     "description": "<p>Each time an adjacent creature deals slashing or piercing damage to the brimorak, the attacker is sprayed with the brimorak's boiling blood, which deals @Damage[3d4[fire]] damage (@Check[reflex|dc:22|basic] save).</p>"
                 },
                 "Extinguishing Aversion": {
-                    "name": "Wygaszanie Odrazy",
-                    "description": "<p>Oblanie brimoraka wodą, zwykłą lub pochodzącą z efektu wody, nie powoduje żadnych obrażeń fizycznych, ale zadaje @Damage[3d6[mental]] obrażeń. Całkowite zanurzenie brimoraka w wodzie zadaje @Damage[5d6[mental]] obrażeń na rundę.</p>"
+                    "name": "Awersja do Gaszenia",
+                    "description": "<p>Oblanie brimoraka wodą, czy to zwykłą, czy pochodzącą z efektu wodnego, nie wyrządza czartowi fizycznej krzywdy, ale zadaje @Damage[3d6[mental]] obrażeń. Całkowite zanurzenie brimoraka w wodzie zadaje mu @Damage[5d6[mental]] obrażeń na rundę.</p>"
                 },
                 "Smoke Vision": {
                     "name": "Widzenie przez Dym",
-                    "description": "<p>Dym nie osłabia wzroku brimoraka; ignoruje on stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} od dymu.</p>"
+                    "description": "<p>Dym nie utrudnia brimorakowi widzenia. Brimorak ignoruje stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} wynikający z obecności dymu.</p>"
                 },
                 "Breath Weapon": {
                     "name": "Zionięcie",
@@ -2967,7 +2967,7 @@
                     "name": "Regeneracja 10 (wyłączana przez kwas lub ogień)"
                 },
                 "Bloodfire Fever": {
-                    "name": "Bloodfire Fever",
+                    "name": "Gorączka Płonącej Krwi",
                     "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:16]</p>\n<p><strong>Stage 1</strong> carrier with no ill effect (1 day)</p>\n<p><strong>Stage 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} (1 day)</p>\n<p><strong>Stage 3</strong> Enfeebled 1 and @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} (1 day)</p>\n<p><strong>Stage 4</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} and @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} (1 day)</p>\n<p><strong>Stage 5</strong> Enfeebled 2, Clumsy 2, and @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} (1 day)</p>"
                 },
                 "Pack Attack": {
@@ -3250,8 +3250,8 @@
         },
         "Hunting Spider (PFS 2-18)": {
             "name": "Hunting Spider (PFS 2-18)",
-            "tokenName": "Hunting Spider",
-            "publicNotes": "<p>Pająki myśliwskie są najczęstszym rodzajem gigantycznych pająków, choć nie największym.</p>\n<hr />\n<p>Niewiele codziennych szkodników wzbudza tyle strachu, co niesławny pająk.</p>",
+            "tokenName": "Pająk Myśliwski",
+            "publicNotes": "<p>Pająki myśliwskie spotyka się najczęściej spośród wszystkich olbrzymich pająków, choć inne gatunki bywają od nich większe.</p>\n<hr />\n<p>Niewiele pospolitych szkodników budzi równie wielką grozę jak owiany złą sławą pająk.</p>",
             "sensesDetails": "zmysł sieci",
             "items": {
                 "Fangs": {
@@ -3266,11 +3266,11 @@
                 },
                 "Spring Upon Prey": {
                     "name": "Skok na Ofiarę",
-                    "description": "<p><strong>Wymagania</strong> Inicjatywa nie została jeszcze rzucona.</p>\n<p><strong>Wyzwalacz</strong> Stworzenie dotyka sieci pająka myśliwskiego, gdy pająk się na niej znajduje.</p>\n<hr />\n<p><strong>Efekt</strong> Pająk myśliwski automatycznie zauważa stworzenie i Biegnie, Wspina się lub Schodzi po sieci, zanim rzuci inicjatywą.</p>"
+                    "description": "<p><strong>Wymagania</strong> Nie wykonano jeszcze rzutu na inicjatywę.</p>\n<p><strong>Wyzwalacz</strong> Stworzenie dotyka pajęczyny pająka myśliwskiego, gdy pająk na niej przebywa.</p>\n<hr />\n<p><strong>Efekt</strong> Pająk myśliwski automatycznie zauważa stworzenie i przed rzutem na inicjatywę wykonuje Bieg, Wspinanie lub Opuszczanie się po Sieci.</p>"
                 },
                 "Descend on a Web": {
                     "name": "Opuszczanie się po Sieci",
-                    "description": "<p>Pająk myśliwski porusza się prosto w dół do 40 stóp, zawieszony na linie sieci. Może zwisać z sieci lub z niej spaść. Odległość, na jaką opada na pajęczynę, nie liczy się do obrażeń od upadku.</p>\n<p>Istota, która z powodzeniem Atakuje sieć (KP 20, Twardość 3, 5 PW) rozrywa ją, powodując upadek pająka.</p>"
+                    "description": "<p>Pająk myśliwski opuszcza się pionowo na pajęczej nici na odległość do 40 stóp. Może zawisnąć na nici lub ją puścić. Odległości przebytej podczas Opuszczania się po Sieci nie uwzględnia się przy ustalaniu obrażeń od upadku.</p>\n<p>Stworzenie, które trafi nić Atakiem (KP 20, Twardość 3, 5 PW), przerywa ją, a pająk spada.</p>"
                 },
                 "Hunting Spider Venom": {
                     "name": "Jad Pająka Myśliwskiego",
@@ -3340,7 +3340,7 @@
                     "description": "<p>Trudno oprzeć się twoim słodkim słowom. Zaproponuj sposób działania, który wyda się celowi logiczny. Sugestia nie może prowadzić do samozniszczenia ani być w oczywisty sposób sprzeczna z interesem celu. Cel musi wykonać rzut obronny na Wolę.</p>\n<hr /><p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na cel. Cel zdaje sobie sprawę z próby przejęcia nad nim kontroli.</p>\n<p><strong>Sukces</strong> Zaklęcie nie wpływa na cel. Cel uważa, że to była zwykła rozmowa, i nie zdaje sobie sprawy z próby rzucenia na niego zaklęcia.</p>\n<p><strong>Porażka</strong> Cel natychmiast zaczyna stosować się do sugestii. Zaklęcie działa przez 1 minutę. Kończy się wcześniej, jeśli cel doprowadzi do końca konkretne zadanie lub jeśli dalsze działanie groziłoby samozniszczeniem albo innymi oczywistymi szkodami.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale podstawowy czas działania wynosi 1 godzinę.</p>\n<hr /><p><strong>Wzmocnienie (8. ranga)</strong> Możesz obrać za cel do 10 stworzeń.</p>"
                 },
                 "Entangle (At Will)": {
-                    "name": "Oplątanie (do woli)",
+                    "name": "Splątanie (do woli)",
                     "description": "<p>Rośliny w obszarze oplatają stworzenia. Cały obszar staje się trudnym terenem. W każdej rundzie stworzenie rozpoczynające turę w obszarze musi wykonać rzut obronny na Refleks. W razie porażki otrzymuje karę okolicznościową –10 stóp do wszystkich Szybkości, dopóki nie opuści obszaru. W razie krytycznej porażki zyskuje również stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} na 1 rundę. Aby usunąć te efekty, stworzenie może spróbować się Uwolnić przeciwko ST Oplątania.</p>"
                 },
                 "Fungal Infestation": {
@@ -3403,7 +3403,7 @@
                     "description": "<p>W ciągu minuty sprawiasz, że z ziemi wyrasta gęsta ściana ciernistych krzewów. Biegnie w linii prostej i ma 5 stóp grubości, do 60 stóp długości oraz 10 stóp wysokości. Musisz ją utworzyć w nieprzerwanej wolnej przestrzeni, tak aby jej krawędzie nie przecinały żadnych stworzeń ani przedmiotów. W przeciwnym razie zaklęcie przepada. Ściana stoi pionowo. Jeśli chcesz, może być krótsza lub niższa. Wszystko po obu stronach ściany ma osłonę przed stworzeniami po przeciwnej stronie. Pola zajęte przez ścianę stanowią trudny teren. Za każdą akcję ruchu, w ramach której stworzenie wchodzi na co najmniej jedno z tych pól, otrzymuje ono 3k4 obrażeń kłutych.</p>\n<p>Każdy odcinek o wymiarach 5 × 5 stóp ma KP 10, Twardość 10 i 20 PW oraz niewrażliwość na trafienia krytyczne i obrażenia precyzyjne. Przez zniszczony odcinek można swobodnie przechodzić.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Liczba PW każdego odcinka ściany wzrasta o 5, a obrażenia kłute o 1k4.</p>"
                 },
                 "Entangle (At Will)": {
-                    "name": "Oplątanie (do woli)",
+                    "name": "Splątanie (do woli)",
                     "description": "<p>Rośliny w obszarze oplatają stworzenia. Cały obszar staje się trudnym terenem. W każdej rundzie stworzenie rozpoczynające turę w obszarze musi wykonać rzut obronny na Refleks. W razie porażki otrzymuje karę okolicznościową –10 stóp do wszystkich Szybkości, dopóki nie opuści obszaru. W razie krytycznej porażki zyskuje również stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} na 1 rundę. Aby usunąć te efekty, stworzenie może spróbować się Uwolnić przeciwko ST Oplątania.</p>"
                 },
                 "Fungal Infestation (At Will)": {
@@ -3469,7 +3469,7 @@
                 },
                 "Tinker": {
                     "name": "Majsterkowanie",
-                    "description": "<p>Grupa sześciu jinkinów może pracować razem przez godzinę, aby obłożyć przedmiot klątwą w zasięgu 60 stóp. Proces ten jest długotrwały, ale nie rzuca się w oczy i może zostać wykonany podczas @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrycia}. Jinkinowie wolą używać tej umiejętności na magicznych przedmiotach. Klątwa sprawia, że przedmiot jest zawodny (@Check[flat|dc:5] test lub strata akcji na Interakcję lub Aktywację przedmiotu), dodaje dziwaczne wymagania do użycia przedmiotu lub nakłada inną klątwę podobnego kalibru.</p>"
+                    "description": "<p>Sześć jinkinów może wspólnie w ciągu godziny obłożyć klątwą przedmiot w promieniu 60 stóp. Choć proces ten jest długotrwały, nie rzuca się w oczy i można go przeprowadzić podczas @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrywania}. Jinkiny najchętniej używają tej zdolności na przedmiotach magicznych. Klątwa może sprawić, że przedmiot stanie się zawodny (przy każdej próbie Interakcji z przedmiotem lub jego Aktywacji trzeba wykonać @Check[flat|dc:5], a przy porażce akcja przepada), uzależnić jego użycie od spełnienia osobliwego warunku lub przynieść inny równie uciążliwy skutek.</p>"
                 }
             }
         },
@@ -3724,7 +3724,7 @@
         },
         "Lion (PFS 2-13)": {
             "name": "Lion (PFS 2-13)",
-            "tokenName": "Lion",
+            "tokenName": "Lew",
             "publicNotes": "<p>Lions are cooperative hunters, ambushing dangerous prey in groups of lionesses that work in tandem to trap and kill their prey. Male lions are typically larger, with long manes, and when they hunt, they tend to do so on their own.</p>\n<hr />\n<p>Few predators of the natural world can match the cat's talent for stalking and stealth.</p>",
             "items": {
                 "Jaws": {
@@ -3735,15 +3735,15 @@
                 },
                 "Pack Attack": {
                     "name": "Grupowy Atak",
-                    "description": "<p>Lew zadaje 1k4 dodatkowe obrażenia każdej istocie, która znajduje się w zasięgu co najmniej dwóch sojuszników lwa.</p>"
+                    "description": "<p>Lew zadaje dodatkowe 1k4 obrażeń każdemu stworzeniu w zasięgu wręcz co najmniej dwóch swoich sojuszników.</p>"
                 },
                 "Pounce": {
                     "name": "Doskok",
-                    "description": "<p>Lew wykonuje Bieg i przeprowadza Atak na końcu tego ruchu. Jeśli lew rozpoczął tę akcję będąc @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty}, pozostaje ukryty aż do momentu wykonania Ataku wynikającego z tej zdolności.</p>"
+                    "description": "<p>Lew wykonuje Bieg, a na koniec ruchu Atak. Jeśli lew miał na początku tej akcji stan @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty}, zachowuje go do zakończenia Ataku wykonywanego w ramach tej zdolności.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Lew zadaje 1k6 dodatkowych obrażeń precyzyjnych @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} istotom.</p>"
+                    "description": "<p>Lew zadaje dodatkowe 1k6 obrażeń precyzyjnych stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
                 }
             }
         },
@@ -4385,7 +4385,7 @@
         },
         "Mutated Trollhound": {
             "name": "Mutated Trollhound",
-            "tokenName": "Trollhound",
+            "tokenName": "Ogar Trolli",
             "publicNotes": "<p>Trollhounds are squat, slavering beasts akin to trolls in canine form. Requiring vast quantities of meat to fuel their regenerative metabolisms, packs of wild trollhounds prowl the foothills of regions where trolls dwell, their voracious hunger driving them to slaughter and consume any prey they encounter. In some regions, trolls breed trollhounds as pets, utilizing the trollhounds' keen sense of smell to aid in the hunt.</p>\n<p>Covered in fetid, weeping sores, trollhounds are carriers of a debilitating contagion known as bloodfire fever. Creatures that contract the disease through the bite of a trollhound experience deep internal pain, as if their blood were on fire. Additional symptoms include loss of muscle coordination, pus-filled blisters, and overall lethargy and fatigue. Other than suffering from skin irritation, both trolls and trollhounds are immune to the major effects of the disease.</p>\n<p>Trollhounds are fearless on the hunt and in combat, relying on their ability to regenerate to carry them through. Not even the threat of fire is enough to repel them, as the beasts don't recognize the danger it represents. Nevertheless, fire is one of the most effective tools in combating trollhounds; canny hunters know to burn every last remnant of a supposedly slain trollhound, for their regenerative powers are potent indeed.</p>\n<p>While trolls themselves have had great success in domesticating, training, and even befriending trollhounds, the same cannot be said for other would-be masters. Whether impeded by constant exposure to trollhounds' diseased slobber, their ravenous hunger that never seems to be fully sated, or simply their foul personality and quick-to-bite temperament, most attempts to use trollhounds in place of more reliable guardians end in pain, misery, and a pack of feral trollhounds escaping into the hinterlands. Left to their own devices, a pack of escaped trollhounds can breed relatively quickly, and it can take less than a year for a small pack to multiply into a significant threat to the countryside. Best to leave the trollhounds to the trolls, as they say!</p>",
             "hpDetails": "regeneracja 15 (wyłączana przez kwas lub ogień)",
             "items": {
@@ -4396,12 +4396,12 @@
                     "name": "Regeneracja 15 (wyłączana przez kwas lub ogień)"
                 },
                 "Bloodfire Fever": {
-                    "name": "Bloodfire Fever",
+                    "name": "Gorączka Płonącej Krwi",
                     "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:20]</p>\n<p><strong>Stage 1</strong> carrier with no ill effect (1 day)</p>\n<p><strong>Stage 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} (1 day)</p>\n<p><strong>Stage 3</strong> Enfeebled 1 and @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} (1 day)</p>\n<p><strong>Stage 4</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} and @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} (1 day)</p>\n<p><strong>Stage 5</strong> Enfeebled 2, Clumsy 2, and @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} (1 day)</p>"
                 },
                 "Pack Attack": {
                     "name": "Grupowy Atak",
-                    "description": "<p>The trollhound deals an extra 1d6 damage to any creature within reach of at least two of the trollhound's allies.</p>"
+                    "description": "<p>Ogar trolli zadaje dodatkowo 1k6 obrażeń każdemu stworzeniu w zasięgu co najmniej dwóch sojuszników ogara.</p>"
                 }
             }
         },
@@ -4448,7 +4448,7 @@
         },
         "Ogre Spider (PFS 2-18)": {
             "name": "Ogre Spider (PFS 2-18)",
-            "tokenName": "Ogre Spider",
+            "tokenName": "Ogrowy Pająk",
             "publicNotes": "<p>Te przerażające stworzenia dorastają do rozmiarów słoni. Oczy osadzone nad szerokimi szczękoczułkami przywodzą na myśl wykrzywioną w szyderczym grymasie twarz ogra. Same ogry uważają oblicza ogrzych pająków za jednocześnie zabawne i urocze, lecz próby oswojenia ich zwykle kończą się śmiercią ogrów i sutym posiłkiem pająków.</p>",
             "sensesDetails": "zmysł sieci",
             "items": {
@@ -4460,15 +4460,15 @@
                 },
                 "Web Sense": {
                     "name": "Zmysł Sieci",
-                    "description": "<p>Ogrowy pająk posiada nieprecyzyjne @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.j2wsK6IsW5yMW1jW]{Wyczucie Drgań}, wykrywając dzięki wibracjom istoty dotykające jego sieci.</p>"
+                    "description": "<p>Ogrowy pająk ma nieprecyzyjne @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.j2wsK6IsW5yMW1jW]{Wyczucie Drgań}, które pozwala mu wykrywać drgania wywołane przez stworzenia dotykające jego pajęczyny.</p>"
                 },
                 "Eerie Flexibility": {
                     "name": "Niesamowita Elastyczność",
                     "description": "<p>Ogrowy pająk może przeciskać się przez wąskie przestrzenie tak, jakby był istotą o dużych rozmiarach. Podczas @UUID[Compendium.pf2e.actionspf2e.Item.kMcV8e5EZUxa6evt]{Przeciskania się}, może poruszać się z pełną prędkością.</p>"
                 },
                 "Ogre Spider Venom": {
-                    "name": "Jad Ogrzego Pająka",
-                    "description": "<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:22]</p><hr /><p><strong>Maksymalny Czas Trwania</strong> 6 rund</p>\n<p><strong>Etap 1</strong> @Damage[1d6[poison]] obrażeń (1 runda)</p>\n<p><strong>Etap 2</strong> 1k6 obrażeń od trucizny, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} i @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 runda)</p>\n<p><strong>Etap 3</strong> @Damage[2d6[poison]] obrażeń, niezdarny 1 i osłabiony 1 (1 runda)</p>\n<p><strong>Etap 4</strong> 2k6 obrażeń od trucizny, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} i @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2} (1 runda)</p>"
+                    "name": "Jad Ogrowego Pająka",
+                    "description": "<p><strong>Rzut obronny</strong> @Check[fortitude|dc:22]</p><hr /><p><strong>Maksymalny czas trwania</strong> 6 rund</p>\n<p><strong>Stadium 1</strong> @Damage[1d6[poison]] obrażeń (1 runda)</p>\n<p><strong>Stadium 2</strong> 1k6 obrażeń od trucizny, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} i @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 runda)</p>\n<p><strong>Stadium 3</strong> @Damage[2d6[poison]] obrażeń, Niezdarny 1 i Osłabiony 1 (1 runda)</p>\n<p><strong>Stadium 4</strong> 2k6 obrażeń od trucizny, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} i @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2} (1 runda)</p>"
                 },
                 "Web Trap": {
                     "name": "Pułapka z Pajęczyny",
@@ -4700,7 +4700,7 @@
                     "name": "Rozmycie (do woli)"
                 },
                 "Detect Alignment (Constant) (Good or Evil Only)": {
-                    "name": "Detect Alignment (Constant) (Good or Evil Only)",
+                    "name": "Wykrycie Charakteru (stałe) (tylko dobro lub zło)",
                     "description": "<p>Twoje oczy rozbłyskują, gdy wyczuwasz aury charakteru. Wybierz chaos, zło, dobro lub praworządność. Wykrywasz aury odpowiadające wybranemu aspektowi charakteru. Dowiadujesz się jedynie, czy są obecne. Możesz pominąć stworzenia i efekty, o których wiesz, że mają taki charakter.</p>\n<p>Aurę charakteru mają tylko stworzenia na poziomie 6. lub wyższym. To ograniczenie nie dotyczy postaci rzucających zaklęcia boskie, nieumarłych ani istot ze Sfery Zewnętrznej.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Poznajesz położenie i siłę każdej aury.</p>"
                 },
                 "Detect Magic (Constant)": {
@@ -4778,7 +4778,7 @@
                     "name": "Rozmycie (do woli)"
                 },
                 "Detect Alignment (Constant) (Good or Evil Only)": {
-                    "name": "Detect Alignment (Constant) (Good or Evil Only)",
+                    "name": "Wykrycie Charakteru (stałe) (tylko dobro lub zło)",
                     "description": "<p>Twoje oczy rozbłyskują, gdy wyczuwasz aury charakteru. Wybierz chaos, zło, dobro lub praworządność. Wykrywasz aury odpowiadające wybranemu aspektowi charakteru. Dowiadujesz się jedynie, czy są obecne. Możesz pominąć stworzenia i efekty, o których wiesz, że mają taki charakter.</p>\n<p>Aurę charakteru mają tylko stworzenia na poziomie 6. lub wyższym. To ograniczenie nie dotyczy postaci rzucających zaklęcia boskie, nieumarłych ani istot ze Sfery Zewnętrznej.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Poznajesz położenie i siłę każdej aury.</p>"
                 },
                 "Detect Magic (Constant)": {
@@ -4869,14 +4869,14 @@
                     "name": "Długi Łuk"
                 },
                 "Sprinkle Pixie Dust": {
-                    "name": "Szczypta Chochlikowego Pyłku",
+                    "name": "Obsypanie Pyłkiem Pixie",
                     "description": "<p>Chochlik posypuje jedną ze swoich strzał szczyptą chochlikowego pyłku. Jeśli chochlik trafi stworzenie tą strzałą przed swoją następną turą, strzała nakłada jeden z następujących efektów specjalnych zamiast zadawać obrażenie. Każdy efekt zależy od rzutu obronnego Woli celu. Przy krytycznym trafieniu cel traktuje rezultat swojego rzutu obronnego jako o jeden stopień gorszy.</p>\n<ul>\n<li><strong>Zauroczenie</strong>@Check[will|dc:21|traits:emotion,enchantment,incapacitation,mental] (emocje, obezwładnienie, mentalny, zaklinanie) Strzała ma efekt zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.vLA0q0WOK2YPuJs6]{Zauroczenie}, z tą różnicą, że cel nie otrzymuje bonusu do swojego rzutu obronnego, jeśli jedynym wrogim działaniem było wystrzelenie strzały przez chochlika a chochlik może zdecydować o przekierowaniu uwielbienia celu w stronę innego stworzenia niż sam chochlik.</li>\n<li><strong>Utrata Pamięci</strong>@Check[will|dc:21|traits:divination,mental]  (mentalny, wróżbiarstwo) W przypadku porażki przy rzucie obronnym cel traci ostatnie 5 minut swojej pamięci.</li>\n<li><strong>Sen</strong>@Check[will|dc:21|traits:enchantment,incapacitation,mental,sleep] (obezwładnienie, mentalny, sen, zaklinanie) Cel doznaje efektów zaklęcia 3. rangi @UUID[Compendium.pf2e.spells-srd.Item.o4lRVTwSxnOOn5vl]{Sen}.</li>\n<li><strong>Podporządkowanie</strong> @Check[will|dc:21|basic|traits:enchantment,mental,nonlethal] (mentalny, nieśmiercionośny, zaklinanie) Cel otrzymuje @Damage[4d6[mental]] obrażeń, w zależności od bazowego rzutu obronnego na Wolę.</li>\n</ul>"
                 }
             }
         },
         "Plague Zombie (PFS 2-15)": {
             "name": "Zombie Plagi (PFS 2-15)",
-            "tokenName": "Plague Zombie",
+            "tokenName": "Zombie Plagi",
             "publicNotes": "<p>Zombie plagi są zarażone ohydnymi infekcjami.</p>\n<hr />\n<p>Jedynym pragnieniem zombie jest pożeranie żywych. Bezmyślne i zawsze zwiastujące śmierć, zombie zatrzymują się tylko wtedy, gdy zostaną zniszczone.</p>",
             "hpDetails": "leczenie pustką",
             "items": {
@@ -5413,7 +5413,7 @@
         },
         "Saddleback Bunyip": {
             "name": "Saddleback Bunyip",
-            "publicNotes": "<p>Bunyips are dangerous aquatic predators that resemble a cross between a shark and a seal. Found in freshwater inlets or saltwater coves worldwide, bunyips hunt where prey is plentiful, often to the consternation of coastal residents and fisherfolk.</p>\n<p>Despite their outlandish appearance and tendency to defend their territory with loud, bellowing roars that echo for great distances, bunyips are very rarely sighted by humanoids, leaving many to question their existence. For hundreds of years, bunyips were widely regarded as nothing more than folk tales, and even now that their existence as a species has been proven, the existence of any particular bunyip in a local area is often met with heavy skepticism. While their limited shapechanging abilities are no doubt a significant part of the reason for this air of mystery, another major factor is that the aquatic creatures rarely hunt humanoids, preferring to eat smaller animals. Most bunyips avoid human contact, except when one wanders too close to their den or favorite hunting spot, at which point the territorial bunyip attacks with swift and terrible ferocity. Many scholars agree that a large number of unexplained disappearances near coastal areas are the result of unreported bunyip aggression.</p>\n<p>In some ports, bunyips have learned that delicious prizes can be had from the chum and garbage discarded by fishing boats and merchant vessels. They lurk close to the shore and carefully choose their victims, plucking them off docks and small boats. These bunyips are particularly careful to keep their true forms hidden, but this does little to dull rumors of monster-infested waters.</p>",
+            "publicNotes": "<p>Bunyipy to niebezpieczne wodne drapieżniki przypominające skrzyżowanie rekina z foką. Można je spotkać w zatoczkach jezior i mórz na całym świecie. Polują tam, gdzie jest pod dostatkiem zdobyczy, często ku utrapieniu mieszkańców wybrzeży i rybaków.</p>\n<p>Mimo osobliwego wyglądu bunyipów i ich zwyczaju obrony terytorium gromkim, dudniącym rykiem, którego echo niesie się daleko, humanoidy widują je tak rzadko, że wielu powątpiewa w ich istnienie. Przez setki lat bunyipy powszechnie uważano za wytwór ludowych opowieści. Nawet dziś, kiedy udowodniono już istnienie tego gatunku, doniesienia o obecności bunyipa w konkretnej okolicy często spotykają się z ogromnym niedowierzaniem. Aura tajemniczości niewątpliwie ma wiele wspólnego z ich ograniczoną zdolnością zmiany kształtu. Równie istotne jest to, że te wodne stworzenia rzadko polują na humanoidy, woląc żywić się mniejszymi zwierzętami. Większość bunyipów unika kontaktu z ludźmi, chyba że ktoś zanadto zbliży się do ich legowiska lub ulubionego łowiska. Wówczas bunyip w obronie terytorium atakuje błyskawicznie i z przerażającą zaciekłością. Wielu uczonych zgodnie przypisuje znaczną część niewyjaśnionych zaginięć na wybrzeżach atakom bunyipów, których nikt nie zgłosił.</p>\n<p>W niektórych portach bunyipy odkryły, że wśród resztek zanęty i odpadków wyrzucanych za burtę przez rybaków i załogi statków handlowych można znaleźć smakowite kąski. Czają się przy brzegu i starannie wybierają ofiary, które porywają z pomostów i małych łodzi. Te bunyipy szczególnie dbają o to, by nie zdradzić swojej prawdziwej postaci, ale na niewiele się to zdaje, gdy zaczynają krążyć pogłoski o wodach rojących się od potworów.</p>",
             "sensesDetails": "wyczuwanie krwi",
             "items": {
                 "Jaws": {
@@ -5424,7 +5424,7 @@
                 },
                 "Blood Scent": {
                     "name": "Wyczuwanie Krwi",
-                    "description": "<p>The bunyip can smell blood in the water from up to 1 mile away.</p>"
+                    "description": "<p>Bunyip wyczuwa zapach krwi w wodzie z odległości do 1 mili.</p>"
                 },
                 "Aquatic Opportunity": {
                     "name": "Aquatic Opportunity",
@@ -5432,7 +5432,7 @@
                 },
                 "Blood Frenzy": {
                     "name": "Krwawy Szał",
-                    "description": "<p><strong>Requirements</strong> The bunyip is not @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} or already in a frenzy.</p>\n<p><strong>Trigger</strong> The bunyip deals bleed damage to a living creature.</p><hr /><p><strong>Effect</strong> The bunyip flies into a frenzy that lasts 1 minute. While frenzied, the bunyip gains a +4 status bonus to damage rolls with its jaws, gains 8 temporary HP that go away at the end of the frenzy, and takes a -2 penalty to AC.</p>",
+                    "description": "<p><strong>Wymagania</strong> Bunyip nie ma stanu @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} ani nie jest już w szale.</p>\n<p><strong>Wyzwalacz</strong> Bunyip zadaje żywemu stworzeniu obrażenia od krwawienia.</p><hr /><p><strong>Efekt</strong> Bunyip wpada w szał na 1 minutę. W szale zyskuje premię statusową +4 do rzutów na obrażenia zadawane szczękami oraz 8 tymczasowych PW, które traci wraz z końcem szału. Ponosi też karę –2 do KP.</p>",
                     "selfEffect": "Efekt: Krwawy Szał"
                 },
                 "Roar": {
@@ -5441,7 +5441,7 @@
                 },
                 "Shift Form": {
                     "name": "Zmiana Postaci",
-                    "description": "<p>A bunyip can alter its form slightly to gain an advantage and make it harder to recognize. When it does, its teeth shrink and its Jaws Strike doesn't deal the 1d6 persistent bleed damage. It can choose to gain either a long snake tail, granting its tail Strike reach 10 feet and Grab, or squat crocodile legs, increasing its land Speed to 20 feet. If it uses Shift Form again, the bunyip can return to normal or switch between a long tail or crocodile legs.</p>",
+                    "description": "<p>Bunyip może nieco zmienić postać, aby zyskać przewagę i utrudnić rozpoznanie go. Jego zęby wówczas maleją, a Atak szczękami przestaje zadawać 1k6 trwałych obrażeń od krwawienia. Bunyipowi może wyrosnąć długi wężowy ogon, dzięki któremu Atak ogonem zyskuje zasięg 10 stóp i zdolność Złapanie, albo krótkie, masywne nogi krokodyla, które zwiększają jego Szybkość na lądzie do 20 stóp. Ponownie używając Zmiany Postaci, bunyip może wrócić do zwykłej postaci, zamienić długi ogon na nogi krokodyla lub odwrotnie.</p>",
                     "rules": {
                         "4": {
                             "text": "<p><strong><span class=\"action-glyph\">1</span> @Localize[PF2E.AttackEffectGrab]</strong> ({item|name})</p>@Localize[PF2E.NPC.Abilities.Glossary.Grab]"
@@ -5468,7 +5468,7 @@
                     "name": "Regeneration 15 (Deactivated by Acid or Sonic)"
                 },
                 "Sunlight Petrification": {
-                    "name": "Sunlight Petrification",
+                    "name": "Skamienienie w Słońcu",
                     "description": "<p>If exposed to direct sunlight, a cavern troll immediately becomes @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} and can't use reactions or Trample. The slowed value increases by 1 each time the cavern troll ends its turn in sunlight. If the cavern troll's actions are reduced to 0 in this way, they become @UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{Spetryfikowany} until they spends at least 1 minute in darkness. Spells like @UUID[Compendium.pf2e.spells-srd.Item.a3aQxCpoj1q1NQxC]{Słoneczny Wybuch} that create magical sunlight cannot petrify a cavern troll, but the troll is slowed 1 for [[/gmr 1d4 #rounds]]{1d4 rounds} after being exposed to such an effect.</p>"
                 },
                 "Rend": {
@@ -5483,7 +5483,7 @@
         },
         "Scorched Earth Mephit": {
             "name": "Scorched Earth Mephit",
-            "tokenName": "Earth Mephit",
+            "tokenName": "Mefit Ziemi",
             "hpDetails": "Fast Healing 2 (while underground)",
             "speedsDetails": "pływanie w magmie",
             "items": {
@@ -5501,7 +5501,7 @@
                     "name": "Wyczucie Drgań (nieprecyzyjne) 30 stóp"
                 },
                 "Fast Healing 2 (While Underground)": {
-                    "name": "Szybkie Leczenie 2 (Pod ziemią)"
+                    "name": "Szybkie Leczenie 2 (pod ziemią)"
                 },
                 "Breath Weapon": {
                     "name": "Zionięcie",
@@ -5643,7 +5643,7 @@
         },
         "Sea Devil Impaler": {
             "name": "Sea Devil Impaler",
-            "languagesDetails": "shark commune 150 feet",
+            "languagesDetails": "więź z rekinami 150 stóp",
             "skills": {
                 "athletics": {
                     "special": {
@@ -5670,20 +5670,20 @@
                     "name": "Barbed Trident"
                 },
                 "Shark Commune 150 feet": {
-                    "name": "Shark Commune 150 feet",
-                    "description": "<p>The sea devil can communicate telepathically with sharks within range. It can communicate only simple concepts like \"come,\" \"guard,\" or \"attack.\"</p>"
+                    "name": "Więź z Rekinami 150 stóp",
+                    "description": "<p>Morski diabeł może porozumiewać się telepatycznie z rekinami w zasięgu. Potrafi przekazywać jedynie proste komunikaty, takie jak „chodź”, „pilnuj” czy „atakuj”.</p>"
                 },
                 "Wavesense 30 feet": {
-                    "name": "Wavesense 30 feet"
+                    "name": "Wyczucie Fal 30 stóp"
                 },
                 "Blood Frenzy": {
                     "name": "Krwawy Szał",
-                    "description": "<p><strong>Requirements</strong> The sea devil is not @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} or already in a frenzy</p>\n<p><strong>Trigger</strong> The sea devil deals bleed damage to a living creature.</p><hr /><p><strong>Effect</strong> The sea devil flies into a frenzy that lasts 1 minute. While frenzied, the sea devil gains a +1 status bonus to attack rolls with its claws and jaws, gains a +4 status bonus to damage rolls with its claws and jaws, gains 11 temporary HP until the end of the frenzy, and takes a -2 status penalty to AC. The sea devil can't voluntarily stop its frenzy. After its frenzy, the sea devil is @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony}.</p>",
+                    "description": "<p><strong>Wymagania</strong> Morski diabeł nie ma stanu @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} ani nie jest już w szale.</p>\n<p><strong>Wyzwalacz</strong> Morski diabeł zadaje żywemu stworzeniu obrażenia od krwawienia.</p><hr /><p><strong>Efekt</strong> Morski diabeł wpada w szał na 1 minutę. W szale zyskuje premię statusową +1 do rzutów na atak i premię statusową +4 do rzutów na obrażenia pazurami i szczękami, a także 11 tymczasowych PW do końca szału. Ponosi przy tym karę statusową –2 do KP. Morski diabeł nie może dobrowolnie przerwać szału. Gdy szał się kończy, morski diabeł zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony}.</p>",
                     "selfEffect": "Efekt: Krwawy Szał"
                 },
                 "Bloodletting": {
                     "name": "Upuszczanie Krwi",
-                    "description": "<p>When the sea devil deals piercing or slashing damage, it also deals @Damage[1d4[bleed]] if the target was @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} or if the attack was a critical hit.</p>"
+                    "description": "<p>Kiedy morski diabeł zadaje obrażenia kłute lub cięte, zadaje też @Damage[1d4[bleed]], jeśli cel miał stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} lub jeśli atak był trafieniem krytycznym.</p>"
                 },
                 "Reel In": {
                     "name": "Przyciągnięcie Zdobyczy",
@@ -5694,7 +5694,7 @@
                     "description": "<p>When the sea devil hits with their barbed trident, the creature becomes skewered. The trident can be removed with an Interact action by succeeding at a @Check[athletics|dc:21] check to pull it free.</p>"
                 },
                 "Unimpeded Throw": {
-                    "name": "Unimpeded Throw",
+                    "name": "Swobodny Rzut",
                     "description": "<p>A sea devil impaler can use thrown ranged weapons underwater with no penalty due to range increment.</p>"
                 }
             }
@@ -5821,11 +5821,11 @@
                     "description": "<p>The Usij cultists' blood magic strengthens Sezruth. He begins with 2 Blood Points from sacrifices just before the PCs arrived, and gains 1 additional Blood Point for each time the empowered blood hazard is activated in area B. The adjustments are not cumulative.</p>\n<p><strong>1-2 Blood Points</strong> Sezruth gains 5 temporary Hit Points.</p>\n<p><strong>3-4 Blood Points</strong> Sezruth gains 5 temporary Hit Points. Sezruth is @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Przyspieszony} and can use the extra action to Stride toward or Strike the foe it is aware of with the highest Charisma score.</p>\n<p><strong>5 or more Blood Points</strong> Sezruth gains 10 temporary Hit Points. Sezruth is quickened 1 and can use the extra action to Stride toward or Strike the foe it is aware of with the highest Charisma score</p>"
                 },
                 "Hatred of Beauty": {
-                    "name": "Hatred of Beauty",
+                    "name": "Nienawiść do Piękna",
                     "description": "<p>While aghashes hate all mortals, they particularly despise beautiful objects and beautiful or charismatic mortals. When not in physical peril, an aghash is compelled to destroy art and other works of beauty. An aghash can't enter an area of pristine beauty without first marring it in some way. Given a choice, an aghash attacks a foe with the highest Charisma score first. If barred from doing so by force or some magical effect, they take @Damage[1d6[mental]] damage at the end of their turn</p>"
                 },
                 "Cursed Gaze": {
-                    "name": "Cursed Gaze",
+                    "name": "Przeklęte Spojrzenie",
                     "description": "<p>The aghash fixes their gaze on one creature they can see within 20 feet. The creature must attempt a @Check[will|dc:19|name:Curse Gaze] save</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes @Damage[2d4[mental]] damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}.</p>\n<p><strong>Failure</strong> The creature takes @Damage[4d4[mental]] damage and becomes either @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2} or @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1} (the aghash's choice).</p>\n<p><strong>Critical Failure</strong> The creature takes @Damage[8d4[mental]] damage and becomes Frightened 2 and @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 2}.</p>"
                 },
                 "Sandstorm": {
@@ -5876,11 +5876,11 @@
                     "description": "<p>The Usij cultists' blood magic strengthens Sezruth. He begins with 2 Blood Points from sacrifices just before the PCs arrived, and gains 1 additional Blood Point for each time the empowered blood hazard is activated in area B. The adjustments are not cumulative.</p>\n<p><strong>1-2 Blood Points</strong> Sezruth gains 10 temporary Hit Points.</p>\n<p><strong>3-4 Blood Points</strong> Sezruth gains 10 temporary Hit Points. Sezruth is @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Przyspieszony} and can use the extra action to Stride toward or Strike the foe it is aware of with the highest Charisma score.</p>\n<p><strong>5 or more Blood Points</strong> Sezruth gains 15 temporary Hit Points. Sezruth is quickened 1 and can use the extra action to Stride toward or Strike the foe it is aware of with the highest Charisma score</p>"
                 },
                 "Hatred of Beauty": {
-                    "name": "Hatred of Beauty",
+                    "name": "Nienawiść do Piękna",
                     "description": "<p>While aghashes hate all mortals, they particularly despise beautiful objects and beautiful or charismatic mortals. When not in physical peril, an aghash is compelled to destroy art and other works of beauty. An aghash can't enter an area of pristine beauty without first marring it in some way. Given a choice, an aghash attacks a foe with the highest Charisma score first. If barred from doing so by force or some magical effect, they take @Damage[1d6[mental]] damage at the end of their turn</p>"
                 },
                 "Cursed Gaze": {
-                    "name": "Cursed Gaze",
+                    "name": "Przeklęte Spojrzenie",
                     "description": "<p>The aghash fixes their gaze on one creature they can see within 20 feet. The creature must attempt a @Check[will|dc:22|name:Curse Gaze] save</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes @Damage[2d8[mental]] damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}.</p>\n<p><strong>Failure</strong> The creature takes @Damage[4d8[mental]] damage and becomes either @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2} or @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1} (the aghash's choice).</p>\n<p><strong>Critical Failure</strong> The creature takes @Damage[8d8[mental]] damage and becomes Frightened 2 and @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 2}.</p>"
                 },
                 "Sandstorm": {
@@ -6034,7 +6034,7 @@
         },
         "Small Opossum": {
             "name": "Small Opossum",
-            "allSavesBonus": "+2 okoliczności do wszystkich rzutów obronnych przeciwko chorobom",
+            "allSavesBonus": "premia okolicznościowa +2 do wszystkich rzutów obronnych przeciwko chorobom",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
@@ -6043,15 +6043,15 @@
                     "name": "Pazur"
                 },
                 "+2 Status to All Saves vs. Disease": {
-                    "name": "+2 Statusu do wszystkich Rzutów Obronnych przeciwko Chorobom"
+                    "name": "Premia statusowa +2 do wszystkich rzutów obronnych przeciwko chorobom"
                 },
                 "Feign Death": {
                     "name": "Udawanie Śmierci",
                     "description": "<p><strong>Trigger</strong> The opossum is reduced below 15 HP</p>\n<hr />\n<p><strong>Effect</strong> The opossum collapses. It is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} and can use actions that require only its mind, but any other action ends the ruse. A successful @Check[perception|dc:16|name:See Through Feign Death|traits:action:seek] check to @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukanie} or @Check[medicine|dc:16|name:See Through Feign Death|traits:action:recall-knowledge] check to @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Przywołanie Wiedzy} is required to determine that the animal is not, in fact, dead.</p>"
                 },
                 "Revived Retaliation": {
-                    "name": "Revived Retaliation",
-                    "description": "<p><strong>Trigger</strong> The opossum is attacked or disturbed by a creature within reach while Feigning Death</p>\n<hr />\n<p><strong>Effect</strong> The opossum Strikes the triggering creature.</p>"
+                    "name": "Odwet zza Grobu",
+                    "description": "<p><strong>Wyzwalacz</strong> Gdy opos udaje martwego, stworzenie w jego zasięgu atakuje go lub niepokoi.</p>\n<hr />\n<p><strong>Efekt</strong> Opos wykonuje Atak przeciwko temu stworzeniu.</p>"
                 },
                 "Scurry Underfoot": {
                     "name": "Scurry Underfoot",
@@ -6221,7 +6221,7 @@
                     "name": "Pazur"
                 },
                 "Natural Camouflage": {
-                    "name": "Natural Camouflage",
+                    "name": "Naturalny Kamuflaż",
                     "description": "<p>Białe i niebieskie łuski Ssalarna zapewniają mu naturalny kamuflaż. Na śniegu i lodzie Ssalarn może poruszać się z pełną Szybkością podczas Skradania się i zyskuje premię okolicznościową +4 do Ukrywania.</p>",
                     "rules": {
                         "1": {
@@ -6608,7 +6608,7 @@
         "The Saboteur (3-4)": {
             "name": "The Saboteur (3-4)",
             "tokenName": "The Saboteur",
-            "languagesDetails": "shark commune 150 feet",
+            "languagesDetails": "więź z rekinami 150 stóp",
             "items": {
                 "cZMrsm8iHJmQlhLf": {
                     "name": "Skalpel"
@@ -6624,11 +6624,11 @@
                     "description": "<p>Odru's faith extends her wavesense to a range of 60 feet and allows it to function equally well in clouds of water droplets or vapor, such as mist. (Odru only.)</p>"
                 },
                 "Shark Commune 150 feet": {
-                    "name": "Shark Commune 150 feet",
-                    "description": "<p>The sea devil can communicate telepathically with sharks within range. It can communicate only simple concepts like \"come,\" \"guard,\" or \"attack.\"</p>"
+                    "name": "Więź z Rekinami 150 stóp",
+                    "description": "<p>Morski diabeł może porozumiewać się telepatycznie z rekinami w zasięgu. Potrafi przekazywać jedynie proste komunikaty, takie jak „chodź”, „pilnuj” czy „atakuj”.</p>"
                 },
                 "Wavesense 30 feet": {
-                    "name": "Wavesense 30 feet"
+                    "name": "Wyczucie Fal 30 stóp"
                 },
                 "Sythi: Nervous Retreat": {
                     "name": "Sythi: Nervous Retreat",
@@ -6641,12 +6641,12 @@
                 },
                 "Blood Frenzy": {
                     "name": "Krwawy Szał",
-                    "description": "<p><strong>Requirements</strong> The sea devil is not @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} or already in a frenzy</p>\n<p><strong>Trigger</strong> The sea devil deals bleed damage to a living creature.</p><hr /><p><strong>Effect</strong> The sea devil flies into a frenzy that lasts 1 minute. While frenzied, the sea devil gains a +1 status bonus to attack rolls with its claws and jaws, gains a +4 status bonus to damage rolls with its claws and jaws, gains 15 temporary HP until the end of the frenzy, and takes a -2 status penalty to AC. The sea devil can't voluntarily stop its frenzy. After its frenzy, the sea devil is @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony}.</p>",
+                    "description": "<p><strong>Wymagania</strong> Morski diabeł nie ma stanu @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} ani nie jest już w szale.</p>\n<p><strong>Wyzwalacz</strong> Morski diabeł zadaje żywemu stworzeniu obrażenia od krwawienia.</p><hr /><p><strong>Efekt</strong> Morski diabeł wpada w szał na 1 minutę. W szale zyskuje premię statusową +1 do rzutów na atak i premię statusową +4 do rzutów na obrażenia pazurami i szczękami, a także 15 tymczasowych PW do końca szału. Ponosi przy tym karę statusową –2 do KP. Morski diabeł nie może dobrowolnie przerwać szału. Gdy szał się kończy, morski diabeł zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony}.</p>",
                     "selfEffect": "Efekt: Krwawy Szał"
                 },
                 "Bloodletting": {
                     "name": "Upuszczanie Krwi",
-                    "description": "<p>When the sea devil deals piercing or slashing damage, it also deals @Damage[1d4[bleed]] if the target was @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} or if the attack was a critical hit.</p>"
+                    "description": "<p>Kiedy morski diabeł zadaje obrażenia kłute lub cięte, zadaje też @Damage[1d4[bleed]], jeśli cel miał stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} lub jeśli atak był trafieniem krytycznym.</p>"
                 },
                 "Rahla: Applied Anesthesia": {
                     "name": "Rahla: Applied Anesthesia",
@@ -6665,7 +6665,7 @@
         "The Saboteur (5-6)": {
             "name": "The Saboteur (5-6)",
             "tokenName": "The Saboteur",
-            "languagesDetails": "shark commune 150 feet",
+            "languagesDetails": "więź z rekinami 150 stóp",
             "items": {
                 "+1 Striking Scalpel": {
                     "name": "+1 Striking Scalpel"
@@ -6681,11 +6681,11 @@
                     "description": "<p>Odru's faith extends her wavesense to a range of 60 feet and allows it to function equally well in clouds of water droplets or vapor, such as mist. (Odru only.)</p>"
                 },
                 "Shark Commune 150 feet": {
-                    "name": "Shark Commune 150 feet",
-                    "description": "<p>The sea devil can communicate telepathically with sharks within range. It can communicate only simple concepts like \"come,\" \"guard,\" or \"attack.\"</p>"
+                    "name": "Więź z Rekinami 150 stóp",
+                    "description": "<p>Morski diabeł może porozumiewać się telepatycznie z rekinami w zasięgu. Potrafi przekazywać jedynie proste komunikaty, takie jak „chodź”, „pilnuj” czy „atakuj”.</p>"
                 },
                 "Wavesense 30 feet": {
-                    "name": "Wavesense 30 feet"
+                    "name": "Wyczucie Fal 30 stóp"
                 },
                 "Sythi: Nervous Retreat": {
                     "name": "Sythi: Nervous Retreat",
@@ -6698,12 +6698,12 @@
                 },
                 "Blood Frenzy": {
                     "name": "Krwawy Szał",
-                    "description": "<p><strong>Requirements</strong> The sea devil is not @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} or already in a frenzy</p>\n<p><strong>Trigger</strong> The sea devil deals bleed damage to a living creature.</p><hr /><p><strong>Effect</strong> The sea devil flies into a frenzy that lasts 1 minute. While frenzied, the sea devil gains a +1 status bonus to attack rolls with its claws and jaws, gains a +4 status bonus to damage rolls with its claws and jaws, gains 15 temporary HP until the end of the frenzy, and takes a -2 status penalty to AC. The sea devil can't voluntarily stop its frenzy. After its frenzy, the sea devil is @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony}.</p>",
+                    "description": "<p><strong>Wymagania</strong> Morski diabeł nie ma stanu @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} ani nie jest już w szale.</p>\n<p><strong>Wyzwalacz</strong> Morski diabeł zadaje żywemu stworzeniu obrażenia od krwawienia.</p><hr /><p><strong>Efekt</strong> Morski diabeł wpada w szał na 1 minutę. W szale zyskuje premię statusową +1 do rzutów na atak i premię statusową +4 do rzutów na obrażenia pazurami i szczękami, a także 15 tymczasowych PW do końca szału. Ponosi przy tym karę statusową –2 do KP. Morski diabeł nie może dobrowolnie przerwać szału. Gdy szał się kończy, morski diabeł zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony}.</p>",
                     "selfEffect": "Efekt: Krwawy Szał"
                 },
                 "Bloodletting": {
                     "name": "Upuszczanie Krwi",
-                    "description": "<p>When the sea devil deals piercing or slashing damage, it also deals @Damage[1d4[bleed]] if the target was @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} or if the attack was a critical hit.</p>"
+                    "description": "<p>Kiedy morski diabeł zadaje obrażenia kłute lub cięte, zadaje też @Damage[1d4[bleed]], jeśli cel miał stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} lub jeśli atak był trafieniem krytycznym.</p>"
                 },
                 "Rahla: Applied Anesthesia": {
                     "name": "Rahla: Applied Anesthesia",
@@ -6725,7 +6725,7 @@
             "publicNotes": "<p>Akizendris gnaw at sources of knowledge and lore, gleefully corrupting and altering them to vex scholars and sages across the planes with contradictions and untruths. These proteans appear as cackling, serpentine creatures with elongated crocodilian faces, luminous eyes, and arms that vanish at the elbows into swirling clouds of runes before reforming into solid talons.</p>\n<p>Akizendris amuse themselves by rearranging or deleting texts, placing insulting acrostics in poetic verses, and penning crude insults upon title pages. Libraries in such places as Heaven, Axis, and Hell are especially keen to avoid such contamination, knowing that their records are choice targets for every akizendri in existence.</p>",
             "hpDetails": "szybkie leczenie 1",
             "speedsDetails": "swoboda ruchu",
-            "sensesDetails": "zmysł entropii (nieprecyzyjny) 30 stóp",
+            "sensesDetails": "wyczucie entropii (nieprecyzyjne) 30 stóp",
             "languagesDetails": "telepatia (dotyk)",
             "items": {
                 "Divine Innate Spells": {
@@ -6768,7 +6768,7 @@
                     "name": "Telepatia (dotyk)"
                 },
                 "Entropy Sense (Imprecise) 30 feet": {
-                    "name": "Wyczucie Entropii (Nieprecyzyjne) 30 stóp",
+                    "name": "Wyczucie Entropii (nieprecyzyjne) 30 stóp",
                     "description": "<p>An akizendri can anticipate the most likely location of a creature through their supernatural insight into the forces of chaotic probabilities and chance. This grants the Scholar the ability to sense creatures within the listed range. A creature under the effects of @UUID[Compendium.pf2e.spells-srd.Item.EoKBlgf6Smt8opaU]{Całun Prywatności} or that is otherwise shielded from divinations and predictions cannot be noticed via entropy sense.</p>"
                 },
                 "Fast Healing 1": {
@@ -6784,14 +6784,14 @@
                 },
                 "Constrict": {
                     "name": "Zaciskanie",
-                    "description": "<p>@Damage[(1d8+3)[bludgeoning]] damage, @Check[fortitude|dc:20|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
+                    "description": "<p>@Damage[(1d8+3)[bludgeoning]] obrażeń, @Check[fortitude|dc:20|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
                 },
                 "Garbled Thoughts": {
-                    "name": "Garbled Thoughts",
+                    "name": "Mętlik w Głowie",
                     "description": "<p>A creature hit by the Scholar's bite Strike must attempt a @Check[will|dc:20] save.</p>\n<hr />\n<p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} for [[/gmr 1d4 #rounds]]{1d4 rounds}.</p>\n<p><strong>Critical Failure</strong> As failure, but the creature is also @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} for 1 round.</p>"
                 },
                 "Text Immersion": {
-                    "name": "Text Immersion",
+                    "name": "Zanurzenie w Tekście",
                     "description": "<p>When the Scholar casts @UUID[Compendium.pf2e.spells-srd.Item.VVAZPCvd4d90qVA1]{Sekretna Strona}, it can physically immerse itself in the text, changing the message of the text in the process. It can exit the book at any point by Dismissing <em>secret page</em>, at which point it appears in a space adjacent to the text. If it does so to begin combat, it rolls a Deception check for initiative.</p>\n<p>As long as it remains immersed in the text, the Scholar has no body. It can communicate telepathically with a creature as long as the creature touches the book or scroll that contains the secret page. It can sense nearby creatures using its entropy sense, but not in any other way, nor can it use any attack, manipulate, or move actions or speak aloud. If the object they are immersed in is destroyed, the Scholar reappears in an adjacent square and is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>"
                 },
                 "Text Passage": {
@@ -6806,7 +6806,7 @@
             "publicNotes": "<p>Akizendris gnaw at sources of knowledge and lore, gleefully corrupting and altering them to vex scholars and sages across the planes with contradictions and untruths. These proteans appear as cackling, serpentine creatures with elongated crocodilian faces, luminous eyes, and arms that vanish at the elbows into swirling clouds of runes before reforming into solid talons.</p>\n<p>Akizendris amuse themselves by rearranging or deleting texts, placing insulting acrostics in poetic verses, and penning crude insults upon title pages. Libraries in such places as Heaven, Axis, and Hell are especially keen to avoid such contamination, knowing that their records are choice targets for every akizendri in existence.</p>",
             "hpDetails": "szybkie leczenie 3",
             "speedsDetails": "swoboda ruchu",
-            "sensesDetails": "zmysł entropii (nieprecyzyjny) 30 stóp",
+            "sensesDetails": "wyczucie entropii (nieprecyzyjne) 30 stóp",
             "languagesDetails": "telepatia (dotyk)",
             "items": {
                 "Divine Innate Spells": {
@@ -6849,7 +6849,7 @@
                     "name": "Telepatia (dotyk)"
                 },
                 "Entropy Sense (Imprecise) 30 feet": {
-                    "name": "Wyczucie Entropii (Nieprecyzyjne) 30 stóp",
+                    "name": "Wyczucie Entropii (nieprecyzyjne) 30 stóp",
                     "description": "<p>An akizendri can anticipate the most likely location of a creature through their supernatural insight into the forces of chaotic probabilities and chance. This grants the Scholar the ability to sense creatures within the listed range. A creature under the effects of @UUID[Compendium.pf2e.spells-srd.Item.EoKBlgf6Smt8opaU]{Całun Prywatności} or that is otherwise shielded from divinations and predictions cannot be noticed via entropy sense.</p>"
                 },
                 "Fast Healing 3": {
@@ -6868,11 +6868,11 @@
                     "description": "<p>@Damage[(1d10+4)[bludgeoning]] damage, @Check[fortitude|dc:22|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
                 },
                 "Garbled Thoughts": {
-                    "name": "Garbled Thoughts",
+                    "name": "Mętlik w Głowie",
                     "description": "<p>A creature hit by the Scholar's bite Strike must attempt a @Check[will|dc:22] save.</p>\n<hr />\n<p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} for [[/gmr 1d4 #rounds]]{1d4 rounds}.</p>\n<p><strong>Critical Failure</strong> As failure, but the creature is also @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} for 1 round.</p>"
                 },
                 "Text Immersion": {
-                    "name": "Text Immersion",
+                    "name": "Zanurzenie w Tekście",
                     "description": "<p>When the Scholar casts @UUID[Compendium.pf2e.spells-srd.Item.VVAZPCvd4d90qVA1]{Sekretna Strona}, it can physically immerse itself in the text, changing the message of the text in the process. It can exit the book at any point by Dismissing <em>secret page</em>, at which point it appears in a space adjacent to the text. If it does so to begin combat, it rolls a Deception check for initiative.</p>\n<p>As long as it remains immersed in the text, the Scholar has no body. It can communicate telepathically with a creature as long as the creature touches the book or scroll that contains the secret page. It can sense nearby creatures using its entropy sense, but not in any other way, nor can it use any attack, manipulate, or move actions or speak aloud. If the object they are immersed in is destroyed, the Scholar reappears in an adjacent square and is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>"
                 },
                 "Text Passage": {
@@ -6924,7 +6924,7 @@
         },
         "Tough Small Opossum": {
             "name": "Tough Small Opossum",
-            "allSavesBonus": "+2 okoliczności do wszystkich rzutów obronnych przeciwko chorobom",
+            "allSavesBonus": "premia okolicznościowa +2 do wszystkich rzutów obronnych przeciwko chorobom",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
@@ -6933,15 +6933,15 @@
                     "name": "Pazur"
                 },
                 "+2 Status to All Saves vs. Disease": {
-                    "name": "+2 Statusu do wszystkich Rzutów Obronnych przeciwko Chorobom"
+                    "name": "Premia statusowa +2 do wszystkich rzutów obronnych przeciwko chorobom"
                 },
                 "Feign Death": {
                     "name": "Udawanie Śmierci",
                     "description": "<p><strong>Trigger</strong> The opossum is reduced below 15 HP</p>\n<hr />\n<p><strong>Effect</strong> The opossum collapses. It is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} and can use actions that require only its mind, but any other action ends the ruse. A successful @Check[perception|dc:18|name:See Through Feign Death|traits:action:seek] check to @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukanie} or @Check[medicine|dc:18|name:See Through Feign Death|traits:action:recall-knowledge] check to @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Przywołanie Wiedzy} is required to determine that the animal is not, in fact, dead.</p>"
                 },
                 "Revived Retaliation": {
-                    "name": "Revived Retaliation",
-                    "description": "<p><strong>Trigger</strong> The opossum is attacked or disturbed by a creature within reach while Feigning Death</p>\n<hr />\n<p><strong>Effect</strong> The opossum Strikes the triggering creature.</p>"
+                    "name": "Odwet zza Grobu",
+                    "description": "<p><strong>Wyzwalacz</strong> Gdy opos udaje martwego, stworzenie w jego zasięgu atakuje go lub niepokoi.</p>\n<hr />\n<p><strong>Efekt</strong> Opos wykonuje Atak przeciwko temu stworzeniu.</p>"
                 },
                 "Scurry Underfoot": {
                     "name": "Scurry Underfoot",
@@ -6962,14 +6962,14 @@
                 },
                 "Splinter Spray": {
                     "name": "Grad Drzazg",
-                    "description": "<p>Drzewna skaza wystrzeliwuje z siebie drzazgi i kolce, tworząc @Template[cone|distance:15], zadając @Damage[4d6[piercing]|options:area-damage] obrażeń kłutych (z bazowym rzutem obronnym @Check[reflex|dc:20|basic|options:area-effect]).</p>\n<p>Nie może użyć Rozprysku Drzazg ponownie przez [[/gmr 1d4 #Recharge Splinter Spray]]{1k4 rund}.</p>"
+                    "description": "<p>Drzewna skaza wystrzeliwuje z ciała grad drzazg i cierni w obszarze @Template[cone|distance:15], zadając @Damage[4d6[piercing]|options:area-damage] obrażeń (@Check[reflex|dc:20|basic|options:area-effect]).</p>\n<p>Nie może ponownie użyć Gradu Drzazg przez [[/gmr 1d4 #Odnowienie Gradu Drzazg]]{1k4 rund}.</p>"
                 }
             }
         },
         "Unkillable Zombie Shambler": {
             "name": "Unkillable Zombie Shambler",
-            "tokenName": "Człapiący Zombie",
-            "publicNotes": "<p>Człapiący zombie to powolna potworność, szczególnie niebezpieczna w większych grupach.</p>\n<hr />\n<p>Jedynym pragnieniem zombie jest pożeranie żywych. Ci bezmyślni zwiastuni śmierci niestrudzenie wloką się naprzód i tylko zniszczenie może ich powstrzymać.</p>",
+            "tokenName": "Zombie Szwendacz",
+            "publicNotes": "<p>Zombie szwendacz porusza się powoli, lecz w dużej grupie jest szczególnie niebezpieczny.</p>\n<hr />\n<p>Jedynym pragnieniem zombie jest pożeranie żywych. Ci bezmyślni zwiastuni śmierci niestrudzenie wloką się naprzód i tylko zniszczenie może ich powstrzymać.</p>",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Slowed": {
@@ -7277,11 +7277,11 @@
                     "name": "Telepatia 100 stóp"
                 },
                 "Recoil from Wasted Opportunities": {
-                    "name": "Recoil from Wasted Opportunities",
+                    "name": "Ból Zmarnowanych Szans",
                     "description": "<p>Vermleks cannot stand the sight of a good meal presented and then swiftly taken away. Whenever a @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{Umierający} creature within sight of the vermlek has its dying condition removed, the vermlek takes @Damage[1d6[mental]] damage.</p>"
                 },
                 "Abandon Body": {
-                    "name": "Abandon Body",
+                    "name": "Opuszczenie Ciała",
                     "description": "<p><strong>Requirements</strong> The vermlek is Inhabiting a Centaur Body</p>\n<hr />\n<p><strong>Effect</strong> The vermlek crawls out of the body it is inhabiting, devouring much of the body's remaining flesh and regaining @Damage[15[healing]] Hit Points in the process. The corpse it leaves behind is little more than a husk.</p>"
                 },
                 "Inhabit Centaur Body": {
@@ -7293,7 +7293,7 @@
                     "description": "<p>Medium or Smaller; Hoof; @Check[reflex|dc:21|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>"
                 },
                 "Unsettling Movement": {
-                    "name": "Unsettling Movement",
+                    "name": "Niepokojący Ruch",
                     "description": "<p>Whenever the vermlek Abandons a Body or Inhabits a Body, all creatures within @Template[emanation|distance:30]{30 feet} who can see the vermlek must succeed at a @Check[will|dc:20|options:inflicts:frightened,inflicts:sickened] save or become @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}. On a critical failure, the creature is frightened 1 and @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}.</p>\n<p>Regardless of the result, creatures are immune to the same vermlek's unsettling movement for 24 hours.</p>"
                 }
             }
@@ -7335,11 +7335,11 @@
                     "name": "Telepatia 100 stóp"
                 },
                 "Recoil from Wasted Opportunities": {
-                    "name": "Recoil from Wasted Opportunities",
+                    "name": "Ból Zmarnowanych Szans",
                     "description": "<p>Vermleks cannot stand the sight of a good meal presented and then swiftly taken away. Whenever a @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{Umierający} creature within sight of the vermlek has its dying condition removed, the vermlek takes @Damage[1d6[mental]] damage.</p>"
                 },
                 "Abandon Body": {
-                    "name": "Abandon Body",
+                    "name": "Opuszczenie Ciała",
                     "description": "<p><strong>Requirements</strong> The vermlek is Inhabiting a Centaur Body</p>\n<hr />\n<p><strong>Effect</strong> The vermlek crawls out of the body it is inhabiting, devouring much of the body's remaining flesh and regaining @Damage[15[healing]] Hit Points in the process. The corpse it leaves behind is little more than a husk.</p>"
                 },
                 "Inhabit Centaur Body": {
@@ -7351,7 +7351,7 @@
                     "description": "<p>Medium or Smaller; Hoof; @Check[reflex|dc:23|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>"
                 },
                 "Unsettling Movement": {
-                    "name": "Unsettling Movement",
+                    "name": "Niepokojący Ruch",
                     "description": "<p>Whenever the vermlek Abandons a Body or Inhabits a Body, all creatures within @Template[emanation|distance:30]{30 feet} who can see the vermlek must succeed at a @Check[will|dc:23|options:inflicts:frightened,inflicts:sickened] save or become @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}. On a critical failure, the creature is frightened 1 and @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}.</p>\n<p>Regardless of the result, creatures are immune to the same vermlek's unsettling movement for 24 hours.</p>"
                 }
             }
@@ -7368,21 +7368,21 @@
                 },
                 "Pack Attack": {
                     "name": "Grupowy Atak",
-                    "description": "<p>Lew zadaje 1k4 dodatkowe obrażenia każdej istocie, która znajduje się w zasięgu co najmniej dwóch sojuszników lwa.</p>"
+                    "description": "<p>Lew zadaje dodatkowe 1k4 obrażeń każdemu stworzeniu w zasięgu wręcz co najmniej dwóch swoich sojuszników.</p>"
                 },
                 "Pounce": {
                     "name": "Doskok",
-                    "description": "<p>Lew wykonuje Bieg i przeprowadza Atak na końcu tego ruchu. Jeśli lew rozpoczął tę akcję będąc @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty}, pozostaje ukryty aż do momentu wykonania Ataku wynikającego z tej zdolności.</p>"
+                    "description": "<p>Lew wykonuje Bieg, a na koniec ruchu Atak. Jeśli lew miał na początku tej akcji stan @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty}, zachowuje go do zakończenia Ataku wykonywanego w ramach tej zdolności.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Lew zadaje 1k6 dodatkowych obrażeń precyzyjnych @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} istotom.</p>"
+                    "description": "<p>Lew zadaje dodatkowe 1k6 obrażeń precyzyjnych stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
                 }
             }
         },
         "Weak Mist Stalker": {
             "name": "Weak Mist Stalker",
-            "tokenName": "Mist Stalker",
+            "tokenName": "Mglisty Łowca",
             "publicNotes": "<p>Mackowaty łowca mgły spowija się płaszczem mgły, przez który jego pojedyncze, nigdy nie mrugające oko widzi wyraźnie, co daje mu przewagę podczas tropienia ofiary.</p>\n<hr />\n<p>Żywiołaki wody, które zostaną nasycone zimnem lub mgłą, mają zwiększoną mobilność w regionach poza zbiornikami wodnymi.</p>",
             "sensesDetails": "widzenie przez mgłę",
             "items": {
@@ -7391,11 +7391,11 @@
                 },
                 "Mist Vision": {
                     "name": "Widzenie przez Mgłę",
-                    "description": "<p>Łowca mgły ignoruje stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięcia} z mgły i dymu.</p>"
+                    "description": "<p>Mglisty łowca ignoruje stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} wynikający z obecności mgły lub oparów.</p>"
                 },
                 "Mist Cloud": {
                     "name": "Chmura Mgły",
-                    "description": "<p>15 stóp. Łowca mgły jest otoczony mgłą. Stworzenia w aurze są @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięte}. Jeśli wiatr rozproszy aurę, powróci ona automatycznie na początku tury łowcy mgły. Chmura ta jest tłumiona w wodzie.</p>"
+                    "description": "<p>15 stóp. Mglistego łowcę otacza mgła. Stworzenia w aurze mają stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}. Jeśli wiatr rozproszy aurę, powraca ona automatycznie na początku tury mglistego łowcy. W wodzie chmura jest stłumiona.</p>"
                 },
                 "Constrict": {
                     "name": "Zaciskanie",
@@ -7442,9 +7442,9 @@
         },
         "Weak Sea Devil Scout": {
             "name": "Weak Sea Devil Scout",
-            "tokenName": "Sea Devil Scout",
-            "publicNotes": "<p>Scouts, among the lowliest of sea devils, ply the inky waters of the ocean in search of aquatic prey, tread ashore to gauge landborne threats, or charge into battle with the advance forces of a greater sea devil war party.</p>\n<hr />\n<p>Sea devils are horrid, amphibious humanoids who lurk in Golarion's oceans and crawl ashore to steal away victims beneath the veil of darkness. When an entire fishing village disappears overnight, sea devils are the first suspects.</p>\n<p>Far from mindless monstrosities, sea devils are terribly intelligent, with a cunning limited only by their strict adherence to hierarchy. They call themselves \"sahuagin\" but have wholly embraced their enemies' name for their kind as their own. Their cultural militancy enables sea devils to act in concert to perform grand acts of sabotage, marauding, and pillaging, and only the strongest (and most conniving) members of the tribe make it to the top of the social ladder. For all their discipline, however, sea devils are widely known to snap into murderous frenzies at the scent of blood. Even the best-laid plans can fall apart when a sea devil breaks ranks to revel in the spilled blood of their victims, an indulgence that can quickly cause a chain reaction of bloodthirsty ecstasy throughout an entire raiding party. For this reason, sea devils typically capture landborne quarry using nets and ropes, dragging them to the depths of the sea before making even a single incision.</p>\n<p>Among sea devil society, individuals are rewarded based on their performance during hunts and shore excursions, with rebels and outliers quickly culled from the ranks. Every pup is given a fair chance, however, and even the lowest-born sea devil can strive for the rank of commander, general, or perhaps even king or queen. Sea devils in positions of leadership tend to be among the largest, most violent, and most calculating of their kind, and fully realized sea devils are skilled warriors capable of capturing entire villages on their own. The most powerful sea devils are mighty kings and queens who coordinate the activity of lesser sea devils across territories spanning leagues, foiling attempts at their positions via manufactured blood feuds and wars against their numerous enemies ashore and underwater.</p>",
-            "languagesDetails": "shark commune 150 feet",
+            "tokenName": "Morski Diabeł Zwiadowca",
+            "publicNotes": "<p>Zwiadowcy należą do najniższych rangą morskich diabłów. Przemierzają czarne jak atrament wody oceanu w poszukiwaniu wodnej zdobyczy, wychodzą na brzeg, by ocenić zagrożenia na lądzie, lub ruszają do boju w straży przedniej większego oddziału morskich diabłów.</p>\n<hr />\n<p>Morskie diabły to odrażające ziemnowodne humanoidy, które czają się w oceanach Golarionu i wypełzają na brzeg, by pod osłoną nocy porywać ofiary. Gdy z dnia na dzień znika cała wioska rybacka, pierwsze podejrzenia padają na morskie diabły.</p>\n<p>Za potworną powierzchownością morskich diabłów kryje się przerażająca inteligencja. Ich przebiegłość ogranicza jedynie bezwzględne poszanowanie hierarchii. Same nazywają siebie „sahuaginami”, lecz w pełni przyswoiły też nazwę, którą nadali im wrogowie. Wojowniczy charakter ich kultury pozwala im wspólnymi siłami organizować na wielką skalę akcje sabotażowe, wyprawy łupieżcze i grabieże. Na szczyt drabiny społecznej docierają tylko najsilniejsi i najprzebieglejsi członkowie plemienia. Mimo całej swej dyscypliny morskie diabły słyną z tego, że na zapach krwi wpadają w morderczy szał. Nawet najlepszy plan może spalić na panewce, gdy jeden z nich wyłamie się z szeregu, by upajać się przelaną krwią ofiar. W mgnieniu oka krwiożercza ekstaza potrafi udzielić się całemu oddziałowi. Dlatego morskie diabły zwykle chwytają lądową zdobycz za pomocą sieci i lin, po czym wciągają ją w morskie głębiny, zanim zadadzą jej choćby najdrobniejszą ranę.</p>\n<p>Morskie diabły nagradza się za osiągnięcia podczas polowań i wypraw na ląd. Buntowników i odmieńców szybko eliminuje się z szeregów. Każde młode dostaje jednak równe szanse i nawet morski diabeł najniższego pochodzenia może aspirować do rangi dowódcy, generała, a może nawet króla czy królowej. Przywódcy morskich diabłów zwykle należą do największych, najbrutalniejszych i najbardziej wyrachowanych przedstawicieli swego gatunku. W pełni wyszkolony wojownik potrafi sam wziąć do niewoli całą wioskę. Najpotężniejsi są królowie i królowe, którzy kierują poczynaniami poddanych na terytoriach ciągnących się przez wiele mil. Aby udaremnić próby przejęcia władzy, celowo wywołują krwawe waśnie i wszczynają wojny z licznymi wrogami na lądzie i pod wodą.</p>",
+            "languagesDetails": "więź z rekinami 150 stóp",
             "skills": {
                 "athletics": {
                     "special": {
@@ -7468,11 +7468,11 @@
                     "name": "Włócznia"
                 },
                 "Shark Commune 150 feet": {
-                    "name": "Shark Commune 150 feet",
-                    "description": "<p>The sea devil can communicate telepathically with sharks within range. It can communicate only simple concepts like \"come,\" \"guard,\" or \"attack.\"</p>"
+                    "name": "Więź z Rekinami 150 stóp",
+                    "description": "<p>Morski diabeł może porozumiewać się telepatycznie z rekinami w zasięgu. Potrafi przekazywać jedynie proste komunikaty, takie jak „chodź”, „pilnuj” czy „atakuj”.</p>"
                 },
                 "Wavesense 30 feet": {
-                    "name": "Wavesense 30 feet"
+                    "name": "Wyczucie Fal 30 stóp"
                 }
             }
         },
@@ -7551,7 +7551,7 @@
                     "description": "<p>The belker is accustomed to working together with the mist stalkers and ignores the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition from both smoke and mist.</p>"
                 },
                 "Smoke Form": {
-                    "name": "Smoke Form",
+                    "name": "Dymna Postać",
                     "description": "<p>The belker can occupy the same space as other creatures.</p>"
                 },
                 "Noxious Fumes": {
@@ -7589,7 +7589,7 @@
                     "description": "<p>The belker is accustomed to working together with the mist stalkers and ignores the @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} condition from both smoke and mist.</p>"
                 },
                 "Smoke Form": {
-                    "name": "Smoke Form",
+                    "name": "Dymna Postać",
                     "description": "<p>The belker can occupy the same space as other creatures.</p>"
                 },
                 "Noxious Fumes": {
@@ -7612,11 +7612,11 @@
                 },
                 "Mist Vision": {
                     "name": "Widzenie przez Mgłę",
-                    "description": "<p>Łowca mgły ignoruje stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięcia} z mgły i dymu.</p>"
+                    "description": "<p>Mglisty łowca ignoruje stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} wynikający z obecności mgły lub oparów.</p>"
                 },
                 "Mist Cloud": {
                     "name": "Chmura Mgły",
-                    "description": "<p>15 stóp. Łowca mgły jest otoczony mgłą. Stworzenia w aurze są @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięte}. Jeśli wiatr rozproszy aurę, powróci ona automatycznie na początku tury łowcy mgły. Chmura ta jest tłumiona w wodzie.</p>"
+                    "description": "<p>15 stóp. Mglistego łowcę otacza mgła. Stworzenia w aurze mają stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}. Jeśli wiatr rozproszy aurę, powraca ona automatycznie na początku tury mglistego łowcy. W wodzie chmura jest stłumiona.</p>"
                 },
                 "Constrict": {
                     "name": "Zaciskanie",
@@ -7638,11 +7638,11 @@
                 },
                 "Mist Cloud": {
                     "name": "Chmura Mgły",
-                    "description": "<p>15 stóp. Łowca mgły jest otoczony mgłą. Stworzenia w aurze są @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięte}. Jeśli wiatr rozproszy aurę, powróci ona automatycznie na początku tury łowcy mgły. Chmura ta jest tłumiona w wodzie.</p>"
+                    "description": "<p>15 stóp. Mglistego łowcę otacza mgła. Stworzenia w aurze mają stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}. Jeśli wiatr rozproszy aurę, powraca ona automatycznie na początku tury mglistego łowcy. W wodzie chmura jest stłumiona.</p>"
                 },
                 "Mist Vision": {
                     "name": "Widzenie przez Mgłę",
-                    "description": "<p>Łowca mgły ignoruje stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięcia} z mgły i dymu.</p>"
+                    "description": "<p>Mglisty łowca ignoruje stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} wynikający z obecności mgły lub oparów.</p>"
                 },
                 "Constrict": {
                     "name": "Zaciskanie",

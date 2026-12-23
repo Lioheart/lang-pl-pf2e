@@ -136,11 +136,11 @@
             "name": "Animowany Rój Naczyń Kuchennych",
             "publicNotes": "<p>Wiadomo, że szlachta płaci duże sumy za ożywianie swoich srebrnych sztućców, zarówno w celu ułatwienia czyszczenia, jak i służenia jako nowości podczas przyjęć obiadowych.</p>\n<hr />\n<p>Wiele ożywionych obiektów ma przydatne funkcje, ale stają się one niebezpieczne, gdy nie są kontrolowane.</p>",
             "blurb": "Wariant ożywionego roju srebrnych sztućców",
-            "acDetails": "(12 kiedy popsuty); pancerz konstruktu",
+            "acDetails": "(12 po uszkodzeniu), pancerz konstruktu",
             "items": {
                 "Construct Armor (Hardness 3)": {
                     "name": "Pancerz Konstruktu (Twardość 3)",
-                    "description": "<p>Podobnie jak zwykłe przedmioty, ożywiony rój sztućców ma twardość. Twardość ta zmniejsza obrażenia otrzymywane przez rój o wartość równą twardości. Gdy liczba Punktów Wytrzymałości ożywionego roju sztućców spadnie poniżej połowy lub natychmiast po obrażeniach krytycznych, jego pancerz konstrukcyjny pęka, usuwając twardość i zmniejszając klasę pancerza do 12.</p>"
+                    "description": "<p>Jak zwykły przedmiot rój ożywionych sztućców ma Twardość, która zmniejsza każde otrzymane obrażenia o swoją wartość. Gdy liczba PW roju spada poniżej połowy lub gdy otrzyma on obrażenia z trafienia krytycznego, jego pancerz konstruktu natychmiast ulega uszkodzeniu. Rój traci Twardość, a jego KP spada do 12.</p>"
                 },
                 "Slice and Pound": {
                     "name": "Krojenie i Wbijanie",
@@ -396,7 +396,7 @@
         "Familiar Shadow": {
             "name": "Familiar Shadow",
             "tokenName": "Cień",
-            "publicNotes": "<p>Tajemniczy nieumarli znani jako cienie czają się w ciemnych miejscach i żywią się tymi, którzy zbytnio oddalają się od światła.</p>",
+            "publicNotes": "<p>Tajemniczy nieumarli zwani cieniami czają się w mroku i żerują na tych, którzy zanadto oddalą się od światła.</p>",
             "blurb": "Odmiana cienia",
             "hpDetails": "leczenie pustką",
             "items": {
@@ -405,7 +405,7 @@
                 },
                 "Light Vulnerability": {
                     "name": "Podatność na Światło",
-                    "description": "<p>Ataki przeciwko cieniowi są traktowane jako magiczne, jeśli zostały wykonane przez istotę znajdującą się w magicznym świetle lub za pomocą przedmiotu znajdującego się w magicznym świetle (np. z zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.WBmvzNDfpwka3qT4]{Światło}).</p>"
+                    "description": "<p>Ataki przeciwko cieniowi traktuje się jako magiczne, jeśli wykonuje je stworzenie znajdujące się w magicznym świetle lub jeśli używa się do nich przedmiotu w takim świetle (np. pochodzącym z zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.WBmvzNDfpwka3qT4]{Światło}).</p>"
                 },
                 "Void Healing": {
                     "name": "Leczenie Pustką"
@@ -506,7 +506,7 @@
                 },
                 "Frightful Moan": {
                     "name": "Przerażający Jęk",
-                    "description": "<p>Duch opłakuje swój los, zmuszając każdą żywą istotę w promieniu @Template[emanation|distance:30]{30 stóp} do podjęcia próby @Check[will|dc:21|options:area-effect,inflicts:frightened] rzutu obronnego. Przy porażce, istota staje się @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszona 2} (lub @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszona 3} przy Krytycznej Porażce). Przy sukcesie, istota jest tymczasowo Niewrażliwa na przeraźliwy jęk tego ducha przez 1 minutę.</p>"
+                    "description": "<p>Duch opłakuje swój los, zmuszając każde żywe stworzenie w promieniu @Template[emanation|distance:30]{30 stóp} do wykonania rzutu obronnego @Check[will|dc:21|options:area-effect,inflicts:frightened]. Przy porażce stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2} (@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 3} przy krytycznej porażce). Przy sukcesie stworzenie zyskuje tymczasową niewrażliwość na Przerażający Jęk tego ducha na 1 minutę.</p>"
                 },
                 "Dwelling Lore (applies to the place the ghost is bound to)": {
                     "name": "Wiedza o Siedlisku (dotyczy miejsca, z którym związany jest duch)"
@@ -547,7 +547,7 @@
         },
         "Gray Butcher": {
             "name": "Gray Butcher",
-            "publicNotes": "<p>Zrodzone z dużych kawałków materiału, ittan-momen trzepoczą w powietrzu, łapiąc ostatnie promienie zachodzącego słońca. Ittan-momen może obudzić się z każdego wystarczająco dużego materiału, a wiele pięknych, ale okrutnie traktowanych gobelinów zwabiło niczego niepodejrzewające ofiary do przedwczesnego końca.</p>\n<hr />\n<p>Tsukumogami to inteligentne, ruchome postacie powstałe z połączenia stuletniego przedmiotu i kami. Tsukumogami wahają się od nieszkodliwych do złośliwych, a każda indywidualna osobowość jest wynikiem tego, jak obiekt był traktowany przed przebudzeniem. Z zadbanych obiektów rodzą się pomocne, przyjazne tsukumogami, podczas gdy źle traktowane lub porzucone obiekty przekształcają się w złowrogie i brutalne istoty. Większość tsukumogami jest z natury psotna i często nie pragnie niczego więcej, jak tylko zajmować uwagę żywych stworzeń.</p>\n<p>Tsukumogami można powszechnie znaleźć na obszarach o silnej wierze kulturowej w wartość dbania o przedmioty, co pomaga przedmiotom przetrwać wystarczająco długo, aby stać się tsukumogami. Miasta i wioski z dużą populacją tsukumogami nazywane są „bezsennymi miastami” ze względu na nocne obchody tsukumogami, które mogą stać się tak hałaśliwe, że uniemożliwiają żyjącym mieszkańcom spokojny sen.</p>",
+            "publicNotes": "<p>Zrodzone z dużych płatów tkaniny ittan-momen trzepoczą w powietrzu, chwytając ostatnie promienie zachodzącego słońca. W każdym wystarczająco dużym kawałku materiału może się przebudzić ittan-momen. Niejeden piękny, lecz źle traktowany gobelin zwabił już niczego niepodejrzewającą ofiarę w śmiertelną pułapkę.</p>\n<hr />\n<p>Tsukumogami to rozumne, zdolne do ruchu przedmioty, które powstają z połączenia 100-letniego przedmiotu z kami. Bywają zupełnie nieszkodliwe, ale zdarzają się i złośliwe. Charakter każdego z nich zależy od tego, jak traktowano przedmiot przed przebudzeniem. Z zadbanych rzeczy zwykle rodzą się uczynne, przyjazne tsukumogami, podczas gdy przedmioty niszczone lub porzucone stają się istotami pełnymi złej woli i skłonnymi do przemocy. Większość tsukumogami z natury lubi psocić i często pragnie jedynie zwrócić na siebie uwagę żywych stworzeń.</p>\n<p>Tsukumogami często spotyka się tam, gdzie tradycja nakazuje dbać o przedmioty. Dzięki temu rzeczy służą dość długo, by stać się tsukumogami. Miasta i wsie zamieszkane przez liczne tsukumogami zwie się „bezsennymi miastami”, gdyż ich conocne zabawy bywają tak huczne, że żywi mieszkańcy nie mogą spokojnie spać.</p>",
             "blurb": "Agender variant ittan-momen",
             "items": {
                 "Body": {
@@ -566,7 +566,7 @@
                 },
                 "Constrict": {
                     "name": "Zaciskanie",
-                    "description": "<p>@Damage[1d8[bludgeoning]], @Check[fortitude|dc:18|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
+                    "description": "<p>@Damage[1d8[bludgeoning]] obrażeń, @Check[fortitude|dc:18|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
                 }
             }
         },
@@ -617,7 +617,7 @@
         },
         "Gurglegut": {
             "name": "Gurglegut",
-            "publicNotes": "<p>Buso to zamieszkujący drzewa lud, który żywi gorące pragnienie spożywania mięsa innych. W dużym stopniu uzupełniają swoje pożywienie liśćmi i roślinami korzeniowymi, posiadają znaczną wiedzę na temat rolnictwa i szczycą się wrodzonymi mocami nad roślinami i ich wzrostem. Jeśli jednak chodzi o mięso, buso odrzucają mięso bestii; zamiast tego spożywają inne humanoidy. Nie tylko uważają, że smak innych stworzeń jest odrażający, ale ich ciała odrzucają mięso niehumanoidalne, ponieważ nie dostarcza im ono żadnych wartości odżywczych, a spożywanie go pozostawia ich chorymi i słabymi.</p>\n<p>Nietypowe potrzeby żywieniowe Buso oznaczają, że prawie zawsze są w konflikcie z sąsiednimi kulturami. Zazwyczaj utrzymują przyzwoite stosunki tylko z goblinami, które jako lud są mniej skłonne do oceniania innych na podstawie diety. Inne społeczności obawiają się busosów - z pewnym uzasadnieniem - chociaż poza okazjonalnymi wypadami w celu zebrania kogoś na następny posiłek, buso mają tendencję do trzymania się na uboczu. W niektórych zdesperowanych miejscach, społeczności stojące w obliczu głodu lub innych klęsk żywiołowych mogą nawet szukać pomocy buso, oferując ofiary w zamian za wiedzę lub magiczną pomoc, która może uratować ich społeczności przed powolną i straszliwą śmiercią głodową.</p>\n<p>Pojedyncze oko buso czasami prowadzi do porównywania ich do cyklopów. Jednak oba typy stworzeń zaprzeczają jakiemukolwiek wspólnemu pochodzeniu i po raz pierwszy pojawiły się niezależnie w zupełnie różnych częściach świata z zasadniczo odmiennymi zdolnościami. Ze swojej strony buso wierzą, że czyny ich przodków dały początek ich pojedynczym oczom. W obliczu głodu, który zagrażał ich istnieniu, każdy z tych przodków wyciął jedno ze swoich oczu jako ofiarę dla złowrogich duchów lasu, błagając o ich zbawienie. Buso twierdzą, że te duchy, które nazywają busaw, dały im wiedzę o rolnictwie, władzę nad roślinami i pragnienie czującego ciała. Odtąd czcili busaw jak bogów i nazywali siebie buso: ci, którzy czczą busaw.</p>",
+            "publicNotes": "<p>Buso to nadrzewny lud, w którym tli się pragnienie pożerania cudzego ciała. Ich dietę w znacznej mierze uzupełniają liście i rośliny okopowe. Świetnie znają się na rolnictwie, a do tego mają wrodzoną moc władania roślinami i ich wzrostem. Jeśli jednak chodzi o mięso, buso odrzucają zwierzęcinę i żywią się innymi humanoidami. Smak mięsa pozostałych stworzeń budzi w nich odrazę, a organizm go nie przyswaja. Taki posiłek nie ma dla nich żadnej wartości odżywczej, za to wywołuje mdłości i osłabienie.</p>\n<p>Ze względu na nietypowe potrzeby żywieniowe buso niemal stale są skłóceni z sąsiadami. Na ogół utrzymują dobre stosunki jedynie z goblinami, które rzadziej niż inne ludy oceniają kogoś po tym, co jada. Pozostałe społeczności nie bez powodu obawiają się buso, choć ci zwykle trzymają się na uboczu, jeśli pominąć sporadyczne wypady po kogoś na kolejny posiłek. W obliczu głodu lub innej klęski żywiołowej zdesperowane wspólnoty czasami same zwracają się do buso o pomoc. Ofiarowują im ludzi w zamian za wiedzę lub magiczne wsparcie, które może je uratować przed powolną i straszną śmiercią głodową.</p>\n<p>Z powodu jednego oka buso bywają porównywani do cyklopów. Oba ludy zaprzeczają jednak, jakoby miały wspólnych przodków. Pojawiły się niezależnie w zupełnie różnych częściach świata i znacznie różnią się zdolnościami. Buso wierzą, że mają po jednym oku za sprawą czynów swoich przodków. Gdy groziła im zagłada z głodu, każdy z nich wyłupił sobie oko i złożył je w ofierze złowrogim duchom lasu, błagając o ratunek. Według buso to właśnie owe duchy, które nazywają busaw, dały im wiedzę o uprawie roli, władzę nad roślinami i łaknienie mięsa rozumnych istot. Od tej pory czcili busaw jako bogów i nazwali się buso, czyli „tymi, którzy oddają cześć busaw”.</p>",
             "blurb": "Variant male buso",
             "items": {
                 "FnIxsS3RE81lmBvi": {
@@ -625,7 +625,7 @@
                 },
                 "Resize Plant": {
                     "name": "Zmiana Rozmiaru Rośliny",
-                    "description": "<p><strong>Częstotliwość</strong> dwa razy dziennie.</p>\n<p><strong>Wymagania</strong> Buso dotyka małej, średniej lub dużej rośliny.</p>\n<hr />\n<p><strong>Efekt</strong> Roślina rośnie lub kurczy się o jeden rozmiar, pozostając w tym rozmiarze przez następne 5 minut. Jeśli użyty na stworzeniu roślinnym, efekt ten ma działanie @UUID[Compendium.pf2e.spells-srd.Item.wzctak6BxOW8xvFV]{Powiększenia} lub @UUID[Compendium.pf2e.spells-srd.Item.PjhUmyKnq6K5uDby]{Zmniejszenia} (do wyboru Buso). Niechętne stworzenia roślinne mogą wykonać rzut obronny @Check[fortitude|dc:18], aby oprzeć się temu efektowi.</p>"
+                    "description": "<p><strong>Częstotliwość</strong> dwa razy dziennie</p>\n<p><strong>Wymagania</strong> Buso dotyka Małej, Średniej lub Dużej rośliny.</p>\n<hr />\n<p><strong>Efekt</strong> Roślina rośnie lub kurczy się o jedną kategorię rozmiaru i zachowuje nowy rozmiar przez 5 minut. W przypadku stworzenia roślinnego efekt działa jak zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.wzctak6BxOW8xvFV]{Powiększenie} lub @UUID[Compendium.pf2e.spells-srd.Item.PjhUmyKnq6K5uDby]{Pomniejszenie}, według wyboru buso. Stworzenie roślinne, które nie chce poddać się efektowi, może wykonać rzut obronny @Check[fortitude|dc:18], by się mu oprzeć.</p>"
                 },
                 "Alcohol Lore": {
                     "name": "Wiedza o Alkoholach"
@@ -635,7 +635,7 @@
         "Gurglegut (Level 12)": {
             "name": "Gurglegut (Level 12)",
             "tokenName": "Gurglegut",
-            "publicNotes": "<p>Buso to zamieszkujący drzewa lud, który żywi gorące pragnienie spożywania mięsa innych. W dużym stopniu uzupełniają swoje pożywienie liśćmi i roślinami korzeniowymi, posiadają znaczną wiedzę na temat rolnictwa i szczycą się wrodzonymi mocami nad roślinami i ich wzrostem. Jeśli jednak chodzi o mięso, buso odrzucają mięso bestii; zamiast tego spożywają inne humanoidy. Nie tylko uważają, że smak innych stworzeń jest odrażający, ale ich ciała odrzucają mięso niehumanoidalne, ponieważ nie dostarcza im ono żadnych wartości odżywczych, a spożywanie go pozostawia ich chorymi i słabymi.</p>\n<p>Nietypowe potrzeby żywieniowe Buso oznaczają, że prawie zawsze są w konflikcie z sąsiednimi kulturami. Zazwyczaj utrzymują przyzwoite stosunki tylko z goblinami, które jako lud są mniej skłonne do oceniania innych na podstawie diety. Inne społeczności obawiają się busosów - z pewnym uzasadnieniem - chociaż poza okazjonalnymi wypadami w celu zebrania kogoś na następny posiłek, buso mają tendencję do trzymania się na uboczu. W niektórych zdesperowanych miejscach, społeczności stojące w obliczu głodu lub innych klęsk żywiołowych mogą nawet szukać pomocy buso, oferując ofiary w zamian za wiedzę lub magiczną pomoc, która może uratować ich społeczności przed powolną i straszliwą śmiercią głodową.</p>\n<p>Pojedyncze oko buso czasami prowadzi do porównywania ich do cyklopów. Jednak oba typy stworzeń zaprzeczają jakiemukolwiek wspólnemu pochodzeniu i po raz pierwszy pojawiły się niezależnie w zupełnie różnych częściach świata z zasadniczo odmiennymi zdolnościami. Ze swojej strony buso wierzą, że czyny ich przodków dały początek ich pojedynczym oczom. W obliczu głodu, który zagrażał ich istnieniu, każdy z tych przodków wyciął jedno ze swoich oczu jako ofiarę dla złowrogich duchów lasu, błagając o ich zbawienie. Buso twierdzą, że te duchy, które nazywają busaw, dały im wiedzę o rolnictwie, władzę nad roślinami i pragnienie czującego ciała. Odtąd czcili busaw jak bogów i nazywali siebie buso: ci, którzy czczą busaw.</p>",
+            "publicNotes": "<p>Buso to nadrzewny lud, w którym tli się pragnienie pożerania cudzego ciała. Ich dietę w znacznej mierze uzupełniają liście i rośliny okopowe. Świetnie znają się na rolnictwie, a do tego mają wrodzoną moc władania roślinami i ich wzrostem. Jeśli jednak chodzi o mięso, buso odrzucają zwierzęcinę i żywią się innymi humanoidami. Smak mięsa pozostałych stworzeń budzi w nich odrazę, a organizm go nie przyswaja. Taki posiłek nie ma dla nich żadnej wartości odżywczej, za to wywołuje mdłości i osłabienie.</p>\n<p>Ze względu na nietypowe potrzeby żywieniowe buso niemal stale są skłóceni z sąsiadami. Na ogół utrzymują dobre stosunki jedynie z goblinami, które rzadziej niż inne ludy oceniają kogoś po tym, co jada. Pozostałe społeczności nie bez powodu obawiają się buso, choć ci zwykle trzymają się na uboczu, jeśli pominąć sporadyczne wypady po kogoś na kolejny posiłek. W obliczu głodu lub innej klęski żywiołowej zdesperowane wspólnoty czasami same zwracają się do buso o pomoc. Ofiarowują im ludzi w zamian za wiedzę lub magiczne wsparcie, które może je uratować przed powolną i straszną śmiercią głodową.</p>\n<p>Z powodu jednego oka buso bywają porównywani do cyklopów. Oba ludy zaprzeczają jednak, jakoby miały wspólnych przodków. Pojawiły się niezależnie w zupełnie różnych częściach świata i znacznie różnią się zdolnościami. Buso wierzą, że mają po jednym oku za sprawą czynów swoich przodków. Gdy groziła im zagłada z głodu, każdy z nich wyłupił sobie oko i złożył je w ofierze złowrogim duchom lasu, błagając o ratunek. Według buso to właśnie owe duchy, które nazywają busaw, dały im wiedzę o uprawie roli, władzę nad roślinami i łaknienie mięsa rozumnych istot. Od tej pory czcili busaw jako bogów i nazwali się buso, czyli „tymi, którzy oddają cześć busaw”.</p>",
             "blurb": "Variant male buso",
             "items": {
                 "Jug of Rice Wine": {
@@ -690,7 +690,7 @@
         },
         "Heart-Eating Vulture": {
             "name": "Sęp pożerający serce",
-            "publicNotes": "<p>Rozpoznawalne z daleka dzięki czarnym piórom i łysym szyjom, sępy dryfują wzdłuż prądów powietrznych w poszukiwaniu padliny, która posłuży im za kolejny posiłek. Często gromadząc się w grupach po cztery lub pięć osobników, te padlinożercy krążą nad polami bitewnymi i miastami dotkniętymi plagą, spragnione pożywienia. Cykl żywieniowy odgrywa ważną rolę, zwłaszcza w gorących regionach, ponieważ silny kwas żołądkowy sępów neutralizuje niebezpieczne bakterie zawarte w pożywieniu, usuwając je w ten sposób ze środowiska.</p>\n<p>Gigantyczny sęp ma rozpiętość skrzydeł dochodzącą do 25 stóp i waży nawet 600 funtów - 270 kilogramów. Jest rzadszy od swoich mniejszych kuzynów i zazwyczaj żyje na obszarach, gdzie występuje wiele gatunków megafauny. Chociaż imponujące i z pewnością niebezpieczne, gdy zostaną sprowokowane, nawet gigantyczne sępy nie są z natury wrogie i wolą żywić się padliną innych zwierząt. Bardziej prawdopodobne jest, że zwymiotują ostatni posiłek, aby odwrócić uwagę podczas ucieczki, niż zaatakują inne stworzenia. Jednak w szczególnie trudnych okresach głodujące grupy gigantycznych sępów mogą współpracować, aby upolować zwierzęta hodowlane.</p>\n<p>Gigantyczne sępy czasami wchodzą w relacje pasożytnicze z większymi stworzeniami, takimi jak smoki lub olbrzymy, żerując na pozostałościach po posiłku pozostawionym bez opieki lub zapomnianym. Rzemieślnicy wykorzystujący kości w swojej pracy doceniają tego typu zachowanie. Właściwe oskórowanie zwierzęcia jest znacznie wolniejsze niż pozostawienie tego zadania grupie sępów, które obdziobują zwłoki i pozostawiają czysty szkielet. Jako drapieżniki motywowane pożywieniem, młodsze sępy wychowane w ten sposób można przywiązać do właścicieli, co prowadzi do trendu trzymania ich jako niezwykłych zwierząt domowych.</p>\n<p>Chociaż nie mają one natury magicznej, szpony sępa są tradycyjnie używane jako amulety lecznicze i usuwające choroby, co wynika ze starego przekonania, że drapieżniki te są niewrażliwe na brud, po którym biegają. Chociaż przekonanie to nie jest do końca prawdziwe, sępy mają kilka unikalnych przystosowań, które pozwalają im uniknąć powszechnych chorób, które mogłyby zabić drapieżniki, a nawet inne padlinożercy. Ze względu na swój rozmiar, pazury gigantycznych sępów są czasami wykorzystywane do produkcji broni w regionach, gdzie brakuje innych surowców.</p>",
+            "publicNotes": "<p>Sępy, rozpoznawalne z daleka po czarnych piórach i nagich szyjach, szybują na prądach powietrznych w poszukiwaniu padliny. Wyczekując posiłku, często krążą po cztery lub pięć nad polami bitew i miastami ogarniętymi zarazą. Taki sposób odżywiania odgrywa ważną rolę, zwłaszcza w gorących krainach. Wyjątkowo silny kwas żołądkowy sępów niszczy obecne w padlinie groźne bakterie, eliminując je w ten sposób ze środowiska.</p>\n<p>Olbrzymi sęp osiąga do 25 stóp rozpiętości skrzydeł i waży do 600 funtów. Rzadziej spotykany niż jego mniejsi krewniacy, zamieszkuje zwykle tereny, na których żyje wiele gatunków megafauny. Choć olbrzymie sępy wyglądają imponująco i sprowokowane są niewątpliwie niebezpieczne, z natury nie są wrogie i wolą żywić się cudzą zdobyczą. Prędzej zwymiotują ostatni posiłek, by odwrócić uwagę napastnika i uciec, niż zaatakują inne stworzenie. Jednak w okresach wyjątkowego niedostatku wygłodniałe stada olbrzymich sępów potrafią wspólnymi siłami upolować zwierzęta gospodarskie.</p>\n<p>Olbrzymie sępy czasem pasożytują na większych stworzeniach, takich jak smoki czy olbrzymy, wydziobując resztki porzuconego lub zapomnianego posiłku. Ten zwyczaj cenią sobie rzemieślnicy, którzy wyrabiają przedmioty z kości. Dokładne oczyszczenie kości z mięsa trwa o wiele dłużej, niż zajmuje gromadce sępów ogołocenie padliny do czystego szkieletu. Ponieważ te drapieżniki łatwo skusić jedzeniem, wychowane w ten sposób młode sępy szybko przywiązują się do właścicieli. Stąd moda na trzymanie ich w domach jako osobliwych pupili.</p>\n<p>Szpony sępów same w sobie nie mają magicznych właściwości, ale zgodnie z tradycją służą za amulety wspomagające leczenie ran i chorób. Zwyczaj ten wywodzi się z dawnego przekonania, że tym drapieżnym ptakom nie szkodzi brud, w którym brodzą. Choć nie jest to do końca prawdą, dzięki kilku wyjątkowym przystosowaniom sępy unikają pospolitych chorób, które zabiłyby drapieżniki, a nawet inne zwierzęta padlinożerne. W krainach ubogich w inne surowce ze szponów wyrabia się czasem broń. Ze względu na rozmiary szczególnie dobrze nadają się do tego szpony olbrzymich sępów.</p>",
             "blurb": "Wariant sępa olbrzymiego",
             "items": {
                 "Beak": {
@@ -790,7 +790,7 @@
         "Heh Shan-Bao (Level 13)": {
             "name": "Heh Shan-Bao (Level 13)",
             "tokenName": "Heh Shan-Bao",
-            "publicNotes": "<p>A rumor can become so vivid and persistent that it comes to life, creating a brainchild—a living illusion that hatches from an intense belief in a remorseless and implacable killer. Often, these rumors are borne from victims of a @UUID[Compendium.pf2e.spells-srd.Item.Jmxru8zMdYMRuO5n]{Wizja Śmierci} spell. A brainchild's capabilities grow when they pursue a believer but deflate against skeptics, making them only as dangerous as one believes them to be. A simple drive to stalk, terrify, and kill propels a brainchild, but the creature might also exhibit other behaviors ascribed to them through gossip.</p>",
+            "publicNotes": "<p>Bywa, że plotka staje się tak sugestywna i uporczywa, aż w końcu ożywa. Tak powstaje wytwór wyobraźni, żywa iluzja zrodzona z niezachwianej wiary w istnienie bezlitosnego, nieustępliwego zabójcy. Często źródłem takich pogłosek są ofiary zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.Jmxru8zMdYMRuO5n]{Wizja Śmierci}. Kiedy wytwór wyobraźni ściga kogoś, kto wierzy w jego istnienie, rośnie w siłę, a w starciu ze sceptykiem słabnie. Jest więc dokładnie tak groźny, za jakiego się go uważa. Kieruje nim prosty przymus tropienia, przerażania i zabijania, choć może też zachowywać się w inny sposób, jeśli tak głoszą plotki.</p>",
             "languagesDetails": "telepatia 100 stóp, uniwersalny język",
             "items": {
                 "Occult Innate Spells": {
@@ -988,11 +988,11 @@
         },
         "Iogaka": {
             "name": "Iogaka",
-            "publicNotes": "<p>Ruthless and temperamental, storm hags are the personification of a storm's rage. Outcasts by their own behavior, storm hags are often found on islands they've made into personal havens, controlling the local inhabitants through threats. Unlike most hags, many storm hags show signs of genuinely caring for their offspring, both those adopted and by birth. Any such children who possess morals aren't in for an easy life, however, as they're usually left trying and failing to deal with their mother's implacable temper toward others.</p>\n<p>A storm hag's true form resembles an older humanoid woman with storm-tossed white hair, lightning-bright eyes, and dark blue skin. They typically only show their true form when in a rage, which makes their natural visage seem more terrifying than it actually is.</p><hr /><p>Hags are bizarre predators with uncertain origins, best known for targeting children and the young. To a one, they appear female, and they typically disguise themselves as mortal women in their day-to-day lives. Their powerful magic and manipulative tactics allow them to lure in the naive and vulnerable, exploiting their victims for their own sadistic purposes before kidnapping or devouring them. The typical hag is defined by a vain and controlling nature. Less malevolent hags may exist, but if so, they keep themselves well hidden to avoid the attentions of adventurers and their own abusive kin.</p>",
+            "publicNotes": "<p>Bezlitosne, porywcze sztormowe jędze są uosobieniem furii żywiołów. Własnym postępowaniem skazały się na wygnanie. Często można je spotkać na wyspach, które przekształciły w prywatne azyle, groźbami trzymając w ryzach miejscową ludność. W odróżnieniu od większości jędz wiele sztormowych jędz wydaje się szczerze troszczyć o swoje dzieci, zarówno przybrane, jak i rodzone. Te dzieci, które odróżniają dobro od zła, nie mają jednak łatwego życia. Zwykle bezskutecznie próbują okiełznać nieprzejednany gniew matki na innych.</p>\n<p>W prawdziwej postaci sztormowa jędza przypomina starszą humanoidalną kobietę o rozwianych wichurą białych włosach, oczach jasnych niczym błyskawice i skórze ciemnego błękitu. Jędze zazwyczaj ukazują prawdziwe oblicze dopiero w napadzie szału, przez co wydaje się ono bardziej przerażające, niż jest w istocie.</p><hr /><p>Jędze to osobliwe drapieżniki o niejasnym pochodzeniu, znane przede wszystkim z tego, że polują na dzieci i młodzież. Wszystkie wyglądają jak kobiety, a na co dzień zwykle udają śmiertelniczki. Dzięki potężnej magii i umiejętności manipulacji zwabiają do siebie naiwnych i bezbronnych. Zanim porwą lub pożrą ofiary, wykorzystują je do własnych sadystycznych celów. Typową jędzę cechują próżność i potrzeba władzy nad innymi. Być może istnieją też mniej nikczemne jędze, lecz jeśli tak, dobrze się ukrywają, żeby nie zwrócić na siebie uwagi poszukiwaczy przygód ani okrutnych pobratymców.</p>",
             "blurb": "Żeński wariant burzowej jędzy",
-            "speedsDetails": "storm passage",
+            "speedsDetails": "przejście przez burzę",
             "sensesDetails": "widzenie przez burzę",
-            "languagesDetails": "Voice of the storm",
+            "languagesDetails": "głos burzy",
             "items": {
                 "Occult Innate Spells": {
                     "name": "Okultystyczne Zaklęcia Wrodzone"
@@ -1001,10 +1001,10 @@
                     "name": "Zaklęcia Sabatu"
                 },
                 "Control Weather (DC 23)": {
-                    "name": "Control Weather (DC 23)"
+                    "name": "Kontrolowanie Pogody (ST 23)"
                 },
                 "Summon Elemental (air or water only)": {
-                    "name": "Summon Elemental (air or water only)"
+                    "name": "Przyzwanie Żywiołaka (tylko powietrza lub wody)"
                 },
                 "Gust of Wind (At Will)": {
                     "name": "Podmuch Wiatru (do woli)"
@@ -1013,19 +1013,19 @@
                     "name": "Pazur"
                 },
                 "Cutting Gale": {
-                    "name": "Cutting Gale"
+                    "name": "Tnący Wicher"
                 },
                 "Coven": {
                     "name": "Sabat",
-                    "description": "<p>A storm hag adds @UUID[Compendium.pf2e.spells-srd.Item.Y3G6Y6EDgCY0s3fq]{Potok Rwącej Wody}, @UUID[Compendium.pf2e.spells-srd.Item.JyT346VmGtRLsDnV]{Burza z Piorunami}, and @UUID[Compendium.pf2e.spells-srd.Item.z2mfh3oPnfYqXflY]{Klątwa Marynarza} to her coven's spells.</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.Coven]</p>"
+                    "description": "<p>Sztormowa jędza dodaje do zaklęć swojego sabatu zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.Y3G6Y6EDgCY0s3fq]{Potok Rwącej Wody}, @UUID[Compendium.pf2e.spells-srd.Item.JyT346VmGtRLsDnV]{Burza z Piorunami} i @UUID[Compendium.pf2e.spells-srd.Item.z2mfh3oPnfYqXflY]{Klątwa Marynarza}.</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.Coven]</p>"
                 },
                 "Stormsight": {
                     "name": "Widzenie przez Burzę",
-                    "description": "<p>Wiatr, opady i chmury nie ograniczają widzenia burzowej jędzy; ignoruje ona stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} spowodowany burzami, mgłą, opadami i podobnymi zjawiskami.</p>"
+                    "description": "<p>Wiatr, opady i chmury nie ograniczają widoczności sztormowej jędzy. Ignoruje ona stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} wynikający z burz, mgły, opadów i podobnych zjawisk.</p>"
                 },
                 "Voice of the Storm": {
                     "name": "Głos Burzy",
-                    "description": "<p>Burzowa jędza może wysyłać wiadomości głosowe lub dźwięki na wietrze do dowolnego miejsca, które widziała i które znajduje się w promieniu 50 mil. Może wysyłać cichy szept lub głośny krzyk i decyduje, czy będzie on wyraźnie słyszalny, czy ledwo słyszalny ponad szumem wiatru. Wiadomość jest dostarczana niezależnie od tego, czy ktoś jest obecny, aby ją usłyszeć. Jędza może użyć tej zdolności, aby @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Zdemoralizować} stworzenia, które usłyszą jej wiadomość, strasznymi groźbami lub niepokojącymi szeptami o zagładzie.</p>"
+                    "description": "<p>Sztormowa jędza może posłać z wiatrem słowa lub dźwięki do dowolnego miejsca w promieniu 50 mil, które widziała i do którego dociera wiatr. Może przesłać cichy szept lub głośny krzyk i sama decyduje, czy będzie on wyraźnie słyszalny, czy ledwie przebije się przez szum wiatru. Wiadomość dociera na miejsce, nawet jeśli nie ma tam nikogo, kto mógłby ją usłyszeć. Jędza może użyć tej zdolności, by za pomocą złowieszczych gróźb lub szeptanych zapowiedzi zagłady wykonać akcję @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralizacja} wobec stworzeń, które ją słyszą.</p>"
                 },
                 "Sickened by Incense": {
                     "name": "Mdłości od Kadzidła",
@@ -1033,19 +1033,19 @@
                 },
                 "Change Shape": {
                     "name": "Zmiana Kształtu",
-                    "description": "<p>The storm hag can take on the appearance of any Medium humanoid woman. This doesn't change their Speed or their attack and damage bonuses with their Strikes, but it might change the damage type their Strikes deal (typically to bludgeoning).</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
+                    "description": "<p>Sztormowa jędza może przybrać wygląd dowolnej Średniej humanoidalnej kobiety. Nie zmienia to jej Szybkości ani premii do rzutów na atak i obrażenia jej Ataków, ale może zmienić rodzaj zadawanych przez nie obrażeń (zwykle na obuchowe).</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
                 },
                 "Storm Passage": {
-                    "name": "Storm Passage",
-                    "description": "<p>The storm hag ignores difficult terrain caused by wind, rain, and other stormy weather.</p>"
+                    "name": "Przejście przez Burzę",
+                    "description": "<p>Sztormowa jędza ignoruje trudny teren spowodowany wiatrem, deszczem i innymi przejawami burzowej pogody.</p>"
                 },
                 "Stormcalling": {
-                    "name": "Wezwanie Burzy",
-                    "description": "<p>Burzowa jędza może wykonać specjalny rytuał @UUID[Compendium.pf2e.spells-srd.Item.XkDCzMIyc0YOjw05], który nie wymaga dodatkowych rzucających, aby zmienić pogodę w promieniu 5 mil od swojego położenia na [[/r 4d12 #Duration Stormcalling]]{4k12 godzin}. Podstawowym testem jest test @Check[occultism|dc:23], a wynik nie może być gorszy niż porażka.</p>\n<p>Burzowa jędza może wywoływać jedynie huragany, burze i tornada, ale może to robić niezależnie od pory roku. Potrafi również powstrzymać naturalne zjawiska pogodowe, ale nigdy nie robi tego z własnej woli.</p>"
+                    "name": "Przyzwanie Burzy",
+                    "description": "<p>Sztormowa jędza może odprawić specjalny rytuał @UUID[Compendium.pf2e.spells-srd.Item.XkDCzMIyc0YOjw05]{Kontrolowanie Pogody}, który nie wymaga dodatkowych rzucających. Zmienia w ten sposób pogodę w promieniu 5 mil na [[/r 4d12 #Czas trwania Przyzwania Burzy]]{4k12 godzin}. Testem głównym jest test @Check[occultism|dc:23]. Jędza nie może uzyskać wyniku gorszego niż porażka.</p>\n<p>Sztormowa jędza może sprowadzać tylko huragany, burze z piorunami i tornada, ale potrafi to robić niezależnie od pory roku. Może też łagodzić naturalne zjawiska pogodowe, choć nigdy nie robi tego dobrowolnie.</p>"
                 },
                 "Wind Mastery": {
                     "name": "Mistrzostwo Wiatru",
-                    "description": "<p>Na burzową jędze nie mają wpływu silne wiatry, naturalne ani magiczne. Warunki wietrzne nie stanowią dla niej trudnego terenu.</p>"
+                    "description": "<p>Na sztormową jędzę nie działają silne wiatry, ani naturalne, ani magiczne. Wietrzna pogoda nie tworzy dla niej trudnego terenu.</p>"
                 },
                 "Weather Lore": {
                     "name": "Wiedza o Pogodzie"
@@ -1054,7 +1054,7 @@
         },
         "Jinkin": {
             "name": "Jinkin",
-            "publicNotes": "<p>Jinkiny to sadystyczni majsterkowicze, którzy kradną i sabotują przedmioty oraz są dumni ze swojej mocy przeklinania cennych przedmiotów. Żywią urazę i tworzą zawiłe plany zemsty, gdy czują się zlekceważeni, na przykład gdy jakaś istota ośmieli się usunąć jedną z ich klątw. Rzadko zadowalając się zwykłym chaosem, jinkiny czerpią również ogromną przyjemność z tortur i morderstw, choć wolą prowadzić ofiary w pułapki zaprojektowane tak, aby je schwytać lub obezwładnić, a nie po prostu zabić. Głębokie doły są preferowaną metodą, ponieważ ofiary, które przeżyją upadek, czeka powolna śmierć z głodu i pragnienia, podczas gdy jinkiny gromadzą się na krawędzi dołów, aby je drażnić i dręczyć.</p>\n<hr />\n<p>Gremliny to okrutni oszuści i sabotażyści, którzy w pełni zaaklimatyzowali się do życia we Wszechświecie, znajdując odrębne nisze dla swojej pomysłowej destrukcyjności. Prawie wszystkie gremliny rozkoszują się rujnowaniem lub niszczeniem rzeczy, niezależnie od tego, czy jest to coś fizycznego, jak urządzenie lub pojazd, czy też coś niematerialnego, jak sojusz lub związek. Największą radością dla gremlinów jest obserwowanie upadku złożonych kreacji, najlepiej po najmniejszym, starannie ukierunkowanym szturchnięciu ze strony gremlina. Gremliny mają tendencję do oczerniania, zastraszania, a nawet zabijania swoich mniejszych pobratymców, zwłaszcza mitfitów, których silniejsze gremliny drwiąco nazywają „torbaczami”.</p>",
+            "publicNotes": "<p>Jinkiny to sadystyczni majsterkowicze, którzy kradną i psują cudzy dobytek. Szczególną dumą napawa je zdolność rzucania klątw na cenne przedmioty. Długo chowają urazę i obmyślają zawiłe plany zemsty, gdy poczują się urażone, na przykład gdy ktoś ośmieli się zdjąć jedną z ich klątw. Rzadko poprzestają na sianiu zamętu. Ogromną rozkosz sprawiają im także tortury i morderstwa, choć najchętniej zwabiają ofiary w pułapki, które je uwiężą lub obezwładnią, zamiast zabić na miejscu. Szczególnie upodobały sobie głębokie doły. Tych, którzy przeżyją upadek, czeka powolna śmierć z głodu i pragnienia, a tymczasem jinkiny zbierają się na skraju dołu, by szydzić z ofiar i je dręczyć.</p>\n<hr />\n<p>Gremliny to okrutne fey, urodzeni psotnicy i sabotażyści. Doskonale przystosowały się do życia we Wszechświecie, znajdując rozmaite ujścia dla swej niszczycielskiej pomysłowości. Niemal wszystkie gremliny uwielbiają psuć i niszczyć, czy to rzeczy materialne, jak urządzenia i pojazdy, czy też niematerialne, jak sojusze i związki. Największą radość sprawia gremlinowi widok rozpadającego się misternego dzieła, najlepiej po leciutkim szturchnięciu w starannie dobrane miejsce. Gremliny lubią poniżać, zastraszać, a nawet mordować słabszych pobratymców, zwłaszcza mitflity, które silniejsze gremliny przezywają „workami”.</p>",
             "skills": {
                 "crafting": {
                     "special": {
@@ -1084,7 +1084,7 @@
                 },
                 "Tinker": {
                     "name": "Majsterkowanie",
-                    "description": "<p>Grupa sześciu jinkinów może pracować razem przez godzinę, aby obłożyć przedmiot klątwą w zasięgu 60 stóp. Proces ten jest długotrwały, ale nie rzuca się w oczy i może zostać wykonany podczas @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrycia}. Jinkinowie wolą używać tej umiejętności na magicznych przedmiotach. Klątwa sprawia, że przedmiot jest zawodny (@Check[flat|dc:5] test lub strata akcji na Interakcję lub Aktywację przedmiotu), dodaje dziwaczne wymagania do użycia przedmiotu lub nakłada inną klątwę podobnego kalibru.</p>"
+                    "description": "<p>Sześć jinkinów może wspólnie w ciągu godziny obłożyć klątwą przedmiot w promieniu 60 stóp. Choć proces ten jest długotrwały, nie rzuca się w oczy i można go przeprowadzić podczas @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrywania}. Jinkiny najchętniej używają tej zdolności na przedmiotach magicznych. Klątwa może sprawić, że przedmiot stanie się zawodny (przy każdej próbie Interakcji z przedmiotem lub jego Aktywacji trzeba wykonać @Check[flat|dc:5], a przy porażce akcja przepada), uzależnić jego użycie od spełnienia osobliwego warunku lub przynieść inny równie uciążliwy skutek.</p>"
                 }
             }
         },
@@ -1139,7 +1139,7 @@
         },
         "Kalen Bray": {
             "name": "Kalen Bray",
-            "publicNotes": "<p>Człapiący zombie to powolna potworność, szczególnie niebezpieczna w większych grupach.</p>\n<hr />\n<p>Jedynym pragnieniem zombie jest pożeranie żywych. Ci bezmyślni zwiastuni śmierci niestrudzenie wloką się naprzód i tylko zniszczenie może ich powstrzymać.</p>",
+            "publicNotes": "<p>Zombie szwendacz porusza się powoli, lecz w dużej grupie jest szczególnie niebezpieczny.</p>\n<hr />\n<p>Jedynym pragnieniem zombie jest pożeranie żywych. Ci bezmyślni zwiastuni śmierci niestrudzenie wloką się naprzód i tylko zniszczenie może ich powstrzymać.</p>",
             "blurb": "Zombie (wariant)",
             "hpDetails": "leczenie pustką",
             "items": {
@@ -1173,7 +1173,7 @@
         },
         "Kugaptee's Blessing": {
             "name": "Błogosławieństwo Kugaptee",
-            "publicNotes": "<p>Nekromantyczne ulepszenia zwiększyły rozmiar i moc tego zombi.</p>\n<hr />\n<p>Jedynym pragnieniem zombi jest pożeranie żywych. Bezmyślne i wiecznie szokujące zwiastuny śmierci, zombi zatrzymują się tylko wtedy, gdy zostaną zniszczone.</p>",
+            "publicNotes": "<p>Nekromantyczne wzmocnienia zwiększyły rozmiary i siłę tego zombie.</p>\n<hr />\n<p>Jedynym pragnieniem zombie jest pożeranie żywych. Ci bezmyślni zwiastuni śmierci niestrudzenie wloką się naprzód i tylko zniszczenie może ich powstrzymać.</p>",
             "blurb": "Variant zombie brute",
             "hpDetails": "leczenie pustką",
             "items": {
@@ -1218,7 +1218,7 @@
         "Kugaptee's Drakauthix": {
             "name": "Kugaptee's Drakauthix",
             "tokenName": "Drakauthix",
-            "publicNotes": "<p>Drakauthix to masywny grzyb, który unosi się na wysokościach największych jaskiń Mrocznych Krain, napędzany pęcherzami, które rozpylają powietrze i zarodniki. Drakauthix jest żarłocznym, ale wolno poruszającym się łowcą, który woli zasadzać się na mięsne stworzenia z góry, używając swoich haczykowatych wyrostków do ciągnięcia ofiar w górę, aby się pożywić. Proces trawienny drakauthixa jest całkowicie zewnętrzny - przywiera on do ofiar, a jego pełna zarodników powierzchnia powoli odżywia się i rośnie w ciele, zanim zarażone zarodnikami zwłoki zostaną wyrzucone. Gdy zarażone ciało uderza w ziemię, pęka i uwalnia chmurę zarodników, uwalniając zastępy młodych zwanych zarodnikami, które natychmiast przemykają po ścianach jaskini, aby przylgnąć do jej sufitu i rosnąć.</p>\n<p>Drakauthix nie zachowuje się bardziej inteligentnie niż większość drapieżnych zwierząt i często stosuje coś w rodzaju symbiotycznej metody padlinożercy, aby zdobyć zdobycz, wykorzystując metody polowania mułów i robactwa występującego w dużych systemach jaskiń, które często odwiedza. Gdy stosunkowo bezmyślne stworzenie zabije ofiarę, drakauthix opada w dół, zaczepia świeżo zabite zwłoki swoimi wąsami i zwija swój posiłek. Bezmyślny szlam lub inne stworzenie, któremu właśnie skradziono pożywienie, rzadko żywi urazę i po prostu odlatuje w poszukiwaniu nowego łupu, pozwalając drakauthixowi w spokoju przetrawić zwłoki. Oczywiście drakauthix nie ma nic przeciwko ucztowaniu na bardziej aktywnej zdobyczy i może zaatakować poszukiwacza przygód, który podczas eksploracji sieci tajemniczych jaskiń zaniedba rozglądania się w poszukiwaniu niebezpieczeństwa.</p>\n<p>Niektóre stworzenia zamieszkujące Mroczne Krainy, takie jak duergary, polują na drakauthixy dla ich mięsa, które ma unikalny smak z pieprznym posmakiem. Rasy podziemne wytwarzają również atrament z drakauthixów, paląc ich zwłoki, a następnie mieląc i prasując popiół przez długi czas, aż srebrzysta substancja stężeje.</p>",
+            "publicNotes": "<p>Drakauthix to ogromny grzyb, który unosi się pod sklepieniami największych jaskiń Mrocznych Ziem. Porusza się dzięki pęcherzom, z których wyrzuca powietrze i zarodniki. Ten żarłoczny, lecz powolny łowca najchętniej atakuje z góry, zaczepia haczykowatymi wyrostkami o ciało dorodnej ofiary i wciąga ją ku sobie. Trawi pokarm wyłącznie na zewnątrz ciała. Przywiera do zdobyczy, a jego pokryta zarodnikami powierzchnia powoli wrasta w mięso i czerpie z niego pokarm. Na koniec drakauthix zrzuca przerośnięte zarodnikami truchło. Przy uderzeniu o ziemię ciało pęka, uwalniając chmurę zarodników i całe mrowie młodych zwanych zarodnikami potomnymi. Młode natychmiast wspinają się po ścianach jaskini, przywierają do sklepienia i tam rosną.</p>\n<p>Drakauthix nie przewyższa inteligencją większości zwierzęcych drapieżników. Często żywi się padliną, pozostając w swoistej symbiozie ze szlamami i robactwem, które polują w tych samych rozległych kompleksach jaskiń. Gdy jakieś niezbyt rozgarnięte stworzenie zabije ofiarę, drakauthix obniża lot, chwyta świeże truchło mackami zakończonymi hakami i podciąga posiłek ku sobie. Bezmyślny szlam czy inny okradziony w ten sposób łowca rzadko chowa urazę. Po prostu odpełza w poszukiwaniu kolejnej ofiary, pozwalając grzybowi w spokoju strawić zdobycz. Drakauthix nie gardzi też żywym łupem. Może zaatakować poszukiwacza przygód, który podczas badania tajemniczych jaskiń zapomni wypatrywać niebezpieczeństw nad głową.</p>\n<p>Niektórzy mieszkańcy Mrocznych Ziem, choćby duergarowie, polują na drakauthiksy ze względu na wyjątkowy smak ich miąższu, który pozostawia na języku pieprzny posmak. Podziemne ludy wytwarzają z nich także atrament. Palą martwe grzyby, a następnie długo mielą i prasują popiół, aż zgęstnieje w srebrzystą masę.</p>",
             "blurb": "Variant drakauthix",
             "sensesDetails": "widzenie zarodnikowe (nieprecyzyjne) 60 stóp",
             "items": {
@@ -1229,23 +1229,23 @@
                     "name": "Macka"
                 },
                 "Sporesight (Imprecise) 60 feet": {
-                    "name": "Widzenie zarodnikowe (Nieprecyzyjne) 60 stóp",
+                    "name": "Widzenie Zarodnikowe (nieprecyzyjne) 60 stóp",
                     "description": "<p>Kugaptee's drakauthixes exude clouds of spores that they use to see. This is an imprecise sense that functions only in areas without strong wind currents. Sporesight does not function underwater.</p>"
                 },
                 "Obscuring Spores": {
-                    "name": "Zasłaniające zarodniki",
+                    "name": "Zasłaniające Zarodniki",
                     "description": "<p>Whenever the drakauthix takes at least 10 slashing damage, it releases a cloud of brown spores in a @Template[emanation|distance:20] that persists for 1 minute (or until dispersed by a strong wind). All creatures within the spores become @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}, and all creatures outside the spores become concealed to creatures within it. Within this cloud of spores, the drakauthix's sporesight becomes a precise sense. The spore cloud does not move with the drakauthix nor is it displaced by its movement.</p>"
                 },
                 "Reel In": {
                     "name": "Przyciągnięcie Zdobyczy",
-                    "description": "<p>Drakauthix przyciąga do siebie wszystkie istoty, które posiada @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycone} na 15 stóp.</p>"
+                    "description": "<p>Drakauthix przyciąga do siebie o 15 stóp wszystkie stworzenia, którym nadał stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}.</p>"
                 },
                 "Spore Tendrils": {
                     "name": "Zarodnikowe Wici",
                     "description": "<p>The tendrils that cover the drakauthix's body reach out and infest adjacent creatures, dealing @Damage[4d6[poison],1d6[persistent,poison]|options:area-damage] damage (@Check[reflex|dc:27|basic|options:area-effect] save; a creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} by the drakauthix takes a –4 circumstance penalty to this save).</p>"
                 },
                 "Whirlwind of Hooks": {
-                    "name": "Wicher Haczyków",
+                    "name": "Wir Haków",
                     "description": "<p>The drakauthix whirls, whipping creatures around it. It makes a tentacle Strike against every creature within reach. These attacks count toward the drakauthix's multiple attack penalty, but the multiple attack penalty doesn't increase until after the drakauthix makes all its attacks.</p>"
                 },
                 "Improved Grab": {
@@ -1424,13 +1424,13 @@
         },
         "Mo Douqiu the Hedonist": {
             "name": "Mo Douqiu the Hedonist",
-            "publicNotes": "<p>Rokurokubi powstają, gdy śmiertelnicy zostają przeklęci za jakiś występek, choć często osoba, na której ciąży klątwa, nie jest tym, który popełnił przestępstwo, ale zamiast tego jego dzieckiem lub małżonkiem. Klątwa powoli przekształca osobę w rokrokubi podczas snu. Początkowo jego szyja wydłuża się, a nawet całkowicie odrywa, pozwalając głowie swobodnie wędrować i angażować się w zwykłe psoty, takie jak straszenie sąsiadów lub zwierząt. Śpiący może obudzić się następnego ranka z mglistego snu o piciu oleju z pobliskich latarni, tylko po to, by odkryć, że są one rzeczywiście puste.</p>\n<p>Z biegiem czasu dziwaczne czyny przeradzają się w coraz bardziej złośliwe, a nawet brutalne przestępstwa. Istnieje tylko krótki okres, w którym rodzące się rokrokubi mogą jeszcze zostać uratowane przez rozproszenie klątwy, ale wkrótce zostają w pełni pochłonięte i nigdy więcej nie zasną.</p>\n<p>Większość rokrokubi rozpacza nad swoim stanem, starając się utopić smutki w alkoholu lub po prostu pozostać poza zasięgiem wzroku. Kilku nikczemnych rokrokubi przyjmuje swój los i stara się wzmocnić swoją moc, całkowicie poddając się klątwie. Daje im to możliwość rzucania potężnych zaklęć okultystycznych, ale nieuchronnie kieruje ich jeszcze bardziej w stronę zła.</p>",
+            "publicNotes": "<p>Rokurokubi powstaje, gdy na śmiertelnika pada klątwa za popełniony występek. Często dosięga ona dziecka lub współmałżonka winowajcy. Przemiana w rokurokubi postępuje powoli podczas snu. Początkowo szyja śpiącego wydłuża się lub wręcz odrywa od ciała, pozwalając głowie swobodnie wędrować i płatać drobne figle, choćby straszyć sąsiadów lub zwierzęta. Rankiem śpiący budzi się czasem z mglistym wspomnieniem snu, w którym spijał oliwę z pobliskich latarni, po czym odkrywa, że rzeczywiście są puste.</p>\n<p>Z czasem owe dziwaczne wybryki przeradzają się w coraz złośliwsze, a nawet brutalne występki. Tylko przez krótką chwilę można jeszcze ocalić rodzącego się rokurokubi, rozpraszając klątwę. Wkrótce pochłania go ona bez reszty i rokurokubi już nigdy nie zasypia.</p>\n<p>Większość rokurokubi rozpacza nad swoim losem, próbuje utopić smutki w alkoholu lub po prostu kryje się przed cudzym wzrokiem. Nieliczni nikczemnicy godzą się z losem i pragną zyskać większą moc, całkowicie poddając się klątwie. Dzięki temu potrafią rzucać potężne zaklęcia okultystyczne, lecz nieuchronnie pogrążają się coraz głębiej w złu.</p>",
             "blurb": "Male variant rokurokubi",
             "skills": {
                 "intimidation": {
                     "special": {
                         "0": {
-                            "label": "do demoralizacji z Groźnym Zamachem"
+                            "label": "do Demoralizacji w ramach Groźnego Zamachu"
                         }
                     }
                 }
@@ -1447,7 +1447,7 @@
                     "description": "<p><strong>Trigger</strong> Mo Douqiu is the target of an alchemical bomb Strike</p>\n<p><strong>Requirements</strong> Mo Douqiu is aware of the attack and is not @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} to it</p><hr /><p><strong>Effect</strong> Mo Douqiu attempts to catch the flung bomb in his mouth. He gains a +4 circumstance bonus to his AC against the triggering attack. If the attack misses, he catches the bomb in his mouth and harmlessly drinks down its contents down, regaining Hit Points equal to the bomb's item level.</p>"
                 },
                 "Reactive Strike (Jaws Only)": {
-                    "name": "Reactive Strike (Jaws Only)"
+                    "name": "Reaktywne Uderzenie (tylko szczękami)"
                 },
                 "Drop Corpse": {
                     "name": "Drop Corpse",
@@ -1455,8 +1455,8 @@
                 },
                 "Extend Neck": {
                     "name": "Wydłużenie Szyi",
-                    "description": "<p>Rokurokubi wyciąga szyję, zwiększając zasięg swojego ataku szczękami z 10 stóp do 20 stóp do końca swojej następnej tury.</p>",
-                    "selfEffect": "Effect: Extend Neck"
+                    "description": "<p>Rokurokubi wydłuża szyję, zwiększając zasięg Ataku szczękami z 10 do 20 stóp do końca swojej następnej tury.</p>",
+                    "selfEffect": "Efekt: Wydłużenie Szyi"
                 },
                 "Threatening Lunge": {
                     "name": "Groźny Zamach",
@@ -1469,7 +1469,7 @@
         },
         "Monk of Kugaptee": {
             "name": "Monk of Kugaptee",
-            "publicNotes": "<p>Mnich, który w życiu złamał śluby zakonne, po śmierci może powstać jako nieumarły potwór znany jako kurobozu. Te drapieżniki żywią się oddechem śmiertelników, pełzając na pokręconych kończynach do sypialni, aby odebrać życie śpiącym ofiarom. Ten akt żywienia pozostawia ślad na ofierze w postaci ohydnego zapachu zgnilizny w jej oddechu oraz wyniszczającej choroby, która ostatecznie prowadzi do wyczerpania i śmierci.</p>\n<p>Kurobozu zachowali echo swojego ascetycznego treningu, dzięki czemu potrafią wysysać oddech z osłabionych wrogów w samym środku bitwy. Ich złośliwa przebiegłość w połączeniu z ascetyczną dyscypliną pomaga im knuć skomplikowane i długotrwałe intrygi, aby dokonać zemsty. Niewielu kurobozu jest na tyle przekonujących, aby skłonić swoich dawnych sojuszników do złamania przysięgi, ale to nie powstrzymuje ich przed próbami.</p>",
+            "publicNotes": "<p>Mnich, który za życia złamał zakonne śluby, może po śmierci powstać jako nieumarła istota zwana kurobozu. Te potwory żywią się oddechem śmiertelników. Na powykręcanych kończynach wpełzają do sypialni, by wykradać życie śpiącym. Po takiej uczcie oddech ofiary cuchnie zgnilizną, a ją samą trawi wyniszczająca choroba, która prowadzi do wyczerpania, a w końcu do śmierci.</p>\n<p>Kurobozu pamiętają jeszcze co nieco z dawnych ćwiczeń ascetycznych, dzięki czemu potrafią wysysać oddech z osłabionych przeciwników nawet w ferworze walki. Wrodzona im złośliwa przebiegłość w połączeniu z dyscypliną ascetów pozwala im latami snuć zawiłe intrygi, by zaspokoić podszytą zawiścią żądzę zemsty. Niewielu kurobozu potrafi nakłonić dawnych sprzymierzeńców do złamania własnych przysiąg, lecz mimo to wciąż próbują.</p>",
             "blurb": "Variant kurobozu",
             "hpDetails": "leczenie pustką",
             "items": {
@@ -1480,7 +1480,7 @@
                     "name": "Leczenie Pustką"
                 },
                 "Brawling Critical": {
-                    "name": "Krytyczna Potyczka",
+                    "name": "Trafienie Krytyczne w Bijatyce",
                     "description": "<p>When a monk of Kugaptee scores a critical hit with a fist Strike or a weapon with the monk trait, the target must succeed at a @Check[fortitude|dc:24|options:inflicts:slowed] save or be @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} until the end of the monk's next turn.</p>"
                 },
                 "Sagebane": {
@@ -1923,8 +1923,8 @@
                     "name": "Cios"
                 },
                 "Walk the Ethereal Line": {
-                    "name": "Spacer po Eterycznej Linie",
-                    "description": "<p>Widmo porusza się po cienkiej linie między Planem Eterycznym i Materialnym, aby istnieć na obu planach jednocześnie.</p>\n<p>Może powrócić wyłącznie na Plan Eteryczny, ponownie używając tej zdolności.</p>"
+                    "name": "Kroczenie po Granicy Eteru",
+                    "description": "<p>Widmo stąpa po cienkiej granicy między Planem Eterycznym a Wszechświatem, dzięki czemu istnieje na obu planach jednocześnie.</p>\n<p>Ponownie używając tej zdolności, może w całości powrócić na Plan Eteryczny.</p>"
                 },
                 "Susceptible to Death": {
                     "name": "Podatność na Śmierć",
@@ -1957,8 +1957,8 @@
                     "name": "Szczęki"
                 },
                 "Walk the Ethereal Line": {
-                    "name": "Spacer po Eterycznej Linie",
-                    "description": "<p>Widmo porusza się po cienkiej linie między Planem Eterycznym i Materialnym, aby istnieć na obu planach jednocześnie.</p>\n<p>Może powrócić wyłącznie na Plan Eteryczny, ponownie używając tej zdolności.</p>"
+                    "name": "Kroczenie po Granicy Eteru",
+                    "description": "<p>Widmo stąpa po cienkiej granicy między Planem Eterycznym a Wszechświatem, dzięki czemu istnieje na obu planach jednocześnie.</p>\n<p>Ponownie używając tej zdolności, może w całości powrócić na Plan Eteryczny.</p>"
                 },
                 "Susceptible to Death": {
                     "name": "Podatność na Śmierć",
@@ -1978,8 +1978,8 @@
                     "name": "Dziób"
                 },
                 "Walk the Ethereal Line": {
-                    "name": "Spacer po Eterycznej Linie",
-                    "description": "<p>Widmo porusza się po cienkiej linie między Planem Eterycznym i Materialnym, aby istnieć na obu planach jednocześnie.</p>\n<p>Może powrócić wyłącznie na Plan Eteryczny, ponownie używając tej zdolności.</p>"
+                    "name": "Kroczenie po Granicy Eteru",
+                    "description": "<p>Widmo stąpa po cienkiej granicy między Planem Eterycznym a Wszechświatem, dzięki czemu istnieje na obu planach jednocześnie.</p>\n<p>Ponownie używając tej zdolności, może w całości powrócić na Plan Eteryczny.</p>"
                 },
                 "Susceptible to Death": {
                     "name": "Podatność na Śmierć",
@@ -2008,8 +2008,8 @@
                     "name": "Szczęki"
                 },
                 "Walk the Ethereal Line": {
-                    "name": "Spacer po Eterycznej Linie",
-                    "description": "<p>Widmo porusza się po cienkiej linie między Planem Eterycznym i Materialnym, aby istnieć na obu planach jednocześnie.</p>\n<p>Może powrócić wyłącznie na Plan Eteryczny, ponownie używając tej zdolności.</p>"
+                    "name": "Kroczenie po Granicy Eteru",
+                    "description": "<p>Widmo stąpa po cienkiej granicy między Planem Eterycznym a Wszechświatem, dzięki czemu istnieje na obu planach jednocześnie.</p>\n<p>Ponownie używając tej zdolności, może w całości powrócić na Plan Eteryczny.</p>"
                 },
                 "Susceptible to Death": {
                     "name": "Podatność na Śmierć",
@@ -2463,7 +2463,7 @@
         },
         "Stingy": {
             "name": "Stingy",
-            "publicNotes": "<p>Te masywne, przerażające pajęczaki mają zazwyczaj 8 stóp długości od głowy do podstawy ogona. Gigantyczne skorpiony są ulubionymi zwierzętami jucznymi i bestiami wojennymi różnych stworzeń zamieszkujących pustynie, zwłaszcza kholosów. Najczęściej można je jednak spotkać na wolności. Ich kryjówki znajdują się w jaskiniach na zboczach gór lub pod płytkimi warstwami piasku, gdzie czekają na ofiarę, która znajdzie się w pobliżu.</p>\n<hr />\n<p>Chitynowe plagi pustyń, lasów, sawann i złych terenów, skorpiony to śmiertelnie niebezpieczne pajęczaki z potężnymi szczypcami i bolesnym żądłem. Skorpiony można znaleźć w niemal każdym klimacie, gdzie polują na swoje ofiary dzięki połączeniu cierpliwego skradania się i surowej siły. Większość skorpionów żyje w podziemnych norach, jako samotni łowcy lub część większej kolonii. Pajęczaki te są tak przerażające i niebezpieczne, że w wielu kulturach traktowane są jako bóstwa lub dualistyczne symbole zarówno śmierci, jak i ochrony przed nią.</p>",
+            "publicNotes": "<p>Te ogromne, przerażające pajęczaki mierzą zazwyczaj 8 stóp od głowy do nasady ogona. Wielu mieszkańców pustyni, szczególnie kholo, upodobało sobie olbrzymie skorpiony jako zwierzęta juczne i bestie bojowe. Najczęściej jednak spotyka się je na wolności. Kryją się w jaskiniach na górskich zboczach lub zagrzebują tuż pod powierzchnią piasku i czekają, aż w pobliże zabłąka się zdobycz.</p>\n<hr />\n<p>Okryte chitynowym pancerzem skorpiony są postrachem pustyń, lasów, sawann i jałowych pustkowi. Te śmiertelnie groźne pajęczaki mają potężne szczypce i boleśnie żądlą. Występują w niemal każdym klimacie. Na łowach łączą cierpliwość i skrytość z brutalną siłą. Większość mieszka w podziemnych norach, samotnie lub w większych koloniach. Budzą taką grozę i są tak niebezpieczne, że w wielu kulturach uchodzą za bóstwa lub symbole zarazem śmierci i ochrony przed nią.</p>",
             "blurb": "Variant giant scorpion",
             "items": {
                 "Pincer": {
@@ -2476,7 +2476,7 @@
                     "name": "Wyczucie Drgań (nieprecyzyjne) 60 stóp"
                 },
                 "Reactive Strike (Stinger Only)": {
-                    "name": "Reaktywne Uderzenie (Tylko żądło)"
+                    "name": "Reaktywne Uderzenie (tylko żądłem)"
                 },
                 "Constrict": {
                     "name": "Zaciskanie",
@@ -2623,7 +2623,7 @@
         },
         "The Chewer": {
             "name": "Żuwacz",
-            "publicNotes": "<p>Mnich, który w życiu złamał śluby zakonne, po śmierci może powstać jako nieumarły potwór znany jako kurobozu. Te drapieżniki żywią się oddechem śmiertelników, pełzając na pokręconych kończynach do sypialni, aby odebrać życie śpiącym ofiarom. Ten akt żywienia pozostawia ślad na ofierze w postaci ohydnego zapachu zgnilizny w jej oddechu oraz wyniszczającej choroby, która ostatecznie prowadzi do wyczerpania i śmierci.</p>\n<p>Kurobozu zachowali echo swojego ascetycznego treningu, dzięki czemu potrafią wysysać oddech z osłabionych wrogów w samym środku bitwy. Ich złośliwa przebiegłość w połączeniu z ascetyczną dyscypliną pomaga im knuć skomplikowane i długotrwałe intrygi, aby dokonać zemsty. Niewielu kurobozu jest na tyle przekonujących, aby skłonić swoich dawnych sojuszników do złamania przysięgi, ale to nie powstrzymuje ich przed próbami.</p>",
+            "publicNotes": "<p>Mnich, który za życia złamał zakonne śluby, może po śmierci powstać jako nieumarła istota zwana kurobozu. Te potwory żywią się oddechem śmiertelników. Na powykręcanych kończynach wpełzają do sypialni, by wykradać życie śpiącym. Po takiej uczcie oddech ofiary cuchnie zgnilizną, a ją samą trawi wyniszczająca choroba, która prowadzi do wyczerpania, a w końcu do śmierci.</p>\n<p>Kurobozu pamiętają jeszcze co nieco z dawnych ćwiczeń ascetycznych, dzięki czemu potrafią wysysać oddech z osłabionych przeciwników nawet w ferworze walki. Wrodzona im złośliwa przebiegłość w połączeniu z dyscypliną ascetów pozwala im latami snuć zawiłe intrygi, by zaspokoić podszytą zawiścią żądzę zemsty. Niewielu kurobozu potrafi nakłonić dawnych sprzymierzeńców do złamania własnych przysiąg, lecz mimo to wciąż próbują.</p>",
             "blurb": "Variant male monk of Kugaptee",
             "hpDetails": "leczenie pustką",
             "items": {
@@ -2634,7 +2634,7 @@
                     "name": "Świątynny Miecz"
                 },
                 "Brawling Critical": {
-                    "name": "Krytyczna Potyczka",
+                    "name": "Trafienie Krytyczne w Bijatyce",
                     "description": "<p>When a monk of Kugaptee scores a critical hit with a fist Strike or a weapon with the monk trait, the target must succeed at a @Check[fortitude|dc:24|options:inflicts:slowed] save or be @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} until the end of the monk's next turn.</p>"
                 },
                 "Sagebane": {
@@ -2706,7 +2706,7 @@
                     "description": "<p>Upiór grozy w świetle słonecznym jest @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 2} i @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2}.</p>"
                 },
                 "Absorb Wraith": {
-                    "name": "Upiorna Absorbcja",
+                    "name": "Wchłonięcie Upiora",
                     "description": "<p>Upiór grozy wyciąga rękę w kierunku innego upiora w promieniu 100 stóp. Upiór będący celem ataku rozpływa się i podąża w kierunku upiora w linii prostej, zadając obrażenia @Damage[6d10[void]] każdej istocie wzdłuż linii (rzut obronny @Check[fortitude|dc:28|basic]).</p>\n<p>Upiór grozy wchłania esencję upiora będącego celem ataku, stając się @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Przyspieszony} i zyskując premię +10 stóp do szybkości lotu na liczbę rund równą poziomowi wchłoniętego upiora. Może użyć swojej dodatkowej akcji tylko do Latania lub Ataku.</p>\n<p>Niechętny cel może wykonać rzut obronny @Check[will|dc:28], aby oprzeć się wchłonięciu.</p>"
                 },
                 "Drain Life": {

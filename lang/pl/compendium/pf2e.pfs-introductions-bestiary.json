@@ -113,8 +113,8 @@
         },
         "Ghoul (PFS Intro 2)": {
             "name": "Ghoul (PFS Intro 2)",
-            "tokenName": "Ghoul",
-            "publicNotes": "<p>Ghule to wygłodniałe nieumarłe, które nawiedzają cmentarze i zjadają zwłoki.</p>\n<hr />\n<p>Niewiele stworzeń jest bardziej wszechobecnych w złowieszczych miejscach, takich jak samotne cmentarze i zrujnowane krypty, niż żywiący się ciałem nieumarli znani jako ghule.</p>",
+            "tokenName": "Ghul",
+            "publicNotes": "<p>Ghule to wiecznie głodni nieumarli, którzy grasują na cmentarzach i pożerają zwłoki.</p>\n<hr />\n<p>Na odludnych cmentarzach, w zrujnowanych kryptach i innych złowrogich miejscach mało które stworzenia spotyka się równie często jak ghule, nieumarłych żywiących się mięsem.</p>",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Jaws": {
@@ -125,7 +125,7 @@
                 },
                 "Consume Flesh": {
                     "name": "Pożarcie Ciała",
-                    "description": "<p><strong>Wymagania</strong> Ghul sąsiaduje ze zwłokami istoty, która zmarła w ciągu ostatniej godziny.</p>\n<hr />\n<p><strong>Efekt</strong> Ghul pożera część zwłok i odzyskuje @Damage[1d6[healing]] Punktów Wytrzymałości.</p>\n<p>Może odzyskać Punkty Wytrzymałości z dowolnych zwłok tylko raz.</p>"
+                    "description": "<p><strong>Wymagania</strong> Ghul sąsiaduje ze zwłokami stworzenia, które zmarło w ciągu ostatniej godziny.</p>\n<hr />\n<p><strong>Efekt</strong> Ghul pożera kawałek zwłok i odzyskuje @Damage[1d6[healing]] PW.</p>\n<p>Z tych samych zwłok może odzyskać PW tylko raz.</p>"
                 },
                 "Ghoul Fever": {
                     "name": "Gorączka Ghuli",
@@ -133,7 +133,7 @@
                 },
                 "Paralysis": {
                     "name": "Paraliż",
-                    "description": "<p>Any living, non-elf creature hit by a ghoul's attack must succeed at a @Check[fortitude|dc:15|options:inflicts:paralyzed] save or become @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}. It can attempt a new save at the end of each of its turns, and the DC cumulatively decreases by 1 on each such save.</p>"
+                    "description": "<p>Każde żywe stworzenie trafione atakiem ghula, z wyjątkiem elfów, musi wykonać rzut obronny @Check[fortitude|dc:15|options:inflicts:paralyzed]. W razie porażki zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}. Pod koniec każdej swojej tury może ponowić rzut obronny. Każdy kolejny rzut ma ST o 1 niższy od poprzedniego.</p>"
                 },
                 "Swift Leap": {
                     "name": "Szybki Skok"
@@ -253,7 +253,7 @@
         },
         "Swamp Ooze": {
             "name": "Swamp Ooze",
-            "publicNotes": "<p>Te amorficzne masy ścieków i innych zanieczyszczeń przedostają się przez brudne przepusty pod dużymi i małymi miastami.</p>\n<hr />\n<p>Szlamy, pleśnie i inne muły można znaleźć w wilgotnych lochach i zacienionych lasach. Choć niekoniecznie są złe, niektóre z nich osiągają ogromne rozmiary i mają nienasycony apetyt.</p>",
+            "publicNotes": "<p>Te bezkształtne masy ścieków i rozmaitych odpadków pełzną przez cuchnące przepusty pod ulicami wielkich miast i małych miasteczek.</p>\n<hr />\n<p>Śluzy, pleśnie i inne szlamy można spotkać w wilgotnych lochach i cienistych lasach. Choć nie wszystkie są złe, niektóre osiągają olbrzymie rozmiary i mają nienasycony apetyt.</p>",
             "skills": {
                 "stealth": {
                     "special": {

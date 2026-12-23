@@ -185,13 +185,13 @@
         "Barrow Claw Leshy": {
             "name": "Barrow Claw Leshy",
             "blurb": "Variant fungus leshy",
-            "languagesDetails": "Rozmowa z Roślinami (Tylko grzyby)",
+            "languagesDetails": "rozmowa z roślinami (tylko grzyby)",
             "items": {
                 "Primal Innate Spells": {
                     "name": "Pierwotne Zaklęcia Wrodzone"
                 },
                 "Speak with Plants (Constant, Fungi Only)": {
-                    "name": "Rozmowa z Roślinami (Stałe, tylko grzyby)"
+                    "name": "Rozmowa z Roślinami (stałe, tylko grzyby)"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -204,19 +204,19 @@
                 },
                 "Verdant Burst": {
                     "name": "Wybuch Zieleni",
-                    "description": "<p>Kiedy grzybowy leszy umiera, z jego ciała eksploduje przypływ pierwotnej energii, przywracając @Damage[2d8[healing]] Punktów Wytrzymałości każdemu grzybowemu stworzeniu w @Template[emanation|distance:30]. Obszar ten wypełnia się grzybami, stając się trudnym terenem.</p>\n<p>Jeśli teren nie jest odpowiednim środowiskiem dla tych grzybów, usychają one po 24 godzinach.</p>"
+                    "description": "<p>Gdy grzybowy leszy ginie, z jego ciała wybucha fala pierwotnej energii, przywracając @Damage[2d8[healing]] PW każdemu stworzeniu z cechą grzyb na obszarze @Template[emanation|distance:30]. Obszar ten porasta grzybami i staje się trudnym terenem.</p>\n<p>Jeśli warunki na tym terenie nie sprzyjają rozwojowi grzybów, obumierają one po 24 godzinach.</p>"
                 },
                 "Change Shape": {
                     "name": "Zmiana Kształtu",
-                    "description": "<p>Grzybowy leszy przekształca się w gigantycznego grzyba lub plamę grzybów. Zdolność ta wykorzystuje efekty @UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{Jedności z Roślinam}.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
+                    "description": "<p>Grzybowy leszy przemienia się w olbrzymiego grzyba lub kępę grzybów. Pod innymi względami zdolność ta działa jak zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{Jedność z Roślinami}.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
                 },
                 "Spore Cloud": {
                     "name": "Chmura Zarodników",
-                    "description": "<p>Grzybowy leszy może uwolnić chmurę zarodników, która podrażnia oczy i gardła istot niebędących grzybami w @Template[emanation|distance:15]. Każda istota musi wykonać rzut obronny @Check[fortitude|dc:16|options:area-effect,damaging-effect] lub otrzymać @Damage[1[persistent,poison]|options:area-damage] obrażeń.</p>\n<p>Widzenie istoty jest ograniczone tak długo, jak utrzymują się obrażenia i może ona widzieć tylko w promieniu 20 stóp.</p>"
+                    "description": "<p>Grzybowy leszy może wypuścić chmurę zarodników, które na obszarze @Template[emanation|distance:15] drażnią oczy i gardła stworzeń niebędących grzybami. Każde takie stworzenie musi zdać rzut obronny @Check[fortitude|dc:16|options:area-effect,damaging-effect], inaczej otrzymuje @Damage[1[persistent,poison]|options:area-damage] obrażeń.</p>\n<p>Dopóki stworzenie otrzymuje te trwałe obrażenia, widzi tylko na odległość 20 stóp.</p>"
                 },
                 "Spores": {
                     "name": "Zarodniki",
-                    "description": "<p>Istota, która odniesie obrażenia od Ataku zarodników grzybowego leszego, musi wykonać rzut obronny z takim samym ST (@Check[fortitude|dc:16]) i efektem jak wartość zdolności Chmura Zarodników.</p>"
+                    "description": "<p>Stworzenie, które otrzyma obrażenia od Ataku zarodnią grzybowego leszego, musi wykonać rzut obronny o takim samym ST (@Check[fortitude|dc:16]) i takich samych efektach jak w przypadku Chmury Zarodników.</p>"
                 }
             }
         },
@@ -268,7 +268,7 @@
                 },
                 "Construct Armor (Hardness 4)": {
                     "name": "Pancerz Konstruktu (Twardość 4)",
-                    "description": "<p>Podobnie jak zwykłe przedmioty, ożywiona miotła posiada Twardość. Redukuje ona wszelkie obrażenia, które miotła otrzymuje, o wartość równą Twardości. Gdy Punkty Wytrzymałości ożywionej miotły zostaną zredukowane do mniej niż połowy lub natychmiast po otrzymaniu obrażeń w wyniku trafienia krytycznego, jej Klasa Pancerza zostaje zredukowana do 13.</p>"
+                    "description": "<p>Podobnie jak zwykłe przedmioty ożywiona miotła ma Twardość, która zmniejsza otrzymywane obrażenia o swoją wartość. Gdy liczba PW ożywionej miotły spadnie poniżej połowy lub gdy miotła otrzyma obrażenia od trafienia krytycznego, jej pancerz konstruktu natychmiast pęka, a Klasa Pancerza spada do 13.</p>"
                 },
                 "Dust": {
                     "name": "Pył",
@@ -399,7 +399,7 @@
                 },
                 "Tinker": {
                     "name": "Majsterkowanie",
-                    "description": "<p>Grupa sześciu jinkinów może pracować razem przez godzinę, aby obłożyć przedmiot klątwą w zasięgu 60 stóp. Proces ten jest długotrwały, ale nie rzuca się w oczy i może zostać wykonany podczas @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrycia}. Jinkinowie wolą używać tej umiejętności na magicznych przedmiotach. Klątwa sprawia, że przedmiot jest zawodny (@Check[flat|dc:5] test lub strata akcji na Interakcję lub Aktywację przedmiotu), dodaje dziwaczne wymagania do użycia przedmiotu lub nakłada inną klątwę podobnego kalibru.</p>"
+                    "description": "<p>Sześć jinkinów może wspólnie w ciągu godziny obłożyć klątwą przedmiot w promieniu 60 stóp. Choć proces ten jest długotrwały, nie rzuca się w oczy i można go przeprowadzić podczas @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrywania}. Jinkiny najchętniej używają tej zdolności na przedmiotach magicznych. Klątwa może sprawić, że przedmiot stanie się zawodny (przy każdej próbie Interakcji z przedmiotem lub jego Aktywacji trzeba wykonać @Check[flat|dc:5], a przy porażce akcja przepada), uzależnić jego użycie od spełnienia osobliwego warunku lub przynieść inny równie uciążliwy skutek.</p>"
                 }
             }
         },
@@ -821,7 +821,7 @@
                 },
                 "Scamper": {
                     "name": "Czmychnięcie",
-                    "description": "<p><strong>Wymagania</strong> Wojownik koboldów sąsiaduje z co najmniej jednym przeciwnikiem.</p>\n<hr />\n<p><strong>Efekt</strong> Wojownik koboldów biegnie z maksymalną szybkością plus 5 stóp i zyskuje premię +2 do KP przeciwko reakcjom wywołanym przez ten ruch. Musi zakończyć ten ruch w przestrzeni, która nie sąsiaduje z żadnym wrogiem.</p>"
+                    "description": "<p><strong>Wymagania</strong> Kobold wojownik sąsiaduje z co najmniej jednym wrogiem.</p>\n<hr />\n<p><strong>Efekt</strong> Kobold wojownik wykonuje Bieg na odległość nie większą niż jego Szybkość plus 5 stóp i zyskuje premię okolicznościową +2 do KP przeciwko reakcjom wywołanym tym ruchem. Musi zakończyć ruch w miejscu, które nie sąsiaduje z żadnym wrogiem.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
@@ -962,7 +962,7 @@
                 },
                 "Change Shape": {
                     "name": "Zmiana Kształtu",
-                    "description": "<p>Wampir przekształca się w jedną ze swoich zwierzęcych form lub powraca do swojej normalnej postaci. Większość wampirów może zmienić się w nietoperza, ale niektóre mogą zmienić się w inne stworzenie, takie jak szczur lub wilk.</p>\n<ul>\n<li><strong>Olbrzymi nietoperz</strong>\n<ul>\n<li><strong>Zmysły</strong> echolokacja 40 stóp,</li>\n<li><strong>Szybkość</strong> 20 stóp, lot 30 stóp,</li>\n<li><strong>Walka Wręcz</strong> kły +15 <strong>Obrażenia</strong> 1k8+9 Kłute</li>\n</ul>\n</li>\n</ul>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
+                    "description": "<p>Wampir przybiera jedną ze swoich zwierzęcych postaci lub wraca do zwykłej postaci. Większość wampirów może przemienić się w nietoperza, ale niektóre potrafią zmienić się w inne stworzenie, takie jak szczur lub wilk.</p>\n<ul>\n<li><strong>Olbrzymi Nietoperz</strong>\n<ul>\n<li><strong>Zmysły</strong> echolokacja 40 stóp,</li>\n<li><strong>Szybkość</strong> 20 stóp, lot 30 stóp,</li>\n<li><strong>Wręcz</strong> kły +15 <strong>Obrażenia</strong> 1k8+9 kłutych</li>\n</ul>\n</li>\n</ul>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
                 },
                 "Create Servitor": {
                     "name": "Stworzenie Sługi",
@@ -974,7 +974,7 @@
                 },
                 "Drink Blood": {
                     "name": "Picie Krwi",
-                    "description": "<p><strong>Wymagania</strong> Stworzenie w zasięgu wampira, które jest @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycone}, @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowane}, @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładnione}, @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomne} lub chętne.</p>\n<hr />\n<p><strong>Efekt</strong> Wampir wbija swoje kły w stworzenie, aby wypić jego krew. Ta akcja wymaga udanego testu @Check[athletics|defense:fortitude] przeciwko ST Wytrwałości ofiary, jeśli jest ona Pochwycona i automatycznie kończy się sukcesem dla pozostałych stanów.</p>\n<p>Ofiara staje się @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączona 2}, a wampir odzyskuje @Damage[10[healing]]{10 PW}, przy czym nadmiar PW uzyskuje jako tymczasowe Punkty Wytrzymałości. Picie krwi ze stworzenia, które jest już Wysączone, nie przywraca wampirowi PW, ale zwiększa wartość Wysączenia ofiary o 1, co zabija ją, gdy osiągnie Wysączenie 5. Wampir może również spożywać krew, która została przelana do naczynia, aby zaspokoić swoje potrzeby, ale nie zyskuje przy tym Punktów Wytrzymałości.</p>\n<p>Stan Wysączenia ofiary zmniejsza się o 1 na tydzień. Transfuzja krwi, która wymaga testu @Check[medicine|dc:20|name:Blood Transfusion] i wystarczającej ilości krwi lub dawcy krwi, zmniejsza Wysączenie o 1 po 10 minutach.</p>"
+                    "description": "<p><strong>Wymagania</strong> W zasięgu wampira znajduje się stworzenie ze stanem @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}, @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}, @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony} lub @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} albo chętne stworzenie.</p>\n<hr />\n<p><strong>Efekt</strong> Wampir wbija w stworzenie kły, by napić się jego krwi. Jeśli ofiara ma stan Pochwycony, wymaga to testu @Check[athletics|defense:fortitude] przeciwko ST Wytrwałości ofiary. W pozostałych przypadkach sukces jest automatyczny.</p>\n<p>Ofiara zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 2}, a wampir odzyskuje @Damage[10[healing]]{10 PW}. Nadwyżkę zyskuje jako tymczasowe PW. Picie Krwi stworzenia, które ma już stan Wysączony, nie przywraca wampirowi PW, lecz zwiększa wartość tego stanu u ofiary o 1. Gdy osiągnie ona stan Wysączony 5, umiera. Wampir może też zaspokoić głód krwią przelaną do naczynia, ale nie odzyskuje w ten sposób PW.</p>\n<p>Wartość stanu Wysączony u ofiary zmniejsza się o 1 tygodniowo. Transfuzja krwi wymaga testu @Check[medicine|dc:20|name:Blood Transfusion] i dostatecznej ilości krwi lub dawcy. Po 10 minutach zmniejsza wartość stanu Wysączony o 1.</p>"
                 },
                 "Soporific Stench": {
                     "name": "Soporific Stench",
@@ -1141,7 +1141,7 @@
                 },
                 "Goblin Scuttle": {
                     "name": "Gobliński Pęd",
-                    "description": "<p><strong>Wyzwalacz</strong> Sojusznik goblinów kończy akcję ruchu w sąsiedztwie goblina.</p>\n<hr />\n<p><strong>Efekt</strong> Goblin komandos robi @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Krok}.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Sprzymierzony goblin kończy akcję ruchu na polu sąsiadującym z goblinem.</p>\n<hr />\n<p><strong>Efekt</strong> Goblin komandos wykonuje @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Krok}.</p>"
                 },
                 "Pent-Up Taunt": {
                     "name": "Pent-Up Taunt",
@@ -1170,7 +1170,7 @@
                 },
                 "Scamper": {
                     "name": "Czmychnięcie",
-                    "description": "<p><strong>Wymagania</strong> Wojownik koboldów sąsiaduje z co najmniej jednym przeciwnikiem.</p>\n<hr />\n<p><strong>Efekt</strong> Wojownik koboldów biegnie z maksymalną szybkością plus 5 stóp i zyskuje premię +2 do KP przeciwko reakcjom wywołanym przez ten ruch. Musi zakończyć ten ruch w przestrzeni, która nie sąsiaduje z żadnym wrogiem.</p>"
+                    "description": "<p><strong>Wymagania</strong> Kobold wojownik sąsiaduje z co najmniej jednym wrogiem.</p>\n<hr />\n<p><strong>Efekt</strong> Kobold wojownik wykonuje Bieg na odległość nie większą niż jego Szybkość plus 5 stóp i zyskuje premię okolicznościową +2 do KP przeciwko reakcjom wywołanym tym ruchem. Musi zakończyć ruch w miejscu, które nie sąsiaduje z żadnym wrogiem.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
@@ -1180,7 +1180,7 @@
         },
         "Zurkurk": {
             "name": "Zurkurk",
-            "publicNotes": "<p>Koboldowi magowie jaskiniowi bardziej rodzą się niż są szkoleni, wykluwając się z jaj, które wchłonęły szczególnie duże ilości pierwotnej energii ziemi. Chociaż istnieje wiele żywiołaków, a nawet naturalnych cech terenu, które mogą dać początek magom jaskiniowym, większość z nich jest spokrewniona z zamieszkującymi jaskinie nimfami ziemnymi znanymi jako lampads. Te samotne i kapryśne fey są tak samo entuzjastycznie nastawione do towarzystwa plemienia koboldów, jak koboldy do ochrony, którą otrzymują w zamian.</p>\n<hr />\n<p>Koboldy to małe gadzie humanoidy. Czają się w ciemnych przestrzeniach, zwykle w tunelach i kopalniach pod ziemią, w podziemiach własnego projektu lub w kompleksach odkrytych i skolonizowanych po tym, jak pierwotni budowniczowie przenieśli się dalej. Chociaż koboldy są bardziej pragmatyczne niż odważne, wykorzystują każdy centymetr swojej przebiegłości, aby wyrównać szanse między sobą a innymi, silniejszymi stworzeniami. Atakują z ciemności i z dystansu, a koboldowi rzemieślnicy i inżynierowie opanowali sztukę prostych, ale skutecznych pułapek, których używają do ochrony swoich kryjówek. Koboldy z konieczności potrafią ze sobą współpracować i często organizują zasadzki lub ataki typu „uderz i uciekaj”, które pozwalają im zadać jak największe obrażenia bez bycia zranionym w zamian.</p>\n<p>Koboldy to sumienne i pracowite stworzenia. Podczas gdy niektóre koboldy żyją w kolektywach społecznych, które utrzymują neutralne stosunki z otaczającymi je stworzeniami, można je łatwo nakłonić do służenia złym mocom lub megalomańskim przywódcom. Wynika to po części z wrodzonego pragmatyzmu koboldów, które wolą poddać się służbie niż ryzykować śmiercią, ale także z szacunku dla władzy, której generalnie im brakuje. Warto zauważyć, że jaja koboldów pozostawione w pobliżu magicznych stworzeń lub miejsc mają tendencję do wchłaniania podobnych cech z ekspozycji. Wynikające z tego zmiany fizyczne naznaczają wygląd każdego plemienia, ale kilka szczęśliwych koboldów rodzi się również z magiczną mocą, która odzwierciedla patrona ich plemienia.</p>",
+            "publicNotes": "<p>O tym, czy kobold zostanie magiem jaskiniowym, decydują przede wszystkim wrodzone predyspozycje. Magowie ci wykluwają się z jaj, które wchłonęły szczególnie dużo pierwotnej energii ziemi. Taki wpływ na jaja mogą wywrzeć rozmaite żywiołaki, a nawet naturalne formacje terenu. Większość magów jaskiniowych zawdzięcza jednak swoje zdolności lampadom, nimfom ziemi zamieszkującym jaskinie. Te samotne i kapryśne fey równie chętnie przyjmują towarzystwo plemienia koboldów, jak koboldy oferowaną w zamian ochronę.</p>\n<hr />\n<p>Koboldy to niewielkie gadzie humanoidy. Kryją się w mroku, zwykle w podziemnych tunelach i kopalniach. Zamieszkują labirynty nor, które same drążą, lub zajmują odkryte podziemne kompleksy opuszczone przez dawnych budowniczych. Koboldy mają znacznie więcej pragmatyzmu niż odwagi i wykorzystują cały swój spryt, by wyrównać szanse w starciu z silniejszymi stworzeniami. Atakują z ciemności i z dystansu, a ich rzemieślnicy i inżynierowie do perfekcji opanowali budowę prostych, lecz skutecznych pułapek, którymi zabezpieczają kryjówki. Konieczność nauczyła koboldy zgodnej współpracy. Często urządzają zasadzki lub stosują taktykę „uderz i uciekaj”, by zadać jak najwięcej obrażeń i samemu wyjść z potyczki bez szwanku.</p>\n<p>Koboldy to sumienne i pracowite stworzenia. Niektóre żyją we wspólnotach utrzymujących neutralne stosunki z sąsiadami, łatwo je jednak nakłonić do służby złowrogim potęgom lub przywódcom owładniętym manią wielkości. Wynika to po części z wrodzonego pragmatyzmu koboldów, które wolą przyjąć jarzmo służby, niż ryzykować śmierć. Po części zaś darzą czcią potęgę, której im samym na ogół brakuje. Co ciekawe, jaja koboldów pozostawione w pobliżu magicznych stworzeń lub miejsc często przejmują niektóre ich cechy. Wynikające z tego zmiany w wyglądzie wyróżniają poszczególne plemiona, a nieliczne szczęśliwe koboldy rodzą się nawet obdarzone magiczną mocą na podobieństwo patrona swojego plemienia.</p>",
             "blurb": "Male variant kobold cavern mage",
             "items": {
                 "Occult Spontaneous Spells": {
@@ -1199,7 +1199,7 @@
                 },
                 "Scamper": {
                     "name": "Czmychnięcie",
-                    "description": "<p><strong>Wymagania</strong> Kobold mag jaskiniowy sąsiaduje z co najmniej jednym przeciwnikiem.</p>\n<hr />\n<p><strong>Efekt</strong> Kobold mag jaskiniowy wykonuje Bieg maksymalnie do swojej szybkości plus 5 stóp i zyskuje premię +2 do KP przeciwko reakcjom wywołanym przez ten ruch. Musi zakończyć ten ruch w przestrzeni, która nie sąsiaduje z żadnym wrogiem.</p>"
+                    "description": "<p><strong>Wymagania</strong> Kobold mag jaskiniowy sąsiaduje z co najmniej jednym wrogiem.</p>\n<hr />\n<p><strong>Efekt</strong> Kobold mag jaskiniowy wykonuje Bieg na odległość nie większą niż jego Szybkość plus 5 stóp i zyskuje premię okolicznościową +2 do KP przeciwko reakcjom wywołanym tym ruchem. Musi zakończyć ruch w miejscu, które nie sąsiaduje z żadnym wrogiem.</p>"
                 }
             }
         }

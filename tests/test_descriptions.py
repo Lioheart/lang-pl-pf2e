@@ -136,7 +136,7 @@ class DescriptionTests(unittest.TestCase):
         ]
         glossary = read(ROOT / "glossary.json")
         names = glossary[translated["label"]]
-        ui = dict(leaves(read(ROOT / "lang/pl/pl.json")))
+        ui = {path: value for file in UI_FILES.values() for path, value in leaves(read(ROOT / "lang/pl" / file))}
         self.assertEqual(source["mapping"], translated["mapping"])
         self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
         self.assertEqual(set(names), {entry["name"] for entry in source["entries"].values()})
@@ -196,6 +196,13 @@ class DescriptionTests(unittest.TestCase):
                         re.fullmatch(r"""{item\|name} <span class=(["'])(?:action-glyph|pf2-icon)\1>[1-3FR]</span>""", text)
                     ):
                         self.assertEqual(text, value)
+                    elif path[-1] == "text" and re.fullmatch(
+                        r'<p><strong><span class="action-glyph">1</span> @Localize\[PF2E\.AttackEffect(Grab|Push)\]'
+                        r'</strong> \((?:\{item\|name\}|@Localize\[PF2E\.BattleForm\.Attack\.Wave\])\)</p>'
+                        r'@Localize\[PF2E\.NPC\.Abilities\.Glossary\.\1\]', text
+                    ):
+                        # Tekst akcji i jej opis pochodzą w całości z odsyłaczy do interfejsu.
+                        self.assertEqual(value, text, path)
                     elif path[-1] == "description" and re.fullmatch(
                         r'<p><span class="action-glyph">[1-3FR]</span></p>', text
                     ):
@@ -770,6 +777,99 @@ class DescriptionTests(unittest.TestCase):
             self.assertEqual(entries[actor]["items"]["Drink Blood"]["name"], "Picie Krwi")
         self.assertIn("połowę obrażeń od zawalenia", entries["Lerritan"]["items"]["Earthquake"]["description"])
 
+    def test_bestiary_three(self):
+        entries = read(ROOT / "lang/pl/compendium/pf2e.pathfinder-bestiary-3.json")["entries"]
+        self.assertEqual(entries["Giant Hermit Crab"]["items"]["Claw"]["name"], "Szczypce")
+        self.assertEqual(entries["Giant Pangolin"]["items"]["Claw"]["name"], "Pazur")
+        ability = entries["Soul Skelm"]["items"]["Bully the Departed"]
+        self.assertEqual(ability["selfEffect"], "Efekt: " + ability["name"])
+        for swarm in ("Clacking Sea Skull Swarm", "Clacking Skull Swarm"):
+            scream = entries[swarm]["items"]["Shrieking Scream"]
+            self.assertIn("#Odnowienie Przerażającego Wrzasku]]", scream["description"])
+        gold = entries["Duende"]["items"]["Fool's Gold"]["description"]
+        self.assertIn("ST 20", gold)
+        self.assertIn("@Check[crafting|dc:18]", gold)
+
+    def test_original_bestiary(self):
+        entries = read(ROOT / "lang/pl/compendium/pf2e.pathfinder-bestiary.json")["entries"]
+        self.assertEqual(entries["Skum"]["name"], "Skum")
+        self.assertEqual(entries["Chuul"]["items"]["Claws"]["name"], "Szczypce")
+        for metal in ("Brass", "Bronze", "Copper"):
+            for age in ("Young", "Adult", "Ancient"):
+                base = entries[f"{metal} Dragon ({age})"]
+                caster = entries[f"{metal} Dragon ({age}, Spellcaster)"]
+                self.assertEqual(base["name"], caster["tokenName"])
+                self.assertEqual(caster["name"], base["name"][:-1] + ", czarujący)")
+        normal = entries["Green Dragon (Adult)"]["items"]["Entangle"]
+        at_will = entries["Green Dragon (Ancient)"]["items"]["Entangle (At Will)"]
+        self.assertEqual(at_will["name"], normal["name"] + " (do woli)")
+
+    def test_dark_archive(self):
+        packs = ROOT / "lang/pl/compendium"
+        entries = read(packs / "pf2e.pathfinder-dark-archive.json")["entries"]
+        third = read(packs / "pf2e.pathfinder-bestiary-3.json")["entries"]
+        self.assertEqual(entries["Kuchisake-Onna"]["items"], third["Kuchisake-Onna"]["items"])
+        self.assertIn("{" + entries["Reflection"]["name"] + "}", entries["Clone Mirrors"]["routine"])
+        self.assertEqual(entries["Spirit Window"]["disable"].count("|dc:48|"), 2)
+        echo = entries["K. H. W.'s Echo"]["items"]
+        spindle = echo["Astral Spindel Implement"]
+        self.assertIn(spindle["rules"]["0"]["text"].replace("rzutką linową", "<em>rzutką linową</em>"),
+                      spindle["description"])
+        self.assertIn("#Odnowienie Sieci Wrzeciona]]", echo["Spindle's Web"]["description"])
+
+    def test_monster_core_two(self):
+        packs = ROOT / "lang/pl/compendium"
+        entries = read(packs / "pf2e.pathfinder-monster-core-2.json")["entries"]
+        self.assertEqual(entries["Giant Crab"]["items"]["Claw"]["name"], "Szczypce")
+        self.assertEqual(entries["Giant Dragonfly"]["items"]["Mandibles"]["name"], "Żuwaczki")
+        mind = entries["Hārakasura"]["items"]["Dual Mind"]
+        self.assertEqual(mind["selfEffect"], "Efekt: " + mind["name"])
+        void = entries["Deep One Elder"]["items"]["Watery Void"]["description"]
+        self.assertIn("#Odnowienie Wodnej Otchłani]]", void)
+        self.assertIn("<strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia", void)
+        hazards = read(packs / "pf2e.hazards.json")["entries"]["Sportlebore"]
+        for field in ("descriptionHazard", "disable", "stealth"):
+            self.assertEqual(entries["Sportlebore"][field], hazards[field])
+        journal = read(packs / "pf2e.journals.json")["entries"]["Remaster Changes"]["pages"]["Bestiaries"]["text"]
+        for key in ("Shade (Maelstrom)", "Shade (Netherworld)"):
+            self.assertIn("{" + entries[key]["name"] + "}", journal)
+        cratonys = read(packs / "pf2e.abomination-vaults-bestiary.json")["entries"]["Cratonys"]
+        self.assertIn("twarzy ewangelistki", cratonys["items"]["Unnerving Gaze"]["description"])
+        self.assertIn("twarzy ewangelisty", entries["Evangelist"]["items"]["Unnerving Gaze"]["description"])
+
+    def test_monster_core(self):
+        packs = ROOT / "lang/pl/compendium"
+        entries = read(packs / "pf2e.pathfinder-monster-core.json")["entries"]
+        families = read(packs / "pf2e.bestiary-family-ability-glossary.json")["folders"]
+        for kind in ("Adamantine", "Conspirator", "Diabolic", "Empyreal", "Fortune", "Horned", "Mirage", "Omen"):
+            dragon = kind + " Dragon"
+            for age in ("Young", "Adult", "Ancient"):
+                base = entries[f"{dragon} ({age})"]
+                caster = entries[f"{dragon} ({age}, Spellcaster)"]
+                self.assertEqual(base["name"].split(" (")[0], families[dragon])
+                self.assertEqual(caster["tokenName"], base["name"])
+                self.assertEqual(caster["name"], base["name"][:-1] + ", czarujący)")
+        for actor, key in (("Rune Giant", "Invoke Rune"), ("Axiomite", "Crystalline Dust Form")):
+            action = entries[actor]["items"][key]
+            self.assertEqual(action["selfEffect"], "Efekt: " + action["name"])
+        self.assertEqual(entries["Reefclaw"]["items"]["Claw"]["name"], "Szczypce")
+        self.assertEqual(entries["Leopard"]["items"]["Claw"]["name"], "Pazur")
+        self.assertEqual(entries["Leopard"]["items"]["Maul"]["name"], "Rozszarpanie")
+        self.assertEqual(entries["Pridespawn"]["items"]["eewMjb6HShos73ZE"]["name"], "Ciężki Młot")
+        self.assertEqual(entries["Imp"]["name"], "Chochlik")
+        self.assertEqual(entries["Pixie"]["name"], "Pixie")
+        self.assertEqual(entries["Zombie Shambler"]["name"], "Zombie Szwendacz")
+        second = read(packs / "pf2e.pathfinder-monster-core-2.json")["entries"]
+        self.assertEqual(entries["Sewer Ooze"]["name"], "Szlam Kanałowy")
+        self.assertIn("{szlamów kanałowych}", second["Gutter Ooze"]["publicNotes"])
+        suboptions = entries["Warsworn"]["items"]["Animated Weapon"]["rules"]["0"]["suboptions"]
+        self.assertEqual([opt["label"] for opt in suboptions.values()], ["k4", "k6", "k8", "k10", "k12"])
+        brimorak = entries["Brimorak"]["items"]
+        self.assertIn("#Odnowienie Spienionej Plwociny]]", brimorak["Frothing Spew"]["description"])
+        pact = read(packs / "pf2e.spells-srd.json")["entries"]["Demonic Pact"]
+        self.assertIn("wzrasta o 1 w każdym wariancie", brimorak["Demonic Pact"]["description"])
+        self.assertIn("wzrasta o 2 w każdym wariancie", pact["description"])
+
     def test_repeated_bestiary_descriptions(self):
         # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.
         root = ROOT / "lang"
@@ -788,7 +888,11 @@ class DescriptionTests(unittest.TestCase):
                         yield key, field, entry[field], local[field]
                 for item, card in entry.get("items", {}).items():
                     if "description" in card:
-                        yield key, "description", card["description"], local["items"][item]["description"]
+                        value = local["items"][item]["description"]
+                        if (name, key, item) == ("pf2e.abomination-vaults-bestiary.json", "Cratonys", "Unnerving Gaze"):
+                            # Cratonys jest ewangelistką. Ogólna karta w Monster Core 2 opisuje ewangelistę.
+                            value = value.replace("twarzy ewangelistki", "twarzy ewangelisty")
+                        yield key, "description", card["description"], value
 
         memory = {}
         for pack in packs:
@@ -800,11 +904,7 @@ class DescriptionTests(unittest.TestCase):
             for key, field, text, value in descriptions(path.name):
                 if (field, text) not in memory:
                     continue
-                expected = memory[field, text]
-                if key == "Evangelist" and field == "description":
-                    # W Kryptach Abominacji tę zdolność ma Cratonys.
-                    expected = expected.replace("twarzy ewangelistki", "twarzy ewangelisty")
-                self.assertEqual(value, expected, (path.name, key, field))
+                self.assertEqual(value, memory[field, text], (path.name, key, field))
 
     def test_vehicles(self):
         source, translated = [

@@ -112,7 +112,7 @@
                     "name": "Zaklęcia Domenowe Kapłana"
                 },
                 "Blur (Self Only, At Will)": {
-                    "name": "Rozmycie (Tylko na siebie, do woli)"
+                    "name": "Rozmycie (tylko na siebie, do woli)"
                 },
                 "Illusory Disguise (At Will)": {
                     "name": "Iluzoryczne Przebranie (do woli)"
@@ -472,7 +472,7 @@
             "descriptionHazard": "<p>A surge of fleshwarping magic causes bone spurs to rip through flesh.</p>",
             "items": {
                 "Mangle": {
-                    "name": "Mangle",
+                    "name": "Rozszarpanie",
                     "description": "<p><strong>Trigger</strong> A creature passes over or under the bridge, entering the area marked T</p><hr /><p><strong>Effect</strong> Each creature in the area must attempt a @Check[fortitude|dc:32] save.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected and becomes temporarily immune to the effects of warpline hazards for 1 hour.</p>\n<p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> The creature takes @Damage[(3d10+14)[piercing]] damage as bony protrusions pierce their flesh. Until the creature receives magical healing, the DC for skill checks to restore Hit Points to the creature increases by 2, and the creature reduces the number of Hit Points they recover per attempt by 5.</p>\n<p><strong>Critical Failure</strong> As failure, except the effect lasts 1 week.</p>"
                 }
             }
@@ -486,7 +486,7 @@
                     "name": "Kły"
                 },
                 "Leg": {
-                    "name": "Noga"
+                    "name": "Odnóże"
                 },
                 "Web Sense": {
                     "name": "Zmysł Sieci",
@@ -667,7 +667,7 @@
                 },
                 "Energize Clockwork Wand": {
                     "name": "Naładowanie Mechanicznej Różdżki",
-                    "description": "<p><strong>Frequency</strong> once per 10 minutes</p><hr /><p><strong>Effect</strong> The clockwork mage regains a spell it has already cast that day. It must spend 1 hour of its operational time, or 2 hours if the spell is 3rd rank or higher.</p>"
+                    "description": "<p><strong>Częstotliwość</strong> raz na 10 minut</p><hr /><p><strong>Efekt</strong> Mechaniczny mag odzyskuje zaklęcie, które rzucił już tego dnia. Musi na to zużyć 1 godzinę swojego czasu działania lub 2 godziny w przypadku zaklęcia co najmniej 3. rangi.</p>"
                 }
             }
         },
@@ -1403,7 +1403,7 @@
                     "description": "<p>Wypełniasz umysły celów niekończącym się potokiem obrazów, jakby zderzały się ze sobą niezliczone sny i żywoty. Napór informacji zadaje każdemu celowi @Damage[16d6[mental]] obrażeń zależnie od wyniku jego rzutu obronnego na Wolę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na cel.</p>\n<p><strong>Sukces</strong> Cel otrzymuje połowę obrażeń i nie może korzystać z reakcji do początku twojej następnej tury.</p>\n<p><strong>Porażka</strong> Cel otrzymuje pełne obrażenia i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} do początku twojej następnej tury.</p>\n<p><strong>Krytyczna Porażka</strong> Cel otrzymuje podwójne obrażenia i zyskuje stan Zdezorientowany na 1 minutę.</p>"
                 },
                 "Blur (Self Only, At Will)": {
-                    "name": "Rozmycie (Tylko na siebie, do woli)"
+                    "name": "Rozmycie (tylko na siebie, do woli)"
                 },
                 "Illusory Disguise (At Will)": {
                     "name": "Iluzoryczne Przebranie (do woli)"
@@ -1549,7 +1549,7 @@
         "Lich Ritual Runes": {
             "name": "Lich Ritual Runes",
             "blurb": "Variant arcane living runes",
-            "languagesDetails": "truescript",
+            "languagesDetails": "uniwersalne pismo",
             "skills": {
                 "stealth": {
                     "special": {
@@ -1570,16 +1570,16 @@
                     "name": "Void Blast"
                 },
                 "Truescript": {
-                    "name": "Truescript",
-                    "description": "<p>A living rune can't speak, but it can sculpt its form into complicated scripts and pictographs that can be understood by any creature with the ability to read written language. A living rune can also understand any written or spoken language.</p>"
+                    "name": "Uniwersalne Pismo",
+                    "description": "<p>Żywa runa nie potrafi mówić, ale może układać się w złożone znaki pisma i piktogramy, które rozumie każde stworzenie umiejące czytać. Sama rozumie też każdy język pisany i mówiony.</p>"
                 },
                 "Backdrop": {
                     "name": "Tło",
-                    "description": "<p>When a creature attempts to Strike a living rune and critically misses, the attacker hits the surface (a canvas, wall, or so on) behind the living rune. This might damage the surface or the attacker's weapon, at the GM's discretion.</p>"
+                    "description": "<p>Jeśli stworzenie wykonujące Atak przeciwko żywej runie krytycznie chybi, trafia w powierzchnię za runą (płótno, ścianę itp.). Według uznania MG może to uszkodzić powierzchnię lub broń napastnika.</p>"
                 },
                 "Surface-Bound": {
                     "name": "Więź z Powierzchnią",
-                    "description": "<p>A living rune can move only along flat surfaces. If the surface it's on is destroyed (such as a portrait hit by a @UUID[Compendium.pf2e.spells-srd.Item.sxQZ6yqTn0czJxVd]{Kula Ognia} spell or a wall being smashed), the rune takes @Damage[7d6[untyped]] damage and is shunted to the nearest flat surface. If there is no flat surface within 5 feet, the rune is destroyed.</p>"
+                    "description": "<p>Żywa runa może się przemieszczać wyłącznie po płaskich powierzchniach. Jeśli powierzchnia, na której się znajduje, zostanie zniszczona (np. portret trafiony zaklęciem @UUID[Compendium.pf2e.spells-srd.Item.sxQZ6yqTn0czJxVd]{Kula Ognia} lub rozbita ściana), runa otrzymuje @Damage[7d6[untyped]] obrażeń i zostaje przeniesiona na najbliższą płaską powierzchnię. Jeśli w promieniu 5 stóp nie ma płaskiej powierzchni, runa ulega zniszczeniu.</p>"
                 }
             }
         },
@@ -1618,7 +1618,7 @@
         },
         "Mavanagiti": {
             "name": "Mavanagiti",
-            "publicNotes": "<p>Once the servant of a deity, the graveknight champion returned as an undead after a life cut short in service to their god.</p><hr /><p>When a fearsome combatant falls in battle, the warrior's vengeful spirit can sometimes fuse with their armor, creating a graveknight.</p>",
+            "publicNotes": "<p>Grobowy rycerz czempion służył niegdyś bóstwu. Gdy na służbie u swojego boga przedwcześnie stracił życie, powrócił jako nieumarły.</p><hr /><p>Kiedy groźny wojownik polegnie w bitwie, jego żądny zemsty duch czasem stapia się ze zbroją. Tak powstaje grobowy rycerz.</p>",
             "blurb": "Variant graveknight champion",
             "hpDetails": "odrodzenie, leczenie pustką",
             "allSavesBonus": "+2 status vs. mental",
@@ -1640,8 +1640,8 @@
                     "name": "+2 Status to Saves Vs. Mental"
                 },
                 "Clutching Armor": {
-                    "name": "Zbroja Przylegająca",
-                    "description": "<p><strong>Trigger</strong> A creature attempts to move away from the graveknight</p><hr /><p><strong>Effect</strong> The graveknight's armor animates and attempts to Grab the triggering creature. It makes an Athletics check to @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwytanie} using the graveknight's Athletics modifier – 2.</p>\n<p>The armor can continue to Grapple the creature normally. Since the armor is grappling the creature, the graveknight doesn't need a free hand to do so.</p>"
+                    "name": "Chwytająca Zbroja",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie próbuje oddalić się od grobowego rycerza.</p><hr /><p><strong>Efekt</strong> Zbroja grobowego rycerza ożywa i próbuje złapać stworzenie, które wywołało reakcję. Wykonuje test Atletyki w ramach akcji @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwytanie}, używając modyfikatora Atletyki grobowego rycerza pomniejszonego o 2.</p>\n<p>Zbroja może dalej chwytać stworzenie na zwykłych zasadach. Ponieważ to ona chwyta stworzenie, grobowy rycerz nie musi mieć wolnej ręki.</p>"
                 },
                 "Reactive Strike": {
                     "name": "Reaktywne Uderzenie"
@@ -1650,8 +1650,8 @@
                     "name": "Leczenie Pustką"
                 },
                 "Channel Magic": {
-                    "name": "Kanalizacja Magii",
-                    "description": "<p>The graveknight redirects magical energies through its armor, allowing it to deliver magic through an attack. The graveknight Casts a Spell that takes 1 or 2 actions to cast and requires a spell attack modifier. The effects of the spell don't occur immediately but are imbued into an attack instead. The graveknight then makes a melee Strike with a weapon or unarmed attack. The spell is coupled with the attack, using the attack roll result to determine the effects of both the Strike and the spell. This counts as two attacks for the graveknight's multiple attack penalty but doesn't apply the penalty until after they've completed Channeling Magic. The graveknight can't use Channel Magic again for [[/gmr 1d4 #Recharge Channel Magic]]{1d4 rounds}.</p>"
+                    "name": "Przewodzenie Magii",
+                    "description": "<p>Grobowy rycerz kieruje magiczną energię przez zbroję, by przekazać ją za pośrednictwem ataku. Wykonuje akcję Rzuć Zaklęcie, wybierając zaklęcie, którego rzucenie zajmuje 1 lub 2 akcje i które wymaga modyfikatora ataku zaklęciem. Zaklęcie nie działa od razu. Jego moc nasyca atak. Rycerz wykonuje następnie Atak wręcz bronią lub bez broni. Ponieważ zaklęcie jest powiązane z atakiem, wynik rzutu na atak określa efekty zarówno Ataku, jak i zaklęcia. Na potrzeby kary za wielokrotny atak liczy się to jako dwa ataki, lecz kara wzrasta dopiero po zakończeniu Przewodzenia Magii. Grobowy rycerz nie może ponownie użyć Przewodzenia Magii przez [[/gmr 1d4 #Odnowienie Przewodzenia Magii]]{1k4 rund}.</p>"
                 },
                 "Devastating Blast": {
                     "name": "Niszczycielski Wybuch",
@@ -1918,7 +1918,7 @@
                     "name": "+2 To All Saves Vs. Shadow"
                 },
                 "Reactive Strike (Jaws Only)": {
-                    "name": "Reactive Strike (Jaws Only)"
+                    "name": "Reaktywne Uderzenie (tylko szczękami)"
                 },
                 "Soul Ward 200 HP": {
                     "name": "Soul Ward 200 HP",
@@ -1941,7 +1941,7 @@
                     "description": "<p>The ravener treats an attack roll as a critical hit on a roll of 19 or 20, as long as the attack roll was a success. Additionally, whenever the ravener makes a critical hit with one of their Strikes, the target must succeed on a @Check[fortitude|dc:42|options:inflicts:drained] save or gain the @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1} condition. If the target already has a drained value of greater than 0, their drained value instead increases by 1, to a maximum of drained 4. Whenever the ravener applies drain to a creature in this way, their soul ward gains @Damage[5[healing]]{5 Hit Points}.</p>"
                 },
                 "Void Breath": {
-                    "name": "Void Breath",
+                    "name": "Zionięcie Pustką",
                     "description": "<p>The ravener breathes a blast of necrotic flame that deals @Damage[20d6[void],4d6[persistent,void]|options:area-damage] damage (@Check[reflex|dc:44|basic|options:area-effect,inflicts:drained,inflicts:persistent-damage] save). A creature that fails its save is also @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1} (or @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 2} on a critical failure). If a creature is drained by the ravener's Void Breath, the ravener's soul ward gains @Damage[5[healing]]{5 HP}. The ravener can't use Void Breath again for [[/gmr 1d4 #Recharge Void Breath]]{1d4 rounds}.</p>"
                 }
             }
@@ -2224,8 +2224,8 @@
                     "name": "Wyczucie Drgań (nieprecyzyjne) 60 stóp"
                 },
                 "Armor-Rending Bite": {
-                    "name": "Ugryzienie niszczące Pancerz",
-                    "description": "<p>Ankhrav wykonuje Atak żuchwą; jeśli Atak trafi, pancerz celu otrzymuje obrażenia, a obrażenia od kwasu omijają twardość pancerza.</p>"
+                    "name": "Ugryzienie Rozrywające Pancerz",
+                    "description": "<p>Ankhrav wykonuje Atak żuwaczkami. Przy trafieniu obrażenia otrzymuje pancerz celu, a obrażenia od kwasu pomijają Twardość pancerza.</p>"
                 },
                 "Spray Acid": {
                     "name": "Rozprysk Kwasu",
@@ -2250,8 +2250,8 @@
                     "name": "Reaktywne Uderzenie"
                 },
                 "Armor-Rending Bite": {
-                    "name": "Ugryzienie niszczące Pancerz",
-                    "description": "<p>Ankhrav wykonuje Atak żuchwą; jeśli Atak trafi, pancerz celu otrzymuje obrażenia, a obrażenia od kwasu omijają twardość pancerza.</p>"
+                    "name": "Ugryzienie Rozrywające Pancerz",
+                    "description": "<p>Ankhrav wykonuje Atak żuwaczkami. Przy trafieniu obrażenia otrzymuje pancerz celu, a obrażenia od kwasu pomijają Twardość pancerza.</p>"
                 },
                 "Frenzy Pheromone": {
                     "name": "Feromon Szału",
@@ -2272,11 +2272,11 @@
                     "name": "Pięść"
                 },
                 "Alchemical Weakness": {
-                    "name": "Alchemiczna Podatność",
-                    "description": "<p>Podatność strażnika na przedmioty alchemiczne dotyczy nie tylko obrażeń zadawanych przez przedmioty alchemiczne, ale także strażnik otrzymuje 5 obrażeń, gdy zostanie oblany przedmiotami alchemicznymi nie zadającymi obrażeń lub truciznami alchemicznymi, nawet jeśli jest odporny na ich inne efekty.</p>"
+                    "name": "Słabość na Alchemię",
+                    "description": "<p>Słabość mumii strażnika na przedmioty alchemiczne obejmuje obrażenia od tych przedmiotów. Ponadto strażnik otrzymuje 5 obrażeń, gdy zostanie ochlapany niezadającym obrażeń przedmiotem alchemicznym lub otrzyma dawkę alchemicznej trucizny, nawet jeśli jest niewrażliwy na ich pozostałe efekty.</p>"
                 },
                 "Blighted Consumption": {
-                    "name": "Zepsuta Konsumpcja",
+                    "name": "Skażony Posiłek",
                     "description": "<p><strong>Trigger</strong> A creature within 30 feet eats or drinks (including an alchemical item or potion)</p><hr /><p><strong>Effect</strong> The food or drink burns like the caustic substances fed to the mummy before its death. If the creature fails a @Check[fortitude|dc:30|options:inflicts:sickened] save, they become @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} after they finish the consumption and can't reduce their sickened condition while within 30 feet of any mummy.</p>"
                 },
                 "Choking Pain": {
@@ -2440,8 +2440,8 @@
             }
         },
         "Sorcerous Skull Swarm": {
-            "name": "Sorcerous Skull Swarm",
-            "publicNotes": "<p>The act of creating a demilich sometimes goes horribly awry, leaving behind a shattered remnant of a once-mighty spellcaster constantly leaking eldritch energies. The ruined spirit animates a cloud of debased copies of itself, glittering with cracked crystals in crude imitation, and it hungers constantly for the magical energies denied it in its corrupted immortality.</p>\n<p>Some of the spellcaster's personality remains in the swarm, albeit usually unnaturally split between the skulls. As a consequence, the skulls argue among themselves as warring parts of the personality clamor to be heard, resulting in the swarm's fractious, inconstant attitude.</p>\n<hr />\n<p>A skull swarm is composed of reanimated masses of craniums and jawbones, forming a terrifying avalanche of undead fury. Most skull swarms are mindless, though some retain a vestige of wit, awareness, and even magical talents from life, culminating in a highly intelligent swarm mind.</p>",
+            "name": "Rój Czarnoksięskich Czaszek",
+            "publicNotes": "<p>Zdarza się, że próba stworzenia demilicza kończy się katastrofą. Po potężnym niegdyś czarującym pozostają tylko szczątki, z których nieustannie sączą się niesamowite energie. Okaleczony duch ożywia całą chmarę własnych wynaturzonych podobizn. Połyskujące w nich spękane kryształy tylko nieudolnie naśladują blask oryginału. Ducha bezustannie trawi głód magicznej energii, której pozbawiła go ta wypaczona forma nieśmiertelności.</p>\n<p>W roju zachowuje się część osobowości czarującego, zwykle jednak jest ona w nienaturalny sposób rozdzielona między czaszki. Czaszki kłócą się więc ze sobą, gdy sprzeczne rysy osobowości walczą o dojście do głosu. Stąd bierze się kłótliwość i zmienność nastrojów roju.</p>\n<hr />\n<p>Z ożywionych czaszek i żuchw powstaje rój, który niczym przerażająca lawina niesie ze sobą furię nieumarłych. Większość rojów czaszek jest bezrozumna. Zdarza się jednak, że w czaszkach tlą się jeszcze resztki dawnego rozumu, świadomości, a nawet magicznych talentów. Połączone, tworzą niezwykle inteligentny umysł roju.</p>",
             "hpDetails": "leczenie pustką",
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "items": {
@@ -2468,14 +2468,14 @@
                     "description": "<p>When a sorcerous skull swarm is reduced to 0 Hit Points, it erupts in an explosion of foul energy and bone fragments in a @Template[burst|distance:30], dealing @Damage[3d12[piercing],3d12[void]|options:area-damage] (@Check[reflex|dc:34|basic|options:area-effect] save).</p>"
                 },
                 "Consume Spell": {
-                    "name": "Konsumpcja Zaklęcia",
+                    "name": "Pożywienie się Zaklęciem",
                     "description": "<p><strong>Trigger</strong> The sorcerous skull swarm is targeted with a spell</p><hr /><p><strong>Effect</strong> The swarm casts @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} to counteract the triggering spell. If it successfully counteracts the spell, it gains temporary Hit Points equal to twice the rank of the counteracted spell that last for 1 minute.</p>"
                 },
                 "Void Healing": {
                     "name": "Leczenie Pustką"
                 },
                 "Siphon Magic": {
-                    "name": "Magia Syfonu",
+                    "name": "Wysysanie Magii",
                     "description": "<p>The sorcerous skull swarm saps magic from nearby creatures. Any creature with the ability to cast spells (including innate spells) in the swarm's space takes @Damage[15d6[mental]|options:area-damage] damage (@Check[will|dc:34|basic|options:area-effect,inflicts:stupefied] save); on a failure, the creature is also @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2} (@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 3} on a critical failure).</p>"
                 },
                 "Swarming Gnaw": {
@@ -2549,7 +2549,7 @@
                     "description": "<p><strong>Requirements</strong> The strangleroot has a Large or smaller creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}</p><hr /><p><strong>Effect</strong> The creature must succeed at a @Check[fortitude|dc:25] save or it's pulled up to 15 feet upwards and becomes @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}.</p>"
                 },
                 "Retract": {
-                    "name": "Odejmij",
+                    "name": "Schowanie się w Muszli",
                     "description": "<p><strong>Requirements</strong> The strangleroot doesn't have a creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}</p><hr /><p><strong>Effect</strong> The strangleroot retracts its dangling roots into the ceiling or re-extends its roots. While retracted, the strangleroot can't be targeted by attacks or effects, and it can't take any action except to extend its roots, reappearing in another space within 15 feet of the space it left. If a creature digs through 1 foot of the earth and stone, it removed the earthen layer protecting the strangleroot; the strangleroot is no longer retracted and can't use Retract again.</p>"
                 },
                 "Improved Grab": {
@@ -2656,7 +2656,7 @@
                     "name": "Uniwersalna Mowa (stałe)"
                 },
                 "Blur (Self Only, At Will)": {
-                    "name": "Rozmycie (Tylko na siebie, do woli)"
+                    "name": "Rozmycie (tylko na siebie, do woli)"
                 },
                 "Harm (At Will)": {
                     "name": "Krzywda (do woli)"
@@ -2737,7 +2737,7 @@
                     "description": "<p>The thash takes a –2 circumstance penalty to its Reflex DC against [[/act trip]] attempts. While @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, the thash is upside down and @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony}. The thash must succeed at a @Check[athletics|dc:30] check to Stand.</p>"
                 },
                 "Reactive Strike (Special)": {
-                    "name": "Reaktywne Uderzenie (Specjalne)",
+                    "name": "Reaktywne Uderzenie (specjalne)",
                     "description": "<p>The thash gains an additional reaction at the beginning of each of its turns, which it can use only for Reactive Strikes.</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.ReactiveStrike]</p>"
                 },
                 "Soft Underbelly": {
@@ -3529,19 +3529,19 @@
                         "0": {
                             "suboptions": {
                                 "0": {
-                                    "label": "d4"
+                                    "label": "k4"
                                 },
                                 "1": {
-                                    "label": "d6"
+                                    "label": "k6"
                                 },
                                 "2": {
-                                    "label": "d8"
+                                    "label": "k8"
                                 },
                                 "3": {
-                                    "label": "d10"
+                                    "label": "k10"
                                 },
                                 "4": {
-                                    "label": "d12"
+                                    "label": "k12"
                                 }
                             }
                         }
@@ -3568,7 +3568,7 @@
                     "name": "Leczenie Pustką"
                 },
                 "Animated Weapons": {
-                    "name": "Ożywione Bronie",
+                    "name": "Ożywiony Oręż",
                     "description": "<p>100 feet.</p>\n<p>The warsworn automatically controls unattended weapons in the aura, which levitate around the warsworn. The warsworn can telekinetically wield these weapons to make melee Strikes with a reach of 100 feet. These strikes deal five of the weapon's damage dice +15 and use the weapon's damage type.</p>"
                 },
                 "Greater Constrict": {
@@ -3629,7 +3629,7 @@
                     "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Blur (Self Only, At Will)": {
-                    "name": "Rozmycie (Tylko na siebie, do woli)"
+                    "name": "Rozmycie (tylko na siebie, do woli)"
                 },
                 "Create Undead (All Common Undead)": {
                     "name": "Create Undead (All Common Undead)"
@@ -3721,7 +3721,7 @@
                     "name": "Levitate (Self Only, At Will)"
                 },
                 "Blur (Self Only, At Will)": {
-                    "name": "Rozmycie (Tylko na siebie, do woli)"
+                    "name": "Rozmycie (tylko na siebie, do woli)"
                 },
                 "Illusory Disguise (At Will)": {
                     "name": "Iluzoryczne Przebranie (do woli)"

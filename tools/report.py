@@ -42,6 +42,11 @@ REVIEWED_BESTIARIES = (
     "one-shot-bestiary",
     "outlaws-of-alkenstar-bestiary",
     "pathfinder-bestiary-2",
+    "pathfinder-bestiary-3",
+    "pathfinder-bestiary",
+    "pathfinder-dark-archive",
+    "pathfinder-monster-core-2",
+    "pathfinder-monster-core",
 )
 
 # Osobne działy zachowują różne znaczenia tego samego angielskiego hasła.

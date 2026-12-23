@@ -906,6 +906,60 @@ W [bestiariuszu przygody](lang/pl/compendium/pf2e.gatewalkers-bestiary.json) naz
 | Stealth check to Hide / Hidden / Sneak | test Ukrycia w ramach akcji Ukrywanie / Ukryty / Skradanie się | Ukrycie to umiejętność, Ukrywanie i Skradanie się to akcje, a Ukryty to stan. W poleceniu `[[/act hide]]` zachowaj angielską nazwę akcji. |
 | Cover / Concealment | Osłona / Przysłonięcie | Zachowaj rozróżnienie między osłoną a przysłonięciem. Na przykład Oko Ixamè pozwala widzieć przez mgłę, która zapewnia przysłonięcie. |
 
+## Bestiariusz 3
+
+| EN | PL | Kontekst |
+| --- | --- | --- |
+| Claw / Giant Hermit Crab | Szczypce / Olbrzymi Krab Pustelnik | U kraba rozróżniamy Szczypce i Wielkie Szczypce. U innych stworzeń, np. łuskowca, pojedynczy Claw to Pazur. |
+| Soul Skelm / Bully the Departed | Skelm Dusz / Zastraszenie Zmarłych | Na karcie skelma nazwa zdolności odpowiada nazwie jej efektu. |
+| Trailgaunt / Create Spawn | Upiór Szlaku / Stworzenie Pomiotu | Zdolność upiora szlaku tworzy kolejnego upiora tego samego rodzaju. |
+| Shrieking Scream / Uncanny Pounce | Przerażający Wrzask / Niesamowity Doskok | Wrzask to zdolność rojów czaszek, a Doskok to reakcja kilku odmian siktemporary. |
+| Goodberry / Searing Light | Dobra Jagoda / Palące Światło | Nazwy starszych wariantów zaklęć na kartach ghorana i gliminala. |
+
+## Bestiariusz
+
+| EN | PL | Kontekst |
+| --- | --- | --- |
+| Brass Dragon / Bronze Dragon / Copper Dragon | Mosiężny Smok / Brązowy Smok / Miedziany Smok | Nazwa brązowego smoka pochodzi od stopu metali. Wiek i wariant zapisujemy w nawiasie, np. „Brązowy Smok (starożytny, czarujący)”. |
+| Entangle / Entangle (At Will) | Splątanie / Splątanie (do woli) | W obu wariantach zaklęcia zielonego smoka zachowujemy tę samą nazwę podstawową. |
+| Skum / Raja Rakshasa | Skum / Rakshasa Radża | Skum to określenie ulat-kini. Radża to tytuł, który występuje też w Erze Popiołów. |
+| Lantern Archon / Gestalt | Archont Latarni / Wspólnota | Archonci latarni mogą przybrać wspólną postać. W kompendium jest dla niej osobna karta. |
+| Genie / Djinni / Janni | Dżin / Dżinn / Dżanni | Dżin to nazwa całej grupy, dżinn pochodzi z Planu Powietrza, a dżanni łączy wszystkie cztery żywioły. |
+
+## Mroczne Archiwum
+
+| EN | PL | Kontekst |
+| --- | --- | --- |
+| Clone Mirrors / Reflection / Darkside Mirror | Lustra Powielające / Odbicie / Lustro Mrocznej Strony | Pierwsze zagrożenie tworzy Odbicia, drugie zamienia stworzenie z lustrzanym sobowtórem. |
+| Astral Spindel Implement / Spindle's Web / Rope Dart | Utensylium – Astralne Wrzeciono / Sieć Wrzeciona / Rzutka Linowa | Obie pisownie wrzeciona w oryginale odnoszą się do tego samego utensylium Echa K. H. W. |
+| The Morrowkin / The Weaver in Dreams | Jutrozrodzony / Tkacz Snów | Jutrozrodzony pożera przyszłe dokonania ofiar. Tkacz Snów włada astralną nicią. |
+| Spectral Fang Paleohemoth / Verdure's Moonflower | Paleohemot Widmowego Kła / Księżycowy Kwiat Verdure | Na żetonach widnieją krótsze nazwy Paleohemot i Księżycowy Kwiat. |
+
+## Monster Core 2
+
+| EN | PL | Kontekst |
+| --- | --- | --- |
+| Shade / Shadow | Dusza po Osądzie / Cień | Dusza po Osądzie ma w nazwie plan, na który trafiła, np. „Dusza po Osądzie (Podświat)”. Cień to odrębny nieumarły. |
+| Deep One / Deep One Elder / Watery Void | Istota z Głębin / Starsza Istota z Głębin / Wodna Otchłań | Rzut na odnowienie zdolności starszej istoty ma podpis „Odnowienie Wodnej Otchłani”. |
+| Gutter Ooze / Sewer Ooze | Ściekowy Szlam / Szlam Kanałowy | W opisie ściekowego szlamu występuje odsyłacz do większego krewniaka z pierwszego tomu. |
+| Caligni Caller / Caligni Vanguard | Przyzywacz Caligni / Caligni z Awangardy | Przyzywacz po śmierci wywołuje Cień Śmierci, a wojownik awangardy Pożogę Śmierci. |
+| Domovoi / Dvorovoi / Ovinnik | Domowoj / Dworowoj / Owinnik | Duchy domowe opiekują się odpowiednio domem, podwórzem i spichlerzem. |
+| Animate Dream / Shambler Troop / Sportlebore | Ożywiony Sen / Oddział Szwendaczy / Ciemiernik | Dwie pierwsze nazwy pojawiają się w opisach zaklęć. Ciemiernik jest także w kompendium zagrożeń. |
+| Squeeze / Claw / Mandibles | Przeciskanie się / Szczypce / Żuwaczki | Te przekłady dotyczą odpowiednio olbrzymiej meduzy, olbrzymiego kraba i olbrzymiej ważki. |
+
+## Monster Core
+
+| EN | PL | Kontekst |
+| --- | --- | --- |
+| Maul | Rozszarpanie / Ciężki Młot | Lampart rozszarpuje zdobycz pazurami. Pychotwór walczy ciężkim młotem. |
+| Claw / Mandibles | Pazur lub Szczypce / Żuwaczki | Lampart atakuje pazurem, rafoskorpiak szczypcami, a modliszka żuwaczkami. |
+| Imp / Pixie / Fey Dragonet | Chochlik / Pixie / Wróżkowe Smoczątko | Chochlik jest czartem, pixie posługuje się magicznym pyłkiem. Nazwa smoczątka występuje też w dziedzictwach i ekwipunku. |
+| Twigjack / Sprigjack | Drzewna Skaza / Gałązkowa Skaza | Nazwa drzewnej skazy pojawia się też w nazwie jej worka. Gałązkową skazę można spotkać nawet w ogrodzie. |
+| Ghost Hunter / Spirit Hunter | Łowca Duchów / Łowca Dusz | Zmierzchowiec ma obie zdolności. Wskazówka przy KP dotyczy Łowcy Dusz. |
+| Sedacthy / Sedacthy Speaker | Sedaktus / Sedaktus Mówca | Także w dzienniku zmian. W nazwach grup używaj formy „sedaktusów”. |
+| Skulltaker / Zombie Shambler | Czaszkowiec / Zombie Szwendacz | Wariant czaszkowca występuje w Szponach Tyrana. W liczbie mnogiej używaj formy „zombie szwendacze”. |
+| Frothing Spew / Invoke Rune | Spieniona Plwocina / Przywołanie Run | Podpisy rzutów na odnowienie brzmią „Odnowienie Spienionej Plwociny” i „Odnowienie Przywołania Run”. |
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |
