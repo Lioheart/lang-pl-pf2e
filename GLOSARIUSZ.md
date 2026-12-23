@@ -859,6 +859,53 @@ W [bestiariuszu przygody](lang/pl/compendium/pf2e.gatewalkers-bestiary.json) naz
 | Mammoth Squid / Giant Squid | Kałamarnica Kolosalna / Kałamarnica Olbrzymia | Opis pierwszej porównuje ją z mniejszym gatunkiem. |
 | Warshard Spear | Włócznia z Wojennego Odłamka | Pteios ma osobne wpisy broni oraz Ataków wręcz i dystansowego. |
 
+## Bestiariusz – Noc Szarej Śmierci
+
+| EN | PL | Kontekst |
+| --- | --- | --- |
+| Gray Gardener / Final Blade | Szary Ogrodnik / Ostateczne Ostrze | Nazwy organizacji z Galtu i jej gilotyn pochodzą z dzienników. |
+| Conqueror Worm / Worm Prophet | Robak Zdobywca / Prorok Robaka | Na Proroka Robaka działa zdolność Najeźdźca Umysłów. |
+| Bound / Dawnsilver Manacles | Skuta Kajdanami / kajdany ze srebra jutrzenki | U Panny Szept chodzi o fizyczne więzy, które uniemożliwiają Przeskok między Planami. |
+| Pendulum Pit / Pendulum Blade | Dół z Wahadłami / Ostrze Wahadła | Wyłączenie każdej platformy zmniejsza liczbę akcji o 1. |
+
+## Galeria BN
+
+| EN | PL | Kontekst |
+| --- | --- | --- |
+| Nyctessa / Nyctessa's Staff | Nyctessa / Kostur Nyctessy | Wpis broni u postaci i nazwa w ekwipunku mają tę samą pisownię. |
+| Touch of the Void | Dotyk Pustki | Antypaladyn ma oddzielne odsyłacze dla żywego celu i leczenia nieumarłego. |
+| Infuse Vitality | Infuzja Witalności | Wariant kapłana Pharasmy obejmuje do dwóch sztuk broni, a od 5. rangi do trzech. |
+| Barkeep / Server / Pewter Mug | Barman / Kelner / Cynowy Kubek | Kubek jest jednocześnie przedmiotem i bronią improwizowaną. |
+
+## Przygody jednostrzałowe
+
+| EN | PL | Kontekst |
+| --- | --- | --- |
+| Grazing Deer / Nibble | Stado Pasących się Jeleni / Skubnięcie | Każdy BG może poświęcić trzy akcje na Bieg. Jeśli zrobią to wszyscy, drużyna wykonuje Płaski Test. |
+| Jinkin Ripclaw / Tinker | Jinkin Rozpruwacz / Majsterkowanie | Grupa sześciu jinkinów może nałożyć klątwę na przedmiot. |
+| Sleep Arrow / Weapon Surge | Usypiająca Strzała / Wzmocniona Broń | W przygodzie strzała wywołuje efekt Snu. Zaklęcie zwiększa liczbę kości obrażeń broni. |
+| Lawn Crawfish / Claw | Rak Trawnikowy / Szczypce | U raka chodzi o szczypce. Inne stworzenia atakują pazurami. |
+
+## Banici z Alkenstaru
+
+| EN | PL | Kontekst |
+| --- | --- | --- |
+| Shieldmarshal / Gunmarshal / Lawbringer | Marszałek Tarczy / Marszałek Rewolwerowiec / Niosący Prawo | Nazwa zdolności Niosący Prawo odpowiada nazwie jej efektu w bestiariuszu. |
+| Parting Shot | Strzał na Pożegnanie | Reakcja Anjelique Loveless, gdy miałaby umrzeć lub zyskać stan Umierający. Atut postaci o tej samej angielskiej nazwie to Strzał z Odskoku. |
+| Thunderstone / Pyronite / Tanglefoot Bag | Wybuchowy Kamień / Pironit / Plączący Worek | W starszych kartach Plączący Worek odpowiada Kleistej Bombie w obecnym kompendium ekwipunku. |
+| Stink Sap / Sudden Spray | Cuchnący Sok / Nagły Rozprysk | Krytyczna porażka przy próbie odchylenia strumienia wyzwala Nagły Rozprysk. |
+
+## Bestiariusz 2
+
+| EN | PL | Kontekst |
+| --- | --- | --- |
+| Cairn Wight / Cairn Wight Spawn / Funereal Dirge | Zmora Kurhanowa / Pomiot Zmory Kurhanowej / Hymn Żałobny | Nazwy pomiotu i hymnu występują też w podpisach rzutów. |
+| Vrykolakas Ancient / Vrykolakas Master / Vrykolakas Spawn | Pradawny Wrykolak / Władca Wrykolaków / Pomiot Wrykolaka | Picie Krwi, Dzikie Opętanie i Słabości Wrykolaka są opisane w słowniku zdolności rodowych. |
+| Nature's Infusion / Death Implosion | Nasycenie Naturą / Implozja przy Śmierci | Nazwa Nasycenia Naturą na karcie Blodeuwedd odpowiada efektowi tej zdolności. |
+| Hide / Hide Armor / Hide Shield / Leather Armor | Pancerz Skórzany / Pancerz Skórzany / Skórzana Tarcza / Skórznia | Samo `Hide` w polu nazwy pancerza oznacza Pancerz Skórzany. W opisie materiału to skóra, a w nazwie akcji Ukrywanie. |
+| Stealth check to Hide / Hidden / Sneak | test Ukrycia w ramach akcji Ukrywanie / Ukryty / Skradanie się | Ukrycie to umiejętność, Ukrywanie i Skradanie się to akcje, a Ukryty to stan. W poleceniu `[[/act hide]]` zachowaj angielską nazwę akcji. |
+| Cover / Concealment | Osłona / Przysłonięcie | Zachowaj rozróżnienie między osłoną a przysłonięciem. Na przykład Oko Ixamè pozwala widzieć przez mgłę, która zapewnia przysłonięcie. |
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |

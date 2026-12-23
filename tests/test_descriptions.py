@@ -158,6 +158,12 @@ class DescriptionTests(unittest.TestCase):
                 for path, text in leaves(entry):
                     value = fields[path]
                     check_text((key, *path), text, value)
+                    # Oba akapity w eksporcie kończą się znacznikiem bez otwarcia.
+                    if pack == "one-shot-bestiary" and (key, path) in {
+                        ("Bad Vibrations", ("disable",)),
+                        ("Precarious Pile", ("descriptionHazard",)),
+                    } and text.endswith("</span></p>") and "<span" not in text:
+                        text = text.removesuffix("</span></p>") + "</p>"
                     if path[-1] == "selfEffect":
                         # BN korzystają też z efektów atutów i ekwipunku.
                         if text in {"Effect: Rage", "Effect: Whispers of Weakness", "Effect: Hunt Prey"}:
@@ -708,6 +714,61 @@ class DescriptionTests(unittest.TestCase):
         self.assertIn("<td>5</td><td>25</td><td>13</td>", shield["description"])
         self.assertEqual(entries["Sappil"]["items"]["Spellbook"]["description"].count("@UUID["), 6)
         self.assertEqual(entries["Molted Reefclaw"]["items"]["Claw"]["name"], "Szczypce")
+
+    def test_gray_death_abilities(self):
+        entries = read(ROOT / "lang/pl/compendium/pf2e.night-of-the-gray-death-bestiary.json")["entries"]
+        invader = entries["Conqueror Worm"]["items"]["Mental Invader"]["name"]
+        self.assertIn(invader, entries["Worm Prophet"]["items"]["Invaded"]["description"])
+        bound = entries["Miss Whisper"]["items"]["Bound"]
+        self.assertIn("srebra jutrzenki", bound["rules"]["0"]["label"])
+        self.assertIn("srebra jutrzenki", bound["description"])
+        self.assertIn("ST przeciwdziałania 44", entries["Pendulum Pit"]["disable"])
+        self.assertIn("ST przeciwdziałania 40", entries["Planar Eviction Trap"]["disable"])
+
+    def test_npc_gallery_spells(self):
+        entries = read(ROOT / "lang/pl/compendium/pf2e.npc-gallery.json")["entries"]
+        staff = read(ROOT / "glossary.json")["Ekwipunek"]["Nyctessa's Staff"]
+        self.assertIn(staff, {item["name"] for item in entries["Nyctessa"]["items"].values()})
+        self.assertIn("45 000 sz", entries["Nyctessa"]["items"]["Create Undead"]["description"])
+        vitality = entries["Priest of Pharasma"]["items"]["Infuse Vitality"]
+        self.assertIn("do dwóch", vitality["target"])
+        self.assertIn("do trzech", vitality["heightening"]["5"]["target"])
+        touch = entries["Antipaladin"]["items"]["Touch of the Void"]["description"]
+        self.assertIn("{Efekt Zaklęcia: Dotyk Pustki}", touch)
+        self.assertIn("{Efekt Zaklęcia: Dotyk Pustki (Leczenie)}", touch)
+
+    def test_one_shot_adventures(self):
+        packs = ROOT / "lang/pl/compendium"
+        book = read(packs / "pf2e.one-shot-bestiary.json")
+        pregens = read(packs / "pf2e.paizo-pregens.json")
+        for key, name in book["folders"].items():
+            self.assertEqual(name, pregens["folders"][key])
+        entries = book["entries"]
+        self.assertIn("czerwonych wełnianych skarpet", entries["Vilm"]["items"]["Boots of Elvenkind"]["gmNote"])
+        self.assertIn("ST 17", entries["Auldegrund Grimcarver"]["items"]["Sleep Arrow"]["description"])
+        self.assertIn("3 dodatkowych kości", entries["Cultist of Alocer"]["items"]["Weapon Surge"]["description"])
+        self.assertEqual(entries["Lawn Crawfish"]["items"]["Claw"]["name"], "Szczypce")
+
+    def test_outlaws_equipment(self):
+        entries = read(ROOT / "lang/pl/compendium/pf2e.outlaws-of-alkenstar-bestiary.json")["entries"]
+        items = entries["Shoma Lyzerius"]["items"]
+        self.assertEqual(sum(it["name"].endswith("[Infused]") for it in items.values()), 5)
+        bag = items["Tanglefoot Bag"]["name"]
+        self.assertTrue(items["Tanglefoot Bag (Lesser) [Infused]"]["name"].startswith(bag))
+        self.assertIn("Plączące Worki", items["Infused Items"]["description"])
+        self.assertIn("3k6 obrażeń od ognia i 3k6 obrażeń obuchowych",
+                      entries["Gilded Gunner Safecracker"]["items"]["Pyronite"]["description"])
+        self.assertIn("Nagły Rozprysk", entries["Stink-Sap Trap"]["disable"])
+
+    def test_bestiary_two(self):
+        entries = read(ROOT / "lang/pl/compendium/pf2e.pathfinder-bestiary-2.json")["entries"]
+        gift = entries["Blodeuwedd"]["items"]["Nature's Infusion"]
+        self.assertEqual(gift["selfEffect"], "Efekt: " + gift["name"])
+        spawn = entries["Cairn Wight"]["items"]["Cairn Wight Spawn"]
+        self.assertIn("#Przemiana w " + spawn["name"] + "]]", spawn["description"])
+        for actor in ("Vrykolakas Ancient", "Vrykolakas Master", "Vrykolakas Spawn"):
+            self.assertEqual(entries[actor]["items"]["Drink Blood"]["name"], "Picie Krwi")
+        self.assertIn("połowę obrażeń od zawalenia", entries["Lerritan"]["items"]["Earthquake"]["description"])
 
     def test_repeated_bestiary_descriptions(self):
         # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.
@@ -1456,6 +1517,34 @@ class DescriptionTests(unittest.TestCase):
                         self.assertEqual(list(issues(text, label)), [])
                     elif path[0] == "rules" and text == label:
                         self.assertRegex(text, r"^<b>@Localize\[[\w.]+\]</b> @Localize\[[\w.]+\]$")
+
+    def test_hide_context(self):
+        packs = ROOT / "lang/pl/compendium"
+        equipment = read(packs / "pf2e.equipment-srd.json")["entries"]
+        actions = read(packs / "pf2e.actionspf2e.json")["entries"]
+        armor = equipment["Hide Armor"]["name"]
+        self.assertEqual(armor, "Pancerz Skórzany")
+        self.assertEqual(equipment["Leather Armor"]["name"], "Skórznia")
+        self.assertEqual(equipment["Hide Shield"]["name"], "Skórzana Tarcza")
+        self.assertEqual(actions["Hide"]["name"], "Ukrywanie")
+        self.assertIn("[[/act hide]]", actions["Hide"]["description"])
+        eye = equipment["Ixamè's Eye"]["description"]
+        self.assertIn("przysłonięcie", eye)
+        self.assertNotIn("osłon", eye)
+        for action in ("Hide", "Sneak"):
+            self.assertIn("{" + actions[action]["name"] + "}", eye)
+        for pack, actors in {
+            "pathfinder-bestiary-2": ["Wood Giant"],
+            "pfs-season-2-bestiary": [
+                "Scorched Earth Orc (Clipper) (7-8)",
+                "Scorched Earth Orc (Sharpshooter) (5-6)",
+                "Scorched Earth Orc (Sharpshooter) (7-8)",
+            ],
+        }.items():
+            entries = read(packs / f"pf2e.{pack}.json")["entries"]
+            for actor in actors:
+                with self.subTest(actor=actor):
+                    self.assertEqual(entries[actor]["items"]["Hide"]["name"], armor)
 
     def test_equipment_base_names(self):
         source, translated = [

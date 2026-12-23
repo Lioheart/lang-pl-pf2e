@@ -1476,7 +1476,7 @@
         },
         "Cairn Wight (PFS 1-20)": {
             "name": "Cairn Wight (PFS 1-20)",
-            "tokenName": "Cairn Wight",
+            "tokenName": "Zmora Kurhanowa",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Bastard Sword": {
@@ -2018,7 +2018,7 @@
                 },
                 "Whiskey": {
                     "name": "Whiskey",
-                    "description": "<p>Alcohol is a common substance available in stunning variety. The Price of a dose of alcohol depends on the specific beverage. You can't recover from the sickened condition from alcohol while affected.</p>\n<p>If you fail a saving throw against alcohol other than initial saves, the affliction's stage doesn't increase; the only way to increase the stage of alcohol's affliction is to consume more alcohol.</p>\n<hr />\n<p><strong>Activate</strong> <span class=\"action-glyph\">A</span> Interact (Ingested)</p>\n<p><strong>Saving Throw</strong> @Check[fortitude|dc:12]</p>\n<p><strong>Onset</strong> 10 minutes</p>\n<p><strong>Stage 1</strong> +1 item bonus to saving throws against fear (10 minutes)</p>\n<p><strong>Stage 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}, +1 item bonus to saving throws against fear effects (10 minutes)</p>\n<p><strong>Stage 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1}, off-guard, @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2} (10 minutes)</p>\n<p><strong>Stage 4</strong> clumsy 2 and @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} (10 minutes)</p>\n<p><strong>Stage 5</strong> clumsy 2, sickened 2, and stupefied 2 (10 minutes)</p>\n<p><strong>Stage 6</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (8 hours)</p>\n<p><strong>Stage 7</strong> death</p>"
+                    "description": "<p>Alkohol to powszechnie dostępna substancja występująca w niezliczonych odmianach. Cena dawki zależy od trunku. Dopóki jesteś pod wpływem alkoholu, nie możesz pozbyć się wywołanego przez niego stanu Mdłości.</p>\n<p>Poza początkowym rzutem obronnym porażka w rzucie obronnym przeciwko alkoholowi nie powoduje przejścia do kolejnego etapu dolegliwości. Jedynym sposobem na zwiększenie jej etapu jest wypicie większej ilości alkoholu.</p>\n<hr />\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja (pokarmowa)</p>\n<p><strong>Rzut obronny</strong> @Check[fortitude|dc:12]</p>\n<p><strong>Początek działania</strong> 10 minut</p>\n<p><strong>Etap 1</strong> Premia z przedmiotu +1 do rzutów obronnych przeciwko strachowi (10 minut)</p>\n<p><strong>Etap 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} i premia z przedmiotu +1 do rzutów obronnych przeciwko efektom strachu (10 minut)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1}, Odsłonięty i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 2} (10 minut)</p>\n<p><strong>Etap 4</strong> Niezdarny 2 i @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2} (10 minut)</p>\n<p><strong>Etap 5</strong> Niezdarny 2, Mdłości 2 i Ogłupiony 2 (10 minut)</p>\n<p><strong>Etap 6</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (8 godzin)</p>\n<p><strong>Etap 7</strong> śmierć</p>"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -2027,7 +2027,7 @@
                     "name": "Butelka"
                 },
                 "Heft Crate": {
-                    "name": "Skrzynia na Przedmioty",
+                    "name": "Rzut Skrzynią",
                     "description": "<p><strong>Requirements</strong> The dockhand is adjacent to a crate</p>\n<hr />\n<p><strong>Effect</strong> The dockhand picks up a crate and heaves it up to 15 feet. Upon landing, the crate breaks open in a @Template[burst|distance:5]. Each creature within the area takes @Damage[2d6[bludgeoning]|options:area-damage] damage (@Check[reflex|dc:13|basic|options:area-effect] save), and the area becomes difficult terrain until cleared.</p>"
                 },
                 "Swig": {
@@ -2644,7 +2644,7 @@
                 },
                 "Camouflage": {
                     "name": "Kamuflaż",
-                    "description": "<p>The Glass River midge can [[/act hide]] in natural environments even if it doesn't have cover.</p>"
+                    "description": "<p>W naturalnym otoczeniu meszka znad Szklanej Rzeki może wykonać akcję [[/act hide]], nawet jeśli nie ma osłony.</p>"
                 }
             }
         },
@@ -3299,7 +3299,7 @@
                 },
                 "Camouflage": {
                     "name": "Kamuflaż",
-                    "description": "<p>The Glass River midge can [[/act hide]] in natural environments even if it doesn't have cover.</p>"
+                    "description": "<p>W naturalnym otoczeniu meszka znad Szklanej Rzeki może wykonać akcję [[/act hide]], nawet jeśli nie ma osłony.</p>"
                 }
             }
         },
@@ -4324,10 +4324,10 @@
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Jinkin zadaje 1k6 dodatkowych obrażeń precyzyjnych @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} istotom.</p>"
+                    "description": "<p>Jinkin zadaje stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dodatkowe 1k6 obrażeń precyzyjnych.</p>"
                 },
                 "Tinker": {
-                    "name": "Majsterkowicz",
+                    "name": "Majsterkowanie",
                     "description": "<p>Grupa sześciu jinkinów może pracować razem przez godzinę, aby obłożyć przedmiot klątwą w zasięgu 60 stóp. Proces ten jest długotrwały, ale nie rzuca się w oczy i może zostać wykonany podczas @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrycia}. Jinkinowie wolą używać tej umiejętności na magicznych przedmiotach. Klątwa sprawia, że przedmiot jest zawodny (@Check[flat|dc:5] test lub strata akcji na Interakcję lub Aktywację przedmiotu), dodaje dziwaczne wymagania do użycia przedmiotu lub nakłada inną klątwę podobnego kalibru.</p>"
                 }
             }
@@ -4357,7 +4357,7 @@
                 },
                 "Levitate": {
                     "name": "Lewitacja",
-                    "description": "<p>You defy gravity and levitate the target 5 feet off the ground. For the duration of the spell, you can move the target up or down 10 feet with a single action, which has the concentrate trait. A creature floating in the air from levitate takes a -2 circumstance penalty to attack rolls. A floating creature can spend an Interact action to stabilize itself and negate this penalty for the remainder of its turn. If the target is adjacent to a fixed object or terrain of suitable stability, it can move across the surface by climbing (if the surface is vertical, like a wall) or crawling (if the surface is horizontal, such as a ceiling). The GM determines which surfaces can be climbed or crawled across.</p>"
+                    "description": "<p>Przezwyciężasz grawitację, unosząc cel 5 stóp nad ziemię. W czasie trwania zaklęcia możesz przesunąć cel o 10 stóp w górę lub w dół za jedną akcję z cechą koncentracja. Lewitujące stworzenie otrzymuje karę okolicznościową –2 do rzutów na atak. Może użyć akcji Interakcja, aby ustabilizować pozycję i znieść tę karę do końca swojej tury. Jeśli cel sąsiaduje z odpowiednio stabilnym obiektem lub elementem terenu, może przemieszczać się wzdłuż jego powierzchni. Po pionowej powierzchni, np. ścianie, może się Wspinać, a po poziomej, np. suficie, może się Czołgać. MG określa, które powierzchnie się do tego nadają.</p>"
                 },
                 "Grease": {
                     "name": "Tłuszcz",
@@ -4382,7 +4382,7 @@
                 },
                 "Personality Fragments": {
                     "name": "Fragmenty Osobowości",
-                    "description": "<p>Lalka z duszą podziela fragmenty osobowości duszy dawcy, choć nie posiada żadnych wspomnień tej istoty. Powoduje to, że lalka z duszą dopasowuje się do charakteru duszy dawcy i zyskuje odpowiednie cechy charakteru.</p>"
+                    "description": "<p>Lalka związana z duszą przejmuje część osobowości dawcy duszy, choć nie zachowuje żadnych jego wspomnień. Ma przez to taki sam charakter jak dawca i zyskuje odpowiadające mu cechy charakteru.</p>"
                 },
                 "Too Small to Wade": {
                     "name": "Too Small to Wade",
@@ -5469,7 +5469,7 @@
                     "description": "<p>Generations of Bhopanese bloodshed have soaked Bhopan's soil, giving the Thorned Monarch a vast reservoir of energy to sustain their manifestation. As long as the manifestation is touching the soil of Bhopan, it has regeneration 20.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Regeneration]</p>"
                 },
                 "Blood Siphon": {
-                    "name": "Wysysanie Krwi",
+                    "name": "Wyssanie Krwi",
                     "description": "<p><strong>Trigger</strong> A creature within 60 feet takes @UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{Persistent Bleed Damage}.</p>\n<hr />\n<p><strong>Effect</strong> The shed blood disperses into a fine mist that the manifestation siphons up with its proboscis. The manifestation regains @Damage[10[healing]] HP.</p>"
                 },
                 "Hallucinatory Scale Dust": {
@@ -5524,7 +5524,7 @@
                     "description": "<p>Generations of Bhopanese bloodshed have soaked Bhopan's soil, giving the Thorned Monarch a vast reservoir of energy to sustain their manifestation. As long as the manifestation is touching the soil of Bhopan, it has regeneration 20.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Regeneration]</p>"
                 },
                 "Blood Siphon": {
-                    "name": "Wysysanie Krwi",
+                    "name": "Wyssanie Krwi",
                     "description": "<p><strong>Trigger</strong> A creature within 60 feet takes persistent bleed damage.</p>\n<hr />\n<p><strong>Effect</strong> The shed blood disperses into a fine mist that the manifestation siphons up with its proboscis. The manifestation regains @Damage[12[healing]] HP.</p>"
                 },
                 "Hallucinatory Scale Dust": {
@@ -6633,7 +6633,7 @@
         "Ogre Glutton (PFS 1-05)": {
             "name": "Ogre Glutton (PFS 1-05)",
             "tokenName": "Ogre Glutton",
-            "publicNotes": "<p>Ogre gluttons take the act of feeding to a horrific extreme, capable of extending their already cavernous mouths wide enough to gulp down a halfling. Stories of ogre gluttons being tricked into eating razor-edged shields or barrels filled with poisoned meat are common, but such tales are of little consolation to those who have been gobbled down whole by these ravenous giants. In addition to their sadistic table manners, ogre gluttons have a disturbing knack for coming up with violent \"games\" that are little more than drawn-out torments, yet those who somehow manage to beat a glutton at the rules of its own game can often enrage and frustrate the ogre enough that the resulting tantrum is more than enough distraction to afford a last-ditch escape from doom.</p>\n<hr />\n<p>Ogres embody brutish, amoral violence and cruelty. Standing 10 feet tall and densely muscled, ogres are as strong as they are cruel. Ogres are sadists that enjoy remorseless murder, torture, degradation, and mutilation in all of its forms. Although they prefer to vent their violent urges on smaller humanoids-the smaller and more beautiful, the better-ogres promise a horrifying fate for anyone unlucky enough to fall within their meaty grasp. But for all their creativity in developing methods of violence, ogres often remain too dim-witted to realize that their playthings lack an ogre's robust fortitude and high pain tolerance, so most captives die far sooner than the ogres might prefer. Such a fate is perhaps preferable however, as those who survive too long as ogres' playthings suffer lasting mental scars from the horrifying abuse. A captive able to keep their wits can sometimes trick the brutes by promising treasure, meatier captives, or other crude amusements, taking advantage of an ogre's limited intellect to engineer opportunities to escape.</p>\n<p>Ogres are social creatures only in the most debased sense. They gather together in groups called families, though members are not always related by blood. Ogres practice incest regularly, believing that it makes for stronger familial bonds, and most ogres are misshapen or mutated from generations of inbreeding. The most powerful ogre in any family is the \"boss\"-usually the family's patriarch or matriarch-while other ogres in the family learn to obey or risk being brutalized by the boss's loyal kin. Ogres lair in caves, crumbling ruins, or dilapidated shacks close enough to humanoid settlements or animal trails to make raiding easy. These lairs are filthy and frequently contain all-too-recognizable evidence of their depravity.</p>",
+            "publicNotes": "<p>Ogry żarłoki w swym obżarstwie posuwają się do przerażających skrajności. Potrafią rozewrzeć i tak już przepastne paszcze na tyle szeroko, by połknąć niziołka. Nie brakuje opowieści o żarłokach, które podstępem nakłoniono do zjedzenia tarcz o krawędziach ostrych jak brzytwa lub beczek pełnych zatrutego mięsa. To jednak marna pociecha dla tych, których te wiecznie głodne olbrzymy połknęły w całości. Oprócz sadystycznych manier przy stole żarłoki wykazują też niepokojący talent do wymyślania brutalnych „zabaw”, które sprowadzają się do przeciągających się tortur. Jeśli jednak komuś uda się pokonać żarłoka w jego własnej grze, rozwścieczony i sfrustrowany ogr często wpada w taką furię, że ofiara może wykorzystać nieuwagę olbrzyma i w ostatniej chwili ujść z życiem.</p>\n<hr />\n<p>Ogry uosabiają bezmyślną, pozbawioną skrupułów przemoc i okrucieństwo. Mierzą 10 stóp wzrostu, a ich ciała to istne zwały mięśni. Siłą dorównują własnemu okrucieństwu. To sadyści, którzy z upodobaniem i bez cienia wyrzutów sumienia mordują, torturują, poniżają i okaleczają na wszelkie możliwe sposoby. Najchętniej wyżywają się na mniejszych od siebie humanoidach, a im ofiara drobniejsza i piękniejsza, tym lepiej. Straszny los czeka jednak każdego, kto ma nieszczęście wpaść w ich mięsiste łapska. Choć w wymyślaniu okrucieństw wykazują się niezwykłą pomysłowością, zwykle są zbyt tępe, by pojąć, że ich zabawkom brakuje ogrzej wytrzymałości i odporności na ból. Większość jeńców umiera więc o wiele szybciej, niż życzyliby sobie oprawcy. Być może to i lepiej, bo potworne znęcanie się nad tymi, z których ogry zbyt długo czynią sobie zabawki, pozostawia trwałe blizny na psychice. Jeniec, który zachowa zimną krew, może czasem przechytrzyć brutali. Wykorzystując ich ograniczony rozum, obiecuje im skarby, tłuściejszych jeńców lub inne prostackie rozrywki i stwarza sobie okazję do ucieczki.</p>\n<p>Ogry można nazwać stworzeniami społecznymi jedynie w najbardziej wypaczonym znaczeniu tego słowa. Żyją w grupach zwanych rodzinami, choć ich członków nie zawsze łączą więzy krwi. Powszechne wśród ogrów kazirodztwo ma w ich przekonaniu zacieśniać więzi rodzinne. Wskutek wielopokoleniowego chowu wsobnego większość ogrów ma zniekształcone ciała lub mutacje. Najpotężniejszy ogr w rodzinie, zwykle patriarcha lub matriarchini, zostaje jej „szefem”. Pozostali uczą się posłuszeństwa, bo w przeciwnym razie czeka ich brutalna kara z rąk krewnych wiernych szefowi. Ogry urządzają leża w jaskiniach, rozpadających się ruinach lub zrujnowanych chatach na tyle blisko osad humanoidów lub szlaków zwierzyny, by łatwo urządzać wypady. Leża te są brudne i często pełne aż nazbyt rozpoznawalnych dowodów zwyrodnienia ich mieszkańców.</p>",
             "items": {
                 "9YL8nBbbHZl7eqG2": {
                     "name": "Topór Dwuręczny",
@@ -6653,15 +6653,15 @@
                 },
                 "Glutton's Feast": {
                     "name": "Uczta Żarłoka",
-                    "description": "<p>If the ogre glutton damages a living creature with their jaws Strike, they gain [[/r 1d4 #Temporary Hit Points]]{1d4 temporary Hit Points} for 1 minute.</p>"
+                    "description": "<p>Gdy ogr żarłok zada żywemu stworzeniu obrażenia Atakiem szczękami, zyskuje [[/r 1d4 #Tymczasowe PW]]{1k4 tymczasowych PW} na 1 minutę.</p>"
                 },
                 "Glutton's Rush": {
                     "name": "Zryw Żarłoka",
-                    "description": "<p>The ogre glutton Strides twice and makes a jaws Strike. If they damage a living creature with this Strike, the temporary Hit Points they receive from Glutton's Feast is increased to [[/r 2d4 #Temporary Hit Points]]{2d4}.</p>"
+                    "description": "<p>Ogr żarłok dwukrotnie wykonuje Bieg, a następnie Atak szczękami. Jeśli zada tym Atakiem obrażenia żywemu stworzeniu, liczba tymczasowych PW, które zyskuje dzięki Uczcie Żarłoka, wzrasta do [[/r 2d4 #Tymczasowe PW]]{2k4}.</p>"
                 },
                 "Swallow Whole": {
                     "name": "Połknięcie w Całości",
-                    "description": "<p>Small, @Damage[(2d4+4)[bludgeoning]] damage, Rupture 14</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.SwallowWhole]</p>"
+                    "description": "<p>Mały, @Damage[(2d4+4)[bludgeoning]] obrażeń, Rozerwanie 14</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.SwallowWhole]</p>"
                 }
             }
         },
@@ -7615,7 +7615,7 @@
         "Reefclaw (PFS 1-12)": {
             "name": "Rafoskorpiak (PFS 1-12)",
             "tokenName": "Rafoskorpiak",
-            "publicNotes": "<p>Rafoskorpiaki to wodne potwory przypominające ogromne krewetki lub homary. Jak można się spodziewać po ich nazwie, przerośnięte pazury są potężną bronią z chwytem przypominającym imadło i zdolnością do wstrzykiwania silnego jadu niefortunnej ofierze.</p>\n<p>Chociaż rafoskorpiaki nie potrafią mówić, są wystarczająco inteligentne, aby zrozumieć lokalny język humanoidów w pobliżu ich terenów łowieckich. Stworzenia te czasami przysłuchują się rozmowom, aby zdobyć informacje na temat najlepszego miejsca na zasadzkę na wodną lub lądową zdobycz, lub po prostu dla rozrywki - rafoskorpiaki szczególnie lubią słuchać ludzi o wysokich głosach. Rafoskorpiaki są zwykle samotnymi łowcami, ale znane są małe roje samic rafoskorpiaków, które gromadzą się wokół jednego samca w celach godowych lub razem w celu wspólnego wychowywania potomstwa. W tym drugim przypadku samice przeprowadzają szeroko zakrojone polowania, aby przynieść wystarczająco dużą zdobycz, by wykarmić swoje młode. Takie grupy łowieckie są niezwykle niebezpieczne - znane są z tego, że przewracają małe łodzie i atakują tych, którzy wypadli za burtę.</p>\n<p>Gdy rafoskorpiak zdecyduje się na działanie, podąża za nim, nawet jeśli oznacza to jego własny koniec. Niejeden ocalały rafoskorpiak powiedział, że stworzenie zwolniło swój miażdżący kości uścisk dopiero po tym, jak jego mózg wyciekł z pękniętej czaszki, a nawet wtedy rafoskorpiak był w stanie wykonać straszliwe ostatnie cięcie w ramach swojego umierającego oddechu. W okresie godowym samice rafoskorpiaków są często nieco bardziej pragmatyczne i wypuszczają swoje ofiary, zanim narażą siebie i swoje potomstwo na niebezpieczeństwo.</p>\n<p>Pomimo swojej inteligencji i towarzyszących jej rozterek moralnych, rafoskorpiaki często trafiają na talerze lądowych łowców, takich jak ludzie i hobgobliny. Według tych, którzy zasmakowali w mięsie rafoskorpiaków, jest ono albo rozkosznie słodkie, albo lekko pikantne (w przypadku rafoskorpiaków żyjących w ciepłych wodach). Większość cywilizowanych ludzi, którzy wiedzą o intelekcie rafoskorpiaków, uważa, że jedzenie ich jest niesmaczne, ale nie zniechęca to pozbawionych skrupułów szlachciców w regionach przybrzeżnych, dla których mięso rafoskorpiaków jest przysmakiem wartym swojej ceny. Podobnie rybacy, którzy koncentrują się na dolnej linii swoich ksiąg rachunkowych, są bardziej niż chętni do polowania na te niebezpieczne stworzenia - lub, jeszcze lepiej, wynajmowania zadania naiwnym poszukiwaczom przygód.</p>",
+            "publicNotes": "<p>Rafoskorpiaki to wodne potwory przypominające olbrzymie krewetki lub homary. Jak można się spodziewać po ich nazwie, przerośnięte szczypce tych stworzeń to potężna broń. Zaciskają się niczym imadło i potrafią wstrzyknąć nieszczęsnej ofierze silny jad.</p>\n<p>Choć rafoskorpiaki nie potrafią mówić, są dość inteligentne, by rozumieć język humanoidów zamieszkujących okolice ich łowisk. Czasem przysłuchują się rozmowom, by dowiedzieć się, gdzie najlepiej urządzić zasadzkę na wodną lub lądową zdobycz, a czasem dla czystej rozrywki. Szczególnie lubią słuchać osób o wysokich głosach. Rafoskorpiaki zwykle polują samotnie, ale zdarza się, że niewielkie roje samic gromadzą się wokół jednego samca na czas godów albo łączą się, by wspólnie wychowywać potomstwo. W tym drugim przypadku samice polują na rozległych obszarach, by przynieść dość zdobyczy dla wyżywienia młodych. Takie grupy łowieckie są wyjątkowo niebezpieczne. Zdarzało im się wywracać niewielkie łodzie rybackie i atakować tych, którzy wypadli za burtę.</p>\n<p>Kiedy rafoskorpiak już coś postanowi, doprowadzi sprawę do końca, nawet jeśli miałby przy tym zginąć. Niejeden ocalały po ataku rafoskorpiaka opowiadał, że stwór rozluźnił miażdżący kości uścisk dopiero wtedy, gdy z roztrzaskanej czaszki wyciekał mu mózg. Nawet wówczas potrafił z ostatnim tchnieniem zadać straszliwe cięcie. W porze godowej samice rafoskorpiaków zwykle wykazują się nieco większym pragmatyzmem i wypuszczają zdobycz, zanim narażą na niebezpieczeństwo siebie i młode.</p>\n<p>Mimo inteligencji rafoskorpiaków i związanych z tym dylematów moralnych stworzenia te często trafiają na talerze lądowych łowców, takich jak ludzie i hobgobliny. Według smakoszy mięso rafoskorpiaków jest rozkosznie słodkie lub lekko kwaskowate (u osobników z cieplejszych wód). Większość cywilizowanych osób świadomych inteligencji rafoskorpiaków uważa ich jedzenie za niesmaczne. Nie zraża to jednak pozbawionej skrupułów szlachty z nadmorskich krain, dla której ich mięso jest przysmakiem wartym swojej ceny. Równie chętnie polują na te niebezpieczne stworzenia rybacy, którym zależy przede wszystkim na zysku. Jeszcze chętniej zlecają to zadanie naiwnym poszukiwaczom przygód.</p>",
             "languagesDetails": "(nie mówi w żadnym języku)",
             "skills": {
                 "athletics": {
@@ -7636,7 +7636,7 @@
                 },
                 "Constrict": {
                     "name": "Zaciskanie",
-                    "description": "<p>@Damage[1d6[bludgeoning]], @Check[fortitude|dc:17|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
+                    "description": "<p>@Damage[1d6[bludgeoning]] obrażeń, @Check[fortitude|dc:17|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
                 },
                 "Reefclaw Venom": {
                     "name": "Jad Rafoskorpiaka",
@@ -8573,7 +8573,7 @@
                     "name": "Telepatia 30 stóp"
                 },
                 "+1 to All Saves vs. Magic": {
-                    "name": "+1 to All Saves vs. Magic"
+                    "name": "Premia +1 do wszystkich rzutów obronnych przeciwko magii"
                 },
                 "Covetous Flames": {
                     "name": "Covetous Flames",
@@ -8619,7 +8619,7 @@
                     "name": "Telepatia 30 stóp"
                 },
                 "+1 to All Saves vs. Magic": {
-                    "name": "+1 to All Saves vs. Magic"
+                    "name": "Premia +1 do wszystkich rzutów obronnych przeciwko magii"
                 },
                 "Covetous Flames": {
                     "name": "Covetous Flames",
@@ -9913,7 +9913,7 @@
                 },
                 "Jaws": {
                     "name": "Szczęki",
-                    "description": "<p><strong>Wymagania</strong> Stworzenie jest dla zombie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycone} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładnione}.</p>"
+                    "description": "<p><strong>Wymagania</strong> Zombie trzyma stworzenie ze stanem @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}.</p>"
                 },
                 "Rotting Aura": {
                     "name": "Aura Zgnilizny",
@@ -9987,7 +9987,7 @@
         "Zombie Shambler (PFS 1-03)": {
             "name": "Zombie Shambler (PFS 1-03)",
             "tokenName": "Człapiący Zombie",
-            "publicNotes": "<p>Zombie szwędacz to wolno poruszający się postrach, niebezpieczny w większych grupach.</p>\n<hr />\n<p>Jedynym pragnieniem zombie jest pożeranie żywych. Bezmyślne i wiecznie zwiastujące śmierć zombie zatrzymują się dopiero wtedy, gdy zostaną zniszczone.</p>",
+            "publicNotes": "<p>Człapiący zombie to powolna potworność, szczególnie niebezpieczna w większych grupach.</p>\n<hr />\n<p>Jedynym pragnieniem zombie jest pożeranie żywych. Ci bezmyślni zwiastuni śmierci niestrudzenie wloką się naprzód i tylko zniszczenie może ich powstrzymać.</p>",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Slowed": {
@@ -9999,7 +9999,7 @@
                 },
                 "Jaws": {
                     "name": "Szczęki",
-                    "description": "<p><strong>Wymagania</strong> Stworzenie jest dla zombie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycone} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładnione}.</p>"
+                    "description": "<p><strong>Wymagania</strong> Zombie trzyma stworzenie ze stanem @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}.</p>"
                 },
                 "Slow": {
                     "name": "Spowolnienie",

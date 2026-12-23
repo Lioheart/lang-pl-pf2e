@@ -368,6 +368,26 @@ W [Zagrożeniu pod Otari i Sekretach Wygasłej Gwiazdy](lang/pl/compendium/pf2e.
 
 [Trzy tomy Piewcy Mitów](lang/pl/compendium/pf2e.myth-speaker-bestiary.json) obejmują 68 postaci, 13 zagrożeń i statek Łowca Pływów. W opisie kary wymierzanej przez Amneriona przyjęto pisownię Bothrios zgodną z pozostałymi wzmiankami. W opisie Chóralnego Wycia Omorphosa w źródle brakuje orzeczenia. Premię +2 do rzutu obronnego odczytano jako wskazówkę, że efekt obejmuje też stworzenia niewrażliwe na wycie innych keribosów.
 
+### Bestiariusz – Noc Szarej Śmierci
+
+W [Nocy Szarej Śmierci](lang/pl/compendium/pf2e.night-of-the-gray-death-bestiary.json) opisy Szarych Ogrodników korzystają z terminologii Galtu z dzienników. W Dole z Wahadłami można przywrócić komnatę do pierwotnego położenia przed wyłączeniem wszystkich platform.
+
+### Galeria BN
+
+W [Galerii BN](lang/pl/compendium/pf2e.npc-gallery.json) zachowano tabelę kosztów rytuału Stworzenie Nieumarłego w księdze Nyctessy oraz warianty zaklęć Antypaladyna i Kapłana Pharasmy.
+
+### Przygody jednostrzałowe
+
+W [bestiariuszu przygód jednostrzałowych](lang/pl/compendium/pf2e.one-shot-bestiary.json) jest 28 postaci i stworzeń oraz 8 zagrożeń. Nazwy dziewięciu folderów odpowiadają nazwom w kompendium gotowych postaci Paizo. Zachowano warianty Symulakrum, Usypiającej Strzały i Wzmocnionej Broni z przygód. Opis klątwy butów Vilma pozostaje w notatce dla MG. W polskich opisach Złych Wibracji i Chwiejnego Stosu pominięto po jednym osieroconym znaczniku `</span>` z eksportu.
+
+### Banici z Alkenstaru
+
+[Bestiariusz Banitów z Alkenstaru](lang/pl/compendium/pf2e.outlaws-of-alkenstar-bestiary.json) obejmuje 82 postacie i stworzenia oraz 16 zagrożeń w trzech tomach. Pięć przedmiotów Shomy Lyzeriusa zachowuje źródłowy zapis `[Infused]`. W opisie jego zdolności i na karcie ataku nazwa Plączący Worek odpowiada nazwie przedmiotu w ekwipunku postaci. W notatce MG na karcie Parsusa pozostawiono oznaczenie obszaru F8.
+
+### Bestiariusz 2
+
+[Bestiariusz 2](lang/pl/compendium/pf2e.pathfinder-bestiary-2.json) zawiera 151 kart stworzeń i 1425 wpisów na tych kartach. Zachowano oba warianty Sieci, w tym odsyłacze w wersji Bagiennego Nartnika. W Trzęsieniu Ziemi krytyczny sukces przy zawaleniu zmniejsza obrażenia o połowę, a przy zwykłym sukcesie stworzenie dodatkowo pada na ziemię. Na karcie Leśnego Olbrzyma przedmiot o nazwie `Hide` ma typ pancerza.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

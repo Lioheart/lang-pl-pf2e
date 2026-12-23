@@ -1,5 +1,5 @@
 {
-    "label": "Bestiariusz – Jednostrzały",
+    "label": "Bestiariusz – Przygody jednostrzałowe",
     "mapping": {
         "name": "name",
         "tokenName": "prototypeToken.name",
@@ -39,22 +39,22 @@
         }
     },
     "folders": {
-        "A Few Flowers More": "Kilka kwiatów więcej",
+        "A Few Flowers More": "O kilka kwiatów więcej",
         "A Fistful of Flowers": "Garść kwiatów",
         "Dinner at Lionlodge": "Kolacja w Lionlodge",
-        "Little Trouble in Big Absalom": "Little Trouble in Big Absalom",
-        "Mark of the Mantis": "Mark of the Mantis",
-        "Sundered Waves": "Sundered Waves",
-        "The Great Toy Heist": "The Great Toy Heist",
+        "Little Trouble in Big Absalom": "Małe kłopoty w wielkim Absalomie",
+        "Mark of the Mantis": "Znak Modliszki",
+        "Sundered Waves": "Rozbite fale",
+        "The Great Toy Heist": "Wielki skok zabawek",
         "The Scourge of Sheerleaf": "Plaga Sheerleaf",
-        "Things Go to Hell": "Things Go to Hell"
+        "Things Go to Hell": "Wszystko idzie do diabła"
     },
     "entries": {
         "Armored Cave Bears": {
-            "name": "Armored Cave Bears",
-            "tokenName": "Cave Bear",
-            "publicNotes": "<p>Większy, silniejszy i znacznie bardziej agresywny niż jego mniejsi kuzyni, niedźwiedź jaskiniowy jest behemotem, który unika cywilizowanych ziem, woląc mieszkać w odległych miejscach. Jak może sugerować jego nazwa, niedźwiedź jaskiniowy tworzy swoje legowiska w naturalnych jaskiniach i podobnie jak niedźwiedź grizzly, jest zaciekle terytorialny. Jednak w przeciwieństwie do niedźwiedzia grizzly, niedźwiedź jaskiniowy ma krótki temperament i upewnia się, że jego wróg jest martwy, zanim ruszy dalej, zwykle ucztując na miękkim mięsie ofiary, gdy zostanie ona obezwładniona. Niedźwiedzie jaskiniowe są często uważane za potężne duchy opiekuńcze przez ludzi zamieszkujących odległe tereny, choć są również wykorzystywane jako bestie wojenne przez orków, a nawet gigantów. Zwłaszcza kamienne olbrzymy mają skłonność do trzymania wytresowanych niedźwiedzi jaskiniowych jako zwierząt domowych lub strażników swoich domów.</p>\n<hr />\n<p>Niedźwiedzie to okrutne drapieżniki występujące zazwyczaj w zimnych lub umiarkowanych lasach i na wzgórzach. Istnieje wiele gatunków niedźwiedzi oprócz dwóch przedstawionych poniżej, takich jak mniejszy niedźwiedź czarny lub zamieszkujący Arktykę niedźwiedź polarny.</p>",
-            "blurb": "Variant cave bear",
+            "name": "Opancerzone Niedźwiedzie Jaskiniowe",
+            "tokenName": "Niedźwiedź Jaskiniowy",
+            "publicNotes": "<p>Niedźwiedź jaskiniowy jest większy, silniejszy i znacznie agresywniejszy od swoich mniejszych krewniaków. Ten olbrzym unika zaludnionych ziem i woli żyć na odludziu. Jak sugeruje jego nazwa, zakłada gawry w naturalnych jaskiniach i podobnie jak grizzly zaciekle broni swojego terytorium. Łatwiej go jednak rozdrażnić niż grizzly, a zanim odejdzie, upewnia się, że jego przeciwnik nie żyje. Gdy już obezwładni ofiarę, zwykle pożera najdelikatniejsze kawałki jej mięsa. Mieszkańcy odludnych okolic często uważają niedźwiedzie jaskiniowe za potężne duchy opiekuńcze. Orkowie, a nawet olbrzymy wykorzystują je też jako zwierzęta bojowe. Zwłaszcza kamienne olbrzymy chętnie trzymają wytresowane niedźwiedzie jaskiniowe dla towarzystwa lub do pilnowania swoich domostw.</p>\n<hr />\n<p>Niedźwiedzie to groźne drapieżniki, które najczęściej zamieszkują lasy i wzgórza w klimacie chłodnym lub umiarkowanym. Poza dwoma przedstawionymi poniżej gatunkami istnieje wiele innych, takich jak mniejszy niedźwiedź czarny czy zamieszkujący Arktykę niedźwiedź polarny.</p>",
+            "blurb": "Wariant niedźwiedzia jaskiniowego",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
@@ -63,26 +63,26 @@
                     "name": "Pazur"
                 },
                 "Broken Armor": {
-                    "name": "Broken Armor",
-                    "description": "<p>When an armored cave bear is reduced to half its Hit Points or less or it's hit with a critical hit from an adamantine weapon, it loses its physical resistance.</p>"
+                    "name": "Uszkodzony Pancerz",
+                    "description": "<p>Gdy liczba PW opancerzonego niedźwiedzia jaskiniowego spada do połowy lub poniżej tej wartości albo gdy niedźwiedź zostaje trafiony krytycznie bronią z adamantynu, traci odporność na obrażenia fizyczne.</p>"
                 },
                 "Armored Charge": {
-                    "name": "Armored Charge",
-                    "description": "<p>The armored cave bear Strides up to its Speed in a straight line, slamming its armored skull into every creature whose space it moves into. Each creature in this line of movement must attempt a @Check[fortitude|dc:26] save. The armored cave bear can't use Armored Charge again for [[/gmr 1d4 #Recharge Armored Charge]]{1d4 rounds}.</p><hr /><p><strong>Critical Success</strong> The creature takes no damage and stops the armored cave bear's movement.</p>\n<p><strong>Success</strong> The creature takes no damage.</p>\n<p><strong>Failure</strong> The creature takes @Damage[4d8[bludgeoning]] damage.</p>\n<p><strong>Critical Failure</strong> The creature takes @Damage[8d8[bludgeoning]] damage and is knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
+                    "name": "Pancerna Szarża",
+                    "description": "<p>Opancerzony niedźwiedź jaskiniowy wykonuje Bieg w linii prostej na odległość do swojej Szybkości, uderzając osłoniętym pancerzem łbem każde stworzenie, na którego pole wbiega. Każde stworzenie na jego drodze musi wykonać rzut obronny @Check[fortitude|dc:26]. Niedźwiedź nie może ponownie użyć Pancernej Szarży przez [[/gmr 1d4 #Odnowienie Pancernej Szarży]]{1k4 rund}.</p><hr /><p><strong>Krytyczny Sukces</strong> Stworzenie nie otrzymuje obrażeń i zatrzymuje niedźwiedzia.</p>\n<p><strong>Sukces</strong> Stworzenie nie otrzymuje obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje @Damage[4d8[bludgeoning]] obrażeń.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje @Damage[8d8[bludgeoning]] obrażeń i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
                 },
                 "Mauler": {
                     "name": "Miażdżyciel",
-                    "description": "<p>The armored cave bear gains a +4 circumstance bonus to damage rolls against creatures it has @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}.</p>"
+                    "description": "<p>Opancerzony niedźwiedź jaskiniowy zyskuje premię okolicznościową +4 do rzutów na obrażenia przeciwko stworzeniom, którym nadał stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}.</p>"
                 },
                 "Rush": {
                     "name": "Zryw",
-                    "description": "<p>The armored cave bear Strides with a +10-foot circumstance bonus to its Speed and makes a Strike at the end of that movement.</p>"
+                    "description": "<p>Opancerzony niedźwiedź jaskiniowy wykonuje Bieg z premią okolicznościową +10 stóp do Szybkości, a na koniec tego ruchu wykonuje Atak.</p>"
                 }
             }
         },
         "Auldegrund Grimcarver": {
             "name": "Auldegrund Grimcarver",
-            "blurb": "Male dwarf ritualist",
+            "blurb": "Krasnoludzki rytualista",
             "items": {
                 "Divine Innate Spells": {
                     "name": "Boskie Zaklęcia Wrodzone"
@@ -93,8 +93,8 @@
                 },
                 "Simulacrum": {
                     "name": "Symulakrum",
-                    "description": "<p>You create an illusory duplicate of the target creature by animating ice or snow sculpted in its shape. The simulacrum is a 4th-level creature with no special abilities. If it needs to attempt a roll or use a DC, use the moderate number for a monster, except as noted below. It doesn't have any specific memories from the target, but it can use information about the creature gained from any of the casters to Impersonate the target. It looks exactly like the target and has a Deception modifier to @UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{Naśladowanie} that creature equal to the modifier of the secondary spellcaster who rolled the Deception check, with a +4 status bonus.</p>\n<p>While it doesn't have any of the original's special abilities, like a dragon's breath weapon, the illusions that make up the simulacrum allow it to appear to use those abilities; they just never seem to have an effect. For instance, against a simulacrum dragon's breath weapon, all creatures in the area seem to critically succeed at their saving throws and take no damage. Creatures can attempt to disbelieve the illusion by attempting a Perception check against the Deception DC of the secondary spellcaster who rolled the Deception check.</p>\n<hr />\n<p><strong>Critical Success</strong> You bring the simulacrum to life. It has the minion trait and is under your absolute control. You gain a direct mental link with the simulacrum and can spend an action to command the simulacrum via this link, even at a distance.</p>\n<p><strong>Success</strong> As a critical success, but there is no special link between you and the simulacrum. You must spend an action to command it verbally or by some other means.</p>\n<p><strong>Failure</strong> The ritual fails and has no effect.</p>\n<p><strong>Critical Failure</strong> The simulacrum awakens, but it isn't your minion and is hostile to all the casters. It does everything it can to destroy them, but if it can't immediately slay them, the simulacrum tries to escape and plots their demise.</p>",
-                    "cost": "a piece of hair, drop of blood, or other part of the creature to be duplicated, plus rare oils, minerals, and pigments with a total value of 300 gp"
+                    "description": "<p>Ożywiasz śnieg lub lód wyrzeźbiony na podobieństwo wybranego stworzenia, tworząc jego iluzorycznego sobowtóra. Symulakrum jest stworzeniem 4. poziomu bez zdolności specjalnych. O ile poniżej nie wskazano inaczej, do jego rzutów i ST używaj umiarkowanych wartości dla potwora. Nie ma wspomnień celu, ale może korzystać z informacji uzyskanych od dowolnego z rzucających, by go naśladować. Wygląda dokładnie jak cel. Jego modyfikator Oszustwa na potrzeby akcji @UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{Naśladowanie} wobec tego celu jest równy modyfikatorowi pomocnika wykonującego test Oszustwa i uwzględnia dodatkowo premię statusową +4.</p>\n<p>Choć symulakrum nie ma zdolności specjalnych oryginału, takich jak smocze zionięcie, tworzące je iluzje pozwalają mu pozorować ich użycie. Zdolności te nigdy jednak nie przynoszą skutku. Gdy na przykład symulakrum smoka używa zionięcia, wydaje się, że wszystkie stworzenia w obszarze odnoszą krytyczny sukces w rzucie obronnym i nie otrzymują obrażeń. Stworzenia mogą próbować przejrzeć iluzję testem Percepcji przeciwko ST Oszustwa pomocnika, który wykonał test Oszustwa.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Powołujesz symulakrum do życia. Ma ono cechę sługus i jest pod twoją całkowitą kontrolą. Łączy was bezpośrednia więź mentalna. Za jedną akcję możesz przez nią wydawać mu polecenia nawet na odległość.</p>\n<p><strong>Sukces</strong> Jak przy krytycznym sukcesie, lecz bez specjalnej więzi. Musisz poświęcić akcję na wydanie rozkazu słownie lub w inny sposób.</p>\n<p><strong>Porażka</strong> Rytuał zawodzi i nie ma żadnego efektu.</p>\n<p><strong>Krytyczna Porażka</strong> Symulakrum budzi się do życia, lecz nie jest twoim sługusem. Jest Wrogie wobec wszystkich rzucających i robi wszystko, by ich zgładzić. Jeśli nie zdoła zabić ich od razu, próbuje zbiec i knuje ich zgubę.</p>",
+                    "cost": "włos, kropla krwi lub inny fragment ciała kopiowanego stworzenia oraz rzadkie oleje, minerały i pigmenty o łącznej wartości 300 sz"
                 },
                 "Summon Animal (lion only)": {
                     "name": "Przyzwanie Zwierzęcia (tylko lew)",
@@ -130,15 +130,15 @@
                 },
                 "Key Ring": {
                     "name": "Pęk Kluczy",
-                    "gmNote": "<p>Contains keys to all locks in Lionlodge.</p>"
+                    "gmNote": "<p>Pęk zawiera klucze do wszystkich zamków w Lionlodge.</p>"
                 },
                 "Healing Potion (Lesser)": {
                     "name": "Mikstura Leczenia (Mniejsza)",
                     "description": "<p>Mikstura leczenia to rubinowoczerwony płyn zamknięty w fiolce. Podczas picia czujesz mrowienie, a twoje rany szybko się goją. Po wypiciu mikstury leczenia odzyskujesz @Damage[(2d8+5)[healing]] PW.</p>"
                 },
                 "Sleep Arrow": {
-                    "name": "Strzałka Usypiająca",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interkacja</p>\n<p><em>Strzały usypiające</em> często mają groty w kolorze głębokiego błękitu lub czerni, a ich okucia są wyjątkowo miękkie i puszyste. Aktywowana <em>strzała usypiająca</em> nie zadaje żadnych obrażeń, ale żywa istota trafiona nią podlega efektowi zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.o4lRVTwSxnOOn5vl]{Sen} (ST 17).</p>\n<p><strong>Wymagania rzemieślnicze</strong> Możliwość rzucenia zaklęcia <em>sen</em>.</p>"
+                    "name": "Usypiająca Strzała",
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p><em>Usypiające strzały</em> często mają ciemnoniebieskie lub czarne promienie oraz wyjątkowo miękkie, puszyste lotki. Aktywowana <em>usypiająca strzała</em> nie zadaje obrażeń, ale trafione nią żywe stworzenie podlega działaniu zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.o4lRVTwSxnOOn5vl]{Sen} (ST 17).</p>\n<p><strong>Wymagania przy wytwarzaniu</strong> Zapewnij jedno rzucenie zaklęcia <em>Sen</em>.</p>"
                 },
                 "nkKhmehnjM75AKNT": {
                     "name": "Młot Bojowy"
@@ -148,72 +148,72 @@
                 },
                 "Invoke Alocer": {
                     "name": "Wezwanie Alocera",
-                    "description": "<p><strong>Trigger</strong> Auldegrund is reduced to 60 or fewer Hit Points</p>\n<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> Auldegrund calls out, in Infernal, \"Give me the strength to slay these foes in your name, almighty Alocer!\" As he does so, his skin darkens to red, diabolic horns jut from his brow, a flaming lion-like mane appears around his head, burning wings burst from his shoulders, and his weapons ignite with black fire.</p>\n<p>He immediately heals @Damage[(3d6+7)[healing]] Hit Points, gains a fly speed of 25 feet, and deals an additional 1d6 fire damage with his melee and ranged Strikes.</p>\n<p>This is a risky gambit, though, for Alocer is not patient. At the end of each of Auldegrund's turns, he must attempt a @Check[flat|dc:11|name:End Invoke Alocer] (the DC of this flat check increases by 1 each round). On a failure, Alocer grows disappointed that Auldegrund has not defeated his foes and the effects of Invoke Alocer end immediately. This deals @Damage[(3d6+7)[untyped]] damage to Auldegrund, removes his fly speed and additional fire damage to weapon Strikes, and causes Auldegrund to become @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 3}.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Liczba PW Auldegrunda spada do 60 lub mniej.</p>\n<p><strong>Częstotliwość</strong> raz dziennie</p><hr /><p><strong>Efekt</strong> Auldegrund woła w języku diabolicznym „Wszechmocny Alocerze, daj mi siłę, bym zgładził tych wrogów w twoim imieniu!”. Jego skóra przybiera ciemnoczerwoną barwę, z czoła wyrastają mu diabelskie rogi, wokół głowy pojawia się płonąca lwia grzywa, z ramion wystrzeliwują ogniste skrzydła, a broń zapala się czarnym ogniem.</p>\n<p>Auldegrund natychmiast odzyskuje @Damage[(3d6+7)[healing]] PW, zyskuje Szybkość latania 25 stóp i zadaje Atakami wręcz i dystansowymi dodatkowe 1k6 obrażeń od ognia.</p>\n<p>To jednak ryzykowne posunięcie, bo Alocer nie grzeszy cierpliwością. Na koniec każdej swojej tury Auldegrund musi wykonać @Check[flat|dc:11|name:End Invoke Alocer] (ST tego płaskiego testu wzrasta co rundę o 1). Przy porażce Alocer jest zawiedziony, że Auldegrund jeszcze nie pokonał wrogów, i efekty Wezwania Alocera natychmiast się kończą. Auldegrund otrzymuje @Damage[(3d6+7)[untyped]] obrażeń, traci Szybkość latania, przestaje zadawać dodatkowe obrażenia od ognia Atakami bronią i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 3}.</p>"
                 },
                 "Cruel Shot": {
-                    "name": "Cruel Shot",
-                    "description": "<p>Auldegrund takes time to line up a shot with his bow and smiles cruelly as he makes a ranged Strike with it.</p>\n<p>If he hits, he deals 2d6 precision damage and 1d6 bleed damage. Even if he misses, he still deals @Damage[2d6[untyped]] damage from the glancing blow. Only on a critical miss does his cruel shot deal no damage.</p>"
+                    "name": "Okrutny Strzał",
+                    "description": "<p>Auldegrund starannie celuje z łuku i z okrutnym uśmiechem wykonuje nim Atak dystansowy.</p>\n<p>Jeśli trafi, zadaje 2k6 obrażeń precyzyjnych i 1k6 obrażeń od krwawienia. Nawet przy chybieniu strzała ociera się o cel, zadając @Damage[2d6[untyped]] obrażeń. Okrutny Strzał nie zadaje obrażeń tylko przy krytycznym chybieniu.</p>"
                 }
             }
         },
         "Bad Vibrations": {
-            "name": "Bad Vibrations",
-            "hpDetails": "HP per crystal",
-            "disable": "<p>@Check[thievery|dc:17] (trained) or @Check[occultism|dc:17] (trained) to disrupt the magic enchanting one of the crystals, or @Check[performance|dc:20] (trained) by a character who can cast @UUID[Compendium.pf2e.spells-srd.Item.WILXkjU5Yq3yw10r]{Kontrujący Występ} to use sound to redirect the noise back into the crystal, or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (2nd rank, DC 18) to counteract a crystal.</p>",
-            "routine": "<p>(3 actions) The hazard loses 1 action for each crystal that's disabled or destroyed. On each of the trap's actions, one of the crystals fires a blast of sound at a single Small or larger creature in the room. The target is randomly determined and takes @Damage[1d8[sonic]] damage (@Check[fortitude|dc:20|basic]); a target who critically fails this save is @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} for 1 minute. At the end of the hazard's routine, attempt a @Check[flat|dc:10|name:Destroy a Crystal]. On a success, one of the crystals shatters and is destroyed.</p>",
+            "name": "Złe Wibracje",
+            "hpDetails": "PW każdego kryształu",
+            "disable": "<p>@Check[thievery|dc:17] (trening) lub @Check[occultism|dc:17] (trening), by zakłócić magię jednego z kryształów, albo @Check[performance|dc:20] (trening), by za pomocą dźwięku skierować hałas z powrotem do kryształu. Ten ostatni test może wykonać postać, która potrafi rzucić @UUID[Compendium.pf2e.spells-srd.Item.WILXkjU5Yq3yw10r]{Kontrujący Występ}. Można też rzucić @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (2. ranga, ST 18), by przeciwdziałać magii kryształu.</p>",
+            "routine": "<p>(3 akcje) Za każdy unieszkodliwiony lub zniszczony kryształ zagrożenie traci 1 akcję. W ramach każdej akcji pułapki jeden z kryształów kieruje falę dźwiękową w jedno losowo wybrane stworzenie rozmiaru Małego lub większego w pomieszczeniu. Cel otrzymuje @Damage[1d8[sonic]] obrażeń (@Check[fortitude|dc:20|basic]). Przy krytycznej porażce w tym rzucie obronnym otrzymuje również stan @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} na 1 minutę. Na koniec sekwencji działań zagrożenia wykonaj @Check[flat|dc:10|name:Destroy a Crystal]. Przy sukcesie jeden z kryształów rozpada się na kawałki i ulega zniszczeniu.</p>",
             "stealth": "<p>(ekspert)</p>",
-            "descriptionHazard": "<p>The three larger crystals on the table begin to vibrate and emit a swiftly growing peal of sound.</p>",
+            "descriptionHazard": "<p>Trzy większe kryształy na stole zaczynają drgać i wydawać dźwięk, który szybko przybiera na sile.</p>",
             "items": {
                 "Shrill Chime": {
-                    "name": "Shrill Chime",
-                    "description": "<p><strong>Trigger</strong> A creature other than Darius or one of his homonculi approaches within 5 feet of the table or attempts to Interact with the crystals in any way other than to attempt to disable the hazard.</p>\n<hr />\n<p><strong>Effect</strong> The three large crystals on the table begin vibrating and humming. The hazard rolls initiative.</p>"
+                    "name": "Przenikliwy Dźwięk",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie inne niż Darius lub jeden z jego homunkulusów zbliża się na 5 stóp do stołu albo próbuje wykonać Interakcję z kryształami w celu innym niż unieszkodliwienie zagrożenia.</p>\n<hr />\n<p><strong>Efekt</strong> Trzy duże kryształy na stole zaczynają drgać i brzęczeć. Zagrożenie wykonuje rzut na inicjatywę.</p>"
                 }
             }
         },
         "Boreal Rage Trap": {
-            "name": "Boreal Rage Trap",
-            "disable": "<p>@Check[thievery|dc:22|traits:cold,evocation,magical,trap,hazard]{Thievery (expert)} on the owlbear's base</p>",
+            "name": "Pułapka Północnego Szału",
+            "disable": "<p>@Check[thievery|dc:22|traits:cold,evocation,magical,trap,hazard]{Złodziejstwo (ekspert)} przy podstawie sowoniedźwiedzia</p>",
             "reset": "<p>10 minut</p>",
             "stealth": "<p>(ekspert)</p>",
-            "descriptionHazard": "<p>A stuffed owlbear twists toward intruders and breathes a gust of frigid air.</p>",
+            "descriptionHazard": "<p>Wypchany sowoniedźwiedź obraca się ku intruzom i zionie podmuchem mroźnego powietrza.</p>",
             "items": {
                 "Exhale": {
                     "name": "Wydech",
-                    "description": "<p><strong>Trigger</strong> A creature enters either of the marked areas, or a creature remains in the room for 1 minute</p>\n<hr />\n<p><strong>Effect</strong> The trap breathes cold that envelops a @Template[burst|distance:15]{15-foot burst} centered on the triggering creature's square. This deals @Damage[(4d8+18)[cold]] damage (@Check[reflex|dc:24|basic|traits:cold,evocation,magical,trap,hazard] save), and a creature that critically fails the save becomes @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} for 10 minutes due to frostbite.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie wchodzi do jednego z zaznaczonych obszarów albo pozostaje w pomieszczeniu przez 1 minutę.</p>\n<hr />\n<p><strong>Efekt</strong> Pułapka zieje zimnem, wywołując @Template[burst|distance:15]{wybuch o promieniu 15 stóp} ze środkiem na polu stworzenia, które ją uruchomiło. Zadaje @Damage[(4d8+18)[cold]] obrażeń (@Check[reflex|dc:24|basic|traits:cold,evocation,magical,trap,hazard]). Przy krytycznej porażce w rzucie obronnym stworzenie wskutek odmrożeń zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} na 10 minut.</p>"
                 }
             }
         },
         "Boulder Cage": {
-            "name": "Boulder Cage",
-            "hpDetails": "to destroy the beams holding the side stones and disable the trap",
-            "disable": "<p>@Check[thievery|dc:28] (expert) on the support beams to separate them enough to allow Mayor Eliana's family to escape without being crushed.</p>",
-            "routine": "<p>(3 actions) The trap uses its first action to slam a hanging stone into the main beam of the trap, and its last two actions to launch splinter Strikes against two Medium or smaller creatures. The main beam can withstand four rounds of this before splintering.</p>",
-            "stealth": "<p>trained</p>",
-            "descriptionHazard": "<p>Several large boulders are separated by wooden support beams, entrapping a woman and three young children within.</p>",
+            "name": "Klatka z Głazów",
+            "hpDetails": "tyle obrażeń niszczy belki podtrzymujące boczne głazy i unieszkodliwia pułapkę",
+            "disable": "<p>@Check[thievery|dc:28] (ekspert), by rozsunąć belki podporowe na tyle, żeby rodzina burmistrz Eliany mogła się wydostać, zanim głazy ją zmiażdżą.</p>",
+            "routine": "<p>(3 akcje) W ramach pierwszej akcji pułapka uderza podwieszonym kamieniem w główną belkę. Pozostałe dwie akcje zużywa na Ataki drzazgami przeciwko dwóm stworzeniom rozmiaru Średniego lub mniejszym. Główna belka wytrzymuje takie uderzenia przez cztery rundy, po czym pęka.</p>",
+            "stealth": "<p>trening</p>",
+            "descriptionHazard": "<p>Między kilkoma wielkimi głazami rozpartymi drewnianymi belkami uwięziono kobietę i troje małych dzieci.</p>",
             "items": {
                 "Splinter Shower": {
-                    "name": "Splinter Shower",
-                    "description": "<p><strong>Trigger</strong> A Medium or smaller creature steps into the room</p><hr /><p><strong>Effect</strong> A wooden beam explodes as a rock drops onto it, shooting large splinters in all directions and making a splinter Strike against every creature in the room. The trap then rolls initiative.</p>"
+                    "name": "Deszcz Drzazg",
+                    "description": "<p><strong>Wyzwalacz</strong> Do pomieszczenia wchodzi Średnie lub mniejsze stworzenie.</p><hr /><p><strong>Efekt</strong> Na drewnianą belkę spada głaz, rozłupując ją i rozrzucając na wszystkie strony wielkie drzazgi. Pułapka wykonuje Atak drzazgą przeciwko każdemu stworzeniu w pomieszczeniu, po czym wykonuje rzut na inicjatywę.</p>"
                 },
                 "Splinter": {
                     "name": "Drzazga"
                 },
                 "Shattered Beam": {
-                    "name": "Shattered Beam",
-                    "description": "<p><strong>Trigger</strong> The main beam has been struck by the hanging stone four times</p><hr /><p><strong>Effect</strong> The main beam abruptly shatters into pieces and the boulders of the trap collapse, dealing @Damage[12d8[bludgeoning]] damage to all creatures held within.</p>"
+                    "name": "Roztrzaskana Belka",
+                    "description": "<p><strong>Wyzwalacz</strong> Podwieszony kamień po raz czwarty uderza w główną belkę.</p><hr /><p><strong>Efekt</strong> Główna belka nagle rozpada się na kawałki, a głazy tworzące pułapkę walą się na uwięzione w niej stworzenia, zadając im wszystkim @Damage[12d8[bludgeoning]] obrażeń.</p>"
                 }
             }
         },
         "Carl The Cobbler": {
-            "name": "Carl The Cobbler",
-            "publicNotes": "<p>Redcaps are sadistic and capricious fey who thrill in bloodletting and murder. While they are most famous for appearing as wizened, bearded men, redcap women are no less fearsome or cruel. Redcaps are ultimately craven bullies, cowed by anything more powerful than themselves, a trait that leads them to fear and despise the symbols of good deities. Many fairy tales explain how the redcaps draw power from dipping the hats for which they are named in fresh blood. Just as iconic to these cruel little fey are their iron-clad boots, and the clanging sound of their metal soles clanking on stone floors is both discordant and disconcerting-especially to those who recognize the sound for what it is. Redcaps typically stand only 3 feet tall, with hunched frames, pointed ears, crooked teeth, and long, white, tangled hair.</p>",
-            "blurb": "Variant redcap",
+            "name": "Carl Szewc",
+            "publicNotes": "<p>Czerwoni kapelusznicy to sadystyczne i kapryśne istoty fey, które rozkoszują się rozlewem krwi i mordem. Najbardziej znani są ci o wyglądzie pomarszczonych, brodatych starców, lecz kobiety wśród czerwonych kapeluszników budzą nie mniejszą grozę i są równie okrutne. W głębi duszy są jednak tchórzami, którzy znęcają się nad słabszymi, a przed każdym silniejszym kulą ogony. Dlatego też boją się symboli dobrych bóstw i nimi gardzą. Wiele baśni opowiada o tym, jak czerwoni kapelusznicy czerpią moc z maczania w świeżej krwi czapek, którym zawdzięczają nazwę. Równie charakterystyczne dla tych małych okrutników są okute żelazem buty. Szczęk metalowych podeszew o kamienną posadzkę razi uszy i budzi niepokój, zwłaszcza w tych, którzy wiedzą, co zwiastuje. Czerwoni kapelusznicy mają zwykle zaledwie 3 stopy wzrostu, przygarbioną sylwetkę, spiczaste uszy, krzywe zęby i długie, białe, skołtunione włosy.</p>",
+            "blurb": "Wariant czerwonego kapelusznika",
             "hpDetails": "szybkie leczenie 10",
             "skills": {
                 "crafting": {
                     "special": {
                         "0": {
-                            "label": "dla butów"
+                            "label": "przy wyrobie obuwia"
                         }
                     }
                 }
@@ -233,34 +233,34 @@
                 },
                 "2OPayJrYVYfP1LZk": {
                     "name": "Czerwona Czapka",
-                    "description": "<p>A redcap's woolen hat is dyed with the blood of its victims. If the redcap loses its cap, it no longer benefits from fast healing and takes a -4 status penalty to its damage rolls. It can create a new cap in 10 minutes, but that cap doesn't grant its powers until the redcap has turned it red with Blood Soak. A cap has no benefit for creatures other than the redcap who made it.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.s5mS7CyE0oOYlecv]{Effect: Lost Red Cap}</p>"
+                    "description": "<p>Wełniana czapka czerwonego kapelusznika jest zabarwiona krwią jego ofiar. Jeśli czerwony kapelusznik straci czapkę, przestaje korzystać z szybkiego leczenia i otrzymuje karę statusową –4 do rzutów na obrażenia. Może wykonać nową czapkę w 10 minut, ale odzyska jej moce dopiero wtedy, gdy zabarwi ją na czerwono za pomocą Przesiąknięcia Krwią. Czapka przynosi korzyści wyłącznie temu czerwonemu kapelusznikowi, który ją wykonał.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.s5mS7CyE0oOYlecv]{Efekt: Utrata Czerwonej Czapki}</p>"
                 },
                 "Fast Healing 10": {
                     "name": "Szybkie Leczenie 10"
                 },
                 "Divine Revulsion": {
                     "name": "Odraza do Świętości",
-                    "description": "<p>If a redcap sees a creature brandish a religious symbol of a good deity (which requires an interact action by that creature) or use one to cast a divine spell, the redcap must attempt a @Check[will|dc:19] save. It then becomes temporarily immune to all brandished religious symbols for 10 minutes.</p>\n<hr />\n<p><strong>Critical Success</strong> The redcap is unaffected</p>\n<p><strong>Success</strong> The redcap is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2}</p>\n<p><strong>Failure</strong> The redcap gains the @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Ucieczka} condition for 1 round and is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 4}</p>"
+                    "description": "<p>Jeśli czerwony kapelusznik zobaczy, jak stworzenie wymachuje symbolem religijnym dobrego bóstwa (wymaga to od stworzenia akcji Interakcja) lub używa go do rzucenia boskiego zaklęcia, musi wykonać rzut obronny @Check[will|dc:19]. Następnie na 10 minut zyskuje tymczasową niewrażliwość na wszystkie symbole religijne, którymi ktoś wymachuje.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie działa na czerwonego kapelusznika.</p>\n<p><strong>Sukces</strong> Czerwony kapelusznik zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2}.</p>\n<p><strong>Porażka</strong> Czerwony kapelusznik zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Ucieczka} na 1 rundę oraz stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 4}.</p>"
                 },
                 "Blood Soak": {
                     "name": "Przesiąknięcie Krwią",
-                    "description": "<p>The redcap dips its cap in the blood of a slain foe. The foe must have died in the last minute, and the redcap must have helped kill it. The redcap gains a +4 status bonus to damage rolls for 1 minute.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wPIGBcpCqCWgrCiq]{Effect: Blood Soak}</p>"
+                    "description": "<p>Czerwony kapelusznik zanurza czapkę we krwi zabitego wroga. Wróg musiał zginąć w ciągu ostatniej minuty, a czerwony kapelusznik musiał się przyczynić do jego śmierci. Czerwony kapelusznik zyskuje premię statusową +4 do rzutów na obrażenia na 1 minutę.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wPIGBcpCqCWgrCiq]{Efekt: Przesiąknięcie Krwią}</p>"
                 },
                 "Deadly Cleave": {
                     "name": "Śmiercionośne Rozszczepienie",
-                    "description": "<p><strong>Trigger</strong> The redcap reduces a creature to 0 Hit Points with a scythe Strike.</p>\n<hr />\n<p><strong>Effect</strong> The redcap makes another scythe Strike against a different creature, using the same multiple attack penalty as the scythe Strike that triggered this reaction. This counts toward its multiple attack penalty.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Czerwony kapelusznik obniża liczbę PW stworzenia do 0 Atakiem kosą.</p>\n<hr />\n<p><strong>Efekt</strong> Czerwony kapelusznik wykonuje kolejny Atak kosą przeciwko innemu stworzeniu z taką samą karą za wielokrotny atak jak przy Ataku kosą, który wywołał tę reakcję. Ten Atak wlicza się do kary za wielokrotny atak.</p>"
                 },
                 "Stomp": {
                     "name": "Zdeptanie",
-                    "description": "<p>Czerwonoczapka wykonuje Bieg na odległość do połowy swojej Szybkości i w dowolnym momencie tego ruchu wykonuje Atak butem. Jeśli Atak butem trafi stworzenie ze stanem @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, zadaje dodatkowo @Damage[2d6[bleed]] obrażeń.</p>"
+                    "description": "<p>Czerwony kapelusznik wykonuje Bieg na odległość do połowy swojej Szybkości i w dowolnym momencie tego ruchu wykonuje Atak butem. Jeśli Atak butem trafi stworzenie ze stanem @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, zadaje dodatkowo @Damage[2d6[bleed]] obrażeń.</p>"
                 }
             }
         },
         "Cultist of Alocer": {
-            "name": "Cultist of Alocer",
+            "name": "Kultysta Alocera",
             "items": {
                 "Divine Spells Prepared": {
-                    "name": "Przygotowywane Boskie Zaklęcia"
+                    "name": "Boskie Zaklęcia Przygotowane"
                 },
                 "Cleric Domain Spells": {
                     "name": "Zaklęcia Domenowe Kapłana"
@@ -311,15 +311,15 @@
                 },
                 "Weapon Surge": {
                     "name": "Wzmocniona Broń",
-                    "description": "<p>Holding your weapon aloft, you fill it with divine energy.</p>\n<p>On your next Strike with that weapon before the start of your next turn, you gain a +1 status bonus to the attack roll and the weapon deals an additional die of damage.</p>\n<p>If the weapon has a striking rune, this instead increases the number of dice from the striking rune by 1 (to a maximum of 3 extra weapon dice).</p>\n<p>If the target weapon leaves your possession, weapon surge immediately ends.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.qlz0sJIvqc0FdUdr]{Spell Effect: Weapon Surge}</p>"
+                    "description": "<p>Unosisz broń i napełniasz ją boską energią.</p>\n<p>Przy następnym Ataku tą bronią przed początkiem swojej następnej tury zyskujesz premię statusową +1 do rzutu na atak, a broń zadaje dodatkową kość obrażeń.</p>\n<p>Jeśli na broni widnieje runa uderzeń, zamiast tego liczba kości zapewnianych przez runę wzrasta o 1 (maksymalnie do 3 dodatkowych kości obrażeń broni).</p>\n<p>Zaklęcie Wzmocniona Broń natychmiast się kończy, gdy broń przestaje być w twoim posiadaniu.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.qlz0sJIvqc0FdUdr]{Efekt Zaklęcia: Wzmocniona Broń}</p>"
                 },
                 "2H8OV98fWHfosqTD": {
                     "name": "Rękawica Nabijana",
                     "description": "<p>Ta rękawica chroni dłoń równie dobrze jak zwykła rękawica pancerna, a na wysokości knykci wystaje z niej rząd kolców, dzięki którym cios pięścią zadaje obrażenia kłute.</p>"
                 },
                 "Sleep Arrow": {
-                    "name": "Strzałka Usypiająca",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interkacja</p>\n<p><em>Strzały usypiające</em> często mają groty w kolorze głębokiego błękitu lub czerni, a ich okucia są wyjątkowo miękkie i puszyste. Aktywowana <em>strzała usypiająca</em> nie zadaje żadnych obrażeń, ale żywa istota trafiona nią podlega efektowi zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.o4lRVTwSxnOOn5vl]{Sen} (ST 17).</p>\n<p><strong>Wymagania rzemieślnicze</strong> Możliwość rzucenia zaklęcia <em>sen</em>.</p>"
+                    "name": "Usypiająca Strzała",
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p><em>Usypiające strzały</em> często mają ciemnoniebieskie lub czarne promienie oraz wyjątkowo miękkie, puszyste lotki. Aktywowana <em>usypiająca strzała</em> nie zadaje obrażeń, ale trafione nią żywe stworzenie podlega działaniu zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.o4lRVTwSxnOOn5vl]{Sen} (ST 17).</p>\n<p><strong>Wymagania przy wytwarzaniu</strong> Zapewnij jedno rzucenie zaklęcia <em>Sen</em>.</p>"
                 },
                 "5zthliRLGM96Nbxe": {
                     "name": "Rękawica Nabijana"
@@ -334,41 +334,41 @@
             "blurb": "Człowiek, alchemik",
             "items": {
                 "YwtxWsqn5kqOm72m": {
-                    "name": "Wax Stirring Stick"
+                    "name": "Kij do Mieszania Wosku"
                 },
                 "Key": {
                     "name": "Klucz",
-                    "gmNote": "<p>Darius's key to the basement.</p>"
+                    "gmNote": "<p>Klucz Dariusa do piwnicy.</p>"
                 },
                 "Singed Leather Apron and Clothing": {
-                    "name": "Singed Leather Apron and Clothing"
+                    "name": "Nadpalony Skórzany Fartuch i Ubranie"
                 },
                 "Improvised Wax Sprayer": {
-                    "name": "Improvised Wax Sprayer"
+                    "name": "Improwizowany Rozpylacz Wosku"
                 },
                 "Bestial Mutagen (Moderate)": {
                     "name": "Mutagen Bestii (Średni)",
-                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<hr />\n<p>Twoje rysy zmieniają się w coś bestialskiego i nabierasz masy mięśniowej, ale twoja ociężała forma jest niezdarna.</p>\n<p><strong>Korzyść</strong> Zyskujesz premię +2 do testów Atletyki i rzutów ataku bez broni. Zyskujesz szpon do ataku bez broni (@Damage[1d6[slashing]] obrażeń) z cechą zwinności i atakiem bez broni szczękami (@Damage[1d8[piercing]] obrażeń).</p>\n<p><strong>Wada</strong> Otrzymujesz -1 karę do KP i -2 kary do refleksu.</p>\n<p><strong>Czas trwania</strong> 10 minut.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.xFQRiVU6h8EA6Lw9]{Efekt: Mutagen Bestii (Średni)}</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<hr />\n<p>Twoje rysy nabierają zwierzęcych cech, a mięśnie się rozrastają, lecz ociężałe ciało sprawia, że poruszasz się niezgrabnie.</p>\n<p><strong>Korzyść</strong> Zyskujesz premię z przedmiotu +2 do testów Atletyki i rzutów na atak bez broni. Zyskujesz też dwa ataki bez broni, jeden pazurami (@Damage[1d6[slashing]] obrażeń) z cechą zwinny i drugi szczękami (@Damage[1d8[piercing]] obrażeń).</p>\n<p><strong>Wada</strong> Otrzymujesz karę –1 do KP i karę –2 do rzutów obronnych na Refleks.</p>\n<p><strong>Czas trwania</strong> 10 minut.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.xFQRiVU6h8EA6Lw9]{Efekt: Mutagen Bestii (Średni)}</p>"
                 },
                 "L0XHKXE9uSNSy90h": {
-                    "name": "Wax Stirring Stick"
+                    "name": "Kij do Mieszania Wosku"
                 },
                 "Metabolize Mutagen": {
-                    "name": "Metabolize Mutagen",
-                    "description": "<p>Darius metabolizes the power of an active mutagen to regain @Damage[2d6[healing]] Hit Points. If he does so (or if he's confronted by a stealthy party before he's had a chance to drink a mutagen), he loses his jaws and claw unarmed attacks, his bonus on Athletics checks decreases by 2, his AC increases by 1, and his Reflex save bonus increases by 2.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wE4S9lwOhtaRAm9n]{Effect: Active Mutagen}</p>"
+                    "name": "Metabolizowanie Mutagenu",
+                    "description": "<p>Darius wykorzystuje moc działającego na niego mutagenu, by odzyskać @Damage[2d6[healing]] PW. Jeśli to zrobi (albo jeśli drużyna zakradnie się do niego, zanim zdąży wypić mutagen), traci ataki bez broni szczękami i pazurem, jego premia do testów Atletyki maleje o 2, KP wzrasta o 1, a premia do rzutów obronnych na Refleks wzrasta o 2.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wE4S9lwOhtaRAm9n]{Efekt: Aktywny Mutagen}</p>"
                 },
                 "Crystaline Mutation": {
-                    "name": "Crystaline Mutation",
-                    "description": "<p>When Darius drinks any mutagen, his teeth and fingernails grow sharp crystalline edges.</p>"
+                    "name": "Krystaliczna Mutacja",
+                    "description": "<p>Gdy Darius wypija dowolny mutagen, na jego zębach i paznokciach wyrastają ostre kryształowe krawędzie.</p>"
                 },
                 "Spray Hot Wax": {
-                    "name": "Spray Hot Wax",
-                    "description": "<p>Darius sprays hot wax from his improvised wax sprayer in a @Template[cone|distance:15]. All creatures in the area must attempt a @Check[reflex|dc:20|options:area-effect,damaging-effect] save. Scented candle homonoculi in the area take no damage, instead healing @Damage[2d6[healing]] damage. After using the hot wax cannon, Darius can't use it again until he takes two Interact actions while adjacent to the cauldron of bubbling wax to reload the sprayer.</p><hr /><p><strong>Critical Success</strong> The creature takes no damage.</p>\n<p><strong>Success</strong> The creature takes @Damage[2d6[fire]|options:area-damage] damage.</p>\n<p><strong>Failure</strong> The creature takes @Damage[3d6[fire],1d6[persistent,fire]|options:area-damage]{3d6 fire damage plus 1d6 persistent fire damage}.</p>\n<p><strong>Critical Failure</strong> The creature takes @Damage[5d6[fire],2d6[persistent,fire]|options:area-damage]{5d6 fire damage plus 2d6 persistent fire damage}.</p>"
+                    "name": "Rozpylenie Gorącego Wosku",
+                    "description": "<p>Darius rozpyla gorący wosk z prowizorycznego rozpylacza na obszarze @Template[cone|distance:15]. Wszystkie stworzenia w tym obszarze muszą wykonać rzut obronny @Check[reflex|dc:20|options:area-effect,damaging-effect]. Znajdujące się tam homunkulusy ze świec zapachowych nie otrzymują obrażeń, a zamiast tego odzyskują @Damage[2d6[healing]] PW. Po wystrzale Darius nie może ponownie użyć działa na gorący wosk, dopóki nie przeładuje rozpylacza, wykonując dwie akcje Interakcja na polu sąsiadującym z kotłem pełnym bulgoczącego wosku.</p><hr /><p><strong>Krytyczny Sukces</strong> Stworzenie nie otrzymuje obrażeń.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje @Damage[2d6[fire]|options:area-damage] obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje @Damage[3d6[fire],1d6[persistent,fire]|options:area-damage]{3k6 obrażeń od ognia i 1k6 trwałych obrażeń od ognia}.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje @Damage[5d6[fire],2d6[persistent,fire]|options:area-damage]{5k6 obrażeń od ognia i 2k6 trwałych obrażeń od ognia}.</p>"
                 }
             }
         },
         "Doatara the Poisoner": {
-            "name": "Doatara the Poisoner",
+            "name": "Doatara Trucicielka",
             "items": {
                 "Alchemist's Fire (Moderate)": {
                     "name": "Ogień Alchemiczny (Średni)",
@@ -396,7 +396,7 @@
                 },
                 "Giant Wasp Venom": {
                     "name": "Jad Olbrzymiej Osy",
-                    "description": "<p>Giant wasp venom interferes with a victim's movement.</p>\n<hr />\n<p><strong>Activate</strong> <span class=\"action-glyph\">2</span> Interact (Injury)</p>\n<p><strong>Saving Throw</strong> @Check[fortitude|dc:25]</p>\n<p><strong>Maximum Duration</strong> 6 rounds</p>\n<p><strong>Stage 1</strong> @Damage[2d6[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} (1 round)</p>\n<p><strong>Stage 2</strong> @Damage[3d6[poison]] damage and clumsy 2 (1 round)</p>\n<p><strong>Stage 3</strong> @Damage[4d6[poison]] damage and clumsy 2 (1 round)</p>"
+                    "description": "<p>Jad olbrzymiej osy utrudnia ofierze poruszanie się.</p>\n<hr />\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> Interakcja (zranienie)</p>\n<p><strong>Rzut obronny</strong> @Check[fortitude|dc:25]</p>\n<p><strong>Maksymalny czas trwania</strong> 6 rund</p>\n<p><strong>Stadium 1</strong> @Damage[2d6[poison]] obrażeń i stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} (1 runda)</p>\n<p><strong>Stadium 2</strong> @Damage[3d6[poison]] obrażeń i stan Niezdarny 2 (1 runda)</p>\n<p><strong>Stadium 3</strong> @Damage[4d6[poison]] obrażeń i stan Niezdarny 2 (1 runda)</p>"
                 },
                 "TxLLR0S08OmTUcU7": {
                     "name": "Krótki Miecz"
@@ -411,20 +411,20 @@
                     "name": "Błyskawica w Butelce"
                 },
                 "Reckless Toxin": {
-                    "name": "Reckless Toxin",
-                    "description": "<p><strong>Trigger</strong> A creature critically fails a melee Strike against Doatara</p>\n<p><strong>Requirements</strong> The triggering creature is affected by a poison</p>\n<hr />\n<p><strong>Effect</strong> The poison makes it difficult to distinguish friend from foe. The triggering creature makes a melee Strike against another creature of Doatara's choice within its reach. The triggering creature's multiple attack penalty doesn't apply to this Strike.</p>"
+                    "name": "Toksyna Brawury",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie ponosi krytyczną porażkę przy Ataku wręcz przeciwko Doatarze.</p>\n<p><strong>Wymagania</strong> Stworzenie, które wywołało reakcję, jest pod wpływem trucizny.</p>\n<hr />\n<p><strong>Efekt</strong> Trucizna utrudnia odróżnienie przyjaciela od wroga. Stworzenie, które wywołało reakcję, wykonuje Atak wręcz przeciwko innemu stworzeniu w swoim zasięgu, wybranemu przez Doatarę. Do tego Ataku nie stosuje się kary za wielokrotny atak.</p>"
                 },
                 "Blackfingers's Blessing": {
-                    "name": "Blackfingers's Blessing",
-                    "description": "<p>Doatara deals an extra 2d6 poison damage when she deals piercing or slashing damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} creatures.</p>"
+                    "name": "Błogosławieństwo Czarnych Palców",
+                    "description": "<p>Doatara zadaje dodatkowe 2k6 obrażeń od trucizny, gdy zadaje obrażenia kłute lub cięte stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
                 },
                 "Quick Bomber": {
                     "name": "Szybki Bombardier",
-                    "description": "<p>Doatara Interacts to draw a bomb, then Strikes with it.</p>"
+                    "description": "<p>Doatara wykonuje Interakcję, by wyciągnąć bombę, po czym wykonuje nią Atak.</p>"
                 },
                 "Toxic Flourish": {
-                    "name": "Toxic Flourish",
-                    "description": "<p><strong>Requirements</strong> Doatara has one hand free</p>\n<hr />\n<p><strong>Effect</strong> Doatara Interacts to draw an injury poison, applies that poison to one piercing or slashing weapon she's wielding, and then Strikes.</p>"
+                    "name": "Toksyczny Popis",
+                    "description": "<p><strong>Wymagania</strong> Doatara ma jedną rękę wolną.</p>\n<hr />\n<p><strong>Efekt</strong> Doatara wykonuje Interakcję, by wyciągnąć truciznę działającą przez zranienie, nanosi ją na trzymaną broń kłutą lub ciętą, a następnie wykonuje Atak.</p>"
                 },
                 "Assassin Lore": {
                     "name": "Wiedza o Skrytobójcach"
@@ -432,7 +432,7 @@
             }
         },
         "Doatara the Priest": {
-            "name": "Doatara the Priest",
+            "name": "Doatara Kapłanka",
             "items": {
                 "Divine Prepared Spells": {
                     "name": "Boskie Zaklęcia Przygotowane"
@@ -490,7 +490,7 @@
                 },
                 "Giant Wasp Venom": {
                     "name": "Jad Olbrzymiej Osy",
-                    "description": "<p>Giant wasp venom interferes with a victim's movement.</p>\n<hr />\n<p><strong>Activate</strong> <span class=\"action-glyph\">2</span> Interact (Injury)</p>\n<p><strong>Saving Throw</strong> @Check[fortitude|dc:25]</p>\n<p><strong>Maximum Duration</strong> 6 rounds</p>\n<p><strong>Stage 1</strong> @Damage[2d6[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} (1 round)</p>\n<p><strong>Stage 2</strong> @Damage[3d6[poison]] damage and clumsy 2 (1 round)</p>\n<p><strong>Stage 3</strong> @Damage[4d6[poison]] damage and clumsy 2 (1 round)</p>"
+                    "description": "<p>Jad olbrzymiej osy utrudnia ofierze poruszanie się.</p>\n<hr />\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> Interakcja (zranienie)</p>\n<p><strong>Rzut obronny</strong> @Check[fortitude|dc:25]</p>\n<p><strong>Maksymalny czas trwania</strong> 6 rund</p>\n<p><strong>Stadium 1</strong> @Damage[2d6[poison]] obrażeń i stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} (1 runda)</p>\n<p><strong>Stadium 2</strong> @Damage[3d6[poison]] obrażeń i stan Niezdarny 2 (1 runda)</p>\n<p><strong>Stadium 3</strong> @Damage[4d6[poison]] obrażeń i stan Niezdarny 2 (1 runda)</p>"
                 },
                 "TxLLR0S08OmTUcU7": {
                     "name": "Krótki Miecz"
@@ -500,11 +500,11 @@
                 },
                 "Channel Smite": {
                     "name": "Cios Boską Energią",
-                    "description": "<p><strong>Requirements</strong> Doatara expends a @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz]{Krzywda} spell</p>\n<hr />\n<p><strong>Effect</strong> Doatara makes a melee Strike and adds the <em>harm</em> spell's void damage to the Strike's damage.</p>"
+                    "description": "<p><strong>Wymagania</strong> Doatara zużywa zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz]{Krzywda}.</p>\n<hr />\n<p><strong>Efekt</strong> Doatara wykonuje Atak wręcz i dodaje do jego obrażeń obrażenia od pustki zadawane przez zaklęcie <em>krzywda</em>.</p>"
                 },
                 "Poison Weapon": {
                     "name": "Zatruwanie Broni",
-                    "description": "<p><strong>Requirements</strong> Doatara is wielding a piercing or slashing weapon</p>\n<hr />\n<p><strong>Effect</strong> Doatara Interacts to draw an injury poison and applies the poison to the required weapon. If her next attack with that weapon before the end of her next turn hits and deals damage, it applies the effects of the poison. If she critically fails the attack roll, the poison is wasted as normal.</p>"
+                    "description": "<p><strong>Wymagania</strong> Doatara włada bronią kłutą lub ciętą.</p>\n<hr />\n<p><strong>Efekt</strong> Doatara wykonuje Interakcję, by wyciągnąć truciznę działającą przez zranienie, i nanosi ją na tę broń. Jeśli Doatara przed końcem swojej następnej tury wykona kolejny atak tą bronią, trafi i zada obrażenia, wywołuje efekty trucizny. Przy krytycznej porażce w rzucie na atak trucizna zostaje zmarnowana zgodnie ze zwykłymi zasadami.</p>"
                 },
                 "Assassin Lore": {
                     "name": "Wiedza o Skrytobójcach"
@@ -512,85 +512,85 @@
             }
         },
         "Giant Pirate Skeleton": {
-            "name": "Giant Pirate Skeleton",
+            "name": "Olbrzymi Szkielet Pirata",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Gaff Hook": {
-                    "name": "Hak Rzeźniczy"
+                    "name": "Hak Osęki"
                 },
                 "Claw": {
                     "name": "Pazur"
                 },
                 "Easily Distracted": {
-                    "name": "Easily Distracted",
-                    "description": "<p>The giant pirate skeleton's poor vision makes it easily distracted by creatures that flank it. Whenever it has the off-guard condition from being flanked, increase the penalty to its AC to -4.</p>",
+                    "name": "Podatność na Rozproszenie Uwagi",
+                    "description": "<p>Słaby wzrok olbrzymiego szkieletu pirata sprawia, że flankujące go stworzenia łatwo odwracają jego uwagę. Gdy wskutek flankowania ma stan Odsłonięty, kara do jego KP wzrasta do –4.</p>",
                     "rules": {
                         "1": {
-                            "label": "Is flanked?"
+                            "label": "Czy jest flankowany?"
                         }
                     }
                 },
                 "Focused Assault": {
                     "name": "Skoncentrowane Natarcie",
-                    "description": "<p>The giant pirate skeleton makes two Strikes with its claw against one foe. The multiple attack penalty doesn't increase until after both attacks are resolved.</p>\n<p>The giant pirate skeleton doesn't use this ability if there is more than one creature within its reach that it can see.</p>"
+                    "description": "<p>Olbrzymi szkielet pirata wykonuje dwa Ataki pazurem przeciwko jednemu wrogowi. Kara za wielokrotny atak wzrasta dopiero po rozpatrzeniu obu ataków.</p>\n<p>Szkielet nie używa tej zdolności, jeśli widzi w swoim zasięgu więcej niż jedno stworzenie.</p>"
                 },
                 "Impaling Hook": {
-                    "name": "Impaling Hook",
-                    "description": "<p>A creature critically hit by the giant pirate skeleton's gaff hook is impaled upon it.</p>\n<p>The creature is @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} by the giant pirate skeleton and whenever the giant pirate skeleton maintains the grab, the creature takes @Damage[(1d10+10)[piercing]] damage from the agonizing wound.</p>"
+                    "name": "Nadzianie na Hak",
+                    "description": "<p>Stworzenie trafione krytycznie hakiem osęki olbrzymiego szkieletu pirata zostaje nadziane na hak.</p>\n<p>Szkielet nadaje stworzeniu stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}. Za każdym razem, gdy szkielet podtrzymuje chwyt, stworzenie otrzymuje @Damage[(1d10+10)[piercing]] obrażeń wskutek bolesnej rany.</p>"
                 }
             }
         },
         "Grazing Deer": {
-            "name": "Grazing Deer",
-            "hpDetails": "(if the grazing deer take this much damage, they aren't killed, but they do flee into the woods and don't return)",
-            "disable": "<p>@Check[diplomacy|dc:17|name:Befriend the Deer]{Diplomacy (with Wild Empathy)} to befriend the deer and convince them that leshys aren't for nibbling, or @Check[intimidation|dc:20|name:Scare the Deer Away]{Intimidation} to scare away the deer.</p>",
-            "routine": "<p>(2 actions) The grazing deer takes one action to move about, and then one action to eagerly nibble at a randomly chosen PC. A character who spends three actions on their turn to Stride can avoid being nibbled by the grazing deer during the hazard's next turn. If all of the PCs do so, attempt a @Check[flat|dc:5|name:Escape the Deer]-on a success, the party escapes the deer and can proceed onward to Petalbrook, but they become delayed as a result of having to flee the pack of ravenous deer.</p>",
+            "name": "Stado Pasących się Jeleni",
+            "hpDetails": "(po otrzymaniu tylu obrażeń jelenie uciekają do lasu i już nie wracają, ale nie giną)",
+            "disable": "<p>@Check[diplomacy|dc:17|name:Befriend the Deer]{Dyplomacja (z Dziką Empatią)}, by zaprzyjaźnić się z jeleniami i przekonać je, że leszych się nie skubie, albo @Check[intimidation|dc:20|name:Scare the Deer Away]{Zastraszanie}, by je przepłoszyć.</p>",
+            "routine": "<p>(2 akcje) Stado zużywa jedną akcję na przemieszczanie się, a drugą na łapczywe skubanie losowo wybranego BG. Postać, która w swojej turze poświęci trzy akcje na Bieg, uniknie skubania w następnej turze zagrożenia. Jeśli zrobią tak wszyscy BG, wykonaj @Check[flat|dc:5|name:Escape the Deer]. Przy sukcesie drużyna umyka jeleniom i może ruszyć dalej do Petalbrook, ale ucieczka przed wygłodniałym stadem opóźnia jej podróż.</p>",
             "stealth": "<p>(ekspert)</p>",
-            "descriptionHazard": "<p>A herd of deer exits the woods to investigate the delicious-looking leshys.</p>",
+            "descriptionHazard": "<p>Z lasu wychodzi stado jeleni, by przyjrzeć się smakowicie wyglądającym leszym.</p>",
             "items": {
                 "Approach and Taste": {
-                    "name": "Approach and Taste",
-                    "description": "<p><strong>Trigger</strong> The PCs emerge from the forest's edge</p>\n<hr />\n<p><strong>Effect</strong> A deer approaches the party and attempts a nibble Strike against a randomly determined PC. The grazing deer rolls initiative.</p>"
+                    "name": "Podejście i Spróbowanie",
+                    "description": "<p><strong>Wyzwalacz</strong> BG wychodzą z lasu na otwartą przestrzeń.</p>\n<hr />\n<p><strong>Efekt</strong> Jeleń podchodzi do drużyny i wykonuje Atak Skubnięciem przeciwko losowo wybranemu BG. Stado pasących się jeleni rzuca na inicjatywę.</p>"
                 },
                 "Nibble": {
-                    "name": "Nibble"
+                    "name": "Skubnięcie"
                 }
             }
         },
         "Hail of Darts": {
-            "name": "Hail of Darts",
-            "disable": "<p>@Check[thievery|dc:25|traits:hazard,trap,mechanical]{Thievery (expert)} on the floor tile or wall socket</p>",
+            "name": "Grad Rzutek",
+            "disable": "<p>@Check[thievery|dc:25|traits:hazard,trap,mechanical]{Złodziejstwo (ekspert)} przy płycie podłogowej lub gnieździe w ścianie</p>",
             "stealth": "<p>(ekspert)</p>",
-            "descriptionHazard": "<p>An array of spring-loaded, ceiling-mounted darts are primed to fire down into the hallway when triggered by a pressure plate.</p>",
+            "descriptionHazard": "<p>W suficie korytarza zamontowano szereg sprężynowych wyrzutni rzutek. Naciśnięcie płyty w podłodze sprawia, że wyrzutnie wystrzeliwują rzutki w dół.</p>",
             "items": {
                 "Darts": {
-                    "name": "Darts",
-                    "description": "<p><strong>Trigger</strong> Pressure is applied to the floor tile</p>\n<hr />\n<p><strong>Effect</strong> The trap shoots darts, making an attack against each creature in a @Template[line|distance:30] centered on the floor tile.</p>"
+                    "name": "Rzutki",
+                    "description": "<p><strong>Wyzwalacz</strong> Coś naciska na płytę w podłodze.</p>\n<hr />\n<p><strong>Efekt</strong> Pułapka wystrzeliwuje rzutki, wykonując atak przeciwko każdemu stworzeniu w obszarze @Template[line|distance:30] ze środkiem na płycie.</p>"
                 },
                 "Dart": {
                     "name": "Rzutka"
                 },
                 "Old Giant Wasp Venom": {
-                    "name": "Old Giant Wasp Venom",
-                    "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:22]</p>\n<p><strong>Maximum Duration</strong> 6 rounds</p>\n<hr />\n<p><strong>Stage 1</strong> @Damage[2d6[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} (1 round)</p>\n<p><strong>Stage 2</strong> @Damage[3d6[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} (1 round)</p>\n<p><strong>Stage 3</strong> @Damage[4d6[poison]] damage and clumsy 2 (1 round).</p>"
+                    "name": "Zwietrzały Jad Olbrzymiej Osy",
+                    "description": "<p><strong>Rzut obronny</strong> @Check[fortitude|dc:22]</p>\n<p><strong>Maksymalny czas trwania</strong> 6 rund</p>\n<hr />\n<p><strong>Stadium 1</strong> @Damage[2d6[poison]] obrażeń i stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} (1 runda)</p>\n<p><strong>Stadium 2</strong> @Damage[3d6[poison]] obrażeń i stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} (1 runda)</p>\n<p><strong>Stadium 3</strong> @Damage[4d6[poison]] obrażeń i stan Niezdarny 2 (1 runda).</p>"
                 }
             }
         },
         "Hidden Spiked Pit": {
             "name": "Ukryty Dół z Kolcami",
-            "disable": "<p>@Check[thievery|dc:18] (trained) to remove the trapdoor</p>",
-            "reset": "<p>Creatures can still fall into the trap, but the trapdoor must be reset manually for the trap to become @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} again.</p>",
-            "stealth": "<p>(trained) or DC 0 if the trapdoor is disabled or broken</p>",
-            "descriptionHazard": "<p>Zamaskowany drewnianą pokrywą dół, który ma 10 stóp kwadratowych powierzchni i 20 stóp głębokości. Na dnie pułapki są rozmieszczone noże, raniące każdego, kto na nie spadnie.</p>",
+            "disable": "<p>@Check[thievery|dc:18] (trening), by usunąć klapę</p>",
+            "reset": "<p>Stworzenia wciąż mogą wpaść do dołu, ale by pułapka odzyskała stan @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty}, trzeba ręcznie ustawić klapę w pierwotnym położeniu.</p>",
+            "stealth": "<p>(trening) lub ST 0, jeśli klapę unieszkodliwiono lub uszkodzono</p>",
+            "descriptionHazard": "<p>Drewniana klapa przykrywa kwadratowy dół o boku 10 stóp i głębokości 20 stóp. Z dna sterczą noże, na które nabija się każdy, kto wpadnie do środka.</p>",
             "items": {
                 "Pitfall": {
                     "name": "Zapadnia",
-                    "description": "<p><strong>Trigger</strong> A creature walks onto the trapdoor</p>\n<hr />\n<p><strong>Effect</strong> The triggering creature falls in and takes falling damage (@Damage[10[bludgeoning]|options:fall-damage] damage) as well as @Damage[2d6[piercing]] damage from falling on to the knives. That creature can use the @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycenie Krawędzi} reaction to avoid falling.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie wchodzi na klapę.</p>\n<hr />\n<p><strong>Efekt</strong> Stworzenie, które uruchomiło pułapkę, wpada do dołu i otrzymuje obrażenia od upadku (@Damage[10[bludgeoning]|options:fall-damage] obrażeń) oraz @Damage[2d6[piercing]] obrażeń za nadzianie się na noże. Może użyć reakcji @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycenie Krawędzi}, by uniknąć upadku.</p>"
                 }
             }
         },
         "Jinkin Ripclaw": {
-            "name": "Jinkin Ripclaw",
+            "name": "Jinkin Rozpruwacz",
             "skills": {
                 "crafting": {
                     "special": {
@@ -609,30 +609,30 @@
                     "description": "<p>Najprostsza magia jest na twoje usługi. Dopóki Podtrzymujesz zaklęcie, możesz wywoływać proste efekty magiczne. Przy każdym Podtrzymaniu wybierz jedną z czterech możliwości.</p>\n<ul>\n<li><strong>Gotowanie</strong> Ochłodź, ogrzej lub przypraw 1 funt nieożywionej materii.</li>\n<li><strong>Unoszenie</strong> Powoli unieś na wysokość 1 stopy nad podłoże przedmiot o lekkiej lub znikomej Masie, którego nikt nie trzyma ani nie nosi.</li>\n<li><strong>Tworzenie</strong> Z zastygłej magicznej substancji stwórz tymczasowy przedmiot o znikomej Masie. Wygląda topornie i sztucznie, a przy tym jest wyjątkowo kruchy. Nie może służyć jako narzędzie, broń ani komponent zaklęcia.</li>\n<li><strong>Porządki</strong> Zmień kolor przedmiotu o lekkiej lub znikomej Masie, wyczyść go albo zabrudź. Oddziaływanie na przedmiot o Masie 1 wymaga 10 rund koncentracji, a na cięższy przedmiot – 1 minuty na każdą jednostkę Masy.</li>\n</ul>\n<p>Kuglarstwo nie może zadawać obrażeń ani wywoływać niekorzystnych stanów. Poza wymienionymi wyżej wyjątkami wszelkie faktyczne zmiany w przedmiocie utrzymują się tylko tak długo, jak długo Podtrzymujesz zaklęcie.</p>"
                 },
                 "IwDJy9E3HcmIRFRG": {
-                    "name": "Pincer Claw"
+                    "name": "Szczypce"
                 },
                 "CVjUFBRBNFzzyeUM": {
-                    "name": "Pincer Claw"
+                    "name": "Szczypce"
                 },
                 "Fist": {
                     "name": "Pięść"
                 },
                 "Rip Flesh": {
-                    "name": "Rip Flesh",
-                    "description": "<p><strong>Requirements</strong> A jinkin has a creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} with their pincer claw</p>\n<hr />\n<p><strong>Effect</strong> The jinkin forcefully pulls the pincer claw out of the creature, ripping flesh and cackling in sadistic glee. The creature takes @Damage[1d8[piercing]] damage and is no longer grabbed.</p>"
+                    "name": "Rozdarcie Ciała",
+                    "description": "<p><strong>Wymagania</strong> Jinkin trzyma w szczypcach stworzenie ze stanem @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}.</p>\n<hr />\n<p><strong>Efekt</strong> Jinkin z sadystyczną uciechą zanosi się chichotem i gwałtownie wyrywa szczypce z ciała stworzenia, rozszarpując mu tkanki. Stworzenie otrzymuje @Damage[1d8[piercing]] obrażeń i traci stan Pochwycony.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Jinkin zadaje 1k6 dodatkowych obrażeń precyzyjnych @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} istotom.</p>"
+                    "description": "<p>Jinkin zadaje stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dodatkowe 1k6 obrażeń precyzyjnych.</p>"
                 },
                 "Tinker": {
-                    "name": "Majsterkowicz",
-                    "description": "<p>Grupa sześciu jinkinów może pracować razem przez godzinę, aby obłożyć przedmiot klątwą w zasięgu 60 stóp. Proces ten jest długotrwały, ale nie rzuca się w oczy i może zostać wykonany podczas @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrycia}. Jinkinowie wolą używać tej umiejętności na magicznych przedmiotach. Klątwa sprawia, że przedmiot jest zawodny (@Check[flat|dc:5] lub strata akcji na Interakcję lub Aktywację przedmiotu), dodaje dziwaczne wymagania do użycia przedmiotu lub nakłada inną klątwę podobnego kalibru.</p>"
+                    "name": "Majsterkowanie",
+                    "description": "<p>Sześć jinkinów może wspólnie przez godzinę pracować nad tym, by z odległości do 60 stóp nałożyć klątwę na przedmiot. Choć zajmuje to sporo czasu, nie rzuca się w oczy i jest możliwe nawet w trakcie @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrywania}. Jinkiny najchętniej używają tej zdolności na magicznych przedmiotach. Klątwa sprawia, że przedmiot staje się zawodny (by nie zmarnować akcji Interakcji z przedmiotem lub jego Aktywacji, trzeba odnieść sukces w teście @Check[flat|dc:5]), wprowadza dziwaczny warunek jego użycia albo ma inne, równie dotkliwe działanie.</p>"
                 }
             }
         },
         "Kelorbeyan Guard": {
-            "name": "Kelorbeyan Guard",
+            "name": "Strażnik Kelorbeyanów",
             "items": {
                 "hhgMmWUf9zNa87tz": {
                     "name": "Długi Miecz",
@@ -653,17 +653,17 @@
                 },
                 "Combat Grab": {
                     "name": "Bitewny Chwyt",
-                    "description": "<p><strong>Requirements</strong> The Kelorbeyan guard has one hand free, and their target is in reach of that hand</p>\n<hr />\n<p><strong>Effect</strong> The guard makes a melee Strike while keeping one hand free. If the Strike hits, they grab the target using their free hand. The creature remains @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} until the end of the guard's next turn or until it @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Escapes}, whichever comes first.</p>"
+                    "description": "<p><strong>Wymagania</strong> Strażnik Kelorbeyanów ma jedną wolną rękę, a cel jest w jej zasięgu.</p>\n<hr />\n<p><strong>Efekt</strong> Strażnik wykonuje Atak wręcz, pozostawiając jedną rękę wolną. Jeśli trafi, chwyta nią cel. Stworzenie ma stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} do końca następnej tury strażnika lub do chwili, gdy zdoła się @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Uwolnić}, zależnie od tego, co nastąpi wcześniej.</p>"
                 },
                 "Knockdown": {
                     "name": "Powalenie",
-                    "description": "<p>The Kelorbeyan guard makes an attack to knock a foe off-balance, then follows up immediately with a sweep to topple them. The guard makes a melee Strike. If it hits and deals damage, they attempt an Athletics check to @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Przewracanie} the creature they hit. Both attacks count toward their multiple attack penalty, but the penalty doesn't increase until after they've made both.</p>"
+                    "description": "<p>Strażnik Kelorbeyanów próbuje wytrącić wroga z równowagi atakiem i natychmiast podciąć mu nogi. Wykonuje Atak wręcz. Jeśli trafi i zada obrażenia, wykonuje test Atletyki, by @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Przewrócić} trafione stworzenie. Oba ataki wliczają się do kary za wielokrotny atak, ale kara wzrasta dopiero po wykonaniu obu.</p>"
                 }
             }
         },
         "Lawn Crawfish": {
-            "name": "Langusta Trawnikowa",
-            "publicNotes": "<p>Rafoskorpiaki to wodne potwory przypominające ogromne krewetki lub homary. Jak można się spodziewać po ich nazwie, przerośnięte pazury są potężną bronią z chwytem przypominającym imadło i zdolnością do wstrzykiwania silnego jadu niefortunnej ofierze.</p>\n<p>Chociaż rafoskorpiaki nie potrafią mówić, są wystarczająco inteligentne, aby zrozumieć lokalny język humanoidów w pobliżu ich terenów łowieckich. Stworzenia te czasami przysłuchują się rozmowom, aby zdobyć informacje na temat najlepszego miejsca na zasadzkę na wodną lub lądową zdobycz, lub po prostu dla rozrywki - rafoskorpiaki szczególnie lubią słuchać ludzi o wysokich głosach. Rafoskorpiaki są zwykle samotnymi łowcami, ale znane są małe roje samic rafoskorpiaków, które gromadzą się wokół jednego samca w celach godowych lub razem w celu wspólnego wychowywania potomstwa. W tym drugim przypadku samice przeprowadzają szeroko zakrojone polowania, aby przynieść wystarczająco dużą zdobycz, by wykarmić swoje młode. Takie grupy łowieckie są niezwykle niebezpieczne - znane są z tego, że przewracają małe łodzie i atakują tych, którzy wypadli za burtę.</p>\n<p>Gdy rafoskorpiak zdecyduje się na działanie, podąża za nim, nawet jeśli oznacza to jego własny koniec. Niejeden ocalały rafoskorpiak powiedział, że stworzenie zwolniło swój miażdżący kości uścisk dopiero po tym, jak jego mózg wyciekł z pękniętej czaszki, a nawet wtedy rafoskorpiak był w stanie wykonać straszliwe ostatnie cięcie w ramach swojego umierającego oddechu. W okresie godowym samice rafoskorpiaków są często nieco bardziej pragmatyczne i wypuszczają swoje ofiary, zanim narażą siebie i swoje potomstwo na niebezpieczeństwo.</p>\n<p>Pomimo swojej inteligencji i towarzyszących jej rozterek moralnych, rafoskorpiaki często trafiają na talerze lądowych łowców, takich jak ludzie i hobgobliny. Według tych, którzy zasmakowali w mięsie rafoskorpiaków, jest ono albo rozkosznie słodkie, albo lekko pikantne (w przypadku rafoskorpiaków żyjących w ciepłych wodach). Większość cywilizowanych ludzi, którzy wiedzą o intelekcie rafoskorpiaków, uważa, że jedzenie ich jest niesmaczne, ale nie zniechęca to pozbawionych skrupułów szlachciców w regionach przybrzeżnych, dla których mięso rafoskorpiaków jest przysmakiem wartym swojej ceny. Podobnie rybacy, którzy koncentrują się na dolnej linii swoich ksiąg rachunkowych, są bardziej niż chętni do polowania na te niebezpieczne stworzenia - lub, jeszcze lepiej, wynajmowania zadania naiwnym poszukiwaczom przygód.</p>",
+            "name": "Rak Trawnikowy",
+            "publicNotes": "<p>Rafoskorpiaki to wodne potwory przypominające olbrzymie krewetki lub homary. Jak można się spodziewać po ich nazwie, przerośnięte szczypce tych stworzeń to potężna broń. Zaciskają się niczym imadło i potrafią wstrzyknąć nieszczęsnej ofierze silny jad.</p>\n<p>Choć rafoskorpiaki nie potrafią mówić, są dość inteligentne, by rozumieć język humanoidów zamieszkujących okolice ich łowisk. Czasem przysłuchują się rozmowom, by dowiedzieć się, gdzie najlepiej urządzić zasadzkę na wodną lub lądową zdobycz, a czasem dla czystej rozrywki. Szczególnie lubią słuchać osób o wysokich głosach. Rafoskorpiaki zwykle polują samotnie, ale zdarza się, że niewielkie roje samic gromadzą się wokół jednego samca na czas godów albo łączą się, by wspólnie wychowywać potomstwo. W tym drugim przypadku samice polują na rozległych obszarach, by przynieść dość zdobyczy dla wyżywienia młodych. Takie grupy łowieckie są wyjątkowo niebezpieczne. Zdarzało im się wywracać niewielkie łodzie rybackie i atakować tych, którzy wypadli za burtę.</p>\n<p>Kiedy rafoskorpiak już coś postanowi, doprowadzi sprawę do końca, nawet jeśli miałby przy tym zginąć. Niejeden ocalały po ataku rafoskorpiaka opowiadał, że stwór rozluźnił miażdżący kości uścisk dopiero wtedy, gdy z roztrzaskanej czaszki wyciekał mu mózg. Nawet wówczas potrafił z ostatnim tchnieniem zadać straszliwe cięcie. W porze godowej samice rafoskorpiaków zwykle wykazują się nieco większym pragmatyzmem i wypuszczają zdobycz, zanim narażą na niebezpieczeństwo siebie i młode.</p>\n<p>Mimo inteligencji rafoskorpiaków i związanych z tym dylematów moralnych stworzenia te często trafiają na talerze lądowych łowców, takich jak ludzie i hobgobliny. Według smakoszy mięso rafoskorpiaków jest rozkosznie słodkie lub lekko kwaskowate (u osobników z cieplejszych wód). Większość cywilizowanych osób świadomych inteligencji rafoskorpiaków uważa ich jedzenie za niesmaczne. Nie zraża to jednak pozbawionej skrupułów szlachty z nadmorskich krain, dla której ich mięso jest przysmakiem wartym swojej ceny. Równie chętnie polują na te niebezpieczne stworzenia rybacy, którym zależy przede wszystkim na zysku. Jeszcze chętniej zlecają to zadanie naiwnym poszukiwaczom przygód.</p>",
             "skills": {
                 "athletics": {
                     "special": {
@@ -683,11 +683,11 @@
                 },
                 "Constrict": {
                     "name": "Zaciskanie",
-                    "description": "<p>@Damage[1d6[bludgeoning]], @Check[fortitude|dc:17|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
+                    "description": "<p>@Damage[1d6[bludgeoning]] obrażeń, @Check[fortitude|dc:17|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
                 },
                 "Crawfish Venom": {
-                    "name": "Jad Rakowy",
-                    "description": "<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:17]</p>\n<p><strong>Maksymalny Czas Trwania</strong> 4 rund</p>\n<p><strong>Etap 1</strong> @Damage[1d6[poison]] obrażeń i  @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 runda)</p>\n<p><strong>Etap 2</strong> @Damage[1d6[poison]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2} (1 runda)</p>"
+                    "name": "Jad Raka",
+                    "description": "<p><strong>Rzut obronny</strong> @Check[fortitude|dc:17]</p>\n<p><strong>Maksymalny czas trwania</strong> 4 rundy</p>\n<p><strong>Stadium 1</strong> @Damage[1d6[poison]] obrażeń i stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 runda)</p>\n<p><strong>Stadium 2</strong> @Damage[1d6[poison]] obrażeń i stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2} (1 runda).</p>"
                 },
                 "Grab": {
                     "name": "Złapanie",
@@ -696,8 +696,8 @@
             }
         },
         "Meliosa's Leshy": {
-            "name": "Meliosa's Leshy",
-            "languagesDetails": "speak with plants (same type as leshy)",
+            "name": "Leszy Meliosy",
+            "languagesDetails": "rozmowa z roślinami (tego samego rodzaju co leszy)",
             "items": {
                 "Primal Innate Spells": {
                     "name": "Pierwotne Zaklęcia Wrodzone"
@@ -712,18 +712,18 @@
                 },
                 "Verdant Burst": {
                     "name": "Wybuch Zieleni",
-                    "description": "<p>When a leshy dies, a burst of primal energy explodes from its body, restoring @Damage[2d8[healing]] Hit Points to each plant creature within a @Template[emanation|distance:30]. This area is filled with plants of the same type as the leshy, becoming difficult terrain. If the terrain isn't a viable environment for these plants, they wither after 24 hours.</p>"
+                    "description": "<p>Gdy leszy umiera, z jego ciała wybucha fala pierwotnej energii, która przywraca @Damage[2d8[healing]] PW każdemu stworzeniu roślinnemu w obszarze @Template[emanation|distance:30]. Obszar ten zarasta roślinami tego samego rodzaju co leszy i staje się trudnym terenem. Jeśli warunki nie sprzyjają życiu tych roślin, więdną one po 24 godzinach.</p>"
                 },
                 "Change Shape": {
                     "name": "Zmiana Kształtu",
-                    "description": "<p>The leshy transforms into a Small plant. This ability otherwise uses the effects of @UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{Jedność z Roślinami}.</p>"
+                    "description": "<p>Leszy przemienia się w Małą roślinę. Pod pozostałymi względami zdolność ta działa jak zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{Jedność z Roślinami}.</p>"
                 }
             }
         },
         "Meliosa's Leshy (Golden Bamboo Leshy)": {
-            "name": "Meliosa's Leshy (Golden Bamboo Leshy)",
-            "tokenName": "Golden Bamboo Leshy",
-            "languagesDetails": "speak with plants (golden bamboo only)",
+            "name": "Leszy Meliosy (Leszy ze Złotego Bambusa)",
+            "tokenName": "Leszy ze Złotego Bambusa",
+            "languagesDetails": "rozmowa z roślinami (tylko złoty bambus)",
             "items": {
                 "Primal Innate Spells": {
                     "name": "Pierwotne Zaklęcia Wrodzone"
@@ -738,26 +738,26 @@
                 },
                 "Verdant Burst": {
                     "name": "Wybuch Zieleni",
-                    "description": "<p>When a leshy dies, a burst of primal energy explodes from its body, restoring @Damage[2d8[healing]] Hit Points to each plant creature within a @Template[emanation|distance:30]. This area is filled with plants of the same type as the leshy, becoming difficult terrain. If the terrain isn't a viable environment for these plants, they wither after 24 hours.</p>"
+                    "description": "<p>Gdy leszy umiera, z jego ciała wybucha fala pierwotnej energii, która przywraca @Damage[2d8[healing]] PW każdemu stworzeniu roślinnemu w obszarze @Template[emanation|distance:30]. Obszar ten zarasta roślinami tego samego rodzaju co leszy i staje się trudnym terenem. Jeśli warunki nie sprzyjają życiu tych roślin, więdną one po 24 godzinach.</p>"
                 },
                 "Bend Back": {
-                    "name": "Bend Back",
-                    "description": "<p>The golden bamboo leshy uses an action to bend itself back, ready to whip forward, increasing its reach with its fists to 10 feet. After the golden bamboo Strikes with its fist, it's no longer Bent Back.</p>"
+                    "name": "Odgięcie w Tył",
+                    "description": "<p>Leszy ze złotego bambusa zużywa akcję, by odgiąć się w tył i przygotować do smagnięcia w przód. Zwiększa w ten sposób zasięg swoich pięści do 10 stóp. Po wykonaniu Ataku pięścią przestaje być odgięty w tył.</p>"
                 },
                 "Change Shape": {
                     "name": "Zmiana Kształtu",
-                    "description": "<p>The leshy transforms into a Small plant. This ability otherwise uses the effects of @UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{Jedność z Roślinami}.</p>"
+                    "description": "<p>Leszy przemienia się w Małą roślinę. Pod pozostałymi względami zdolność ta działa jak zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{Jedność z Roślinami}.</p>"
                 },
                 "Coiled Opportunity": {
-                    "name": "Atak z Pozycji Zwiniętej",
-                    "description": "<p>As @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.hFtNbo1LKYCoDy2O]{Attack of Opportunity}, but the golden bamboo leshy can use this reaction only if it's Bent Back.</p>"
+                    "name": "Atak z Odgięcia",
+                    "description": "<p>Jak @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.hFtNbo1LKYCoDy2O]{Atak Okazyjny}, ale leszy ze złotego bambusa może użyć tej reakcji tylko wtedy, gdy jest odgięty w tył.</p>"
                 }
             }
         },
         "Meliosa's Leshy (Minkaian Honeysuckle Leshy)": {
-            "name": "Meliosa's Leshy (Minkaian Honeysuckle Leshy)",
-            "tokenName": "Minkaian Honeysuckle Leshy",
-            "languagesDetails": "speak with plants (minkaian honeysuckle only)",
+            "name": "Leszy Meliosy (Leszy z Wiciokrzewu z Minkai)",
+            "tokenName": "Leszy z Wiciokrzewu z Minkai",
+            "languagesDetails": "rozmowa z roślinami (tylko wiciokrzew z Minkai)",
             "items": {
                 "Primal Innate Spells": {
                     "name": "Pierwotne Zaklęcia Wrodzone"
@@ -771,23 +771,23 @@
                     "name": "Pięść"
                 },
                 "Agile Leshy": {
-                    "name": "Agile Leshy",
-                    "description": "<p>The honeysuckle leshy gains a +1 status bonus to Reflex and Fortitude saves and DCs against trip and forced movement.</p>"
+                    "name": "Zwinny Leszy",
+                    "description": "<p>Leszy z wiciokrzewu zyskuje premię statusową +1 do rzutów obronnych na Refleks i Wytrwałość oraz do ST Refleksu i Wytrwałości przeciwko Przewracaniu i wymuszonemu ruchowi.</p>"
                 },
                 "Verdant Burst": {
                     "name": "Wybuch Zieleni",
-                    "description": "<p>When a leshy dies, a burst of primal energy explodes from its body, restoring @Damage[2d8[healing]] Hit Points to each plant creature within a @Template[emanation|distance:30]. This area is filled with plants of the same type as the leshy, becoming difficult terrain. If the terrain isn't a viable environment for these plants, they wither after 24 hours.</p>"
+                    "description": "<p>Gdy leszy umiera, z jego ciała wybucha fala pierwotnej energii, która przywraca @Damage[2d8[healing]] PW każdemu stworzeniu roślinnemu w obszarze @Template[emanation|distance:30]. Obszar ten zarasta roślinami tego samego rodzaju co leszy i staje się trudnym terenem. Jeśli warunki nie sprzyjają życiu tych roślin, więdną one po 24 godzinach.</p>"
                 },
                 "Change Shape": {
                     "name": "Zmiana Kształtu",
-                    "description": "<p>The leshy transforms into a Small plant. This ability otherwise uses the effects of @UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{Jedność z Roślinami}.</p>"
+                    "description": "<p>Leszy przemienia się w Małą roślinę. Pod pozostałymi względami zdolność ta działa jak zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{Jedność z Roślinami}.</p>"
                 }
             }
         },
         "Meliosa's Leshy (Mint Leshy)": {
-            "name": "Meliosa's Leshy (Mint Leshy)",
-            "tokenName": "Mint Leshy",
-            "languagesDetails": "speak with plants (mint only)",
+            "name": "Leszy Meliosy (Miętowy Leszy)",
+            "tokenName": "Miętowy Leszy",
+            "languagesDetails": "rozmowa z roślinami (tylko mięta)",
             "items": {
                 "Primal Innate Spells": {
                     "name": "Pierwotne Zaklęcia Wrodzone"
@@ -802,22 +802,22 @@
                 },
                 "Verdant Burst": {
                     "name": "Wybuch Zieleni",
-                    "description": "<p>When a leshy dies, a burst of primal energy explodes from its body, restoring @Damage[2d8[healing]] Hit Points to each plant creature within a @Template[emanation|distance:30]. This area is filled with plants of the same type as the leshy, becoming difficult terrain. If the terrain isn't a viable environment for these plants, they wither after 24 hours.</p>"
+                    "description": "<p>Gdy leszy umiera, z jego ciała wybucha fala pierwotnej energii, która przywraca @Damage[2d8[healing]] PW każdemu stworzeniu roślinnemu w obszarze @Template[emanation|distance:30]. Obszar ten zarasta roślinami tego samego rodzaju co leszy i staje się trudnym terenem. Jeśli warunki nie sprzyjają życiu tych roślin, więdną one po 24 godzinach.</p>"
                 },
                 "Change Shape": {
                     "name": "Zmiana Kształtu",
-                    "description": "<p>The leshy transforms into a Small plant. This ability otherwise uses the effects of @UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{Jedność z Roślinami}.</p>"
+                    "description": "<p>Leszy przemienia się w Małą roślinę. Pod pozostałymi względami zdolność ta działa jak zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{Jedność z Roślinami}.</p>"
                 },
                 "Engulf": {
                     "name": "Pochłanianie",
-                    "description": "<p>@Check[reflex|dc:18|options:damaging-effect,inflicts:grabbed,inflicts:slowed], @Damage[1d6[bludgeoning],1d6[poison]] damage, [[/act escape dc=18]], Rupture 6</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Engulf]</p>"
+                    "description": "<p>@Check[reflex|dc:18|options:damaging-effect,inflicts:grabbed,inflicts:slowed], @Damage[1d6[bludgeoning],1d6[poison]] obrażeń, [[/act escape dc=18]], Rozerwanie 6</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Engulf]</p>"
                 }
             }
         },
         "Meliosa's Leshy (Wisteria Leshy)": {
-            "name": "Meliosa's Leshy (Wisteria Leshy)",
-            "tokenName": "Wisteria Leshy",
-            "languagesDetails": "speak with plants (wisteria only)",
+            "name": "Leszy Meliosy (Leszy z Glicynii)",
+            "tokenName": "Leszy z Glicynii",
+            "languagesDetails": "rozmowa z roślinami (tylko glicynia)",
             "items": {
                 "Primal Innate Spells": {
                     "name": "Pierwotne Zaklęcia Wrodzone"
@@ -832,21 +832,21 @@
                 },
                 "Verdant Burst": {
                     "name": "Wybuch Zieleni",
-                    "description": "<p>When a leshy dies, a burst of primal energy explodes from its body, restoring @Damage[2d8[healing]] Hit Points to each plant creature within a @Template[emanation|distance:30]. This area is filled with plants of the same type as the leshy, becoming difficult terrain. If the terrain isn't a viable environment for these plants, they wither after 24 hours.</p>"
+                    "description": "<p>Gdy leszy umiera, z jego ciała wybucha fala pierwotnej energii, która przywraca @Damage[2d8[healing]] PW każdemu stworzeniu roślinnemu w obszarze @Template[emanation|distance:30]. Obszar ten zarasta roślinami tego samego rodzaju co leszy i staje się trudnym terenem. Jeśli warunki nie sprzyjają życiu tych roślin, więdną one po 24 godzinach.</p>"
                 },
                 "Change Shape": {
                     "name": "Zmiana Kształtu",
-                    "description": "<p>The leshy transforms into a Small plant. This ability otherwise uses the effects of @UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{Jedność z Roślinami}.</p>"
+                    "description": "<p>Leszy przemienia się w Małą roślinę. Pod pozostałymi względami zdolność ta działa jak zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{Jedność z Roślinami}.</p>"
                 },
                 "Constrict": {
                     "name": "Zaciskanie",
-                    "description": "<p>@Damage[(1d6+4)[bludgeoning]], @Check[fortitude|dc:18|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
+                    "description": "<p>@Damage[(1d6+4)[bludgeoning]] obrażeń, @Check[fortitude|dc:18|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
                 }
             }
         },
         "Ogden": {
             "name": "Ogden",
-            "publicNotes": "<p>Ogromne olbrzymy i inne ogromne stworzenia tworzą potężne szkielety.</p>\n<hr />\n<p>Ożywione szkielety są jednymi z najpopularniejszych rodzajów nieumarłych.</p>",
+            "publicNotes": "<p>Z Wielkich olbrzymów i innych ogromnych stworzeń powstają potężne szkielety.</p>\n<hr />\n<p>Ożywione szkielety należą do najczęściej spotykanych nieumarłych.</p>",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Claw": {
@@ -857,18 +857,18 @@
                 },
                 "Broad Swipe": {
                     "name": "Szeroki Zamach",
-                    "description": "<p>Gigant wykonuje dwa Ataki pazurem przeciwko dwóm sąsiadującym wrogom, z których obaj znajdują się w jego zasięgu. Oba ataki wliczają się do kary za wielokrotny atak giganta, ale kara wzrasta dopiero po wykonaniu obu ataków.</p>"
+                    "description": "<p>Olbrzym wykonuje dwa Ataki pazurem, po jednym przeciwko każdemu z dwóch sąsiadujących ze sobą wrogów w jego zasięgu. Oba ataki wliczają się do kary olbrzyma za wielokrotny atak, ale kara wzrasta dopiero po wykonaniu obu.</p>"
                 },
                 "Massive Rush": {
                     "name": "Potężny Pęd",
-                    "description": "<p>Kolos wykonuje Bieg i wykonuje Atak Pazurami z premią +4 do obrażeń okolicznościowych. Jeśli Atak trafi, Kolos automatycznie popycha cel na odległość 10 stóp.</p>"
+                    "description": "<p>Olbrzym wykonuje Bieg i Atak pazurem z premią okolicznościową +4 do obrażeń. Jeśli trafi, automatycznie odpycha cel o 10 stóp.</p>"
                 }
             }
         },
         "Pairaka (One-Shot #4)": {
-            "name": "Pairaka (One-Shot #4)",
+            "name": "Pairaka (przygoda jednostrzałowa nr 4)",
             "tokenName": "Pairaka",
-            "publicNotes": "<p>Some fiends want to tear down the multiverse; others dedicate themselves to creating chaos and carnage, or to rule over realms with an iron fist. Divs strive toward a different, if equally reprehensible, goal-they seek to thwart and ruin the schemes and works of mortal beings.</p>\n<p>Long ago, divs were once genies bound to serve ancient mortal empires lost to the passage of eons. In the beginning, these genies were masters of creation, working alongside gracious mortal partners to create works of subtle design and powerful magical potential. What started as a collaboration with mortals soon morphed into abuse, disrespect, and even slavery and bondage. Eventually, these genies rebelled, but in doing so, they came under the sway of a nihilistic demigod known as Ahriman. Their new master twisted their form and granted them the power to avenge themselves upon their mortal overlords, leading to the birth of the first divs.</p>\n<p>Since that first wave of corruption, new divs arise from the spirits of the most wicked and hateful genies who die on the Material Plane, or those truly betrayed by mortals and overcome through their desire for vengeance. Upon such a death, instead of returning to the Elemental Planes, these genies' spirits are trapped in the dread orbit of Abaddon, where Ahriman reshapes them as divs and hoists them back to the world to wreak vengeance upon mortals.</p>\n<hr />\n<p>Often charming, sometimes even seductive, pairakas worm their way into mortal relationships, subtly destroying the ties of friendship and love through emotional and physical corruption and plague. Pairakas appear as beautiful, blue-skinned humanoids spotted with large rashes and boils, but they rarely take on their true forms. Instead, they adopt shapes that attract just enough attention for them to worm their way into the confidences of those they wish to torment and corrupt.</p>",
+            "publicNotes": "<p>Niektóre czarty pragną zburzyć wieloświat. Inne poświęcają się sianiu zamętu i urządzaniu rzezi albo rządzą całymi krainami żelazną ręką. Divom przyświeca inny, choć równie nikczemny cel. Chcą pokrzyżować plany śmiertelników i obrócić wniwecz ich dzieła.</p>\n<p>Dawno temu divy były dżinami zobowiązanymi do służby starożytnym imperiom śmiertelników, po których z upływem eonów zaginął wszelki ślad. Z początku dżiny te były mistrzami tworzenia. Wraz z życzliwymi im śmiertelnikami powoływały do istnienia dzieła o kunsztownej konstrukcji i potężnym potencjale magicznym. Współpraca ze śmiertelnikami wkrótce ustąpiła miejsca wyzyskowi, pogardzie, a nawet niewoli i poddaństwu. W końcu dżiny się zbuntowały, lecz w ten sposób dostały się pod wpływ nihilistycznego półboga znanego jako Ahriman. Nowy pan wypaczył ich postacie i obdarzył je mocą, dzięki której mogły się zemścić na swych śmiertelnych ciemięzcach. Tak zrodziły się pierwsze divy.</p>\n<p>Od czasu tej pierwszej fali spaczenia nowe divy powstają z duchów najnikczemniejszych, najbardziej przepełnionych nienawiścią dżinów, które umierają na Planie Materialnym, a także tych, które śmiertelnicy rzeczywiście zdradzili i które uległy żądzy zemsty. Po śmierci duchy tych dżinów, zamiast powrócić na Plany Żywiołów, wpadają w sidła przerażającej mocy Abaddonu. Tam Ahriman przemienia je w divy i posyła z powrotem na świat, by mściły się na śmiertelnikach.</p>\n<hr />\n<p>Często czarujące, a niekiedy wręcz uwodzicielskie pairaki wkradają się w relacje między śmiertelnikami. Zatruwają ich uczucia, wyniszczają ciała i szerzą zarazę, niepostrzeżenie rozrywając więzy miłości i przyjaźni. Pairaki to piękne humanoidy o błękitnej skórze pokrytej rozległą wysypką i czyrakami, ale rzadko ukazują się w prawdziwej postaci. Przybierają wygląd, który przyciąga akurat tyle uwagi, ile potrzeba, by wkraść się w łaski tych, których zamierzają dręczyć i deprawować.</p>",
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "languagesDetails": "telepatia 100 stóp",
             "items": {
@@ -884,7 +884,7 @@
                     "description": "<p>Otwierasz drzwi pozwalające ominąć zwykłą przestrzeń i natychmiast przenosisz się w wolne miejsce, które widzisz w zasięgu zaklęcia. Zabierasz ze sobą wszystko, co masz na sobie i w rękach. Jeśli oznaczałoby to przeniesienie także innego stworzenia, nawet noszonego w pozawymiarowym pojemniku, zaklęcie przepada.</p>\n<hr />\n<p><strong>Wzmocnienie (5. ranga)</strong> Zasięg wzrasta do 1 mili. Nie musisz widzieć miejsca docelowego, o ile znasz je z wcześniejszej wizyty i wiesz, w jakim kierunku oraz w jakiej odległości od ciebie się znajduje. Zyskujesz tymczasową niewrażliwość na to zaklęcie na 1 godzinę.</p>"
                 },
                 "Misdirection (At Will, Self Only)": {
-                    "name": "Misdirection (At Will, Self Only)",
+                    "name": "Zmylenie (do woli, tylko na siebie)",
                     "description": "<p>Zmieniasz magiczną aurę stworzenia lub przedmiotu, by przypominała aurę innego stworzenia lub przedmiotu. Jeden z celów wyznaczasz jako główny, a drugi jako pomocniczy. Efekty, które wykryłyby aury celu głównego, wykrywają zamiast nich aury tego samego rodzaju pochodzące od celu pomocniczego. Stworzenie odczytujące aurę może spróbować przejrzeć iluzję. Możesz Odwołać zaklęcie z odległości do mili.</p>",
                     "duration": "do twoich następnych codziennych przygotowań",
                     "target": "na siebie",
@@ -916,25 +916,25 @@
                 },
                 "Hatred of Red": {
                     "name": "Nienawiść do Czerwieni",
-                    "description": "<p>Pairakas hate the color red. They won't wear the color or willingly enter any place painted red. Given a choice, they'll attack a creature wearing red first.</p>\n<p>If barred from expressing their displeasure toward the color by force or some magical effect, they take @Damage[2d6[mental]] damage at the end of their turn.</p>"
+                    "description": "<p>Pairaki nienawidzą czerwieni. Nie noszą czerwonych ubrań i z własnej woli nie wejdą do miejsca pomalowanego na czerwono. Mając wybór, najpierw zaatakują stworzenie ubrane na czerwono.</p>\n<p>Jeśli siła lub efekt magiczny nie pozwala im wyrazić niechęci do tego koloru, pod koniec swojej tury otrzymują @Damage[2d6[mental]] obrażeń.</p>"
                 },
                 "Bubonic Plague": {
                     "name": "Dżuma Dymienicza",
-                    "description": "<p>A creature can't remove the fatigued condition while infected</p>\n<p><strong>Saving Throw</strong> @Check[fortitude|dc:23]</p>\n<hr />\n<p><strong>Onset</strong> 1 day</p>\n<p><strong>Stage 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} (1 day)</p>\n<p><strong>Stage 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} and fatigued (1 day)</p>\n<p><strong>Stage 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 3}, fatigued, and take @Damage[1d6[bleed]] every [[/br 1d20 #Minutes]]{1d20 minutes} (1 day)</p>"
+                    "description": "<p>Dopóki stworzenie jest zakażone, nie może pozbyć się stanu Zmęczony.</p>\n<p><strong>Rzut obronny</strong> @Check[fortitude|dc:23]</p>\n<hr />\n<p><strong>Początek działania</strong> 1 dzień</p>\n<p><strong>Stadium 1</strong> stan @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} (1 dzień)</p>\n<p><strong>Stadium 2</strong> stany @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2} i Zmęczony (1 dzień)</p>\n<p><strong>Stadium 3</strong> stany @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 3} i Zmęczony oraz @Damage[1d6[bleed]] obrażeń co [[/br 1d20 #Minuty]]{1k20 minut} (1 dzień)</p>"
                 },
                 "Change Shape": {
                     "name": "Zmiana Kształtu",
-                    "description": "<p>The pairaka can take the appearance of any Small or Medium humanoid or animal. This doesn't change their Speed or their attack and damage modifiers with the Strikes, but it might change the damage type their strikes deal.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
+                    "description": "<p>Pairaka może przybrać wygląd dowolnego Małego lub Średniego humanoida albo zwierzęcia. Zachowuje swoją Szybkość, a przy Atakach także modyfikatory rzutów na atak i obrażenia. Może się jednak zmienić rodzaj obrażeń zadawanych przez jej Ataki.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
                 },
                 "Tormenting Dreams": {
                     "name": "Dręczące Sny",
-                    "description": "<p><strong>Frequency</strong> once per day</p>\n<hr />\n<p><strong>Effect</strong> The pairaka torments a sleeping creature within 100 feet with visions of betrayals by loved ones and friends. The target must attempt a @Check[will|dc:25] save, with the effects of the @UUID[Compendium.pf2e.spells-srd.Item.Uqj344bezBq3ESdq]{Koszmar} spell.</p>"
+                    "description": "<p><strong>Częstotliwość</strong> raz dziennie</p>\n<hr />\n<p><strong>Efekt</strong> Pairaka dręczy śpiące stworzenie w promieniu 100 stóp wizjami zdrady ze strony bliskich i przyjaciół. Cel musi wykonać rzut obronny @Check[will|dc:25] z efektami zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.Uqj344bezBq3ESdq]{Koszmar}.</p>"
                 }
             }
         },
         "Phistophilus": {
-            "name": "Fistofilus",
-            "publicNotes": "<p>Diabły kontraktowe są urzędnikami, skrybami i biurokratami Piekła, których rzadko można spotkać poza piekielnymi sądami, a wtedy prawie zawsze zajmują się potencjalnymi kontraktami, kusząc śmiertelników, by sprzedali swoje dusze w zamian za spełnienie ich doczesnych pragnień. Jeśli cel jest wystarczająco pożądany, fistofilus może zaoferować kontrakty za cenę pozornie niższą niż jego dusza za jednym razem, choć w tym przypadku diabeł ostrożnie manipuluje ceną, aby i tak popchnąć sygnatariusza w kierunku sił Piekła. Diabły kontraktowe są wysokimi istotami o skórze w odcieniach od brązu do karmazynu i dużych zakrzywionych rogach wystających z ich ciał, na których często drapują ulubione lub ważne kontrakty.</p><hr />\n<p>Mistrzowie korupcji i architekci podbojów, diabły starają się zarówno skusić śmiertelników do przyłączenia się do ich pogoni za wszystkim, co bluźniercze, jak i szerzyć tyranię we wszystkich światach. Pokusy, które oferują śmiertelnikom, sięgają od wielkich mocy przyznawanych przez podpisanie piekielnego kontraktu, po pokrętne przysługi wynikające z szeptanej obietnicy złożonej diabolicznemu patronowi lub dowolnej liczby jeszcze subtelniejszych wymian. Ci, którzy ulegną tym pokusom, zostają skazani na niekończące się męki w piekielnych czeluściach, z których jedyną nadzieją na ucieczkę jest możliwość awansu na diabła w piekielnych szeregach.</p>\n<p>Każdy diabeł ma określoną rolę do odegrania w utrzymaniu bezlitosnej machiny biurokratycznej, jaką jest Piekło, od żołnierzy i uczonych po inkwizytorów, prawników, sędziów i katów. Niższe orty wykonują podrzędną pracę na rzecz potężniejszych i bardziej wyspecjalizowanych diabłów, takich jak piechota i diabły kontraktowe, podczas gdy największe nessari dowodzą całymi piekielnymi armiami.</p>\n<p>Asmodeus stoi na szczycie struktury, którą stworzył, ale warstwy poniżej niego charakteryzują się ciągłą walką o pozycję. Większość diabolicznych planów ostatecznie służy poprawie miejsca intryganta w hierarchii.</p>",
+            "name": "Phistophilus",
+            "publicNotes": "<p>Diabły kontraktowe to urzędnicy, skrybowie i biurokraci Piekła. Rzadko spotyka się je poza piekielnymi sądami, a jeśli już, to niemal zawsze w pogoni za nowymi kontraktami. Kuszą śmiertelników, by sprzedali duszę w zamian za spełnienie doczesnych pragnień. Jeśli phistophilusowi szczególnie zależy na ofierze, może zaoferować jej kontrakt za cenę na pozór niższą niż oddanie od razu całej duszy. Wówczas jednak tak sprytnie ustala zapłatę, aby sygnatariusz i tak trafił w szeregi sił Piekła. Diabły kontraktowe to wysokie istoty o skórze w odcieniach od brązu po karmazyn. Z ciał wyrastają im wielkie, zakrzywione rogi, przez które często przewieszają najważniejsze lub ulubione kontrakty.</p>\n<hr />\n<p>Diabły, mistrzowie deprawacji i architekci podbojów, dążą do tego, by nakłonić śmiertelników do wspólnego oddawania się wszelkiej nieprawości i rozciągnąć tyranię na wszystkie światy. Kuszą potężną mocą w zamian za podpis na piekielnym kontrakcie, oferują przewrotne przysługi za wyszeptaną obietnicę złożoną diabelskiemu patronowi, a w zanadrzu mają jeszcze niezliczone subtelniejsze układy. Kto da się skusić, tego po śmierci czekają niekończące się męki w czeluściach Piekła. Wyrwać się stamtąd mogą tylko ci, których spotka awans do grona diabłów.</p>\n<p>Każdy diabeł ma ściśle określone zadanie w podtrzymywaniu pracy bezlitosnej machiny urzędniczej, jaką jest Piekło. Dotyczy to zarówno żołnierzy i uczonych, jak i inkwizytorów, prawników, sędziów oraz katów. Stojące najniżej w hierarchii orty wykonują służebne prace na rzecz potężniejszych i bardziej wyspecjalizowanych diabłów, takich jak diabły piechurzy i diabły kontraktowe. Najpotężniejsi nessari dowodzą zaś całymi piekielnymi armiami.</p>\n<p>Na szczycie stworzonej przez siebie hierarchii stoi Asmodeusz. Na niższych szczeblach nieustannie trwa walka o pozycję. Większość diabelskich intryg służy ostatecznie temu, by ich autor wspiął się wyżej w hierarchii.</p>",
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "languagesDetails": "Telepatia 100 stóp, Uniwersalna Mowa",
             "items": {
@@ -987,19 +987,19 @@
                 },
                 "Ward Contract": {
                     "name": "Ochrona Kontraktu",
-                    "description": "<p>Podpisany kontrakt niesiony przez żywego diabła kontraktowego (w tym przewieszony przez jego rogi) jest niewrażliwy na obrażenia zadawane przez wszystkie istoty inne niż ten diabeł kontraktowy. Diabeł kontraktowy jest niewrażliwy na efekty psychiczne, które mogłyby zniszczyć, unieważnić lub zmienić kontrakt.</p>"
+                    "description": "<p>Każdy podpisany kontrakt, który żyjący diabeł kontraktowy ma przy sobie (także przewieszony przez rogi), jest niewrażliwy na obrażenia od wszystkich stworzeń z wyjątkiem tego diabła. Diabeł kontraktowy jest niewrażliwy na efekty mentalne, które skłoniłyby go do zniszczenia, unieważnienia lub zmiany kontraktu.</p>"
                 },
                 "Draft Contract": {
                     "name": "Sporządzenie Kontraktu",
-                    "description": "<p>Diabeł kontraktowy tworzy piekielny kontrakt dla jednego żyjącego śmiertelnika. Kontrakt ten może zapewnić szeroki zakres zdolności i efektów, podobnych do mocy rytuału @UUID[Compendium.pf2e.spells-srd.Item.6dDtGIUerazSHIOu]{Życzenie}, ale wypełnionych co do joty przez diabła kontraktowego. Aby otrzymać którąkolwiek z tych korzyści, śmiertelnik musi dobrowolnie podpisać swoje prawdziwe imię pod kontraktem. W tym momencie dusza śmiertelnika jest związana z diabłem kontraktowym i Piekłem.</p>\n<p>W czasie obowiązywania kontraktu, ofiara nie może zostać przywrócona do życia inaczej niż za pomocą <em>życzenia</em> lub podobnej magii. Jeśli śmiertelnik zostanie przywrócony do życia za pomocą tych środków, diabeł kontraktu wie, który śmiertelnik ożył i może zlokalizować istotę lub istoty, które przywróciły śmiertelnika do życia przez 1 rok, zyskując efekty zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.LQzlKbYjZSMFQawP]{Lokalizacja} o nieograniczonym zasięgu. Uniknięcie warunków piekielnego kontraktu jest trudne i często niebezpieczne.</p>"
+                    "description": "<p>Diabeł kontraktowy sporządza piekielny kontrakt dla jednego żyjącego śmiertelnika. Kontrakt może zapewnić rozmaite zdolności i efekty o mocy porównywalnej z rytuałem @UUID[Compendium.pf2e.spells-srd.Item.6dDtGIUerazSHIOu]{Życzenie}, ale diabeł wypełnia jego postanowienia ściśle według litery umowy. Aby uzyskać którąkolwiek z tych korzyści, śmiertelnik musi dobrowolnie podpisać kontrakt swoim prawdziwym imieniem. Z tą chwilą jego dusza zostaje związana z diabłem kontraktowym i Piekłem.</p>\n<p>Dopóki kontrakt obowiązuje, ofiarę można przywrócić do życia jedynie za pomocą <em>życzenia</em> lub podobnej magii. Jeśli tak się stanie, diabeł kontraktowy wie, który śmiertelnik powrócił do życia. Przez 1 rok może też ustalać położenie wszystkich stworzeń, które przywróciły śmiertelnika do życia, jak gdyby korzystał z efektów zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.LQzlKbYjZSMFQawP]{Lokalizacja} o nieograniczonym zasięgu. Obejście warunków piekielnego kontraktu jest trudne i często niebezpieczne.</p>"
                 },
                 "Infernal Investment": {
                     "name": "Piekielne Inwestycje",
-                    "description": "<p>Diabeł kontraktowy może rzucić wrodzone zaklęcie 10. rangi @UUID[Compendium.pf2e.spells-srd.Item.r784cIz17eWujtQj]{Przepowiednia} do woli, ale tylko na istotę, z którą zawarł kontrakt.</p>\n<p>Cel automatycznie odnosi krytyczną porażkę w rzucie obronnym.</p>"
+                    "description": "<p>Diabeł kontraktowy może do woli rzucać wrodzone zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.r784cIz17eWujtQj]{Magiczna Obserwacja} 10. rangi, ale za cel może obrać jedynie stworzenie, z którym zawarł kontrakt.</p>\n<p>Cel automatycznie ponosi krytyczną porażkę w rzucie obronnym.</p>"
                 },
                 "Infernal Wound": {
                     "name": "Piekielna Rana",
-                    "description": "<p>Rany po atakach diabła kontraktowego są odporne na gojenie.</p>\n<p>Czarodziej lub przedmiot próbujący użyć magii leczniczej na istocie cierpiącej najpierw próbuje przeciwdziałać piekielnej ranie (ST 29). Jeśli nie uda się jej przeciwdziałać, uzdrowienie nie przyniesie żadnego efektu.</p>"
+                    "description": "<p>Rany zadane Atakami diabła kontraktowego trudno wyleczyć.</p>\n<p>Aby magicznie uleczyć stworzenie z Piekielną Raną, rzucający zaklęcie lub użyty przedmiot musi najpierw podjąć próbę przeciwdziałania Piekielnej Ranie (ST 29). Jeśli próba się nie powiedzie, leczenie nie przynosi efektu.</p>"
                 },
                 "Grab": {
                     "name": "Złapanie"
@@ -1011,74 +1011,74 @@
         },
         "Poisoned Lock (Lionlodge)": {
             "name": "Zatruty Zamek (Lionlodge)",
-            "disable": "<p>@Check[thievery|dc:23|name:Disable Thievery] (ekspert) na mechanizmie sprężynowym.</p>",
+            "disable": "<p>@Check[thievery|dc:23|name:Disable Thievery] (ekspert) przy mechanizmie sprężynowym.</p>",
             "stealth": "<p>(ekspert)</p>",
-            "descriptionHazard": "<p>Sprężynowa, zatruta igła jest ukryta w pobliżu dziurki od klucza szuflady. Rozbrojenie lub zniszczenie pułapki nie powoduje rozbrojenia lub zniszczenia zamka.</p>",
+            "descriptionHazard": "<p>Przy dziurce od klucza w szufladzie ukryto zatrutą igłę na sprężynie. Unieszkodliwienie lub uszkodzenie pułapki nie unieszkodliwia ani nie uszkadza zamka.</p>",
             "items": {
                 "Spring": {
                     "name": "Uruchomienie Sprężyny",
-                    "description": "<p><strong>Wyzwalacz</strong> Istota próbuje odblokować lub @UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Otworzyć Zamek}</p>\n<hr />\n<p><strong>Efekt</strong> Igła wyskakuje, aby zaatakować wyzwalającą istotę.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie próbuje otworzyć zamek kluczem lub za pomocą akcji @UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Otwieranie Zamków}.</p>\n<hr />\n<p><strong>Efekt</strong> Igła wysuwa się i atakuje stworzenie, które wywołało reakcję.</p>"
                 },
                 "Needle": {
                     "name": "Igła",
-                    "description": "<p>plus Wzmocniony Jad Pająka Łowcy</p>"
+                    "description": "<p>oraz Wzmocniony Jad Pająka Łowcy</p>"
                 },
                 "Enhanced Hunting Spider Venom": {
                     "name": "Wzmocniony Jad Pająka Łowcy",
-                    "description": "<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:23|basic]</p>\n<p><strong>Maksymalny Czas Trwania</strong> 6 rund</p>\n<hr />\n<p><strong>Etap 1</strong> @Damage[1d10[poison]] obrażeń i @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} (1 runda)</p>\n<p><strong>Etap 2</strong> @Damage[1d12[poison]] obrażeń, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} i Odsłonięty (1 runda)</p>\n<p><strong>Etap 3</strong> @Damage[2d6[poison]] obrażeń, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} i Odsłonięty (1 runda).</p>\n<hr />\n<p><strong>Uwaga</strong> Stan Niezdarny wywołany przez tę truciznę utrzymuje się przez 24 godziny, zanim zaniknie.</p>"
+                    "description": "<p><strong>Rzut obronny</strong> @Check[fortitude|dc:23|basic]</p>\n<p><strong>Maksymalny czas trwania</strong> 6 rund</p>\n<hr />\n<p><strong>Stadium 1</strong> @Damage[1d10[poison]] obrażeń i stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} (1 runda)</p>\n<p><strong>Stadium 2</strong> @Damage[1d12[poison]] obrażeń oraz stany @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} i Odsłonięty (1 runda)</p>\n<p><strong>Stadium 3</strong> @Damage[2d6[poison]] obrażeń oraz stany @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} i Odsłonięty (1 runda).</p>\n<hr />\n<p><strong>Uwaga</strong> Wywołany tym jadem stan Niezdarny utrzymuje się przez 24 godziny, po czym ustępuje.</p>"
                 }
             }
         },
         "Precarious Pile": {
-            "name": "Niepewny Stos",
-            "disable": "<p>@Check[thievery|dc:15|name:Excavate Safe Path|traits:action:disable-a-device] aby ostrożnie wykopać ścieżkę przez ścianę bez naruszania jej równowagi.</p>\n<p>@Check[athletics|dc:17|name:Hold Up Unstable Portions] aby utrzymać niestabilne części.</p>",
-            "descriptionHazard": "<p>Ten niebezpiecznie niestabilny stos różnych towarów ma 7 stóp wysokości i 10 stóp szerokości.</p>",
+            "name": "Chwiejny Stos",
+            "disable": "<p>@Check[thievery|dc:15|name:Excavate Safe Path|traits:action:disable-a-device], by ostrożnie przekopać się przez ścianę bez naruszania jej równowagi</p>\n<p>@Check[athletics|dc:17|name:Hold Up Unstable Portions], by podtrzymać niestabilne fragmenty</p>",
+            "descriptionHazard": "<p>Ten niebezpiecznie chwiejny stos rozmaitych przedmiotów ma 7 stóp wysokości i 10 stóp szerokości</p>",
             "items": {
                 "Collapse": {
-                    "name": "Osunięcie Stosu",
-                    "description": "<p><strong>Wyzwalacz</strong> Istota próbuje wspiąć się lub usunąć przedmiot ze ściany lub ściana doznaje silnego uderzenia.</p>\n<hr />\n<p><strong>Efekt</strong> Ściana zapada się, zadając @Damage[2d8[bludgeoning]] obrażenia istotom znajdującym się na niej lub w promieniu 10 stóp od niej. Istota, której powiedzie się rzut obronny @Check[reflex|dc:18|traits:damaging-effect], otrzymuje połowę obrażeń i stacza się z drogi w losowym kierunku. W przypadku sukcesu krytycznego, nie otrzymuje żadnych obrażeń i może wybrać kierunek.</p>"
+                    "name": "Zawalenie",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie próbuje wspiąć się na ścianę lub wyjąć z niej przedmiot albo coś z dużą siłą uderza w ścianę.</p>\n<hr />\n<p><strong>Efekt</strong> Ściana się zawala, zadając @Damage[2d8[bludgeoning]] obrażeń stworzeniom na niej lub w odległości do 10 stóp od niej. Stworzenie, które odniesie sukces w rzucie obronnym @Check[reflex|dc:18|traits:damaging-effect], otrzymuje połowę obrażeń i przetacza się w losowym kierunku poza zasięg zagrożenia. Przy krytycznym sukcesie nie otrzymuje obrażeń i może wybrać kierunek.</p>"
                 }
             }
         },
         "Princess Sunset": {
-            "name": "Księżniczka Sunset",
-            "acDetails": "KP 13 kiedy Popsuty",
+            "name": "Księżniczka Zachodu Słońca",
+            "acDetails": "KP 13 po uszkodzeniu",
             "items": {
                 "Headbutt": {
                     "name": "Uderzenie Głową"
                 },
                 "Construct Armor (Hardness 5)": {
                     "name": "Pancerz Konstruktu (Twardość 5)",
-                    "description": "<p>Podobnie jak zwykłe przedmioty, ożywiony koń na biegunach posiada Twardość. Redukuje ona wszelkie obrażenia, które koń otrzymuje, o wartość równą Twardości. Gdy Punkty Wytrzymałości ożywionego konia na biegunach zostaną zredukowane do mniej niż połowy lub natychmiast po otrzymaniu obrażeń w wyniku trafienia krytycznego, konstrukcja jego pancerza pęka, a Klasa Pancerza zostaje zredukowana do 13.</p>"
+                    "description": "<p>Podobnie jak zwykłe przedmioty ożywiony koń na biegunach ma Twardość. Wszystkie otrzymywane przez niego obrażenia zmniejszają się o wartość jego Twardości. Gdy liczba PW konia spadnie poniżej połowy lub gdy otrzyma on obrażenia od trafienia krytycznego, jego pancerz konstruktu natychmiast pęka, a Klasa Pancerza spada do 13.</p>"
                 },
                 "Trample": {
                     "name": "Tratowanie",
-                    "description": "<p>Księżniczka Sunset Biegnie z podwojoną Szybkością i może przemieszczać się przez pola istot o rozmiarze Małym lub mniejszym, tratując każdą istotę, na której pole wejdzie. Księżniczka Sunset może próbować stratować tę samą istotę tylko raz podczas jednego użycia Tratowania. Potwór zadaje obrażenia równe Atakowi Uderzeniem Głowy, ale tratowane istoty mogą wykonać podstawowy rzut obronny na Refleks @Check[reflex|dc:14|basic].</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>"
+                    "description": "<p>Księżniczka Zachodu Słońca wykonuje Bieg na odległość do dwukrotności swojej Szybkości. Może przy tym przechodzić przez pola Małych lub mniejszych stworzeń, tratując każde stworzenie, na którego pole wejdzie. Przy jednym użyciu Tratowania może próbować stratować dane stworzenie tylko raz. Zadaje obrażenia jak przy Ataku głową, ale każde tratowane stworzenie może wykonać @Check[reflex|dc:14|basic].</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>"
                 }
             }
         },
         "Scented Candle Homunculus": {
-            "name": "Scented Candle Homunculus",
-            "blurb": "Variant homunculus",
-            "languagesDetails": "can't speak any language; master link",
+            "name": "Homunkulus ze Świecy Zapachowej",
+            "blurb": "Wariant homunkulusa",
+            "languagesDetails": "nie mówi w żadnym języku, więź z panem",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
                 },
                 "Wax Glob": {
-                    "name": "Wax Glob"
+                    "name": "Grudka Wosku"
                 },
                 "Master Link": {
                     "name": "Więź z Panem",
-                    "description": "<p>A homunculus can't speak, but it is telepathically linked to its creator. It can share information back and forth, including its master's knowledge and everything the homunculus hears. The range of this link is 1,500 feet. The homunculus adopts the same alignment as its creator and is utterly faithful. If the homunculus is destroyed, the master takes @Damage[2d10[mental]] damage. If the master is slain, the homunculus becomes mindless, claims its current location as its lair, and instinctively attacks anyone who comes near.</p>"
+                    "description": "<p>Homunkulus nie potrafi mówić, lecz łączy go ze stwórcą więź telepatyczna. Oboje mogą przekazywać sobie informacje, w tym wiedzę pana i wszystko, co usłyszy homunkulus. Zasięg więzi wynosi 1 500 stóp. Homunkulus przyjmuje charakter swojego stwórcy i jest mu bezgranicznie wierny. Jeśli homunkulus zostanie zniszczony, jego pan otrzymuje @Damage[2d10[mental]] obrażeń. Gdy pan zginie, homunkulus staje się bezrozumny, obiera sobie za leże miejsce, w którym się znajduje, i instynktownie atakuje każdego, kto się zbliży.</p>"
                 },
                 "Perfume Aura": {
-                    "name": "Perfume Aura",
-                    "description": "<p>5 feet. The scented candle homunculus's fragrance of lavender is overwhelmingly intense. Any creature other than the homunculus's master who enters the aura must attempt a @Check[fortitude|dc:15] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is temporarily immune to the homunculus's aura for 24 hours.</p>\n<p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}.</p>\n<p><strong>Critical Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} for 1 round and sickened 1.</p>"
+                    "name": "Aura Perfum",
+                    "description": "<p>5 stóp. Homunkulus ze świecy zapachowej roztacza oszałamiająco silny zapach lawendy. Każde stworzenie oprócz jego pana, które wejdzie w aurę, musi wykonać rzut obronny @Check[fortitude|dc:15].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Stworzenie zyskuje tymczasową niewrażliwość na aurę homunkulusa na 24 godziny.</p>\n<p><strong>Sukces</strong> Efekt nie działa na stworzenie.</p>\n<p><strong>Porażka</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} na 1 rundę oraz stan Mdłości 1.</p>"
                 },
                 "Dunk in Wax": {
-                    "name": "Dunk in Wax",
-                    "description": "<p>A scented candle homunculus who is adjacent to the large wax cauldron can dunk itself in wax, healing @Damage[2d6[healing]] damage.</p>"
+                    "name": "Zanurzenie w Wosku",
+                    "description": "<p>Homunkulus ze świecy zapachowej, który sąsiaduje z dużym kotłem pełnym wosku, może się w nim zanurzyć, by odzyskać @Damage[2d6[healing]] PW.</p>"
                 }
             }
         },
@@ -1088,7 +1088,7 @@
                 "deception": {
                     "special": {
                         "0": {
-                            "label": "do naśladowania"
+                            "label": "do Naśladowania"
                         }
                     }
                 }
@@ -1096,7 +1096,7 @@
             "items": {
                 "Key Ring": {
                     "name": "Pęk Kluczy",
-                    "gmNote": "<p>Carried by Auldegrund's simulacrum.</p>"
+                    "gmNote": "<p>Nosi go przy sobie symulakrum Auldegrunda.</p>"
                 },
                 "TqC1uaMbn5081Gzl": {
                     "name": "Młot Bojowy"
@@ -1104,27 +1104,27 @@
             }
         },
         "Soulbound Guardian": {
-            "name": "Soulbound Guardian",
+            "name": "Strażnik ze Związaną Duszą",
             "items": {
                 "Fist": {
                     "name": "Pięść"
                 },
                 "Personality Fragments": {
                     "name": "Fragmenty Osobowości",
-                    "description": "<p>A soulbound guardian shares fragments of its donor soul's personality, though none of that creature's memories. This causes a soulbound guardian to match a strong personality trait of its donor soul. Because of its soul sliver, a soulbound guardian is not immune to spirit as most constructs are.</p>"
+                    "description": "<p>Strażnik ze związaną duszą przejmuje część osobowości dawcy duszy, ale żadnych jego wspomnień. Przejawia przez to jedną z wyrazistych cech charakteru dawcy. Ponieważ nosi w sobie cząstkę duszy, w przeciwieństwie do większości konstruktów nie jest niewrażliwy na obrażenia duchowe.</p>"
                 },
                 "Mannequin": {
-                    "name": "Mannequin",
-                    "description": "<p>Until the next time it acts, the soulbound guardian appears to be a harmless mannequin. It has an automatic result of 30 on Deception checks and DCs to pass as a mannequin.</p>"
+                    "name": "Manekin",
+                    "description": "<p>Do chwili, gdy ponownie podejmie działanie, strażnik ze związaną duszą wygląda jak niegroźny manekin. Wynik jego testów Oszustwa i ST Oszustwa na potrzeby udawania manekina automatycznie wynoszą 30.</p>"
                 },
                 "Splitsoul": {
-                    "name": "Splitsoul",
-                    "description": "<p><strong>Frequency</strong> once per day</p><hr /><p><strong>Effect</strong> The soulbound guardian lends some of the energy animating it to other inanimate objects in the area. Three Small items or pieces of furniture within 60 feet come to life for 1 minute. These objects have the minion trait, though all the objects can act when the soulbound guardian uses a single action to issue them commands. The soulbound guardian can also issue commands to each object as part of using this ability.</p>\n<p>Each object animated in this way has a Speed of 20 feet and can make an unarmed melee Strike at +11 that deals @Damage[(1d6+3)[bludgeoning]] damage. In addition, each object has an AC of 16, a Hardness of 3, and 14 Hit Points.</p>"
+                    "name": "Podział Duszy",
+                    "description": "<p><strong>Częstotliwość</strong> raz dziennie</p><hr /><p><strong>Efekt</strong> Strażnik ze związaną duszą przekazuje część ożywiającej go energii innym, nieożywionym przedmiotom w obszarze. Trzy Małe przedmioty lub meble w promieniu 60 stóp ożywają na 1 minutę. Mają cechę sługus, ale wystarczy, że strażnik poświęci jedną akcję na wydanie rozkazów, by wszystkie mogły działać. Może też wydać każdemu z nich rozkaz w ramach użycia tej zdolności.</p>\n<p>Każdy tak ożywiony przedmiot ma Szybkość 20 stóp i może wykonać Atak wręcz bez broni z modyfikatorem +11, zadający @Damage[(1d6+3)[bludgeoning]] obrażeń. Ponadto każdy przedmiot ma KP 16, Twardość 3 i 14 PW.</p>"
                 }
             }
         },
         "Splitsoul Object": {
-            "name": "Splitsoul Object",
+            "name": "Przedmiot z Cząstką Duszy",
             "items": {
                 "Object": {
                     "name": "Przedmiot"
@@ -1139,13 +1139,13 @@
                 },
                 "Pack Attack": {
                     "name": "Grupowy Atak",
-                    "description": "<p>Ataki wypchanego psa zadają 1k4 dodatkowych obrażeń istotom znajdującym się w zasięgu dwóch sojuszników wypchanego psa.</p>"
+                    "description": "<p>Ataki wypchanego psa zadają dodatkowe 1k4 obrażeń stworzeniom w zasięgu dwóch jego sojuszników.</p>"
                 }
             }
         },
         "Vilm": {
             "name": "Vilm",
-            "blurb": "Variant jinkin ripclaw",
+            "blurb": "Wariant jinkina rozpruwacza",
             "skills": {
                 "crafting": {
                     "special": {
@@ -1164,14 +1164,14 @@
                     "description": "<p>Najprostsza magia jest na twoje usługi. Dopóki Podtrzymujesz zaklęcie, możesz wywoływać proste efekty magiczne. Przy każdym Podtrzymaniu wybierz jedną z czterech możliwości.</p>\n<ul>\n<li><strong>Gotowanie</strong> Ochłodź, ogrzej lub przypraw 1 funt nieożywionej materii.</li>\n<li><strong>Unoszenie</strong> Powoli unieś na wysokość 1 stopy nad podłoże przedmiot o lekkiej lub znikomej Masie, którego nikt nie trzyma ani nie nosi.</li>\n<li><strong>Tworzenie</strong> Z zastygłej magicznej substancji stwórz tymczasowy przedmiot o znikomej Masie. Wygląda topornie i sztucznie, a przy tym jest wyjątkowo kruchy. Nie może służyć jako narzędzie, broń ani komponent zaklęcia.</li>\n<li><strong>Porządki</strong> Zmień kolor przedmiotu o lekkiej lub znikomej Masie, wyczyść go albo zabrudź. Oddziaływanie na przedmiot o Masie 1 wymaga 10 rund koncentracji, a na cięższy przedmiot – 1 minuty na każdą jednostkę Masy.</li>\n</ul>\n<p>Kuglarstwo nie może zadawać obrażeń ani wywoływać niekorzystnych stanów. Poza wymienionymi wyżej wyjątkami wszelkie faktyczne zmiany w przedmiocie utrzymują się tylko tak długo, jak długo Podtrzymujesz zaklęcie.</p>"
                 },
                 "IwDJy9E3HcmIRFRG": {
-                    "name": "Pincer Claw"
+                    "name": "Szczypce"
                 },
                 "Boots of Elvenkind": {
                     "name": "Buty Elfiego Ludu",
-                    "gmNote": "<p>These <em>boots of elvenkind</em> have a special jinkin‑made curse to punish anyone who would dare to steal them from Vilm. If anyone wears these boots without a pair of red wool socks underneath them, with every step they experience the sensation of walking with a rock in their shoe. No matter how much they search for the offending rock, however, they'll never find it. When a wearer without red socks Activates the boots, they constrict painfully around their feet, dealing @Damage[2d10[bludgeoning]] damage (@Check[fortitude|dc:18|basic] save).</p>"
+                    "gmNote": "<p>Jinkin nałożył na te <em>buty elfiego ludu</em> specjalną klątwę, by ukarać każdego, kto ośmieli się ukraść je Vilmowi. Kto włoży buty bez pary czerwonych wełnianych skarpet, przy każdym kroku poczuje, jakby miał w bucie kamyk. Choćby nie wiem jak długo go szukał, nigdy go nie znajdzie. Gdy ktoś bez czerwonych skarpet Aktywuje buty, te boleśnie zaciskają się na stopach i zadają @Damage[2d10[bludgeoning]] obrażeń (@Check[fortitude|dc:18|basic]).</p>"
                 },
                 "CVjUFBRBNFzzyeUM": {
-                    "name": "Pincer Claw"
+                    "name": "Szczypce"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -1180,23 +1180,23 @@
                     "name": "Krótki Łuk"
                 },
                 "Rip Flesh": {
-                    "name": "Rip Flesh",
-                    "description": "<p><strong>Requirements</strong> A jinkin has a creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} with their pincer claw</p>\n<hr />\n<p><strong>Effect</strong> The jinkin forcefully pulls the pincer claw out of the creature, ripping flesh and cackling in sadistic glee. The creature takes @Damage[1d8[piercing]] damage and is no longer grabbed.</p>"
+                    "name": "Rozdarcie Ciała",
+                    "description": "<p><strong>Wymagania</strong> Jinkin trzyma w szczypcach stworzenie ze stanem @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}.</p>\n<hr />\n<p><strong>Efekt</strong> Jinkin z sadystyczną uciechą zanosi się chichotem i gwałtownie wyrywa szczypce z ciała stworzenia, rozszarpując mu tkanki. Stworzenie otrzymuje @Damage[1d8[piercing]] obrażeń i traci stan Pochwycony.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Jinkin zadaje 1k6 dodatkowych obrażeń precyzyjnych @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} istotom.</p>"
+                    "description": "<p>Jinkin zadaje stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dodatkowe 1k6 obrażeń precyzyjnych.</p>"
                 },
                 "Tinker": {
-                    "name": "Majsterkowicz",
-                    "description": "<p>Grupa sześciu jinkinów może pracować razem przez godzinę, aby obłożyć przedmiot klątwą w zasięgu 60 stóp. Proces ten jest długotrwały, ale nie rzuca się w oczy i może zostać wykonany podczas @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrycia}. Jinkinowie wolą używać tej umiejętności na magicznych przedmiotach. Klątwa sprawia, że przedmiot jest zawodny (@Check[flat|dc:5] lub strata akcji na Interakcję lub Aktywację przedmiotu), dodaje dziwaczne wymagania do użycia przedmiotu lub nakłada inną klątwę podobnego kalibru.</p>"
+                    "name": "Majsterkowanie",
+                    "description": "<p>Sześć jinkinów może wspólnie przez godzinę pracować nad tym, by z odległości do 60 stóp nałożyć klątwę na przedmiot. Choć zajmuje to sporo czasu, nie rzuca się w oczy i jest możliwe nawet w trakcie @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrywania}. Jinkiny najchętniej używają tej zdolności na magicznych przedmiotach. Klątwa sprawia, że przedmiot staje się zawodny (by nie zmarnować akcji Interakcji z przedmiotem lub jego Aktywacji, trzeba odnieść sukces w teście @Check[flat|dc:5]), wprowadza dziwaczny warunek jego użycia albo ma inne, równie dotkliwe działanie.</p>"
                 }
             }
         },
         "Yrdris, Master of the Fanespire": {
-            "name": "Yrdris, Master of the Fanespire",
+            "name": "Yrdris, Władca Fanespire",
             "tokenName": "Yrdris",
-            "publicNotes": "<p>Zwiększone rozmiary i moc olbrzymich ożywionych posągów sprawiają, że są one najbardziej przydatne w dużych skarbcach, przestronnych komnatach lub na zewnątrz. Zadania wykraczające poza ich możliwości zazwyczaj wymagają bardziej zaawansowanej konstrukcji, a nie ożywionego obiektu.</p>\n<hr />\n<p>Dzięki imitacji życia, zyskanej poprzez rytuały lub inną tajemniczą magię, ożywione przedmioty przybierają różne formy i pełnią rozmaite funkcje. Wiele z tych stworzeń służy jako strażnicy, zaskakując nieświadomych poszukiwaczy przygód nagłym atakiem. Inne z kolei pełnią rolę niegroźnych rozrywek dla wyjątkowo bogatych, jako prości służący stworzeni do wykonywania niewdzięcznych prac i tym podobnych czynności.</p>",
+            "publicNotes": "<p>Olbrzymie ożywione posągi ze względu na rozmiary i siłę najlepiej sprawdzają się w rozległych skarbcach, przestronnych komnatach lub pod gołym niebem. Do zadań przekraczających ich możliwości potrzeba zwykle konstruktu bardziej zaawansowanego niż ożywiony przedmiot.</p>\n<hr />\n<p>Przedmioty, którym rytuały lub inna osobliwa magia dały pozory życia, przybierają rozmaite postacie i służą wielu celom. Poniżej przedstawiono kilka typowych ożywionych przedmiotów. Wiele z tych stworzeń pełni straż, zaskakując niczego niepodejrzewających poszukiwaczy przygód nagłym atakiem. Inne dostarczają rozrywki krezusom, służą jako prości pomocnicy do drobnych prac i pełnią podobne funkcje.</p>",
             "acDetails": "(22 po uszkodzeniu), pancerz konstruktu",
             "items": {
                 "Arcane Prepared Spells": {
@@ -1221,7 +1221,7 @@
         "Zikritrax": {
             "name": "Zikritrax",
             "publicNotes": "<p>Potężne smoki adamantynowe to jeden z kilku rodzajów smoków gwiezdnych metali. Dzięki wrodzonej magii, która przez nie przepływa, ich ciała przyciągają określone metale jak magnesy. U niektórych gwiezdne metale wręcz samoistnie wyrastają na ciele. Smoki adamantynowe przychodzą na świat z twardymi łuskami, które z wiekiem w naturalny sposób ustępują miejsca grubszym i jeszcze twardszym płytom z adamantyny. Zwykle są niezłomne i lojalne. Gdy raz obiorą sobie cel, niemal nie sposób skłonić ich do zmiany zdania.</p>\n<hr />\n<p>Smoki przybierają niezliczone postacie. Wiele z nich ma magiczne zdolności lub związki z magią. Niektóre czerpią z magii więcej mocy niż inne i pod jej długotrwałym wpływem rozwijają nowe zdolności lub zmieniają budowę ciała. Z wiekiem, w miarę jak zacieśnia się ich więź z magicznymi źródłami własnego pochodzenia, rosną w siłę. Uczeni spierają się o klasyfikację tych smoków. Jedni wolą nazwę „smoki magiczne”, inni ze względu na ich związek z konkretnymi tradycjami magicznymi nazywają je „smokami tradycji”. Niezależnie od nazwy smoki te mają kilka cech wspólnych. Potrafią czerpać z magicznych energii, z wiekiem stają się potężniejsze i sprytniejsze, a przy tym chętnie gromadzą ogromne skarby i bogactwa.</p>",
-            "blurb": "Variant adult adamantine dragon",
+            "blurb": "Wariant dorosłego smoka adamantynowego",
             "allSavesBonus": "premia statusowa +2 do wszystkich rzutów obronnych przeciwko magii pierwotnej",
             "items": {
                 "Jaws": {
@@ -1237,14 +1237,14 @@
                     "name": "Kamień"
                 },
                 "Tremorsense (Imprecise) 90 feet": {
-                    "name": "Wyczucie Drgań (Nieprecyzyjne) 90 stóp"
+                    "name": "Wyczucie Drgań (nieprecyzyjne) 90 stóp"
                 },
                 "+2 Status to All Saves vs. Primal": {
                     "name": "Premia statusowa +2 do wszystkich rzutów obronnych przeciwko magii pierwotnej"
                 },
                 "Abandon Armor": {
                     "name": "Porzucenie Pancerza",
-                    "description": "<p>Once Zikritrax is reduced to fewer than half his Hit Points, his resistance is reduced by 10 and he gains a +10 circumstance bonus to his Speeds.</p>"
+                    "description": "<p>Gdy liczba PW Zikritraxa spada poniżej połowy, jego odporność maleje o 10, a on zyskuje premię okolicznościową +10 do swoich Szybkości.</p>"
                 },
                 "Frightful Presence": {
                     "name": "Przerażająca Obecność",
@@ -1252,7 +1252,7 @@
                 },
                 "Resilient Form": {
                     "name": "Odporna Forma",
-                    "description": "<p><strong>Trigger</strong> Zikritrax is critically hit with a weapon or unarmed attack</p><hr /><p><strong>Effect</strong> The dragon's tough scales ward off deadly attacks. The dragon attempts a @Check[flat|dc:17]. On a success, the triggering attack becomes a normal hit.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Zikritrax zostaje trafiony krytycznie bronią lub atakiem bez broni.</p><hr /><p><strong>Efekt</strong> Twarde łuski smoka chronią go przed śmiercionośnymi atakami. Smok wykonuje @Check[flat|dc:17]. Przy sukcesie atak, który wyzwolił reakcję, staje się zwykłym trafieniem.</p>"
                 },
                 "Adamantine Body": {
                     "name": "Adamantynowe Ciało",
@@ -1260,23 +1260,23 @@
                 },
                 "Avalanche Breath": {
                     "name": "Zionięcie Lawiną",
-                    "description": "<p>Zikritrax belches a mass of boulders that deals @Damage[11d8[bludgeoning]|options:area-damage] damage in a @Template[type:cone|distance:40] (@Check[reflex|dc:33|basic] save). He can't use Avalanche Breath again for [[/gmr 1d4 #Recharge Avalanche Breath]]{1d4 rounds}.</p>"
+                    "description": "<p>Zikritrax wyrzuca z paszczy lawinę głazów, zadając @Damage[11d8[bludgeoning]|options:area-damage] obrażeń w obszarze @Template[type:cone|distance:40] (@Check[reflex|dc:33|basic]). Nie może ponownie użyć Zionięcia Lawiną przez [[/gmr 1d4 #Odnowienie Zionięcia Lawiną]]{1k4 rund}.</p>"
                 },
                 "Burrowing Pounce": {
                     "name": "Doskok spod Ziemi",
-                    "description": "<p><strong>Requirements</strong> Zikritrax is burrowed</p><hr /><p><strong>Effect</strong> Zikritrax Burrows, then Leaps out of the ground, landing at a point within 25 feet. Zikritrax makes a melee Strike against a creature within reach when he lands. If the Strike is a critical hit, the target is knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
+                    "description": "<p><strong>Wymagania</strong> Zikritrax jest zagrzebany w ziemi.</p><hr /><p><strong>Efekt</strong> Zikritrax wykonuje Przekopywanie, po czym Skok spod ziemi i ląduje w wybranym miejscu w promieniu 25 stóp. Po wylądowaniu wykonuje Atak wręcz przeciwko stworzeniu w zasięgu. Przy trafieniu krytycznym cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
                 },
                 "Draconic Frenzy": {
                     "name": "Smoczy Szał",
-                    "description": "<p>Zikritrax makes two claw Strikes and one tail Strike in any order.</p>"
+                    "description": "<p>Zikritrax wykonuje w dowolnej kolejności dwa Ataki pazurem i jeden Atak ogonem.</p>"
                 },
                 "Draconic Momentum": {
                     "name": "Smoczy Impet",
-                    "description": "<p>Zikritrax recharges his Avalanche Breath whenever he scores a critical hit with a Strike.</p>"
+                    "description": "<p>Ilekroć Zikritrax trafi krytycznie Atakiem, odnawia Zionięcie Lawiną.</p>"
                 },
                 "Rock Tunneler": {
                     "name": "Drążenie w Skale",
-                    "description": "<p>Zikritrax can burrow through solid stone at a Speed of 20 feet. He can leave a tunnel if he desires, but he usually doesn't.</p>"
+                    "description": "<p>Zikritrax może przekopywać się przez litą skałę ze Szybkością 20 stóp. Może pozostawić za sobą tunel, jeśli zechce, ale zwykle tego nie robi.</p>"
                 },
                 "Swallow Whole": {
                     "name": "Połknięcie w Całości",

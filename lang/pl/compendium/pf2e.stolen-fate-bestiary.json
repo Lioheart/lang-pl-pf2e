@@ -598,7 +598,7 @@
                     "description": "<p>Zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.1xbFBQDRs0hT5xZ9]{Strzaskanie} działa na szklanego golema tak, jakby był przedmiotem bez nadzoru.</p>"
                 },
                 "Dazzling Brilliance": {
-                    "name": "Olśniewający Blask",
+                    "name": "Oślepiający Blask",
                     "description": "<p>The crystal sentinel creates waves of scintillating luminosity that cast bright light in a @Template[emanation|distance:120] (and dim light for the next 120 feet). The light lasts until the start of the crystal sentinel's next turn, after which the crystal sentinel can't use Dazzling Brilliance for [[/gmr 1d4 #Recharge Dazzling Brilliance]]{1d4 rounds}. A creature caught within the bright light or that enters the bright light must attempt a @Check[will|dc:33] save.</p>\n<p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} for 1 round.</p>\n<p><strong>Critical Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} for 1 round, and then dazzled for an additional 4 rounds. While the creature remains dazzled, it's also @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} (this additional effect has the emotion and mental traits).</p>"
                 }
             }
@@ -2555,7 +2555,7 @@
                     "description": "<p>A creature other than an animal or plant hit by an oppali's vine Strike must attempt a @Check[fortitude|dc:29] saving throw twice, taking the lower result as the actual result.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected and is temporarily immune to Drain Luck for 24 hours.</p>\n<p><strong>Success</strong> The creature takes @Damage[2d6[poison]] damage. Until the start of the creature's next turn, the creature must roll twice and take the worse result on all checks.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.c00YBD9y6ANnjTdF]{Effect: Drain Luck (Success)}</p>\n<p><strong>Failure</strong> The creature takes @Damage[2d6[persistent,poison]] damage. For 1 round, the creature must roll twice and take the worse result on all checks.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.iiUIZj9xW79GE3U2]{Effect: Drain Luck (Failure)}</p>\n<p><strong>Critical Failure</strong> The creature takes @Damage[4d6[persistent,poison]] damage. For 1 minute, the creature must roll twice and take the worse result on all checks.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.E3TwqqTQwbTRQBrn]{Effect: Drain Luck (Critical Failure)}</p>"
                 },
                 "Trumpet Blast": {
-                    "name": "Trumpet Blast",
+                    "name": "Dźwięk Trąby",
                     "description": "<p>The oppali emits a massive blast of discordant noise that deals @Damage[9d8[sonic]|options:area-damage] damage to creatures within a @Template[cone|distance:60] (@Check[fortitude|dc:29|basic|options:area-effect,inflicts:deafened]). Creatures who fail the save are also @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} for 1 round. The oppali can't use its Trumpet Blast again for [[/gmr 1d4 #Recharge Trumpet Blast]]{1d4 rounds} or until it takes at least 20 points of sonic damage from a single source (whichever comes first).</p>"
                 }
             }
@@ -2611,7 +2611,7 @@
                     "name": "Macka"
                 },
                 "Ventral Tube": {
-                    "name": "Ventral Tube"
+                    "name": "Rurka Brzuszna"
                 },
                 "Attack of Opportunity (Tentacle Only)": {
                     "name": "Atak Okazyjny (tylko macką)"
@@ -2629,12 +2629,12 @@
                     "description": "<p>This disease and any damage from it can't be healed until this curse is removed. As the disease progresses, the creature's flesh grows leathery, while a foul-smelling oily layer spreads from painful splits in the dried skin. A creature killed by oil rot melts into a puddle of foul-smelling oil and can be resurrected only by a 7th-rank resurrect ritual or similar magic</p>\n<p><strong>Saving Throw</strong> @Check[fortitude|dc:33]</p>\n<p><strong>Stage 1</strong> carrier with no ill effect (1 minute)</p>\n<p><strong>Stage 2</strong> @Damage[10d6[void]] damage and @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} (1 day)</p>"
                 },
                 "Tentacle Stab": {
-                    "name": "Tentacle Stab",
-                    "description": "<p><strong>Frequency</strong> once per round</p>\n<hr />\n<p><strong>Effect</strong> The quoppopak makes two tentacle Strikes against the same creature. These Strikes deal piercing damage instead of bludgeoning, and the quoppopak can't @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr]{Grab} with them. Its multiple attack penalty doesn't increase until after both attacks.</p>"
+                    "name": "Pchnięcie Mackami",
+                    "description": "<p><strong>Częstotliwość</strong> raz na rundę</p>\n<hr />\n<p><strong>Efekt</strong> Quoppopak wykonuje dwa Ataki macką przeciwko temu samemu stworzeniu. Ataki te zadają obrażenia kłute zamiast obuchowych i nie pozwalają quoppopakowi użyć zdolności @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr]{Złapanie}. Jego kara za wielokrotny atak wzrasta dopiero po wykonaniu obu ataków.</p>"
                 },
                 "Water Glide": {
-                    "name": "Wodny Ślizg",
-                    "description": "<p>The quoppopak can stand and move on the surface of water or other liquids without falling through. It can go underwater if it wishes, but it must @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Pływanie} to do so.</p>"
+                    "name": "Ślizg po Wodzie",
+                    "description": "<p>Quoppopak może stać i poruszać się po powierzchni wody lub innych cieczy, nie zapadając się w nie. Jeśli chce, może się zanurzyć, ale wymaga to akcji @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Pływanie}.</p>"
                 }
             }
         },
@@ -2834,7 +2834,7 @@
                 },
                 "Bloodline Magic": {
                     "name": "Magia Linii Krwi",
-                    "description": "<p>When Raven casts a bloodline spell, she gains @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Concealment} for 1 round, but can't use it to @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrywanie}.</p>"
+                    "description": "<p>Gdy Raven rzuca zaklęcie linii krwi, zyskuje @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięcie} na 1 rundę, ale nie może wykorzystać tego przysłonięcia do wykonania akcji @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrywanie}.</p>"
                 },
                 "Harrow Burst": {
                     "name": "Harrow Burst",
@@ -3368,10 +3368,10 @@
                 "Disrupting Weapons": {
                     "name": "Disrupting Weapons",
                     "description": "<p>You infuse weapons with vitality energy. Attacks with these weapons deal an extra 1d4 vitality damage to undead.</p>\n<hr />\n<p><strong>Heightened (3rd)</strong> The damage increases to 2d4 damage.</p>\n<p><strong>Heightened (5th)</strong> Target up to three weapons, and the damage increases to 3d4 damage.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.X7RD0JRxhJV9u2LC]{Spell Effect: Disrupting Weapons}</p>",
-                    "target": "up to two weapons, each of which must be wielded by you or a willing ally, or else unattended",
+                    "target": "do dwóch sztuk broni, z których każda musi być bez nadzoru albo w rękach twoich lub chętnego sojusznika",
                     "heightening": {
                         "5": {
-                            "target": "up to three weapons, each of which must be wielded by you or a willing ally, or else unattended"
+                            "target": "do trzech sztuk broni, z których każda musi być bez nadzoru albo w rękach twoich lub chętnego sojusznika"
                         }
                     }
                 },
@@ -3441,7 +3441,7 @@
                 },
                 "Weapon Surge": {
                     "name": "Wzmocniona Broń",
-                    "description": "<p>Holding your weapon aloft, you fill it with divine energy.</p>\n<p>On your next Strike with that weapon before the start of your next turn, you gain a +1 status bonus to the attack roll and the weapon deals an additional die of damage.</p>\n<p>If the weapon has a striking rune, this instead increases the number of dice from the striking rune by 1 (to a maximum of 3 extra weapon dice).</p>\n<p>If the target weapon leaves your possession, weapon surge immediately ends.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.qlz0sJIvqc0FdUdr]{Spell Effect: Weapon Surge}</p>"
+                    "description": "<p>Unosisz broń i napełniasz ją boską energią.</p>\n<p>Przy następnym Ataku tą bronią przed początkiem swojej następnej tury zyskujesz premię statusową +1 do rzutu na atak, a broń zadaje dodatkową kość obrażeń.</p>\n<p>Jeśli na broni widnieje runa uderzeń, zamiast tego liczba kości zapewnianych przez runę wzrasta o 1 (maksymalnie do 3 dodatkowych kości obrażeń broni).</p>\n<p>Zaklęcie Wzmocniona Broń natychmiast się kończy, gdy broń przestaje być w twoim posiadaniu.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.qlz0sJIvqc0FdUdr]{Efekt Zaklęcia: Wzmocniona Broń}</p>"
                 },
                 "41XCv8P4PnillpYy": {
                     "name": "Długi Miecz",
@@ -5342,7 +5342,7 @@
         },
         "Vehanezhad": {
             "name": "Vehanezhad",
-            "publicNotes": "<p>Good-natured but vain, crystal dragons are beautiful creatures with brilliant hides made of multicolored crystal and gemstone. Their beauty is a source of great pride but is also something of a weakness, as crystal dragons are easily angered by insults about their appearance. Despite their relatively benign natures when compared to other true dragons, crystal dragons can be short tempered and prone to finding insults where none were intended. Although their opinions are changeable, crystal dragons prefer orderly environments and are not fond of sudden interruptions or distractions.</p>\n<p>Crystal dragons build their lairs in underground grottoes, where they cultivate environments of great beauty. Their exacting standards and vivid imaginations mean that they are always working to improve the appearance or layout of some part of their lair. These lairs are unique to each individual crystal dragon, but there are always plenty of reflective surfaces that allow the dragon to observe their own appearance. These range from crystals to reflecting pools to finely crafted mirrors, which are arranged throughout the lair in a pleasing array. Gifts of well-crafted or magical mirrors are an excellent way to curry favor with a crystal dragon.</p>\n<p>Although crystal dragons are easily distracted by their sparkling collections or their vanity, they remain good-hearted creatures at the core and make friends quickly. While a crystal dragon tends to find evil creatures uncouth and unpleasant, any other nearby denizen or inhabitant of their home could become fast friends or beloved pets, depending upon the creature's capacity for conversation (and for providing the frequent praise and compliments that crystal dragons hunger for).</p>",
+            "publicNotes": "<p>Dobroduszne, lecz próżne kryształowe smoki to piękne stworzenia o lśniącej skórze z wielobarwnych kryształów i drogich kamieni. Uroda napawa je wielką dumą, ale jest też ich słabym punktem. Wystarczy obraźliwa uwaga o wyglądzie, by rozgniewać kryształowego smoka. Choć w porównaniu z innymi smokami właściwymi są dość łagodne, bywają porywcze i skłonne doszukiwać się zniewag tam, gdzie nikt nie miał ich na myśli. Mimo zmienności poglądów kryształowe smoki lubią porządek w swoim otoczeniu i nie znoszą, gdy ktoś niespodziewanie im przerywa lub odwraca ich uwagę.</p>\n<p>Kryształowe smoki urządzają leża w podziemnych grotach, gdzie tworzą przepiękne otoczenie. Wysokie wymagania i bujna wyobraźnia sprawiają, że nieustannie pracują nad upiększeniem lub zmianą wystroju jakiegoś zakątka leża. Każdy kryształowy smok urządza je po swojemu, lecz zawsze jest tam mnóstwo lustrzanych powierzchni, w których może się przeglądać. Kryształy, spokojne tafle sadzawek i misternie wykonane zwierciadła rozmieszcza po całym leżu w miłych dla oka układach. Podarowanie pięknie wykonanego lub magicznego zwierciadła to doskonały sposób na zaskarbienie sobie przychylności kryształowego smoka.</p>\n<p>Choć lśniące kolekcje i własna próżność łatwo rozpraszają kryształowe smoki, w głębi serca są one dobre i szybko nawiązują przyjaźnie. Złe istoty kryształowy smok uważa zwykle za nieokrzesane i niemiłe, lecz każdy inny sąsiad lub mieszkaniec jego leża może szybko zostać bliskim przyjacielem albo ukochanym pupilem. Wszystko zależy od tego, na ile stworzenie potrafi prowadzić rozmowę (i jak często umie raczyć smoka tak upragnionymi pochwałami i komplementami).</p>",
             "blurb": "Variant crystal dragon great wyrm",
             "allSavesBonus": "premia statusowa +1 do wszystkich rzutów obronnych przeciwko magii",
             "items": {
@@ -5654,7 +5654,7 @@
                     "description": "<p>This functions as the @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.3JOi2cMcGhT3eze1]{Rend} ability, dealing claw damage. In addition, if the target is a living creature with organs and muscle, the interlocutor opens a precise wound. Until the creature is restored to its maximum Hit Points, thus closing the wound, Strikes against the creature deal 1d6 extra precision damage.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.9iL6CeZlmtIuAZOJ]{Effect: Surgical Rend}</p>"
                 },
                 "Brewing Lore": {
-                    "name": "Brewing Lore"
+                    "name": "Wiedza o Piwowarstwie"
                 },
                 "Torture Lore": {
                     "name": "Wiedza o Torturach"
@@ -5826,7 +5826,7 @@
                 },
                 "Instinctual Tinker": {
                     "name": "Instynktowne Majsterkowanie",
-                    "description": "<p>The morlock tinkers with an adjacent construct or mechanical hazard. They attempt a @Check[crafting|defense:fortitude] check against the construct's or hazard's Fortitude DC. The morlock can't succeed if the target's level is more than double the morlock's.</p><hr /><p><strong>Critical Success</strong> The target gains @Damage[4d6[healing]] Hit Points and a +1 circumstance bonus to attack rolls for 1 minute.</p>\n<p><strong>Success</strong> The target gains @Damage[2d6[healing]] Hit Points.</p>\n<p><strong>Critical Failure</strong> The morlock injures itself, taking @Damage[2d6] damage (typically bludgeoning, piercing, or slashing, but potentially a different type at the GM's discretion).</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.TEzLEXBZzNCp6flg]{Effect: Instinctual Tinker (Critical Success)}</p>"
+                    "description": "<p>Morlok majstruje przy sąsiadującym konstrukcie lub zagrożeniu mechanicznym. Wykonuje test @Check[crafting|defense:fortitude] przeciwko ST Wytrwałości konstruktu lub zagrożenia. Morlok nie może odnieść sukcesu, jeśli poziom celu przekracza dwukrotność poziomu morloka.</p><hr /><p><strong>Krytyczny Sukces</strong> Cel zyskuje @Damage[4d6[healing]] PW oraz premię okolicznościową +1 do rzutów ataku na 1 minutę.</p>\n<p><strong>Sukces</strong> Cel zyskuje @Damage[2d6[healing]] PW.</p>\n<p><strong>Krytyczna Porażka</strong> Morlok rani się i otrzymuje @Damage[2d6] obrażeń (zwykle obuchowych, kłutych lub ciętych, ale MG może wybrać inny typ).</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.TEzLEXBZzNCp6flg]{Efekt: Instynktowne Majsterkowanie (Krytyczny Sukces)}</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",

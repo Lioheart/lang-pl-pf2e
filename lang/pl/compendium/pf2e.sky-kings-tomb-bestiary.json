@@ -85,13 +85,13 @@
     "entries": {
         "Alchemist Ivy": {
             "name": "Alchemist Ivy",
-            "publicNotes": "<p>The assassin vine is a carnivorous plant with a voracious appetite. Rather than consuming creatures directly, it creates its own fertilizer by entangling prey and squeezing the life from it. Once the plant has killed a creature, it pulls the carcass over to its roots to feed from the decaying flesh. Although an assassin vine lacks eyes, it can detect and track prey through a combination of using its root systems to detect vibrations through topsoil and its leaves to detect heat changes in the vicinity. Although the assassin vine has no real intelligence, its learned behaviors mimic those of cunning ambush hunters.</p>\n<p>As it is slow moving, the assassin vine typically remains rooted in a single area for as long as it has sufficient prey. Though most often found along woodland trails or swamps, these plants can also be encountered in more rural settlements, poorly tended fields, and vineyards. While assassin vines can't be trained in the classical sense, they can be used as defenses, and woodland-dwelling creatures like goblins and fey have been known to cultivate assassin vines as guardians for less-used routes into their lairs. In such cases, the tenders often seek to make the path more obvious than its disuse would otherwise suggest, while simultaneously working to ensure the bones of the vines' victims are removed to keep their presence a secret, resulting in what appears to be an easy approach to the den but is actually an organic ambush.</p>\n<p>Mature assassin vines grow to 20 feet long and have smaller vines extending off the main trunk that reach from to 5 to 10 feet in length. The smallest of these vines sprout every 6 inches or so; they tend to grow clusters of full leaves and occasionally bear small berries. A recently fed assassin vine can have bunches of plump, blood-red berries that are juicy and tart but leave a slightly unpleasant iron aftertaste, as if from the faint taste of blood from a bitten lip.</p>",
+            "publicNotes": "<p>Zabójcza winorośl to niezwykle żarłoczna roślina mięsożerna. Sama wytwarza sobie nawóz, oplatając ofiarę i dusząc ją w śmiertelnym uścisku. Gdy już zabije stworzenie, wciąga padlinę między korzenie i żywi się rozkładającym się mięsem. Choć nie ma oczu, potrafi wykrywać i śledzić zdobycz. Korzeniami wyczuwa drgania wierzchniej warstwy gleby, a liśćmi zmiany temperatury w otoczeniu. Zabójcza winorośl nie odznacza się prawdziwą inteligencją, lecz wyuczone zachowania upodabniają ją do przebiegłych drapieżników polujących z zasadzki.</p>\n<p>Zabójcza winorośl porusza się powoli, więc zwykle pozostaje zakorzeniona w jednym miejscu, dopóki ma pod dostatkiem zdobyczy. Najczęściej rośnie przy leśnych ścieżkach lub na bagnach, ale można ją też spotkać w wiejskich osadach, na zaniedbanych polach i w winnicach. Choć zabójczej winorośli nie da się wytresować w zwykłym tego słowa znaczeniu, można ją wykorzystać do obrony. Mieszkańcy lasów, tacy jak gobliny i fey, niekiedy sadzą ją na straży rzadziej uczęszczanych dróg do swoich siedzib. Często dbają przy tym o to, by ścieżka sprawiała wrażenie bardziej uczęszczanej, niż jest w istocie. Usuwają też kości ofiar, by ukryć obecność winorośli. Pozornie łatwa droga do kryjówki okazuje się więc żywą zasadzką.</p>\n<p>Dojrzała zabójcza winorośl osiąga długość 20 stóp, a z głównego pnia wyrastają mniejsze pnącza o długości od 5 do 10 stóp. Najdrobniejsze z nich wyrastają mniej więcej co 6 cali. Zwykle porastają je kępy bujnych liści, czasem rodzą też małe jagody. Na niedawno najedzonej winorośli mogą wisieć kiście dorodnych, krwistoczerwonych jagód. Są soczyste i cierpkie, ale pozostawiają w ustach nieco nieprzyjemny, metaliczny posmak, przypominający smak kropli krwi z przygryzionej wargi.</p>",
             "blurb": "Variant Assassin Vine",
             "skills": {
                 "stealth": {
                     "special": {
                         "0": {
-                            "label": "w lasach lub na łąkach"
+                            "label": "w lasach lub na terenach trawiastych"
                         }
                     }
                 }
@@ -108,7 +108,7 @@
                 },
                 "Camouflage": {
                     "name": "Kamuflaż",
-                    "description": "<p>The assassin vine can [[/act hide]] in natural environments even if it doesn't have cover.</p>"
+                    "description": "<p>W naturalnym otoczeniu zabójcza winorośl może wykonać akcję [[/act hide]], nawet jeśli nie ma osłony.</p>"
                 },
                 "Alchemical Resistance": {
                     "name": "Alchemical Resistance",
@@ -120,11 +120,11 @@
                 },
                 "Grasping Foliage": {
                     "name": "Chwytające Liście",
-                    "description": "<p><strong>Trigger</strong> The assassin vine detects a creature within 20 feet via @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.j2wsK6IsW5yMW1jW]{Tremorsense}</p>\n<hr />\n<p><strong>Effect</strong> The assassin vine causes vegetation within a @Template[emanation|distance:20] to writhe for 1 round, turning this area into difficult terrain. When a creature starts its turn in this area, it must attempt a @Check[reflex|dc:20] save. On a failure, it takes a –10-foot circumstance penalty to its Speeds until it leaves the area, and on a critical failure it is also @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} for 1 round. A creature can attempt to @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Uwolnienie} to remove these effects.</p>\n<p>Assassin vines are immune to Grasping Foliage.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Zabójcza winorośl wykrywa stworzenie w promieniu 20 stóp za pomocą @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.j2wsK6IsW5yMW1jW]{Wyczucia Drgań}.</p>\n<hr />\n<p><strong>Efekt</strong> Zabójcza winorośl sprawia, że przez 1 rundę roślinność na obszarze @Template[emanation|distance:20] wije się, zmieniając ten obszar w trudny teren. Stworzenie, które rozpoczyna turę na tym obszarze, musi wykonać rzut obronny @Check[reflex|dc:20]. Przy porażce do chwili opuszczenia obszaru otrzymuje karę okolicznościową –10 stóp do wszystkich Szybkości, a przy krytycznej porażce dodatkowo zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} na 1 rundę. Aby usunąć te efekty, stworzenie może spróbować się @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Uwolnić}.</p>\n<p>Zabójcze winorośle są niewrażliwe na Chwytające Liście.</p>"
                 },
                 "Constrict": {
                     "name": "Zaciskanie",
-                    "description": "<p>@Damage[(1d8+4)[bludgeoning]], @Check[fortitude|dc:20|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
+                    "description": "<p>@Damage[(1d8+4)[bludgeoning]] obrażeń, @Check[fortitude|dc:20|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
                 }
             }
         },
@@ -534,7 +534,7 @@
                 },
                 "Shadow Leap": {
                     "name": "Skok w Cień",
-                    "description": "<p><strong>Requirements</strong> The assassin is in dim light or darkness</p>\n<hr />\n<p><strong>Effect</strong> The assassin vanishes into shadow, appearing in a square of dim light or darkness within 60 feet. If the assassin appears adjacent to a creature, they can Strike that creature, otherwise the assassin can Hide.</p>"
+                    "description": "<p><strong>Wymagania</strong> Zabójca znajduje się w słabym świetle lub ciemności.</p>\n<hr />\n<p><strong>Efekt</strong> Zabójca znika w cieniu i pojawia się na polu w słabym świetle lub ciemności w promieniu 60 stóp. Jeśli pojawi się obok stworzenia, może wykonać przeciwko niemu Atak. W przeciwnym razie może wykonać akcję Ukrywanie.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
@@ -1024,7 +1024,7 @@
                     "name": "Wyczucie Drgań (nieprecyzyjne) 100 stóp"
                 },
                 "Cold Healing": {
-                    "name": "Cold Healing",
+                    "name": "Leczenie Zimnem",
                     "description": "<p>When a glacial worm is in extreme cold or surrounded by ice, it gains fast healing 10. When struck by a magical cold effect, a glacial worm regains Hit Points equal to half the cold damage the effect would otherwise deal.</p>"
                 },
                 "Inexorable": {
@@ -1709,7 +1709,7 @@
         },
         "Hryngar Veteran": {
             "name": "Hryngar Veteran",
-            "publicNotes": "<p>Cutthroats, killers, thieves, and toughs prey upon the vulnerable of society. Directing their activities and keeping them in line are the duties of the gang leader.</p>\n<hr />\n<p>Villains pursue selfish and cruel goals, trampling over anyone foolish or purehearted enough to stand in their way.</p>",
+            "publicNotes": "<p>Rzezimieszki, mordercy, złodzieje i oprychy żerują na słabszych członkach społeczeństwa. Do przywódcy gangu należy kierowanie ich poczynaniami i utrzymywanie ich w ryzach.</p>\n<hr />\n<p>Złoczyńcy dążą do samolubnych i okrutnych celów, depcząc po każdym, kto z głupoty lub dobroci serca ośmieli się stanąć im na drodze.</p>",
             "blurb": "Variant Gang Leader",
             "items": {
                 "Occult Innate Spells": {
@@ -1743,11 +1743,11 @@
                 },
                 "Deny Advantage": {
                     "name": "Pozbawienie Przewagi",
-                    "description": "<p>Lider gangu nie jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dla stworzeń 7. poziomu lub niższych, które są @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryte} @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryte}, flankujące lub atakujące z zaskoczenia.</p>"
+                    "description": "<p>Przywódczyni gangu nie ma stanu @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec stworzeń 7. lub niższego poziomu, które mają stan @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} lub @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty}, flankują ją lub używają Ataku z Zaskoczenia.</p>"
                 },
                 "Evasion": {
                     "name": "Uniki",
-                    "description": "<p>Kiedy przywódca gangu uzyska sukces w rzucie obronnym na Refleks, zamiast tego otrzymuje krytyczny sukces.</p>"
+                    "description": "<p>Gdy przywódczyni gangu uzyskuje sukces w rzucie obronnym na Refleks, zamiast tego uzyskuje krytyczny sukces.</p>"
                 },
                 "Nimble Dodge": {
                     "name": "Zwinny Unik",
@@ -1755,7 +1755,7 @@
                 },
                 "Surprise Attack": {
                     "name": "Atak z Zaskoczenia",
-                    "description": "<p>On the first round of combat, if the gang leader rolls Deception or Stealth for initiative, creatures who haven't acted are @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} to the gang leader.</p>"
+                    "description": "<p>Jeśli w pierwszej rundzie walki przywódczyni gangu użyła Oszustwa lub Ukrycia do rzutu na inicjatywę, stworzenia, które jeszcze nie działały, mają wobec niej stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
                 },
                 "Brutal Rally": {
                     "name": "Zew Furii",
@@ -1763,15 +1763,15 @@
                 },
                 "Gang Up": {
                     "name": "Osaczenie",
-                    "description": "<p>Każdy przeciwnik jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec ataków wręcz przywódcy gangu z powodu flankowania, o ile przeciwnik znajduje się w zasięgu ataku wręcz zarówno przywódcy gangu, jak i jednego z jego sojuszników.</p>"
+                    "description": "<p>Każdy wróg w zasięgu walki wręcz zarówno przywódczyni gangu, jak i co najmniej jednego z jej sojuszników ma z powodu flankowania stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec jej ataków wręcz.</p>"
                 },
                 "Quick Draw": {
                     "name": "Szybkie Dobycie Broni",
-                    "description": "<p>The gang leader @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interacts} to draw a weapon, then Strikes with that weapon.</p>"
+                    "description": "<p>Przywódczyni gangu wykonuje akcję @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interakcja}, by dobyć broni, po czym wykonuje nią Atak.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Lider gangu zadaje dodatkowe 2k6 obrażeń precyzyjnych @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} stworzeniom.</p>"
+                    "description": "<p>Przywódczyni gangu zadaje dodatkowe 2k6 obrażeń precyzyjnych stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
                 },
                 "Underworld Lore": {
                     "name": "Wiedza o Półświatku"
@@ -1892,10 +1892,10 @@
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Jinkin zadaje 1k6 dodatkowych obrażeń precyzyjnych @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} istotom.</p>"
+                    "description": "<p>Jinkin zadaje stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dodatkowe 1k6 obrażeń precyzyjnych.</p>"
                 },
                 "Tinker": {
-                    "name": "Majsterkowicz",
+                    "name": "Majsterkowanie",
                     "description": "<p>Grupa sześciu jinkinów może pracować razem przez godzinę, aby obłożyć przedmiot klątwą w zasięgu 60 stóp. Proces ten jest długotrwały, ale nie rzuca się w oczy i może zostać wykonany podczas @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrycia}. Jinkinowie wolą używać tej umiejętności na magicznych przedmiotach. Klątwa sprawia, że przedmiot jest zawodny (@Check[flat|dc:5] test lub strata akcji na Interakcję lub Aktywację przedmiotu), dodaje dziwaczne wymagania do użycia przedmiotu lub nakłada inną klątwę podobnego kalibru.</p>"
                 }
             }
@@ -2660,7 +2660,7 @@
                 },
                 "Jaws": {
                     "name": "Szczęki",
-                    "description": "<p><strong>Wymagania</strong> Stworzenie jest dla zombie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycone} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładnione}.</p>"
+                    "description": "<p><strong>Wymagania</strong> Zombie trzyma stworzenie ze stanem @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}.</p>"
                 },
                 "Slow": {
                     "name": "Spowolnienie",
@@ -2706,7 +2706,7 @@
                 },
                 "Blood Soak": {
                     "name": "Przesiąknięcie Krwią",
-                    "description": "<p>The redcap dips its cap in the blood of a slain foe. The foe must have died in the last minute, and the redcap must have helped kill it. The redcap gains a +4 status bonus to damage rolls for 1 minute.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wPIGBcpCqCWgrCiq]{Effect: Blood Soak}</p>"
+                    "description": "<p>Czerwony kapelusznik zanurza czapkę we krwi zabitego wroga. Wróg musiał zginąć w ciągu ostatniej minuty, a czerwony kapelusznik musiał się przyczynić do jego śmierci. Czerwony kapelusznik zyskuje premię statusową +4 do rzutów na obrażenia na 1 minutę.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wPIGBcpCqCWgrCiq]{Efekt: Przesiąknięcie Krwią}</p>"
                 },
                 "Flyby Swing": {
                     "name": "Flyby Swing",
@@ -2886,7 +2886,7 @@
                 },
                 "Personality Fragments": {
                     "name": "Fragmenty Osobowości",
-                    "description": "<p>Lalka z duszą podziela fragmenty osobowości duszy dawcy, choć nie posiada żadnych wspomnień tej istoty. Powoduje to, że lalka z duszą dopasowuje się do charakteru duszy dawcy i zyskuje odpowiednie cechy charakteru.</p>"
+                    "description": "<p>Lalka związana z duszą przejmuje część osobowości dawcy duszy, choć nie zachowuje żadnych jego wspomnień. Ma przez to taki sam charakter jak dawca i zyskuje odpowiadające mu cechy charakteru.</p>"
                 }
             }
         },
@@ -3553,7 +3553,7 @@
                 },
                 "Seal Fate": {
                     "name": "Pieczętowanie Losu",
-                    "description": "<p>You utter a curse that a creature will meet a certain end-a death by freezing, stabbing, or another means you devise. Choose one type of damage from the following list: acid, bludgeoning, cold, electricity, fire, negative, piercing, slashing, or sonic. The effect is based on the target's Fortitude save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target gains weakness 2 to the chosen damage type until the end of your next turn.</p>\n<p><strong>Failure</strong> As success, but the duration is 1 minute. If the creature is reduced to 0 HP by the chosen damage and its level is 7 or less, it dies.</p>\n<p><strong>Critical Failure</strong> As failure, but the duration is unlimited.</p>\n<hr />\n<p><strong>Heightened (+2)</strong> The weakness increases by 1, and the maximum level of creature that can be automatically killed increases by 4.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.r4XX7yzeEOPK7l2a]{Spell Effect: Seal Fate}</p>"
+                    "description": "<p>Przeklinasz stworzenie, wieszcząc mu śmierć z zimna, od pchnięcia ostrzem lub w inny wybrany sposób. Wybierz jeden rodzaj obrażeń spośród obrażeń od kwasu, obuchowych, od zimna, od elektryczności, od ognia, od energii negatywnej, kłutych, ciętych i dźwiękowych. Efekt zależy od rzutu obronnego celu na Wytrwałość.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Cel zyskuje podatność 2 na wybrany rodzaj obrażeń do końca twojej następnej tury.</p>\n<p><strong>Porażka</strong> Jak przy sukcesie, lecz przez 1 minutę. Jeśli stworzenie ma poziom 7 lub niższy i wybrane obrażenia zmniejszą jego PW do 0, umiera.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, lecz bez ograniczenia czasu trwania.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Podatność wzrasta o 1, a maksymalny poziom stworzenia, które może automatycznie zginąć, wzrasta o 4.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.r4XX7yzeEOPK7l2a]{Efekt Zaklęcia: Pieczętowanie Losu}</p>"
                 },
                 "Agonizing Despair": {
                     "name": "Bolesna Rozpacz",
@@ -3835,7 +3835,7 @@
                 },
                 "Troop Movement": {
                     "name": "Ruch Oddziału",
-                    "description": "<p>Whenever a troop Strides, it first Forms Up as a free action to condense into a 20-foot-by-20-foot area (minus any missing squares), then moves up to its Speed. This works just like a Gargantuan creature moving; for instance, if any square of the troop enters difficult terrain, the extra movement cost applies to the whole troop.</p>"
+                    "description": "<p>Ilekroć oddział wykonuje Bieg, najpierw w ramach darmowej akcji używa Ustawienia w Szyku, by skupić się na obszarze o wymiarach 20 na 20 stóp (pomniejszonym o brakujące pola), po czym przemieszcza się na odległość do swojej Szybkości. Obowiązują te same zasady co przy ruchu Ogromnego stworzenia. Na przykład jeśli którekolwiek pole oddziału wejdzie na trudny teren, dodatkowy koszt ruchu dotyczy całego oddziału.</p>"
                 }
             }
         },
@@ -3877,7 +3877,7 @@
             "items": {
                 "Rescue": {
                     "name": "Ratunek",
-                    "description": "<p>Zogototaru lunges near Narseigus, flips him atop her head, and recoils. This moves Narseigus up to 30 feet horizontally and positions him atop Zogototaru, treating her head as a 10-by-10-foot space that's 20 feet above the magma's surface. This movement triggers reactions based on the move trait, targeting Narseigus. Zogototaru continues supporting Narseigus until ordered to perform a different action, after which she deposits him in a safe location within 30 feet as a free action. A PC can Climb (@Check[athletics|dc:25]) Zogototaru's coarse hide to reach him.</p>"
+                    "description": "<p>Zogototaru rzuca się w stronę Narseigusa, podrzuca go sobie na głowę i cofa się. W ten sposób przemieszcza go w poziomie o maksymalnie 30 stóp i umieszcza na swojej głowie. Głowę Zogototaru traktuj jak obszar o wymiarach 10 na 10 stóp położony 20 stóp nad powierzchnią magmy. To przemieszczenie wyzwala reakcje związane z cechą ruch, których celem jest Narseigus. Zogototaru podtrzymuje Narseigusa, dopóki nie otrzyma rozkazu wykonania innej akcji. Wtedy w ramach darmowej akcji odstawia go w bezpieczne miejsce w promieniu 30 stóp. BG może wykonać akcję Wspinanie (@Check[athletics|dc:25]), by po szorstkiej skórze Zogototaru dotrzeć do Narseigusa.</p>"
                 },
                 "Roar": {
                     "name": "Ryk",

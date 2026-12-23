@@ -483,7 +483,7 @@
                 },
                 "Jaws": {
                     "name": "Szczęki",
-                    "description": "<p><strong>Wymagania</strong> Stworzenie jest dla zombie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycone} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładnione}.</p>"
+                    "description": "<p><strong>Wymagania</strong> Zombie trzyma stworzenie ze stanem @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}.</p>"
                 },
                 "Slow": {
                     "name": "Spowolnienie",
@@ -556,7 +556,7 @@
                 },
                 "Tetanus": {
                     "name": "Tężec",
-                    "description": "<p>Zakażenie przenoszone przez otwarte rany, tężec może powodować sztywność, skurcze mięśni na tyle silne, że mogą złamać kości, a ostatecznie doprowadzić do śmierci.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:14]</p>\n<p><strong>Początek</strong> 10 dni</p>\n<p><strong>Etap 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} (1 tydzień)</p>\n<p><strong>Etap 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} i nie może mówić (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} z drgawkami (1 dzień)</p>\n<p><strong>Etap 4</strong> śmierć</p>"
+                    "description": "<p>Tężec to zakażenie, do którego dochodzi przez otwarte rany. Może powodować sztywność mięśni i skurcze tak silne, że łamią kości, a ostatecznie doprowadzić do śmierci.</p>\n<p><strong>Rzut obronny</strong> @Check[fortitude|dc:14]</p>\n<p><strong>Okres utajenia</strong> 10 dni</p>\n<p><strong>Stadium 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} (1 tydzień)</p>\n<p><strong>Stadium 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} i utrata zdolności mówienia (1 dzień)</p>\n<p><strong>Stadium 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} i skurcze mięśni (1 dzień)</p>\n<p><strong>Stadium 4</strong> śmierć</p>"
                 }
             }
         },
@@ -573,7 +573,7 @@
                 },
                 "Tetanus": {
                     "name": "Tężec",
-                    "description": "<p>Zakażenie przenoszone przez otwarte rany, tężec może powodować sztywność, skurcze mięśni na tyle silne, że mogą złamać kości, a ostatecznie doprowadzić do śmierci.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:14]</p>\n<p><strong>Początek</strong> 10 dni</p>\n<p><strong>Etap 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} (1 tydzień)</p>\n<p><strong>Etap 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} i nie może mówić (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} z drgawkami (1 dzień)</p>\n<p><strong>Etap 4</strong> śmierć</p>"
+                    "description": "<p>Tężec to zakażenie, do którego dochodzi przez otwarte rany. Może powodować sztywność mięśni i skurcze tak silne, że łamią kości, a ostatecznie doprowadzić do śmierci.</p>\n<p><strong>Rzut obronny</strong> @Check[fortitude|dc:14]</p>\n<p><strong>Okres utajenia</strong> 10 dni</p>\n<p><strong>Stadium 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} (1 tydzień)</p>\n<p><strong>Stadium 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} i utrata zdolności mówienia (1 dzień)</p>\n<p><strong>Stadium 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} i skurcze mięśni (1 dzień)</p>\n<p><strong>Stadium 4</strong> śmierć</p>"
                 }
             }
         },
@@ -610,11 +610,11 @@
             "disable": "<p>@Check[thievery|dc:18] (trening), aby uruchomić pułapkę ręcznie, nie wpadając do niej, lub @Check[thievery|dc:25] (trening), aby przymocować skórę tak, by pułapka się nie uruchomiła.</p>",
             "reset": "<p>Stworzenia nadal mogą wpaść do pułapki, ale aby znów ją ukryć, trzeba ręcznie rozłożyć zakrywającą ją skórę (czynność trwająca 10 minut).</p>",
             "stealth": "<p>(trening)</p>",
-            "descriptionHazard": "<p>Kawałek skóry pokryty warstwą brudu i żwiru jest zawieszony nad 20-stopową jamą wypełnioną kolcami.</p>",
+            "descriptionHazard": "<p>Nad dołem głębokim na 20 stóp, najeżonym kolcami, rozpięto płat skóry i przysypano go ziemią i żwirem.</p>",
             "items": {
                 "Pitfall": {
                     "name": "Zapadnia",
-                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie lub inny ciężki przedmiot (np. rwąca woda z poprzedniej pułapki) porusza się po pokrytej żwirem skórze</p>\n<hr />\n<p><strong>Efekt</strong> Wyzwalająca istota lub przedmiot spada i otrzymuje obrażenia od upadku (@Damage[10[bludgeoning]|options:fall-damage] obrażeń) oraz staje się celem ataku kolca. Spadająca istota może próbować @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycić się krawędzi} za pomocą rzutu obronnego @Check[reflex|dc:20] (rzut ten staje się rzutem @Check[reflex|dc:22], jeśli do jamy wlewa się rwąca woda).</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Na przysypaną żwirem skórę wchodzi stworzenie lub spada na nią inny znaczny ciężar (na przykład woda napływająca gwałtownie z poprzedniej pułapki).</p>\n<hr />\n<p><strong>Efekt</strong> Stworzenie lub przedmiot, który uruchomił pułapkę, wpada do dołu, otrzymuje @Damage[10[bludgeoning]|options:fall-damage] obrażeń od upadku i staje się celem Ataku kolca. Spadające stworzenie może spróbować wykonać akcję @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycenie Krawędzi} za pomocą rzutu obronnego @Check[reflex|dc:20]. Jeśli do dołu wdziera się rwący strumień wody, zamiast tego wykonuje rzut obronny @Check[reflex|dc:22].</p>"
                 },
                 "Spike": {
                     "name": "Kolec"

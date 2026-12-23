@@ -452,14 +452,14 @@
                     "description": "<p>@Damage[1d8[bludgeoning]] damage, @Check[fortitude|dc:17|basic|showDC:all] save</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
                 },
                 "Wrap in Coils": {
-                    "name": "Oplątające Uchwycenie",
+                    "name": "Oplecenie Ciałem",
                     "description": "<p><strong>Requirements</strong> A Medium or smaller creature is @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony} in the ball python's jaws.</p>\n<hr />\n<p><strong>Effect</strong> The ball python moves the creature into its coils, freeing its jaws to make attacks, then uses Constrict against the creature. The ball python's coils can hold one creature.</p>"
                 }
             }
         },
         "Awakened Giant Chameleon": {
             "name": "Awakened Giant Chameleon",
-            "publicNotes": "<p>Giant chameleons are legendary for their ability to change their skin color in response to their surroundings. Their eyes are capable of peering in different directions independently, making them almost as difficult to sneak up on as they are to notice in the first place.</p>",
+            "publicNotes": "<p>Olbrzymie kameleony słyną z tego, że potrafią dostosować barwę skóry do otoczenia. Każde oko kameleona może niezależnie od drugiego patrzeć w innym kierunku, więc zakraść się do niego jest niemal równie trudno, jak w ogóle go dostrzec.</p>",
             "acDetails": "widzenie dookólne",
             "skills": {
                 "stealth": {
@@ -479,14 +479,14 @@
                 },
                 "Camouflage": {
                     "name": "Kamuflaż",
-                    "description": "<p>The giant chameleon can change its coloration to match its surroundings. It doesn't need cover to attempt to [[/act hide]] with a Stealth check.</p>"
+                    "description": "<p>Olbrzymi kameleon może zmieniać ubarwienie, by upodobnić się do otoczenia. Nie potrzebuje osłony, by podjąć próbę akcji [[/act hide]] za pomocą testu Ukrycia.</p>"
                 },
                 "All-Around Vision": {
                     "name": "Widzenie Dookólne"
                 },
                 "Tongue Grab": {
                     "name": "Złapanie Językiem",
-                    "description": "<p>If the giant chameleon hits a creature with a tongue Strike, that creature becomes @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} by the giant chameleon. The target isn't @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony}, but it can't move beyond the reach of the giant chameleon's tongue. A creature can sever the tongue with an attack that hits AC 15 and deals at least 4 slashing damage. Though this doesn't deal any damage to the giant chameleon, it prevents it from using its tongue Strike until it regrows its tongue, which takes a week.</p>"
+                    "description": "<p>Jeśli olbrzymi kameleon trafi stworzenie Atakiem językiem, stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} przez kameleona. Cel nie zyskuje stanu @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony}, ale nie może wyjść poza zasięg języka kameleona. Stworzenie może odciąć język atakiem, który trafi przeciwko KP 15 i zada co najmniej 4 obrażenia cięte. Choć nie zadaje to obrażeń samemu kameleonowi, uniemożliwia mu wykonywanie Ataków językiem, dopóki ten nie odrośnie, co trwa tydzień.</p>"
                 }
             }
         },
@@ -3219,7 +3219,7 @@
             "name": "Hidden Bog",
             "disable": "<p><span class=\"action-glyph\">2</span> @Check[crafting|dc:15|name:Create a makeshift plank|traits:environmental] or <span class=\"action-glyph\">2</span> @Check[thievery|dc:18|name:Create a makeshift plank|traits:environmental] to create a makeshift plank across the hidden bog; creatures can then traverse the hazard's area without stepping into the mud.</p>",
             "reset": "<p>Creatures can still step into the mud after the trap is revealed, but the area containing the mud is obvious.</p>",
-            "descriptionHazard": "<p>This section of grass-strewn ground hides a pool of sticky mud 10 feet across.</p>",
+            "descriptionHazard": "<p>Ten skrawek porośniętego trawą gruntu kryje bajoro lepkiego błota o średnicy 10 stóp.</p>",
             "items": {
                 "Collapse": {
                     "name": "Rozpadanie się",
@@ -3465,10 +3465,10 @@
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Jinkin zadaje 1k6 dodatkowych obrażeń precyzyjnych @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} istotom.</p>"
+                    "description": "<p>Jinkin zadaje stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dodatkowe 1k6 obrażeń precyzyjnych.</p>"
                 },
                 "Tinker": {
-                    "name": "Majsterkowicz",
+                    "name": "Majsterkowanie",
                     "description": "<p>Grupa sześciu jinkinów może pracować razem przez godzinę, aby obłożyć przedmiot klątwą w zasięgu 60 stóp. Proces ten jest długotrwały, ale nie rzuca się w oczy i może zostać wykonany podczas @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrycia}. Jinkinowie wolą używać tej umiejętności na magicznych przedmiotach. Klątwa sprawia, że przedmiot jest zawodny (@Check[flat|dc:5] test lub strata akcji na Interakcję lub Aktywację przedmiotu), dodaje dziwaczne wymagania do użycia przedmiotu lub nakłada inną klątwę podobnego kalibru.</p>"
                 }
             }
@@ -3517,7 +3517,7 @@
                 },
                 "Masked Intentions": {
                     "name": "Masked Intentions",
-                    "description": "<p>30 feet. Kareida's mask hides her focus in a fight. Enemies that start their turn in the aura or enter it must succeed at a @Check[will|dc:16|name:Masked Focus] save or become @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} to Kareida and take a -2 circumstance penalty to saving throw DCs against skill checks Kareida makes against them until the start of their next turn. On a critical success, the foe is temporarily immune for 1 minute. If Kareida is not wearing her scarecrow mask, she loses this ability.</p>"
+                    "description": "<p>30 stóp. Maska Kareidy skrywa, na czym skupia ona uwagę w walce. Wrogowie, którzy rozpoczynają turę w aurze lub w nią wchodzą, muszą odnieść sukces w rzucie obronnym @Check[will|dc:16|name:Masked Focus], inaczej do początku swojej następnej tury mają wobec Kareidy stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} i otrzymują karę okolicznościową –2 do ST rzutów obronnych przeciwko testom umiejętności, które Kareida wykonuje przeciwko nim. Przy krytycznym sukcesie wróg zyskuje tymczasową niewrażliwość na 1 minutę. Jeśli Kareida nie nosi maski stracha na wróble, traci tę zdolność.</p>"
                 }
             }
         },
@@ -4889,7 +4889,7 @@
                 },
                 "Jaws": {
                     "name": "Szczęki",
-                    "description": "<p><strong>Wymagania</strong> Stworzenie jest dla zombie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycone} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładnione}.</p>"
+                    "description": "<p><strong>Wymagania</strong> Zombie trzyma stworzenie ze stanem @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}.</p>"
                 },
                 "Slow": {
                     "name": "Spowolnienie",
@@ -5005,7 +5005,7 @@
                 },
                 "Lethargy Poison": {
                     "name": "Trucizna Letargu",
-                    "description": "<p>Lethargy poison is commonly used in hit-and-run tactics by drow and others who want their victims alive; the ambusher retreats until the poison sets in and the victim falls unconscious. Further exposure to lethargy poison does not require the target to attempt additional saving throws; only failing an saving throw against an ongoing exposure can progress its stage.</p>\n<hr />\n<p><strong>Activate</strong> <span class=\"action-glyph\">2</span> Interact (Injury)</p>\n<p><strong>Saving Throw</strong> DC 18 Fortitude</p>\n<p><strong>Maximum Duration</strong> 4 hours</p>\n<p><strong>Stage 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} (1 round)</p>\n<p><strong>Stage 2</strong> slowed 1 (1 minute)</p>\n<p><strong>Stage 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} with no Perception check to wake up (1 round)</p>\n<p><strong>Stage 4</strong> unconscious with no Perception check to wake up ([[/gmr 1d4 #hours]]{1d4 hours}).</p>"
+                    "description": "<p>Truciznę letargu często stosują drowy i inni napastnicy, którzy chcą pojmać ofiarę żywcem. Po ataku z zasadzki wycofują się i czekają, aż trucizna zadziała, a ofiara straci przytomność. Kolejne narażenie na truciznę letargu nie wymaga dodatkowych rzutów obronnych. Tylko porażka w rzucie obronnym przeciwko trwającemu zatruciu może spowodować przejście do kolejnego etapu.</p>\n<hr />\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> Interakcja (zranienie)</p>\n<p><strong>Rzut obronny</strong> Wytrwałość ST 18</p>\n<p><strong>Maksymalny czas trwania</strong> 4 godziny</p>\n<p><strong>Etap 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} (1 runda)</p>\n<p><strong>Etap 2</strong> Spowolniony 1 (1 minuta)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} bez możliwości wykonania testu Percepcji, by się obudzić (1 runda)</p>\n<p><strong>Etap 4</strong> Nieprzytomny bez możliwości wykonania testu Percepcji, by się obudzić ([[/gmr 1d4 #godziny]]{1k4 godz.}).</p>"
                 },
                 "QIzXNCE3GPZBj5sy": {
                     "name": "Krótki Miecz"
@@ -5024,7 +5024,7 @@
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>The quickling's Strikes deal an extra 1d6 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} creatures.</p>"
+                    "description": "<p>Ataki quicklinga zadają dodatkowe 1k6 obrażeń precyzyjnych stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
                 },
                 "Supernatural Speed": {
                     "name": "Nadprzyrodzona Szybkość",
@@ -5114,7 +5114,7 @@
                 },
                 "Shockwave": {
                     "name": "Shockwave",
-                    "description": "<p>You create a wave of energy that ripples through the earth. Terrestrial creatures in the affected area must attempt a Reflex save to avoid stumbling as the shockwave shakes the ground.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} until the start of its next turn.</p>\n<p><strong>Failure</strong> The creature falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>\n<p><strong>Critical Failure</strong> As failure, plus the creature takes 1d6 damage.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The area increases by 5 feet (to a 20-foot cone at 2nd rank, and so on).</p>"
+                    "description": "<p>Wywołujesz falę energii, która przetacza się przez ziemię. Stworzenia lądowe w obszarze muszą wykonać rzut obronny na Refleks, aby utrzymać równowagę na drżącym podłożu.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Zaklęcie nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do początku swojej następnej tury.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, dodatkowo stworzenie otrzymuje 1k6 obrażeń.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Długość stożka wzrasta o 5 stóp (do 20 stóp na 2. randze i tak dalej).</p>"
                 },
                 "Tanglefoot": {
                     "name": "Splątanie Nóg",
@@ -5130,7 +5130,7 @@
                     "name": "Cierń"
                 },
                 "Blood Siphon": {
-                    "name": "Wysysanie Krwi",
+                    "name": "Wyssanie Krwi",
                     "description": "<p><strong>Trigger</strong> A creature within 60 feet takes @UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{Persistent Bleed Damage}.</p><hr /><p><strong>Effect</strong> The shed blood disperses into a fine mist that Qxal siphons up with their proboscis. Qxal regains @Damage[14[healing]] Hit Points.</p>"
                 },
                 "Hallucinatory Scale Dust": {
@@ -5440,7 +5440,7 @@
                     "description": "<p>The bunyip lets out a loud and horrifying roar. Other creatures within 100 feet must succeed at a @Check[will|dc:21] save or become @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2} (@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 3} on a critical failure, @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1} on a success, or unaffected on a critical success). No matter the result, the creature is temporarily immune to the effect for 1 minute.</p>"
                 },
                 "Shift Form": {
-                    "name": "Shift Form",
+                    "name": "Zmiana Postaci",
                     "description": "<p>A bunyip can alter its form slightly to gain an advantage and make it harder to recognize. When it does, its teeth shrink and its Jaws Strike doesn't deal the 1d6 persistent bleed damage. It can choose to gain either a long snake tail, granting its tail Strike reach 10 feet and Grab, or squat crocodile legs, increasing its land Speed to 20 feet. If it uses Shift Form again, the bunyip can return to normal or switch between a long tail or crocodile legs.</p>",
                     "rules": {
                         "4": {
@@ -5541,7 +5541,7 @@
                     "name": "Krótki Łuk Refleksyjny +1 z Runą Uderzeń"
                 },
                 "Hide": {
-                    "name": "Ukrywanie"
+                    "name": "Pancerz Skórzany"
                 },
                 "EwqKhqRbvZkoUdyr": {
                     "name": "Krótki Miecz"
@@ -5597,7 +5597,7 @@
             "tokenName": "Scorched Earth Orc (Sharpshooter)",
             "items": {
                 "Hide": {
-                    "name": "Ukrywanie"
+                    "name": "Pancerz Skórzany"
                 },
                 "yIsnwXwYFXaYQzWq": {
                     "name": "Krótki Miecz"
@@ -5623,7 +5623,7 @@
                     "name": "Krótki Łuk Refleksyjny +1 z Runą Uderzeń"
                 },
                 "Hide": {
-                    "name": "Ukrywanie"
+                    "name": "Pancerz Skórzany"
                 },
                 "KvR9mNINxMORexlV": {
                     "name": "Krótki Miecz"
@@ -5971,7 +5971,7 @@
                     "name": "Broken Bottle"
                 },
                 "iGL6H8CheLJbkTrY": {
-                    "name": "Tacka do serwowania"
+                    "name": "Taca Kelnerska"
                 },
                 "qCAhvKYnPDUTobhm": {
                     "name": "Tacka do serwowania"
@@ -6208,7 +6208,7 @@
                 "stealth": {
                     "special": {
                         "0": {
-                            "label": "do ukrywania się na śniegu lub lodzie"
+                            "label": "do Ukrywania na śniegu lub lodzie"
                         }
                     }
                 }
@@ -6222,10 +6222,10 @@
                 },
                 "Natural Camouflage": {
                     "name": "Natural Camouflage",
-                    "description": "<p>Ssalarn's white and blue scales provide natural camouflage. In areas of snow and ice, Ssalarn can move at his full Speed when Sneaking, and he gains a +4 circumstance bonus to Hide.</p>",
+                    "description": "<p>Białe i niebieskie łuski Ssalarna zapewniają mu naturalny kamuflaż. Na śniegu i lodzie Ssalarn może poruszać się z pełną Szybkością podczas Skradania się i zyskuje premię okolicznościową +4 do Ukrywania.</p>",
                     "rules": {
                         "1": {
-                            "text": "In areas of snow and ice, Ssalarn can move at his full speed while sneaking, and he gains a +4 circumstance bonus to Hide."
+                            "text": "Na śniegu i lodzie Ssalarn może poruszać się z pełną Szybkością podczas Skradania się i zyskuje premię okolicznościową +4 do Ukrywania."
                         }
                     }
                 },
@@ -6245,20 +6245,20 @@
                     "name": "Ogon"
                 },
                 "Electrified Blood": {
-                    "name": "Electrified Blood",
-                    "description": "<p><strong>Trigger</strong> An adjacent creature deals piercing or slashing damage to the sea drake</p>\n<hr />\n<p><strong>Effect</strong> An arc of electricity courses through the sea drake's blood. The triggering creature takes @Damage[1d6[electricity]] damage.</p>"
+                    "name": "Naelektryzowana Krew",
+                    "description": "<p><strong>Wyzwalacz</strong> Sąsiadujące stworzenie zadaje morskiemu smoczydłu obrażenia kłute lub cięte.</p>\n<hr />\n<p><strong>Efekt</strong> Przez krew morskiego smoczydła przebiega łuk elektryczny. Stworzenie, które wywołało reakcję, otrzymuje @Damage[1d6[electricity]] obrażeń.</p>"
                 },
                 "Ball Lightning Breath": {
-                    "name": "Ball Lightning Breath",
+                    "name": "Zionięcie Piorunem Kulistym",
                     "description": "<p>The sea drake spews a ball of electricity that strikes a primary target within 100 feet, dealing @Damage[6d6[electricity]] damage (@Check[reflex|dc:22|basic] save). The lightning then arcs to up to three secondary targets within 30 feet of the primary target, striking the closest available targets first. The secondary bolts each strike one secondary target and deal the same rolled damage value as the primary bolt (@Check[reflex|dc:20|basic] save).</p>\n<p>The sea drake can't use Ball Lightning Breath again for [[/gmr 1d6 #Recharge Ball Lightning Breath]]{1d6 rounds}.</p>"
                 },
                 "Briny Wound": {
-                    "name": "Briny Wound",
+                    "name": "Słona Rana",
                     "description": "<p>A sea drake's saliva carries a large quantity of salt, making its bite wounds even more painful. When a creature takes damage from a sea drake's jaws Strike, the creature must attempt a @Check[fortitude|dc:22] save; the creature is then temporarily immune to briny wound for 1 minute.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2}.</p>\n<p><strong>Critical Failure</strong> The creature is Sickened 2 and @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} as long as it's sickened.</p>"
                 },
                 "Draconic Frenzy": {
                     "name": "Smoczy Szał",
-                    "description": "<p>The sea drake makes one jaws Strike and two tail Strikes in any order.</p>"
+                    "description": "<p>Morskie smoczydło wykonuje w dowolnej kolejności jeden Atak szczękami i dwa Ataki ogonem.</p>"
                 }
             }
         },
@@ -6357,7 +6357,7 @@
                     "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to mieszanina lotnych cieczy, które zapalają się w kontakcie z powietrzem. Zadaje 2k8 obrażeń od ognia, 2 pkt. trwałych obrażeń od ognia i 2 pkt. obrażeń rozpryskowych od ognia. Zyskujesz premię z przedmiotu +1 do rzutów na atak.</p>"
                 },
                 "Acid Flask (Moderate) [Infused]": {
-                    "name": "Acid Flask (Moderate) [Infused]",
+                    "name": "Fiolka Kwasu (Średnia) [Infused]",
                     "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Fiolka wypełniona żrącym kwasem zadaje 1 pkt. obrażeń od kwasu, 2k6 trwałych obrażeń od kwasu i 2 pkt. obrażeń rozpryskowych od kwasu. Zyskujesz premię z przedmiotu +1 do rzutów na atak.</p>"
                 },
                 "Alchemist's Tools": {
@@ -6373,7 +6373,7 @@
                     "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p>Gwałtownie przekręcasz dymny patyk. Natychmiast powstaje zasłona gęstego, nieprzejrzystego dymu w obszarze wybuchu o środku w jednym z narożników zajmowanego przez ciebie miejsca. Wszystkie stworzenia w tym obszarze mają stan Przysłonięty, a wszystkie inne stworzenia są dla nich przysłonięte. Dym utrzymuje się przez 1 minutę, chyba że silny wiatr rozwieje go wcześniej.</p>\n<p>Promień wybuchu wynosi 20 stóp.</p>"
                 },
                 "Elixir of Life (Lesser) [Infused]": {
-                    "name": "Eliksir Życia (Mniejszy) [Nasycony]",
+                    "name": "Eliksir Życia (Mniejszy) [Infused]",
                     "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p>Eliksiry życia przyspieszają naturalne procesy leczenia i system odpornościowy żywych istot. Po wypiciu tego eliksiru odzyskujesz @Damage[(3d6+6)[healing]] Punktów Wytrzymałości i zyskuje premię +1 do rzutów obronnych przeciwko chorobom i truciznom na 10 minut.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lPRuIRbu0rHBkoKY]{Efekt: Eliksir Życia}</p>"
                 },
                 "uzJsxfZTlOGBxnaZ": {
@@ -6404,7 +6404,7 @@
                     "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Ogień alchemiczny to mieszanina lotnych cieczy, które zapalają się w kontakcie z powietrzem. Zadaje 2k8 obrażeń od ognia, 2 pkt. trwałych obrażeń od ognia i 2 pkt. obrażeń rozpryskowych od ognia. Zyskujesz premię z przedmiotu +1 do rzutów na atak.</p>"
                 },
                 "Acid Flask (Moderate) [Infused]": {
-                    "name": "Acid Flask (Moderate) [Infused]",
+                    "name": "Fiolka Kwasu (Średnia) [Infused]",
                     "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Atak</p>\n<p>Fiolka wypełniona żrącym kwasem zadaje 1 pkt. obrażeń od kwasu, 2k6 trwałych obrażeń od kwasu i 2 pkt. obrażeń rozpryskowych od kwasu. Zyskujesz premię z przedmiotu +1 do rzutów na atak.</p>"
                 },
                 "Alchemist's Tools": {
@@ -6416,7 +6416,7 @@
                     "description": "<p>Księga receptur zawiera receptury niezbędne do wytwarzania przedmiotów innych niż powszechny ekwipunek z tego rozdziału. Alchemicy zwykle otrzymują taką księgę bezpłatnie. W każdej księdze mieszczą się receptury na maksymalnie 100 różnych przedmiotów. Receptury można też zapisywać na arkuszach pergaminu, tabliczkach i niemal każdym innym nośniku. Jeśli masz je pod ręką i możesz do nich zajrzeć, nie musisz ich przepisywać do konkretnej księgi.</p>"
                 },
                 "Elixir of Life (Lesser) [Infused]": {
-                    "name": "Eliksir Życia (Mniejszy) [Nasycony]",
+                    "name": "Eliksir Życia (Mniejszy) [Infused]",
                     "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p>Eliksiry życia przyspieszają naturalne procesy leczenia i system odpornościowy żywych istot. Po wypiciu tego eliksiru odzyskujesz @Damage[(3d6+6)[healing]] Punktów Wytrzymałości i zyskuje premię +1 do rzutów obronnych przeciwko chorobom i truciznom na 10 minut.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lPRuIRbu0rHBkoKY]{Efekt: Eliksir Życia}</p>"
                 },
                 "Smokestick (Greater) [Infused]": {
@@ -6632,7 +6632,7 @@
                 },
                 "Sythi: Nervous Retreat": {
                     "name": "Sythi: Nervous Retreat",
-                    "description": "<p><strong>Trigger</strong> <span class=\"fontstyle2\">An ally ends a move action adjacent to Sythi. </span></p>\n<hr />\n<p><strong>Effect</strong> <span class=\"fontstyle2\">Sythi hides behind his ally. He Steps to another square adjacent to the triggering ally and gains a +2 circumstance bonus to his AC against the next attack that targets him. (Sythi only.)</span></p>",
+                    "description": "<p><strong>Wyzwalacz</strong> <span class=\"fontstyle2\">Sojusznik kończy akcję ruchu obok Sythiego. </span></p>\n<hr />\n<p><strong>Efekt</strong> <span class=\"fontstyle2\">Sythi chowa się za sojusznikiem. Wykonuje Krok na inne pole sąsiadujące z tym sojusznikiem i zyskuje premię okolicznościową +2 do KP przeciwko następnemu atakowi, którego będzie celem (dotyczy tylko Sythiego).</span></p>",
                     "rules": {
                         "1": {
                             "label": "Nervous Retreat (Sythi Only)"
@@ -6689,7 +6689,7 @@
                 },
                 "Sythi: Nervous Retreat": {
                     "name": "Sythi: Nervous Retreat",
-                    "description": "<p><strong>Trigger</strong> <span class=\"fontstyle2\">An ally ends a move action adjacent to Sythi. </span></p>\n<hr />\n<p><strong>Effect</strong> <span class=\"fontstyle2\">Sythi hides behind his ally. He Steps to another square adjacent to the triggering ally and gains a +2 circumstance bonus to his AC against the next attack that targets him. (Sythi only.)</span></p>",
+                    "description": "<p><strong>Wyzwalacz</strong> <span class=\"fontstyle2\">Sojusznik kończy akcję ruchu obok Sythiego. </span></p>\n<hr />\n<p><strong>Efekt</strong> <span class=\"fontstyle2\">Sythi chowa się za sojusznikiem. Wykonuje Krok na inne pole sąsiadujące z tym sojusznikiem i zyskuje premię okolicznościową +2 do KP przeciwko następnemu atakowi, którego będzie celem (dotyczy tylko Sythiego).</span></p>",
                     "rules": {
                         "1": {
                             "label": "Nervous Retreat (Sythi Only)"
@@ -6909,7 +6909,7 @@
                     "name": "Broken Bottle"
                 },
                 "iGL6H8CheLJbkTrY": {
-                    "name": "Tacka do serwowania"
+                    "name": "Taca Kelnerska"
                 },
                 "qCAhvKYnPDUTobhm": {
                     "name": "Tacka do serwowania"
@@ -6969,7 +6969,7 @@
         "Unkillable Zombie Shambler": {
             "name": "Unkillable Zombie Shambler",
             "tokenName": "Człapiący Zombie",
-            "publicNotes": "<p>Zombie szwędacz to wolno poruszający się postrach, niebezpieczny w większych grupach.</p>\n<hr />\n<p>Jedynym pragnieniem zombie jest pożeranie żywych. Bezmyślne i wiecznie zwiastujące śmierć zombie zatrzymują się dopiero wtedy, gdy zostaną zniszczone.</p>",
+            "publicNotes": "<p>Człapiący zombie to powolna potworność, szczególnie niebezpieczna w większych grupach.</p>\n<hr />\n<p>Jedynym pragnieniem zombie jest pożeranie żywych. Ci bezmyślni zwiastuni śmierci niestrudzenie wloką się naprzód i tylko zniszczenie może ich powstrzymać.</p>",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Slowed": {
@@ -6981,7 +6981,7 @@
                 },
                 "Jaws": {
                     "name": "Szczęki",
-                    "description": "<p><strong>Wymagania</strong> Stworzenie jest dla zombie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycone} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładnione}.</p>"
+                    "description": "<p><strong>Wymagania</strong> Zombie trzyma stworzenie ze stanem @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}.</p>"
                 },
                 "Slow": {
                     "name": "Spowolnienie",
@@ -7409,33 +7409,33 @@
         },
         "Weak Mudwretch": {
             "name": "Weak Mudwretch",
-            "publicNotes": "<p>In its resting form, a mudwretch looks like a large puddle of thick, dark mud, heaped at the center in a slightly drier patch of loam. When a living creature approaches, though, the mudwretch lurches upward, piling its muddy flesh upon itself to form a roughly humanoid shape, often in vague mockery of the approaching creature's general form in cases where the creature is a humanoid itself.</p>\n<p>Mudwretches possess a low level of intellect, and while they do not form societies or cultures of their own, they are attracted to ruins or abandoned settlements. They have little need to eat, but without a constant source of moisture, a mudwretch dries out, suffering from low throbbing aches until it can resaturate. Often, blood from living creatures has to do-a dried mudwretch is more dangerous to intruders than one that's comfortably wallowing on a river bank.</p>",
+            "publicNotes": "<p>W spoczynku błotniak wygląda jak wielka kałuża gęstego, ciemnego błota z nieco suchszym kopczykiem gliny pośrodku. Gdy jednak zbliża się żywe stworzenie, błotniak gwałtownie się unosi, piętrząc swe błotniste ciało w z grubsza humanoidalny kształt. Jeśli zbliżające się stworzenie samo jest humanoidem, błotniak często niezdarnie naśladuje jego sylwetkę.</p>\n<p>Błotniaki nie grzeszą rozumem. Choć nie tworzą własnych społeczeństw ani kultur, ciągnie je do ruin i opuszczonych osad. Potrzebują niewiele pożywienia, ale bez stałego dostępu do wilgoci wysychają i cierpią z powodu tępego, pulsującego bólu, dopóki znów nie nasiąkną. Często muszą zadowolić się krwią żywych stworzeń. Wyschnięty błotniak jest dla intruzów groźniejszy od takiego, który z lubością tarza się w błocie na brzegu rzeki.</p>",
             "items": {
                 "Fist": {
                     "name": "Pięść"
                 },
                 "Muddy Field": {
-                    "name": "Muddy Field",
-                    "description": "<p>10 feet. The ground in the area is difficult terrain for all non-mudwretch creatures.</p>"
+                    "name": "Błotnisty Teren",
+                    "description": "<p>10 stóp. Podłoże w tym obszarze stanowi trudny teren dla wszystkich stworzeń poza błotniakami.</p>"
                 },
                 "Susceptible to Desiccation": {
-                    "name": "Susceptible to Desiccation",
-                    "description": "<p>If a mudwretch takes any damage from @UUID[Compendium.pf2e.spells-srd.Item.M0jQlpQYUr0pp2Sv]{Wysuszenie} or a similar effect, takes 10 or more fire damage from a single effect, or spends more than 24 hours outside of a source of sufficient hydration (such as a swamp, river, well, or recent rainfall), it becomes dehydrated.</p>\n<p>While dehydrated, the mudwretch can't Spew Mud, is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2}, and is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} until it either fully immerses in water, spends 1 minute in the rain, or rehydrates in another way (such as via Gory Hydration).</p>"
+                    "name": "Podatność na Wysuszenie",
+                    "description": "<p>Błotniak ulega odwodnieniu, jeśli otrzyma jakiekolwiek obrażenia od zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.M0jQlpQYUr0pp2Sv]{Wysuszenie} lub podobnego efektu, otrzyma co najmniej 10 obrażeń od ognia z jednego efektu albo spędzi ponad 24 godziny z dala od dostatecznego źródła wilgoci (takiego jak bagno, rzeka, studnia czy woda po niedawnym deszczu).</p>\n<p>Odwodniony błotniak nie może używać Wyrzutu Błota i ma stany @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2} oraz @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1}, dopóki nie zanurzy się całkowicie w wodzie, nie spędzi 1 minuty na deszczu lub nie nawodni się w inny sposób (np. przez Krwawe Nawodnienie).</p>"
                 },
                 "Constrict": {
                     "name": "Zaciskanie",
                     "description": "<p>@Damage[1d8[bludgeoning]] damage, @Check[fortitude|dc:16|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
                 },
                 "Gory Hydration": {
-                    "name": "Gory Hydration",
+                    "name": "Krwawe Nawodnienie",
                     "description": "<p><strong>Requirements</strong> The mudwretch is dehydrated</p>\n<p><strong>Trigger</strong> The mudwretch deals Constrict damage to a living creature that has blood</p>\n<hr />\n<p><strong>Effect</strong> The mudwretch squeezes harder, dealing @Damage[1d4[bleed]] to the target. The mudwretch absorbs this blood, removing any penalties it had as a result of being dehydrated.</p>"
                 },
                 "Mud Puddle": {
-                    "name": "Mud Puddle",
-                    "description": "<p>Until it next acts, the mudwretch appears to be an ordinary puddle of mud. It has an automatic result of 20 on Deception checks to pass as a mud puddle and can make a fist Strike against a creature that walks onto the mud puddle as a reaction.</p>"
+                    "name": "Kałuża Błota",
+                    "description": "<p>Dopóki nie podejmie kolejnego działania, błotniak wygląda jak zwykła kałuża błota. Automatycznie uzyskuje wynik 20 w testach Oszustwa, by uchodzić za kałużę błota. W ramach reakcji może wykonać Atak pięścią przeciwko stworzeniu, które wejdzie w tę kałużę.</p>"
                 },
                 "Spew Mud": {
-                    "name": "Spew Mud",
+                    "name": "Wyrzut Błota",
                     "description": "<p>The mudwretch spews a @Template[line|distance:20] of pressurized mud that deals @Damage[2d8[bludgeoning]|options:area-damage] damage (@Check[reflex|dc:16|basic|options:area-effect] save). On a critical failure, a creature also takes a –10-foot status penalty to its Speeds for 1 round.</p>\n<p>The mudwretch can't Spew Mud again for [[/gmr 1d4 #Recharge Spew Mud]]{1d4 rounds}.</p>"
                 }
             }
@@ -7712,7 +7712,7 @@
         },
         "Yeth Warbeast": {
             "name": "Yeth Warbeast",
-            "publicNotes": "<p>Złe psowate stworzenia, które żyją dla emocji związanych z polowaniem, ogary yeth często służą złym panom jako strażnicy i tropiciele. Ogary yeth przypominają szczupłe, smukłe psy z ponadwymiarowymi uszami i wąskimi łapami, które mogą poruszać się w powietrzu równie łatwo, jak po ziemi. Pomimo psiego wyglądu, ogary yeth są niezwykle inteligentne, chociaż rzadko wykazują tę inteligencję, z wyjątkiem sytuacji, gdy opracowują skomplikowane taktyki, aby usidlić swoją ofiarę. Ich przerażające wycie rozbrzmiewa echem po całej okolicy, gdy są związane z polowaniem, a szczególnie lubią wyć, aby stworzyć wrażenie przestraszonego i zdezorientowanego inteligentnego stworzenia. Stada ogarów yeth mogą liczyć nawet kilkanaście członków, z których każdy współpracuje w niesamowitej harmonii z pozostałymi członkami stada, aby osaczyć i zabić swoją ofiarę. Ogary yeth lubią ciągnąć swoje ofiary z powrotem do swoich legowisk, aby zjeść je w spokoju, więc legowiska te często zawierają porzucone skarby z poprzednich posiłków ogarów.</p>\n<p>Ogary Yeth gardzą dwiema rzeczami: światłem słonecznym i innymi psowatymi. Polują wyłącznie nocą, jeśli to możliwe, często przerywając polowanie o świcie, aby schronić się w podziemnej kryjówce lub legowisku, niezależnie od tego, jak blisko byli złapania zdobyczy. Ogary Yeth zazwyczaj atakują wargi, wilki i podobne stworzenia, gdy tylko je zauważą, starając się wypędzić większe lub silniejsze psowate ze swoich terenów łowieckich, gdy nie są w stanie ich po prostu pokonać i zabić.</p>\n<p>Zli łowcy, bestialskie demony i nikczemne sekty często otrzymują od swoich diabelskich patronów w darze sługi w postaci ogarów yeth. Ogarzy ci często służą jako szpiedzy i szybko zwracają się przeciwko tym, którzy nie realizują nikczemnych celów swoich patronów. Szczególnie sekta Lamashtu lubi wykorzystywać ogary yeth jako strażników świątyń.</p>",
+            "publicNotes": "<p>Ogary yeth to nikczemne psowate stworzenia, które żyją dla dreszczu emocji towarzyszącego łowom. Często służą złym panom jako strażnicy i tropiciele. Przypominają smukłe, gładkowłose psy o nieproporcjonalnie wielkich uszach i wąskich łapach, na których równie łatwo stąpają po powietrzu, co po ziemi. Mimo psiego wyglądu są niezwykle inteligentne, choć rzadko dają temu wyraz poza chwilami, gdy obmyślają zawiłe sposoby osaczenia zdobyczy. Podczas polowania ich upiorne wycie niesie się echem po całej okolicy. Szczególną przyjemność sprawia im straszenie i dezorientowanie nim istot rozumnych. Sfory ogarów yeth mogą liczyć nawet tuzin osobników, które w niezwykłym porozumieniu ze sobą osaczają i zabijają zdobycz. Ogary yeth lubią zawlec ofiarę do legowiska, by w spokoju ją pożreć. Często można tam więc znaleźć porzucone kosztowności pozostałe po poprzednich posiłkach.</p>\n<p>Ogary yeth nienawidzą światła słonecznego i innych psowatych. Jeśli tylko mogą, polują wyłącznie nocą. O świcie często przerywają łowy i wycofują się do podziemnego leża lub nory, choćby były o krok od schwytania zdobyczy. Zwykle rzucają się na wargi, wilki i podobne stworzenia, gdy tylko je dostrzegą. Większe lub potężniejsze psowate, których nie zdołają pokonać i zabić, próbują wypędzić ze swoich łowisk.</p>\n<p>Czarci patroni często oddają ogary yeth na służbę złym łowcom, bestialskim demonom i nikczemnym kultom. Takie ogary nierzadko pełnią funkcję szpiegów i szybko zwracają się przeciwko tym, którzy zaniedbują realizację niecnych zamierzeń patronów. Szczególnie chętnie kult Lamashtu wykorzystuje ogary yeth do strzeżenia świątyń.</p>",
             "speedsDetails": "powietrzny spacer",
             "languagesDetails": "(nie mówi w żadnym języku)",
             "items": {

@@ -639,7 +639,7 @@
                 },
                 "Everburning Torch": {
                     "name": "Wieczna Pochodnia",
-                    "description": "<p><em>Wieczna Pochodnia</em> jest jednym z najbardziej powszechnych zastosowań magii permanentnej. Pochodnia ta nieustannie rzuca światło, nie wymagając tlenu i nie generując ciepła. Płomień można zakryć lub zamaskować, ale nie można go zdusić ani ugasić.</p>"
+                    "description": "<p><em>Wieczna pochodnia</em> to jedno z najczęstszych zastosowań trwałej magii. Nieustannie świeci, nie zużywa tlenu i nie wydziela ciepła. Płomień można zasłonić lub ukryć, ale nie da się go zdusić ani zgasić.</p>"
                 },
                 "Polished Topaz": {
                     "name": "Polished Topaz"
@@ -713,7 +713,7 @@
         },
         "Cairn Wight (G4)": {
             "name": "Cairn Wight (G4)",
-            "tokenName": "Cairn Wight",
+            "tokenName": "Zmora Kurhanowa",
             "publicNotes": "<p>Zmory kurhanowe zazdrośnie strzegą grobowców, kurhanów i krypt. Zwykle powstają w wyniku rytuałów nekromantycznych. Dla śmiertelników, którzy nie mogą znieść myśli o rozstaniu z doczesnym dobytkiem, perspektywa dalszego istnienia jako nieumarła zmora kurhanowa bywa kusząca. Chyba równie często wyjątkowo chciwi i bogaci władcy lub kupcy szukają ofiar, które można by przemienić w zmory kurhanowe, by po wieczne czasy strzegły ich cennego majątku.</p>\n<p>Tylko w najrzadszych przypadkach chciwość śmiertelnika jest dość silna, by samoistnie przemienić go w zmorę kurhanową bez mrocznego rytuału ani interwencji potężnej boskiej istoty. Powstała wówczas zmora odznacza się jednak niezrównanym okrucieństwem i zapewne posiada zaiste wyjątkowy skarb.</p>\n<p>Zmory kurhanowe strzegą dóbr materialnych i łączy je nadprzyrodzona więź z uzbrojeniem, które miały na sobie podczas rytuału ich stworzenia. Potrafią przenosić swe nekromantyczne moce na dzierżoną broń. Cięcie miecza zmory kurhanowej wysysa życie z ofiary i przekazuje je zmorze.</p>",
             "hpDetails": "leczenie pustką",
             "items": {
@@ -728,7 +728,7 @@
                 },
                 "Final Spite": {
                     "name": "Ostateczna Złośliwość",
-                    "description": "<p><strong>Wyzwalacz</strong> Liczba Punktów Wytrzymałości grobowej zjawy spada do 0.</p>\n<hr />\n<p><strong>Efekt</strong> Grobowa zjawa wykonuje Atak, zanim zostanie zniszczona. Nie zyskuje żadnych tymczasowych PW za wysysanie życia podczas tego ataku.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> PW zmory kurhanowej spadają do 0.</p>\n<hr />\n<p><strong>Efekt</strong> Zmora kurhanowa wykonuje Atak, zanim zostanie zniszczona. Przy tym Ataku nie zyskuje tymczasowych PW z Wyssania Życia.</p>"
                 },
                 "Cairn Wight Spawn": {
                     "name": "Pomiot Zmory Kurhanowej",
@@ -736,11 +736,11 @@
                 },
                 "Drain Life": {
                     "name": "Wyssanie Życia",
-                    "description": "<p>When the cairn wight damages a living creature with a melee Strike, using an unarmed attack or its bound weapon, the cairn wight gains 5 temporary Hit Points and the creature must succeed at a @Check[fortitude|dc:18|options:inflicts:drained] save or become @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}. Further damage dealt by the cairn wraith increases the drained condition value by 1 on a failed save, to a maximum of drained 4.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.LRIYUFQ7FE9H4RWD]{Effect: Drain Life}</p>"
+                    "description": "<p>Gdy zmora kurhanowa zada żywemu stworzeniu obrażenia Atakiem wręcz bez broni lub związaną ze sobą bronią, zyskuje 5 tymczasowych PW, a stworzenie musi odnieść sukces w rzucie obronnym @Check[fortitude|dc:18|options:inflicts:drained], inaczej zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 1}. Gdy zmora kurhanowa zada mu kolejne obrażenia, porażka w rzucie obronnym zwiększa wartość stanu Wysączony o 1, maksymalnie do 4.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.LRIYUFQ7FE9H4RWD]{Efekt: Wyssanie Życia}</p>"
                 },
                 "Funereal Dirge": {
                     "name": "Hymn Żałobny",
-                    "description": "<p>Grobowa zjawa intonuje niską, upiorną melodię. Żywe stworzenia wewnątrz obszaru @Template[emanation|distance:50]{50 stóp} muszą wykonać rzut obronny @Check[will|dc:21|options:area-effect,inflicts:frightened].</p>\n<p>Grobowa zjawa nie może intonować nowego Hymnu Żałobnego przez [[/gmr 1d4 #Recharge Funereal Dirge]]{1k4 rund}.</p><hr /><p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszone 1}.</p>\n<p><strong>Porażka</strong> Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszone 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszone 2} i otrzymuje karę statusu -2 do rzutów obronnych przeciwko Wyssaniu Życia.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.8ecPVgMeWDxc4jI4]{Efekt: Hymn Żałobny}</p>"
+                    "description": "<p>Zmora kurhanowa intonuje niskim głosem upiorną melodię. Żywe stworzenia w promieniu @Template[emanation|distance:50]{50 stóp} muszą wykonać rzut obronny @Check[will|dc:21|options:area-effect,inflicts:frightened].</p>\n<p>Zmora kurhanowa nie może ponownie zaintonować Hymnu Żałobnego przez [[/gmr 1d4 #Odnowienie Hymnu Żałobnego]]{1k4 rund}.</p><hr /><p><strong>Krytyczny Sukces</strong> Efekt nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}.</p>\n<p><strong>Porażka</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2} i otrzymuje karę statusową –2 do rzutów obronnych przeciwko Wyssaniu Życia.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.8ecPVgMeWDxc4jI4]{Efekt: Hymn Żałobny}</p>"
                 }
             }
         },
@@ -1006,7 +1006,7 @@
                     "description": "<p><strong>Trigger</strong> An ally within 30 feet reduces a creature to 0 HP</p><hr /><p><strong>Effect</strong> The everburning mammoth uses Drink Blood on a creature that meets the ability's requirements.</p>"
                 },
                 "Drink Blood": {
-                    "name": "Wyssanie Krwi",
+                    "name": "Picie Krwi",
                     "description": "<p><strong>Requirements</strong> A @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}, @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}, @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}, or willing creature is within the everburning mammoth's reach</p><hr /><p><strong>Effect</strong> The everburning mammoth tears into the creature with its jaws and gorges itself on the victim's blood. This requires an @Check[athletics|defense:fortitude] check against the victim's Fortitude DC if the victim is grabbed and is automatic for any of the other conditions. The victim is @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}, and the everburning mammoth regains @Damage[15[healing]] HP, gaining any excess HP as temporary Hit Points. Drinking Blood from a creature that's already drained doesn't restore any HP to the everburning mammoth but increases the victim's drain value by 1.</p>"
                 },
                 "Paralysis": {
@@ -1145,7 +1145,7 @@
         },
         "Giant Tapir": {
             "name": "Giant Tapir",
-            "publicNotes": "<p>With a blunt, prehensile trunk and a squat posture, giant tapirs resemble a cross between elephant and boar, though they're actually more closely related to horses and rhinoceroses. Tapirs live in loose herds that graze near rivers and lakes. They enjoy fresh water, not only for the lush plants that grow along the shores-which they eat in prodigious quantities- but also for the protection the water provides. When predators approach, tapirs retreat to the water to hide, keeping their snouts barely above the surface to breathe. Likewise, the breezes and scents that accompany creeks and rivers mask tapirs' musk as they travel along these waterways. Despite their ungainly movement, tapirs are remarkably sure-footed, easily traversing mud and similar terrain thanks to their broad toes.</p>\n<p>Humanoids often hunt giant tapirs for their meat and durable hides. Such hunts are far from guaranteed, though; tapirs can run at least as fast as their hunters, and most will fight if cornered. The docile giants do what they can to avoid confrontation whenever possible. If they sense danger approaching, giant tapirs make a loud whistling sound to warn other tapirs about predators. A community who befriends or domesticates a herd of tapirs can use this whistling habit as an alarm system against encroaching enemies.</p>\n<p>Giant tapirs are usually quite placid, but they can be fearsome when roused. Their tusk-like front teeth are suitable for gouging attackers, and a tapir that manages to get a mouthful of an enemy's arm or leg can use its blunt molars to grind the flesh to paste. Tapirs have good hearing and an excellent sense of smell, but like many prey animals, they have poor vision. In the chaos of combat against multiple enemies, giant tapirs can become overwhelmed and confused, lashing out at allies as well as foes or fleeing the scene entirely.</p>",
+            "publicNotes": "<p>Z krótką, chwytną trąbą i przysadzistą sylwetką olbrzymie tapiry wyglądają jak krzyżówka słonia z dzikiem, choć w rzeczywistości bliżej im do koni i nosorożców. Żyją w luźnych stadach i pasą się w pobliżu rzek i jezior. Lubią słodką wodę zarówno ze względu na bujną roślinność porastającą brzegi, którą pochłaniają w ogromnych ilościach, jak i na ochronę, jaką zapewnia im sama woda. Gdy zbliżają się drapieżniki, tapiry kryją się w wodzie, wystawiając tuż nad powierzchnię tylko czubki pysków, by oddychać. Kiedy wędrują wzdłuż strumieni i rzek, podmuchy wiatru i nadwodne wonie maskują ich piżmowy zapach. Choć poruszają się niezgrabnie, stąpają zaskakująco pewnie. Dzięki szerokim palcom bez trudu pokonują błoto i podobne podłoże.</p>\n<p>Humanoidy często polują na olbrzymie tapiry dla mięsa i wytrzymałych skór. Powodzenie łowów nigdy nie jest pewne. Tapiry biegają co najmniej tak szybko jak myśliwi, a większość zapędzona w kozi róg staje do walki. Te łagodne olbrzymy w miarę możliwości unikają starć. Gdy wyczują zbliżające się niebezpieczeństwo, ostrzegają inne tapiry przed drapieżnikami głośnym gwizdem. Społeczność, która zaprzyjaźni się ze stadem tapirów lub je udomowi, może wykorzystać ten zwyczaj, by zawczasu dowiadywać się o nadejściu wroga.</p>\n<p>Olbrzymie tapiry są zwykle dość spokojne, lecz rozjuszone potrafią budzić grozę. Przednimi zębami przypominającymi kły wyrywają napastnikom kawałki ciała. Gdy tapir pochwyci w paszczę rękę lub nogę przeciwnika, potrafi zmiażdżyć mięśnie tępymi trzonowcami. Tapiry mają dobry słuch i znakomity węch, lecz jak wiele zwierząt, na które polują drapieżniki, słabo widzą. W chaosie walki z wieloma przeciwnikami olbrzymie tapiry mogą stracić orientację i w panice atakować na oślep przyjaciół i wrogów albo rzucić się do ucieczki.</p>",
             "speedsDetails": "splayed toes",
             "skills": {
                 "athletics": {
@@ -1173,7 +1173,7 @@
         "Giant Tapir (Snared)": {
             "name": "Giant Tapir (Snared)",
             "tokenName": "Giant Tapir",
-            "publicNotes": "<p>With a blunt, prehensile trunk and a squat posture, giant tapirs resemble a cross between elephant and boar, though they're actually more closely related to horses and rhinoceroses. Tapirs live in loose herds that graze near rivers and lakes. They enjoy fresh water, not only for the lush plants that grow along the shores-which they eat in prodigious quantities- but also for the protection the water provides. When predators approach, tapirs retreat to the water to hide, keeping their snouts barely above the surface to breathe. Likewise, the breezes and scents that accompany creeks and rivers mask tapirs' musk as they travel along these waterways. Despite their ungainly movement, tapirs are remarkably sure-footed, easily traversing mud and similar terrain thanks to their broad toes.</p>\n<p>Humanoids often hunt giant tapirs for their meat and durable hides. Such hunts are far from guaranteed, though; tapirs can run at least as fast as their hunters, and most will fight if cornered. The docile giants do what they can to avoid confrontation whenever possible. If they sense danger approaching, giant tapirs make a loud whistling sound to warn other tapirs about predators. A community who befriends or domesticates a herd of tapirs can use this whistling habit as an alarm system against encroaching enemies.</p>\n<p>Giant tapirs are usually quite placid, but they can be fearsome when roused. Their tusk-like front teeth are suitable for gouging attackers, and a tapir that manages to get a mouthful of an enemy's arm or leg can use its blunt molars to grind the flesh to paste. Tapirs have good hearing and an excellent sense of smell, but like many prey animals, they have poor vision. In the chaos of combat against multiple enemies, giant tapirs can become overwhelmed and confused, lashing out at allies as well as foes or fleeing the scene entirely.</p>",
+            "publicNotes": "<p>Z krótką, chwytną trąbą i przysadzistą sylwetką olbrzymie tapiry wyglądają jak krzyżówka słonia z dzikiem, choć w rzeczywistości bliżej im do koni i nosorożców. Żyją w luźnych stadach i pasą się w pobliżu rzek i jezior. Lubią słodką wodę zarówno ze względu na bujną roślinność porastającą brzegi, którą pochłaniają w ogromnych ilościach, jak i na ochronę, jaką zapewnia im sama woda. Gdy zbliżają się drapieżniki, tapiry kryją się w wodzie, wystawiając tuż nad powierzchnię tylko czubki pysków, by oddychać. Kiedy wędrują wzdłuż strumieni i rzek, podmuchy wiatru i nadwodne wonie maskują ich piżmowy zapach. Choć poruszają się niezgrabnie, stąpają zaskakująco pewnie. Dzięki szerokim palcom bez trudu pokonują błoto i podobne podłoże.</p>\n<p>Humanoidy często polują na olbrzymie tapiry dla mięsa i wytrzymałych skór. Powodzenie łowów nigdy nie jest pewne. Tapiry biegają co najmniej tak szybko jak myśliwi, a większość zapędzona w kozi róg staje do walki. Te łagodne olbrzymy w miarę możliwości unikają starć. Gdy wyczują zbliżające się niebezpieczeństwo, ostrzegają inne tapiry przed drapieżnikami głośnym gwizdem. Społeczność, która zaprzyjaźni się ze stadem tapirów lub je udomowi, może wykorzystać ten zwyczaj, by zawczasu dowiadywać się o nadejściu wroga.</p>\n<p>Olbrzymie tapiry są zwykle dość spokojne, lecz rozjuszone potrafią budzić grozę. Przednimi zębami przypominającymi kły wyrywają napastnikom kawałki ciała. Gdy tapir pochwyci w paszczę rękę lub nogę przeciwnika, potrafi zmiażdżyć mięśnie tępymi trzonowcami. Tapiry mają dobry słuch i znakomity węch, lecz jak wiele zwierząt, na które polują drapieżniki, słabo widzą. W chaosie walki z wieloma przeciwnikami olbrzymie tapiry mogą stracić orientację i w panice atakować na oślep przyjaciół i wrogów albo rzucić się do ucieczki.</p>",
             "speedsDetails": "splayed toes",
             "skills": {
                 "athletics": {
@@ -1204,7 +1204,7 @@
         },
         "Glyptodon": {
             "name": "Glyptodon",
-            "publicNotes": "<p>Glyptodons are enormous, armadillo-like megafauna that roam sandy riverbanks and ancient forests in search of their favorite foods, namely riparian grass and tender saplings. Surly and suspicious, glyptodons avoid predators not out of a defensive instinct-their armored hides protect them from most well-equipped carnivores-but rather because they simply prefer to be left alone to their placid foraging. Despite their great size, glyptodons can survive on surprisingly little food, and they'll eat just about anything. As a result, they're more likely to be encountered roaming across vast tundra or desert regions than other large herbivores, appearing as a single, lumbering hump against an otherwise-flat horizon.</p>\n<p>A glyptodon's scutes-the thick, bony plates of its carapace-grow in distinctive patterns and scar readily, making it easy for non-glyptodons to identify individual animals. Glyptodons have notoriously bad eyesight, even for prey animals, and rely on their sense of smell to get around and identify threats and each other. In combat, they primarily rely on their thick carapaces to protect them from attackers.</p>\n<p>Although southern merchants have occasionally attempted to create a glyptodon-mounted trading network, riding these giants is an exercise in frustration, as their rounded hides provide little purchase for humanoid riders' feet or saddles. However, some webbed-toed people of the plains, including bands of lizardfolk, have managed to maintain glyptodon mounts thanks to their strong, flexible, clawed feet. Other ancestries primarily view glyptodons as a source of meat and tough hides, the latter of which make for excellent impromptu shelters and river boats.</p>\n<p>When cornered, a glyptodon uses its powerful digging claws to scrape or scare away attackers. Glyptodons can use their tails to ward off smaller predators, but generally do so only as a last resort.</p>",
+            "publicNotes": "<p>Gliptodonty to olbrzymie zwierzęta przypominające pancerniki. Przemierzają piaszczyste brzegi rzek i pradawne lasy w poszukiwaniu ulubionego pokarmu, czyli nadrzecznych traw i delikatnych młodych drzewek. Gburowate i nieufne gliptodonty unikają drapieżników głównie dlatego, że chcą w spokoju żerować. Ich opancerzona skóra chroni je nawet przed większością doskonale uzbrojonych mięsożerców. Mimo ogromnych rozmiarów gliptodonty potrafią przetrwać o zaskakująco małej ilości pokarmu i zjedzą prawie wszystko. Dlatego częściej niż inne duże zwierzęta roślinożerne zapuszczają się na bezkresne obszary tundry lub pustyni. Na tle płaskiego horyzontu widać wówczas pojedynczy, sunący ociężale garb.</p>\n<p>Grube, kostne płytki pancerza gliptodonta układają się w charakterystyczne wzory i łatwo się na nich tworzą blizny. Dzięki temu nawet przedstawiciele innych gatunków bez trudu odróżniają poszczególne osobniki. Gliptodonty mają wyjątkowo słaby wzrok, nawet jak na zwierzęta łowne. Orientują się w otoczeniu, rozpoznają zagrożenia i odnajdują pobratymców za pomocą węchu. W walce przed napastnikami chroni je przede wszystkim gruby pancerz.</p>\n<p>Kupcy z południa próbowali niekiedy stworzyć sieć szlaków handlowych, po których podróżowaliby na grzbietach gliptodontów. Jazda na tych olbrzymach wystawia jednak cierpliwość na ciężką próbę. Na zaokrąglonym pancerzu trudno humanoidowi oprzeć stopy czy umocować siodło. Mimo to niektóre ludy równin o palcach połączonych błoną pławną, w tym grupy jaszczuroludzi, zdołały przystosować gliptodonty do jazdy wierzchem dzięki silnym, giętkim stopom zakończonym pazurami. Dla innych ludów gliptodonty to głównie źródło mięsa i wytrzymałych skór, z których można szybko zrobić znakomite schronienia i łodzie rzeczne.</p>\n<p>Osaczony gliptodont drapie napastników potężnymi pazurami, którymi zwykle kopie w ziemi, lub próbuje ich nimi odstraszyć. Mniejsze drapieżniki potrafi odpędzić ogonem, ale zwykle robi to dopiero w ostateczności.</p>",
             "items": {
                 "Claw": {
                     "name": "Pazur"
@@ -2086,7 +2086,7 @@
                     "name": "Siekiera"
                 },
                 "+1 to All Saves vs. Magic": {
-                    "name": "+1 to All Saves vs. Magic"
+                    "name": "Premia +1 do wszystkich rzutów obronnych przeciwko magii"
                 },
                 "Attack of Opportunity": {
                     "name": "Atak Okazyjny",
@@ -2105,7 +2105,7 @@
                     "description": "<p>A demon named Xeleria is bound to Metuak's soul. Though the two entities share one body and are a single creature for the purpose of both targeted and area effects, Metuak and Xeleria each have 120 Hit Points. Damage to each is tracked separately. Xeleria's HP is reduced by force, good, and vitality damage, and any damage from a cold iron weapon, a weapon with a <em>ghost touch</em> rune, and any damage originating from the <em>Primordial Flame</em>. All other damage reduces Metuak's HP.</p>\n<p>Metuak and Xeleria must both be reduced to 0 HP for Metuak to die and Xeleria to be destroyed. If, at the beginning of Metuak's turn, either Metuak or Xeleria has been reduced to 0 HP but the other hasn't, Metuak and Xeleria each regain @Damage[15[healing]] HP.</p>"
                 },
                 "Shadow Blend": {
-                    "name": "Wtopiony w Cień",
+                    "name": "Wtopienie się w Cień",
                     "description": "<p>Metuak Strides up to twice his Speed. If he ends his movement in an area of dim light, he is @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} as long as he remains in dim light.</p>"
                 },
                 "Soul Swipe": {
@@ -2206,7 +2206,7 @@
                 "stealth": {
                     "special": {
                         "0": {
-                            "label": "w lodzie i śniegu"
+                            "label": "wśród lodu i śniegu"
                         }
                     }
                 }
@@ -2217,27 +2217,27 @@
                 },
                 "Death Throes": {
                     "name": "Przedśmiertne Drgawki",
-                    "description": "<p>When a frost worm dies, it explodes in a @Template[burst|distance:100] of searing cold blood. All creatures and objects in range take @Damage[10d8[cold]|options:area-damage] damage (@Check[reflex|dc:29|basic|options:area-effect] save).</p>"
+                    "description": "<p>Gdy mroźny czerw ginie, eksploduje, rozbryzgując przeraźliwie zimną krew na obszarze @Template[burst|distance:100]. Wszystkie stworzenia i przedmioty w zasięgu otrzymują @Damage[10d8[cold]|options:area-damage] obrażeń (@Check[reflex|dc:29|basic|options:area-effect]).</p>"
                 },
                 "Human Cunning": {
                     "name": "Human Cunning",
                     "description": "<p>Pakano's allies are unaffected by his worm chill aura and Worm Trill, and his Freezing Blood affects random enemies instead of random creatures. His Death Throes, however, still affect all creatures and objects in a 100-foot burst.</p>"
                 },
                 "Worm Chill": {
-                    "name": "Worm Chill",
+                    "name": "Chłód Czerwia",
                     "description": "<p>5 feet. A creature that enters or begins its turn in the emanation takes @Damage[3d6[cold]|options:area-damage] damage (@Check[reflex|dc:29|basic|options:area-effect]).</p>"
                 },
                 "Worm Trill": {
-                    "name": "Worm Trill",
-                    "description": "<p>The frost worm emits a hypnotic trill. Each non-frost worm creature within 100 feet must attempt a @Check[will|dc:32] save. The effects of Worm Trill last for 1 round, but if the frost worm uses this ability again on subsequent rounds, it extends this duration by 1 round for any creature already affected.</p>\n<p><strong>Success</strong> The creature is unaffected and is immune to Worm Trill for 24 hours.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Zafascynowany} by the frost worm.</p>\n<p><strong>Critical Failure</strong> As failure, but the fascinated condition doesn't end if the frost worm uses hostile actions against the creature.</p>"
+                    "name": "Trel Czerwia",
+                    "description": "<p>Mroźny czerw wydaje hipnotyczny trel. Każde stworzenie w promieniu 100 stóp inne niż mroźny czerw musi wykonać rzut obronny @Check[will|dc:32]. Efekty Trelu Czerwia trwają 1 rundę, ale jeśli mroźny czerw ponownie używa tej zdolności w kolejnych rundach, za każdym razem przedłuża ich działanie o 1 rundę dla wszystkich stworzeń, które już im podlegają.</p>\n<p><strong>Sukces</strong> Efekt nie wpływa na stworzenie i zyskuje ono niewrażliwość na Trel Czerwia na 24 godziny.</p>\n<p><strong>Porażka</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Zafascynowany} za sprawą mroźnego czerwia.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, lecz stan Zafascynowany nie kończy się, gdy mroźny czerw podejmuje wrogie akcje przeciwko stworzeniu.</p>"
                 },
                 "Breath Weapon": {
                     "name": "Zionięcie",
-                    "description": "<p>The frost worm exhales a blast of frost, dealing @Damage[13d6[cold]|options:area-damage] damage to creatures in a @Template[cone|distance:50] (@Check[reflex|dc:32|basic|options:area-effect] save).</p>\n<p>It can't use Breath Weapon again for [[/gmr 1d4 #Recharge Breath Weapon]]{1d4 rounds}.</p>"
+                    "description": "<p>Mroźny czerw zieje lodowatym podmuchem, zadając @Damage[13d6[cold]|options:area-damage] obrażeń stworzeniom na obszarze @Template[cone|distance:50] (@Check[reflex|dc:32|basic|options:area-effect]).</p>\n<p>Nie może ponownie użyć Zionięcia przez [[/gmr 1d4 #Odnowienie Zionięcia]]{1k4 rund}.</p>"
                 },
                 "Freezing Blood": {
-                    "name": "Freezing Blood",
-                    "description": "<p><strong>Trigger</strong> The frost worm takes piercing or slashing damage</p>\n<hr />\n<p><strong>Effect</strong> The frost worm's freezing blood sprays out on a random creature within 10 feet of the frost worm. That creature takes @Damage[7d6[cold]] damage (@Check[reflex|dc:29|basic] save).</p>"
+                    "name": "Lodowata Krew",
+                    "description": "<p><strong>Wyzwalacz</strong> Mroźny czerw otrzymuje obrażenia kłute lub cięte.</p>\n<hr />\n<p><strong>Efekt</strong> Lodowata krew mroźnego czerwia tryska na losowe stworzenie w promieniu 10 stóp od niego. Stworzenie to otrzymuje @Damage[7d6[cold]] obrażeń (@Check[reflex|dc:29|basic]).</p>"
                 },
                 "Mammoth Lord Lore": {
                     "name": "Mammoth Lord Lore"
@@ -2649,7 +2649,7 @@
         },
         "Throttled Blindheim": {
             "name": "Throttled Blindheim",
-            "publicNotes": "<p>Inhabitants of damp, subterranean caves, blindheims resemble stubby humanoids with oversized, frog-like heads and bulbous eyes. Their eyes emit a soft glow at all times, but a blindheim can draw back the heavy membrane that normally covers them to emit an intense light as bright as day. These simple creatures use their lights to draw in or disorient prey, mostly small animals like lizards, rodents, or fish. However, they might go after larger prey if trying to feed their young. When they encounter creatures their own size or larger they retreat, flashing their eyes to facilitate their escape if necessary. They often hunt in pairs or small packs. Using their lights to coordinate from a distance, they slowly close in on the creatures they hunt. One common hunting pattern involves one blindheim diving deep and using its light to chase fish to the surface, while another up above snatches them up and tosses them onto the land to eat later.</p>\n<p>Blindheims make their nests in damp caverns, especially grottoes next to underground lakes or bogs. An ideal nest rests in a cozy cavern with plenty of fungus to eat, a few fish swimming in a lake, and the comforting drip of water from the ceiling. Blindheims prefer to lead quiet and serene lives, and even when first born they emit only the meekest of vocalizations. A blindheim is born shining, and its parents cuddle over it to dim the light so as to avoid attracting predators.</p>\n<p>It's not just animals that endanger blindheims. Underground peoples find the creatures useful and attempt to capture them for specialized purposes. Duergars use them as \"raid frogs,\" placing heavy hoods over blindheims' heads and revealing them suddenly during raids to blind their foes. They sometimes send the creatures along with their slaves that lack darkvision into the mines as a source of light. Drow use them for some of these same purposes, and some nobles have been known to treat the creatures as mere lanterns, having them hoisted to the ceilings of their halls. Neither duergars nor drow take good care of the captive creatures, so blindheims rarely last long in captivity.</p>",
+            "publicNotes": "<p>Blindheimy zamieszkują wilgotne podziemne jaskinie. Przypominają krępe humanoidy o nieproporcjonalnie wielkich, żabich głowach i wyłupiastych oczach. Ich oczy stale jarzą się łagodnym blaskiem, ale gdy blindheim odsuwa okrywającą je zwykle grubą błonę, rozświetlają otoczenie jak w biały dzień. Te proste stworzenia wykorzystują światło do wabienia lub dezorientowania zdobyczy, przeważnie drobnych zwierząt, takich jak jaszczurki, gryzonie i ryby. Kiedy jednak mają młode do wykarmienia, zdarza im się zapolować na większą zwierzynę. Na widok stworzeń własnej wielkości lub większych wycofują się, w razie potrzeby ułatwiając sobie ucieczkę błyskiem oczu. Często polują w parach lub małych stadach. Powoli osaczają zdobycz, z daleka porozumiewając się błyskami. Jedna z popularnych metod polowania polega na tym, że jeden blindheim nurkuje głęboko i światłem wypłasza ryby na powierzchnię, a drugi chwyta je u góry i wyrzuca na brzeg, by później je zjeść.</p>\n<p>Blindheimy zakładają gniazda w wilgotnych pieczarach, zwłaszcza w grotach przy podziemnych jeziorach lub mokradłach. Idealne miejsce na gniazdo to przytulna pieczara z mnóstwem jadalnych grzybów, kilkoma rybami w jeziorze i kojącym odgłosem wody kapiącej ze sklepienia. Blindheimy cenią ciszę i spokój. Nawet tuż po narodzinach wydają z siebie ledwie słyszalne dźwięki. Młode świeci od urodzenia, a rodzice otulają je, by stłumić blask i nie zwabić drapieżników.</p>\n<p>Blindheimom zagrażają także mieszkańcy podziemi, którzy doceniają ich przydatność i próbują je chwytać do szczególnych zadań. Duergarowie wykorzystują je jako „żaby szturmowe”. Nasuwają blindheimom na głowy ciężkie kaptury i podczas napadów nagle je zdejmują, by oślepić wrogów. Niekiedy posyłają je do kopalń w roli źródeł światła dla niewolników, którzy nie widzą w ciemności. Drowy wykorzystują je do podobnych celów, a niektórzy arystokraci każą nawet podwieszać te stworzenia pod sklepieniami swoich sal niczym zwykłe latarnie. Ani duergarowie, ani drowy nie dbają o schwytane blindheimy, toteż w niewoli rzadko dożywają one późnego wieku.</p>",
             "skills": {
                 "athletics": {
                     "special": {
@@ -2671,8 +2671,8 @@
                     "description": "<p>The blindheim can't vocalize and is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} until its neck injuries heal.</p>"
                 },
                 "Spotlight": {
-                    "name": "Światło Reflektorów",
-                    "description": "<p>Bright light shines from the blindheim's eyes in a @Template[emanation|distance:30] (also creating dim light to 60 feet). Each creature in the bright light when the blindheim uses this action, or who enters it while the light continues, must attempt a @Check[fortitude|dc:18] save. It is then temporarily immune for 1 hour. This light remains until the blindheim dims its eyes by using this action again.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} for 1 round.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} for [[/gmr 1d4 #rounds]]{1d4 rounds}.</p>\n<p><strong>Critical Failure</strong> The creature is Blinded for 1 hour.</p>"
+                    "name": "Reflektor",
+                    "description": "<p>Z oczu blindheima pada jasne światło na obszar @Template[emanation|distance:30] (a do 60 stóp sięga przyćmione światło). Każde stworzenie, które znajduje się w jasnym świetle, gdy blindheim używa tej akcji, lub wejdzie w nie później, musi wykonać rzut obronny @Check[fortitude|dc:18]. Następnie zyskuje tymczasową niewrażliwość na ten efekt na 1 godzinę. Światło utrzymuje się, dopóki blindheim ponownie nie użyje tej akcji, by przygasić blask oczu.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} na 1 rundę.</p>\n<p><strong>Porażka</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} na [[/gmr 1d4 #rundy]]{1k4 rund}.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie zyskuje stan Oślepiony na 1 godzinę.</p>"
                 }
             }
         },
@@ -2830,7 +2830,7 @@
                     "name": "Ogon"
                 },
                 "Freezing Blood": {
-                    "name": "Freezing Blood",
+                    "name": "Lodowata Krew",
                     "description": "<p><strong>Trigger</strong> An adjacent creature deals piercing or slashing damage to Venexus</p>\n<hr />\n<p><strong>Effect</strong> Venexus's blood splatters onto the triggering creature, dealing @Damage[2d6[cold]] damage. A creature that takes cold damage in this way is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 round.</p>"
                 },
                 "Frightful Presence": {
@@ -2921,7 +2921,7 @@
                     "name": "Ogon"
                 },
                 "Freezing Blood": {
-                    "name": "Freezing Blood",
+                    "name": "Lodowata Krew",
                     "description": "<p><strong>Trigger</strong> An adjacent creature deals piercing or slashing damage to the wyrmling</p><hr /><p><strong>Effect</strong> The wyrmling's blood splatters onto the triggering creature, dealing @Damage[1d4[cold]] damage. A creature that takes cold damage in this way is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 round.</p>"
                 },
                 "Frightful Presence": {

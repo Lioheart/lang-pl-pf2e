@@ -2195,7 +2195,7 @@
                 },
                 "Nature's Patient Healing": {
                     "name": "Cierpliwe Uzdrawianie Naturą",
-                    "description": "<p><strong>Wymagania</strong> Oddany druid znajduje się w naturalnym środowisku.</p><hr /><p><strong>Efekt</strong> Oddany druid kamufluje się, aby wtopić się w otoczenie, wypuszczając liście lub pokrywając się gruzem. Zyskuje @UUID[Compendium.pf2e.kingmaker-features.Item.tWS8aMCyeGKcnFh1]{Ukrycie} do końca swojej następnej tury, może [[/act hide options=natures-patient-healing]] z premią okolicznościową +4 i odzyskuje @Damage[4d8[healing]] Punkt Wytrzymałości. Jeśli druid się porusza lub opuszcza swoje miejsce, korzyści te wygasają.</p>"
+                    "description": "<p><strong>Wymagania</strong> Oddany druid przebywa w naturalnym środowisku.</p><hr /><p><strong>Efekt</strong> Aby wtopić się w otoczenie, oddany druid wypuszcza liście lub okrywa się skalnym rumoszem. Do końca swojej następnej tury zyskuje @UUID[Compendium.pf2e.kingmaker-features.Item.tWS8aMCyeGKcnFh1]{Przysłonięcie}. Może wykonać akcję [[/act hide options=natures-patient-healing]] z premią okolicznościową +4 i odzyskuje @Damage[4d8[healing]] PW. Jeśli druid się poruszy lub w inny sposób opuści zajmowane pole, korzyści te ustają.</p>"
                 }
             }
         },
@@ -2379,7 +2379,7 @@
                 },
                 "Plant Mine": {
                     "name": "Podkładanie Miny",
-                    "description": "<p><span class=\"action-glyph\">1</span> do <span class=\"action-glyph\">2</span></p><hr /><p>Burzyciel umieszcza minę na sąsiednim polu. Jeśli stworzenie wejdzie na pole z miną, mina wybucha. Zadaje to stworzeniu @Damage[3d8[fire]] obrażeń, które może uniknąć, wykonując rzut obronny @Check[reflex|dc:21|basic]. Burzyciel może wykonać 2 akcje, aby podłożyć minę w taki sposób, aby była ukryta, co daje jej ST Ukrycia równe 21. Stworzenia, które nie widziały miny podczas jej podkładania, muszą aktywnie jej szukać (używając akcji @UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU]{Przeszukiwania} podczas eksploracji lub akcji @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukania} podczas spotkania).</p>"
+                    "description": "<p><span class=\"action-glyph\">1</span> do <span class=\"action-glyph\">2</span></p><hr /><p>Burzyciel podkłada minę na sąsiednim polu. Gdy stworzenie wejdzie na to pole, mina wybucha i zadaje mu @Damage[3d8[fire]] obrażeń (@Check[reflex|dc:21|basic]). Jeśli burzyciel poświęci 2 akcje na Podkładanie Miny, może ją ukryć. ST Ukrycia miny wynosi wtedy 21. Stworzenia, które nie widziały, jak burzyciel podkładał minę, muszą jej aktywnie szukać, wykonując czynność @UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU]{Przeszukiwanie} podczas eksploracji lub akcję @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukanie} podczas spotkania.</p>"
                 },
                 "Toss Dynamite": {
                     "name": "Rzut Dynamitem",
@@ -2628,7 +2628,7 @@
                     "name": "Butelka"
                 },
                 "Heft Crate": {
-                    "name": "Skrzynia na Przedmioty",
+                    "name": "Rzut Skrzynią",
                     "description": "<p><strong>Wymagania</strong> Portowiec znajduje się obok skrzyni.</p><hr /><p><strong>Efekt</strong> Pracownik portowy podnosi skrzynię i podrzuca ją na wysokość 15 stóp. Po upadku skrzynia pęka, powodując @Template[type:burst|distance:5]. Każda istota w tym obszarze otrzymuje obrażenia @Damage[2d6[bludgeoning]|options:area-damage], z rzutem obronnym @Check[reflex|dc:13|basic|options:area-effect], a obszar ten staje się trudnym terenem do czasu jego oczyszczenia.</p>"
                 },
                 "Swig": {
@@ -3677,7 +3677,7 @@
                 },
                 "Vanishing Act": {
                     "name": "Zniknięcie",
-                    "description": "<p>Ekstrawagancki złodziej może [[/act hide]] i [[/act sneak]] nawet bez osłony lub @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięcia}.</p>"
+                    "description": "<p>Ekstrawagancki złodziej może wykonywać akcje [[/act hide]] i [[/act sneak]], nawet jeśli nie ma osłony ani stanu @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>"
                 },
                 "Dramatic Entrance": {
                     "name": "Efektowne Wejście",
@@ -3697,7 +3697,7 @@
                 },
                 "Dramatic Exit": {
                     "name": "Dramatyczne Wyjście",
-                    "description": "<p>Ekstrawagancki złodziej rzuca kulę dymną, następnie [[/act hide]]{Chowa się}, a potem [[/act sneak]]{Podkrada się} maksymalnie trzy razy, otrzymując premię +2 do testów Ukrycia.</p>"
+                    "description": "<p>Ekstrawagancki złodziej rzuca na ziemię kulę dymną, po czym wykonuje akcję [[/act hide]]{Ukrywanie}, a następnie do trzech razy akcję [[/act sneak]]{Skradanie się} z premią okolicznościową +2 do testów Ukrycia.</p>"
                 },
                 "Spectacular Attack": {
                     "name": "Spektakularny Atak",
@@ -3983,11 +3983,11 @@
                 },
                 "Deny Advantage": {
                     "name": "Pozbawienie Przewagi",
-                    "description": "<p>Lider gangu nie jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dla stworzeń 7. poziomu lub niższych, które są @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryte} @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryte}, flankujące lub atakujące z zaskoczenia.</p>"
+                    "description": "<p>Przywódczyni gangu nie ma stanu @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec stworzeń 7. lub niższego poziomu, które mają stan @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} lub @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty}, flankują ją lub używają Ataku z Zaskoczenia.</p>"
                 },
                 "Evasive Reflexes": {
                     "name": "Instynktowne Odruchy",
-                    "description": "<p>Kiedy przywódca gangu uzyska sukces w rzucie obronnym na Refleks, zamiast tego otrzymuje krytyczny sukces.</p>"
+                    "description": "<p>Gdy przywódczyni gangu uzyskuje sukces w rzucie obronnym na Refleks, zamiast tego uzyskuje krytyczny sukces.</p>"
                 },
                 "Nimble Dodge": {
                     "name": "Zwinny Unik",
@@ -4003,7 +4003,7 @@
                 },
                 "Gang Up": {
                     "name": "Osaczenie",
-                    "description": "<p>Każdy przeciwnik jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec ataków wręcz przywódcy gangu z powodu flankowania, o ile przeciwnik znajduje się w zasięgu ataku wręcz zarówno przywódcy gangu, jak i jednego z jego sojuszników.</p>"
+                    "description": "<p>Każdy wróg w zasięgu walki wręcz zarówno przywódczyni gangu, jak i co najmniej jednego z jej sojuszników ma z powodu flankowania stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec jej ataków wręcz.</p>"
                 },
                 "Quick Draw": {
                     "name": "Szybkie Dobycie Broni",
@@ -4011,7 +4011,7 @@
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Lider gangu zadaje dodatkowe 2k6 obrażeń precyzyjnych @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} stworzeniom.</p>"
+                    "description": "<p>Przywódczyni gangu zadaje dodatkowe 2k6 obrażeń precyzyjnych stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
                 },
                 "Underworld Lore": {
                     "name": "Wiedza o Półświatku"
@@ -6068,7 +6068,7 @@
                 },
                 "Stealthy Pad": {
                     "name": "Ciche Opuszki",
-                    "description": "<p><strong>Częstotliwość</strong> raz na rundę</p><hr /><p><strong>Efekt</strong> Skaczący złodziej wykonuje Krok, a następnie [[/act hide]]{Ukrywa się} lub [[/act sneak]]{Skrada się}, ignorując trudny teren podczas tego ruchu.</p>"
+                    "description": "<p><strong>Częstotliwość</strong> raz na rundę</p><hr /><p><strong>Efekt</strong> Skoczny złodziej wykonuje Krok, a następnie akcję [[/act hide]]{Ukrywanie} lub [[/act sneak]]{Skradanie się}. Podczas tego ruchu ignoruje trudny teren.</p>"
                 },
                 "Unexpected Angle": {
                     "name": "Nieoczekiwany Kąt",
@@ -6293,7 +6293,7 @@
                 },
                 "Elusive Hunter": {
                     "name": "Nieuchwytny Łowca",
-                    "description": "<p>Szczęśliwy tropiciel może [[/act hide]] i [[/act sneak]] w każdym naturalnym terenie i przy mniejszej osłonie ze strony sojuszników.</p>"
+                    "description": "<p>Szczęśliwy tropiciel może wykonywać akcje [[/act hide]] i [[/act sneak]] w dowolnym naturalnym terenie, a także wtedy, gdy sojusznicy zapewniają mu mniejszą osłonę.</p>"
                 },
                 "Feline Skirmish": {
                     "name": "Koci Harcownik",
@@ -6588,11 +6588,11 @@
                 },
                 "Scoundrel's Feint": {
                     "name": "Finta Łajdaka",
-                    "description": "<p>Gdy mistrz intryg pomyślnie wykona [[/act feint]]{Fintę}, cel jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec ataków wręcz mistrza intrygi do końca jego następnej tury. W przypadku krytycznego sukcesu cel jest odsłonięty wobec wszystkich ataków wręcz w tym czasie, nie tylko wobec ataków mistrza.</p>"
+                    "description": "<p>Gdy mistrzyni intryg z powodzeniem wykona akcję [[/act feint]]{Finta}, cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec jej ataków wręcz do końca jej następnej tury. Przy krytycznym sukcesie cel jest przez ten czas Odsłonięty wobec wszystkich ataków wręcz, także tych wykonywanych przez inne stworzenia.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Ataki mistrza intryg zadają dodatkowe 1k6 precyzyjnych obrażeń istotom @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym}.</p>"
+                    "description": "<p>Mistrzyni intryg zadaje stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dodatkowe 1k6 obrażeń precyzyjnych.</p>"
                 },
                 "Underworld Lore": {
                     "name": "Wiedza o Półświatku"
@@ -7046,7 +7046,7 @@
                 "deception": {
                     "special": {
                         "0": {
-                            "label": "do finty"
+                            "label": "do Finty"
                         }
                     }
                 }
@@ -8268,7 +8268,7 @@
                     "name": "Pięść"
                 },
                 "q5q4xeRI9oCnNxNH": {
-                    "name": "Pistolet Samopowtarzalny"
+                    "name": "Pistolet Harmonijkowy"
                 },
                 "Fuel Tank Vulnerability": {
                     "name": "Fuel Tank Vulnerability",
@@ -9348,7 +9348,7 @@
                 },
                 "Scurry": {
                     "name": "Czmychnięcie",
-                    "description": "<p>The toady Strides, then can [[/act hide]]. They can attempt to Hide from creatures without cover or being @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}, but at a –2 circumstance penalty.</p>"
+                    "description": "<p>Lizus wykonuje Bieg, po czym może wykonać akcję [[/act hide]]. Może spróbować wykonać akcję Ukrywanie przed stworzeniami, nawet jeśli nie ma osłony ani stanu @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}, ale otrzymuje wtedy karę okolicznościową –2.</p>"
                 },
                 "Throw Cargo": {
                     "name": "Throw Cargo",
@@ -9798,7 +9798,7 @@
                     "description": "<p>The scout ignores difficult terrain caused by plants, such as bushes, vines, and undergrowth.</p>"
                 },
                 "Hurl Net": {
-                    "name": "Hurl Net",
+                    "name": "Zarzucenie Sieci",
                     "description": "<p><strong>Requirements</strong> The scout is wielding a net in two hands</p><hr /><p><strong>Effect</strong> The scout makes a ranged Strike (with a @Check[hurl-net|against:ac]{+9} modifier) against a Medium or smaller creature within 20 feet. On a hit, the target is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} and takes a –10-foot circumstance penalty to its Speeds. On a critical hit, the creature is @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony} instead. The DC to [[/act escape dc=16]] the net is 16. A creature adjacent to the target can Interact with the net to remove it.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.q2D1QBalqBQfKzTc]{Effect: Hurl Net}</p>"
                 }
             }
@@ -10307,7 +10307,7 @@
                 },
                 "Calculated Strike": {
                     "name": "Calculated Strike",
-                    "description": "<p>The wealthy vigilante makes a melee Strike. If the Strike hits, the vigilante can then [[/act shove]] the target. This Shove uses the same multiple attack penalty as the Strike and doesn't count toward the vigilante's multiple attack penalty, but the vigilante must Stride after the pushed creature. If the Strike misses, the vigilante can Step up to three times, each of which must take it further from the target. The vigilante can [[/act hide]] if, after the Steps, they have cover or concealment from the target.</p>"
+                    "description": "<p>Zamożny samozwańczy strażnik wykonuje Atak wręcz. Jeśli trafi, może następnie wykonać przeciwko celowi akcję [[/act shove]]. Do Pchnięcia stosuje taką samą karę za wielokrotny atak jak do Ataku. Pchnięcie nie wlicza się do tej kary, ale strażnik musi wykonać Bieg za odepchniętym stworzeniem. Jeśli Atak chybi, strażnik może wykonać do trzech Kroków, z których każdy musi oddalić go od celu. Po wykonaniu Kroków strażnik może użyć akcji [[/act hide]], jeśli ma względem celu osłonę lub przysłonięcie.</p>"
                 }
             }
         },
@@ -10336,7 +10336,7 @@
                 },
                 "Among the Trees": {
                     "name": "Among the Trees",
-                    "description": "<p><strong>Requirements</strong> Every square the woodland scouts occupy is in forest terrain</p><hr /><p><strong>Effect</strong> The woodland scouts disperse among the trees. They @UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]{Znalezienie Osłony} and then use that cover to [[/act hide]], attempting a Stealth check.</p>"
+                    "description": "<p><strong>Wymagania</strong> Wszystkie pola zajmowane przez leśnych zwiadowców znajdują się na terenie leśnym.</p><hr /><p><strong>Efekt</strong> Leśni zwiadowcy rozpraszają się między drzewami. Wykonują akcję @UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]{Znalezienie Osłony}, po czym wykorzystują tę osłonę, by wykonać akcję [[/act hide]] z testem Ukrycia.</p>"
                 },
                 "Forest Passage": {
                     "name": "Leśne Przejście",

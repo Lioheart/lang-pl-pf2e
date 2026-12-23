@@ -37,6 +37,11 @@ REVIEWED_BESTIARIES = (
     "malevolence-bestiary",
     "menace-under-otari-bestiary",
     "myth-speaker-bestiary",
+    "night-of-the-gray-death-bestiary",
+    "npc-gallery",
+    "one-shot-bestiary",
+    "outlaws-of-alkenstar-bestiary",
+    "pathfinder-bestiary-2",
 )
 
 # Osobne działy zachowują różne znaczenia tego samego angielskiego hasła.
