@@ -412,6 +412,30 @@ W wydaniu PF2e 8.7.2 ostatni wynik Wodnej Otchłani powtarza nagłówek „Criti
 
 W PF2e 8.7.2 Demoniczny Pakt brimoraka po wzmocnieniu podnosi maksymalny poziom przyzywanych demonów o 1, a [wersja z kompendium zaklęć](lang/pl/compendium/pf2e.spells-srd.json) o 2. Obie karty zachowują własne wartości. W opisach zdolności driady, czerwia jaskiniowego i rekhepa użyto nazw stworzeń z ich kart. Angielskie opisy wspominają w tych miejscach odpowiednio najadę, purpurowego czerwia i qarnę.
 
+### NPC Core
+
+[Podręcznik BN](lang/pl/compendium/pf2e.pathfinder-npc-core.json) zawiera 271 kart i 2364 wpisy na kartach. Nazwy folderów pochodzeń odpowiadają nazwom z kompendium postaci. Na kartach BN przedmiot może mieć własną nazwę i działać jak inna broń. Przykładowo opat Abadara używa Gryfiej Laski jak kostura, a inżynier wojskowy walczy saperką jak kilofem.
+
+### Wprowadzenie PFS
+
+[Wprowadzenie PFS](lang/pl/compendium/pf2e.pfs-introductions-bestiary.json) obejmuje cztery karty stworzeń i dziewięć zagrożeń. Trzy nawiedzenia związane z Zewem Głodu mają wspólny wyzwalacz. Różnią się skutkami i sposobem unieszkodliwienia. Wariant Bagiennych Ruchomych Piasków ma po naruszeniu powierzchni ST 0.
+
+### PFS — sezon 1
+
+[Pierwszy sezon PFS](lang/pl/compendium/pf2e.pfs-season-1-bestiary.json) obejmuje 259 kart BN i 72 zagrożenia. Na kartach wariantów zachowano przedziały poziomów i identyfikatory scenariuszy. Krótsze nazwy żetonów pozwalają ukryć przed graczami część informacji, np. o uzbrojeniu prefekta.
+
+W wydaniu 8.7.2 pole `publicNotes` karty `Frog Swarm` opisuje rój skolopendr. Przekład zachowuje tę rozbieżność źródła. Nazwa i zdolności karty dotyczą żab.
+
+### PFS — sezon 2
+
+[Drugi sezon PFS](lang/pl/compendium/pf2e.pfs-season-2-bestiary.json) obejmuje 199 kart BN i 55 zagrożeń. W opisach Zmiany Kształtu każda postać ma własne etykiety ataków. W dwóch opisach rozbrajania zagrożeń w PF2e 8.7.2 występuje nadmiarowy znacznik `</span>`. W polskich opisach Wybuchowego Monolitu i Ognistej Burzy Urxehla pominięto go, żeby poprawnie wyświetlały się w Foundry.
+
+### PFS — sezon 3
+
+[Trzeci sezon PFS](lang/pl/compendium/pf2e.pfs-season-3-bestiary.json) obejmuje 197 kart BN i 80 zagrożeń. Na kartach Marciena Blakrosa i jego sobowtórów pistolet nosi nazwę „Obmówca”. Ta sama nazwa występuje w opisach akcji i etykietach rzutów. Żetony sobowtórów wyświetlają samo imię i nazwisko.
+
+W PF2e 8.7.2 w opisie unieszkodliwiania Większej Runy Przywołania Muesella pominięto otwarcie znacznika `span`. W przekładzie usunięto samotne zamknięcie. W opisie Uciążliwej Mutacji wihsaaka oryginał omyłkowo wspomina poroże perytona. Przekład odwołuje się do karabinu wihsaaka. W tekście reguły Wzmocnionej Lojalności ujednolicono pisownię nazwiska „Blakros” z nazwą karty.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

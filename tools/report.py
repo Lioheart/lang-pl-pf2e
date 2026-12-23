@@ -47,6 +47,11 @@ REVIEWED_BESTIARIES = (
     "pathfinder-dark-archive",
     "pathfinder-monster-core-2",
     "pathfinder-monster-core",
+    "pathfinder-npc-core",
+    "pfs-introductions-bestiary",
+    "pfs-season-1-bestiary",
+    "pfs-season-2-bestiary",
+    "pfs-season-3-bestiary",
 )
 
 # Osobne działy zachowują różne znaczenia tego samego angielskiego hasła.

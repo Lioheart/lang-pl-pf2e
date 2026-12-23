@@ -242,7 +242,7 @@
             "name": "Ancestor Statue",
             "publicNotes": "<p>Ożywione posągi często strzegą krypt, niewielkich kapliczek lub części budynków rządowych. Można je tam ustawić wśród zwykłych posągów, by nic nie zdradzało ich prawdziwej natury, dopóki jakiś intruz nie ściągnie na siebie ich gniewu. Z obawy, że lada chwila któryś z posągów ożyje i rzuci się do ataku, wielu mniej skrupulatnych poszukiwaczy przygód odruchowo atakuje każdą napotkaną rzeźbę. W ten sposób niszczą zupełnie niegroźne zabytki starożytności.</p>\n<hr />\n<p>Przedmioty, którym rytuały lub inna osobliwa magia dały pozory życia, przybierają rozmaite postacie i służą wielu celom. Poniżej przedstawiono kilka typowych ożywionych przedmiotów. Wiele z tych stworzeń pełni straż, zaskakując niczego niepodejrzewających poszukiwaczy przygód nagłym atakiem. Inne dostarczają rozrywki krezusom, służą jako prości pomocnicy do drobnych prac i pełnią podobne funkcje.</p>",
             "blurb": "Elite animated statue",
-            "acDetails": "(17 kiedy popsuty); pancerz konstruktu",
+            "acDetails": "(17 w stanie Popsuty), pancerz konstruktu",
             "items": {
                 "Fist": {
                     "name": "Pięść"
@@ -380,7 +380,7 @@
             "items": {
                 "Thieves' Tools": {
                     "name": "Zestaw Narzędzi Złodzieja",
-                    "description": "<p>Potrzebujesz narzędzi złodziejskich, aby @UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Otwierać Zamki} lub @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Dezaktywować Urządzenia} (niektórych rodzajów) przy użyciu umiejętności Złodziejstwa.</p>\n<p>Jeśli twój zestaw narzędzi złodziejskich jest uszkodzony, możesz go naprawić, zastępując wytrychy @UUID[Compendium.pf2e.equipment-srd.Item.Sw7MBLASN3xK4Y44]{Zapasowymi Wytrychami} odpowiednimi do twojego zestawu; nie wymaga to używania akcji Naprawa. Jeśli nosisz przy sobie zestaw narzędzi złodziejskich, możesz go wyjąć i schować jako część akcji, w której będzie użyty.</p>"
+                    "description": "<p>Potrzebujesz zestawu narzędzi złodzieja, by za pomocą Złodziejstwa @UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Otwierać Zamki} lub @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Unieszkodliwiać Urządzenia} niektórych rodzajów.</p>\n<p>Jeśli zestaw narzędzi złodzieja jest uszkodzony, możesz go naprawić, wymieniając wytrychy na pasujące do zestawu @UUID[Compendium.pf2e.equipment-srd.Item.Sw7MBLASN3xK4Y44]{Zastępcze Wytrychy}. Nie wymaga to akcji Naprawa. Jeśli nosisz zestaw na sobie, możesz go wyjąć i schować w ramach akcji, w której go używasz.</p>"
                 },
                 "Giant Centipede Venom": {
                     "name": "Jad Olbrzymiej Skolopendry",
@@ -577,7 +577,7 @@
             "descriptionHazard": "<p>Combustible material can ignite and burn ferociously.</p>",
             "items": {
                 "Ignite": {
-                    "name": "Ignite",
+                    "name": "Zapłon",
                     "description": "<p><strong>Trigger</strong> An effect in the area deals at least @Damage[8[electricity]] or @Damage[4[fire]]</p>\n<hr />\n<p><strong>Effect</strong> The coal residue rapidly ignites, dealing @Damage[4d6[fire]] damage to all creatures in the area (@Check[reflex|dc:18|basic] save). The area burns for 1 minute, during which creatures in the area are @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}, other creatures are concealed to them, and creatures who end their turn in the area take @Damage[1d6[fire]] damage.</p>"
                 }
             }
@@ -706,7 +706,7 @@
                 },
                 "Sudden Charge": {
                     "name": "Nagła Szarża",
-                    "description": "<p>Łowca potworów wykonuje dwukrotnie Bieg i zadaje Atak wręcz.</p>"
+                    "description": "<p>Łowca potworów wykonuje dwa Biegi i Atak wręcz.</p>"
                 },
                 "Monster Lore": {
                     "name": "Wiedza o Potworach"
@@ -823,7 +823,7 @@
         },
         "Fazil": {
             "name": "Fazil",
-            "publicNotes": "<p>Most kobolds encountered outside of a well-defended warren or lair are kobold scouts, creatures trained for stalking and the hunt.</p>\n<hr />\n<p>Kobolds are small, reptilian humanoids who carry physical similarities to true dragons. They lurk in dark spaces, usually tunnels and mines beneath the earth, in either warrens of their own design or complexes discovered and colonized after the original builders have moved on. Though kobolds are far more pragmatic than they are courageous, they use every inch of their cunning to even the playing field between themselves and other, stronger creatures. They attack from the darkness and at range, and kobold artificers and engineers master the art of simple but effective traps, which they use to protect their lairs. Kobolds are skilled at working together by necessity, and they often set up ambushes or hit-and-run assaults that allow them to do the most damage possible without being harmed in return.</p>\n<p>Kobolds are diligent and hardworking creatures, though they often turn these virtues toward selfish ends. While some kobolds live in communal collectives that maintain neutral relations with the creatures around them, they can be easily swayed into serving malevolent powers or megalomaniac leaders. This is in part due to kobolds' innate pragmatism, as they would rather concede to servitude than risk being killed, but it is also in part due to a reverence for the power that kobolds generally lack. Dragons in particular are viewed with a deferential awe, and kobolds eagerly offer their services to such mighty and glorious creatures when they can. While kobolds may scheme against other leaders, especially those that control them via subjugation, dragons are usually viewed with adoration, no matter how brutal they might be to their kobold minions.</p>",
+            "publicNotes": "<p>Większość koboldów napotykanych poza dobrze strzeżonymi norami i kryjówkami to zwiadowcy wyszkoleni w podchodzeniu zwierzyny i polowaniu.</p>\n<hr />\n<p>Koboldy to niewielkie gadzie humanoidy o wyglądzie przypominającym prawdziwe smoki. Kryją się w ciemnych miejscach, zwykle w podziemnych tunelach i kopalniach. Zamieszkują sieci nor, które same wydrążyły, lub kompleksy korytarzy odkryte i zasiedlone po odejściu ich dawnych budowniczych. Koboldy mają znacznie więcej pragmatyzmu niż odwagi, ale całą swą przebiegłość obracają na to, by wyrównać szanse w starciu z silniejszymi stworzeniami. Atakują z ciemności i z dystansu, a ich wynalazcy i inżynierowie do mistrzostwa opanowali budowę prostych, lecz skutecznych pułapek, którymi zabezpieczają swoje leża. Konieczność nauczyła koboldy sprawnej współpracy. Często urządzają zasadzki lub uderzają i wycofują się, by wyrządzić przeciwnikom jak największe szkody, same unikając odwetu.</p>\n<p>Koboldy są sumienne i pracowite, choć często wykorzystują te zalety do samolubnych celów. Niektóre żyją we wspólnotach, które utrzymują neutralne stosunki z okolicznymi stworzeniami. Łatwo jednak nakłonić koboldy do służby złowrogim potęgom lub przywódcom owładniętym manią wielkości. Wynika to po części z wrodzonego pragmatyzmu koboldów, które wolą się podporządkować, niż ryzykować śmierć, a po części z podziwu dla siły, której samym koboldom zwykle brakuje. Szczególną cześć i lęk budzą w nich smoki. Gdy tylko nadarza się okazja, koboldy skwapliwie ofiarowują swe usługi tym potężnym, wspaniałym istotom. Zdarza im się spiskować przeciwko innym przywódcom, zwłaszcza tym, którzy siłą narzucili im swoją władzę. Smoki jednak koboldy zwykle uwielbiają, choćby te obchodziły się z nimi z największym okrucieństwem.</p>",
             "blurb": "Variant Kobold Scout",
             "skills": {
                 "crafting": {
@@ -1001,7 +1001,7 @@
                 },
                 "Blood Drain": {
                     "name": "Wyssanie Krwi",
-                    "description": "<p><strong>Requirements</strong> The giant leech has a creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}</p>\n<hr />\n<p><strong>Effect</strong> The giant leech drains blood from the creature it has grabbed. This deals @Damage[2d4[untyped]] damage. A creature that has its blood drained by a giant leech is @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1} until it receives any kind or amount of healing.</p>"
+                    "description": "<p><strong>Wymagania</strong> Olbrzymia pijawka nadała stworzeniu stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}.</p>\n<hr />\n<p><strong>Efekt</strong> Olbrzymia pijawka wysysa krew z pochwyconego stworzenia, zadając mu @Damage[2d4[untyped]] obrażeń. Stworzenie, z którego olbrzymia pijawka wyssała krew, zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 1} do chwili, gdy zostanie uleczone w dowolny sposób i o dowolną liczbę PW.</p>"
                 },
                 "Gnash": {
                     "name": "Kłapnięcie Szczękami",
@@ -1612,15 +1612,15 @@
                 },
                 "Aura of Command": {
                     "name": "Aura Dowodzenia",
-                    "description": "<p>30 stóp. Kapitan straży wzmacnia niższe rangą jednostki pod swoim dowództwem, przyznając im +1 premię statusu do rzutów ataku oraz +2 premię statusu do rzutów obronnych na Wolę.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.T9wQ1LvsvPWTefQR]{Efekt: Pod Dowództwem}</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.OxOMYmlPtjsEkRtY]{Efekt: Aura Dowodzenia}</p>"
+                    "description": "<p>30 stóp. Kapitan straży dodaje otuchy podległym mu strażnikom o niższym poziomie. Zapewnia im premię statusową +1 do rzutów ataku i premię statusową +2 do rzutów obronnych na Wolę.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.T9wQ1LvsvPWTefQR]{Efekt: Pod Rozkazami}</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.OxOMYmlPtjsEkRtY]{Efekt: Aura Dowodzenia}</p>"
                 },
                 "Bravery": {
                     "name": "Odwaga",
-                    "description": "<p>Kiedy kapitan straży uzyska sukces w rzucie obronnym na Wolę przeciwko efektowi strachu, zamiast tego otrzymuje sukces krytyczny. Ponadto za każdym razem, gdy uzyska stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony}, jego wartość zmniejsza się o 1.</p>"
+                    "description": "<p>Gdy kapitan straży uzyska sukces w rzucie obronnym na Wolę przeciwko efektowi strachu, traktuje go jak krytyczny sukces. Ponadto za każdym razem, gdy zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony}, zmniejsz jego wartość o 1.</p>"
                 },
                 "Shield Warden": {
                     "name": "Strażnik Tarczy",
-                    "description": "<p>Kiedy kapitan ma podniesioną tarczę, może użyć @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.m4HQ2o5aPxjXf2kY]{Bloku Tarczą}, gdy atak jest wymierzony w sąsiadującego sojusznika. Jeśli to zrobi, tarcza zapobiegnie otrzymaniu obrażeń przez sojusznika, zamiast kapitana.</p>"
+                    "description": "<p>Gdy kapitan ma uniesioną tarczę, może użyć reakcji @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.m4HQ2o5aPxjXf2kY]{Blok Tarczą} w odpowiedzi na atak na sąsiadującego sojusznika. W takim przypadku tarcza chroni przed obrażeniami sojusznika zamiast kapitana.</p>"
                 },
                 "Shielded Advance": {
                     "name": "Natarcie Tarczą",
@@ -1663,7 +1663,7 @@
                 },
                 "Sudden Charge": {
                     "name": "Nagła Szarża",
-                    "description": "<p>Łowca potworów wykonuje dwukrotnie Bieg i zadaje Atak wręcz.</p>"
+                    "description": "<p>Łowca potworów wykonuje dwa Biegi i Atak wręcz.</p>"
                 },
                 "Monster Lore": {
                     "name": "Wiedza o Potworach"
@@ -1698,7 +1698,7 @@
                 },
                 "Intimidating Strike": {
                     "name": "Zastraszający Atak",
-                    "description": "<p>Kat wykonuje Atak wręcz. Jeśli trafi i zada obrażenia, cel jest @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1} lub @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2} przy trafieniu krytycznym.</p>"
+                    "description": "<p>Kat wykonuje Atak wręcz. Jeśli trafi i zada obrażenia, cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1} lub @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2} przy trafieniu krytycznym.</p>"
                 },
                 "Mark for Death": {
                     "name": "Naznaczenie na Śmierć",
@@ -1751,7 +1751,7 @@
                 },
                 "Nimble Dodge": {
                     "name": "Zwinny Unik",
-                    "description": "<p><strong>Wyzwalacz</strong> Lider gangu jest celem ataku widocznego dla niego napastnika.</p>\n<hr />\n<p><strong>Efekt</strong> Lider gangu otrzymuje premię okolicznościową +2 do KP przeciwko atakowi, który ją wywołał.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Przywódca gangu staje się celem ataku ze strony napastnika, którego widzi.</p>\n<hr />\n<p><strong>Efekt</strong> Przywódca gangu zyskuje premię okolicznościową +2 do KP przeciwko temu atakowi.</p>"
                 },
                 "Surprise Attack": {
                     "name": "Atak z Zaskoczenia",
@@ -1853,7 +1853,7 @@
         "Invertebrate Infiltrator Trap": {
             "name": "Invertebrate Infiltrator Trap",
             "disable": "<p>@Check[thievery|dc:28] (expert) twice to suppress the trap's trigger, or @Check[occultism|dc:28] (expert) to create a ward against the trap's mental effects.</p>",
-            "reset": "<p>Nawiedzenie dezaktywuje się 1 minutę po tym, jak wszystkie stworzenia opuszczą obszar, ale natychmiast się resetuje.</p>",
+            "reset": "<p>Nawiedzenie ustaje 1 minutę po tym, jak wszystkie stworzenia opuszczą obszar. Zaraz potem może uaktywnić się ponownie.</p>",
             "routine": "<p>(1 action, illusion, incapacitation, occult) The haunt continues to confound victims' senses and inspire them to commit violence against each other. Each creature in the haunt's area must attempt a @Check[will|dc:26].</p>\n<p><strong>Critical Success</strong> The creature is unaffected and temporarily immune for 1 minute.</p>\n<p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> The creature is confused for 1 round.</p>\n<p><strong>Critical Failure</strong> The creature is confused for 1 minute.</p>",
             "stealth": "<p>(ekspert)</p>",
             "descriptionHazard": "<p>Variant confounding betrayal</p>\n<p>Allies appear to shed their skin, transforming into either giant worm monsters or masses of wriggling worms.</p>",
@@ -1866,7 +1866,7 @@
         },
         "Jinkin": {
             "name": "Jinkin",
-            "publicNotes": "<p>Jinkiny to sadystyczni majsterkowicze, którzy kradną i sabotują przedmioty oraz są dumni ze swojej mocy przeklinania cennych przedmiotów. Żywią urazę i tworzą zawiłe plany zemsty, gdy tylko poczują się urażeni, na przykład gdy jakaś istota ośmieli się usunąć jedną z ich klątw. Rzadko zadowalając się zwykłym chaosem, jinkiny czerpią również ogromną przyjemność z tortur i morderstw, choć wolą prowadzić ofiary w pułapki zaprojektowane w celu schwytania lub obezwładnienia, a nie bezpośredniego zabicia. Głębokie doły są ulubionymi miejscami, ponieważ ofiary, które przeżyją upadek, czeka powolna śmierć z głodu i pragnienia. Jinkiny lubią gromadzić się na skraju dołów, aby kpić, dokuczać i dręczyć.</p>\n<hr />\n<p>Gremliny to okrutni fey'owi oszuści i sabotażyści, którzy w pełni zaaklimatyzowali się do życia na Planie Materialnym, znajdując odrębne nisze dla swojej pomysłowej destrukcyjności. Wszystkie gremliny rozkoszują się rujnowaniem lub niszczeniem rzeczy, niezależnie od tego, czy jest to coś fizycznego, jak urządzenie lub pojazd, czy też coś niematerialnego, jak sojusz lub związek. Największą radością dla gremlinów jest obserwowanie upadku złożonych kreacji, najlepiej po najlżejszym i najmniejszym, starannie ukierunkowanym pchnięciu ze strony gremlina. Gremliny mają tendencję do oczerniania, zastraszania, a nawet zabijania swoich mniejszych krewnych, zwłaszcza mitfitów, których gremliny (i wielu innych) drwiąco nazywają „roztoczami”.</p>",
+            "publicNotes": "<p>Jinkiny to sadystyczni majsterkowicze, którzy kradną i psują cudzy dobytek. Szczególną dumą napawa je zdolność rzucania klątw na cenne przedmioty. Długo chowają urazę i obmyślają zawiłe plany zemsty, gdy poczują się urażone, na przykład gdy ktoś ośmieli się zdjąć jedną z ich klątw. Rzadko poprzestają na sianiu zamętu. Ogromną rozkosz sprawiają im także tortury i morderstwa, choć najchętniej zwabiają ofiary w pułapki, które je uwiężą lub obezwładnią, zamiast zabić na miejscu. Szczególnie upodobały sobie głębokie doły. Tych, którzy przeżyją upadek, czeka powolna śmierć z głodu i pragnienia, a tymczasem jinkiny zbierają się na skraju dołu, by szydzić z ofiar i je dręczyć.</p>\n<hr />\n<p>Gremliny to okrutne fey, psotnicy i sabotażyści, którzy doskonale przystosowali się do życia na Planie Materialnym. Każdy rodzaj znalazł własne pole do popisu dla swej niszczycielskiej pomysłowości. Wszystkie gremliny uwielbiają psuć i niszczyć, czy chodzi o rzeczy materialne, takie jak urządzenia lub pojazdy, czy o coś nieuchwytnego, jak sojusz lub związek. Największą radość sprawia gremlinowi widok rozpadu skomplikowanego dzieła, najlepiej pod wpływem jednego lekkiego, starannie wymierzonego pchnięcia. Gremliny często poniżają, zastraszają, a nawet mordują słabszych pobratymców, zwłaszcza mitflity, które podobnie jak wiele innych stworzeń pogardliwie nazywają „mikrusami”.</p>",
             "skills": {
                 "crafting": {
                     "special": {
@@ -2099,7 +2099,7 @@
         "Krohan (Possessed)": {
             "name": "Krohan (Possessed)",
             "tokenName": "Krohan",
-            "acDetails": "(19 with shield raised)",
+            "acDetails": "(19 z podniesioną tarczą)",
             "hpDetails": "Leczenie Pustką",
             "items": {
                 "Occult Innate Spells": {
@@ -2134,7 +2134,7 @@
                 },
                 "Buckler": {
                     "name": "Puklerz",
-                    "description": "<p>Ta bardzo mała tarcza jest ulubionym przedmiotem pojedynkowiczów i szybkich, lekko opancerzonych wojowników. Zazwyczaj jest wykonana ze stali i przymocowana do przedramienia. Możesz podnieść tarczę, o ile masz wolną rękę lub trzymasz w niej lekki przedmiot niebędący bronią.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Twardość</th>\n<th>PW</th>\n<th>PU</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3</td>\n<td>6</td>\n<td>3</td>\n</tr>\n</tbody>\n</table>"
+                    "description": "<p>Ta niewielka tarcza cieszy się szczególnym uznaniem pojedynkowiczów oraz szybkich wojowników w lekkich zbrojach. Zwykle wykonuje się ją ze stali i przypina paskami do przedramienia. Możesz wykonać akcję Podniesienie Tarczy z użyciem puklerza, o ile masz wolną dłoń tej ręki lub trzymasz w niej lekki przedmiot, który nie jest bronią.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Twardość</th>\n<th>PW</th>\n<th>PU</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3</td>\n<td>6</td>\n<td>3</td>\n</tr>\n</tbody>\n</table>"
                 },
                 "Healing Potion (Lesser)": {
                     "name": "Mikstura Leczenia (Mniejsza)",
@@ -2177,7 +2177,7 @@
         },
         "Krohan Veldollow": {
             "name": "Krohan Veldollow",
-            "acDetails": "(19 with shield raised)",
+            "acDetails": "(19 z podniesioną tarczą)",
             "items": {
                 "Occult Innate Spells": {
                     "name": "Okultystyczne Zaklęcia Wrodzone"
@@ -2207,7 +2207,7 @@
                 },
                 "Buckler": {
                     "name": "Puklerz",
-                    "description": "<p>Ta bardzo mała tarcza jest ulubionym przedmiotem pojedynkowiczów i szybkich, lekko opancerzonych wojowników. Zazwyczaj jest wykonana ze stali i przymocowana do przedramienia. Możesz podnieść tarczę, o ile masz wolną rękę lub trzymasz w niej lekki przedmiot niebędący bronią.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Twardość</th>\n<th>PW</th>\n<th>PU</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3</td>\n<td>6</td>\n<td>3</td>\n</tr>\n</tbody>\n</table>"
+                    "description": "<p>Ta niewielka tarcza cieszy się szczególnym uznaniem pojedynkowiczów oraz szybkich wojowników w lekkich zbrojach. Zwykle wykonuje się ją ze stali i przypina paskami do przedramienia. Możesz wykonać akcję Podniesienie Tarczy z użyciem puklerza, o ile masz wolną dłoń tej ręki lub trzymasz w niej lekki przedmiot, który nie jest bronią.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Twardość</th>\n<th>PW</th>\n<th>PU</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3</td>\n<td>6</td>\n<td>3</td>\n</tr>\n</tbody>\n</table>"
                 },
                 "Healing Potion (Lesser)": {
                     "name": "Mikstura Leczenia (Mniejsza)",
@@ -2647,7 +2647,7 @@
         },
         "Plague Zombie": {
             "name": "Zombie Plagi",
-            "publicNotes": "<p>Zombie plagi są zarażone ohydnymi infekcjami.</p>\n<hr />\n<p>Jedynym pragnieniem zombie jest pożeranie żywych. Bezmyślne i zawsze zwiastujące śmierć, zombie zatrzymują się tylko wtedy, gdy zostaną zniszczone.</p>",
+            "publicNotes": "<p>Zombie plagi są nosicielami straszliwych chorób zakaźnych.</p>\n<hr />\n<p>Jedynym pragnieniem zombi jest pożeranie żywych. Ci bezmyślni zwiastuni śmierci niestrudzenie wloką się naprzód i tylko zniszczenie może ich powstrzymać.</p>",
             "blurb": "Wariant Zombie Plagi",
             "hpDetails": "leczenie pustką",
             "items": {
@@ -3228,7 +3228,7 @@
         },
         "Sporeborn Sheep": {
             "name": "Sporeborn Sheep",
-            "publicNotes": "<p>Zombie plagi są zarażone ohydnymi infekcjami.</p>\n<hr />\n<p>Jedynym pragnieniem zombie jest pożeranie żywych. Bezmyślne i zawsze zwiastujące śmierć, zombie zatrzymują się tylko wtedy, gdy zostaną zniszczone.</p>",
+            "publicNotes": "<p>Zombie plagi są nosicielami straszliwych chorób zakaźnych.</p>\n<hr />\n<p>Jedynym pragnieniem zombi jest pożeranie żywych. Ci bezmyślni zwiastuni śmierci niestrudzenie wloką się naprzód i tylko zniszczenie może ich powstrzymać.</p>",
             "blurb": "Wariant Zombie Plagi",
             "hpDetails": "leczenie pustką",
             "items": {
@@ -3410,7 +3410,7 @@
             "sensesDetails": "find the faithless (imprecise) 60 feet",
             "items": {
                 "Grasping Claw": {
-                    "name": "Grasping Claw"
+                    "name": "Chwytny Szpon"
                 },
                 "Hammer": {
                     "name": "Młot"
@@ -3494,7 +3494,7 @@
                 },
                 "Thieves' Tools": {
                     "name": "Zestaw Narzędzi Złodzieja",
-                    "description": "<p>Potrzebujesz narzędzi złodziejskich, aby @UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Otwierać Zamki} lub @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Dezaktywować Urządzenia} (niektórych rodzajów) przy użyciu umiejętności Złodziejstwa.</p>\n<p>Jeśli twój zestaw narzędzi złodziejskich jest uszkodzony, możesz go naprawić, zastępując wytrychy @UUID[Compendium.pf2e.equipment-srd.Item.Sw7MBLASN3xK4Y44]{Zapasowymi Wytrychami} odpowiednimi do twojego zestawu; nie wymaga to używania akcji Naprawa. Jeśli nosisz przy sobie zestaw narzędzi złodziejskich, możesz go wyjąć i schować jako część akcji, w której będzie użyty.</p>"
+                    "description": "<p>Potrzebujesz zestawu narzędzi złodzieja, by za pomocą Złodziejstwa @UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Otwierać Zamki} lub @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Unieszkodliwiać Urządzenia} niektórych rodzajów.</p>\n<p>Jeśli zestaw narzędzi złodzieja jest uszkodzony, możesz go naprawić, wymieniając wytrychy na pasujące do zestawu @UUID[Compendium.pf2e.equipment-srd.Item.Sw7MBLASN3xK4Y44]{Zastępcze Wytrychy}. Nie wymaga to akcji Naprawa. Jeśli nosisz zestaw na sobie, możesz go wyjąć i schować w ramach akcji, w której go używasz.</p>"
                 },
                 "Spellbook": {
                     "name": "Księga Zaklęć"
@@ -3857,7 +3857,7 @@
                 },
                 "Object Lesson": {
                     "name": "Poglądowa Lekcja",
-                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie dotyka mimika lub wchodzi z nim w fizyczną interakcję, podczas gdy mimik jest przekształcony przy użyciu Obiektu naśladującego.</p>\n<hr />\n<p><strong>Efekt</strong> Wyzwalająca istota zostaje automatycznie przyklejona przez klej mimika (nie otrzymuje rzutu obronnego). Następnie mimik wykonuje Atak nibynóżką przeciwko dowolnej istocie sąsiadującej z mimikiem.</p>\n<p>Lekcja Przedmiotu nie może być użyta ponownie, dopóki mimik nie ucieknie i nie przyjmie nowego przebrania.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie dotyka mimika lub wchodzi z nim w inną fizyczną interakcję, gdy mimik jest przemieniony za pomocą Naśladowania Przedmiotu.</p>\n<hr />\n<p><strong>Efekt</strong> Stworzenie automatycznie przykleja się do mimika (bez rzutu obronnego). Następnie mimik wykonuje Atak nibynóżką przeciwko dowolnemu sąsiadującemu z nim stworzeniu.</p>\n<p>Aby ponownie użyć Poglądowej Lekcji, mimik musi najpierw uciec i przybrać nowe przebranie.</p>"
                 },
                 "Mimic Object": {
                     "name": "Naśladowanie Przedmiotu",

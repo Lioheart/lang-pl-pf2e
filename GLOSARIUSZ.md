@@ -960,6 +960,55 @@ W [bestiariuszu przygody](lang/pl/compendium/pf2e.gatewalkers-bestiary.json) naz
 | Skulltaker / Zombie Shambler | Czaszkowiec / Zombie Szwendacz | Wariant czaszkowca występuje w Szponach Tyrana. W liczbie mnogiej używaj formy „zombie szwendacze”. |
 | Frothing Spew / Invoke Rune | Spieniona Plwocina / Przywołanie Run | Podpisy rzutów na odnowienie brzmią „Odnowienie Spienionej Plwociny” i „Odnowienie Przywołania Run”. |
 
+## NPC Core
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Arrester Squadron / Seize Them! | Oddział Pościgowy / Złapcie ich! | Oddział strażników zatrzymuje podejrzanych. |
+| Primalist / Devoted Druid | Adept Magii Pierwotnej / Oddany Druid | W folderze adeptów są też postacie spoza zakonów druidów. |
+| Griffon Cane / Entrenching Tool | Gryfia Laska / Saperka | W ekwipunku dopisek w nawiasie wskazuje zasady kostura lub kilofa. W ataku używaj krótkiej nazwy. |
+| Soapbox / Political Upstart | Skrzynka do Wygłaszania Przemówień / Polityczny Debiutant | Skrzynka służy mówcy za podest. |
+| Energy Projector / Healing Echo / Depth Charge | Projektor Energii / Echo Uzdrowienia / Bomba Głębinowa | W etykiecie rzutu po `#` odmieniaj nazwę, np. „Odnowienie Echa Uzdrowienia”. |
+
+## Wprowadzenie PFS
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Hunger's Call / Hunger's Possession | Zew Głodu / Opętanie przez Głód | Nazwa relikwii występuje też w instrukcji zerwania więzi między Zewem Głodu a świątynią. |
+| Rain In Cloudy Day / Spore Pod | Deszcz w Pochmurny Dzień / Zarodnia | To imię grzybowego leszego i nazwa jego ataku. |
+| Swampy Quicksand / Submerge | Bagienne Ruchome Piaski / Wciągnięcie | Akcja ma tę samą nazwę co na karcie Ruchomych Piasków w kompendium zagrożeń. |
+| Sun-Scorched Shadow Drake / Shadow Breath | Cieniste Smoczydło Poparzone Słońcem / Zionięcie Cieniem | Modyfikator przeciwdziałania światłu wynosi +8. Drugi rzut określa czas odnowienia. |
+
+## PFS — sezon 1
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Sap | Głuszak / Żywica | Głuszak to broń strażnika pałacowego. Żywicę wydziela kora Sosnowego Brutala. |
+| Maul | Ciężki Młot / Rozszarpanie | Duergar używa młota, lampart rozszarpuje ofiarę. |
+| Fleshforge Dreg / Fleshforge Prototype | Odrzut z Kuźni Ciał / Prototyp z Kuźni Ciał | Nazwę wariantu, np. Szarża ze Skokiem, podawaj w nawiasie na karcie. |
+| Port Peril / Port Peril Bar Fight | Port Peril / Bójka w Port Peril | Nazwa portu występuje również w opisie archetypu pirata i w nazwie Wiedzy o Port Peril. |
+| Aeon Nexus / Aeon Stone | Węzeł Kamieni Eonów / Kamień Eonów | Każdy usunięty kamień pozbawia pułapkę jednej akcji na turę. |
+
+## PFS — sezon 2
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Planar Nixie / Joyful Planar Nixie | Planarna Wodnica / Radosna Planarna Wodnica | Oba warianty zachowują wspólną nazwę stworzenia. |
+| Daughters of Cocytus | Córy Kocytu | Do grupy należą m.in. Egzekutorka, Szeregowa i Opryszyca Cór Kocytu. |
+| Stick | Ukłucie | Na kartach Drandlesticks jest to nazwa akcji. Rzut monetą rozstrzyga, czy wiatr zdmuchnie upuszczone przedmioty za krawędź. |
+| Collapse | Załamanie Lodu / Zawalenie / Zapadnięcie | Wybierz nazwę odpowiednią do rodzaju zagrożenia. |
+
+## PFS — sezon 3
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Aspis Consortium / Aspis Agent | Żmijowe Konsorcjum / Agent Żmijowego Konsorcjum | Nazwa organizacji jest zgodna z przeszłością Byłego Agenta Żmijowego Konsorcjum i z nazwą dziedziny wiedzy. |
+| Backbiter / Backbiter strike | Obmówca / Atak Obmówcą | Nazwa pistoletu Marciena Blakrosa występuje również w etykietach rzutów jego sobowtórów. |
+| Crushing Spirits / Effect: Crushing Spirits | Miażdżące Duchy / Efekt: Miażdżące Duchy | Nawiedzenie i powiązany z nim efekt korzystają ze wspólnej nazwy. |
+| Collapse | Rozpadanie się / Zawalenie | Szkielet rozpada się po trafieniu krytycznym. Niestabilna kolumna się zawala. |
+| Purple Worm / Purple Worm Venom | Fioletowy Czerw / Jad Fioletowego Czerwia | Nazwa zgodna z zaklęciem Żądło Fioletowego Czerwia i Odstraszaczem Fioletowych Czerwi. |
+| Pelagastr Tail / Lesser Warpwave | Ogon Pelagastra / Mniejsza Fala Wypaczenia | Nazwa fali pojawia się w opisie zdolności, tabeli i podpisie rzutu. |
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |

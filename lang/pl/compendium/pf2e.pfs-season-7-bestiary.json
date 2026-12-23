@@ -277,7 +277,7 @@
         },
         "Captain Conziva": {
             "name": "Kapitanka Conziva",
-            "publicNotes": "<p>Bosman, czyli bosun, kieruje marynarzami pokładowymi, którzy dbają o statek.</p><hr /><p>Poszukiwacze przygód mogą potrzebować transportu szybkim statkiem, w przeciwnym razie grozi im niebezpieczeństwo ze strony piratów na morzu lub w nadmorskich osadach.</p>",
+            "publicNotes": "<p>Bosman kieruje pracą marynarzy dbających o stan statku.</p><hr /><p>Poszukiwacze przygód mogą potrzebować przewozu szybkim statkiem albo stawić czoła napastnikom na morzu lub w nadmorskich osadach.</p>",
             "blurb": "Variant bosun",
             "items": {
                 "ioBhBqoLt4XX6CZA": {
@@ -310,13 +310,13 @@
         },
         "Claws of Choral": {
             "name": "Claws of Choral",
-            "publicNotes": "<p>Organizacje przestępcze zawsze chętnie pożyczają pieniądze po wygórowanych stawkach, a ich egzekutorzy zawsze chętnie je ściągają.</p><hr /><p>W najniższych warstwach społecznych panuje bezprawie.</p>",
+            "publicNotes": "<p>Organizacje przestępcze zawsze chętnie pożyczają pieniądze na lichwiarski procent, a ich łamignaci równie chętnie ściągają długi.</p><hr /><p>W półświatku niepodzielnie rządzą ludzie wyjęci spod prawa.</p>",
             "blurb": "Variant legbreaker",
             "skills": {
                 "athletics": {
                     "special": {
                         "0": {
-                            "label": "podczas pchania młotem"
+                            "label": "przy Pchnięciu ciężkim młotem"
                         }
                     }
                 }
@@ -329,7 +329,7 @@
                     "name": "Pięść"
                 },
                 "Break Legs!": {
-                    "name": "Połamania Nóg!",
+                    "name": "Połamać im Nogi!",
                     "description": "<p>The claw makes a maul Strike against an adjacent creature. If it hits, the creature is knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} and becomes @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} for 1 minute. As long as this clumsy condition lasts, the creature also takes a –5-foot penalty to its Speeds and has weakness 5 to the claw's Strikes.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.zOaP4yGwbFOszxeJ]{Effect: Break Legs!}</p>"
                 },
                 "Breath of the Dragon": {
@@ -337,7 +337,7 @@
                     "description": "<p>The claw breathes a blast of flame that deals @Damage[6d6[fire]|options:area-damage] damage in a @Template[type:cone|distance:20] (@Check[reflex|dc:21|basic|options:area-effect] save). The claw can't use Breath of the Dragon again for [[/gmr 1d4 #Recharge Breath of the Dragon]]{1d4 rounds}.</p>"
                 },
                 "Stampeding Shove": {
-                    "name": "Pchnięcie w Panice",
+                    "name": "Miażdżące Pchnięcie",
                     "description": "<p>The claw [[/act shove options=stampeding-shove]]{Shoves} a creature, gaining a +2 circumstance bonus to their Athletics check if the target is @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. If the Shove succeeds, the target takes @Damage[2d10[bludgeoning]] damage (double damage on a critical success).</p>"
                 }
             }
@@ -373,7 +373,7 @@
                 "diplomacy": {
                     "special": {
                         "0": {
-                            "label": "z demonami"
+                            "label": "w kontaktach z demonami"
                         }
                     }
                 }
@@ -413,11 +413,11 @@
                 },
                 "Demonic Temptation": {
                     "name": "Demoniczna Pokusa",
-                    "description": "<p>Badania nad demonami przyciągnęły uwagę co najmniej jednego demona, który aktywnie próbuje opętać demonologa. Kiedy demonolog publicznie opowiada się za korzyściami płynącymi z mocy demonicznej (niezależnie od tego, czy uważa ją za coś dobrego, czy nie), otrzymuje premię +1 do testów umiejętności, KP i rzutów obronnych na 1 dzień. Premie te nie mają zastosowania w przypadku demonów. Pod koniec dnia demonolog musi wykonać rzut obronny @Check[will|dc:20], a w przypadku porażki zostaje opętany na 1 dzień (lub na stałe w przypadku krytycznej porażki).</p>"
+                    "description": "<p>Badania demonologa przyciągnęły uwagę co najmniej jednego demona, który usiłuje go opętać. Gdy demonolog publicznie zachwala korzyści płynące z demonicznej mocy (niezależnie od tego, czy sam wierzy w jej dobroczynne działanie), na 1 dzień otrzymuje premię statusową +1 do testów umiejętności, KP i rzutów obronnych. Premia nie działa przeciwko demonom. Na koniec dnia demonolog musi wykonać rzut obronny @Check[will|dc:20]. Przy porażce zostaje opętany na 1 dzień, a przy krytycznej porażce na stałe.</p>"
                 },
                 "Breach the Outer Rifts": {
                     "name": "Przełamanie Zewnętrznych Szczelin",
-                    "description": "<p><strong>Wymagania</strong> Ostatnim działaniem demonologa było rzucenie zaklęcia niebędącego sztuczką.</p><hr /><p><strong>Efekt</strong> Demonolog czerpie energię z Zewnętrznych Szczelin i przekazuje ją do swojej broni. Do końca tury broń zadaje dodatkowe 2k6 obrażeń.</p>\n<p>Wykonaj rzut kostką 1k20, aby określić typ:</p><ul><li>1–7 kwas</li><li>8–9 zimno</li><li>10–11 elektryczność</li><li>12–18 ogień</li><li>19–20 pustka.</li></ul>",
+                    "description": "<p><strong>Wymagania</strong> Ostatnią akcją demonologa było rzucenie zaklęcia niebędącego sztuczką.</p><hr /><p><strong>Efekt</strong> Demonolog kieruje do swojej broni energię zaczerpniętą z Zewnętrznych Szczelin. Do końca tury broń zadaje dodatkowo 2k6 obrażeń.</p>\n<p>Rzuć 1k20, aby ustalić rodzaj obrażeń.</p><ul><li>1–7 kwas</li><li>8–9 zimno</li><li>10–11 elektryczność</li><li>12–18 ogień</li><li>19–20 pustka.</li></ul>",
                     "selfEffect": "Efekt: Przełamanie Zewnętrznych Szczelin"
                 },
                 "Demon Summoning": {
@@ -448,7 +448,7 @@
                     "name": "Pięść"
                 },
                 "Hidden Blade": {
-                    "name": "Hidden Blade",
+                    "name": "Ukryte Ostrze",
                     "description": "<p><strong>Frequency</strong> once per round</p><hr /><p><strong>Effect</strong> The diabolic messenger draws a weapon and then Strikes with it The target of the Strike is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} against the attack.</p>"
                 },
                 "Sneak Attack": {
@@ -785,7 +785,7 @@
                     "description": "<p><strong>Trigger</strong> An ally ends a move action adjacent to the rigger</p><hr /><p><strong>Effect</strong> The goblin rigger Steps.</p>"
                 },
                 "Boarding Action": {
-                    "name": "Akcja Abordażu",
+                    "name": "Abordaż",
                     "description": "<p>The goblin rigger swings on a rope or Strides, moving up to double their Speed. If the rigger boarded or disembarked a boat during this movement, they can make a melee Strike at the end of their movement that deals one extra damage die on a hit.</p>"
                 }
             }
@@ -798,7 +798,7 @@
                 "diplomacy": {
                     "special": {
                         "0": {
-                            "label": "z demonami"
+                            "label": "w kontaktach z demonami"
                         }
                     }
                 }
@@ -838,16 +838,16 @@
                 },
                 "Demonic Temptation": {
                     "name": "Demoniczna Pokusa",
-                    "description": "<p>Badania nad demonami przyciągnęły uwagę co najmniej jednego demona, który aktywnie próbuje opętać demonologa. Kiedy demonolog publicznie opowiada się za korzyściami płynącymi z mocy demonicznej (niezależnie od tego, czy uważa ją za coś dobrego, czy nie), otrzymuje premię +1 do testów umiejętności, KP i rzutów obronnych na 1 dzień. Premie te nie mają zastosowania w przypadku demonów. Pod koniec dnia demonolog musi wykonać rzut obronny @Check[will|dc:20], a w przypadku porażki zostaje opętany na 1 dzień (lub na stałe w przypadku krytycznej porażki).</p>"
+                    "description": "<p>Badania demonologa przyciągnęły uwagę co najmniej jednego demona, który usiłuje go opętać. Gdy demonolog publicznie zachwala korzyści płynące z demonicznej mocy (niezależnie od tego, czy sam wierzy w jej dobroczynne działanie), na 1 dzień otrzymuje premię statusową +1 do testów umiejętności, KP i rzutów obronnych. Premia nie działa przeciwko demonom. Na koniec dnia demonolog musi wykonać rzut obronny @Check[will|dc:20]. Przy porażce zostaje opętany na 1 dzień, a przy krytycznej porażce na stałe.</p>"
                 },
                 "Breach the Outer Rifts": {
                     "name": "Przełamanie Zewnętrznych Szczelin",
-                    "description": "<p><strong>Wymagania</strong> Ostatnim działaniem demonologa było rzucenie zaklęcia niebędącego sztuczką.</p><hr /><p><strong>Efekt</strong> Demonolog czerpie energię z Zewnętrznych Szczelin i przekazuje ją do swojej broni. Do końca tury broń zadaje dodatkowe 2k6 obrażeń.</p>\n<p>Wykonaj rzut kostką 1k20, aby określić typ:</p><ul><li>1–7 kwas</li><li>8–9 zimno</li><li>10–11 elektryczność</li><li>12–18 ogień</li><li>19–20 pustka.</li></ul>",
+                    "description": "<p><strong>Wymagania</strong> Ostatnią akcją demonologa było rzucenie zaklęcia niebędącego sztuczką.</p><hr /><p><strong>Efekt</strong> Demonolog kieruje do swojej broni energię zaczerpniętą z Zewnętrznych Szczelin. Do końca tury broń zadaje dodatkowo 2k6 obrażeń.</p>\n<p>Rzuć 1k20, aby ustalić rodzaj obrażeń.</p><ul><li>1–7 kwas</li><li>8–9 zimno</li><li>10–11 elektryczność</li><li>12–18 ogień</li><li>19–20 pustka.</li></ul>",
                     "selfEffect": "Efekt: Przełamanie Zewnętrznych Szczelin"
                 },
                 "Demon Summoning": {
                     "name": "Przywołanie Demona",
-                    "description": "<p>Demonolog może rzucić zaklęcie tajemne 5. rangi @UUID[Compendium.pf2e.spells-srd.Item.29ytKctjg7qSW2ff], aby przywołać demona. Aby to zrobić, musi poświęcić dwa przygotowane zaklęcia 4. rangi i dobrowolnie przyjąć @Damage[4d12[mental]] obrażeń, których nie można zmniejszyć ani zapobiec. Jeśli demonolog nie jest w stanie utrzymać zaklęcia, w tym jeśli zostanie znokautowany lub zabity, zaklęcie nadal działa, ale MG rzuca @Check[flat|dc:10] w każdej rundzie, kończąc zaklęcie w przypadku porażki.</p>"
+                    "description": "<p>Demonolog może rzucić tajemne zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.29ytKctjg7qSW2ff]{Przyzwanie Czarta} 5. rangi, aby przywołać demona. W tym celu musi poświęcić dwa przygotowane zaklęcia 4. rangi i dobrowolnie przyjąć @Damage[4d12[mental]] obrażeń, których nie można zmniejszyć ani im zapobiec. Jeśli demonolog nie może Podtrzymać Zaklęcia, choćby wskutek utraty przytomności lub śmierci, zaklęcie nadal działa, ale MG wykonuje w każdej rundzie @Check[flat|dc:10]. Przy porażce zaklęcie wygasa.</p>"
                 },
                 "Academia Lore": {
                     "name": "Wiedza Akademicka"
@@ -884,7 +884,7 @@
                     "name": "Cierniste Pnącze"
                 },
                 "Anguish": {
-                    "name": "Anguish",
+                    "name": "Udręka",
                     "description": "<p>The vine squeezes and overwhelms the creature with fear. The target takes @Damage[4d4[mental]] damage with a @Check[will|dc:24|basic] save. On a critical failure, the creature is also @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1} and can't reduce its frightened value below 1 for 1 minute.</p>"
                 }
             }
@@ -1112,7 +1112,7 @@
                     "name": "Szczęki"
                 },
                 "Boarding Action": {
-                    "name": "Akcja Abordażu",
+                    "name": "Abordaż",
                     "description": "<p>The pirate gorilla swings on a rope or Strides, moving up to double their Speed. If the pirate boarded or disembarked a boat during this movement, they can make a melee Strike at the end of their movement that deals one extra damage die on a hit.</p>"
                 },
                 "Frightening Display": {
@@ -1483,7 +1483,7 @@
         },
         "Naiad Commander": {
             "name": "Naiad Commander",
-            "publicNotes": "<p>The captain is the ultimate authority on a vessel, responsible for the livelihood and well-being of everyone on the ship.</p><hr /><p>Adventurers may need passage on a swift vessel, or they might face danger from raiders at sea or in coastal settlements.</p>",
+            "publicNotes": "<p>Na pokładzie statku kapitan ma najwyższą władzę i odpowiada za byt oraz dobro wszystkich, którzy się na nim znajdują.</p><hr /><p>Poszukiwacze przygód mogą potrzebować przewozu szybkim statkiem albo stawić czoła napastnikom na morzu lub w nadmorskich osadach.</p>",
             "blurb": "Variant ship captain",
             "items": {
                 "Aqueous Rapier": {
@@ -1518,7 +1518,7 @@
         },
         "Naiad Raider": {
             "name": "Naiad Raider",
-            "publicNotes": "<p>Organizacje przestępcze zawsze chętnie pożyczają pieniądze po wygórowanych stawkach, a ich egzekutorzy zawsze chętnie je ściągają.</p><hr /><p>W najniższych warstwach społecznych panuje bezprawie.</p>",
+            "publicNotes": "<p>Organizacje przestępcze zawsze chętnie pożyczają pieniądze na lichwiarski procent, a ich łamignaci równie chętnie ściągają długi.</p><hr /><p>W półświatku niepodzielnie rządzą ludzie wyjęci spod prawa.</p>",
             "blurb": "Variant legbreaker",
             "skills": {
                 "athletics": {
@@ -1541,22 +1541,22 @@
                     "description": "<p>Najada może zadawać zwierzętom pytania, uzyskiwać od nich odpowiedzi i używać wobec nich Dyplomacji.</p>"
                 },
                 "Break Legs!": {
-                    "name": "Połamania Nóg!",
+                    "name": "Połamać im Nogi!",
                     "description": "<p>The naiad raider makes a maul Strike against an adjacent creature If it hits, the creature is knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} and becomes @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} for 1 minute As long as this clumsy condition lasts, the creature also takes a –5-foot penalty to its Speeds and has weakness 5 to the naiad raider's Strikes.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.zOaP4yGwbFOszxeJ]{Effect: Break Legs!}</p>"
                 },
                 "Rushing Strike": {
-                    "name": "Szybki Atak",
+                    "name": "Atak z Rozbiegu",
                     "description": "<p>The naiad raider Strides twice If they end their movement within melee reach of an enemy, they can make a melee Strike against that enemy.</p>"
                 },
                 "Stampeding Shove": {
-                    "name": "Pchnięcie w Panice",
+                    "name": "Miażdżące Pchnięcie",
                     "description": "<p>The naiad raider [[/act shove options=stampeding-shove]]{Shoves} a creature, gaining a +2 circumstance bonus to their Athletics check if the target is @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. If the Shove succeeds, the target takes @Damage[2d10[bludgeoning]] damage (double damage on a critical success).</p>"
                 }
             }
         },
         "Naiad Ship Hunter": {
             "name": "Naiad Ship Hunter",
-            "publicNotes": "<p>Łowcy nagród są nieustannie w ruchu, zarówno w obrębie murów miasta, jak i na pustkowiach, śledząc swoich zbiegłych ofiar, aby je schwytać... lub wyeliminować. Często polegając zarówno na ukryciu i oszukiwaniu, jak i na umiejętnościach walki, łowcy nagród wykorzystują szeroki wachlarz talentów, aby osiągnąć swoje cele i odebrać sowitą zapłatę.</p><hr /><p>Niezależnie od tego, czy są zatrudniani do prowadzenia wojny, ochrony karawany czy infiltracji nie do zdobycia fortecy, w całym Golarionie jest mnóstwo pracy dla najemników.</p>",
+            "publicNotes": "<p>Łowcy nagród są wiecznie w drodze. W miastach i na bezdrożach tropią zbiegów, by ich schwytać… lub zlikwidować. Skrytość i podstęp często przydają im się równie mocno jak biegłość w walce. Sięgają po najróżniejsze talenty, by dopiąć swego i odebrać sowitą nagrodę.</p><hr /><p>W całym Golarionie dla najemników nie brakuje pracy. Wynajmuje się ich do prowadzenia wojen, ochrony karawan lub przenikania do twierdz uchodzących za niezdobyte.</p>",
             "blurb": "Wariant łowcy nagród",
             "items": {
                 "Aqueous Boarding Pike": {
@@ -1614,8 +1614,8 @@
         },
         "Naiad Water Defender": {
             "name": "Naiad Water Defender",
-            "publicNotes": "<p>Liderzy gangów kierują bandytami, zabójcami, złodziejami i zbirami. Lider gangu często pojawia się wraz z bandą bandytów lub innymi przestępcami.</p><hr /><p>Złoczyńcy dążą do osiągnięcia egoistycznych i okrutnych celów, depcząc wszystkich, którzy staną im na drodze.</p>",
-            "blurb": "Variant gang leader",
+            "publicNotes": "<p>Przywódcy gangów rozkazują rzezimieszkom, mordercom, złodziejom i opryszkom. Przywódca gangu często pojawia się w towarzystwie bandy rozbójników lub innych przestępców.</p><hr /><p>Złoczyńcy dążą do egoistycznych i okrutnych celów, tratując każdego, kto stanie im na drodze.</p>",
+            "blurb": "Wariant przywódcy gangu",
             "items": {
                 "Aqueous Shortsword": {
                     "name": "Aqueous Shortsword"
@@ -1669,7 +1669,7 @@
         },
         "Naiad Water Guardian": {
             "name": "Naiad Water Guardian",
-            "publicNotes": "<p>Believing the ends justify the means, the unsanctioned sheriff is unafraid to use others for their own gain, through bribes, manipulation, or force.</p><hr /><p>These lone wolves have an aura of mystery, bravado, and swagger.</p>",
+            "publicNotes": "<p>Samozwańczy szeryf wierzy, że cel uświęca środki. Bez skrupułów wykorzystuje innych dla własnej korzyści, uciekając się do przekupstwa, manipulacji lub przemocy.</p><hr /><p>Tych samotnych wilków otacza aura tajemniczości. Nie brak im przy tym brawury ani zawadiackiej pewności siebie.</p>",
             "blurb": "Variant unsanctioned sheriff",
             "items": {
                 "Aqueous Fist": {
@@ -1834,7 +1834,7 @@
                     "description": "<p><strong>Trigger</strong> An ally ends a move action adjacent to the pirate goblin</p><hr /><p><strong>Effect</strong> The pirate goblin Steps.</p>"
                 },
                 "Boarding Action": {
-                    "name": "Akcja Abordażu",
+                    "name": "Abordaż",
                     "description": "<p>The pirate goblin swings on a rope or Strides, moving up to double their Speed. If the pirate boarded or disembarked a boat during this movement, they can make a melee Strike at the end of their movement that deals one extra damage die on a hit.</p>"
                 }
             }
@@ -1851,7 +1851,7 @@
                     "name": "Szczęki"
                 },
                 "Boarding Action": {
-                    "name": "Akcja Abordażu",
+                    "name": "Abordaż",
                     "description": "<p>The pirate gorilla swings on a rope or Strides, moving up to double their Speed. If the pirate boarded or disembarked a boat during this movement, they can make a melee Strike at the end of their movement that deals one extra damage die on a hit.</p>"
                 },
                 "Frightening Display": {
@@ -1952,7 +1952,7 @@
         },
         "Skeleton Adept": {
             "name": "Skeleton Adept",
-            "publicNotes": "<p>Adeptowie odkryli jedynie najmniejsze tajemnice okultyzmu. Kilku z nich zostało wybranych przez doświadczonych praktyków do dalszego szkolenia.</p><hr /><p>Ukryte sekrety i okultystyczne moce mają dla wielu nieodpartą siłę przyciągania. Ponieważ większość tych postaci niezależnych to czarodzieje, rozważ użycie alternatywnych list zaklęć, aby dostosować ich motywy przewodnie.</p>",
+            "publicNotes": "<p>Adepci zgłębili dopiero najprostsze tajniki okultyzmu. Nielicznych doświadczeni mistrzowie wybierają do dalszej nauki.</p><hr /><p>Skrywane tajemnice i okultystyczne moce mają dla wielu nieodparty urok. Ponieważ większość tych BN rzuca zaklęcia, warto rozważyć dobór innych list zaklęć, by dopasować motyw przewodni każdej postaci.</p>",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Occult Spells Known": {
@@ -1973,7 +1973,7 @@
                     "name": "Szaty"
                 },
                 "Scroll Case": {
-                    "name": "Pojemnik na zwoje"
+                    "name": "Futerał na Zwoje"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -1990,7 +1990,7 @@
                 },
                 "Focused Thinker": {
                     "name": "Skupiony Myśliciel",
-                    "description": "<p>Adept koncentruje się, aby zgromadzić wiedzę i mądrość. Podczas skupienia otrzymuje premię +2 do testów @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Przywołania Wiedzy}, ale otrzymuje również karę -2 do Percepcji. Może on zakończyć ten stan skupienia.</p>"
+                    "description": "<p>Adept skupia się, by sięgnąć do zasobów swojej wiedzy i mądrości. W stanie skupienia zyskuje premię statusową +2 do testów w ramach akcji @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Przywołanie Wiedzy}, ale ponosi karę –2 do Percepcji. Może zakończyć ten stan za pomocą akcji Odwołanie.</p>"
                 },
                 "Scribing Lore": {
                     "name": "Wiedza o Skrybach"
@@ -1999,9 +1999,9 @@
         },
         "Skeleton Coven Aspirant": {
             "name": "Skeleton Coven Aspirant",
-            "publicNotes": "<p>Tylko głupcy zwracają na siebie uwagę wiedźm, ale niektórzy aspirujący członkowie pragną dołączyć do sabatu wiedźm z powodu pragnienia władzy lub towarzystwa.</p><hr /><p>Ukryte sekrety i okultystyczne moce mają dla wielu nieodpartą siłę przyciągania. Ponieważ większość tych postaci niezależnych to czarodzieje, rozważ użycie alternatywnych list zaklęć, aby dostosować ich motywy przewodnie.</p>",
+            "publicNotes": "<p>Tylko głupiec ściągałby na siebie uwagę jędz. Mimo to niektóre kandydatki pragną władzy lub towarzystwa tak bardzo, że zabiegają o przyjęcie do ich sabatu.</p><hr /><p>Skrywane tajemnice i okultystyczne moce mają dla wielu nieodparty urok. Ponieważ większość tych BN rzuca zaklęcia, warto rozważyć dobór innych list zaklęć, by dopasować motyw przewodni każdej postaci.</p>",
             "hpDetails": "leczenie pustką",
-            "allSavesBonus": "wspólna ufność",
+            "allSavesBonus": "wspólna pewność siebie",
             "items": {
                 "Occult Prepared Spells": {
                     "name": "Okultystyczne Zaklęcia Przygotowane"
@@ -2030,12 +2030,12 @@
                     "description": "<p><strong>Wyzwalacz</strong> Szkielet zostaje krytycznie trafiony.</p>\n<hr>\n<p><strong>Efekt</strong> Szkielet rozpada się na kupę kości a atak zadaje jedynie normalne obrażenia. Szkielet może się złożyć do stojącej pozycji poświęcając akcję, ale dopóki tego nie zrobi jest @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe] i @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg].</p>"
                 },
                 "Shared Confidence": {
-                    "name": "Wspólna Ufność",
-                    "description": "<p>Kiedy aspirant do sabatu znajduje się w odległości @Template[emanation|distance:30]{30 stóp} od co najmniej dwóch sojuszników, on i jego sojusznicy otrzymują premię +1 do rzutów obronnych na Wolę.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.uKJRRrlReO0CceVc]{Efekt: Wspólna Ufność}</p>"
+                    "name": "Wspólna Pewność Siebie",
+                    "description": "<p>Gdy w odległości do @Template[emanation|distance:30]{30 stóp} od kandydatki do sabatu znajduje się co najmniej dwóch sojuszników, zarówno ona, jak i jej sojusznicy otrzymują premię statusową +1 do rzutów obronnych na Wolę.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.uKJRRrlReO0CceVc]{Efekt: Wspólna Pewność Siebie}</p>"
                 },
                 "Forge Pact": {
-                    "name": "Pakt Kuźni",
-                    "description": "<p>Aspirant do sabatu tworzy tymczasowy sabat z co najmniej dwoma chętnymi istotami w promieniu 30 stóp, z których wszystkie muszą umieć rzucać zaklęcia.</p>\n<p>Członkowie tymczasowego sabatu mogą rzucać zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.vLA0q0WOK2YPuJs6], @UUID[Compendium.pf2e.spells-srd.Item.J6vNvrUT3b1hx2iA] oraz @UUID[Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo] jako zaklęcia okultystyczne 2. rangi, dowolnie, przy użyciu ST 17 lub ST rzucania zaklęć, w zależności od tego, która wartość jest wyższa.</p>\n<p>Sabat zostaje rozwiązany po 3 rundach lub gdy wszyscy członkowie z wyjątkiem jednego zginą, w zależności od tego, co nastąpi wcześniej. Stworzenie może być członkiem tylko jednego tymczasowego sabatu jednocześnie i może dołączyć do tymczasowego sabatu nie częściej niż raz na 24 godziny.</p>"
+                    "name": "Zawarcie Paktu",
+                    "description": "<p>Kandydatka do sabatu tworzy tymczasowy sabat z co najmniej dwoma chętnymi stworzeniami w odległości do 30 stóp. Wszystkie muszą potrafić rzucać zaklęcia.</p>\n<p>Członkowie tymczasowego sabatu mogą dowolną liczbę razy rzucać @UUID[Compendium.pf2e.spells-srd.Item.vLA0q0WOK2YPuJs6]{Zauroczenie}, @UUID[Compendium.pf2e.spells-srd.Item.J6vNvrUT3b1hx2iA]{Oplątująca Roślinność} oraz @UUID[Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo]{Iluzoryczne Przebranie} jako wrodzone zaklęcia okultystyczne 2. rangi. Stosują ST 17 lub własny ST rzucania zaklęć, zależnie od tego, który jest wyższy.</p>\n<p>Sabat rozpada się po 3 rundach lub gdy przy życiu pozostanie tylko jeden członek, zależnie od tego, co nastąpi wcześniej. Stworzenie może należeć tylko do jednego tymczasowego sabatu naraz i może dołączyć do takiego sabatu najwyżej raz na 24 godziny.</p>"
                 }
             }
         },
@@ -2528,7 +2528,7 @@
                     "description": "<p><strong>Trigger</strong> A creature attacks the pillar or approaches within 5 feet of it, or the other warp pillar activates</p><hr /><p><strong>Effect</strong> The trap casts @UUID[Compendium.pf2e.spells-srd.Item.WsUwpfmhKrKwoIe3]{Spowolnienie} (@Check[fortitude|dc:18|traits:magical|options:item:type:spell]) on a random creature within 30 feet, then rolls initiative.</p>"
                 },
                 "Speed 30 feet": {
-                    "name": "Speed 30 feet"
+                    "name": "Szybkość 30 stóp"
                 },
                 "Time Drain": {
                     "name": "Time Drain",

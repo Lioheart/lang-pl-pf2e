@@ -144,7 +144,11 @@ class DescriptionTests(unittest.TestCase):
         self.assertEqual(list(source), list(translated))
         for key, title in source.get("folders", {}).items():
             local_title = translated["folders"][key]
-            self.assertNotEqual(title, local_title)
+            if pack == "pathfinder-npc-core" and title in glossary["Pochodzenia"]:
+                # Nazwy takie jak Elf i Kholo są identyczne w obu językach.
+                self.assertEqual(local_title, glossary["Pochodzenia"][title])
+            else:
+                self.assertNotEqual(title, local_title)
             check_text((pack, "folders", key), title, local_title)
         for key, entry in source["entries"].items():
             with self.subTest(actor=key):
@@ -158,12 +162,21 @@ class DescriptionTests(unittest.TestCase):
                 for path, text in leaves(entry):
                     value = fields[path]
                     check_text((key, *path), text, value)
-                    # Oba akapity w eksporcie kończą się znacznikiem bez otwarcia.
+                    # W tych akapitach eksport 8.7.2 zawiera zamknięcie bez otwarcia.
                     if pack == "one-shot-bestiary" and (key, path) in {
                         ("Bad Vibrations", ("disable",)),
                         ("Precarious Pile", ("descriptionHazard",)),
                     } and text.endswith("</span></p>") and "<span" not in text:
                         text = text.removesuffix("</span></p>") + "</p>"
+                    if path == ("disable",) and (pack, key) in {
+                        ("pfs-season-2-bestiary", "Explosive Monolith (3-4)"),
+                        ("pfs-season-2-bestiary", "Urxehl's Firestorm (7-8)"),
+                        ("pfs-season-3-bestiary", "Muesello's Greater Summoning Rune"),
+                    }:
+                        self.assertNotIn("<span", text)
+                        self.assertEqual(text.count("</span></p>"), 1)
+                        self.assertNotIn("</span>", value)
+                        text = text.replace("</span></p>", "</p>")
                     if path[-1] == "selfEffect":
                         # BN korzystają też z efektów atutów i ekwipunku.
                         if text in {"Effect: Rage", "Effect: Whispers of Weakness", "Effect: Hunt Prey"}:
@@ -869,6 +882,92 @@ class DescriptionTests(unittest.TestCase):
         pact = read(packs / "pf2e.spells-srd.json")["entries"]["Demonic Pact"]
         self.assertIn("wzrasta o 1 w każdym wariancie", brimorak["Demonic Pact"]["description"])
         self.assertIn("wzrasta o 2 w każdym wariancie", pact["description"])
+
+    def test_npc_core(self):
+        pack = read(ROOT / "lang/pl/compendium/pf2e.pathfinder-npc-core.json")
+        entries = pack["entries"]
+        self.assertEqual(pack["folders"]["Primalist"], "Adept Magii Pierwotnej")
+        self.assertEqual(entries["Arrester Squadron"]["name"], "Oddział Pościgowy")
+        abbot = entries["Abbot of Abadar"]["items"]
+        cane = abbot["Griffon Cane"]["name"]
+        self.assertEqual(cane, "Gryfia Laska")
+        self.assertEqual(abbot["Griffon Cane (Functions as a Staff)"]["name"], cane + " (działa jak Kostur)")
+        self.assertEqual(entries["Construction Worker"]["items"]["Maul"]["name"], "Ciężki Młot")
+        self.assertIn("Przemówień", entries["Political Upstart"]["items"]["Soapbox"]["name"])
+        for actor, ability, label in (
+            ("Juggernaut", "Energy Projector", "Projektora Energii"),
+            ("Peerless Healer", "Healing Echo", "Echa Uzdrowienia"),
+            ("Subaquatic Marauder", "Depth Charge", "Bomby Głębinowej"),
+        ):
+            self.assertIn(f"#Odnowienie {label}]]", entries[actor]["items"][ability]["description"])
+
+    def test_pfs_introductions(self):
+        packs = ROOT / "lang/pl/compendium"
+        entries = read(packs / "pf2e.pfs-introductions-bestiary.json")["entries"]
+        quicksand = read(packs / "pf2e.hazards.json")["entries"]["Quicksand"]
+        swamp = entries["Swampy Quicksand"]
+        self.assertIn("ST 0", swamp["stealth"])
+        self.assertEqual(swamp["items"]["Submerge"], quicksand["items"]["Submerge"])
+        self.assertEqual(entries["Ghoul (PFS Intro 2)"]["tokenName"], "Ghul")
+        for haunt in ("Befuddled Thoughts", "Blood Hunger", "Spite of the Righteous"):
+            self.assertIn("Zewem Głodu", entries[haunt]["disable"])
+        breath = entries["Sun-Scorched Shadow Drake"]["items"]["Shadow Breath"]["description"]
+        self.assertIn("[[/r 1d20+8 #Przeciwdziałanie światłu]]{+8}", breath)
+        self.assertIn("[[/gmr 1d6 #Odnowienie Zionięcia Cieniem]]", breath)
+
+    def test_pfs_season_one(self):
+        packs = ROOT / "lang/pl/compendium"
+        entries = read(packs / "pf2e.pfs-season-1-bestiary.json")["entries"]
+        self.assertEqual(entries["Pine Brute"]["items"]["Sap"]["name"], "Żywica")
+        guard = entries["Palace Guard (PFS 1-17)"]["items"]
+        self.assertIn("Głuszak", [item["name"] for item in guard.values()])
+        self.assertEqual(entries["Leopard (1-14)"]["items"]["Maul"]["name"], "Rozszarpanie")
+        for creature in ("Reefclaw (PFS 1-12)", "Reefclaw Spawn"):
+            self.assertEqual(entries[creature]["items"]["Claw"]["name"], "Szczypce")
+        self.assertEqual(entries["Zombie Shambler (PFS 1-03)"]["tokenName"], "Zombie Szwendacz")
+        self.assertIn("[DC 18 in Subtier 3-4]", entries["Creeping Slime"]["disable"])
+        self.assertIn("ST 20", entries["Deeply Flawed Ritual"]["disable"])
+        self.assertIn("ST 18", entries["Flawed Ritual"]["disable"])
+        pirate = read(packs / "pf2e.feats-srd.json")["entries"]["Pirate Dedication"]
+        self.assertIn("Wiedza o Port Peril", pirate["description"])
+
+    def test_pfs_season_two(self):
+        entries = read(ROOT / "lang/pl/compendium/pf2e.pfs-season-2-bestiary.json")["entries"]
+        for key in ("Scorched Earth Orc (Clipper) (7-8)", "Scorched Earth Orc (Sharpshooter) (5-6)",
+                    "Scorched Earth Orc (Sharpshooter) (7-8)"):
+            self.assertEqual(entries[key]["items"]["Hide"]["name"], "Pancerz Skórzany")
+        for key in ("Awakened Giant Chameleon", "Ssalarn"):
+            self.assertIn("do Ukrywania", entries[key]["skills"]["stealth"]["special"]["0"]["label"])
+        self.assertEqual(entries["Unkillable Zombie Shambler"]["tokenName"], "Zombie Szwendacz")
+        self.assertEqual(entries["Planar Nixie"]["name"], "Planarna Wodnica")
+        change = entries["Barrow Quasit"]["items"]["Change Shape"]["description"]
+        self.assertEqual(len(ROLL_LABEL.findall(change)), 15)
+        self.assertIn("[[/r 1d20+5#Szczęki]]", change)
+        stick = entries["Drandlesticks (7-8)"]["items"]["Stick"]
+        self.assertEqual(stick["name"], "Ukłucie")
+        self.assertIn("[[/r {1dc}#Orzeł (1) — zdmuchnięcie za krawędź]]", stick["description"])
+
+    def test_pfs_season_three(self):
+        packs = ROOT / "lang/pl/compendium"
+        entries = read(packs / "pf2e.pfs-season-3-bestiary.json")["entries"]
+        self.assertEqual(entries["Raseri Kanton Skeleton"]["items"]["Collapse"]["name"], "Rozpadanie się")
+        for levels in ("1-2", "3-4", "5-6"):
+            column = entries[f"Unstable Column ({levels})"]
+            self.assertEqual(column["items"]["Collapse"]["name"], "Zawalenie")
+        for levels, bonus in (("7-8", 14), ("9-10", 17)):
+            key = f"Marcien Blakros ({levels})"
+            doubles = entries[key]["items"]["Shadow Doubles"]["description"]
+            self.assertIn(f"[[/r {{1d20+{bonus}}}#Atak Obmówcą]]", doubles)
+            for name in (key, key + " (Shadow Double)"):
+                self.assertEqual(entries[name]["tokenName"], "Marcien Blakros")
+                titles = [item["name"] for item in entries[name]["items"].values()]
+                self.assertEqual(titles.count("Obmówca"), 2)
+        self.assertIn("ST przeciwdziałania 20", entries["Muesello's Greater Summoning Rune"]["disable"])
+        self.assertIn("wymaga dwóch akcji", entries["Caustic Mud Pot"]["disable"])
+        self.assertIn("#Test przeciwdziałania]]", entries["Cleansing Cascade"]["items"]["Purifying Blast"]["description"])
+        self.assertEqual(entries["Aspis Agent"]["name"], "Agent Żmijowego Konsorcjum")
+        second = read(packs / "pf2e.pfs-season-2-bestiary.json")["entries"]
+        self.assertEqual(second["Aspis Guard"]["name"], "Strażnik Żmijowego Konsorcjum")
 
     def test_repeated_bestiary_descriptions(self):
         # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.

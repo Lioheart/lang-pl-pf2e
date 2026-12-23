@@ -82,8 +82,8 @@
             }
         },
         "Animated Blade": {
-            "name": "Animated Blade",
-            "acDetails": "(14 kiedy popsuty); pancerz konstruktu",
+            "name": "Ożywione Ostrze",
+            "acDetails": "(14 w stanie Popsuty), pancerz konstruktu",
             "items": {
                 "Rusty Blade": {
                     "name": "Rusty Blade"
@@ -156,7 +156,7 @@
                     "name": "Tajemne Zaklęcia Przygotowane"
                 },
                 "Wizard School Spell": {
-                    "name": "Zaklęcie Szkoły Czarodziejów"
+                    "name": "Zaklęcie Szkoły Czarodzieja"
                 },
                 "Obscuring Mist": {
                     "name": "Spowijająca Mgła",
@@ -493,7 +493,7 @@
         },
         "Bone Warrior": {
             "name": "Bone Warrior",
-            "acDetails": "23 with shield raised",
+            "acDetails": "23 z uniesioną tarczą",
             "items": {
                 "utO43BagD24BRXGm": {
                     "name": "Miecz Bękarci",
@@ -854,7 +854,7 @@
         "Cave-in": {
             "name": "Zawalenie się",
             "disable": "<p>@Check[survival|dc:25|name:Prop up ceiling] (wytrenowanie) – podparcie stropu tunelu bez wywołania zawalenia się</p>",
-            "stealth": "(wytrenowany)",
+            "stealth": "(trening)",
             "descriptionHazard": "Tunel się zawalił, zasypując przejście kamieniami.",
             "items": {
                 "Collapse": {
@@ -1018,11 +1018,11 @@
         "Falling Stalactites": {
             "name": "Falling Stalactites",
             "disable": "<p>@Check[survival|dc:20|name:Safely remove Stalactite|traits:hazard,environmental] (trained) to remove a stalactite without triggering a fall</p>",
-            "stealth": "(wytrenowany)",
+            "stealth": "(trening)",
             "descriptionHazard": "Unstable stalactites fall from the ceiling.",
             "items": {
                 "Fall": {
-                    "name": "Jesień",
+                    "name": "Upadek",
                     "description": "<p><strong>Trigger</strong> A stalactite is damaged or touched</p><hr /><p><strong>Effect</strong> The stalactite falls, making an attack against each creature underneath.</p>"
                 },
                 "Stalactite": {
@@ -1575,7 +1575,7 @@
                     "description": "<p>Idovik unleashes a powerful squeal while stomping his hooves and displaying his tusks. Idovik attempts Intimidate checks to @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralizacja} each foe within 30 feet. These checks take no penalty for not sharing a language.</p>"
                 },
                 "Rampaging Charge": {
-                    "name": "Rampaging Charge",
+                    "name": "Szaleńcza Szarża",
                     "description": "<p>Idovik rushes forward, using his momentum to power his attack. Idovik Strides twice and then makes a tusk Strike. As long as he moved at least 20 feet, he gains a +2 circumstance bonus to his attack roll. A Medium or smaller creature struck by this attack must succeed at a @Check[reflex|dc:25] save or be knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} by the force of the blow.</p>"
                 },
                 "Spirit Link": {
@@ -2157,7 +2157,7 @@
         "Oil Explosion": {
             "name": "Oil Explosion",
             "disable": "<p>@Check[survival|dc:25|name:Neutralize the oil|traits:hazard,environmental,fire] (trained) or @Check[crafting|dc:23|name:Neutralize the oil|traits:hazard,environmental,fire] to neutralize the oil without setting it alight</p>",
-            "stealth": "(wytrenowany)",
+            "stealth": "(trening)",
             "descriptionHazard": "The flammable oil catches flame and explodes, burning up in a ball of fire.",
             "items": {
                 "Explode": {
@@ -2173,7 +2173,7 @@
             "items": {
                 "Buckler": {
                     "name": "Puklerz",
-                    "description": "<p>Ta bardzo mała tarcza jest ulubionym przedmiotem pojedynkowiczów i szybkich, lekko opancerzonych wojowników. Zazwyczaj jest wykonana ze stali i przymocowana do przedramienia. Możesz podnieść tarczę, o ile masz wolną rękę lub trzymasz w niej lekki przedmiot niebędący bronią.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Twardość</th>\n<th>PW</th>\n<th>PU</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3</td>\n<td>6</td>\n<td>3</td>\n</tr>\n</tbody>\n</table>"
+                    "description": "<p>Ta niewielka tarcza cieszy się szczególnym uznaniem pojedynkowiczów oraz szybkich wojowników w lekkich zbrojach. Zwykle wykonuje się ją ze stali i przypina paskami do przedramienia. Możesz wykonać akcję Podniesienie Tarczy z użyciem puklerza, o ile masz wolną dłoń tej ręki lub trzymasz w niej lekki przedmiot, który nie jest bronią.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Twardość</th>\n<th>PW</th>\n<th>PU</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3</td>\n<td>6</td>\n<td>3</td>\n</tr>\n</tbody>\n</table>"
                 },
                 "Kz93j6dThh5o1qKB": {
                     "name": "Włócznia"
@@ -2314,7 +2314,7 @@
         "Rockfall Ceiling": {
             "name": "Rockfall Ceiling",
             "disable": "<p>@Check[thievery|dc:25|name:Pin the pulley in place|traits:hazard,mechanical,trap] (trained) to pin the pulley in place</p>",
-            "stealth": "(wytrenowany)",
+            "stealth": "(trening)",
             "descriptionHazard": "A load of rocks, held up by a rope pulley, is dropped on the cavern's lower level.",
             "items": {
                 "Drop Rocks": {
@@ -2835,7 +2835,7 @@
                 },
                 "Frightful Presence": {
                     "name": "Przerażająca Obecność",
-                    "description": "<p>90 feet. @Check[will|dc:25|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
+                    "description": "<p>90 stóp. @Check[will|dc:25|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
                 },
                 "Mist Shroud": {
                     "name": "Mist Shroud",

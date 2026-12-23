@@ -323,7 +323,7 @@
                     "name": "Dziób"
                 },
                 "Speed 30 feet": {
-                    "name": "Speed 30 feet"
+                    "name": "Szybkość 30 stóp"
                 },
                 "Hardness 12 Except Slashing": {
                     "name": "Hardness 12 Except Slashing"
@@ -353,7 +353,7 @@
                     "name": "Dziób"
                 },
                 "Speed 30 feet": {
-                    "name": "Speed 30 feet"
+                    "name": "Szybkość 30 stóp"
                 },
                 "Hardness 14 Except Slashing": {
                     "name": "Hardness 14 Except Slashing"
@@ -423,13 +423,13 @@
         },
         "Ambush Observer": {
             "name": "Ambush Observer",
-            "publicNotes": "<p>Burglars specialize in breaking and entering to rob homes and businesses. These criminals focus on gaining access to secure buildings and bypassing traps and other security measures while remaining undetected all the while.</p>\n<hr />\n<p>Some criminals are the desperate who have no option but to break the law to survive, while others choose a life of crime for thrills, forming gangs or underworld guilds that specialize in certain illegal ventures.</p>",
-            "blurb": "Variant burglar",
-            "acDetails": "22 przeciw pułapkom",
+            "publicNotes": "<p>Włamywacze specjalizują się w okradaniu domów i firm. Ich kunszt polega na tym, by dostać się do pilnie strzeżonego budynku, ominąć pułapki i inne zabezpieczenia, a przy tym przez cały czas pozostać niezauważonym.</p>\n<hr />\n<p>Niektórzy przestępcy to desperaci, którzy muszą łamać prawo, żeby przeżyć. Inni wybierają życie poza prawem dla dreszczyku emocji i tworzą gangi lub gildie przestępcze wyspecjalizowane w konkretnych nielegalnych przedsięwzięciach.</p>",
+            "blurb": "Wariant włamywacza",
+            "acDetails": "22 przeciwko pułapkom",
             "allSavesBonus": "premia okolicznościowa +1 do wszystkich rzutów obronnych przeciwko pułapkom",
             "skills": {
                 "thievery": {
-                    "note": "can Disable traps that require master proficiency"
+                    "note": "może unieszkodliwiać pułapki wymagające rangi biegłości mistrza"
                 }
             },
             "items": {
@@ -455,7 +455,7 @@
                     "name": "Krótki Łuk Refleksyjny"
                 },
                 "+1 Circumstance to All Saves vs. Traps": {
-                    "name": "+1 Okoliczności do wszystkich Rzutów Obronnych przeciwko Pułapkom"
+                    "name": "Premia okolicznościowa +1 do wszystkich rzutów obronnych przeciwko pułapkom"
                 },
                 "Deny Advantage": {
                     "name": "Pozbawienie Przewagi",
@@ -498,11 +498,11 @@
                     "name": "Ręczna Kusza"
                 },
                 "Hazard Spotter": {
-                    "name": "Hazard Spotter",
+                    "name": "Wykrywanie Zagrożeń",
                     "description": "<p>The tomb raider automatically attempts a secret Perception check to notice a hazard when they are within 10 feet of the hazard.</p>"
                 },
                 "Trick Attack": {
-                    "name": "Trick Attack",
+                    "name": "Zwodniczy Atak",
                     "description": "<p>The ambush raider musters their guile to attempt a clever attack that catches their foe unprepared. The ambush raider chooses one of their weapons. The next attack with that weapon deals an extra 2d6 precision damage. In addition, the tomb raider can Interact to draw the weapon (or to reload it if they choose the @UUID[Compendium.pf2e.equipment-srd.Item.XyA6PKV46aNlLXOd]{Ręczna Kusza}).</p>"
                 },
                 "Architecture Lore": {
@@ -544,8 +544,8 @@
         },
         "Ambush Scout": {
             "name": "Ambush Scout",
-            "publicNotes": "<p>Using their strength to bully others into submission, ruffians often work as bodyguards and enforcers for powerful criminals like charlatans and fences.</p>\n<hr />\n<p>Some criminals are the desperate who have no option but to break the law to survive, while others choose a life of crime for thrills, forming gangs or underworld guilds that specialize in certain illegal ventures.</p>",
-            "blurb": "Variant ruffian",
+            "publicNotes": "<p>Zbóje siłą wymuszają posłuszeństwo. Często pracują jako ochroniarze i egzekutorzy dla wpływowych przestępców, takich jak szarlatani i paserzy.</p>\n<hr />\n<p>Niektórzy przestępcy to desperaci, którzy muszą łamać prawo, żeby przeżyć. Inni wybierają życie poza prawem dla dreszczyku emocji i tworzą gangi lub gildie przestępcze wyspecjalizowane w konkretnych nielegalnych przedsięwzięciach.</p>",
+            "blurb": "Wariant zbója",
             "items": {
                 "nFYahNWZUkU0gnJ9": {
                     "name": "Maczuga"
@@ -566,7 +566,7 @@
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Ataki zbója zadają dodatkowe 1k6 precyzyjnych obrażeń istotom @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym}.</p>"
+                    "description": "<p>Zbój zadaje istotom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dodatkowe 1k6 obrażeń precyzyjnych.</p>"
                 }
             }
         },
@@ -590,11 +590,11 @@
                     "name": "Sztylet"
                 },
                 "Noble's Ally": {
-                    "name": "Noble's Ally",
+                    "name": "Sojusznik Szlachty",
                     "description": "<p>The ambush spy has positioned themself to seem a trusted ally, gaining a +2 circumstance bonus to [[/act gather-information options=nobles-ally]] or to [[/act make-an-impression options=nobles-ally]] among the nobles of that court.</p>"
                 },
                 "Hidden Blade": {
-                    "name": "Hidden Blade",
+                    "name": "Ukryte Ostrze",
                     "description": "<p><strong>Frequency</strong> once per round</p>\n<hr />\n<p><strong>Effect</strong> The ambush spy draws a weapon and then Strikes with it. The target of the Strike is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} against the attack.</p>"
                 },
                 "Sneak Attack": {
@@ -602,7 +602,7 @@
                     "description": "<p>The spy deals an extra 2d6 Precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} creatures.</p>"
                 },
                 "Local Court Lore": {
-                    "name": "Local Court Lore"
+                    "name": "Wiedza o Miejscowym Dworze"
                 }
             }
         },
@@ -635,7 +635,7 @@
         },
         "Animated Leather Armor": {
             "name": "Animated Leather Armor",
-            "publicNotes": "<p>Ożywione pancerze znajdują zastosowanie zarówno jako strażnicy, jak i partnerzy treningowi w elitarnych akademiach sztuk walki, które mogą sobie pozwolić na taki luksus. Najczęściej można je znaleźć w laboratoriach czarodziejów i starożytnych lochach.</p>\n<hr />\n<p>Dzięki imitacji życia, zyskanej poprzez rytuały lub inną tajemniczą magię, ożywione przedmioty przybierają różne formy i pełnią rozmaite funkcje. Wiele z tych stworzeń służy jako strażnicy, zaskakując nieświadomych poszukiwaczy przygód nagłym atakiem. Inne z kolei pełnią rolę niegroźnych rozrywek dla wyjątkowo bogatych, jako prości służący stworzeni do wykonywania niewdzięcznych prac i tym podobnych czynności.</p>",
+            "publicNotes": "<p>W elitarnych akademiach sztuk walki, które stać na taki zbytek, ożywione pancerze pełnią funkcję strażników i partnerów do ćwiczeń. Najczęściej spotyka się je w pracowniach czarodziejów i pradawnych lochach.</p>\n<hr />\n<p>Przedmioty, którym rytuały lub inna osobliwa magia dały pozory życia, przybierają rozmaite postacie i służą wielu celom. Poniżej przedstawiono kilka typowych ożywionych przedmiotów. Wiele z tych stworzeń pełni straż, zaskakując niczego niepodejrzewających poszukiwaczy przygód nagłym atakiem. Inne dostarczają rozrywki krezusom, służą jako prości pomocnicy do drobnych prac i pełnią podobne funkcje.</p>",
             "blurb": "Wariant ożywionego pancerza",
             "acDetails": "(11 kiedy popsuty); pancerz konstruktu",
             "items": {
@@ -654,7 +654,7 @@
         "Animated Leather Armor (4-99)": {
             "name": "Animated Leather Armor (4-99)",
             "tokenName": "Animated Leather Armor",
-            "publicNotes": "<p>Ożywione pancerze znajdują zastosowanie zarówno jako strażnicy, jak i partnerzy treningowi w elitarnych akademiach sztuk walki, które mogą sobie pozwolić na taki luksus. Najczęściej można je znaleźć w laboratoriach czarodziejów i starożytnych lochach.</p>\n<hr />\n<p>Dzięki imitacji życia, zyskanej poprzez rytuały lub inną tajemniczą magię, ożywione przedmioty przybierają różne formy i pełnią rozmaite funkcje. Wiele z tych stworzeń służy jako strażnicy, zaskakując nieświadomych poszukiwaczy przygód nagłym atakiem. Inne z kolei pełnią rolę niegroźnych rozrywek dla wyjątkowo bogatych, jako prości służący stworzeni do wykonywania niewdzięcznych prac i tym podobnych czynności.</p>",
+            "publicNotes": "<p>W elitarnych akademiach sztuk walki, które stać na taki zbytek, ożywione pancerze pełnią funkcję strażników i partnerów do ćwiczeń. Najczęściej spotyka się je w pracowniach czarodziejów i pradawnych lochach.</p>\n<hr />\n<p>Przedmioty, którym rytuały lub inna osobliwa magia dały pozory życia, przybierają rozmaite postacie i służą wielu celom. Poniżej przedstawiono kilka typowych ożywionych przedmiotów. Wiele z tych stworzeń pełni straż, zaskakując niczego niepodejrzewających poszukiwaczy przygód nagłym atakiem. Inne dostarczają rozrywki krezusom, służą jako prości pomocnicy do drobnych prac i pełnią podobne funkcje.</p>",
             "acDetails": "15 po uszkodzeniu",
             "items": {
                 "Glaive": {
@@ -987,14 +987,14 @@
                 },
                 "Dread Striker": {
                     "name": "Groźny Napastnik",
-                    "description": "<p>@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszone} stworzenie jest dla bandyty @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięte}.</p>"
+                    "description": "<p>Stworzenia ze stanem @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony} mają wobec bandyty stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
                 }
             }
         },
         "Bloody Barber Gang Leader": {
             "name": "Bloody Barber Gang Leader",
             "publicNotes": "<p>Rzezimieszki, mordercy, złodzieje i oprychy żerują na słabszych członkach społeczeństwa. Do przywódcy gangu należy kierowanie ich poczynaniami i utrzymywanie ich w ryzach.</p>\n<hr />\n<p>Złoczyńcy dążą do samolubnych i okrutnych celów, depcząc po każdym, kto z głupoty lub dobroci serca ośmieli się stanąć im na drodze.</p>",
-            "blurb": "Variant gang leader",
+            "blurb": "Wariant przywódcy gangu",
             "items": {
                 "Tanglefoot Bag (Moderate)": {
                     "name": "Plączący Worek (Średni)",
@@ -1028,7 +1028,7 @@
                 },
                 "Nimble Dodge": {
                     "name": "Zwinny Unik",
-                    "description": "<p><strong>Wyzwalacz</strong> Lider gangu jest celem ataku widocznego dla niego napastnika.</p>\n<hr />\n<p><strong>Efekt</strong> Lider gangu otrzymuje premię okolicznościową +2 do KP przeciwko atakowi, który ją wywołał.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Przywódca gangu staje się celem ataku ze strony napastnika, którego widzi.</p>\n<hr />\n<p><strong>Efekt</strong> Przywódca gangu zyskuje premię okolicznościową +2 do KP przeciwko temu atakowi.</p>"
                 },
                 "Surprise Attack": {
                     "name": "Atak z Zaskoczenia",
@@ -1058,7 +1058,7 @@
         "Bloody Barber Ruffian": {
             "name": "Bloody Barber Ruffian",
             "publicNotes": "<p>Some criminals are the desperate who have no option but to break the law to survive, while others choose a life of crime for thrills, forming gangs or underworld guilds that specialize in certain illegal ventures.</p>",
-            "blurb": "Variant ruffian",
+            "blurb": "Wariant zbója",
             "items": {
                 "nFYahNWZUkU0gnJ9": {
                     "name": "Maczuga"
@@ -1071,33 +1071,33 @@
                 },
                 "Brutal Beating": {
                     "name": "Brutalne Lanie",
-                    "description": "<p>The ruffian's brutality shakes foes' confidence.</p>\n<p>When the ruffian deals damage on a critical hit, the target is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}, and the ruffian can knock the target up to 10 feet away (this is forced movement).</p>",
+                    "description": "<p>Brutalność zbója podkopuje pewność siebie wrogów.</p>\n<p>Gdy zbój zada obrażenia trafieniem krytycznym, cel otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}, a zbój może go odepchnąć na odległość do 10 stóp (jest to ruch wymuszony).</p>",
                     "rules": {
                         "0": {
-                            "text": "<p class='compact-text'><strong>{item|name}</strong> The ruffian's brutality shakes foes' confidence.</p>\n<p class='compact-text'>When the ruffian deals damage on a critical hit, the target is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}, and the ruffian can knock the target up to 10 feet away (this is forced movement).</p>"
+                            "text": "<p class='compact-text'><strong>{item|name}</strong> Brutalność zbója podkopuje pewność siebie wrogów.</p>\n<p class='compact-text'>Gdy zbój zadaje obrażenia przy trafieniu krytycznym, cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}, a zbój może odrzucić go na odległość do 10 stóp (jest to ruch wymuszony).</p>"
                         }
                     }
                 },
                 "Snagging Strike": {
                     "name": "Chwytny Atak",
-                    "description": "<p><strong>Trigger</strong> The ruffian has one hand free, and its target is within reach of that hand.</p>\n<hr />\n<p><strong>Effect</strong> The ruffian makes a melee Strike while keeping one hand free. If this Strike hits, the target is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} until the start of the ruffian's next turn or until it leaves the ruffian's reach, whichever comes first.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Zbój ma jedną wolną rękę, a cel znajduje się w jej zasięgu.</p>\n<hr />\n<p><strong>Efekt</strong> Zbój wykonuje Atak wręcz, pozostawiając jedną rękę wolną. Jeśli trafi, cel otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do początku następnej tury zbója lub do chwili, gdy opuści jego zasięg, zależnie od tego, co nastąpi wcześniej.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Ataki zbója zadają dodatkowe 1k6 precyzyjnych obrażeń istotom @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym}.</p>"
+                    "description": "<p>Zbój zadaje istotom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dodatkowe 1k6 obrażeń precyzyjnych.</p>"
                 }
             }
         },
         "Bloody Barber Thief": {
             "name": "Bloody Barber Thief",
-            "publicNotes": "<p>Burglars specialize in breaking and entering to rob homes and businesses. These criminals focus on gaining access to secure buildings and bypassing traps and other security measures while remaining undetected all the while.</p>\n<hr />\n<p>Some criminals are the desperate who have no option but to break the law to survive, while others choose a life of crime for thrills, forming gangs or underworld guilds that specialize in certain illegal ventures.</p>",
+            "publicNotes": "<p>Włamywacze specjalizują się w okradaniu domów i firm. Ich kunszt polega na tym, by dostać się do pilnie strzeżonego budynku, ominąć pułapki i inne zabezpieczenia, a przy tym przez cały czas pozostać niezauważonym.</p>\n<hr />\n<p>Niektórzy przestępcy to desperaci, którzy muszą łamać prawo, żeby przeżyć. Inni wybierają życie poza prawem dla dreszczyku emocji i tworzą gangi lub gildie przestępcze wyspecjalizowane w konkretnych nielegalnych przedsięwzięciach.</p>",
             "blurb": "Variant burgler",
             "acDetails": "23 vs. traps",
             "allSavesBonus": "premia okolicznościowa +1 do wszystkich rzutów obronnych przeciwko pułapkom",
             "sensesDetails": "(+12 to find traps)",
             "skills": {
                 "thievery": {
-                    "note": "can Disable traps that require master proficiency"
+                    "note": "może unieszkodliwiać pułapki wymagające rangi biegłości mistrza"
                 }
             },
             "items": {
@@ -1119,7 +1119,7 @@
                     "name": "Krótki Łuk Refleksyjny"
                 },
                 "+1 Circumstance to All Saves vs. Traps": {
-                    "name": "+1 Okoliczności do wszystkich Rzutów Obronnych przeciwko Pułapkom"
+                    "name": "Premia okolicznościowa +1 do wszystkich rzutów obronnych przeciwko pułapkom"
                 },
                 "Deny Advantage": {
                     "name": "Pozbawienie Przewagi",
@@ -1348,7 +1348,7 @@
                 },
                 "Smith's Fury": {
                     "name": "Furia Kowala",
-                    "description": "<p>The smith deals an additional 1d6 damage when they hit with a weapon they created.</p>",
+                    "description": "<p>Gdy kowal trafi bronią, którą sam wykuł, zadaje dodatkowe 1k6 obrażeń.</p>",
                     "rules": {
                         "0": {
                             "label": "Attacking with a weapon the smith created"
@@ -1808,7 +1808,7 @@
                 },
                 "Ice Storm": {
                     "name": "Lodowa Burza",
-                    "description": "<p>You create a gray storm cloud that pelts creatures with an icy deluge. When you Cast the Spell, a burst of magical hail deals 2d8 bludgeoning damage and 2d8 cold damage to each creature in the area below the cloud (basic Reflex save). Snow and sleet continue to rain down in the area for the remainder of the spell's duration, making the area difficult terrain. Any creature that ends its turn in the storm takes @Damage[(floor(@item.level/2))[cold]] damage. If you Cast this Spell outdoors, you can create two non-overlapping clouds instead of one. As normal, if a Large or larger creature is in both clouds, it still only takes the initial damage once and the continuing damage once per turn.</p><hr /><p><strong>Heightened (+2)</strong> The initial bludgeoning damage and cold damage increase by 1d8 each, and the cold damage creatures take at the end of their turns increases by 1.</p>"
+                    "description": "<p>Tworzysz szarą chmurę burzową, z której spada lodowata ulewa. Gdy Rzucasz Zaklęcie, magiczny grad zadaje każdemu stworzeniu pod chmurą 2k8 obrażeń obuchowych i 2k8 obrażeń od zimna (podstawowy rzut obronny na Refleks). Do końca działania zaklęcia padają śnieg i marznący deszcz, zmieniając obszar w trudny teren. Każde stworzenie kończące turę w burzy otrzymuje @Damage[(floor(@item.level/2))[cold]] obrażeń. Pod gołym niebem możesz utworzyć dwie nienakładające się chmury zamiast jednej. Duże lub większe stworzenie znajdujące się w obu chmurach jak zwykle otrzymuje początkowe obrażenia tylko raz, a późniejsze tylko raz na turę.</p><hr /><p><strong>Wzmocnienie (+2)</strong> Początkowe obrażenia obuchowe i od zimna wzrastają o 1k8 każde, a obrażenia od zimna na końcu tury wzrastają o 1.</p>"
                 },
                 "Dream Message": {
                     "name": "Senna Wiadomość",
@@ -1998,13 +1998,13 @@
             "name": "Głębokie Ruchome Piaski",
             "tokenName": "Quicksand",
             "disable": "<p>@Check[survival|dc:21|name:Safely Disturb the Surface] (wytrenowany) aby naruszyć powierzchnię</p>",
-            "reset": "<p>Zagrożenie nadal wciąga każdego, kto na nie wejdzie, ale powierzchnia nie staje się ponownie ukryta, dopóki nie ustabilizuje się w ciągu 24 godzin.</p>",
+            "reset": "<p>Ruchome piaski wciąż wciągają każdego, kto na nie wejdzie. Zagrożenie staje się ponownie ukryte dopiero wtedy, gdy powierzchnia się wyrówna, co zajmuje 24 godziny.</p>",
             "routine": "<p>(1 akcja) W swojej inicjatywie ruchome piaski wciągają każdą znajdującą się w nich istotę. Istota, która była zanurzona do pasa, staje się zanurzona do szyi, a istota, która była zanurzona do szyi, zostaje wciągnięta w głąb i musi wstrzymać oddech, aby uniknąć uduszenia.</p>\n <p>Istota znajdująca się w ruchomych piaskach może podjąć próbę Pływania @Check[athletics|dc:23|traits:action:swim], aby albo wynurzyć się o jeden stopień, jeśli jest zanurzona po szyję lub głębiej, albo przemieścić się o 5 stóp, jeśli jest zanurzona tylko do pasa. W przypadku krytycznej porażki, istota zostaje wciągnięta o jeden stopień w dół.</p>\n<p>Stworzenie, które wypłynie z ruchomych piasków, uniknie zagrożenia i zostanie Przewrócone w przestrzeni sąsiadującej z ruchomymi piaskami. Inne istoty mogą mu pomóc, zazwyczaj używając liny lub podobnego sposobu, wykonując test @Check[athletics|dc:23|name:Aid Another Creature in Quicksand], z takimi samymi rezultatami jak w przypadku próby wykonania tego testu przez wciąganą istotę.</p>",
             "stealth": "<p>(wytrenowanie) (lub -10 i brak minimalnej biegłości, jeśli powierzchnia jest naruszona)</p>",
-            "descriptionHazard": "<p>Obszar o szerokości 15 stóp, złożony z wody i piasku, próbuje wciągnąć stworzenia, które na niego wejdą.</p>",
+            "descriptionHazard": "<p>Pas mokrego piasku o szerokości 15 stóp wciąga stworzenia, które na niego wejdą.</p>",
             "items": {
                 "Submerge": {
-                    "name": "Zanurzenie",
+                    "name": "Wciągnięcie",
                     "description": "<p><strong>Wyzwalacz</strong> Wielkie lub mniejsze stworzenie wchodzi na ruchome piaski.</p>\n<hr />\n<p><strong>Efekt</strong> Wyzwalająca istota zapada się w ruchomych piaskach do pasa. Ruchome piaski rzucają na inicjatywę, jeśli jeszcze tego nie zrobiły.</p>"
                 }
             }
@@ -2020,9 +2020,9 @@
                     "name": "Boskie Zaklęcia Wrodzone"
                 },
                 "Plane Shift (Self and Rider Only)": {
-                    "name": "Plane Shift (Self and Rider Only)",
+                    "name": "Przeniesienie Między Planami (tylko na siebie i jeźdźca)",
                     "description": "<p>Ty i twoi sojusznicy przekraczacie bariery między planami egzystencji. Cele przenoszą się na inny plan, np. na Plan Ognia, do Podświata lub do Zewnętrznych Szczelin. Musisz mieć konkretne informacje o planie docelowym i użyć jako ogniska zaklęcia magicznego kamertonu wykonanego z materiału pochodzącego z tego planu. Kamertony do większości znanych planów są niepospolite, podobnie jak samo zaklęcie Przeniesienie Między Planami. Kamertony do mniej znanych planów i półplanów często są rzadkie. Zaklęcie jest bardzo nieprecyzyjne. Wybierz jeden z celów. Pojawiacie się w odległości 1k20 × 25 mil od miejsca, w którym ten cel zakończył swój ostatni pobyt na danym planie. Jeśli wszystkie cele podróżują tam po raz pierwszy, pojawiacie się w losowym miejscu na tym planie. Przeniesienie Między Planami nie zapewnia podróży powrotnej, choć ponowne rzucenie tego zaklęcia pozwala wrócić na poprzedni plan, o ile nie przeszkodzą wam wyjątkowe okoliczności.</p>",
-                    "target": "self and rider"
+                    "target": "na siebie i jeźdźca"
                 },
                 "Jaws": {
                     "name": "Szczęki"
@@ -2058,12 +2058,12 @@
                 },
                 "Ethereal Jaunt (Self and Rider Only)": {
                     "name": "Ethereal Jaunt (Self and Rider Only)",
-                    "target": "self and rider"
+                    "target": "na siebie i jeźdźca"
                 },
                 "Plane Shift (Self and Rider Only)": {
-                    "name": "Plane Shift (Self and Rider Only)",
+                    "name": "Przeniesienie Między Planami (tylko na siebie i jeźdźca)",
                     "description": "<p>Ty i twoi sojusznicy przekraczacie bariery między planami egzystencji. Cele przenoszą się na inny plan, np. na Plan Ognia, do Podświata lub do Zewnętrznych Szczelin. Musisz mieć konkretne informacje o planie docelowym i użyć jako ogniska zaklęcia magicznego kamertonu wykonanego z materiału pochodzącego z tego planu. Kamertony do większości znanych planów są niepospolite, podobnie jak samo zaklęcie Przeniesienie Między Planami. Kamertony do mniej znanych planów i półplanów często są rzadkie. Zaklęcie jest bardzo nieprecyzyjne. Wybierz jeden z celów. Pojawiacie się w odległości 1k20 × 25 mil od miejsca, w którym ten cel zakończył swój ostatni pobyt na danym planie. Jeśli wszystkie cele podróżują tam po raz pierwszy, pojawiacie się w losowym miejscu na tym planie. Przeniesienie Między Planami nie zapewnia podróży powrotnej, choć ponowne rzucenie tego zaklęcia pozwala wrócić na poprzedni plan, o ile nie przeszkodzą wam wyjątkowe okoliczności.</p>",
-                    "target": "self and rider"
+                    "target": "na siebie i jeźdźca"
                 },
                 "Jaws": {
                     "name": "Szczęki"
@@ -2380,8 +2380,8 @@
                     "description": "<p>Z twoich dłoni tryskają strumienie płomieni. Zadajesz stworzeniom na obszarze zaklęcia 2k6 obrażeń od ognia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia zwiększają się o 2k6.</p>"
                 },
                 "Chilling Spray": {
-                    "name": "Mrożący Rozpylacz",
-                    "description": "<p>A cone of icy shards bursts from your spread hands and coats the target in a layer of frost. You deal 2d4 cold damage to creatures in the area; they must each attempt a Reflex save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature takes no damage.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and takes a –5-foot status penalty to its Speeds for 2 rounds.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and takes a –10-foot status penalty to its Speeds for 2 rounds.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d4.</p>"
+                    "name": "Mroźny Rozprysk",
+                    "description": "<p>Z twoich rozpostartych dłoni wystrzeliwuje stożek lodowych odłamków i pokrywa cel warstwą szronu. Zadajesz istotom w obszarze 2k4 obrażeń od zimna. Każda z nich wykonuje rzut obronny na Refleks.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Istota nie otrzymuje obrażeń.</p>\n<p><strong>Sukces</strong> Istota otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Istota otrzymuje pełne obrażenia oraz karę statusową –5 stóp do swoich Szybkości na 2 rundy.</p>\n<p><strong>Krytyczna Porażka</strong> Istota otrzymuje podwójne obrażenia oraz karę statusową –10 stóp do swoich Szybkości na 2 rundy.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k4.</p>"
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
@@ -2581,7 +2581,7 @@
                 },
                 "Endless Nightmare": {
                     "name": "Niekończący się Koszmar",
-                    "description": "<p>An animate dream's touch fills the victim's mind with terrifying visions</p>\n<p><strong>Saving Throw</strong> @Check[fortitude|dc:24]</p>\n<p><strong>Stage 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} (1 day)</p>\n<p><strong>Stage 2</strong> fatigued and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} (1 day)</p>\n<p><strong>Stage 3</strong> The victim falls @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} and can't be awakened as long as they remain at this stage (1 day).</p>"
+                    "description": "<p>Dotyk ożywionego snu wypełnia umysł ofiary przerażającymi wizjami.</p>\n<p><strong>Rzut obronny</strong> @Check[fortitude|dc:24]</p>\n<p><strong>Stadium 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} (1 dzień)</p>\n<p><strong>Stadium 2</strong> Zmęczony i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} (1 dzień)</p>\n<p><strong>Stadium 3</strong> Ofiara zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} i nie można jej obudzić, dopóki pozostaje w tym stadium (1 dzień).</p>"
                 }
             }
         },
@@ -3139,7 +3139,7 @@
         },
         "Elven Fence": {
             "name": "Elven Fence",
-            "publicNotes": "<p>The longer criminals hold on to stolen loot, the greater the chance they will get caught. Fences make themselves indispensable in the underworld by paying for stolen goods in order to resell them later, whether through a seemingly legitimate business or to a closed group of elite buyers.</p>\n<hr />\n<p>Some criminals are the desperate who have no option but to break the law to survive, while others choose a life of crime for thrills, forming gangs or underworld guilds that specialize in certain illegal ventures.</p>",
+            "publicNotes": "<p>Im dłużej przestępcy przechowują łup, tym większe ryzyko, że wpadną. Paserzy są niezbędni w półświatku. Skupują kradzione dobra, by następnie odsprzedać je pod przykrywką pozornie legalnego interesu lub w zamkniętym gronie zamożnych nabywców.</p>\n<hr />\n<p>Niektórzy przestępcy to desperaci, którzy muszą łamać prawo, żeby przeżyć. Inni wybierają życie poza prawem dla dreszczyku emocji i tworzą gangi lub gildie przestępcze wyspecjalizowane w konkretnych nielegalnych przedsięwzięciach.</p>",
             "items": {
                 "Disguise Kit": {
                     "name": "Zestaw Przebrań",
@@ -3168,19 +3168,19 @@
                 },
                 "Fence's Eye": {
                     "name": "Oko Pasera",
-                    "description": "<p>Fences live by their ability to recognize a viable trade. They can use Underworld Lore to identify an item's value and @UUID[Compendium.pf2e.actionspf2e.Item.eReSHVEPCsdkSL4G]{Identyfikacja Magii} on an item. They gain a +2 circumstance bonus to Underworld Lore checks when doing so, and to Underworld Lore checks to determine whether an item was stolen, whether a stolen item would be too recognizable to easily move, and who would be interested in purchasing such an item.</p>"
+                    "description": "<p>Paserzy żyją z umiejętności rozpoznawania korzystnych transakcji. Mogą korzystać z Wiedzy o Półświatku, by oszacować wartość przedmiotu lub wykonać na nim akcję @UUID[Compendium.pf2e.actionspf2e.Item.eReSHVEPCsdkSL4G]{Identyfikacja Magii}. Otrzymują premię okolicznościową +2 do tych testów Wiedzy o Półświatku oraz do testów tej umiejętności służących ustaleniu, czy przedmiot został skradziony, czy łatwo będzie go sprzedać mimo jego rozpoznawalności oraz kto mógłby go kupić.</p>"
                 },
                 "Quick Rummage": {
-                    "name": "Szybkie Przeglądanie",
-                    "description": "<p>The fence always has a few items close at hand. The fence @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interacts} to draw a weapon or item that takes a single action to activate, and then @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Strikes} with the weapon or activates the item.</p>"
+                    "name": "Szybkie Szperanie",
+                    "description": "<p>Paser zawsze ma pod ręką kilka przedmiotów. Wykonuje @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interakcję}, aby dobyć broni lub wyjąć przedmiot, którego aktywacja wymaga jednej akcji. Następnie wykonuje @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Atak} tą bronią lub aktywuje przedmiot.</p>"
                 },
                 "Scoundrel's Feint": {
                     "name": "Finta Łajdaka",
-                    "description": "<p>When the fence successfully [[/act feint]]{Feints}, their target is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} against the fence's attacks until the end of the fence's next turn. On a critical success, the target is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} against all attacks until the end of the fence's next turn.</p>"
+                    "description": "<p>Gdy paser z sukcesem wykona akcję [[/act feint]]{Finta}, cel ma stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec ataków pasera do końca następnej tury pasera. Przy krytycznym sukcesie cel ma stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec wszystkich ataków do końca następnej tury pasera.</p>"
                 },
                 "Sneak Attack": {
                     "name": "Podstępny Atak",
-                    "description": "<p>Paser zadaje dodatkowe 2k6 obrażeń precyzyjnych @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} stworzeniom.</p>"
+                    "description": "<p>Paser zadaje dodatkowo 2k6 obrażeń precyzyjnych stworzeniom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
                 },
                 "Accounting Lore": {
                     "name": "Wiedza o Księgowości"
@@ -3197,7 +3197,7 @@
             "items": {
                 "6HFhSXAXGd9TV4GQ": {
                     "name": "Łopata",
-                    "description": "<p>Ta łopata ma drewniany lub metalowy trzon zakończony metalową głowicą.</p>"
+                    "description": "<p>Łopata ma drewniany lub metalowy trzonek zakończony metalowym ostrzem.</p>"
                 },
                 "wSGmAT3ciB7uLXoe": {
                     "name": "Bottled Lightning (Lesser) (Infused)",
@@ -3209,7 +3209,7 @@
                 },
                 "Yk9MTrG2nXJYu38f": {
                     "name": "Thunderstone (Lesser) (Infused)",
-                    "description": "<p><strong>Activate</strong> <span class=\"action-glyph\">1</span> Strike</p>\n<hr />\n<p>When this stone hits a creature or a hard surface, it explodes with a deafening bang. A thunderstone deals the listed sonic damage and sonic splash damage, and each creature within 10 feet of the space in which the stone exploded must succeed at a @Check[fortitude|dc:17|name:Lesser Thunderstone|showDC:all] saving throw with the listed DC or be @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} until the end of its next turn. Many types of thunderstone grant an item bonus to attack rolls.</p>\n<p>The bomb deals 1d4 sonic damage and 1 sonic splash damage, and the DC is 17.</p>"
+                    "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">1</span> Atak</p>\n<hr />\n<p>Gdy kamień trafia w stworzenie lub twardą powierzchnię, wybucha z ogłuszającym hukiem. Wybuchowy kamień zadaje podane obrażenia od dźwięku oraz obrażenia rozpryskowe od dźwięku. Każde stworzenie w promieniu 10 stóp od miejsca wybuchu musi zdać rzut obronny @Check[fortitude|dc:17|name:Lesser Thunderstone|showDC:all] o podanym ST, inaczej zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} do końca swojej następnej tury. Wiele rodzajów wybuchowych kamieni zapewnia premię przedmiotową do rzutów na atak.</p>\n<p>Bomba zadaje 1k4 obrażeń od dźwięku i 1 pkt. obrażeń rozpryskowych od dźwięku, a ST wynosi 17.</p>"
                 },
                 "Alchemist's Tools": {
                     "name": "Zestaw Narzędzi Alchemika",
@@ -3309,7 +3309,7 @@
                     "name": "Ręczna Kusza"
                 },
                 "Torch Combatant": {
-                    "name": "Torch Combatant",
+                    "name": "Walka Pochodnią",
                     "description": "<p>A torchbearer is adept at attacking with torches and deals @Damage[1[persistent,fire]] damage when they critically hit with a @UUID[Compendium.pf2e.equipment-srd.Item.8Jdw4yAzWYylGePS]{Pochodnia}.</p>"
                 },
                 "Architecture Lore": {
@@ -3447,7 +3447,7 @@
                 },
                 "Endless Nightmare": {
                     "name": "Niekończący się Koszmar",
-                    "description": "<p>An animate dream's touch fills the victim's mind with terrifying visions</p>\n<p><strong>Saving Throw</strong> @Check[fortitude|dc:24]</p>\n<p><strong>Stage 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} (1 day)</p>\n<p><strong>Stage 2</strong> fatigued and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} (1 day)</p>\n<p><strong>Stage 3</strong> The victim falls @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} and can't be awakened as long as they remain at this stage (1 day).</p>"
+                    "description": "<p>Dotyk ożywionego snu wypełnia umysł ofiary przerażającymi wizjami.</p>\n<p><strong>Rzut obronny</strong> @Check[fortitude|dc:24]</p>\n<p><strong>Stadium 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} (1 dzień)</p>\n<p><strong>Stadium 2</strong> Zmęczony i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} (1 dzień)</p>\n<p><strong>Stadium 3</strong> Ofiara zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} i nie można jej obudzić, dopóki pozostaje w tym stadium (1 dzień).</p>"
                 }
             }
         },
@@ -3595,9 +3595,9 @@
         "Fasiel Ibn Sazadin (5-6)": {
             "name": "Fasiel Ibn Sazadin (5-6)",
             "tokenName": "Fasiel Ibn Sazadin",
-            "publicNotes": "<p>Rage-filled skelms are drawn to any settlement with more than a few hundred souls. Using magical disguises and leveraging societal norms to their benefit, these antlered monsters crave fearful respect and brutally punish any who dare disagree with their lofty opinions, even in the slightest degree. Although quite dangerous on their own, skelms are at their deadliest when leading an angry mob. Their cruel and exploitative nature has made their name synonymous with villainy.</p>\n<p>An existing skelm can transform any evil humanoid who's overwhelmed with rage into one of their kind. Skelms heap enraging humiliation on potential new brothers as a form of indoctrination, convincing these recruits that some other person or group is responsible for their misery. This practice ensures skelms begin their new existence with sufficient vitriol to plot their revenge.</p>\n<p>Many newly forged skelms carry on their lives in the roles they held as mortals; and in fact, these roles often shape the type of skelm they become. Skelms can arise among members of nearly any ancestry, though they're more common among cultures with deeply entrenched gender roles, unjust hierarchies, and those that don't offer healthy ways to experience and process anger.</p>\n<h3>Mockeries of Masculinity</h3>\n<p>Skelm women don't appear to exist. The few researchers who have tracked skelm mating behavior have found skelms' offspring are undifferentiated members of the mother's ancestry. The fact that skelms are cruelly manipulative shapeshifters, but all male, has led to the theory that skelms are the mystical male counterpart to hags.</p>\n<hr />\n<p>Street skelms abuse the deference given to elders and the well-to-do in public spaces, appearing as such so they can verbally or physically punish those who dare defy their cruel sensibilities. To excuse his actions or gather allies, a street skelm might rant about a target, building a pretense of some vague threat the target poses to the community's social order. These rantings can rally a mob to carry out the skelm's violence against his target, some of whom even act out of fear against becoming the skelm's next target. Street skelms have little of the magical talents possessed by their more powerful peers, mostly relying on brute force.</p>\n<p>Street skelms typically dress in old-fashioned styles, always including a hat or hood that can cover their distinctive features. They often walk with a cane, walking staff, or other prop suitable for bludgeoning those who offend their delicate egos or challenge their tenuous sense of control.</p>",
-            "blurb": "Variant street skelm",
-            "allSavesBonus": "-1 to Saves vs. Emotion Effects",
+            "publicNotes": "<p>Pełne wściekłości skelmy ciągną do każdej osady liczącej więcej niż kilkuset mieszkańców. Te potwory o rozłożystych porożach posługują się magicznymi przebraniami i obracają normy społeczne na swoją korzyść. Pragną budzić lęk i szacunek. Brutalnie karzą każdego, kto choćby w drobiazgu ośmieli się podważyć ich napuszone sądy. Pojedynczy skelm jest groźny, ale najwięcej ofiar może pochłonąć jego gniew, gdy stanie na czele rozwścieczonego tłumu. Okrucieństwo i skłonność do wyzyskiwania innych sprawiły, że słowo „skelm” stało się synonimem łotra.</p>\n<p>Skelm może przemienić w pobratymca każdego złego humanoida, którego ogarnęła wściekłość. Aby urobić przyszłych braci, skelmy raz po raz ich upokarzają, doprowadzając ich do furii i wmawiając im, że winę za ich niedolę ponosi ktoś inny lub cała grupa ludzi. Dzięki temu nowo powstałym skelmom już u progu nowego życia nie brakuje żółci, by knuć zemstę.</p>\n<p>Wiele świeżo przemienionych skelmów nadal pełni te same funkcje co za życia. Często to właśnie one przesądzają o tym, jakim rodzajem skelma stanie się dana osoba. Skelmy mogą wywodzić się z niemal każdego ludu. Najczęściej pojawiają się jednak w kulturach, które sztywno wyznaczają role płciowe, utrwalają niesprawiedliwe hierarchie lub nie dają sposobności do przeżywania gniewu i radzenia sobie z nim w zdrowy sposób.</p>\n<h3>Karykatury męskości</h3>\n<p>Wygląda na to, że wśród skelmów nie ma kobiet. Nieliczni badacze, którzy śledzili zachowania godowe skelmów, stwierdzili, że ich dzieci niczym nie odróżniają się od innych przedstawicieli ludu matki. Skelmy są okrutnymi zmiennokształtnymi, biegłymi w manipulacji, a przy tym wszystkie są samcami. Stąd teoria, że stanowią mistyczny męski odpowiednik jędz.</p>\n<hr />\n<p>Uliczne skelmy wykorzystują szacunek, jakim w miejscach publicznych darzy się ludzi starszych i zamożnych. Przybierają ich wygląd, by słowem lub pięścią karać każdego, kto ośmieli się uchybić ich okrutnemu poczuciu przyzwoitości. Aby usprawiedliwić swoje postępowanie lub zyskać sprzymierzeńców, uliczny skelm czasem wygłasza tyrady przeciwko upatrzonej ofierze, kreując ją na bliżej nieokreślone zagrożenie dla ładu społecznego. Takimi przemowami potrafi podburzyć tłum do napaści na ofiarę. Niektórzy biorą w tym udział z obawy, że w przeciwnym razie sami staną się następnym celem skelma. Uliczne skelmy mają niewiele talentów magicznych swoich potężniejszych pobratymców i polegają głównie na brutalnej sile.</p>\n<p>Uliczne skelmy zwykle ubierają się staroświecko. Zawsze noszą kapelusz lub kaptur, pod którym mogą ukryć swoje charakterystyczne rysy. Często chodzą z laską, kosturem podróżnym albo innym rekwizytem, którym można okładać tych, którzy urażą ich miłość własną lub zachwieją ich kruchym poczuciem panowania nad sytuacją.</p>",
+            "blurb": "Wariant ulicznego skelma",
+            "allSavesBonus": "–1 do rzutów obronnych przeciwko efektom emocji",
             "items": {
                 "Fist": {
                     "name": "Pięść"
@@ -3612,11 +3612,11 @@
                     "name": "Kamień"
                 },
                 "-1 to Saves vs. Emotion Effects": {
-                    "name": "-1 to Saves vs. Emotion Effects"
+                    "name": "–1 do rzutów obronnych przeciwko efektom emocji"
                 },
                 "Change Shape": {
                     "name": "Zmiana Kształtu",
-                    "description": "<p>Fasiel can take on the appearance of any Medium male humanoid. This doesn't change his Speed or his attack and damage bonuses with his Strikes but might change the damage type his Strikes deal.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
+                    "description": "<p>Fasiel może przybrać wygląd dowolnego Średniego humanoida płci męskiej. Nie zmienia to jego Szybkości ani premii do ataku i obrażeń jego Ataków, ale może zmienić rodzaj obrażeń zadawanych przez te Ataki.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
                 },
                 "Frightening Rant": {
                     "name": "Przerażająca Tyrada",
@@ -3624,7 +3624,7 @@
                 },
                 "Punishing Strike": {
                     "name": "Karzący Atak",
-                    "description": "<p>Fasiel unleashes his constant rage in a reckless attack that makes him @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} until the start of his next turn. He Strikes; if he hits, he increases the number of damage dice by one and adds @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.t6cx9FOODmeZQNYl]{Push} to the effect. This counts as two attacks for his multiple attack penalty.</p>"
+                    "description": "<p>Fasiel daje upust wciąż targającej nim wściekłości, przypuszczając brawurowy atak. Zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do początku swojej następnej tury. Fasiel wykonuje Atak. Jeśli trafi, zwiększa liczbę kości obrażeń o jedną i dodaje do efektu @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.t6cx9FOODmeZQNYl]{Popchnięcie}. Na potrzeby kary za wielokrotny atak Fasiela liczy się to jako dwa ataki.</p>"
                 },
                 "Genie Lore": {
                     "name": "Wiedza o Dżinach"
@@ -3746,7 +3746,7 @@
                     "name": "Tajemne Zaklęcia Przygotowane"
                 },
                 "Wizard School Spell": {
-                    "name": "Zaklęcie Szkoły Czarodziejów"
+                    "name": "Zaklęcie Szkoły Czarodzieja"
                 },
                 "Acid Splash": {
                     "name": "Kwasowy Rozprysk",
@@ -3792,7 +3792,7 @@
                 },
                 "Thieves' Tools": {
                     "name": "Zestaw Narzędzi Złodzieja",
-                    "description": "<p>Potrzebujesz narzędzi złodziejskich, aby @UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Otwierać Zamki} lub @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Dezaktywować Urządzenia} (niektórych rodzajów) przy użyciu umiejętności Złodziejstwa.</p>\n<p>Jeśli twój zestaw narzędzi złodziejskich jest uszkodzony, możesz go naprawić, zastępując wytrychy @UUID[Compendium.pf2e.equipment-srd.Item.Sw7MBLASN3xK4Y44]{Zapasowymi Wytrychami} odpowiednimi do twojego zestawu; nie wymaga to używania akcji Naprawa. Jeśli nosisz przy sobie zestaw narzędzi złodziejskich, możesz go wyjąć i schować jako część akcji, w której będzie użyty.</p>"
+                    "description": "<p>Potrzebujesz zestawu narzędzi złodzieja, by za pomocą Złodziejstwa @UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Otwierać Zamki} lub @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Unieszkodliwiać Urządzenia} niektórych rodzajów.</p>\n<p>Jeśli zestaw narzędzi złodzieja jest uszkodzony, możesz go naprawić, wymieniając wytrychy na pasujące do zestawu @UUID[Compendium.pf2e.equipment-srd.Item.Sw7MBLASN3xK4Y44]{Zastępcze Wytrychy}. Nie wymaga to akcji Naprawa. Jeśli nosisz zestaw na sobie, możesz go wyjąć i schować w ramach akcji, w której go używasz.</p>"
                 },
                 "Invisibility Potion": {
                     "name": "Mikstura Niewidzialności",
@@ -3929,7 +3929,7 @@
         },
         "Grim Rictus Bridge Guard": {
             "name": "Grim Rictus Bridge Guard",
-            "publicNotes": "<p>Strażnicy to szeregowi członkowie straży miejskiej, wyszkoleni do szukania kłopotów, likwidowania przestępców i wykonywania rozkazów. Są oni w stanie stawić czoła tylko najbardziej początkującym poszukiwaczom przygód i przestępcom, ale z czasem osada jest w stanie zebrać ich wystarczającą liczbę, by zneutralizować większość zagrożeń.</p>\n<hr />\n<p>Większe społeczeństwa polegają na tych, którzy mają władzę i zdolność do interpretowania i egzekwowania prawa. W społeczeństwach o dobrym nastawieniu urzędnicy ci wykonują swoje obowiązki sprawiedliwie. W społeczeństwach neutralnych i złych urzędnicy ci mogą być surowi i okrutni (ze zmienionym charakterem, aby to odzwierciedlić), nakładając surowe kary na tych, którzy nie są w stanie zapłacić za litość.</p>",
+            "publicNotes": "<p>Strażnicy to szeregowi członkowie straży miejskiej. Szkoli się ich w wypatrywaniu zagrożeń, obezwładnianiu przestępców i wykonywaniu rozkazów. W pojedynkę mogą się mierzyć tylko z najbardziej niedoświadczonymi poszukiwaczami przygód i przestępcami. Jeśli jednak mają dość czasu, władze osady zwykle są w stanie zebrać tylu strażników, by zażegnać większość zagrożeń.</p>\n<hr />\n<p>Większe społeczności polegają na ludziach, którzy mają uprawnienia i umiejętności niezbędne do interpretowania i egzekwowania prawa. W społeczeństwach o dobrym charakterze urzędnicy wywiązują się z tych obowiązków sprawiedliwie. W neutralnych i złych bywają bezwzględni i okrutni (zmień odpowiednio ich charakter) i wymierzają surowe kary każdemu, kogo nie stać na wykupienie sobie łaski.</p>",
             "blurb": "Variant guard",
             "sensesDetails": "(+8 do znajdowania ukrytych przedmiotów)",
             "items": {
@@ -3952,7 +3952,7 @@
         },
         "Grim Rictus Robber": {
             "name": "Grim Rictus Robber",
-            "publicNotes": "<p>Choć nie każdy plebejusz jest uciskany, wielu z nich wiedzie ciężkie życie, pracując, by utrzymać swoje rodziny we względnym komforcie. Podczas gdy większość pospólstwa to zwykli ludzie, którzy trzymają się na uboczu, czasami buntują się oni, powstając, by stawić czoła swoim ciemiężycielom lub przekonani, a nawet oszukani, by dołączyć do nikczemnych planów i spisków przestępczych. Zwykli ludzie czerpią korzyści z siły liczebnej, a tłum zwykłych ludzi może osiągnąć znacznie więcej, niż ich władcy często się spodziewają.</p>\n<hr />\n<p>Niestety, każde społeczeństwo ma ludzi żyjących na jego obrzeżach. Podczas gdy dobre społeczności starają się zapewnić wsparcie i wytchnienie swoim uciśnionym, czasami - z powodu spowolnienia gospodarczego, głodu lub wojny - szeregi mniej szczęśliwych przekraczają zdolność społeczności do ich wspierania. W bezdusznych, neutralnych i złych społeczeństwach ubóstwo jest postrzegane jako nieuchronność, której nigdy nie da się naprawdę wyeliminować, a co gorsza, jako narzędzie, którym można manipulować w celu osiągnięcia korzyści politycznych.</p>",
+            "publicNotes": "<p>Choć nie każdy plebejusz cierpi niedostatek, wielu całe życie ciężko pracuje, by wyżywić rodzinę i zapewnić jej w miarę wygodny dach nad głową. Zwykle to prości ludzie, którzy nie wtrącają się w cudze sprawy, ale czasem podnoszą bunt. Jedni występują przeciw ciemięzcom, innych ktoś namawia lub wręcz podstępem wciąga w niecne intrygi i przestępcze spiski. Siła plebejuszy tkwi w ich liczbie. Tłum potrafi zdziałać znacznie więcej, niż często spodziewają się rządzący.</p>\n<hr />\n<p>Niestety w każdym społeczeństwie są ludzie żyjący na jego marginesie. Społeczności o dobrym charakterze starają się nieść pomoc i ulgę pokrzywdzonym, ale w czasach kryzysu, głodu lub wojny potrzebujących bywa więcej, niż wspólnota może otoczyć opieką. W bezdusznych społecznościach o neutralnym lub złym charakterze ubóstwo uważa się za nieuchronne i niemożliwe do wykorzenienia lub, co gorsza, wykorzystuje się je do osiągania celów politycznych.</p>",
             "blurb": "Variant commoner",
             "items": {
                 "o8GJ3AVTDFtS1dFG": {
@@ -3966,14 +3966,14 @@
                     "description": "<p>When three or more robbers are adjacent to each other each commoner gets a +1 circumstance bonus to Athletics checks to @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Pchnięcie}, attack rolls, and damage rolls.</p>"
                 },
                 "Lore (any one related to their trade)": {
-                    "name": "Wiedza (dowolna związana z ich zawodem)"
+                    "name": "Wiedza (dowolna dziedzina związana z zawodem)"
                 }
             }
         },
         "Growling Shadow Drake": {
             "name": "Growling Shadow Drake",
             "publicNotes": "<p>Cieniste smoczydła zazwyczaj należą do najmniejszych i najsłabszych przedstawicieli swojego rodzaju. Większość dorównuje wysokością i długością kotom domowym. Mają grafitowe łuski i błoniaste skrzydła na tyle przejrzyste, że można je wziąć za cienie. Przyciągają je błyskotki, więc uciekają się do podstępów, współpracują, a nawet zastawiają proste pułapki, by nadarzyła się okazja do kradzieży i ucieczki z łupem. Cieniste smoczydła są szczególnie zafascynowane smokami mroku i darzą je wielkim podziwem, co stanowi znamienny wyjątek w stosunkach między smoczydłami a smokami.</p>",
-            "blurb": "Variant shadow drake",
+            "blurb": "Wariant cienistego smoczydła",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
@@ -4506,7 +4506,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p>\n<p><strong>Trigger</strong> Liaskra is hit with an unarmed Strike or a Strike with a non-reach melee weapon</p>\n<hr />\n<p><strong>Effect</strong> Liaskra breaks off quills in her attacker's flesh. She deals @Damage[1d8[piercing]] damage to the triggering creature (@Check[reflex|dc:17|basic]). On a critical failure, the creature also takes @Damage[1d4[bleed]] damage as the quills hook into their flesh.</p>"
                 },
                 "Trick Attack": {
-                    "name": "Trick Attack",
+                    "name": "Zwodniczy Atak",
                     "description": "<p>Liaskra musters her guile to attempt a clever attack that catches her foe unprepared. Liaskra chooses one of her weapons. The next attack with that weapon deals an extra 1d6 precision damage. In addition, Liaskra can Interact to draw the weapon (or to reload it if she chooses the hand crossbow).</p>"
                 },
                 "Underworld Lore": {
@@ -4535,7 +4535,7 @@
                     "description": "<p><strong>Frequency</strong> once per day</p>\n<p><strong>Trigger</strong> Liaskra is hit with an unarmed Strike or a Strike with a non-reach melee weapon</p>\n<hr />\n<p><strong>Effect</strong> Liaskra breaks off quills in her attacker's flesh. She deals @Damage[2d8[piercing]] damage to the triggering creature (@Check[reflex|dc:21|basic]). On a critical failure, the creature also takes @Damage[(1d4+1)[bleed]] damage as the quills hook into their flesh.</p>"
                 },
                 "Trick Attack": {
-                    "name": "Trick Attack",
+                    "name": "Zwodniczy Atak",
                     "description": "<p>Liaskra musters her guile to attempt a clever attack that catches her foe unprepared. Liaskra chooses one of her weapons. The next attack with that weapon deals an extra 2d6 precision damage. In addition, Liaskra can Interact to draw the weapon (or to reload it if she chooses the hand crossbow).</p>"
                 },
                 "Underworld Lore": {
@@ -4647,7 +4647,7 @@
         "Menacing Shadow Drake": {
             "name": "Menacing Shadow Drake",
             "publicNotes": "<p>Cieniste smoczydła zazwyczaj należą do najmniejszych i najsłabszych przedstawicieli swojego rodzaju. Większość dorównuje wysokością i długością kotom domowym. Mają grafitowe łuski i błoniaste skrzydła na tyle przejrzyste, że można je wziąć za cienie. Przyciągają je błyskotki, więc uciekają się do podstępów, współpracują, a nawet zastawiają proste pułapki, by nadarzyła się okazja do kradzieży i ucieczki z łupem. Cieniste smoczydła są szczególnie zafascynowane smokami mroku i darzą je wielkim podziwem, co stanowi znamienny wyjątek w stosunkach między smoczydłami a smokami.</p>",
-            "blurb": "Variant shadow drake",
+            "blurb": "Wariant cienistego smoczydła",
             "items": {
                 "Jaws": {
                     "name": "Szczęki"
@@ -5099,7 +5099,7 @@
                 },
                 "Shillelagh": {
                     "name": "Shillelagh",
-                    "target": "1 non-magical club or staff you hold"
+                    "target": "1 niemagiczna maczuga lub kostur w twojej ręce"
                 },
                 "Telekinetic Projectile": {
                     "name": "Telekinetyczny Pocisk",
@@ -5164,7 +5164,7 @@
                 },
                 "Shillelagh": {
                     "name": "Shillelagh",
-                    "target": "1 non-magical club or staff you hold"
+                    "target": "1 niemagiczna maczuga lub kostur w twojej ręce"
                 },
                 "Telekinetic Projectile": {
                     "name": "Telekinetyczny Pocisk",
@@ -5397,7 +5397,7 @@
         "Revna the Brave (5-6)": {
             "name": "Revna the Brave (5-6)",
             "tokenName": "Revna the Brave",
-            "acDetails": "23 with shield raised",
+            "acDetails": "23 z uniesioną tarczą",
             "skills": {
                 "performance": {
                     "special": {
@@ -5676,8 +5676,8 @@
                     "description": "<p>Z twoich dłoni tryskają strumienie płomieni. Zadajesz stworzeniom na obszarze zaklęcia 2k6 obrażeń od ognia.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia zwiększają się o 2k6.</p>"
                 },
                 "Chilling Spray": {
-                    "name": "Mrożący Rozpylacz",
-                    "description": "<p>A cone of icy shards bursts from your spread hands and coats the target in a layer of frost. You deal 2d4 cold damage to creatures in the area; they must each attempt a Reflex save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature takes no damage.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and takes a –5-foot status penalty to its Speeds for 2 rounds.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and takes a –10-foot status penalty to its Speeds for 2 rounds.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 2d4.</p>"
+                    "name": "Mroźny Rozprysk",
+                    "description": "<p>Z twoich rozpostartych dłoni wystrzeliwuje stożek lodowych odłamków i pokrywa cel warstwą szronu. Zadajesz istotom w obszarze 2k4 obrażeń od zimna. Każda z nich wykonuje rzut obronny na Refleks.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Istota nie otrzymuje obrażeń.</p>\n<p><strong>Sukces</strong> Istota otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Istota otrzymuje pełne obrażenia oraz karę statusową –5 stóp do swoich Szybkości na 2 rundy.</p>\n<p><strong>Krytyczna Porażka</strong> Istota otrzymuje podwójne obrażenia oraz karę statusową –10 stóp do swoich Szybkości na 2 rundy.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 2k4.</p>"
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
@@ -6160,8 +6160,8 @@
         },
         "Skeletal Pathfinder Veteran": {
             "name": "Skeletal Pathfinder Veteran",
-            "publicNotes": "<p>These skeletons retain the cunning they possessed in life.</p>\n<hr />\n<p>Made from bones held together by foul necromancy, skeletons are among the most common types of undead, found haunting old dungeons and forgotten cemeteries.</p>",
-            "blurb": "Variant skeletal champion",
+            "publicNotes": "<p>Te szkielety zachowują spryt, którym odznaczały się za życia.</p>\n<hr />\n<p>Szkielety, złożone z kości spojonych mocą plugawej nekromancji, należą do najpospolitszych nieumarłych. Nawiedzają stare lochy i zapomniane cmentarze.</p>",
+            "blurb": "Wariant szkieletu czempiona",
             "acDetails": "(21 z uniesioną tarczą)",
             "hpDetails": "leczenie pustką",
             "items": {

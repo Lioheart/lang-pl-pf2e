@@ -29,90 +29,90 @@
     },
     "entries": {
         "Ancient Summoning Rune": {
-            "name": "Ancient Summoning Rune",
-            "disable": "<p>@Check[acrobatics|dc:15|name:Approach the Rune|traits:magical,trap] to approach without triggering the trap followed by @Check[thievery|dc:17|name:Erase the Rune|traits:action:disable-a-device,magical,trap] (trained) to erase the rune, or @Check[athletics|dc:19|name:Remove Stones|traits:magical,trap] to remove enough stones from the pillar to disrupt the magic, or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (1st rank; counteract DC 15) to counteract the rune.</p>",
+            "name": "Starożytna Runa Przywołania",
+            "disable": "<p>@Check[acrobatics|dc:15|name:Approach the Rune|traits:magical,trap], aby podejść bez uruchamiania pułapki, a następnie @Check[thievery|dc:17|name:Erase the Rune|traits:action:disable-a-device,magical,trap] (trening), aby zetrzeć runę, albo @Check[athletics|dc:19|name:Remove Stones|traits:magical,trap], aby usunąć z kolumny dość kamieni, by zakłócić działanie magii, albo @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (1. ranga, ST przeciwdziałania 15), aby przeciwdziałać runie.</p>",
             "reset": "<p>Pułapka uzbraja się ponownie każdego dnia o świcie.</p>",
             "stealth": "<p>(trening)</p>",
-            "descriptionHazard": "<p>A cloud of invisible magical sensors in a 10-foot radius surrounds the central column of the room.</p>",
+            "descriptionHazard": "<p>Środkową kolumnę pomieszczenia otacza obłok niewidzialnych magicznych czujników o promieniu 10 stóp.</p>",
             "items": {
                 "Summon Weak Monster": {
-                    "name": "Summon Weak Monster",
-                    "description": "<p><strong>Trigger</strong> A creature enters the cloud of magical sensors</p>\n<hr />\n<p><strong>Effect</strong> The trap summons one of the creatures previously encountered in area B with the weak adjustment. The creature rolls initiative and remains for 7 rounds, after which the spell ends and the creature disappears. The summoned creature also disappears if a creature disables the trap before the duration expires. The summoned creature can use 3 actions each round and can use reactions, unlike most summoned creatures.</p>"
+                    "name": "Przywołanie Słabego Potwora",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie wchodzi w obłok magicznych czujników.</p>\n<hr />\n<p><strong>Efekt</strong> Pułapka przywołuje jedno ze stworzeń napotkanych wcześniej w obszarze B, z modyfikacją na słabe stworzenie. Stworzenie wykonuje rzut na inicjatywę i pozostaje przez 7 rund, po czym zaklęcie dobiega końca, a stworzenie znika. Znika również wtedy, gdy przed upływem tego czasu ktoś unieszkodliwi pułapkę. W przeciwieństwie do większości przywołanych stworzeń może w każdej rundzie wykonać 3 akcje i korzystać z reakcji.</p>"
                 }
             }
         },
         "Befuddled Thoughts": {
-            "name": "Befuddled Thoughts",
-            "disable": "<p>@Check[religion|dc:20|name:Exorcise Spirit|traits:complex,haunt] (trained) to exorcise the spirit, @Check[religion|dc:21|name:Sever Spiritual Connection|traits:complex,haunt] or @Check[occultism|dc:21|name:Sever Spiritual Connection|traits:complex,haunt] (trained) to sever the connection between <em>Hunger's Call</em> and the temple, or @Check[athletics|dc:21|name:Crack the Wall|traits:complex,haunt] to crack the wall in several places; three total successes are required to disable the haunt.</p>",
-            "reset": "<p>The mosaic ceases its routine 2 rounds after all living creatures are out of sight of the stairs. After 6 hours the haunt is ready to trigger again.</p>",
-            "routine": "<p>(3 actions) A pulsing red ball of energy flies from the wall and explodes in negative energy in the room. Anyone in the room takes @Damage[(1d10+4)[void]] damage (@Check[reflex|dc:20|basic|name:Avoid the Energy|traits:complex,haunt,void] save).</p>",
+            "name": "Zamęt w Myślach",
+            "disable": "<p>@Check[religion|dc:20|name:Exorcise Spirit|traits:complex,haunt] (trening), aby wypędzić ducha, @Check[religion|dc:21|name:Sever Spiritual Connection|traits:complex,haunt] lub @Check[occultism|dc:21|name:Sever Spiritual Connection|traits:complex,haunt] (trening), aby zerwać więź między <em>Zewem Głodu</em> a świątynią, albo @Check[athletics|dc:21|name:Crack the Wall|traits:complex,haunt], aby spowodować pęknięcia w kilku miejscach ściany. Unieszkodliwienie nawiedzenia wymaga łącznie trzech sukcesów.</p>",
+            "reset": "<p>Mozaika przerywa działanie 2 rundy po tym, jak ostatnie żywe stworzenie straci z oczu schody. Po 6 godzinach nawiedzenie może uaktywnić się ponownie.</p>",
+            "routine": "<p>(3 akcje) Ze ściany wylatuje pulsująca czerwona kula i wybucha w pomieszczeniu falą energii pustki. Każdy w pomieszczeniu otrzymuje @Damage[(1d10+4)[void]] obrażeń (@Check[reflex|dc:20|basic|name:Avoid the Energy|traits:complex,haunt,void]).</p>",
             "stealth": "<p>(trening)</p>",
-            "descriptionHazard": "<p>The fanged skull rune begins speaking in sweet, honeyed tones about eternal life.</p>",
+            "descriptionHazard": "<p>Runa w kształcie czaszki z kłami zaczyna słodkim, przymilnym głosem opowiadać o życiu wiecznym.</p>",
             "items": {
                 "Hunger's Possession": {
-                    "name": "Hunger's Possession",
-                    "description": "<p><strong>Trigger</strong> A living creature bearing <em>Hunger's Call</em> moves within 30 feet of the exit stairs</p>\n<hr />\n<p><strong>Effect</strong> The creature's mind becomes hazy and foggy as an unseen voice says to drop the relic and walk away. The creature must attempt a @Check[will|dc:20|name:Resist Hunger's Possession|traits:haunt,complex] save, and the haunt then rolls initiative.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} for 1 round.</p>\n<p><strong>Failure</strong> The target is dazzled for 1 minute.</p>\n<p><strong>Critical Failure</strong> The target loses control of their mind and on their next round must set <em>Hunger's Call</em> on the floor and move their speed in a direction away from the relic; this causes the relic to teleport itself back to area D1. If they have any actions remaining, the target loses those actions. At the end of their turn, the target regains control of their mind.</p>"
+                    "name": "Opętanie przez Głód",
+                    "description": "<p><strong>Wyzwalacz</strong> Żywe stworzenie niosące <em>Zew Głodu</em> zbliża się na 30 stóp do schodów prowadzących do wyjścia.</p>\n<hr />\n<p><strong>Efekt</strong> Umysł stworzenia spowija mgła, a głos dobiegający nie wiadomo skąd każe mu porzucić relikwię i odejść. Stworzenie musi wykonać rzut obronny @Check[will|dc:20|name:Resist Hunger's Possession|traits:haunt,complex], po czym nawiedzenie wykonuje rzut na inicjatywę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} na 1 rundę.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan Zamroczony na 1 minutę.</p>\n<p><strong>Krytyczna Porażka</strong> Cel traci panowanie nad swoim umysłem. W następnej rundzie musi położyć <em>Zew Głodu</em> na podłodze i oddalić się od relikwii na odległość równą swojej Szybkości. Relikwia teleportuje się wtedy z powrotem do obszaru D1. Cel traci wszystkie pozostałe akcje. Pod koniec swojej tury odzyskuje panowanie nad umysłem.</p>"
                 }
             }
         },
         "Blood Hunger": {
-            "name": "Blood Hunger",
-            "disable": "<p>@Check[religion|dc:20|name:Exorcise Spirit|traits:complex,haunt] (trained) to exorcise the spirit, @Check[religion|dc:21|name:Sever Spiritual Connection|traits:complex,haunt] or @Check[occultism|dc:21|name:Sever Spiritual Connection|traits:complex,haunt] (trained) to sever the connection between <em>Hunger's Call</em> and the temple, or @Check[crafting|dc:21|name:Break up the Mural|traits:complex,haunt] (trained) to break up the pattern of the mural; three total successes are required to disable the haunt.</p>",
-            "reset": "<p>The mosaic ceases its routine 2 rounds after all living creatures are out of sight of the stairs. After 6 hours the haunt is ready to trigger again.</p>",
-            "routine": "<p>(3 actions) The bloody mosaic blasts shards of colored glass at anyone within 10 feet of the eastern wall, and they each take @Damage[1d10[slashing]] damage plus @Damage[1[bleed]] damage (@Check[reflex|dc:20|basic|name:Avoid the Glass Shards|traits:complex,haunt,slashing] save; critical success negates the bleed damage).</p>",
+            "name": "Głód Krwi",
+            "disable": "<p>@Check[religion|dc:20|name:Exorcise Spirit|traits:complex,haunt] (trening), aby wypędzić ducha, @Check[religion|dc:21|name:Sever Spiritual Connection|traits:complex,haunt] lub @Check[occultism|dc:21|name:Sever Spiritual Connection|traits:complex,haunt] (trening), aby zerwać więź między <em>Zewem Głodu</em> a świątynią, albo @Check[crafting|dc:21|name:Break up the Mural|traits:complex,haunt] (trening), aby zniekształcić wzór na malowidle ściennym. Unieszkodliwienie nawiedzenia wymaga łącznie trzech sukcesów.</p>",
+            "reset": "<p>Mozaika przerywa działanie 2 rundy po tym, jak ostatnie żywe stworzenie straci z oczu schody. Po 6 godzinach nawiedzenie może uaktywnić się ponownie.</p>",
+            "routine": "<p>(3 akcje) Zakrwawiona mozaika miota odłamkami barwnego szkła we wszystkich w odległości do 10 stóp od wschodniej ściany. Każda z tych istot otrzymuje @Damage[1d10[slashing]] obrażeń oraz @Damage[1[bleed]] obrażeń (@Check[reflex|dc:20|basic|name:Avoid the Glass Shards|traits:complex,haunt,slashing], krytyczny sukces zapobiega obrażeniom od krwawienia).</p>",
             "stealth": "<p>(trening)</p>",
-            "descriptionHazard": "<p>Blood flows from the fanged skull rune as if it were an open wound.</p>",
+            "descriptionHazard": "<p>Z runy w kształcie czaszki z kłami płynie krew jak z otwartej rany.</p>",
             "items": {
                 "Hunger's Possession": {
-                    "name": "Hunger's Possession",
-                    "description": "<p><strong>Trigger</strong> A living creature bearing <em>Hunger's Call</em> moves within 30 feet of the exit stairs</p>\n<hr />\n<p><strong>Effect</strong> Whispering voices fill the triggering creature's mind with a compulsion for blood of the living. The creature must attempt a @Check[will|dc:20|name:Resist Hunger's Possession|traits:mental,occult,haunt,complex] save, and the haunt then rolls initiative.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1}.</p>\n<p><strong>Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 2}.</p>\n<p><strong>Critical Failure</strong> The target loses control of their mind and on their next round must move to the nearest ally and make an unarmed bite attack. The ally is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} against this attack. The bite deals @Damage[1d4[piercing]] damage and a critical hit deals an additional @Damage[1[bleed]] damage. At the end of their turn, the target regains control of their mind.</p>"
+                    "name": "Opętanie przez Głód",
+                    "description": "<p><strong>Wyzwalacz</strong> Żywe stworzenie niosące <em>Zew Głodu</em> zbliża się na 30 stóp do schodów prowadzących do wyjścia.</p>\n<hr />\n<p><strong>Efekt</strong> Szepty rozbrzmiewające w umyśle stworzenia, które wywołało nawiedzenie, budzą w nim nieodparte pragnienie krwi żywych. Stworzenie musi wykonać rzut obronny @Check[will|dc:20|name:Resist Hunger's Possession|traits:mental,occult,haunt,complex], po czym nawiedzenie wykonuje rzut na inicjatywę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1}.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Cel traci panowanie nad swoim umysłem. W następnej rundzie musi podejść do najbliższego sojusznika i wykonać nieuzbrojony atak ugryzieniem. Sojusznik ma wobec tego ataku stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}. Ugryzienie zadaje @Damage[1d4[piercing]] obrażeń, a przy trafieniu krytycznym dodatkowo @Damage[1[bleed]] obrażeń. Pod koniec swojej tury cel odzyskuje panowanie nad umysłem.</p>"
                 }
             }
         },
         "Cheerful Tune": {
-            "name": "Cheerful Tune",
-            "disable": "<p>@Check[religion|dc:20|name:Exorcise Spirits|traits:complex,haunt] (trained) to exorcise the spirits, or @Check[intimidation|dc:21|name:Take a Break|traits:complex,haunt] to convince the spirits it is time to take a break; three total successes are required to disable the haunt.</p>",
-            "reset": "<p>The ghostly workers cease their routine 2 rounds after all living creatures leave the room and reset after 6 hours.</p>",
-            "routine": "<p>(3 actions) Ghostly workers appear in the room and begin abrading, scrubbing, and splashing cleaning chemicals on anyone in the area. Each creature in the room takes @Damage[(1d4+2)[slashing]] and @Damage[(1d4+2)[acid]] damage (@Check[reflex|dc:20|basic|name:Avoid Workers|traits:haunt,complex] save; roll once for both).</p>",
+            "name": "Wesoła Melodia",
+            "disable": "<p>@Check[religion|dc:20|name:Exorcise Spirits|traits:complex,haunt] (trening), aby wypędzić duchy, albo @Check[intimidation|dc:21|name:Take a Break|traits:complex,haunt], aby przekonać je, że czas na przerwę. Unieszkodliwienie nawiedzenia wymaga łącznie trzech sukcesów.</p>",
+            "reset": "<p>Widmowi robotnicy przerywają pracę 2 rundy po tym, jak ostatnie żywe stworzenie opuści pomieszczenie. Po 6 godzinach nawiedzenie może uaktywnić się ponownie.</p>",
+            "routine": "<p>(3 akcje) W pomieszczeniu pojawiają się widmowi robotnicy. Zaczynają szorować i skrobać wszystkich w obszarze oraz obryzgiwać ich środkami czyszczącymi. Każde stworzenie w pomieszczeniu otrzymuje @Damage[(1d4+2)[slashing]] oraz @Damage[(1d4+2)[acid]] obrażeń (@Check[reflex|dc:20|basic|name:Avoid Workers|traits:haunt,complex], wykonaj jeden rzut dla obu rodzajów obrażeń).</p>",
             "stealth": "<p>(trening)</p>",
-            "descriptionHazard": "<p>A cheerful, wordless tune fills the room, compelling everyone to get to work.</p>",
+            "descriptionHazard": "<p>W pomieszczeniu rozbrzmiewa wesoła melodia bez słów, która zmusza wszystkich do wzięcia się do pracy.</p>",
             "items": {
                 "Nose to the Grindstone": {
-                    "name": "Nose to the Grindstone",
-                    "description": "<p><strong>Trigger</strong> A living creature approaches within 10 feet of the smiling face in the center of the north wall</p>\n<hr />\n<p><strong>Effect</strong> The whistling rises in volume to a painful pitch and deals @Damage[(1d8+4)[sonic]] damage. The affected creature must attempt a @Check[will|dc:20|traits:damaging-effect] save, and the haunt then rolls initiative.</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes no damage.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} for 1 minute.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage, is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}, and is deafened for 2 minutes.</p>"
+                    "name": "Do Roboty!",
+                    "description": "<p><strong>Wyzwalacz</strong> Żywe stworzenie zbliża się na 10 stóp do uśmiechniętej twarzy pośrodku północnej ściany.</p>\n<hr />\n<p><strong>Efekt</strong> Gwizd narasta, aż boleśnie przeszywa uszy i zadaje @Damage[(1d8+4)[sonic]] obrażeń. Stworzenie musi wykonać rzut obronny @Check[will|dc:20|traits:damaging-effect], po czym nawiedzenie wykonuje rzut na inicjatywę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel nie otrzymuje obrażeń.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} na 1 minutę.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia, zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1} oraz stan Ogłuchły na 2 minuty.</p>"
                 }
             }
         },
         "Cleaning Agents": {
-            "name": "Cleaning Agents",
-            "disable": "<p>@Check[engineering-lore|dc:20|name:Disable Control Panel|traits:mechanical,complex]{Engineering Lore} (trained) or @Check[thievery|dc:20|name:Disable Control Panel|traits:mechanical,complex] (trained) to deactivate the control panel, or @Check[athletics|dc:21|name:Plug the Spouts|traits:mechanical,complex] or @Check[acrobatics|dc:21|name:Plug the Spouts|traits:mechanical,complex] to plug the spouts that release the chemicals; three successes are required to disable the trap.</p>",
-            "reset": "<p>The trap deactivates after 1 minute and resets in 1 hour.</p>",
-            "routine": "<p>(3 actions) The trap fills the room with a cloud of caustic vapor and deals @Damage[(2d6+2)[acid]] damage to all creatures in the area (@Check[fortitude|dc:20|basic|name:Cleaning Agent|traits:acid]).</p>",
+            "name": "Środki Czyszczące",
+            "disable": "<p>@Check[engineering-lore|dc:20|name:Disable Control Panel|traits:mechanical,complex]{Wiedza o Inżynierii} (trening) lub @Check[thievery|dc:20|name:Disable Control Panel|traits:mechanical,complex] (trening), aby wyłączyć panel sterowania, albo @Check[athletics|dc:21|name:Plug the Spouts|traits:mechanical,complex] lub @Check[acrobatics|dc:21|name:Plug the Spouts|traits:mechanical,complex], aby zatkać dysze rozpylające chemikalia. Unieszkodliwienie pułapki wymaga trzech sukcesów.</p>",
+            "reset": "<p>Pułapka wyłącza się po 1 minucie i uzbraja ponownie po 1 godzinie.</p>",
+            "routine": "<p>(3 akcje) Pułapka wypełnia pomieszczenie chmurą żrących oparów. Wszystkie stworzenia w obszarze otrzymują @Damage[(2d6+2)[acid]] obrażeń (@Check[fortitude|dc:20|basic|name:Cleaning Agent|traits:acid]).</p>",
             "stealth": "<p>(trening)</p>",
-            "descriptionHazard": "<p>Solvents and detergents spray from the ceiling and run down the walls where they combine in dangerous ways.</p>",
+            "descriptionHazard": "<p>Z sufitu tryskają rozpuszczalniki i detergenty. Spływając po ścianach, tworzą niebezpieczne mieszaniny.</p>",
             "items": {
                 "Decontamination Spray": {
-                    "name": "Decontamination Spray",
-                    "description": "<p><strong>Trigger</strong> A creature enters the room.</p>\n<hr />\n<p><strong>Effect</strong> The trap sprays cleaning chemicals at the triggering creature dealing @Damage[(1d8+4)[acid]] damage. The creature must attempt a @Check[reflex|dc:20|traits:acid,damaging-effect] save, and the trap then rolls initiative.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} for 1 round.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Blind} for 1 round.</p>"
+                    "name": "Oprysk Odkażający",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie wchodzi do pomieszczenia.</p>\n<hr />\n<p><strong>Efekt</strong> Pułapka opryskuje stworzenie, które ją uruchomiło, chemicznymi środkami czyszczącymi i zadaje mu @Damage[(1d8+4)[acid]] obrażeń. Stworzenie musi wykonać rzut obronny @Check[reflex|dc:20|traits:acid,damaging-effect], po czym pułapka wykonuje rzut na inicjatywę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} na 1 rundę.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje podwójne obrażenia i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} na 1 rundę.</p>"
                 }
             }
         },
         "Encouraging Supervision": {
-            "name": "Encouraging Supervision",
-            "disable": "<p>@Check[deception|dc:20|name:Fake a Smile|traits:complex,haunt] to fake a cheerful, positive attitude, or @Check[crafting|dc:21|name:Show Skill at a Task|traits:complex,haunt] (trained) to show skill at a task; three successful checks are required to disable the haunt.</p>",
-            "reset": "<p>The ghostly voice ceases its routine 2 rounds after all living creatures leave the room and resets after 6 hours.</p>",
-            "routine": "<p>(3 actions) The supervisor's voice fills the room and compels everyone within to start smiling. Each creature in the room takes @Damage[(1d8+4)[mental]] damage and must attempt a @Check[will|dc:20|name:Try Not to Smile too Hard|traits:complex,haunt] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes no damage.</p>\n<p><strong>Success</strong> The target takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage.</p>\n<p><strong>Critical Failure</strong> The creature takes full damage and is @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}.</p>",
+            "name": "Motywujący Nadzór",
+            "disable": "<p>@Check[deception|dc:20|name:Fake a Smile|traits:complex,haunt], aby udać pogodę ducha i zapał do pracy, albo @Check[crafting|dc:21|name:Show Skill at a Task|traits:complex,haunt] (trening), aby wykazać się wprawą w wykonywaniu zadania. Unieszkodliwienie nawiedzenia wymaga trzech udanych testów.</p>",
+            "reset": "<p>Widmowy głos milknie 2 rundy po tym, jak ostatnie żywe stworzenie opuści pomieszczenie. Po 6 godzinach nawiedzenie może uaktywnić się ponownie.</p>",
+            "routine": "<p>(3 akcje) Głos nadzorcy wypełnia pomieszczenie i zmusza wszystkich obecnych do uśmiechu. Każde stworzenie w pomieszczeniu otrzymuje @Damage[(1d8+4)[mental]] obrażeń i musi wykonać rzut obronny @Check[will|dc:20|name:Try Not to Smile too Hard|traits:complex,haunt].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel nie otrzymuje obrażeń.</p>\n<p><strong>Sukces</strong> Cel otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje pełne obrażenia i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 1}.</p>",
             "stealth": "<p>(trening)</p>",
-            "descriptionHazard": "<p>The face of the Azlanti supervisor on the wall animates and begins scolding those in the room for their poor attitudes at work.</p>",
+            "descriptionHazard": "<p>Twarz azlanckiego nadzorcy na ścianie ożywa i zaczyna strofować obecnych za niewłaściwe nastawienie do pracy.</p>",
             "items": {
                 "Smile! Smile!": {
-                    "name": "Smile! Smile!",
-                    "description": "<p><strong>Trigger</strong> A living creature approaches within 10 feet of the smiling face in the center of the north wall</p>\n<hr />\n<p><strong>Effect</strong> The face shouts in Azlanti at the creature to put a smile on their face and get back to work. The creature takes @Damage[(1d8+4)[mental]] damage and must attempt a @Check[will|dc:20|name:Resist Loud Yelling|traits:complex,haunt] save. The haunt then rolls initiative.</p>\n<hr />\n<p><strong>Critical Success</strong> The target takes no damage.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage.</p>\n<p><strong>Critical Failure</strong> The creature takes full damage and is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>"
+                    "name": "Uśmiech! Uśmiech!",
+                    "description": "<p><strong>Wyzwalacz</strong> Żywe stworzenie zbliża się na 10 stóp do uśmiechniętej twarzy pośrodku północnej ściany.</p>\n<hr />\n<p><strong>Efekt</strong> Twarz wykrzykuje po azlancku, że stworzenie ma się uśmiechnąć i wracać do pracy. Stworzenie otrzymuje @Damage[(1d8+4)[mental]] obrażeń i musi wykonać rzut obronny @Check[will|dc:20|name:Resist Loud Yelling|traits:complex,haunt]. Następnie nawiedzenie wykonuje rzut na inicjatywę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Cel nie otrzymuje obrażeń.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje pełne obrażenia i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 1}.</p>"
                 }
             }
         },
         "Ghoul (PFS Intro 2)": {
-            "name": "Ghoul (PFS Intro 2)",
+            "name": "Ghul (Wprowadzenie PFS 2)",
             "tokenName": "Ghul",
             "publicNotes": "<p>Ghule to wiecznie głodni nieumarli, którzy grasują na cmentarzach i pożerają zwłoki.</p>\n<hr />\n<p>Na odludnych cmentarzach, w zrujnowanych kryptach i innych złowrogich miejscach mało które stworzenia spotyka się równie często jak ghule, nieumarłych żywiących się mięsem.</p>",
             "hpDetails": "leczenie pustką",
@@ -129,7 +129,7 @@
                 },
                 "Ghoul Fever": {
                     "name": "Gorączka Ghuli",
-                    "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:15]</p>\n<hr />\n<p><strong>Stage 1</strong> carrier with no ill effect (1 day)</p>\n<p><strong>Stage 2</strong> @Damage[3d8[void]] damage and regains half as many Hit Points from all healing (1 day)</p>\n<p><strong>Stage 3</strong> as stage 2 (1 day)</p>\n<p><strong>Stage 4</strong> @Damage[3d8[void]] damage and gains no benefit from healing (1 day)</p>\n<p><strong>Stage 5</strong> as stage 4 (1 day)</p>\n<p><strong>Stage 6</strong> dead, and rises as a @UUID[Compendium.pf2e.pathfinder-bestiary.Actor.LHHgGSs0ELCR4CYK]{Ghoul} the next midnight.</p>"
+                    "description": "<p><strong>Rzut obronny</strong> @Check[fortitude|dc:15]</p>\n<hr />\n<p><strong>Etap 1</strong> nosicielstwo bez objawów (1 dzień)</p>\n<p><strong>Etap 2</strong> @Damage[3d8[void]] obrażeń i odzyskiwanie tylko połowy Punktów Wytrzymałości z każdego rodzaju leczenia (1 dzień)</p>\n<p><strong>Etap 3</strong> jak na etapie 2 (1 dzień)</p>\n<p><strong>Etap 4</strong> @Damage[3d8[void]] obrażeń i brak korzyści z leczenia (1 dzień)</p>\n<p><strong>Etap 5</strong> jak na etapie 4 (1 dzień)</p>\n<p><strong>Etap 6</strong> śmierć, a o najbliższej północy ofiara powstaje jako @UUID[Compendium.pf2e.pathfinder-bestiary.Actor.LHHgGSs0ELCR4CYK]{ghul}.</p>"
                 },
                 "Paralysis": {
                     "name": "Paraliż",
@@ -141,7 +141,7 @@
             }
         },
         "Rain In Cloudy Day": {
-            "name": "Rain In Cloudy Day",
+            "name": "Deszcz w Pochmurny Dzień",
             "languagesDetails": "rozmowa z roślinami (tylko grzyby)",
             "items": {
                 "Focus Occult Spells": {
@@ -170,19 +170,19 @@
                 },
                 "Verdant Burst": {
                     "name": "Wybuch Zieleni",
-                    "description": "<p>When Rain in Cloudy Day dies, a burst of primal energy explodes from his body, restoring @Damage[2d8[healing]] Hit Points to each plant creature in a @Template[emanation|distance:30]. This area is filled with fungi, becoming difficult terrain. If the terrain is not a viable environment for this fungus, it withers after 24 hours.</p>"
+                    "description": "<p>Gdy Deszcz w Pochmurny Dzień umiera, z jego ciała wybucha fala pierwotnej energii. Przywraca ona @Damage[2d8[healing]] Punktów Wytrzymałości każdemu stworzeniu roślinnemu w obszarze @Template[emanation|distance:30]. Obszar porastają grzyby, przez co staje się trudnym terenem. Jeśli warunki nie sprzyjają rozwojowi tych grzybów, obumierają one po 24 godzinach.</p>"
                 },
                 "Change Shape": {
                     "name": "Zmiana Kształtu",
-                    "description": "<p>Rain in Cloudy Day transforms into a Small giant mushroom or patch of fungi. This ability otherwise uses the effects of @UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{Jedność z Roślinami}.</p>"
+                    "description": "<p>Deszcz w Pochmurny Dzień przemienia się w olbrzymi grzyb Małego rozmiaru lub kępę grzybów. Pod pozostałymi względami zdolność ta działa jak zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{Jedność z Roślinami}.</p>"
                 },
                 "Spore Cloud": {
                     "name": "Chmura Zarodników",
-                    "description": "<p>Rain in Cloudy Day can unleash a cloud of spores that irritates the eyes and throats of nonfungi creatures in a @Template[emanation|distance:15]. Each creature must succeed at a @Check[fortitude|dc:16|options:area-effect,damaging-effect] save or take @Damage[1[persistent,poison]|options:area-damage] damage. A creature has its vision reduced as long as the persistent damage continues and can see only within 20 feet (10 feet on a critical failure).</p>"
+                    "description": "<p>Deszcz w Pochmurny Dzień może uwolnić chmurę zarodników, które podrażniają oczy i gardła stworzeń innych niż grzyby w obszarze @Template[emanation|distance:15]. Każde takie stworzenie musi zdać rzut obronny @Check[fortitude|dc:16|options:area-effect,damaging-effect], inaczej otrzymuje @Damage[1[persistent,poison]|options:area-damage] obrażeń. Dopóki otrzymuje te trwałe obrażenia, ma ograniczony wzrok i widzi tylko na odległość 20 stóp (10 stóp w przypadku krytycznej porażki).</p>"
                 },
                 "Spores": {
                     "name": "Zarodniki",
-                    "description": "<p>A creature that takes damage from Rain in Cloudy Day's spore pod Strike must attempt a saving throw with the same DC and effect as his Spore Cloud ability.</p>"
+                    "description": "<p>Stworzenie, które otrzyma obrażenia od Ataku zarodnią Deszczu w Pochmurny Dzień, musi wykonać rzut obronny o takim samym ST i skutkach jak w przypadku jego Chmury Zarodników.</p>"
                 },
                 "Pathfinder Society Lore": {
                     "name": "Wiedza o Stowarzyszeniu Odkrywców"
@@ -191,33 +191,33 @@
         },
         "Spiked Pit": {
             "name": "Dół z Kolcami",
-            "disable": "<p>@Check[thievery|dc:14|name:Remove Trap Door|traits:mechanical,trap] to remove the trapdoor</p>",
-            "reset": "<p>Istoty wciąż mogą wpadać do pułapki, ale właz musi być ręcznie zamontowany, aby pułapka ponownie stała się ukryta.</p>",
-            "stealth": "<p>(wytrenowany, lub 0 jeśli właz dołu jest odsłonięty lub zniszczony)</p>",
-            "descriptionHazard": "<p>Zamaskowany drewnianą pokrywą dół, który ma 10 stóp kwadratowych powierzchni i 20 stóp głębokości. Na dnie dołu umieszczone są ostre kolce</p>",
+            "disable": "<p>@Check[thievery|dc:14|name:Remove Trap Door|traits:mechanical,trap], aby usunąć klapę zapadni.</p>",
+            "reset": "<p>Stworzenia wciąż mogą wpaść do dołu, ale żeby ponownie ukryć pułapkę, trzeba ręcznie ustawić klapę zapadni w pierwotnym położeniu.</p>",
+            "stealth": "<p>(trening lub 0, jeśli klapa zapadni jest unieszkodliwiona albo uszkodzona)</p>",
+            "descriptionHazard": "<p>Drewniana klapa zapadni przykrywa kwadratowy dół o boku 10 stóp i głębokości 20 stóp. Z dna wystają ostre kolce.</p>",
             "items": {
                 "Pitfall": {
                     "name": "Zapadnia",
-                    "description": "<p><strong>Trigger</strong> A creature walks onto the trapdoor</p>\n<hr />\n<p><strong>Effect</strong> The triggering creature falls in and takes @Damage[10[bludgeoning]|options:fall-damage] damage plus @Damage[2d6[piercing]] damage from sharp implements at the bottom of the pit. That creature can use the @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycenie Krawędzi} reaction to avoid falling.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie wchodzi na klapę zapadni.</p>\n<hr />\n<p><strong>Efekt</strong> Stworzenie wpada do dołu i otrzymuje @Damage[10[bludgeoning]|options:fall-damage] obrażeń od upadku oraz @Damage[2d6[piercing]] obrażeń od ostrych kolców na dnie. Może użyć reakcji @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycenie Krawędzi}, aby uniknąć upadku.</p>"
                 }
             }
         },
         "Spite of the Righteous": {
-            "name": "Spite of the Righteous",
-            "disable": "<p>@Check[religion|dc:20|name:Exorcise Spirit|traits:complex,haunt] (trained) to exorcise the spirit, @Check[religion|dc:21|name:Sever Spiritual Connection|traits:complex,haunt] or @Check[occultism|dc:21|name:Sever Spiritual Connection|traits:complex,haunt] (trained) to sever the connection between <em>Hunger's Call</em> and the temple, or @Check[thievery|dc:21|name:Scratch Eyes out of the Mural|traits:complex,haunt] (trained) to scratch the eyes out of the mural; three total successes are required to disable the haunt.</p>",
-            "reset": "<p>The spectral warrior returns to the wall and ceases 2 rounds after all living creatures are out of sight of the stairs. After 6 hours the haunt is ready to trigger again.</p>",
-            "routine": "<p>(3 actions) The warrior's blade sweeps through the bodies of any living creature within sight of the exit stairs, and they each take @Damage[(1d10+4)[slashing]] damage (@Check[fortitude|dc:20|basic|name:Avoid the Warrior's Blade|traits:complex,haunt,slashing] save). Undead creatures in the area gain 5 temporary hit points.</p>",
+            "name": "Zawziętość Sprawiedliwych",
+            "disable": "<p>@Check[religion|dc:20|name:Exorcise Spirit|traits:complex,haunt] (trening), aby wypędzić ducha, @Check[religion|dc:21|name:Sever Spiritual Connection|traits:complex,haunt] lub @Check[occultism|dc:21|name:Sever Spiritual Connection|traits:complex,haunt] (trening), aby zerwać więź między <em>Zewem Głodu</em> a świątynią, albo @Check[thievery|dc:21|name:Scratch Eyes out of the Mural|traits:complex,haunt] (trening), aby wydrapać oczy na malowidle ściennym. Unieszkodliwienie nawiedzenia wymaga łącznie trzech sukcesów.</p>",
+            "reset": "<p>Widmowa wojowniczka wraca do ściany i przestaje działać 2 rundy po tym, jak ostatnie żywe stworzenie straci z oczu schody. Po 6 godzinach nawiedzenie może uaktywnić się ponownie.</p>",
+            "routine": "<p>(3 akcje) Ostrze wojowniczki przenika ciała wszystkich żywych stworzeń, które widzą schody prowadzące do wyjścia. Każde z nich otrzymuje @Damage[(1d10+4)[slashing]] obrażeń (@Check[fortitude|dc:20|basic|name:Avoid the Warrior's Blade|traits:complex,haunt,slashing]). Nieumarli w obszarze zyskują 5 tymczasowych Punktów Wytrzymałości.</p>",
             "stealth": "<p>(trening)</p>",
-            "descriptionHazard": "<p>The image of a ghostly warrior her holy symbol dripping blood and pulsing with negative energy, steps from the wall and seeks to kill any living creature.</p>",
+            "descriptionHazard": "<p>Ze ściany wyłania się widmowa wojowniczka. Jej święty symbol ocieka krwią i pulsuje energią pustki. Wojowniczka usiłuje zabić każdą żywą istotę.</p>",
             "items": {
                 "Racing Blood": {
-                    "name": "Racing Blood",
-                    "description": "<p><strong>Trigger</strong> A living creature bearing <em>Hunger's Call</em> moves within 30 feet of the exit stairs</p>\n<hr />\n<p><strong>Effect</strong> Blood pounds in the targe's body as their heart races uncontrollably. The creature must attempt a @Check[will|dc:20|name:Resist Racing Blood|traits:complex] save, and the haunt then rolls initiative.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}.</p>\n<p><strong>Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2}.</p>\n<p><strong>Critical Failure</strong> As failure, and the target's move speed is reduced by 10 for 1 minute.</p>"
+                    "name": "Pulsująca Krew",
+                    "description": "<p><strong>Wyzwalacz</strong> Żywe stworzenie niosące <em>Zew Głodu</em> zbliża się na 30 stóp do schodów prowadzących do wyjścia.</p>\n<hr />\n<p><strong>Efekt</strong> Serce celu zaczyna bić jak szalone, a krew dudni mu w żyłach. Stworzenie musi wykonać rzut obronny @Check[will|dc:20|name:Resist Racing Blood|traits:complex], po czym nawiedzenie wykonuje rzut na inicjatywę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie wpływa na cel.</p>\n<p><strong>Sukces</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, a ponadto Szybkość celu zmniejsza się o 10 stóp na 1 minutę.</p>"
                 }
             }
         },
         "Sun-Scorched Shadow Drake": {
-            "name": "Sun-Scorched Shadow Drake",
+            "name": "Cieniste Smoczydło Poparzone Słońcem",
             "publicNotes": "<p>Cieniste smoczydła zazwyczaj należą do najmniejszych i najsłabszych przedstawicieli swojego rodzaju. Większość dorównuje wysokością i długością kotom domowym. Mają grafitowe łuski i błoniaste skrzydła na tyle przejrzyste, że można je wziąć za cienie. Przyciągają je błyskotki, więc uciekają się do podstępów, współpracują, a nawet zastawiają proste pułapki, by nadarzyła się okazja do kradzieży i ucieczki z łupem. Cieniste smoczydła są szczególnie zafascynowane smokami mroku i darzą je wielkim podziwem, co stanowi znamienny wyjątek w stosunkach między smoczydłami a smokami.</p>",
             "items": {
                 "Jaws": {
@@ -239,11 +239,11 @@
                 },
                 "Draconic Frenzy": {
                     "name": "Smoczy Szał",
-                    "description": "<p>The shadow drake makes one jaws Strike and two tail Strikes in any order.</p>"
+                    "description": "<p>Cieniste smoczydło wykonuje w dowolnej kolejności jeden Atak szczękami i dwa Ataki ogonem.</p>"
                 },
                 "Shadow Breath": {
                     "name": "Zionięcie Cieniem",
-                    "description": "<p>A shadow drake spits a ball of black liquid that explodes into a cloud of frigid black shadow. This attack has a range of 40 feet and explodes in a @Template[burst|distance:5]{5-foot-radius burst}. Creatures within the burst take @Damage[2d6[cold]|options:area-damage] damage (@Check[reflex|dc:16|basic|options:area-effect] save). The explosion of shadow also snuffs out mundane light sources the size of a torch, lantern, or smaller, and attempts to counteract magical light with a [[/r 1d20+8 #Counteract Light]]{+8} counteract modifier.</p>\n<p>The shadow drake can't use Shadow Breath again for [[/gmr 1d6 #Recharge Shadow Breath]] rounds.</p>"
+                    "description": "<p>Cieniste smoczydło wypluwa kulę czarnej cieczy, która eksploduje chmurą lodowatego, nieprzeniknionego cienia. Atak ma zasięg 40 stóp i powoduje @Template[burst|distance:5]{wybuch o promieniu 5 stóp}. Stworzenia w obszarze wybuchu otrzymują @Damage[2d6[cold]|options:area-damage] obrażeń (@Check[reflex|dc:16|basic|options:area-effect]). Wybuch cienia gasi też niemagiczne źródła światła wielkości pochodni, latarni lub mniejsze i próbuje przeciwdziałać magicznemu światłu z modyfikatorem przeciwdziałania [[/r 1d20+8 #Przeciwdziałanie światłu]]{+8}.</p>\n<p>Cieniste smoczydło nie może ponownie użyć Zionięcia Cieniem przez [[/gmr 1d6 #Odnowienie Zionięcia Cieniem]] rund.</p>"
                 },
                 "Speed Surge": {
                     "name": "Przypływ Szybkości",
@@ -252,7 +252,7 @@
             }
         },
         "Swamp Ooze": {
-            "name": "Swamp Ooze",
+            "name": "Bagienny Szlam",
             "publicNotes": "<p>Te bezkształtne masy ścieków i rozmaitych odpadków pełzną przez cuchnące przepusty pod ulicami wielkich miast i małych miasteczek.</p>\n<hr />\n<p>Śluzy, pleśnie i inne szlamy można spotkać w wilgotnych lochach i cienistych lasach. Choć nie wszystkie są złe, niektóre osiągają olbrzymie rozmiary i mają nienasycony apetyt.</p>",
             "skills": {
                 "stealth": {
@@ -269,25 +269,25 @@
                 },
                 "Motion Sense 60 feet": {
                     "name": "Wyczucie Ruchu 60 stóp",
-                    "description": "<p>A swamp ooze can sense nearby motion through vibration and air movement.</p>"
+                    "description": "<p>Bagienny szlam wyczuwa ruch w pobliżu dzięki drganiom i podmuchom powietrza.</p>"
                 },
                 "Swamp Wave": {
-                    "name": "Swamp Wave",
-                    "description": "<p><strong>Frequency</strong> once per minute</p>\n<hr />\n<p><strong>Effect</strong> The swamp ooze unleashes a wave of swamp muck filled with sharp debris, covering all creatures within a @Template[emanation|distance:20]. Each creature in the area must succeed at a @Check[reflex|dc:17|options:area-effect,damaging-effect] save or take @Damage[1d4[piercing]|options:area-damage] damage and take a –10-foot penalty to its Speeds for 1 minute (on a critical failure, the creature also falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}).</p>\n<p>A creature can spend an Interact action to clean someone off, decreasing the Speed penalty by 5 feet with each action.</p>"
+                    "name": "Bagienna Fala",
+                    "description": "<p><strong>Częstotliwość</strong> raz na minutę</p>\n<hr />\n<p><strong>Efekt</strong> Bagienny szlam wypuszcza falę bagiennego mułu pełnego ostrych odłamków, która oblepia wszystkie stworzenia w obszarze @Template[emanation|distance:20]. Każde stworzenie w tym obszarze musi zdać rzut obronny @Check[reflex|dc:17|options:area-effect,damaging-effect], inaczej otrzymuje @Damage[1d4[piercing]|options:area-damage] obrażeń oraz karę –10 stóp do wszystkich Szybkości na 1 minutę. W przypadku krytycznej porażki zyskuje także stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>\n<p>Stworzenie może wykonać akcję Interakcja, aby oczyścić kogoś z mułu. Każda taka akcja zmniejsza karę do Szybkości o 5 stóp.</p>"
                 }
             }
         },
         "Swampy Quicksand": {
-            "name": "Swampy Quicksand",
-            "disable": "<p>@Check[survival|dc:16|name:Disturb Surface|traits:environmental] (wytrenowany) aby naruszyć powierzchnię</p>",
-            "reset": "<p>Zagrożenie nadal wciąga każdego, kto na nie wejdzie, ale powierzchnia nie staje się ponownie ukryta, dopóki nie ustabilizuje się w ciągu 24 godzin.</p>",
-            "routine": "<p>(1 akcja) W swojej inicjatywie ruchome piaski wciągają każdą znajdującą się w nich istotę. Istota, która była zanurzona do pasa, staje się zanurzona do szyi, a istota, która była zanurzona do szyi, zostaje wciągnięta w głąb i musi wstrzymać oddech, aby uniknąć uduszenia.</p>\n <p>Istota znajdująca się w ruchomych piaskach może podjąć próbę Pływania @Check[athletics|dc:18|name:Swim out of Quicksand|traits:action:swim,environmental], aby albo wynurzyć się o jeden stopień, jeśli jest zanurzona po szyję lub głębiej, albo przemieścić się o 5 stóp, jeśli jest zanurzona tylko do pasa. W przypadku krytycznej porażki, istota zostaje wciągnięta o jeden stopień w dół. Stworzenie, które wypłynie z ruchomych piasków, uniknie zagrożenia i jest Przewrócone w przestrzeni sąsiadującej z ruchomymi piaskami. Inne istoty mogą mu pomóc, zazwyczaj używając liny lub podobnego sposobu, wykonując test @Check[athletics|dc:18|name:Aid Another Creature in Quicksand], z takimi samymi rezultatami jak w przypadku próby wykonania tego testu przez wciąganą istotę.</p>",
-            "stealth": "<p>(trained), or DC 0 and no minimum proficiency if the surface is disturbed.</p>",
-            "descriptionHazard": "<p>Obszar o szerokości 15 stóp, złożony z wody i piasku, próbuje wciągnąć stworzenia, które na niego wejdą.</p>",
+            "name": "Bagienne Ruchome Piaski",
+            "disable": "<p>@Check[survival|dc:16|name:Disturb Surface|traits:environmental] (trening), aby naruszyć powierzchnię piasków.</p>",
+            "reset": "<p>Ruchome piaski wciąż wciągają każdego, kto na nie wejdzie. Zagrożenie staje się ponownie ukryte dopiero wtedy, gdy powierzchnia się wyrówna, co zajmuje 24 godziny.</p>",
+            "routine": "<p>(1 akcja) W swojej turze ruchome piaski wciągają głębiej każde uwięzione w nich stworzenie. Stworzenie zanurzone po pas zapada się po szyję, a zanurzone po szyję znika pod powierzchnią i musi wstrzymać oddech, żeby się nie udusić.</p>\n<p>Stworzenie w ruchomych piaskach może wykonać test @Check[athletics|dc:18|name:Swim out of Quicksand|traits:action:swim,environmental] w ramach akcji Pływanie. Jeśli jest zanurzone po szyję lub głębiej, może w ten sposób zmniejszyć stopień zanurzenia o jeden. Jeśli jest zanurzone tylko po pas, może przemieścić się o 5 stóp. W razie krytycznej porażki zapada się o jeden stopień głębiej. Stworzenie, które wypłynie z ruchomych piasków, uwalnia się od zagrożenia i zyskuje stan Przewrócony na polu sąsiadującym z piaskami. Inne stworzenia mogą udzielić mu Wsparcia, zwykle za pomocą liny lub podobnego przedmiotu. Mogą też próbować je wyciągnąć, wykonując własny test @Check[athletics|dc:18|name:Aid Another Creature in Quicksand]. Wyniki są takie same, jak gdyby test wykonywało samo uwięzione stworzenie.</p>",
+            "stealth": "<p>(trening) lub ST 0 bez wymogu minimalnego stopnia biegłości, jeśli naruszono powierzchnię.</p>",
+            "descriptionHazard": "<p>Pas mokrego piasku o szerokości 15 stóp wciąga stworzenia, które na niego wejdą.</p>",
             "items": {
                 "Submerge": {
-                    "name": "Zanurzenie",
-                    "description": "<p><strong>Wyzwalacz</strong> Ogromne lub mniejsze stworzenie wchodzi na ruchome piaski</p>\n<hr />\n<p><strong>Efekt</strong> Wyzwalająca istota zapada się w ruchomych piaskach do pasa. Ruchome piaski rzucają inicjatywą, jeśli jeszcze tego nie zrobiły.</p>"
+                    "name": "Wciągnięcie",
+                    "description": "<p><strong>Wyzwalacz</strong> Na ruchome piaski wchodzi Wielkie lub mniejsze stworzenie.</p>\n<hr />\n<p><strong>Efekt</strong> Stworzenie zapada się w ruchome piaski po pas. Ruchome piaski wykonują rzut na inicjatywę, jeśli jeszcze tego nie zrobiły.</p>"
                 }
             }
         }

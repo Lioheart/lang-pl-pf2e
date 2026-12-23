@@ -124,7 +124,7 @@
                     "description": "<p>When an arboreal sapling critically fails an attack roll or Reflex saving throw, it becomes @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} unless it succeeds at a @Check[flat|dc:11].</p>"
                 },
                 "Timber!": {
-                    "name": "Timber!",
+                    "name": "Drzewo Leci!",
                     "description": "<p><strong>Trigger</strong> An arboreal sapling that is not @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} either becomes prone or is reduced to 0 HP</p>\n<hr />\n<p><strong>Effect</strong> The arboreal sapling topples over, dealing @Damage[2d6[bludgeoning]|options:area-damage] damage to itself and to creatures in a @Template[line|distance:10] (@Check[reflex|dc:16|basic|options:area-effect,inflicts:prone]). Creatures that critically fail the saving throw are also knocked prone.</p>"
                 }
             }
@@ -146,7 +146,7 @@
                     "name": "Konar"
                 },
                 "bF5IZweHEMbfX2Ax": {
-                    "name": "Żywica"
+                    "name": "Głuszak"
                 },
                 "Axe Vulnerability": {
                     "name": "Podatność na Topory",
@@ -593,7 +593,7 @@
         },
         "Bystander": {
             "name": "Bystander",
-            "publicNotes": "<p>Strażnicy to szeregowi członkowie straży miejskiej, wyszkoleni do szukania kłopotów, likwidowania przestępców i wykonywania rozkazów. Są oni w stanie stawić czoła tylko najbardziej początkującym poszukiwaczom przygód i przestępcom, ale z czasem osada jest w stanie zebrać ich wystarczającą liczbę, by zneutralizować większość zagrożeń.</p>\n<hr />\n<p>Większe społeczeństwa polegają na tych, którzy mają władzę i zdolność do interpretowania i egzekwowania prawa. W społeczeństwach o dobrym nastawieniu urzędnicy ci wykonują swoje obowiązki sprawiedliwie. W społeczeństwach neutralnych i złych urzędnicy ci mogą być surowi i okrutni (ze zmienionym charakterem, aby to odzwierciedlić), nakładając surowe kary na tych, którzy nie są w stanie zapłacić za litość.</p>",
+            "publicNotes": "<p>Strażnicy to szeregowi członkowie straży miejskiej. Szkoli się ich w wypatrywaniu zagrożeń, obezwładnianiu przestępców i wykonywaniu rozkazów. W pojedynkę mogą się mierzyć tylko z najbardziej niedoświadczonymi poszukiwaczami przygód i przestępcami. Jeśli jednak mają dość czasu, władze osady zwykle są w stanie zebrać tylu strażników, by zażegnać większość zagrożeń.</p>\n<hr />\n<p>Większe społeczności polegają na ludziach, którzy mają uprawnienia i umiejętności niezbędne do interpretowania i egzekwowania prawa. W społeczeństwach o dobrym charakterze urzędnicy wywiązują się z tych obowiązków sprawiedliwie. W neutralnych i złych bywają bezwzględni i okrutni (zmień odpowiednio ich charakter) i wymierzają surowe kary każdemu, kogo nie stać na wykupienie sobie łaski.</p>",
             "blurb": "Variant elite guard",
             "sensesDetails": "(+11 to find concealed objects)",
             "items": {
@@ -1222,7 +1222,7 @@
                 },
                 "Master Tracker": {
                     "name": "Mistrz Tropienia",
-                    "description": "<p>Tropiciel może @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Tropić} i poruszać się z pełną szybkością.</p>"
+                    "description": "<p>Tropiciel może wykonywać akcję @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Tropienie}, poruszając się z pełną Szybkością.</p>"
                 },
                 "Hunt Prey": {
                     "name": "Naznaczona Ofiara",
@@ -1633,7 +1633,7 @@
         "Otis": {
             "name": "Otis",
             "publicNotes": "<p>Leśne trolle to kościste, długonogie olbrzymy, które grasują na obrzeżach cywilizacji. Dzięki niewiarygodnej sile obezwładniają wrogów groźnymi pazurami i paszczami pełnymi zębów. Mierzą od 12 do 16 stóp, ale wolą chodzić zgarbione, bo tak im wygodniej, a przy okazji usypiają czujność przeciwników. To prawdziwe dzieci lasu, ciałem i krwią związane z zielonymi ostępami, które uznają za swoje terytorium. Kiedy leśny troll ginie, jego ciało przemienia się w czarne, często jeszcze żarzące się bryły węgla drzewnego. Mimo tej więzi leśne trolle zapuszczają się dalej i wędrują po rozleglejszych obszarach niż większość pobratymców. To właśnie one jako pierwsze przychodzą zwykłym ludziom na myśl, gdy słyszą słowo „troll”.</p>\n<hr />\n<p>Śliniące się, okrutne i niezwyciężone brutale – tak wieśniacy zwykle opisują budzące grozę trolle. Opowieści te niewątpliwie mają źródło w prawdzie. Ciało trolla bezustannie odrasta, a jeśli go nie przycinać, potrafi wypuścić nawet pokraczne kończyny lub dodatkowe głowy. Tak niepohamowany wzrost idzie w parze z nienasyconym głodem. Nawet gdy trolle opychają się do woli, znajdują czas, by drwić ze zdobyczy i dla zabawy zadawać jej ból.</p>\n<p>Trolle mają tak niezwykłą zdolność przetrwania, że wierzą, iż nawet z najdrobniejszego strzępu ich ciała powoli odrośnie nowa postać. Wierzą też, że cierpią, gdy wokół gromadzą się wszystkie siły ziemi, by przywrócić je do życia. Mimo tego bólu uważają swą niezniszczalną żywotność za błogosławieństwo stwórcy. Niewiele trolli słyszało szyderczy śmiech demonów, które utrzymują, że stwórca przeklął trolle i strącił je z wyżyn, a potem spętał, by nigdy już się nie podniosły.</p>\n<p>Trolle wolą żyć samotnie, by każdy kęs pożywienia zachować dla siebie. Z rzadka stary, potężny troll staje na czele gromady pobratymców. Tacy wodzowie są dość przebiegli, by prowadzić hordy na niszczycielskie wyprawy łupieżcze i urządzać rzezie. Sama ich obecność trwale zmienia okoliczny ekosystem. Niewielu rozumie tę więź trolli z otoczeniem, która zacieśnia się wraz z wiekiem i potęgą trolla. Daleko im jednak do dzielnych obrońców przyrody. Są zajadłe i zaciekle bronią swego terytorium, ale gotowe są je spustoszyć na zawsze, jeśli dzięki temu choć przez jeden dzień będą miały więcej jedzenia.</p>",
-            "blurb": "Variant troll",
+            "blurb": "Wariant trolla",
             "hpDetails": "regeneracja 20 (wyłączana przez elektryczność lub ogień)",
             "items": {
                 "Primal Innate Spells": {
@@ -1769,7 +1769,7 @@
                     "name": "Pierwotne Zaklęcia Wrodzone"
                 },
                 "Mandibles": {
-                    "name": "Żuchwy"
+                    "name": "Żuwaczki"
                 },
                 "Leg": {
                     "name": "Odnóże"
@@ -1870,7 +1870,7 @@
         "Punish the Impertinent": {
             "name": "Punish the Impertinent",
             "disable": "<p>@Check[arcana|dc:32] or @Check[occultism|dc:32] (expert) to banish one of the three the shadow tendrils or @Check[thievery|dc:34] (master) twice to confound the bowl's magical sensors</p>\n<p><strong>Bypass</strong> A creature who places an offering worth at least 10 gp into the bowl doesn't trigger the trap and isn't targeted by the trap.</p>",
-            "reset": "<p>The trap resets after 10 minutes.</p>",
+            "reset": "<p>Pułapka uzbraja się ponownie po 10 minutach.</p>",
             "routine": "<p>(2 actions per shadow tendril) On its turn, each shadow tendril uses 1 action to make a lash Strike against a creature in the area, then uses 1 action to Constrict a creature it has @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}. The shadow tendrils don't apply the trap's multiple attack penalty.</p>",
             "stealth": "<p>(ekspert)</p>",
             "descriptionHazard": "<p>Three shadow tendrils emerge from the ground and seize trespassers.</p>",
@@ -2235,7 +2235,7 @@
                     "description": "<p>The pixie sprinkles pixie dust onto one of their arrows. If the pixie hits a creature with that arrow before the pixie's next turn, the arrow inflicts one of the following special effects instead of dealing damage. Each effect depends on the target's DC 24 Will save. On a critical hit, the target gets a result one degree worse than it rolled.</p>\n<ul>\n<li>Confusion (emotion, mental) (@Check[will|dc:24|traits:emotion,mental]) The target suffers the effects of a 4th-rank confusion spell.</li>\n<li>Shadow Shroud (darkness, incapacitation) (@Check[will|dc:24|traits:darkness,incapacitation]) On a failed Will save, the target is enveloped in shadows. It perceives its surroundings as though bright light conditions were only dim light and dim light as though it was darkness.</li>\n<li>Supernatural Chill (cold, shadow) (@Check[will|dc:24|basic|traits:cold,shadow]) The target takes @Damage[5d6[cold]] damage (basic Fortitude save).</li>\n</ul>"
                 },
                 "Warden's Protection": {
-                    "name": "Warden's Protection",
+                    "name": "Ochrona Strażnika",
                     "description": "<p>The pixie deals an additional 1d6 damage to any creature trespassing in the Gloaming Arbor.</p>"
                 }
             }
@@ -2378,7 +2378,7 @@
             "sensesDetails": "wood scent (precise) 30 feet",
             "items": {
                 "Mandibles": {
-                    "name": "Żuchwy"
+                    "name": "Żuwaczki"
                 },
                 "Acid Spit": {
                     "name": "Kwasowa Plwocina"

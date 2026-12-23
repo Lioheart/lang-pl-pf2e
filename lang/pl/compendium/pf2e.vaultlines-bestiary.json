@@ -249,11 +249,11 @@
                     "description": "<p>Apokira can communicate with bats and use Diplomacy to [[/act make-an-impression]] on bats and [[/act request]] things from bats.</p>"
                 },
                 "Pointed Joke": {
-                    "name": "Ostre Żarty",
-                    "description": "<p>Błazen dworski może użyć umiejętności Występy zamiast Zastraszanie, aby [[/act demoralize statistic=performance]].</p>"
+                    "name": "Cięty Żart",
+                    "description": "<p>Błazen dworski może korzystać z Występów zamiast Zastraszania w ramach akcji [[/act demoralize statistic=performance]].</p>"
                 },
                 "No Peeking!": {
-                    "name": "Nie Podglądaj!",
+                    "name": "Nie podglądaj!",
                     "description": "<p>The jester blows chalk or face powder in an adjacent enemy's face. The target must make a @Check[fortitude|dc:27|options:inflicts:blinded,inflicts:dazzled,inflicts:off-guard] saving throw.</p><hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} for 1 round.</p>\n<p><strong>Failure</strong> target is dazzled and @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} for 1 round.</p>\n<p><strong>Critical Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} for 1 round.</p>"
                 }
             }
@@ -680,7 +680,7 @@
             "descriptionHazard": "<p>A weak point in the barrier between the Universe and the Plane of Earth compromises the stability of the entire chamber.</p>",
             "items": {
                 "Rockfall": {
-                    "name": "Rockfall",
+                    "name": "Obryw Skalny",
                     "description": "<p><strong>Trigger</strong> A creature enters area <strong>E2</strong> or fails an Arcana or Nature check to disable the trap</p><hr /><p><strong>Effect</strong> The ceiling of the chamber partially collapses. Each creature in the area takes @Damage[(3d12+18)[bludgeoning]|options:area-damage] damage (@Check[reflex|dc:37|basic|options:area-effect,inflicts:prone,inflicts:restrained] save) from falling rubble. On a critical failure, the creature also falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} and is @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony} ([[/act escape dc=37]]) as it is pinned beneath a rock. The hazard then rolls initiative.</p>"
                 }
             }
@@ -905,7 +905,7 @@
             },
             "items": {
                 "Mandibles": {
-                    "name": "Żuchwy"
+                    "name": "Żuwaczki"
                 },
                 "Eye Beam": {
                     "name": "Promień z Oka"
@@ -1218,7 +1218,7 @@
             "descriptionHazard": "<p>A surge of fleshwarping magic twists creatures' limbs, especially those used to move.</p>",
             "items": {
                 "Hobble": {
-                    "name": "Pęto",
+                    "name": "Okaleczenie",
                     "description": "<p><strong>Trigger</strong> A creature enters the area marked T on the map</p><hr /><p><strong>Effect</strong> Each creature in the marked area must attempt a @Check[fortitude|dc:32] save.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected and becomes temporarily immune to the effects of warpline hazards for 1 hour.</p>\n<p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> The creature's limbs twist unnaturally. They take a –5-foot status penalty to their Speeds for 1 day.</p>\n<p><strong>Critical Failure</strong> The creature takes a –10-foot status penalty to their Speeds for 1 week.</p>"
                 }
             }
@@ -1784,7 +1784,7 @@
                     "description": "<p><strong>Requirements</strong> Naptha is holding or wearing a @UUID[Compendium.pf2e.equipment-srd.Item.s1vB3HdXjMigYAnY]{Torba Uzdrowiciela}</p><hr /><p><strong>Effect</strong> Naptha knits her own wounds or the wounds of an adjacent creature. She attempts a @Check[medicine] check with the same DC as @UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{Leczenie Ran} (up to DC 30) and restores the corresponding amount of HP. The target is then immune to Suture Wounds until it takes more damage.</p>"
                 },
                 "Fleshwarping Lore": {
-                    "name": "Wiedza o Wypaczaniu Ciała"
+                    "name": "Wiedza o Wypaczaniu Ciał"
                 }
             }
         },
@@ -1981,7 +1981,7 @@
             "blurb": "Variant elf fleshwarper",
             "items": {
                 "+1 Striking Scalpel": {
-                    "name": "+1 Striking Scalpel",
+                    "name": "Skalpel +1 z Runą Uderzeń",
                     "description": "<p>Ta niewielka, jednoręczna broń biała służy do zadawania pchnięć w walce z bliska. Można nią również rzucać.</p>"
                 },
                 "dqW8DEKOG6jGfBeq": {
@@ -1998,17 +1998,17 @@
                 },
                 "Conduct the Experiment": {
                     "name": "Przeprowadzenie Eksperymentu",
-                    "description": "<p>Wypaczacz ocenia słabe punkty anatomii stworzenia. Próbuje wykonać test @Check[medicine|against:fortitude] przeciwko ST Wytrwałości jednego żywego stworzenia, które widzi w promieniu 60 stóp. Jeśli test się powiedzie, Ataki wręcz wypaczacza zadają dodatkowe 2k8 obrażeń precyzyjnych temu stworzeniu przez 1 minutę lub do momentu, gdy wypaczacz trafi to stworzenie krytycznym trafieniem, w zależności od tego, co nastąpi wcześniej.</p>\n<p>Ponowne użycie tej akcji wyznacza nowy cel i kończy działanie efektu dla poprzedniego celu. Wypaczacz może użyć tej zdolności na daną osobę nie więcej niż raz na dzień.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.m3bDBF65IMjaUlo1]{Efekt: Przeprowadzenie Eksperymentu}</p>"
+                    "description": "<p>Wypaczacz szuka słabych punktów w budowie ciała stworzenia. Wykonuje test @Check[medicine|against:fortitude] przeciwko ST Wytrwałości jednego żywego stworzenia, które widzi w promieniu 60 stóp. Przy sukcesie Ataki wręcz wypaczacza zadają temu stworzeniu dodatkowo 2k8 obrażeń precyzyjnych przez 1 minutę lub do chwili, gdy wypaczacz trafi je krytycznie, zależnie od tego, co nastąpi wcześniej.</p>\n<p>Ponowne użycie tej akcji wyznacza nowy cel i kończy działanie efektu na poprzedni cel. Wypaczacz może obrać dane stworzenie za cel tej zdolności najwyżej raz dziennie.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.m3bDBF65IMjaUlo1]{Efekt: Przeprowadzenie Eksperymentu}</p>"
                 },
                 "Flesh Mutation": {
                     "name": "Mutacja Ciała",
                     "description": "<p>A creature made of flesh that's hit by a fleshwarping concoction Strike is subject to a random fleshwarping mutation determined by rolling 1d4 and consulting the list below. The creature attempts a @Check[fortitude|dc:33] save at the end of each of its turns, ending the mutation on a success. A creature that becomes mutated is thereafter temporarily immune to flesh mutation for 1 day.</p>\n<p><strong>1 Spongy Flesh</strong> The creature has weakness 5 to physical damage.</p>\n<p><strong>2 Caustic Blood</strong> The creature takes 2d4 persistent acid damage that can't be removed normally, but ends when the mutation does.</p>\n<p><strong>3 Sprouting Eyes</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony}, but also immune to flanking.</p>\n<p><strong>4 Mutated Mind</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany}. It can still recover as noted in the condition, but if it does it remains @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} until the mutation ends.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.5w675gmnZqbND0mt]{Effect: Flesh Mutation}</p>"
                 },
                 "Aberration Lore": {
-                    "name": "Wiedza o Wynaturzeniu"
+                    "name": "Wiedza o Wynaturzeniach"
                 },
                 "Fleshwarping Lore": {
-                    "name": "Wiedza o Wypaczaniu Ciała"
+                    "name": "Wiedza o Wypaczaniu Ciał"
                 }
             }
         },
@@ -2215,7 +2215,7 @@
             "blurb": "Variant ankhrav",
             "items": {
                 "Mandibles": {
-                    "name": "Żuchwy"
+                    "name": "Żuwaczki"
                 },
                 "Acid Spit": {
                     "name": "Kwasowa Plwocina"
@@ -2238,7 +2238,7 @@
             "blurb": "Variant ankhrav",
             "items": {
                 "Mandibles": {
-                    "name": "Żuchwy"
+                    "name": "Żuwaczki"
                 },
                 "Acid Spit": {
                     "name": "Kwasowa Plwocina"
@@ -2509,11 +2509,11 @@
                 },
                 "Forbidden Palm": {
                     "name": "Zakazana Dłoń",
-                    "description": "<p><strong>Wymagania</strong> Wielki mistrz ma co najmniej 1 Punkt Skupienia</p><hr /><p><strong>Efekt</strong> Wielki mistrz rzuca @UUID[Compendium.pf2e.spells-srd.Item.Ovvflf5aFbmBxqq8]{Dotyk śmierci} (wydając 1 Punkt Skupienia, jak zwykle). Za każdym razem, gdy cel próbuje wykonać rzut obronny na Wytrwałość przeciwko temu <em>dotykowi śmierci</em>, mistrz otrzymuje @Damage[40] punktów obrażeń i zostaje na stałe @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1}. Jeśli cel odniesie krytyczny sukces, otrzymuje @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszenie 1}; jeśli odniesie sukces lub poniesie porażkę, stan ogłuszenia, który otrzymuje, zostaje zwiększony o 1, a wszelkie obrażenia, które otrzymuje, zostają zwiększone o 40.</p>"
+                    "description": "<p><strong>Wymagania</strong> Wielki mistrz ma co najmniej 1 Punkt Skupienia</p><hr /><p><strong>Efekt</strong> Wielki mistrz rzuca @UUID[Compendium.pf2e.spells-srd.Item.Ovvflf5aFbmBxqq8]{Dotyk Śmierci} (jak zwykle wydając 1 Punkt Skupienia). Za każdym razem, gdy cel wykonuje rzut obronny na Wytrwałość przeciwko temu <em>dotykowi śmierci</em>, wielki mistrz otrzymuje @Damage[40] obrażeń i na stałe zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1}. Przy krytycznym sukcesie cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 1}. Przy sukcesie lub porażce wartość stanu Ogłuszony, który zyskuje cel, wzrasta o 1, a otrzymane przez niego obrażenia wzrastają o 40.</p>"
                 },
                 "One-Millimeter Punch": {
                     "name": "Cios z Odległości Milimetra",
-                    "description": "<p><span class=\"action-glyph\">2</span> lub <span class=\"action-glyph\">3</span></p><hr /><p>Wielki mistrz wykonuje pojedynczy, starannie kontrolowany Atak bez broni, który zadaje 2 dodatkowe kości obrażeń lub 4 dodatkowe kości, jeśli wielki mistrz poświęcił na to 3 akcje. Jeśli zadaje to obrażenia celowi, wielki mistrz może zdecydować, że cel musi wykonać rzut obronny @Check[fortitude|dc:38].</p><hr /><p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na cel.</p>\n<p><strong>Sukces</strong> Cel zostaje cofnięty o 5 stóp do tyłu.</p>\n<p><strong>Porażka</strong> Cel zostaje cofnięty o 10 stóp.</p>\n<p><strong>Krytyczna Porażka</strong> Cel zostaje cofnięty o 10 stóp za każdą akcję, którą mistrz poświęcił na wykonanie Atomowego Ciosu Pięścią.</p>"
+                    "description": "<p><span class=\"action-glyph\">2</span> lub <span class=\"action-glyph\">3</span></p><hr /><p>Wielki mistrz wykonuje pojedynczy, precyzyjnie wymierzony Atak bez broni. Zadaje 2 dodatkowe kości obrażeń lub 4 dodatkowe kości, jeśli poświęcił 3 akcje. Jeśli zada celowi obrażenia, może zmusić go do wykonania rzutu obronnego @Check[fortitude|dc:38].</p><hr /><p><strong>Krytyczny Sukces</strong> Cel nie odczuwa efektu.</p>\n<p><strong>Sukces</strong> Cios odpycha cel o 5 stóp.</p>\n<p><strong>Porażka</strong> Cios odpycha cel o 10 stóp.</p>\n<p><strong>Krytyczna Porażka</strong> Cios odpycha cel o 10 stóp za każdą akcję, którą wielki mistrz poświęcił na Cios z Odległości Milimetra.</p>"
                 },
                 "Powerful Fists": {
                     "name": "Potężne Pięści",
@@ -2549,7 +2549,7 @@
                     "description": "<p><strong>Requirements</strong> The strangleroot has a Large or smaller creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}</p><hr /><p><strong>Effect</strong> The creature must succeed at a @Check[fortitude|dc:25] save or it's pulled up to 15 feet upwards and becomes @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}.</p>"
                 },
                 "Retract": {
-                    "name": "Schowanie się w Muszli",
+                    "name": "Ściągnięcie Oszczepu",
                     "description": "<p><strong>Requirements</strong> The strangleroot doesn't have a creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}</p><hr /><p><strong>Effect</strong> The strangleroot retracts its dangling roots into the ceiling or re-extends its roots. While retracted, the strangleroot can't be targeted by attacks or effects, and it can't take any action except to extend its roots, reappearing in another space within 15 feet of the space it left. If a creature digs through 1 foot of the earth and stone, it removed the earthen layer protecting the strangleroot; the strangleroot is no longer retracted and can't use Retract again.</p>"
                 },
                 "Improved Grab": {
@@ -2559,9 +2559,9 @@
         },
         "Tajatizt": {
             "name": "Tajatizt",
-            "publicNotes": "<p>Dla osób postronnych emerytowany mag wygląda jak postać z dowcipu – zdezorientowany stary uczony, którego umysł jest tak przepełniony niejasnymi twierdzeniami i abstrakcyjną metafizyką, że sprawy związane z codzienną rzeczywistością schodzą na dalszy plan. Jednak ci, którzy go znają, wiedzą, że emerytowany mag napisał więcej traktatów o zaklęciach niż większość czarodziejów zjadła ciepłych obiadów i że jeśli zostanie wystarczająco zirytowany, jest w stanie przeprowadzić krótką, dokładną i śmiertelną demonstrację.</p><hr /><p>Prawdziwa moc pochodzi z wiedzy – mocy kształtowania rozwoju królestw za pomocą szeptów, wyprzedzania przeciwników o trzy kroki, a nawet wiedzy o tym, które rośliny najlepiej nadają się do tworzenia niemożliwych do wykrycia trucizn.</p>",
+            "publicNotes": "<p>Postronnym emerytowany mag może się wydawać nieco komiczny. Ot, roztargniony staruszek z głową tak pełną zawiłych twierdzeń i abstrakcyjnej metafizyki, że nie zaprząta już jej sobie prozą życia. Kto go zna, ten jednak wie, że mag napisał więcej traktatów o zaklęciach, niż większość czarodziejów zjadła ciepłych obiadów. Wystarczy go porządnie rozdrażnić, a chętnie da krótki, wyczerpujący i zabójczy pokaz.</p><hr /><p>Prawdziwa potęga płynie z wiedzy. Dzięki niej można kilkoma słowami wyszeptanymi do ucha pokierować rozwojem królestw, wyprzedzać przeciwników o trzy kroki, a nawet ustalić, z jakich roślin najlepiej sporządzić niewykrywalną truciznę.</p>",
             "blurb": "Male polymorphed serpentfolk eldritch emeritus",
-            "speedsDetails": "teleport 50 stóp",
+            "speedsDetails": "teleportacja 50 stóp",
             "languagesDetails": "telepatia 100 stóp",
             "items": {
                 "Arcane Prepared Spells": {
@@ -2572,18 +2572,18 @@
                     "description": "<p>Wprawiasz ziemię w drżenie, strącasz stworzenia w rozpadliny i obalasz budowle. W niektórych miejscach MG może wprowadzić dodatkowe skutki. Na przykład urwiska mogą się osunąć, powodując upadek stworzeń, a gdy na dnie jeziora otworzą się szczeliny, woda może z niego odpłynąć, pozostawiając grzęzawisko ruchomych piasków.</p>\n<ul>\n<li><strong>Drżenie gruntu</strong> Podłoże stanowi trudny teren. Stworzenia na nim ponoszą karę okolicznościową –2 do rzutów na atak, KP i testów umiejętności. @UUID[Compendium.pf2e.spell-effects.Item.09rtx50laDw68FGT]{Efekt Zaklęcia: Trzęsienie Ziemi (Drżenie Gruntu)}</li>\n<li><strong>Rozpadliny</strong> Każde stworzenie na ziemi musi na początku swojej tury wykonać rzut obronny na Refleks, by utrzymać się na nogach i nie wpaść w otwierające się pod nim rozpadliny o głębokości 40 stóp. Rozpadliny pozostają na stałe, a Wspinanie się po ich ścianach wymaga sukcesu w teście @Check[athletics|dc:15|traits:action:climb].</li>\n<li><strong>Zawalenie</strong> Budowle i stropy mogą się zawalić. MG wykonuje dla każdego z nich Płaski Test (@Check[flat|dc:16] dla solidnej konstrukcji, @Check[flat|dc:14] dla przeciętnej konstrukcji i większości naturalnych formacji, @Check[flat|dc:9] dla konstrukcji kiepskiej jakości, przy czym MG może dowolnie podwyższyć lub obniżyć każdy z tych ST). Zawalenie zadaje 11k6 obrażeń obuchowych każdemu przygniecionemu stworzeniu (podstawowy rzut obronny na Refleks). Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, chyba że odniesie krytyczny sukces. Przy krytycznej porażce wpada w rozpadlinę.</li>\n</ul>\n<hr />\n<p><strong>Wzmocnienie (10.)</strong> Wywołujesz potężne trzęsienie ziemi zdolne zniszczyć osadę. Zasięg wzrasta do pół mili, a obszar do wybuchu o promieniu ćwierć mili.</p>"
                 },
                 "Energy Aegis (Constant)": {
-                    "name": "Egida Energii (Stałe)"
+                    "name": "Egida Energii (stałe)"
                 },
                 "Detect Magic": {
                     "name": "Wykrycie Magii",
                     "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "+2 Greater Striking Staff of Fire (Major)": {
-                    "name": "Kostur Ognia (Potężniejszy) Większych Uderzeń +2",
+                    "name": "Kostur Ognia (Potężniejszy) +2 z Większą Runą Uderzeń",
                     "description": "<p>Kostur ten przypomina poczerniałe i spalone drewno. Możesz dotknąć czubkiem tego kostura pochodni, krzesiwa lub łatwopalnej substancji, aby wzniecić płomień.</p>\n<p><strong>Aktywacja</strong> Rzucanie Czaru</p>\n<p><strong>Efekt</strong> Wydajesz pewną liczbę ładunków z kostura, aby rzucić zaklęcie z jego listy.</p>\n<hr />\n<ul>\n<li><strong>Sztuczka</strong> @UUID[Compendium.pf2e.spells-srd.Item.6DfLZBl8wKIV03Iq]{Zapłon}</li>\n<li><strong>1. Ranga</strong> @UUID[Compendium.pf2e.spells-srd.Item.y6rAdMK6EFlV6U0t]{Zionięcie Ogniem}</li>\n<li><strong>2. Ranga</strong> @UUID[Compendium.pf2e.spells-srd.Item.y6rAdMK6EFlV6U0t]{Zionięcie Ogniem}, @UUID[Compendium.pf2e.spells-srd.Item.2ZdHjnpEQJuqOYSG]{Lewitujący Płomień}</li>\n<li><strong>3. Ranga</strong> @UUID[Compendium.pf2e.spells-srd.Item.2ZdHjnpEQJuqOYSG]{Lewitujący Płomień}, @UUID[Compendium.pf2e.spells-srd.Item.sxQZ6yqTn0czJxVd]{Kula Ognia}</li>\n<li><strong>4. Ranga</strong> @UUID[Compendium.pf2e.spells-srd.Item.YrzBLPLd3r9m6t1p]{Ognista Tarcza}, @UUID[Compendium.pf2e.spells-srd.Item.sxQZ6yqTn0czJxVd]{Kula Ognia}, @UUID[Compendium.pf2e.spells-srd.Item.IarZrgCeaiUqOuRu]{Ściana Ognia}</li>\n<li><strong>5. Ranga</strong> @UUID[Compendium.pf2e.spells-srd.Item.sxQZ6yqTn0czJxVd]{Kula Ognia}, @UUID[Compendium.pf2e.spells-srd.Item.IarZrgCeaiUqOuRu]{Ściana Ognia}</li>\n</ul>\n<hr />\n<p><strong>Wymagania rzemieślnicze</strong> Zapewnienie jednego rzucenia wszystkich wymienionych rang wszystkich wymienionych zaklęć.</p>"
                 },
                 "Somewhat Disheveled Accolade Robe": {
-                    "name": "Nieco potargana Szata Honorowa",
+                    "name": "Nieco Wymięta Szata Honorowa",
                     "description": "<p>Chociaż nie wszyscy czarodzieje przeszli formalne szkolenie, tradycją stało się zaklinanie szat reprezentujących wymagany żmudny trening i ozdabianie ich zdobytymi wyróżnieniami. Zazwyczaj <em>szata uznania</em> jest stylizowana na jedną szkołę czarodziejów, z odpowiednimi kolorami i symbolami. Noszenie takich szat zapewnia premię +2 do testów Arkany.</p>\n<p>Kieszenie szaty łączą się z przestrzenią pozawymiarową, która może pomieścić 1 Masy przedmiotów, z których żaden nie może mieć więcej niż Lekka Masa. Przedmioty muszą być związane z rzucaniem czarów i naukami akademickimi - księgi zaklęć, zwoje, różdżki, czasopisma naukowe i inne materiały akademickie dozwolone przez MG. Przedmioty te nie wliczają się do limitu Masy. Możesz wejść w Interakcję, aby odzyskać lub schować przedmioty w normalny sposób.</p>\n<hr />\n<p><strong>Aktywacja—Przegląd</strong> <span class=\"action-glyph\">1</span> (koncentracja, manipulacja)</p>\n<p><strong>Efekt</strong> Pobierasz wybrany przedmiot ze schowka w szacie, a następnie Przywołujesz Wiedzę.</p>\n<hr />\n<p><strong>Aktywacja—Dodatkowe kredyty</strong> <span class=\"action-glyph\">F</span> (koncentracja)</p>\n<p><strong>Częstotliwość</strong> raz na dzień</p>\n<p><strong>Efekt</strong> Zyskujesz 1 Punkt Skupienia, który możesz wydać tylko na rzucenie zaklęcia ze szkoły zaklęć. Jeśli nie wydasz tego Punktu Skupienia do końca tej tury, zostanie on utracony.</p>\n<hr />\n<p><strong>Wymagania przy wytwarzaniu</strong> Jesteś czarodziejem z powiązanej szkoły.</p>"
                 },
                 "Spellbook": {
@@ -2608,19 +2608,19 @@
                 },
                 "Counterspell": {
                     "name": "Kontrzaklęcie",
-                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie rzuca zaklęcie przygotowane przez emerytowanego maga.</p><hr /><p><strong>Efekt</strong> Emerytowany mag zużywa przygotowane zaklęcie, aby przeciwdziałać rzuceniu tego samego zaklęcia przez wywołujące je stworzenie. Emerytowany mag traci swoje miejsce na zaklęcie, tak jakby rzucił wywołujące zaklęcie. Następnie emerytowany mag próbuje przeciwdziałać wywołującemu zaklęciu.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie rzuca zaklęcie, które emerytowany mag ma przygotowane.</p><hr /><p><strong>Efekt</strong> Emerytowany mag zużywa przygotowane zaklęcie, by udaremnić rzucenie tego samego zaklęcia przez stworzenie. Traci komórkę zaklęcia, jak gdyby sam je rzucił, po czym próbuje przeciwdziałać zaklęciu wyzwalającemu.</p>"
                 },
                 "Third Contingent Sequencer": {
                     "name": "Potrójny Sekwencer Warunkowy",
-                    "description": "<p><strong>Częstotliwość</strong> raz na dzień</p>\n<p><strong>Wyzwalacz</strong> Stworzenie atakuje lub używa zaklęcia lub zdolności, które mogłyby wpłynąć na emerytowanego maga.</p><hr /><p><strong>Efekt</strong> Arcydzieło złożonej magii natychmiast nabiera kształtu, rzucając @UUID[Compendium.pf2e.spells-srd.Item.YrzBLPLd3r9m6t1p], @UUID[Compendium.pf2e.spells-srd.Item.WPXzPl7YbMEIGWfi] oraz @UUID[Compendium.pf2e.spells-srd.Item.2BV2yYPfVJ5zirZt] na emerytowanego maga, każde jako zaklęcie tajemne 8. rangi.</p>"
+                    "description": "<p><strong>Częstotliwość</strong> raz dziennie</p>\n<p><strong>Wyzwalacz</strong> Stworzenie wykonuje atak albo używa zaklęcia lub zdolności, które miałyby wpłynąć na emerytowanego maga.</p><hr /><p><strong>Efekt</strong> W jednej chwili urzeczywistnia się arcydzieło sztuki magicznej. Na emerytowanego maga zostają rzucone @UUID[Compendium.pf2e.spells-srd.Item.YrzBLPLd3r9m6t1p]{Ognista Tarcza}, @UUID[Compendium.pf2e.spells-srd.Item.WPXzPl7YbMEIGWfi]{Zmylenie} oraz @UUID[Compendium.pf2e.spells-srd.Item.2BV2yYPfVJ5zirZt]{Odporność Gór}, każde jako zaklęcie tajemne 8. rangi.</p>"
                 },
                 "Didactic Arcanism": {
-                    "name": "Dydaktyczny Arkanizm",
-                    "description": "<p><span class=\"action-glyph\">1</span> do <span class=\"action-glyph\">3</span></p>\n<p><strong>Wymagania</strong> Emerytowany mag widział stworzenie rzucające zaklęcie 7. rangi lub niższej podczas poprzedniej rundy, rzucenie tego zaklęcia zajmuje od jednej do trzech akcji, a zaklęcie to znajduje się na liście zaklęć tajemnych.</p><hr /><p><strong>Efekt</strong> Emerytowany mag opanował to zaklęcie 30 lat temu i chętnie pokazuje, jak robi to prawdziwy mistrz. Emerytowany mag rzuca to samo zaklęcie, ale podnosząc je do 8. rangi. Dydaktyczny Arkanizm zużywa taką samą liczbę akcji, jak rzucanie oryginalnego zaklęcia.</p>"
+                    "name": "Lekcja Magii Tajemnej",
+                    "description": "<p><span class=\"action-glyph\">1</span> do <span class=\"action-glyph\">3</span></p>\n<p><strong>Wymagania</strong> W poprzedniej rundzie emerytowany mag widział, jak stworzenie Rzuca Zaklęcie 7. rangi lub niższej. Zaklęcie znajduje się na liście zaklęć tajemnych, a jego rzucenie wymaga od jednej do trzech akcji.</p><hr /><p><strong>Efekt</strong> Emerytowany mag opanował to zaklęcie 30 lat temu i chętnie pokaże, jak robi to prawdziwy mistrz. Rzuca to samo Zaklęcie, podwyższone do 8. rangi. Lekcja Magii Tajemnej wymaga tylu akcji, ile zajęło pierwotne rzucenie zaklęcia.</p>"
                 },
                 "Steady Spellcasting": {
                     "name": "Pewne Czarowanie",
-                    "description": "<p>Jeśli reakcja zakłóciłaby rzucanie zaklęcia przez emerytowanego maga, wówczas emerytowany mag próbuje wykonać @Check[flat|dc:15]. W przypadku powodzenia akcja nie zostaje zakłócona.</p>"
+                    "description": "<p>Jeśli reakcja miałaby zakłócić rzucanie zaklęcia przez emerytowanego maga, wykonuje on @Check[flat|dc:15]. Przy sukcesie akcja nie zostaje zakłócona.</p>"
                 },
                 "Academia Lore": {
                     "name": "Wiedza Akademicka"
@@ -2798,7 +2798,7 @@
                     "description": "<p>The raw nerve releases a burst of mental energy in a @Template[cone|distance:30], dealing @Damage[6d12[mental]|options:area-damage] damage to each creature in the cone (@Check[will|dc:31|options:area-effect,damaging-effect,inflicts:stunned] save).</p><hr /><p><strong>Critical Success</strong> The creature takes no damage.</p>\n<p><strong>Success</strong> The creature takes half damage.</p>\n<p><strong>Failure</strong> The creature takes full damage and is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 2}</p>"
                 },
                 "Fleshwarping Lore": {
-                    "name": "Wiedza o Wypaczaniu Ciała"
+                    "name": "Wiedza o Wypaczaniu Ciał"
                 }
             }
         },
@@ -3606,11 +3606,11 @@
                     "description": "<p>Yintro can communicate with bats and use Diplomacy to [[/act make-an-impression]] on bats and [[/act request]] things from bats.</p>"
                 },
                 "Pointed Joke": {
-                    "name": "Ostre Żarty",
-                    "description": "<p>Błazen dworski może użyć umiejętności Występy zamiast Zastraszanie, aby [[/act demoralize statistic=performance]].</p>"
+                    "name": "Cięty Żart",
+                    "description": "<p>Błazen dworski może korzystać z Występów zamiast Zastraszania w ramach akcji [[/act demoralize statistic=performance]].</p>"
                 },
                 "No Peeking!": {
-                    "name": "Nie Podglądaj!",
+                    "name": "Nie podglądaj!",
                     "description": "<p>The jester blows chalk or face powder in an adjacent enemy's face. The target must make a @Check[fortitude|dc:27|options:inflicts:blinded,inflicts:dazzled,inflicts:off-guard] saving throw.</p><hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} for 1 round.</p>\n<p><strong>Failure</strong> target is dazzled and @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} for 1 round.</p>\n<p><strong>Critical Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony} for 1 round.</p>"
                 }
             }
