@@ -11,6 +11,7 @@ W indeksie znajdziesz również nazwy efektów, bóstw, zdolności z bestiariusz
 | EN | PL | Użycie |
 |---|---|---|
 | Ancestry | Pochodzenie | Np. człowiek, elf. |
+| Fetchling | Zmrocz | W opisach używaj form „zmrocz” i „zmroczyca”. Liczba mnoga to „zmrocze”, np. „Zmrocze widzą w ciemności”. |
 | Heritage | Dziedzictwo | Wariant pochodzenia lub dziedzictwo wszechstronne. |
 | Background | Przeszłość | Zajęcie, doświadczenia i wychowanie postaci. |
 | Class / Class Feature | Klasa / Zdolność Klasowa | Np. Magus i Tajemna Kaskada. |

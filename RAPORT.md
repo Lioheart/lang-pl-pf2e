@@ -2,11 +2,11 @@
 
 Foundry 14.371 · PF2e 8.7.2 · [Postęp tłumaczenia](POSTEP.md)
 
-Interfejs systemu zawiera **12406** pól tekstowych. W **11807** polska wartość różni się od angielskiej. W **599** jest identyczna.
+Interfejs systemu zawiera **12406** pól tekstowych. W **11808** polska wartość różni się od angielskiej. W **598** jest identyczna.
 
 | Źródło | Tłumaczenie | Wpisy | EN = PL |
 |---|---|---:|---:|
-| [`en.json`](lang/en/en.json) | [`pl.json`](lang/pl/pl.json) | 5908 | 372 |
+| [`en.json`](lang/en/en.json) | [`pl.json`](lang/pl/pl.json) | 5908 | 371 |
 | [`action-en.json`](lang/en/action-en.json) | [`action-pl.json`](lang/pl/action-pl.json) | 685 | 0 |
 | [`re-en.json`](lang/en/re-en.json) | [`re-pl.json`](lang/pl/re-pl.json) | 5526 | 223 |
 | [`kingmaker-en.json`](lang/en/kingmaker-en.json) | [`kingmaker-pl.json`](lang/pl/kingmaker-pl.json) | 287 | 4 |
@@ -25,14 +25,14 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 
 | Plik | Dokumenty | Nazwy EN = PL | Opisy EN = PL | Opisy do przeglądu | Wszystkie pola EN = PL |
 |---|---:|---:|---:|---:|---:|
-| **Razem** | 30413 | 4027 / 30413 | 491 / 23180 | 480 | 17607 / 199230 |
+| **Razem** | 30413 | 4026 / 30413 | 491 / 23180 | 480 | 17598 / 199230 |
 | [`pf2e.abomination-vaults-bestiary`](lang/pl/compendium/pf2e.abomination-vaults-bestiary.json) | 112 | 41 / 112 | 0 / 15 | 0 | 56 / 2576 |
 | [`pf2e.action-macros`](lang/pl/compendium/pf2e.action-macros.json) | 71 | 0 / 71 | 0 / 0 | 0 | 0 / 72 |
 | [`pf2e.actionspf2e`](lang/pl/compendium/pf2e.actionspf2e.json) | 592 | 0 / 592 | 0 / 592 | 0 | 35 / 1416 |
 | [`pf2e.adventure-specific-actions`](lang/pl/compendium/pf2e.adventure-specific-actions.json) | 208 | 0 / 208 | 0 / 208 | 0 | 0 / 426 |
 | [`pf2e.age-of-ashes-bestiary`](lang/pl/compendium/pf2e.age-of-ashes-bestiary.json) | 130 | 45 / 130 | 0 / 27 | 0 | 50 / 2935 |
 | [`pf2e.agents-of-edgewatch-bestiary`](lang/pl/compendium/pf2e.agents-of-edgewatch-bestiary.json) | 184 | 64 / 184 | 0 / 37 | 0 | 83 / 3808 |
-| [`pf2e.ancestries`](lang/pl/compendium/pf2e.ancestries.json) | 54 | 33 / 54 | 0 / 54 | 0 | 33 / 109 |
+| [`pf2e.ancestries`](lang/pl/compendium/pf2e.ancestries.json) | 54 | 32 / 54 | 0 / 54 | 0 | 32 / 109 |
 | [`pf2e.ancestryfeatures`](lang/pl/compendium/pf2e.ancestryfeatures.json) | 56 | 0 / 56 | 0 / 56 | 0 | 21 / 154 |
 | [`pf2e.backgrounds`](lang/pl/compendium/pf2e.backgrounds.json) | 547 | 2 / 547 | 0 / 547 | 0 | 4 / 1581 |
 | [`pf2e.bastion-of-blasphemies-bestiary`](lang/pl/compendium/pf2e.bastion-of-blasphemies-bestiary.json) | 90 | 39 / 90 | 0 / 22 | 0 | 43 / 1312 |
@@ -60,17 +60,17 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 | [`pf2e.fall-of-plaguestone-bestiary`](lang/pl/compendium/pf2e.fall-of-plaguestone-bestiary.json) | 24 | 3 / 24 | 0 / 3 | 0 | 6 / 240 |
 | [`pf2e.familiar-abilities`](lang/pl/compendium/pf2e.familiar-abilities.json) | 117 | 0 / 117 | 0 / 117 | 0 | 0 / 238 |
 | [`pf2e.feat-effects`](lang/pl/compendium/pf2e.feat-effects.json) | 878 | 0 / 878 | 0 / 876 | 0 | 11 / 1878 |
-| [`pf2e.feats-srd`](lang/pl/compendium/pf2e.feats-srd.json) | 6486 | 10 / 6486 | 0 / 6486 | 0 | 73 / 18494 |
+| [`pf2e.feats-srd`](lang/pl/compendium/pf2e.feats-srd.json) | 6486 | 10 / 6486 | 0 / 6486 | 0 | 72 / 18494 |
 | [`pf2e.feybound-bestiary`](lang/pl/compendium/pf2e.feybound-bestiary.json) | 87 | 34 / 87 | 0 / 0 | 0 | 40 / 1538 |
 | [`pf2e.fists-of-the-ruby-phoenix-bestiary`](lang/pl/compendium/pf2e.fists-of-the-ruby-phoenix-bestiary.json) | 138 | 43 / 138 | 0 / 11 | 0 | 98 / 3378 |
 | [`pf2e.gatewalkers-bestiary`](lang/pl/compendium/pf2e.gatewalkers-bestiary.json) | 89 | 28 / 89 | 0 / 25 | 0 | 29 / 1116 |
 | [`pf2e.hazards`](lang/pl/compendium/pf2e.hazards.json) | 53 | 0 / 53 | 0 / 53 | 0 | 1 / 414 |
 | [`pf2e.hellbreakers-bestiary`](lang/pl/compendium/pf2e.hellbreakers-bestiary.json) | 78 | 26 / 78 | 0 / 20 | 0 | 27 / 1100 |
 | [`pf2e.hells-destiny-bestiary`](lang/pl/compendium/pf2e.hells-destiny-bestiary.json) | 111 | 35 / 111 | 0 / 28 | 0 | 44 / 1892 |
-| [`pf2e.heritages`](lang/pl/compendium/pf2e.heritages.json) | 357 | 17 / 357 | 0 / 357 | 0 | 244 / 1120 |
+| [`pf2e.heritages`](lang/pl/compendium/pf2e.heritages.json) | 357 | 17 / 357 | 0 / 357 | 0 | 238 / 1120 |
 | [`pf2e.howl-of-the-wild-bestiary`](lang/pl/compendium/pf2e.howl-of-the-wild-bestiary.json) | 76 | 14 / 76 | 0 / 0 | 0 | 14 / 1101 |
 | [`pf2e.iconics`](lang/pl/compendium/pf2e.iconics.json) | 90 | 0 / 90 | 0 / 0 | 0 | 127 / 2070 |
-| [`pf2e.journals`](lang/pl/compendium/pf2e.journals.json) | 7 | 0 / 7 | 0 / 0 | 0 | 43 / 1082 |
+| [`pf2e.journals`](lang/pl/compendium/pf2e.journals.json) | 7 | 0 / 7 | 0 / 0 | 0 | 42 / 1082 |
 | [`pf2e.kingmaker-bestiary`](lang/pl/compendium/pf2e.kingmaker-bestiary.json) | 254 | 73 / 254 | 0 / 66 | 0 | 119 / 5815 |
 | [`pf2e.kingmaker-features`](lang/pl/compendium/pf2e.kingmaker-features.json) | 132 | 0 / 132 | 0 / 132 | 0 | 0 / 294 |
 | [`pf2e.lost-omens-bestiary`](lang/pl/compendium/pf2e.lost-omens-bestiary.json) | 410 | 54 / 410 | 0 / 8 | 0 | 70 / 10327 |
