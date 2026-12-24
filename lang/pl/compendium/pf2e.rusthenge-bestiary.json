@@ -37,28 +37,28 @@
     "entries": {
         "Ancient Apparatus": {
             "name": "Starożytna Aparatura",
-            "disable": "<p>@Check[thievery|dc:18], aby rozstroić urządzenia tak, by zacięło się i przestało funkcjonować, lub @Check[religion|dc:21], aby zwrócić modlitwy ku nie-złemu bóstwu, co zakłóca działanie urządzenia w gromadzeniu mocy wiary.</p>",
-            "reset": "<p>Starożytne urządzenie powraca do trybu nieaktywnego i automatycznie się resetuje na koniec każdej rundy, w której nie ma widocznych celów do zaatakowania.</p>",
-            "routine": "<p>(3 akcje) Starożytne urządzenie emituje promienie światła w kolorze rdzy, poświęcając po jednej akcji na wykonanie dystansowego Ataku przeciwko każdemu z trzech celów w obszarze <strong>D3</strong>. Mechanizm może wybierać cele, jakby posiadał widzenie w ciemnościach, lecz nie rozróżnia sojuszników od wrogów. Nie może zaatakować tego samego celu więcej niż raz, a jeśli w zasięgu wzroku znajduje się więcej niż trzech przeciwników, wybiera swoje cele losowo spośród istot widocznych w pomieszczeniu. Starożytne urządzenie wykonuje tylko 1 akcję, jeśli jego Punkty Wytrzymałości spadną poniżej wartości PU.</p>",
+            "disable": "<p>@Check[thievery|dc:18], aby tak przestawić części mechanizmu, by się zacięły i przestały działać, lub @Check[religion|dc:21], aby skierować w urządzenie modlitwy do bóstwa, które nie jest złe, i zakłócić zdolność aparatury do przewodzenia mocy wiary z otoczenia.</p>",
+            "reset": "<p>Na koniec każdej rundy, w której nie ma oczywistych celów Ataku, starożytna aparatura przechodzi w stan spoczynku i samoczynnie odzyskuje gotowość do działania.</p>",
+            "routine": "<p>(3 akcje) Starożytna aparatura emituje promienie rdzawego światła i wykonuje Ataki dystansowe przeciwko trzem celom w obszarze <strong>D3</strong>, zużywając po jednej akcji na każdy Atak. Wybiera cele tak, jakby miała widzenie w ciemności, ale nie odróżnia wrogów od sojuszników. Nie może obrać tego samego stworzenia za cel więcej niż raz. Jeśli celów jest więcej niż trzy, wybiera je losowo spośród tych, które widzi w pomieszczeniu. Dopóki liczba PW starożytnej aparatury jest niższa od jej PU, aparatura ma tylko 1 akcję.</p>",
             "stealth": "<p>(trening)</p>",
-            "descriptionHazard": "<p>Złożone urządzenie wykonane z wielobarwnego metalu, przypominające połączenie zębatek, pająkowatych nóg i drgających ostrzy, z którego dochodzi ciągły, cichy tykający dźwięk. Cały metal w urządzeniu wydaje się być zardzewiały lub skorodowany.</p>",
+            "descriptionHazard": "<p>Złożone urządzenie z wielobarwnego metalu wygląda jak połączenie zgrzytających kół zębatych, pajęczych odnóży i drgających ostrzy. Dobiega z niego ciche, jednostajne tykanie. Wszystkie metalowe części wydają się zardzewiałe lub przeżarte korozją.</p>",
             "items": {
                 "Spin Up": {
-                    "name": "Pełna Moc",
-                    "description": "<p><strong>Wyzwalacz</strong> Starożytne urządzenie otrzymuje obrażenia lub próba jego wyłączenia kończy się niepowodzeniem.</p>\n<hr />\n<p><strong>Efekt</strong> Starożytne urządzenie zaczyna szybciej wirować i kręcić się. Jego ciche tykanie przechodzi w nieprzyjemny, wibrujący szum, a całość zaczyna świecić niepokojącym świetlistym, blaskiem rdzawego koloru. Wszystkie żywe istoty w obszarze <strong>D3</strong> doświadczają nieprzyjemnego smaku rdzy w ustach i muszą wykonać test @Check[fortitude|dc:18], aby uniknąć stanu @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Następnie starożytne urządzenie rzuca inicjatywę.</p>"
+                    "name": "Rozruch",
+                    "description": "<p><strong>Wyzwalacz</strong> Starożytna aparatura otrzymuje obrażenia lub próba jej unieszkodliwienia kończy się porażką</p>\n<hr />\n<p><strong>Efekt</strong> Mechanizmy starożytnej aparatury zaczynają zgrzytać i obracać się coraz szybciej. Ciche tykanie przechodzi w drażniące brzęczenie, a cała aparatura zaczyna świecić niepokojącym, rdzawym blaskiem. Wszystkie żywe stworzenia na obszarze <strong>D3</strong> czują w ustach nieprzyjemny posmak rdzy i muszą wykonać udany rzut obronny @Check[fortitude|dc:18], by uniknąć stanu @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Następnie starożytna aparatura wykonuje rzut na inicjatywę.</p>"
                 },
                 "Rusty Light Beam": {
                     "name": "Promień Rdzawego Światła"
                 },
                 "Rust Creep": {
                     "name": "Rdzawa Entropia",
-                    "description": "<p>U osób dotkniętych rdzawą entropią rozwijają się dokuczliwe, rdzawe siniaki na skórze. Cierpią one na bóle całego ciała, podobne do tych, które można odczuwać po wyczerpującym treningu. W miarę postępu dolegliwości, ich ciała, a także odzież i przedmioty, które noszą lub ze sobą mają, ulegają coraz większemu rozpadowi. Choroba kończy się bolesną śmiercią. Jeśli postać skutecznie oprze się zarażeniu rdzawą entropią lub wyzdrowieje z jej przypadku, staje się tymczasowo niewrażliwa na przyszłe infekcje tej choroby na 24 godziny.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:15]</p>\n<p><strong>Etap 1</strong> –1 kara statusu do testów Atletyki (1 dzień)</p>\n<p><strong>Etap 2</strong> jak etap 1 (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 dzień)</p>\n<p><strong>Etap 4</strong> Osłabiony 1 i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}, a także każda zbroja, odzież i przedmioty, które nosisz, a które mają poziom równy lub niższy od poziomu choroby, stają się Popsute, gdy rozkład się na nie przenosi (1 dzień; zniszczone przedmioty pozostają zniszczone)</p>\n<p><strong>Etap 5</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (1 dzień)</p>\n<p><strong>Etap 6</strong> Nieprzytomny (1 dzień)</p>\n<p><strong>Etap 7</strong> Śmierć</p>"
+                    "description": "<p>Na skórze chorych na rdzawą entropię pojawiają się bolesne siniaki w kolorze rdzy. Całe ciało boli ich jak po długim treningu. W miarę postępu choroby ich ciała, a także noszone przez nich ubrania i przedmioty, stopniowo się rozpadają, aż chorzy umierają w męczarniach. Postać, która oprze się zakażeniu rdzawą entropią lub z niej wyzdrowieje, zyskuje tymczasową niewrażliwość na ponowne zakażenie na 24 godziny.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:15]</p>\n<p><strong>Etap 1</strong> kara statusowa –1 do testów Atletyki (1 dzień)</p>\n<p><strong>Etap 2</strong> jak etap 1 (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 dzień)</p>\n<p><strong>Etap 4</strong> Osłabiony 1 i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}. Rozkład obejmuje też noszony przez ciebie pancerz, odzież i przedmioty. Wszystkie elementy tego wyposażenia o poziomie równym poziomowi choroby lub niższym otrzymują stan Popsuty (1 dzień, popsute przedmioty pozostają popsute)</p>\n<p><strong>Etap 5</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (1 dzień)</p>\n<p><strong>Etap 6</strong> Nieprzytomny (1 dzień)</p>\n<p><strong>Etap 7</strong> śmierć</p>"
                 }
             }
         },
         "Clockwork Belimarius": {
-            "name": "Mechaniczny Belimarius",
-            "publicNotes": "<p>Mechaniczny mag to śmiertelna mieszanka magii i maszyn. Każdy z tych mechanizmów jest nasycony tajemniczym kamieniem, który zasila zaklęcia za pomocą różdżki umieszczonej w jego klatce piersiowej.</p>\n<hr />\n<p>Skomplikowane, złożone maszyny, mechanizmy te są budowane z wielką starannością przez wysoko wykwalifikowanych inżynierów. Chociaż ich tworzenie wymaga pewnej dozy magii, są one przede wszystkim mechaniczne, wypełnione precyzyjnie dostrojonymi kołami zębatymi i sprężynami, które działają wspólnie.</p>\n<p>Solidna sprężyna główna w tym mechanizmie musi zostać nakręcona, aby zapewnić energię potrzebną do zasilania urządzenia. Niektóre większe mechanizmy zawierają szereg sprężyn dla różnych elementów, z których każdy wymaga nakręcenia. Twórca mechanizmu podczas jego budowy tworzy unikalny metalowy klucz; nakręcenie mechanizmu zazwyczaj polega na włożeniu klucza do tylnej części urządzenia i obróceniu go w kierunku zgodnym z ruchem wskazówek zegara. Większe mechanizmy wymagają większej siły do obrócenia klucza i zazwyczaj mają większe klucze, aby zapewnić większy moment obrotowy – niektóre z nich wymagają nawet zespołu osób do nakręcania, a nie jednej osoby. Programowanie mechanizmu wymaga zarówno klucza, jak i wiedzy niezbędnej do prawidłowego ustawienia programu, a informacje te są zazwyczaj zarezerwowane dla twórcy lub właściciela tego mechanizmu.</p>",
+            "name": "Mechaniczna Belimarius",
+            "publicNotes": "<p>Mechaniczny mag to zabójcze połączenie magii i techniki. W sercu każdego takiego konstruktu tkwi kamień magii tajemnej, który zasila zaklęcia rzucane za pomocą różdżki osadzonej w piersi maszyny.</p>\n<hr />\n<p>Konstrukty mechaniczne to skomplikowane maszyny, które wybitni inżynierowie budują z wielką pieczołowitością. Choć przy ich tworzeniu korzysta się z odrobiny magii, sercem każdej maszyny jest mechanizm złożony z ciasno upakowanych, precyzyjnie zestrojonych przekładni i sprężyn.</p>\n<p>By dostarczyć maszynie energii do działania, trzeba nakręcić umieszczoną w niej mocną sprężynę napędową. Niektóre większe konstrukty mają osobne sprężyny do poruszania poszczególnymi kończynami. Każdą trzeba nakręcić z osobna. W trakcie budowy konstruktu twórca dorabia do niego niepowtarzalny metalowy klucz. Aby nakręcić maszynę, zwykle wystarczy włożyć klucz w otwór w jej plecach i przekręcić zgodnie z ruchem wskazówek zegara. W większych konstruktach obrócenie klucza wymaga więcej siły, dlatego zwykle mają większe klucze, które pozwalają uzyskać większy moment obrotowy. Niektóre są tak duże, że przy nakręcaniu może wspólnie pracować kilka osób. Do zaprogramowania konstruktu trzeba mieć klucz i wiedzieć, jak należycie ustawić program. Tę wiedzę zwykle zachowuje dla siebie twórca lub właściciel maszyny.</p>",
             "blurb": "Wariant mechanicznego maga",
             "items": {
                 "Arcane Innate Spells": {
@@ -83,58 +83,58 @@
                 },
                 "LNRtNrzHIseTefIq": {
                     "name": "Mechaniczna Różdżka",
-                    "description": "<p>Mechaniczna różdżka to <em>@UUID[Compendium.pf2e.equipment-srd.Item.vJZ49cgi8szuQXAD]{Magiczna Różdżka}</em> zawierający ostatnie zaklęcie wrodzone 2. rangi rzucone przez mechanicznego maga (MG losowo określa zaklęcie, jeśli nie rzucił on żadnego kwalifikującego się zaklęcia). Zaklęcia są umieszczane w różdżce podczas tworzenia maga, a twórca może zastąpić je innymi zaklęciami tajemnymi odpowiedniej rangi.</p>\n<hr />\n<p>Ta pałka ma około 30 cm długości i zawiera jedno zaklęcie. Jej wygląd zazwyczaj odnosi się do zawartego w niej zaklęcia.</p>\n<p><strong>Aktywacja</strong> Rzucanie Zaklęcia</p>\n<p><strong>Częstotliwość</strong> raz na dzień, plus przeciążenie</p>\n<hr />\n<p><strong>Efekt</strong> Rzucasz zaklęcie na wskazanym poziomie.</p>\n<p><strong>Wymagania przy wytwarzaniu</strong> Możliwość rzucenia zaklęcia o określonej randze.</p>\n<hr />\n<p><em>Uwaga: Aby stworzyć zwój lub Różdżka określonego Zaklęcia, przeciągnij Zaklęcie z kompendium lub przeglądarki kompendiów do ekwipunku BG, BN lub aktora łupów.</em></p>"
+                    "description": "<p>Mechaniczna różdżka to <em>@UUID[Compendium.pf2e.equipment-srd.Item.vJZ49cgi8szuQXAD]{Magiczna Różdżka}</em>, która zawiera ostatnie wrodzone zaklęcie 2. rangi rzucone przez mechanicznego maga (jeśli nie rzucił jeszcze żadnego pasującego zaklęcia, MG wybiera je losowo). Zaklęcia umieszcza się w różdżce podczas tworzenia maga. Twórca może zastąpić je innymi zaklęciami tajemnymi odpowiedniej rangi.</p>\n<hr />\n<p>Ta pałeczka ma około stopy długości i zawiera jedno zaklęcie. Jej wygląd zwykle nawiązuje do zaklęcia, które w niej zamknięto.</p>\n<p><strong>Aktywacja</strong> Rzuć Zaklęcie</p>\n<p><strong>Częstotliwość</strong> raz dziennie oraz po przeciążeniu</p>\n<hr />\n<p><strong>Efekt</strong> Rzucasz zaklęcie wskazanej rangi.</p>\n<p><strong>Wymagania przy wytwarzaniu</strong> Zapewnij jedno rzucenie zaklęcia wskazanej rangi.</p>\n<hr />\n<p><em>Aby utworzyć zwój lub różdżkę z wybranym zaklęciem, przeciągnij to zaklęcie z kompendium lub przeglądarki kompendiów do ekwipunku postaci gracza, BN lub aktora typu Łup.</em></p>"
                 },
                 "WQOlDXTuTi9ft8ls": {
                     "name": "Halabarda"
                 },
                 "Wind-Up": {
                     "name": "Nakręcanie",
-                    "description": "<p>24 godziny, [[/act disable-device dc=21]], tryb czuwania</p>\n<hr />\n<p>Aby mechanizm zegarowy mógł działać, musi zostać nakręcony unikalnym kluczem przez inną istotę. Zajmuje to 1 minutę. Po nakręceniu pozostaje on zdolny do działania przez określony czas, zazwyczaj 24 godziny, po czym staje się nieświadomy swojego otoczenia i nie może działać, dopóki nie zostanie ponownie nakręcony. Niektóre zdolności mechanizmów zegarowych wymagają, aby poświęciły część pozostałego im czasu operacyjnego. Nie mogą poświęcić więcej czasu, niż mają i natychmiast się wyłączają, gdy mają 0 pozostałego czasu. Jeśli nie jest wiadome, kiedy mechanizm zegarowy był ostatnio nakręcony, większość opiekunów nakręca wszystkie swoje mechanizmy o ustalonej porze, zazwyczaj o 8 rano.</p>\n<p>Mechanizm zegarowy, który ma wpis o trybie czuwania w swoim opisie nakręcania, może wejść w tryb czuwania jako czynność trwająca 3 akcje. Czas operacyjny nie zmniejsza się w trybie czuwania, a mechanizm może wyczuwać swoje otoczenie (z karą -2 do Percepcji). Nie może działać, z jednym wyjątkiem: gdy zauważy istotę, może opuścić tryb czuwania jako reakcję (rzucając na inicjatywę, jeśli to wymagane).</p>\n<p>Istota może spróbować @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Unieszkodliwić Urządzenie}, aby nakręcić mechanizm zegarowy w odwrotnym kierunku (z ST podanym w opisie nakręcania). Za każde udane wykonanie tej czynności, mechanizm traci 1 godzinę czasu operacyjnego. Można to zrobić nawet wtedy, gdy mechanizm jest w trybie czuwania.</p>"
+                    "description": "<p>24 godziny, [[/act disable-device dc=21]]{Złodziejstwo o ST 21}, tryb czuwania</p>\n<hr />\n<p>Aby konstrukt mechaniczny mógł działać, inna istota musi nakręcić go specjalnym kluczem. Zajmuje to 1 minutę. Po nakręceniu konstrukt działa przez podany czas, zwykle 24 godziny. Następnie przestaje postrzegać otoczenie i nie może działać do czasu ponownego nakręcenia. Niektóre zdolności zużywają część pozostałego czasu działania. Konstrukt nie może zużyć więcej czasu, niż mu zostało, i wyłącza się natychmiast, gdy pozostały czas działania spadnie do 0. Jeśli nie wiadomo, kiedy ostatnio go nakręcono, przyjmij, że większość opiekunów nakręca wszystkie swoje konstrukty o stałej porze, zwykle o 8 rano.</p>\n<p>Konstrukt, którego opis Nakręcania wspomina o trybie czuwania, może przejść w ten tryb w ramach aktywności za 3 akcje. W trybie czuwania jego czas działania nie maleje. Nadal postrzega otoczenie (z karą –2 do Percepcji). Jedynym działaniem, jakie może podjąć, jest reakcja wyjścia z trybu czuwania po wykryciu stworzenia (w razie potrzeby wykonuje wtedy rzut na inicjatywę).</p>\n<p>Stworzenie może spróbować wykonać akcję @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Unieszkodliwienie Urządzenia}, aby rozkręcić mechanizm (ST podano w opisie Nakręcania). Każdy sukces skraca czas działania konstruktu o 1 godzinę. Można to zrobić nawet w trybie czuwania.</p>"
                 },
                 "fH4zN6EufktPqbW4": {
                     "name": "Mechaniczna Różdżka",
-                    "description": "<p>Mechaniczny mag używa mechanicznej różdżki jako skupiska energii magicznej. Różdżka ta jest wbudowana w klatkę piersiową mechanicznego maga, a widoczny jest tylko kryształ na jej końcu. Mag może usunąć różdżkę za pomocą Interakcji, lub ktoś inny może ją usunąć za pomocą testu @Check[thievery|dc:25|traits:action:disable-a-device] do @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Unieszkodliwienia Urządzenia}. Jeżeli różdżka zostanie usunięta mechaniczny mag nie może rzucać żadnych zaklęć z wyjątkiem sztuczek.</p>\n<p>Po wyjęciu mechaniczna różdżka jest <em>@UUID[Compendium.pf2e.equipment-srd.Item.vJZ49cgi8szuQXAD]{Magiczną Różdżką}</em> zawierającą ostatnie zaklęcie 1. rangi rzucone przez mechanicznego maga (@UUID[Compendium.pf2e.spells-srd.Item.4koZzrnMXhhosn0D], jeśli mechaniczna Belimarius nie rzuciła jeszcze zaklęcia 1. rangi w tej przygodzie). Zaklęcia są umieszczane w różdżce podczas tworzenia maga, a twórca może zastąpić je innymi zaklęciami tajemnymi odpowiedniej rangi.</p>"
+                    "description": "<p>Mechaniczna Belimarius używa mechanicznej różdżki jako lokusu do kierowania magiczną energią. Różdżka jest wbudowana w jej pierś, z której wystaje tylko kryształ na końcu różdżki. Belimarius może wykonać Interakcję, by wyjąć różdżkę. Ktoś inny może ją wyjąć, odnosząc sukces w teście @Check[thievery|dc:25|traits:action:disable-a-device] w ramach akcji @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Unieszkodliwienie Urządzenia}. Bez różdżki mechaniczna Belimarius nie może rzucać żadnych zaklęć poza sztuczkami.</p>\n<p>Wyjęta mechaniczna różdżka to <em>@UUID[Compendium.pf2e.equipment-srd.Item.vJZ49cgi8szuQXAD]{Magiczna Różdżka}</em> zawierająca ostatnie wrodzone zaklęcie 1. rangi rzucone przez mechaniczną Belimarius (@UUID[Compendium.pf2e.spells-srd.Item.4koZzrnMXhhosn0D]{Strach}, jeśli mechaniczna Belimarius nie rzuciła jeszcze w tej przygodzie żadnego zaklęcia 1. rangi). Zaklęcia umieszcza się w różdżce podczas tworzenia mechanicznej Belimarius. Twórca może je zastąpić innymi zaklęciami tajemnymi odpowiedniej rangi.</p>"
                 },
                 "Dispelling Critical": {
                     "name": "Krytyczne Rozproszenie",
-                    "description": "<p>W przypadku krytycznego trafienia halabardą, odłamki noqualu wbudowane w mechanizm Belimariusa świecą przez chwilę na zielono. Zamiast zadawać dodatkowe obrażenia od trafienia krytycznego, mechaniczna Belimarius próbuje wykonać test przeciwdziałania z premią [[/r 1d20+18 #Counteract]]{+18} przeciwko jednemu efektowi magicznemu, który jest aktywny na celu.</p>"
+                    "description": "<p>Gdy mechaniczna Belimarius trafia krytycznie Atakiem halabardą, wbudowane w nią odłamki noqualu na chwilę rozbłyskują zielonym światłem. Zamiast zadawać dodatkowe obrażenia za trafienie krytyczne, mechaniczna Belimarius wykonuje test przeciwdziałania z premią [[/r 1d20+18 #Przeciwdziałanie]]{+18} przeciwko jednemu z efektów magicznych działających na cel.</p>"
                 },
                 "Energize Clockwork Wand": {
                     "name": "Naładowanie Mechanicznej Różdżki",
-                    "description": "<p><strong>Częstotliwość</strong> raz na 10 minut.</p>\n<hr />\n<p><strong>Efekt</strong> Mechaniczny mag odzyskuje zaklęcie, które już rzucił tego dnia. Musi poświęcić na to 1 godzinę swojego czasu działania lub 2 godziny, jeśli zaklęcie jest 3. rangi lub wyższej.</p>"
+                    "description": "<p><strong>Częstotliwość</strong> raz na 10 minut</p>\n<hr />\n<p><strong>Efekt</strong> Mechaniczna Belimarius odzyskuje zaklęcie, które rzuciła już tego dnia. Musi na to zużyć 1 godzinę swojego czasu działania lub 2 godziny w przypadku zaklęcia co najmniej 3. rangi.</p>"
                 }
             }
         },
         "Clockwork Serpent Spy": {
-            "name": "Mechaniczny Wężowy Szpieg",
-            "publicNotes": "<p>Inżynierowie, technolodzy i utalentowani mechanicy wykorzystują mechanicznych szpiegów – maleńkie, przypominające pająki konstrukcje zdolne do nagrywania i odtwarzania dźwięku – do potajemnego obserwowania swoich wrogów lub kradzieży tajemnic konkurencji. Ich smukłe ciała i delikatne elementy sprawiają, że nie nadają się one do walki; w rzeczywistości większość konstruktorów wyposaża mechanicznych szpiegów w mechanizm samozniszczenia, aby zapewnić, że ich działania nie będą mogły zostać powiązane z nimi.</p>\n<hr />\n<p>Skomplikowane, złożone maszyny, mechanizmy te są budowane z wielką starannością przez wysoko wykwalifikowanych inżynierów. Chociaż ich tworzenie wymaga pewnej dozy magii, są one przede wszystkim mechaniczne, wypełnione precyzyjnie dostrojonymi kołami zębatymi i sprężynami, które działają wspólnie.</p>\n<p>Solidna sprężyna główna w tym mechanizmie musi zostać nakręcona, aby zapewnić energię potrzebną do zasilania urządzenia. Niektóre większe mechanizmy zawierają szereg sprężyn dla różnych elementów, z których każdy wymaga nakręcenia. Twórca mechanizmu podczas jego budowy tworzy unikalny metalowy klucz; nakręcenie mechanizmu zazwyczaj polega na włożeniu klucza do tylnej części urządzenia i obróceniu go w kierunku zgodnym z ruchem wskazówek zegara. Większe mechanizmy wymagają większej siły do obrócenia klucza i zazwyczaj mają większe klucze, aby zapewnić większy moment obrotowy – niektóre z nich wymagają nawet zespołu osób do nakręcania, a nie jednej osoby. Programowanie mechanizmu wymaga zarówno klucza, jak i wiedzy niezbędnej do prawidłowego ustawienia programu, a informacje te są zazwyczaj zarezerwowane dla twórcy lub właściciela tego mechanizmu.</p>",
+            "name": "Mechaniczny Wąż Szpieg",
+            "publicNotes": "<p>Inżynierowie, znawcy techniki i obdarzeni smykałką do mechaniki czarodzieje wykorzystują mechanicznych szpiegów, by skrycie śledzić wrogów lub wykradać tajemnice konkurentów. Te maleńkie, podobne do pająków konstrukty potrafią nagrywać i odtwarzać dźwięk. Wątłe ciała i delikatne części sprawiają, że nie nadają się do walki. Większość konstruktorów wyposaża wręcz swoich szpiegów w mechanizm samozniszczenia, żeby nikt nie zdołał powiązać z nimi poczynań ich dzieł.</p>\n<hr />\n<p>Konstrukty mechaniczne to skomplikowane maszyny, które wybitni inżynierowie budują z wielką pieczołowitością. Choć przy ich tworzeniu korzysta się z odrobiny magii, sercem każdej maszyny jest mechanizm złożony z ciasno upakowanych, precyzyjnie zestrojonych przekładni i sprężyn.</p>\n<p>By dostarczyć maszynie energii do działania, trzeba nakręcić umieszczoną w niej mocną sprężynę napędową. Niektóre większe konstrukty mają osobne sprężyny do poruszania poszczególnymi kończynami. Każdą trzeba nakręcić z osobna. W trakcie budowy konstruktu twórca dorabia do niego niepowtarzalny metalowy klucz. Aby nakręcić maszynę, zwykle wystarczy włożyć klucz w otwór w jej plecach i przekręcić zgodnie z ruchem wskazówek zegara. W większych konstruktach obrócenie klucza wymaga więcej siły, dlatego zwykle mają większe klucze, które pozwalają uzyskać większy moment obrotowy. Niektóre są tak duże, że przy nakręcaniu może wspólnie pracować kilka osób. Do zaprogramowania konstruktu trzeba mieć klucz i wiedzieć, jak należycie ustawić program. Tę wiedzę zwykle zachowuje dla siebie twórca lub właściciel maszyny.</p>",
             "blurb": "Wariant mechanicznego szpiega",
             "items": {
                 "Sharpened Gear": {
-                    "name": "Zaostrzone Narzędzie"
+                    "name": "Zaostrzone Koło Zębate"
                 },
                 "Record Audio": {
                     "name": "Nagrywanie Dźwięku",
-                    "description": "<p>Mechaniczny szpieg rejestruje wszystkie dźwięki w promieniu @Template[emanation|distance:25]{25 stóp} na małym kamieniu szlachetnym o wartości 1 sztuki złota, wbudowanym w jego korpus. Mechaniczny szpieg może zarejestrować do 1 godziny dźwięku na jednym kamieniu szlachetnym. Po rozpoczęciu nagrywania nie można go przedwcześnie zatrzymać ani nagrać na kamieniu szlachetnym, który już zawiera nagranie.</p>\n<p>Niektórzy mechaniczni szpiedzy zawierają wiele kamieni szlachetnych, aby umożliwić serię nagrań. Ponieważ mechaniczni szpiedzy nie są inteligentni, należy im podawać proste polecenia dotyczące momentu rozpoczęcia nagrywania dźwięków. Mechaniczny szpieg potrafi rozróżniać różne rodzaje stworzeń, ale nie potrafi rozróżniać poszczególnych osobników.</p>\n<p>Szpieg może rozpocząć lub zatrzymać odtwarzanie nagranego dźwięku, wykonując jedną akcję. Wyjęcie kamienia szlachetnego z mechanicznego szpiega lub zamontowanie go do niego wymaga pomyślnego wyniku testu [[/act disable-device dc=14]]{ST 14 Złodziejstwo} na @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Unieszkodliwienie urządzenia}; w przypadku porażki klejnot pozostaje nieuszkodzony, ale wszelkie nagrane dźwięki zostają skasowane, a klejnot nadal nie może być użyty do wykonania kolejnego nagrania.</p>"
+                    "description": "<p>Mechaniczny szpieg nagrywa wszystkie dźwięki w promieniu @Template[emanation|distance:25]{25 stóp} na osadzonym w jego ciele małym klejnocie wartym 1 sz. Na jednym klejnocie mieści się do 1 godziny nagrania. Po rozpoczęciu nagrywania szpieg nie może go przedwcześnie zakończyć. Nie może też nagrywać na klejnocie, który zawiera już nagranie.</p>\n<p>Niektórzy mechaniczni szpiedzy mają kilka klejnotów, dzięki czemu mogą sporządzić serię nagrań. Mechaniczny szpieg nie jest inteligentny, więc wymaga prostych poleceń określających, kiedy zacząć nagrywać. Potrafi odróżniać rodzaje stworzeń, ale nie poszczególne osobniki.</p>\n<p>Szpieg może poświęcić jedną akcję na rozpoczęcie lub zatrzymanie odtwarzania nagrania. Wyjęcie lub zamontowanie klejnotu wymaga sukcesu w teście [[/act disable-device dc=14]]{Złodziejstwa o ST 14} w ramach akcji @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Unieszkodliwienie Urządzenia}. Przy porażce klejnot pozostaje nieuszkodzony, ale wszystkie dźwięki zostają skasowane i nadal nie można użyć go do kolejnego nagrania.</p>"
                 },
                 "Wind-Up": {
                     "name": "Nakręcanie",
-                    "description": "<p>24 godziny, [[/act disable-device dc=17]], tryb czuwania</p>\n<hr />\n<p>Aby mechanizm zegarowy mógł działać, musi zostać nakręcony unikalnym kluczem przez inną istotę. Zajmuje to 1 minutę. Po nakręceniu pozostaje on zdolny do działania przez określony czas, zazwyczaj 24 godziny, po czym staje się nieświadomy swojego otoczenia i nie może działać, dopóki nie zostanie ponownie nakręcony. Niektóre zdolności mechanizmów zegarowych wymagają, aby poświęciły część pozostałego im czasu operacyjnego. Nie mogą poświęcić więcej czasu, niż mają i natychmiast się wyłączają, gdy mają 0 pozostałego czasu. Jeśli nie jest wiadome, kiedy mechanizm zegarowy był ostatnio nakręcony, większość opiekunów nakręca wszystkie swoje mechanizmy o ustalonej porze, zazwyczaj o 8 rano.</p>\n<p>Mechanizm zegarowy, który ma wpis o trybie czuwania w swoim opisie nakręcania, może wejść w tryb czuwania jako czynność trwająca 3 akcje. Czas operacyjny nie zmniejsza się w trybie czuwania, a mechanizm może wyczuwać swoje otoczenie (z karą -2 do Percepcji). Nie może działać, z jednym wyjątkiem: gdy zauważy istotę, może opuścić tryb czuwania jako reakcję (rzucając na inicjatywę, jeśli to wymagane).</p>\n<p>Istota może spróbować @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Unieszkodliwić Urządzenie}, aby nakręcić mechanizm zegarowy w odwrotnym kierunku (z ST podanym w opisie nakręcania). Za każde udane wykonanie tej czynności, mechanizm traci 1 godzinę czasu operacyjnego. Można to zrobić nawet wtedy, gdy mechanizm jest w trybie czuwania.</p>"
+                    "description": "<p>24 godziny, [[/act disable-device dc=17]]{Złodziejstwo o ST 17}, tryb czuwania</p>\n<hr />\n<p>Aby konstrukt mechaniczny mógł działać, inna istota musi nakręcić go specjalnym kluczem. Zajmuje to 1 minutę. Po nakręceniu konstrukt działa przez podany czas, zwykle 24 godziny. Następnie przestaje postrzegać otoczenie i nie może działać do czasu ponownego nakręcenia. Niektóre zdolności zużywają część pozostałego czasu działania. Konstrukt nie może zużyć więcej czasu, niż mu zostało, i wyłącza się natychmiast, gdy pozostały czas działania spadnie do 0. Jeśli nie wiadomo, kiedy ostatnio go nakręcono, przyjmij, że większość opiekunów nakręca wszystkie swoje konstrukty o stałej porze, zwykle o 8 rano.</p>\n<p>Konstrukt, którego opis Nakręcania wspomina o trybie czuwania, może przejść w ten tryb w ramach aktywności za 3 akcje. W trybie czuwania jego czas działania nie maleje. Nadal postrzega otoczenie (z karą –2 do Percepcji). Jedynym działaniem, jakie może podjąć, jest reakcja wyjścia z trybu czuwania po wykryciu stworzenia (w razie potrzeby wykonuje wtedy rzut na inicjatywę).</p>\n<p>Stworzenie może spróbować wykonać akcję @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Unieszkodliwienie Urządzenia}, aby rozkręcić mechanizm (ST podano w opisie Nakręcania). Każdy sukces skraca czas działania konstruktu o 1 godzinę. Można to zrobić nawet w trybie czuwania.</p>"
                 },
                 "Self-Destruct": {
                     "name": "Samozniszczenie",
-                    "description": "<p>Mechaniczny szpieg musi wykorzystać tę reakcję, chyba że jego twórca zaprogramował go inaczej.</p>\n<p><strong>Wyzwalacz</strong> Punkty Wytrzymałości mechanicznego szpiega spadają do 0.</p>\n<hr />\n<p><strong>Efekt</strong> Szpieg rzuca się w popłochu i wydaje metaliczny krzyk, po którym następuje stały tykający dźwięk. Na początku swojej kolejnej tury zegarkowy szpieg eksploduje, zadając @Damage[1d12[piercing]|options:area-damage] obrażenia w @Template[emanation|distance:5]{promieniu 5 stóp} (@Check[reflex|dc:17|basic|options:area-effect] rzut obronny). Jego klejnot zostaje zniszczony, wraz z wszelkimi informacjami w nim zawartymi.</p>\n<p>Sąsiednia istota może anulować sekwencję samozniszczenia, wykonując pomyślnie test @Check[thievery|dc:17|traits:action:disable-a-device] na @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6].</p>"
+                    "description": "<p>Mechaniczny szpieg musi użyć tej reakcji, chyba że twórca wyraźnie zaprogramował go inaczej.</p>\n<p><strong>Wyzwalacz</strong> Liczba PW mechanicznego szpiega spada do 0.</p>\n<hr />\n<p><strong>Efekt</strong> Szpieg miota się i wydaje metaliczny krzyk, po którym rozlega się miarowe tykanie. W chwili, gdy miałaby się zacząć jego następna tura, mechaniczny szpieg wybucha, zadając @Damage[1d12[piercing]|options:area-damage] obrażeń w promieniu @Template[emanation|distance:5]{5 stóp} (@Check[reflex|dc:17|basic|options:area-effect]). Jego klejnot ulega zniszczeniu wraz ze wszystkimi zawartymi w nim informacjami.</p>\n<p>Sąsiadujące stworzenie może przerwać sekwencję samozniszczenia, odnosząc sukces w teście @Check[thievery|dc:17|traits:action:disable-a-device] w ramach akcji @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Unieszkodliwienie Urządzenia}.</p>"
                 },
                 "Bleeding Gash": {
                     "name": "Krwawiące Rozcięcie",
-                    "description": "<p>W przypadku trafienia krytycznego zaostrzonym narzędziem, mechaniczny wąż-szpieg zadaje również obrażenia @Damage[1d4[persistent,bleed]] (@Check[fortitude|dc:17] rzut obronny neguje dodatkowe obrażenia krwawienia).</p>"
+                    "description": "<p>Przy trafieniu krytycznym Atakiem zaostrzonym kołem zębatym mechaniczny wąż szpieg zadaje również @Damage[1d4[persistent,bleed]] obrażeń (udany rzut obronny @Check[fortitude|dc:17] zapobiega dodatkowym obrażeniom od krwawienia).</p>"
                 }
             }
         },
         "Dretch": {
             "name": "Dretch",
-            "publicNotes": "<p>Wśród najniższych i najsłabszych ze wszystkich demonów, dretchy są równie okrutne i bezlitosne jak ich potężniejsi bracia. Z radością wyładowują swoją frustrację na wszystkim, co jest słabsze od nich samych.</p>\n<p>Zrodzone z ludzkich dusz, demony te mają niejasno humanoidalny wygląd, z niezgrabnymi kończynami i obwisłą skórą zwisającą z ich ciał. Podobno jedna leniwa dusza o wystarczającej deprawacji i sile może spłodzić całą hordę tych stworzeń. Jednak jako słabsze demony, ich losem jest cierpienie z rąk potężniejszych drapieżników z Otchłani i tylko niewielka liczba dretchów kiedykolwiek udaje się osiągnąć coś więcej. Z tego powodu dretchy są dość uległe, gdy zostaną wezwane przez śmiertelników. Zazwyczaj zadowalają się pracą w warunkach, których niewielu innych przybyszów by zaakceptowało, chociaż nadal chętnie zwrócą się przeciwko nawet najbardziej życzliwym panom, którzy okażą choćby najmniejsze oznaki słabości.</p>\n<hr />\n<p>Śmiertelne dusze, które zostały wypaczone i zepsute przez grzech, czasami powstają w zaświatach jako demony. Te potężne i niszczycielskie potwory starają się szerzyć swój szczególny grzech, aby wypaczyć więcej dusz, zwiększając w ten sposób swoją liczbę i kontynuując cykl.</p>",
+            "publicNotes": "<p>Choć dretche należą do najniżej stojących i najsłabszych demonów, dorównują zaciekłością i okrucieństwem potężniejszym pobratymcom. Z radością wyładowują frustrację na wszystkim, co od nich słabsze.</p>\n<p>Te demony rodzą się z dusz gnuśnych istot. Mają z grubsza humanoidalną sylwetkę, niezgrabne kończyny i obwisłe fałdy skóry. Podobno jedna dostatecznie silna i zdeprawowana dusza leniwca może dać początek całej hordzie dretchów. Jako słabsze demony są skazane na cierpienie z łap potężniejszych drapieżców Otchłani i tylko nielicznym udaje się wyrwać z tej niedoli. Dlatego dretche przyzwane przez śmiertelników są wyjątkowo skore do współpracy. Zwykle chętnie pracują na warunkach, które zaakceptowałoby niewiele innych przybyszów z innych planów, choć z radością obrócą się nawet przeciwko najżyczliwszemu panu, gdy tylko okaże choćby cień słabości.</p>\n<hr />\n<p>Wypaczone i skażone grzechem dusze śmiertelników czasem odradzają się po śmierci jako demony. Te potężne, niszczycielskie czarty szerzą grzech, z którego same powstały, by wypaczać kolejne dusze. W ten sposób pomnażają swoje zastępy i cały cykl zaczyna się od nowa.</p>",
             "languagesDetails": "telepatia 100 stóp",
             "items": {
                 "Divine Innate Spells": {
@@ -158,28 +158,28 @@
                 },
                 "Sloth": {
                     "name": "Lenistwo",
-                    "description": "<p>Na początku każdej tury dretcha wykonaj rzut kostką [[/gmr 1d4 #Actions Regained]]{1k4}. Wynik to liczba akcji, które dretch odzyskuje w tej turze (maksymalnie 3).</p>\n<p>Efekty takie jak stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony} mogą dodatkowo zmniejszyć liczbę ich akcji.</p>"
+                    "description": "<p>Na początku każdej tury dretcha rzuć [[/gmr 1d4 #Odzyskane akcje]]{1k4}. Wynik określa liczbę akcji, które dretch odzyskuje w tej turze (maksymalnie 3).</p>\n<p>Efekty takie jak stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony} mogą dodatkowo zmniejszyć liczbę jego akcji.</p>"
                 },
                 "Cower": {
                     "name": "Skulenie",
-                    "description": "<p>Dretch stara się zrobić jak najmniejszy, chroniąc kończynami swoje witalne organy. Zyskuje premię okoliczności +4 do KP, ale otrzymuje karę -2 do rzutów ataku. Efekt ten trwa, dopóki dretch nie opuści swojej obecnej pozycji, nie stanie się @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}, lub nie zakończy efektu w ramach darmowej akcji.</p>"
+                    "description": "<p>Dretch kuli się jak najbardziej, osłaniając kończynami najważniejsze narządy. Zyskuje premię okolicznościową +4 do KP, ale ponosi karę –2 do rzutów na atak. Efekt trwa, dopóki dretch nie opuści swojej przestrzeni, nie zyska stanu @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} lub nie zakończy efektu akcją darmową.</p>"
                 },
                 "Frenzied Slashes": {
                     "name": "Szaleńcze Cięcia",
-                    "description": "<p>Dretch wykonuje trzy Ataki pazurami, każdy z karą -2, wszystkie wymierzone w ten sam cel. Kara za wielokrotne ataki dretcha nie zwiększa się, dopóki nie wykona wszystkich trzech ataków.</p>\n<p>Dretch zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} do początku swojej następnej tury.</p>"
+                    "description": "<p>Dretch wykonuje trzy Ataki pazurami przeciwko temu samemu stworzeniu, każdy z karą –2. Jego kara za wielokrotny atak wzrasta dopiero po wykonaniu wszystkich trzech ataków.</p>\n<p>Dretch zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} do początku swojej następnej tury.</p>"
                 },
                 "Vicious Criticals": {
                     "name": "Okrutne Trafienia Krytyczne",
-                    "description": "<p>A dretch makes the most of any weakness it finds. Whenever a dretch scores a critical hit with its claw Strike, the target takes an additional 1d6 persistent bleed damage.</p>"
+                    "description": "<p>Dretch bezwzględnie wykorzystuje każdą dostrzeżoną słabość. Za każdym razem, gdy dretch uzyska trafienie krytyczne Atakiem pazurem, cel otrzymuje dodatkowe 1k6 trwałych obrażeń od krwawienia.</p>"
                 }
             }
         },
         "Fallen Acolyte": {
             "name": "Upadły Akolita",
-            "blurb": "Ludzcy byli klerycy",
+            "blurb": "Ludzie, byli kapłani",
             "items": {
                 "Rusted (Broken) Full Plate": {
-                    "name": "Zardzewiała (Uszkodzona) Pełna Zbroja Płytowa",
+                    "name": "Zardzewiała Pełna Zbroja Płytowa (uszkodzona)",
                     "description": "<p>Pełna zbroja płytowa składa się z zazębiających się płyt, które okrywają niemal całe ciało stalowym pancerzem. Jest droga i ciężka, a jej prawidłowe założenie często wymaga czyjejś pomocy. Niewiele zbroi dorównuje jej jednak pod względem ochrony. Do zbroi dołączono zakładaną pod spód przeszywalnicę i parę rękawic.</p>"
                 },
                 "Cek9eHPYmF3GkfmO": {
@@ -193,7 +193,7 @@
         "Glutu": {
             "name": "Glutu",
             "publicNotes": "<p>Dzięki czci oddawanej władczyni demonów Goguncie bagnowidz boggardów otrzymał dar magii. Wykorzystuje swą moc, by władać wioską boggardów, trzymać jej mieszkańców w ryzach i planować najazdy na sąsiednie osady.</p>\n<hr />\n<p>Boggardy to agresywne humanoidalne płazy. Świetnie sobie radzą na bagnach, moczarach, a nawet w niektórych lasach deszczowych. Z jaj boggardów wylęgają się kijanki, które zaciekle rywalizują o pokarm, posuwając się nawet do pożerania rodzeństwa. Tym, które przeżyją, w ciągu 3 lat wyrastają ręce i nogi oraz rozwijają się płuca. W tym czasie młode uczą się podstaw łowiectwa, rzemiosła i wojaczki, czyli wszystkiego, co potrzebne do przetrwania w społeczności, w której rządzi prawo silniejszego. Na szczycie hierarchii większości plemion boggardów stoi potężny bagienny wieszcz władający złowrogą boską magią.</p>",
-            "blurb": "Męski wariant boggarda bagnowidza",
+            "blurb": "Boggard bagnowidz, samiec (wariant)",
             "speedsDetails": "bagienny bieg",
             "items": {
                 "Divine Prepared Spells": {
@@ -256,7 +256,7 @@
             "name": "Knurr Ragnulf",
             "items": {
                 "Rusty (Broken) Full Plate": {
-                    "name": "Zardzewiała (Uszkodzona) Pełna Zbroja Płytowa",
+                    "name": "Zardzewiała Pełna Zbroja Płytowa (uszkodzona)",
                     "description": "<p>Pełna zbroja płytowa składa się z zazębiających się płyt, które okrywają niemal całe ciało stalowym pancerzem. Jest droga i ciężka, a jej prawidłowe założenie często wymaga czyjejś pomocy. Niewiele zbroi dorównuje jej jednak pod względem ochrony. Do zbroi dołączono zakładaną pod spód przeszywalnicę i parę rękawic.</p>"
                 },
                 "o01ndzz2CTEgptbf": {
@@ -264,19 +264,19 @@
                 },
                 "Intimidating Strike": {
                     "name": "Zastraszający Atak",
-                    "description": "<p>Knurr wykonuje Atak wręcz, wykrzykując imię Xar-Azmaka. Jeśli trafi i zada obrażenia, cel otrzymuje @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}, lub @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2} w przypadku trafienia krytycznego.</p>"
+                    "description": "<p>Knurr ryczy imię Xar-Azmaka i wykonuje Atak wręcz. Jeśli trafi i zada obrażenia, cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1} (przy trafieniu krytycznym @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2}).</p>"
                 }
             }
         },
         "Meitremar": {
             "name": "Meitremar",
-            "blurb": "Mężczyzna kultysta Xar-Azmaka",
+            "blurb": "Człowiek, kultysta Xar-Azmaka",
             "items": {
                 "Divine Spontaneous Spells": {
                     "name": "Boskie Zaklęcia Spontaniczne"
                 },
                 "Demonic Bloodline Spells": {
-                    "name": "Demoniczne Zaklęcia Linii Krwi"
+                    "name": "Zaklęcia Demonicznej Linii Krwi"
                 },
                 "Create Undead": {
                     "name": "Stworzenie Nieumarłego",
@@ -338,41 +338,41 @@
                     "description": "<p>Na wybranym stworzeniu lub przedmiocie umieszczasz swój niepowtarzalny magiczny znak o powierzchni około 1 cala kwadratowego. Nie wyrządza to żadnej szkody. Znak może być widoczny lub niewidoczny. Możesz go ukryć lub uwidocznić, dotykając celu w ramach akcji Interakcja. Znak można zmyć lub zeskrobać w ciągu 5 minut. Na stworzeniu znak samoistnie zanika w ciągu tygodnia. Im wyższa ranga wzmocnionego zaklęcia, tym dłużej utrzymuje się znak.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Znak znika po 1 miesiącu.</p>\n<p><strong>Wzmocnienie (5. ranga)</strong> Znak znika po 1 roku.</p>\n<p><strong>Wzmocnienie (7. ranga)</strong> Znak nigdy nie zanika.</p>"
                 },
                 "Rusted (Broken) Breastplate": {
-                    "name": "Zardzewiały (Uszkodzony) Napierśnik",
+                    "name": "Zardzewiały Napierśnik (uszkodzony)",
                     "description": "<p>Choć ten rodzaj pancerza zwie się napierśnikiem, składa się z kilku części zbroi płytowej lub półpłytowej, które chronią tułów, klatkę piersiową, szyję, a czasem także biodra i podudzia. Odpowiednie rozmieszczenie płyt zapewnia część ochrony pełnej zbroi płytowej, a zarazem pozwala poruszać się swobodniej i szybciej.</p>"
                 },
                 "Tarnished Silver Religious Symbol (Xar-azmak)": {
-                    "name": "Zmatowiały Srebrny Symbol Religijny (Xar-azmak)",
+                    "name": "Zaśniedziały Srebrny Symbol Religijny (Xar-Azmak)",
                     "description": "<p>Ten kawałek drewna lub srebra zdobi wizerunek symbolizujący bóstwo. Niektóre osoby rzucające zaklęcia boskie, na przykład kapłani, mogą używać symbolu religijnego swojego bóstwa jako boskiego lokusu przy korzystaniu z wybranych zdolności i rzucaniu niektórych zaklęć. Aby użyć symbolu religijnego, musisz trzymać go w jednej ręce.</p>"
                 },
                 "Key": {
                     "name": "Klucz",
-                    "gmNote": "<p>key to chest in area <strong>E2</strong></p>"
+                    "gmNote": "<p>Klucz do skrzyni w obszarze <strong>E2</strong></p>"
                 },
                 "Wand of Create Food (Level 2)": {
-                    "name": "Różdżka Tworzenia Jedzenia (Poziom 2)",
-                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.Mt6ZzkVX8Q4xigFq]</p> <hr /> <p> Pałeczka ta ma około stopy długości i zawiera jedno zaklęcie. Wygląd zazwyczaj odnosi się do zawartego w niej zaklęcia.</p>\n<p><strong>Aktywacja</strong> Rzucanie Zaklęcia</p>\n<p><strong>Częstotliwość</strong> raz na dzień, plus przeciążenie</p>\n<hr />\n<p><strong>Efekt</strong> Rzucasz zaklęcie na wskazanym poziomie.</p>\n<p><strong>Wymagania rzemieślnicze</strong> Możliwość rzucenia zaklęcia o określonej randze.</p>\n<hr />\n<p><em>Uwaga: Aby stworzyć zwój lub Różdżka określonego Zaklęcia, przeciągnij Zaklęcie z kompendium lub przeglądarki kompendiów do ekwipunku BG, BN lub aktora łupów.</em></p>"
+                    "name": "Różdżka Stworzenia Żywności (Poziom 2)",
+                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.Mt6ZzkVX8Q4xigFq]{Stworzenie Żywności}</p><hr /><p>Ta pałeczka ma około stopy długości i zawiera jedno zaklęcie. Jej wygląd zwykle nawiązuje do zaklęcia, które w niej zamknięto.</p>\n<p><strong>Aktywacja</strong> Rzuć Zaklęcie</p>\n<p><strong>Częstotliwość</strong> raz dziennie oraz po przeciążeniu</p>\n<hr />\n<p><strong>Efekt</strong> Rzucasz zaklęcie wskazanej rangi.</p>\n<p><strong>Wymagania przy wytwarzaniu</strong> Zapewnij jedno rzucenie zaklęcia wskazanej rangi.</p>\n<hr />\n<p><em>Aby utworzyć zwój lub różdżkę z wybranym zaklęciem, przeciągnij to zaklęcie z kompendium lub przeglądarki kompendiów do ekwipunku postaci gracza, BN lub aktora typu Łup.</em></p>"
                 },
                 "Wand of Restoration (Level 2)": {
                     "name": "Różdżka Odnowy (Poziom 2)",
-                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.SnaLVgxZ9ryUFmUr]</p> <hr /> <p> Pałeczka ta ma około stopy długości i zawiera jedno zaklęcie. Wygląd zazwyczaj odnosi się do zawartego w niej zaklęcia.</p>\n<p><strong>Aktywacja</strong> Rzucanie Zaklęcia</p>\n<p><strong>Częstotliwość</strong> raz na dzień, plus przeciążenie</p>\n<hr />\n<p><strong>Efekt</strong> Rzucasz zaklęcie na wskazanym poziomie.</p>\n<p><strong>Wymagania rzemieślnicze</strong> Możliwość rzucenia zaklęcia o określonej randze.</p>\n<hr />\n<p><em>Uwaga: Aby stworzyć zwój lub Różdżka określonego Zaklęcia, przeciągnij Zaklęcie z kompendium lub przeglądarki kompendiów do ekwipunku BG, BN lub aktora łupów.</em></p>"
+                    "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.SnaLVgxZ9ryUFmUr]{Odnowa}</p><hr /><p>Ta pałeczka ma około stopy długości i zawiera jedno zaklęcie. Jej wygląd zwykle nawiązuje do zaklęcia, które w niej zamknięto.</p>\n<p><strong>Aktywacja</strong> Rzuć Zaklęcie</p>\n<p><strong>Częstotliwość</strong> raz dziennie oraz po przeciążeniu</p>\n<hr />\n<p><strong>Efekt</strong> Rzucasz zaklęcie wskazanej rangi.</p>\n<p><strong>Wymagania przy wytwarzaniu</strong> Zapewnij jedno rzucenie zaklęcia wskazanej rangi.</p>\n<hr />\n<p><em>Aby utworzyć zwój lub różdżkę z wybranym zaklęciem, przeciągnij to zaklęcie z kompendium lub przeglądarki kompendiów do ekwipunku postaci gracza, BN lub aktora typu Łup.</em></p>"
                 },
                 "bgQMWH9nQHUERk88": {
                     "name": "Kilof"
                 },
                 "Reach Spell": {
                     "name": "Zaklęcie Zasięgowe",
-                    "description": "<p>Jeśli następną akcją Meitremara w tej turze jest rzucenie zaklęcia o określonym zasięgu, zwiększa on zasięg tego zaklęcia o 30 stóp (lub zwiększa zasięg zaklęcia dotykowego do 30 stóp).</p>"
+                    "description": "<p>Jeśli następną akcją Meitremara w tej turze jest rzucenie zaklęcia o określonym zasięgu, zwiększa on zasięg tego zaklęcia o 30 stóp (w przypadku zaklęcia dotykowego zwiększa zasięg do 30 stóp).</p>"
                 },
                 "Signature Spell": {
                     "name": "Zaklęcie Popisowe",
-                    "description": "<p>Meitremar może dowolnie wzmacniać zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs].</p>"
+                    "description": "<p>Meitremar może dowolnie wzmacniać zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Leczenie}.</p>"
                 }
             }
         },
         "Ordwi": {
             "name": "Ordwi",
-            "blurb": "Kobieta, kapłanka Caydena Caileana",
+            "blurb": "Ludzka kapłanka Caydena Caileana",
             "items": {
                 "Divine Prepared Spells": {
                     "name": "Boskie Zaklęcia Przygotowane"
@@ -426,51 +426,51 @@
                 },
                 "Healing Hands": {
                     "name": "Uzdrawiające Dłonie",
-                    "description": "<p>Kiedy Ordwi rzuca @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs], wykonuje rzut 1k10 zamiast k8.</p>"
+                    "description": "<p>Gdy Ordwi rzuca zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Leczenie}, zamiast każdej kości k8 rzuca 1k10.</p>"
                 }
             }
         },
         "Primordial Envy": {
             "name": "Pierwotna Zazdrość",
-            "publicNotes": "<p>Pierwotna zazdrość najczęściej występuje w podziemnych ruinach w Edasseril. Napędza ją głód magii, którą wysysa z każdego źródła, z którym może się zetknąć. Głód ten mogą wykorzystać sprytni poszukiwacze przygód, którzy zwabią ją potężną magią niszczycielską. Pierwotna zazdrość jest jednym z najbardziej defensywnych grzechów i ma tendencję do nakładania na siebie zaklęć Odpychania, aby zarówno zwiększyć swoją odporność, jak i wzmocnić swoje ataki.</p>\n<hr />\n<p>Ruiny Thassilonu zawierają liczne źródła surowej mocy magicznej, które zostały utracone lub zapomniane. Ponieważ wiele z tych źródeł jest przesiąkniętych grzeszną energią duszy, wykorzystywaną przez władców runicznych do wzmocnienia swojej mocy, niektóre z nich „psują się”, tworząc grzeszny szlam – brudną wydzielinę, która rozwija się w prymitywną świadomość opartą na emocjach związanych z grzechem.</p>\n<h2>Inne Szlamy Grzechu</h2>\n<p>Pierwotna zazdrość jest najmniej niebezpiecznym szlamem grzechu. Połyskująca duma przyciąga ofiary, a następnie przeklina je nadmiernym i wybujałym ego, które często prowadzi do ich śmierci. Skostniałe lenistwo sprawia, że ofiary pogrążają się w letargu, aż umierają z głodu, a lśniąca chciwość więzi poszukiwaczy skarbów w skorupach z metali szlachetnych. Słodki zapach pełzającej żądzy urzeka ofiary ich najgłębszymi pragnieniami, rozpraszając je, gdy się żywi. Jednak najstraszniejsze z grzechów to żarłoczny gniew, który żywi się wybuchami niszczycielskiej energii, oraz zjełczała obżarstwo, które pochłania dusze i pozostawia ciała jako śmiercionośne nieumarłe istoty.</p>",
-            "allSavesBonus": "-2 statusu przeciwko wywoływaniu i nekromancji",
-            "sensesDetails": "wyczucie magii (precyzyjny) 30 stóp",
+            "publicNotes": "<p>Pierwotną zazdrość najczęściej spotyka się w podziemnych ruinach na terenie Edasseril. Łaknie magii i wysysa ją z każdego źródła, z którym się zetknie. Sprytni poszukiwacze przygód potrafią obrócić ten głód na swoją korzyść, wabiąc ją potężną niszczycielską magią. Spośród szlamów grzechu pierwotna zazdrość szczególnie dba o własną obronę. Nakłada na siebie kolejne zaklęcia ze szkoły odpychania, by zwiększyć swoją wytrzymałość i wzmocnić ataki.</p>\n<hr />\n<p>W ruinach Thassilonu kryją się liczne zaginione lub zapomniane źródła czystej mocy magicznej. Wiele z nich przesiąkło skażoną grzechem energią dusz, którą władcy run wykorzystywali do pomnażania własnej potęgi. Niektóre z tych źródeł z czasem „kwaśnieją” i przeistaczają się w szlam grzechu. W tej cuchnącej mazi rodzą się zaczątki świadomości, którą kształtuje emocja leżąca u podłoża danego grzechu.</p>\n<h2>Inne szlamy grzechu</h2>\n<p>Pierwotna zazdrość jest najmniej niebezpiecznym szlamem grzechu. Lśniąca pycha wabi ofiary swą migotliwą postacią, po czym obkłada je klątwą, która rozbudza w nich wygórowane mniemanie o sobie i żądzę rywalizacji. Zwykle przypłacają to życiem. Skorupiaste lenistwo pogrąża ofiary w letargu, aż umrą z głodu, a połyskliwa chciwość więzi niedoszłych zdobywców skarbów w skorupach ze szlachetnych metali. Słodkie wonie pełzającej żądzy omamiają ofiary wizjami ich najskrytszych pragnień i odwracają ich uwagę, gdy szlam żeruje. Najstraszniejsze ze wszystkich są jednak żarłoczny gniew, który zdobywa pokarm za pomocą wybuchów niszczycielskiej energii, oraz zjełczałe obżarstwo, które pożera dusze, a pozostawione ciała zmienia w śmiercionośnych nieumarłych.</p>",
+            "allSavesBonus": "kara statusowa –2 do rzutów obronnych przeciwko wywoływaniu i nekromancji",
+            "sensesDetails": "wyczucie magii (precyzyjne) 30 stóp",
             "items": {
                 "Pseudopod": {
                     "name": "Nibynóżka"
                 },
                 "Magic Sense": {
                     "name": "Wyczucie Magii",
-                    "description": "<p>Pierwotna zazdrość pozwala wykrywać magiczne aury, przedmioty i rzucających zaklęcia w promieniu 30 stóp.</p>"
+                    "description": "<p>Pierwotna zazdrość potrafi wykrywać magiczne aury, magiczne przedmioty i czarujących w promieniu 30 stóp.</p>"
                 },
                 "-2 Status Vs. Evocation and Necromancy": {
-                    "name": "-2 statusu przeciwko wywoływaniu i nekromancji"
+                    "name": "Kara statusowa –2 do rzutów obronnych przeciwko wywoływaniu i nekromancji"
                 },
                 "Confiscate Spell": {
                     "name": "Konfiskata Zaklęcia",
-                    "description": "<p><strong>Wyzwalacz</strong> Istota znajdująca się w odległości do 30 stóp, którą pierwotna zazdrość może wyczuć, rzuca zaklęcie.</p>\n<hr />\n<p><strong>Efekt</strong> Powierzchnia pierwotnej zazdrości mieni się kalejdoskopem kolorów, które rozświetlają wywołujące ją stworzenie. Pierwotna zazdrość próbuje przeciwdziałać zaklęciu, z modyfikatorem przeciwdziałania [[/r 1d20+12 #Counteract]]{+12}. W przypadku powodzenia zaklęcie zostaje zneutralizowane, a pierwotna zazdrość zyskuje [[/br 2d6 #Temp HP]] tymczasowych Punktów Wytrzymałości.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie w promieniu 30 stóp, które pierwotna zazdrość może wyczuć, rzuca zaklęcie.</p>\n<hr />\n<p><strong>Efekt</strong> Powierzchnia pierwotnej zazdrości mieni się feerią barw, a jej blask oświetla stworzenie, które wyzwoliło reakcję. Pierwotna zazdrość próbuje przeciwdziałać zaklęciu z modyfikatorem przeciwdziałania [[/r 1d20+12 #Przeciwdziałanie]]{+12}. Przy sukcesie niweczy zaklęcie i zyskuje [[/br 2d6 #Tymczasowe PW]] tymczasowych PW.</p>"
                 },
                 "Spell Drain": {
                     "name": "Wysysanie Zaklęć",
-                    "description": "<p>The primordial envy attempts to drain magic from a spellcasting creature that it has @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}. The spellcasting creature must attempt a @Check[will|dc:20|options:damaging-effect,inflicts:stupefied] save.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected and is temporarily immune to Spell Drain for 24 hours.</p>\n<p><strong>Success</strong> The creature takes @Damage[1d6[mental]] damage.</p>\n<p><strong>Failure</strong> The creature takes @Damage[2d6[mental]] damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} for 1 hour.</p>\n<p><strong>Critical Failure</strong> As failure, but one of the creature's uncast spells or unused spell slots is lost, as if they had cast it. The spell or slot lost is one of the highest-rank spells the creature can cast, determined randomly if multiple prepared spells are available. If a cantrip is drained, the spellcaster loses access to that cantrip for 10 minutes. The primordial envy becomes @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Przyspieszony} 1 for 1 round, and can use the extra action to Stride or Strike.</p>"
+                    "description": "<p>Pierwotna zazdrość próbuje wyssać magię ze stworzenia zdolnego do rzucania zaklęć, które trzyma w stanie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}. Stworzenie musi wykonać rzut obronny @Check[will|dc:20|options:damaging-effect,inflicts:stupefied].</p><hr /><p><strong>Krytyczny Sukces</strong> Efekt nie wpływa na stworzenie. Zyskuje ono tymczasową niewrażliwość na Wysysanie Zaklęć na 24 godziny.</p>\n<p><strong>Sukces</strong> Stworzenie otrzymuje @Damage[1d6[mental]] obrażeń.</p>\n<p><strong>Porażka</strong> Stworzenie otrzymuje @Damage[2d6[mental]] obrażeń i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} na 1 godzinę.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale stworzenie traci też jedno nierzucone zaklęcie lub jedną niewykorzystaną komórkę zaklęcia, tak jakby rzuciło zaklęcie. Stworzenie traci zaklęcie lub komórkę najwyższej dostępnej mu rangi. Jeśli przygotowało kilka zaklęć tej rangi, wybierz jedno losowo. W przypadku wyssania sztuczki czarujący traci do niej dostęp na 10 minut. Pierwotna zazdrość zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Przyspieszony} 1 na 1 rundę i może wykorzystać dodatkową akcję na Bieg lub Atak.</p>"
                 }
             }
         },
         "Rushing Waters": {
             "name": "Rwące Wody",
-            "disable": "<p>@Check[thievery|dc:20] (ekspert), aby zetrzeć ukryte runy z sufitu, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (2. ranga, ST przeciwdziałania 18), aby przeciwdziałać pułapce.</p>",
-            "reset": "<p>Magia odnawia się w ciągu 10 minut, po czym zostaje ponownie naładowana i jest gotowa do ponownej aktywacji.</p>",
+            "disable": "<p>@Check[thievery|dc:20] (ekspert), aby zatrzeć ukryte runy na suficie, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (2. ranga, ST przeciwdziałania 18), aby przeciwdziałać pułapce.</p>",
+            "reset": "<p>Magia odnawia się przez 10 minut. Po tym czasie pułapka jest naładowana i znów gotowa do działania.</p>",
             "stealth": "<p>(trening)</p>",
-            "descriptionHazard": "<p>Strumyki wody zaczynają spływać z kręgu kamieni i gromadzić się w rosnącej kałuży pośrodku.</p>",
+            "descriptionHazard": "<p>Spomiędzy kamieni tworzących krąg zaczynają płynąć strużki wody. Pośrodku kręgu zbierają się w coraz większą kałużę.</p>",
             "items": {
                 "Spherical Deluge": {
                     "name": "Sferyczny Potop",
-                    "description": "<p><strong>Trigger</strong> A creature enters the area south of the ring of stones marked on the map</p><hr /><p><strong>Effect</strong> A deluge of water rises up from the ring of stones, then flows forcefully down the passageway to drain into the pit at area <strong>F1b</strong>. Large and smaller creatures in the water's path must attempt a @Check[fortitude|dc:20|options:area-effect,damaging-effect,forced-movement,inflicts:prone] save. The rushing waters vanish instantly upon striking the pit floor, but do leave everything down there sopping wet.</p><hr /><p><strong>Critical Success</strong> The creature withstands the force of the rushing waters and is unaffected.</p>\n<p><strong>Success</strong> The creature takes @Damage[1d10[bludgeoning]|options:area-damage] damage as the rushing waters slam them into a cave wall.</p>\n<p><strong>Failure</strong> The creature is knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} by the rushing waters, takes @Damage[(1d10+6)[bludgeoning]|options:area-damage] damage, and is pushed by the water to the spiky pit trap and triggers the trap.</p>\n<p><strong>Critical Failure</strong> As failure, but the creature can't attempt to @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycenie Krawędzi} if they fall into the spiky pit trap.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie wchodzi na oznaczony na mapie obszar na południe od kamiennego kręgu.</p><hr /><p><strong>Efekt</strong> Z kamiennego kręgu tryska ogromna masa wody, która z impetem wdziera się w korytarz i spływa do dołu w obszarze <strong>F1b</strong>. Duże i mniejsze stworzenia na drodze wody muszą wykonać rzut obronny @Check[fortitude|dc:20|options:area-effect,damaging-effect,forced-movement,inflicts:prone]. Rwące wody znikają w chwili uderzenia o dno dołu, pozostawiając jednak wszystko na dole doszczętnie przemoczone.</p><hr /><p><strong>Krytyczny Sukces</strong> Stworzenie opiera się naporowi rwących wód i nie odczuwa ich skutków.</p>\n<p><strong>Sukces</strong> Rwące wody ciskają stworzeniem o ścianę jaskini, zadając mu @Damage[1d10[bludgeoning]|options:area-damage] obrażeń.</p>\n<p><strong>Porażka</strong> Rwące wody zwalają stworzenie z nóg, przez co zyskuje ono stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, otrzymuje @Damage[(1d10+6)[bludgeoning]|options:area-damage] obrażeń i zostaje zepchnięte na skraj Dołu z Kolcami, wyzwalając pułapkę.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale jeśli stworzenie wpadnie do Dołu z Kolcami, nie może próbować wykonać akcji @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycenie Krawędzi}.</p>"
                 }
             }
         },
         "Rust Zombie": {
-            "name": "Rdzawe Zombie",
+            "name": "Rdzawy Zombie",
             "publicNotes": "<p>Zombie plagi są nosicielami straszliwych chorób zakaźnych.</p>\n<hr />\n<p>Jedynym pragnieniem zombi jest pożeranie żywych. Ci bezmyślni zwiastuni śmierci niestrudzenie wloką się naprzód i tylko zniszczenie może ich powstrzymać.</p>",
             "hpDetails": "leczenie pustką",
             "items": {
@@ -491,41 +491,41 @@
                 },
                 "Rust Creep": {
                     "name": "Rdzawa Entropia",
-                    "description": "<p>U osób dotkniętych rdzawą entropią rozwijają się dokuczliwe, rdzawe siniaki na skórze. Cierpią one na bóle całego ciała, podobne do tych, które można odczuwać po wyczerpującym treningu. W miarę postępu dolegliwości, ich ciała, a także odzież i przedmioty, które noszą lub ze sobą mają, ulegają coraz większemu rozpadowi. Choroba kończy się bolesną śmiercią. Jeśli postać skutecznie oprze się zarażeniu rdzawą entropią lub wyzdrowieje z jej przypadku, staje się tymczasowo niewrażliwa na przyszłe infekcje tej choroby na 24 godziny.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:15]</p>\n<p><strong>Etap 1</strong> –1 kara statusu do testów Atletyki (1 dzień)</p>\n<p><strong>Etap 2</strong> jak etap 1 (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 dzień)</p>\n<p><strong>Etap 4</strong> Osłabiony 1 i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}, a także każda zbroja, odzież i przedmioty, które nosisz, a które mają poziom równy lub niższy od poziomu choroby, stają się Popsute, gdy rozkład się na nie przenosi (1 dzień; zniszczone przedmioty pozostają zniszczone)</p>\n<p><strong>Etap 5</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (1 dzień)</p>\n<p><strong>Etap 6</strong> Nieprzytomny (1 dzień)</p>\n<p><strong>Etap 7</strong> Śmierć</p>"
+                    "description": "<p>Na skórze chorych na rdzawą entropię pojawiają się bolesne siniaki w kolorze rdzy. Całe ciało boli ich jak po długim treningu. W miarę postępu choroby ich ciała, a także noszone przez nich ubrania i przedmioty, stopniowo się rozpadają, aż chorzy umierają w męczarniach. Postać, która oprze się zakażeniu rdzawą entropią lub z niej wyzdrowieje, zyskuje tymczasową niewrażliwość na ponowne zakażenie na 24 godziny.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:15]</p>\n<p><strong>Etap 1</strong> kara statusowa –1 do testów Atletyki (1 dzień)</p>\n<p><strong>Etap 2</strong> jak etap 1 (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 dzień)</p>\n<p><strong>Etap 4</strong> Osłabiony 1 i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}. Rozkład obejmuje też noszony przez ciebie pancerz, odzież i przedmioty. Wszystkie elementy tego wyposażenia o poziomie równym poziomowi choroby lub niższym otrzymują stan Popsuty (1 dzień, popsute przedmioty pozostają popsute)</p>\n<p><strong>Etap 5</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (1 dzień)</p>\n<p><strong>Etap 6</strong> Nieprzytomny (1 dzień)</p>\n<p><strong>Etap 7</strong> śmierć</p>"
                 }
             }
         },
         "Rusted Cage Trap": {
-            "name": "Zardzewiała Klatka Pułapka",
-            "disable": "<p>@Check[thievery|dc:13], aby nieszkodliwie uruchomić pułapkę poprzez naciskanie płyty wyzwalającej, @Check[thievery|dc:20], aby ustabilizować płytę naciskową, tak aby nie została uruchomiona, lub @Check[athletics|dc:20], aby @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Uwolnić} się z klatki lub @UUID[Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx]{Siłowo otworzyć} klatkę po jej upadku</p>",
-            "reset": "<p>Mechanizm ręcznego resetowania tej pułapki znajduje się w obszarze <strong>D15</strong>.</p>",
-            "descriptionHazard": "<p>Zardzewiała klatka osadzona w suficie opada z brzękiem, próbując uwięzić stworzenie, które nadepnęło na płytkę naciskową pośrodku pomieszczenia.</p>",
+            "name": "Pułapka z Zardzewiałą Klatką",
+            "disable": "<p>@Check[thievery|dc:13], aby bezpiecznie uruchomić pułapkę, lekko trącając płytę naciskową, @Check[thievery|dc:20], aby unieruchomić płytę i zapobiec uruchomieniu pułapki, lub @Check[athletics|dc:20], aby po opadnięciu klatki wykonać akcję @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Uwolnienie} lub @UUID[Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx]{Siłowe Otwarcie} klatki.</p>",
+            "reset": "<p>Mechanizm służący do ręcznego przywracania pułapki do stanu gotowości znajduje się w obszarze <strong>D15</strong>.</p>",
+            "descriptionHazard": "<p>Zardzewiała klatka ukryta w suficie opada z łoskotem na stworzenie, które nadepnie na płytę naciskową pośrodku pomieszczenia, i może uwięzić je w środku.</p>",
             "items": {
                 "Slam Down": {
                     "name": "Powalający Cios",
-                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie przechodzi pod klatką i naciska na płytkę naciskową.</p>\n<hr />\n<p><strong>Efekt</strong> Klatka opada z sufitu, aby uwięzić wywołujące ją stworzenie, które musi wykonać rzut obronny @Check[reflex|dc:17|traits:damaging-effect].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Stworzenie unika pułapki i wraca do miejsca, z którego właśnie wyszło, zamiast wejść do przestrzeni pułapki.</p>\n<p><strong>Sukces</strong> Jak w przypadku krytycznego sukcesu, ale pułapka powoduje uderzenie z boku i zadaje stworzeniu obrażenia @Damage[(1d6+3)[bludgeoning]], gdy potyka się ono do tyłu.</p>\n<p><strong>Porażka</strong> Pułapka spada na wywołujące ją stworzenie. Stworzenie średniej wielkości lub mniejsze zostaje uwięzione w klatce ([[/act escape dc=20]]). Duże lub większe stworzenie otrzymuje @Damage[(2d6+5)[bludgeoning]] obrażeń i zostaje @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócone}, gdy klatka odbija się od ciała stworzenia, ulegając przy tym zniszczeniu.</p>\n<p><strong>Krytyczna Porażka</strong> Tak jak w przypadku porażki, ale Średnie lub mniejsze stworzenie również zostaje poddane atakowi klatki, przewrócone, a następnie otrzymuje @Damage[(2d6+5)[bludgeoning]] obrażeń i zostaje @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomione} przez klatkę, która ląduje na jego kończynie.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie przechodzi pod klatką i staje na płycie naciskowej.</p>\n<hr />\n<p><strong>Efekt</strong> Klatka spada z sufitu, by uwięzić stworzenie, które wyzwoliło pułapkę. Musi ono wykonać rzut obronny @Check[reflex|dc:17|traits:damaging-effect].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Stworzenie unika pułapki i zamiast wejść w jej przestrzeń, wraca do przestrzeni, którą właśnie opuściło.</p>\n<p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale gdy stworzenie cofa się chwiejnym krokiem, spadająca klatka zahacza o nie i zadaje mu @Damage[(1d6+3)[bludgeoning]] obrażeń.</p>\n<p><strong>Porażka</strong> Klatka spada na stworzenie, które wyzwoliło pułapkę. Średnie lub mniejsze stworzenie zostaje uwięzione w klatce ([[/act escape dc=20]]). Duże lub większe stworzenie otrzymuje @Damage[(2d6+5)[bludgeoning]] obrażeń i pada na ziemię, zyskując stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Klatka odbija się od jego ciała i ulega przy tym zniszczeniu.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale klatka uderza również w Średnie lub mniejsze stworzenie, nadając mu stan Przewrócony. Następnie spada mu na kończynę, zadając @Damage[(2d6+5)[bludgeoning]] obrażeń i nadając stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony}.</p>"
                 }
             }
         },
         "Rusted Door": {
             "name": "Zardzewiałe Drzwi",
-            "disable": "<p>@Check[thievery|dc:18], aby zniszczyć ukryte runy, które umożliwiają aktywację pułapki, lub @Check[religion|dc:21], aby złożyć modlitwy do nie-złego bóstwa, aby przełamać starożytny wpływ Xar-Azmaka.</p>",
-            "reset": "<p>Zardzewiałe drzwi resetują się automatycznie po 1 rundzie.</p>",
+            "disable": "<p>@Check[thievery|dc:18], aby zatrzeć ukryte runy uruchamiające pułapkę, lub @Check[religion|dc:21], aby modlitwą do bóstwa, które nie jest złe, przełamać pradawny wpływ Xar-Azmaka.</p>",
+            "reset": "<p>Zardzewiałe drzwi samoczynnie odzyskują gotowość do działania po upływie 1 rundy.</p>",
             "stealth": "<p>(trening)</p>",
-            "descriptionHazard": "<p>Od drzwi odłamują się kawałki rdzy, które osadzają się na ciele i ubraniach każdego, kto próbuje otworzyć lub wyrządzić obrażenia drzwiom.</p>",
+            "descriptionHazard": "<p>Z drzwi wyrastają ostre płatki rdzy. Kruszą się i przywierają do skóry oraz ubrań każdego, kto próbuje otworzyć lub uszkodzić drzwi.</p>",
             "items": {
                 "Inflict Rust Creep": {
                     "name": "Wywołanie Rdzawej Entropii",
-                    "description": "<p><strong>Wyzwalacz</strong> Osoba nieoddająca czci Xar-Azmakowi próbuje otworzyć drzwi lub powoduje obrażenia na nich poprzez Atak wręcz.</p><hr /><p><strong>Efekt</strong> Wyzwalająca istota jest narażona na działanie rdzy, ponieważ zardzewiałe plamy na drzwiach wydają się wydzielać rdzawoczerwone macki energii, które dziwnie delikatnie ocierają się o odsłoniętą skórę.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Ktoś, kto nie jest wyznawcą Xar-Azmaka, próbuje otworzyć drzwi lub zadaje im obrażenia Atakiem wręcz.</p><hr /><p><strong>Efekt</strong> Stworzenie, które wyzwoliło pułapkę, zostaje narażone na zakażenie rdzawą entropią. Z plam rdzy na drzwiach zdają się wypełzać smugi rdzawoczerwonej energii, które z osobliwą delikatnością ocierają się o odsłoniętą skórę.</p>"
                 },
                 "Rust Creep": {
                     "name": "Rdzawa Entropia",
-                    "description": "<p>U osób dotkniętych rdzawą entropią rozwijają się dokuczliwe, rdzawe siniaki na skórze. Cierpią one na bóle całego ciała, podobne do tych, które można odczuwać po wyczerpującym treningu. W miarę postępu dolegliwości, ich ciała, a także odzież i przedmioty, które noszą lub ze sobą mają, ulegają coraz większemu rozpadowi. Choroba kończy się bolesną śmiercią. Jeśli postać skutecznie oprze się zarażeniu rdzawą entropią lub wyzdrowieje z jej przypadku, staje się tymczasowo niewrażliwa na przyszłe infekcje tej choroby na 24 godziny.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:15]</p>\n<p><strong>Etap 1</strong> –1 kara statusu do testów Atletyki (1 dzień)</p>\n<p><strong>Etap 2</strong> jak etap 1 (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 dzień)</p>\n<p><strong>Etap 4</strong> Osłabiony 1 i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}, a także każda zbroja, odzież i przedmioty, które nosisz, a które mają poziom równy lub niższy od poziomu choroby, stają się Popsute, gdy rozkład się na nie przenosi (1 dzień; zniszczone przedmioty pozostają zniszczone)</p>\n<p><strong>Etap 5</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (1 dzień)</p>\n<p><strong>Etap 6</strong> Nieprzytomny (1 dzień)</p>\n<p><strong>Etap 7</strong> Śmierć</p>"
+                    "description": "<p>Na skórze chorych na rdzawą entropię pojawiają się bolesne siniaki w kolorze rdzy. Całe ciało boli ich jak po długim treningu. W miarę postępu choroby ich ciała, a także noszone przez nich ubrania i przedmioty, stopniowo się rozpadają, aż chorzy umierają w męczarniach. Postać, która oprze się zakażeniu rdzawą entropią lub z niej wyzdrowieje, zyskuje tymczasową niewrażliwość na ponowne zakażenie na 24 godziny.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:15]</p>\n<p><strong>Etap 1</strong> kara statusowa –1 do testów Atletyki (1 dzień)</p>\n<p><strong>Etap 2</strong> jak etap 1 (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 dzień)</p>\n<p><strong>Etap 4</strong> Osłabiony 1 i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}. Rozkład obejmuje też noszony przez ciebie pancerz, odzież i przedmioty. Wszystkie elementy tego wyposażenia o poziomie równym poziomowi choroby lub niższym otrzymują stan Popsuty (1 dzień, popsute przedmioty pozostają popsute)</p>\n<p><strong>Etap 5</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (1 dzień)</p>\n<p><strong>Etap 6</strong> Nieprzytomny (1 dzień)</p>\n<p><strong>Etap 7</strong> śmierć</p>"
                 }
             }
         },
         "Rustsworn Initiate": {
-            "name": "Rdzawy Akolita",
+            "name": "Nowicjusz Zaprzysiężonych Rdzy",
             "blurb": "Człowiek, kultysta",
             "items": {
                 "PM94uqOyI3X2qPcU": {
@@ -536,20 +536,20 @@
                 },
                 "Gang Up": {
                     "name": "Osaczenie",
-                    "description": "<p>Wróg jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec ataków wręcz Rdzawych Akolitów z powodu flankowania, o ile wróg ten znajduje się zarówno w zasięgu ich, jak i ich sojuszników.</p>"
+                    "description": "<p>Dopóki wróg znajduje się w zasięgu zarówno nowicjusza Zaprzysiężonych Rdzy, jak i jego sojusznika, z powodu flankowania ma stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec ataków wręcz nowicjusza.</p>"
                 }
             }
         },
         "Rusty Floor Spikes": {
-            "name": "Zardzewiałe Kolce Podłogowe",
-            "disable": "<p>@Check[thievery|dc:18] (wytrenowane) w celu wyłączenia płytek naciskowych.</p>",
-            "reset": "<p>Obróć koło resetujące we wschodniej stacji strażniczej (obszar <strong>C8b</strong>).</p>",
+            "name": "Zardzewiałe Kolce w Podłodze",
+            "disable": "<p>@Check[thievery|dc:18] (trening), aby unieszkodliwić płyty naciskowe.</p>",
+            "reset": "<p>Obróć koło przywracające pułapkę do stanu gotowości we wschodniej strażnicy wewnętrznej (obszar <strong>C8b</strong>).</p>",
             "stealth": "<p>(trening)</p>",
-            "descriptionHazard": "<p>Płyty naciskowe na podłodze w pobliżu północnych drzwi powodują, że z podłogi wyskakują zardzewiałe kolce w obszarze <strong>C3</strong>.</p>",
+            "descriptionHazard": "<p>Nacisk na płyty w posadzce przy północnych drzwiach sprawia, że w obszarze <strong>C3</strong> z podłogi wyskakują zardzewiałe kolce.</p>",
             "items": {
                 "Spring Up": {
-                    "name": "Zerwanie się na Nogi",
-                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie naciska na płytkę naciskową.</p>\n<hr />\n<p><strong>Efekt</strong> Kolce wyskakują, wykonując Atak na wszystkie stworzenia w korytarzu. Podłoga staje się trudniejszym terenem.</p>"
+                    "name": "Wysunięcie Kolców",
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie staje na płycie naciskowej.</p>\n<hr />\n<p><strong>Efekt</strong> Z podłogi wyskakują kolce, wykonując Atak przeciwko każdemu stworzeniu w korytarzu. Podłoga staje się bardzo trudnym terenem.</p>"
                 },
                 "Rusty Spike": {
                     "name": "Zardzewiały Kolec"
@@ -562,14 +562,14 @@
         },
         "Rusty Spike Launcher": {
             "name": "Zardzewiała Wyrzutnia Kolców",
-            "disable": "<p>@Check[thievery|dc:20], aby odłączyć pręty wyzwalające, które powodują wysunięcie kolców, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG] (2. ranga; przeciwdziałanie ST 18), aby zneutralizować pułapkę.</p>",
-            "reset": "<p>Pułapka automatycznie resetuje się po zamknięciu drzwi.</p>",
+            "disable": "<p>@Check[thievery|dc:20], aby odłączyć pręty uruchamiające mechanizm wysuwania kolców, lub @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (2. ranga, ST przeciwdziałania 18), aby przeciwdziałać pułapce.</p>",
+            "reset": "<p>Po zamknięciu drzwi pułapka samoczynnie odzyskuje gotowość do działania.</p>",
             "stealth": "<p>(trening)</p>",
-            "descriptionHazard": "<p>Gdy wielkie, zardzewiałe drzwi się otwierają, znikąd pojawia się masa zardzewiałych kolców, które gwałtownie wbijają się w pomieszczenie.</p>",
+            "descriptionHazard": "<p>Gdy wielkie zardzewiałe drzwi się otwierają, w przejściu znikąd pojawia się mnóstwo zardzewiałych kolców, które z impetem wystrzeliwują w głąb pomieszczenia.</p>",
             "items": {
                 "Launch Spikes": {
                     "name": "Wystrzelenie Kolców",
-                    "description": "<p><strong>Wyzwalacz</strong> stworzenie otwiera drzwi bez uprzedniego odmówienia modlitwy do Xar-Azmaka</p>\n<hr />\n<p><strong>Efekt</strong> W otwartych drzwiach pojawia się masa zardzewiałych kolców, a następnie strzela w kierunku obszaru <strong>E1</strong>. Zardzewiałe kolce przecinają powietrze w poszukiwaniu celów – wszystkie stworzenia w obszarze <strong>E1</strong> muszą wykonać rzut obronny @Check[reflex|dc:20|traits:damaging-effect].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Stworzenie unika kolców i nie otrzymuje obrażeń.</p>\n<p><strong>Sukces</strong> Szpikulec muska stworzenie, zadając mu @Damage[2d10[piercing]] obrażenia.</p>\n<p><strong>Porażka</strong> Szpikulec przebija stworzenie, zadając @Damage[(2d10+13)[piercing]] obrażenia.</p>\n<p><strong>Krytyczna Porażka</strong> Jak porażka, ale kolce narażają również stworzenie na tężec.</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Stworzenie otwiera drzwi, nie odmówiwszy najpierw modlitwy do Xar-Azmaka.</p>\n<hr />\n<p><strong>Efekt</strong> W otwartych drzwiach pojawia się mnóstwo zardzewiałych kolców, które wystrzeliwują w stronę obszaru <strong>E1</strong>. W locie kolce skręcają ku celom. Wszystkie stworzenia w obszarze <strong>E1</strong> muszą wykonać rzut obronny @Check[reflex|dc:20|traits:damaging-effect].</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Stworzenie unika kolców i nie otrzymuje obrażeń.</p>\n<p><strong>Sukces</strong> Kolec muska stworzenie, zadając mu @Damage[2d10[piercing]] obrażeń.</p>\n<p><strong>Porażka</strong> Kolec przebija stworzenie, zadając mu @Damage[(2d10+13)[piercing]] obrażeń.</p>\n<p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale kolec dodatkowo naraża stworzenie na zakażenie tężcem.</p>"
                 },
                 "Tetanus": {
                     "name": "Tężec",
@@ -597,24 +597,24 @@
                 },
                 "Gnash": {
                     "name": "Kłapnięcie Szczękami",
-                    "description": "<p><strong>Wymagania</strong> Poprzednim działaniem ściętego był Atak szczęką, który zadał obrażenia celowi.</p>\n<hr />\n<p><strong>Efekt</strong> Odcięta głowa wykonuje drugi Atak szczęką, gwałtownie się trzęsąc i próbując wyrwać kawałek mięsa. W przypadku powodzenia cel otrzymuje dodatkowe 1k4 obrażeń ciętych i 1 punkt obrażeń krwawienia oraz zostaje narażony na działanie rdzawej entropii.</p>"
+                    "description": "<p><strong>Wymagania</strong> Poprzednią akcją odciętej głowy był Atak szczękami, który zadał celowi obrażenia.</p>\n<hr />\n<p><strong>Efekt</strong> Odcięta głowa wykonuje drugi Atak szczękami. Gwałtownie szarpie przy tym na boki, próbując wyrwać kęs ciała. Przy sukcesie cel otrzymuje dodatkowe 1k4 obrażeń ciętych oraz 1 punkt trwałych obrażeń od krwawienia i jest narażony na zakażenie rdzawą entropią.</p>"
                 },
                 "Rust Creep": {
                     "name": "Rdzawa Entropia",
-                    "description": "<p>Te nieumarłe stworzenia powodują rdzewienie poprzez Atak szczęką. Stworzenie, które otrzymało obrażenia od Ataku szczęką lub Zgrzytania jednej z tych odciętych głów, musi wykonać rzut obronny na Wytrwałość o ST 15 lub zostanie dotknięte rdzawą entropią.</p>\n<p>U osób dotkniętych rdzawą entropią rozwijają się dokuczliwe, rdzawe siniaki na skórze. Cierpią one na bóle całego ciała, podobne do tych, które można odczuwać po wyczerpującym treningu. W miarę postępu dolegliwości, ich ciała, a także odzież i przedmioty, które noszą lub ze sobą mają, ulegają coraz większemu rozpadowi. Choroba kończy się bolesną śmiercią. Jeśli postać skutecznie oprze się zarażeniu rdzawą entropią lub wyzdrowieje z jej przypadku, staje się tymczasowo niewrażliwa na przyszłe infekcje tej choroby na 24 godziny.</p>\n<hr />\n<p><strong>Rdzawa Entropia</strong></p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:15]</p>\n<p><strong>Etap 1</strong> –1 kary statusu do testów Atletyki (1 dzień)</p>\n<p><strong>Etap 2</strong> jak etap 1 (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 dzień)</p>\n<p><strong>Etap 4</strong> osłabiony 1 i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}, plus wszelka zbroja, odzież i przedmioty, które nosisz, a które mają poziom równy lub niższy od poziomu choroby, ulegają zniszczeniu w miarę rozprzestrzeniania się zgnilizny (1 dzień; zniszczone przedmioty pozostają zniszczone)</p>\n<p><strong>Etap 5</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (1 dzień)</p>\n<p><strong>Etap 6</strong> nieprzytomny (1 dzień)</p>\n<p><strong>Etap 7</strong> śmierć</p>"
+                    "description": "<p>Ci nieumarli przenoszą rdzawą entropię Atakami szczękami. Stworzenie, które otrzyma obrażenia od Ataku szczękami lub Kłapnięcia Szczękami jednej z tych odciętych głów, musi wykonać udany rzut obronny na Wytrwałość o ST 15, inaczej zapada na rdzawą entropię.</p>\n<p>Na skórze chorych na rdzawą entropię pojawiają się bolesne siniaki w kolorze rdzy. Całe ciało boli ich jak po długim treningu. W miarę postępu choroby ich ciała, a także noszone przez nich ubrania i przedmioty, stopniowo się rozpadają, aż chorzy umierają w męczarniach. Postać, która oprze się zakażeniu rdzawą entropią lub z niej wyzdrowieje, zyskuje tymczasową niewrażliwość na ponowne zakażenie na 24 godziny.</p>\n<hr />\n<p><strong>Rdzawa Entropia</strong></p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:15]</p>\n<p><strong>Etap 1</strong> kara statusowa –1 do testów Atletyki (1 dzień)</p>\n<p><strong>Etap 2</strong> jak etap 1 (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 dzień)</p>\n<p><strong>Etap 4</strong> Osłabiony 1 i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}. Rozkład obejmuje też noszony przez ciebie pancerz, odzież i przedmioty. Wszystkie elementy tego wyposażenia o poziomie równym poziomowi choroby lub niższym otrzymują stan Popsuty (1 dzień, popsute przedmioty pozostają popsute)</p>\n<p><strong>Etap 5</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (1 dzień)</p>\n<p><strong>Etap 6</strong> Nieprzytomny (1 dzień)</p>\n<p><strong>Etap 7</strong> śmierć</p>"
                 }
             }
         },
         "Spiky Pit Trap": {
-            "name": "Kolczasta Pułapka",
-            "disable": "<p>@Check[thievery|dc:18] (trening), aby uruchomić pułapkę ręcznie, nie wpadając do niej, lub @Check[thievery|dc:25] (trening), aby przymocować skórę tak, by pułapka się nie uruchomiła.</p>",
-            "reset": "<p>Stworzenia nadal mogą wpaść do pułapki, ale aby znów ją ukryć, trzeba ręcznie rozłożyć zakrywającą ją skórę (czynność trwająca 10 minut).</p>",
+            "name": "Dół z Kolcami",
+            "disable": "<p>@Check[thievery|dc:18] (trening), aby ręcznie uruchomić pułapkę, nie wpadając do środka, lub @Check[thievery|dc:25] (trening), aby umocować skórę tak, by pułapka się nie uruchomiła.</p>",
+            "reset": "<p>Stworzenia nadal mogą wpaść do dołu, ale żeby ponownie ukryć pułapkę, trzeba ręcznie rozpiąć nad nią skórę. Ta aktywność zajmuje 10 minut.</p>",
             "stealth": "<p>(trening)</p>",
-            "descriptionHazard": "<p>Nad dołem głębokim na 20 stóp, najeżonym kolcami, rozpięto płat skóry i przysypano go ziemią i żwirem.</p>",
+            "descriptionHazard": "<p>Nad głębokim na 20 stóp dołem najeżonym kolcami rozpięto płat skóry i przysypano go warstwą ziemi i żwiru.</p>",
             "items": {
                 "Pitfall": {
                     "name": "Zapadnia",
-                    "description": "<p><strong>Wyzwalacz</strong> Na przysypaną żwirem skórę wchodzi stworzenie lub spada na nią inny znaczny ciężar (na przykład woda napływająca gwałtownie z poprzedniej pułapki).</p>\n<hr />\n<p><strong>Efekt</strong> Stworzenie lub przedmiot, który uruchomił pułapkę, wpada do dołu, otrzymuje @Damage[10[bludgeoning]|options:fall-damage] obrażeń od upadku i staje się celem Ataku kolca. Spadające stworzenie może spróbować wykonać akcję @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycenie Krawędzi} za pomocą rzutu obronnego @Check[reflex|dc:20]. Jeśli do dołu wdziera się rwący strumień wody, zamiast tego wykonuje rzut obronny @Check[reflex|dc:22].</p>"
+                    "description": "<p><strong>Wyzwalacz</strong> Na przysypaną żwirem skórę wchodzi stworzenie lub oddziałuje na nią inny znaczny ciężar, na przykład napór wody z poprzedniej pułapki.</p>\n<hr />\n<p><strong>Efekt</strong> Stworzenie lub przedmiot, który uruchomił pułapkę, wpada do dołu, otrzymuje @Damage[10[bludgeoning]|options:fall-damage] obrażeń od upadku i staje się celem Ataku kolca. Spadające stworzenie może spróbować wykonać akcję @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Chwycenie Krawędzi} za pomocą rzutu obronnego @Check[reflex|dc:20]. Jeśli do dołu wdziera się rwący strumień wody, zamiast tego wykonuje rzut obronny @Check[reflex|dc:22].</p>"
                 },
                 "Spike": {
                     "name": "Kolec"
@@ -625,7 +625,7 @@
             "name": "Głodujący Nietoperzołak",
             "tokenName": "Nietoperzołak",
             "publicNotes": "<p>Nietoperzołaki tworzą zorganizowane kolonie oportunistycznych łowców. Nie wahają się przemieniać innych stworzeń, aby powiększyć swoją kolonię, a nowoprzybyłych inicjują poprzez skomplikowane ceremonie społeczne i krwawe znęcanie się. Klątwa nietoperzołaków sprawia, że odczuwają silną potrzebę polowania na słabsze, samotne stworzenia. Prawdziwe nietoperzołaki są często niezwykle wysokie i szczupłe, o kanciastych rysach twarzy. W walce nietoperzołaki preferują ataki bez broni, ponieważ nie mogą latać, gdy trzymają broń w skrzydłach.</p>\n<hr />\n<p>Zwierzołaki to humanoidy, które w blasku księżyca w pełni przemieniają się w zwierzęta i hybrydy zwierząt z humanoidami. Za los tych zmiennokształtnych stworzeń odpowiada pradawna klątwa magii pierwotnej, którą same mogą przenosić przez ugryzienia. Podane w tej części statystyki dotyczą zwierzołaków w postaci hybrydowej.</p>",
-            "blurb": "Słaby nietoperzołak svirfneblin",
+            "blurb": "Osłabiony nietoperzołak, svirfneblin",
             "languagesDetails": "empatia wobec nietoperzy",
             "items": {
                 "d1cyC0vptbTtXFE2": {
@@ -644,7 +644,7 @@
                 },
                 "Change Shape": {
                     "name": "Zmiana Kształtu",
-                    "description": "<ul><li><p><strong>Człowiek</strong></p><ul><li><strong>Walka Wręcz</strong> pięść +8 <strong>Obrażenia</strong> 1k4</li><li>brak szybkości lotu</li></ul></li><li><p><strong>Olbrzymi Nietoperz</strong></p><ul><li><strong>Szybkość</strong> 15 stóp, lot 30 stóp</li></ul></li></ul><hr /><p>Zwierzołak zmienia się w postać humanoidalną, hybrydową lub zwierzęcą. Każdy kształt ma specyficzny, trwały wygląd. Naturalną formą prawdziwego zwierzołaka jest jego hybrydowa postać.</p>\n<p>W humanoidalnej formie zwierzołak używa swojego pierwotnego humanoidalnego rozmiaru, traci szczęki i pazury, a zyskuje uderzenie pięścią w walce wręcz, które zadaje obrażenia kłute równe obrażeniom ciętym zadawanym przez pazur.</p>\n<p>W zwierzęcej formie jego szybkość i rozmiar zmieniają się na takie same jak u zwierzęcia, zyskuje wszystkie specjalne efekty ataku zwierzęcia, których jeszcze nie posiadał (takie jak Chwyt) i traci swoje ataki bronią.</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
+                    "description": "<ul><li><p><strong>Człowiek</strong></p><ul><li><strong>Wręcz</strong> pięść +8 <strong>Obrażenia</strong> 1k4</li><li>brak Szybkości lotu</li></ul></li><li><p><strong>Olbrzymi Nietoperz</strong></p><ul><li><strong>Szybkość</strong> 15 stóp, lot 30 stóp</li></ul></li></ul><hr /><p>Zwierzołak przyjmuje postać humanoidalną, hybrydową lub zwierzęcą. Każda z tych postaci ma określony, niezmienny wygląd. Naturalną postacią prawdziwego zwierzołaka jest hybryda.</p>\n<p>W postaci humanoidalnej zwierzołak ma pierwotny rozmiar humanoida, traci Ataki szczękami i pazurami, a zyskuje Atak wręcz pięścią zadający obrażenia obuchowe równe obrażeniom ciętym jego pazura.</p>\n<p>W postaci zwierzęcej Szybkość i rozmiar zwierzołaka odpowiadają Szybkości i rozmiarowi danego zwierzęcia. Zyskuje on wszelkie brakujące mu wcześniej specjalne efekty Ataków zwierzęcia (np. Złapanie) i traci Ataki bronią.</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
                 },
                 "Curse of the Werebat": {
                     "name": "Klątwa Nietoperzołaka",
@@ -658,8 +658,8 @@
         },
         "Theiltemar": {
             "name": "Theiltemar",
-            "publicNotes": "<p>Wśród zmarłych nie ma tak licznych i tak różnorodnych postaci jak szkielety. Chociaż większość z nich składa się prawie wyłącznie z kości, niektóre zachowały fragmenty ciała, które działają jako elementy wspierające ruch, np. błony skrzydeł.</p>",
-            "blurb": "Męski wariant szkieletu",
+            "publicNotes": "<p>W szeregach umarłych nie ma istot liczniejszych ani bardziej różnorodnych niż szkielety. Większość składa się niemal wyłącznie z kości, ale niektóre zachowały strzępy tkanek ułatwiających poruszanie się, choćby błony skrzydeł.</p>",
+            "blurb": "Szkielet mężczyzny (wariant)",
             "hpDetails": "leczenie pustką",
             "items": {
                 "Divine Spontaneous Spells": {
@@ -711,17 +711,17 @@
                 },
                 "Rusting Death": {
                     "name": "Rdzewiejąca Śmierć",
-                    "description": "<p>Kiedy Theiltemar zostaje zniszczony, jego kości eksplodują, uwalniając energię nekromantyczną, która je spajała. Rozdziera to również jego zardzewiałą kolczugę, rozrzucając w każdym kierunku zardzewiałe odłamki postrzępionego metalu. Sąsiednie stworzenia otrzymują obrażenia @Damage[2d6[piercing]] (@Check[reflex|dc:21|basic] rzut obronny) i są narażone na działanie rdzawej entropii. Gdy jego szczątki opadają na podłogę, ściana mocy blokująca obszar <strong>F14</strong> migocze i zanika.</p>"
+                    "description": "<p>Gdy Theiltemar ulega zniszczeniu, uwalnia się spajająca go nekromantyczna energia, a jego kości eksplodują. Wybuch rozrywa też zardzewiałą kolczugę, rozrzucając na wszystkie strony ostre odłamki skorodowanego metalu. Sąsiednie stworzenia otrzymują @Damage[2d6[piercing]] obrażeń (@Check[reflex|dc:21|basic]) i są narażone na zakażenie rdzawą entropią. Gdy szczątki Theiltemara opadają na podłogę, Ściana Mocy blokująca dostęp do obszaru <strong>F14</strong> migocze i znika.</p>"
                 },
                 "Rust Creep": {
                     "name": "Rdzawa Entropia",
-                    "description": "<p>U osób dotkniętych rdzawą entropią rozwijają się dokuczliwe, rdzawe siniaki na skórze. Cierpią one na bóle całego ciała, podobne do tych, które można odczuwać po wyczerpującym treningu. W miarę postępu dolegliwości, ich ciała, a także odzież i przedmioty, które noszą lub ze sobą mają, ulegają coraz większemu rozpadowi. Choroba kończy się bolesną śmiercią. Jeśli postać skutecznie oprze się zarażeniu rdzawą entropią lub wyzdrowieje z jej przypadku, staje się tymczasowo niewrażliwa na przyszłe infekcje tej choroby na 24 godziny.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:15]</p>\n<p><strong>Etap 1</strong> –1 kara statusu do testów Atletyki (1 dzień)</p>\n<p><strong>Etap 2</strong> jak etap 1 (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 dzień)</p>\n<p><strong>Etap 4</strong> Osłabiony 1 i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}, a także każda zbroja, odzież i przedmioty, które nosisz, a które mają poziom równy lub niższy od poziomu choroby, stają się Popsute, gdy rozkład się na nie przenosi (1 dzień; zniszczone przedmioty pozostają zniszczone)</p>\n<p><strong>Etap 5</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (1 dzień)</p>\n<p><strong>Etap 6</strong> Nieprzytomny (1 dzień)</p>\n<p><strong>Etap 7</strong> Śmierć</p>"
+                    "description": "<p>Na skórze chorych na rdzawą entropię pojawiają się bolesne siniaki w kolorze rdzy. Całe ciało boli ich jak po długim treningu. W miarę postępu choroby ich ciała, a także noszone przez nich ubrania i przedmioty, stopniowo się rozpadają, aż chorzy umierają w męczarniach. Postać, która oprze się zakażeniu rdzawą entropią lub z niej wyzdrowieje, zyskuje tymczasową niewrażliwość na ponowne zakażenie na 24 godziny.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:15]</p>\n<p><strong>Etap 1</strong> kara statusowa –1 do testów Atletyki (1 dzień)</p>\n<p><strong>Etap 2</strong> jak etap 1 (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 dzień)</p>\n<p><strong>Etap 4</strong> Osłabiony 1 i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}. Rozkład obejmuje też noszony przez ciebie pancerz, odzież i przedmioty. Wszystkie elementy tego wyposażenia o poziomie równym poziomowi choroby lub niższym otrzymują stan Popsuty (1 dzień, popsute przedmioty pozostają popsute)</p>\n<p><strong>Etap 5</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (1 dzień)</p>\n<p><strong>Etap 6</strong> Nieprzytomny (1 dzień)</p>\n<p><strong>Etap 7</strong> śmierć</p>"
                 }
             }
         },
         "Trygve": {
             "name": "Trygve",
-            "blurb": "Ludzki kowal",
+            "blurb": "Człowiek, kowal",
             "items": {
                 "Breastplate": {
                     "name": "Napierśnik",
@@ -729,7 +729,7 @@
                 },
                 "Key": {
                     "name": "Klucz",
-                    "gmNote": "<p>Secure storage key</p>"
+                    "gmNote": "<p>Klucz do zabezpieczonego magazynu</p>"
                 },
                 "LnabQ1JhwFYxawU1": {
                     "name": "Lekki Młot"
@@ -739,7 +739,7 @@
                 },
                 "Smith's Fury": {
                     "name": "Furia Kowala",
-                    "description": "<p>Trygve zadaje dodatkowe 1k6 obrażeń obuchowych przy trafieniu krytycznym, gdy Atakuje swoim lekkim młotem.</p>"
+                    "description": "<p>Gdy Trygve uzyska trafienie krytyczne Atakiem lekkim młotem, zadaje dodatkowe 1k6 obrażeń obuchowych.</p>"
                 },
                 "Smithing Lore": {
                     "name": "Wiedza o Kowalstwie"
@@ -762,20 +762,20 @@
             }
         },
         "Vlorian Cythnigot": {
-            "name": "Vlorian Cythnigot",
-            "publicNotes": "<p>Cythnigot to plugawy grzybiczy pasożyt, który rośnie i rozwija się w zwłokach małych stworzeń. Nosi te ciała niczym strój, jednocześnie dostosowując i przerabiając mięsistą powłokę do własnych potrzeb, przez co ciało ostatecznie wygląda równie obco jak wszystko inne zrodzone w Głębinach Otchłani. Najbardziej charakterystyczną cechą cythnigota jest długi trzon grzybni wyrastający z ciała stworzenia, zakończony zaskakująco silnymi, uzębionymi szczękami.</p>",
+            "name": "Vloriański Cythnigot",
+            "publicNotes": "<p>Cythnigot to odrażający grzyb pasożytniczy, który rozwija się w zwłokach drobnych stworzeń. Nosi je niczym ubranie i przykrawa tę cielesną powłokę do własnych potrzeb, aż ciało wygląda równie obco jak inne twory głębin Otchłani. Cythnigota najłatwiej rozpoznać po wyrastającym z ciała długim trzonie grzyba, zakończonym zaskakująco silnymi, uzbrojonymi w kły szczękami.</p>",
             "blurb": "Wariant cythnigota",
-            "languagesDetails": "telepatia (tylko dotyk)",
+            "languagesDetails": "telepatia (tylko przez dotyk)",
             "items": {
                 "Occult Innate Spells": {
                     "name": "Okultystyczne Zaklęcia Wrodzone"
                 },
                 "Read Omens": {
                     "name": "Czytanie Omenów",
-                    "description": "<p>You peek into the future. Choose a particular goal, event, or activity that will occur within 1 week. You learn a cryptic clue or piece of advice that could help with the chosen event, often in the form of a rhyme or omen.</p>"
+                    "description": "<p>Zaglądasz w przyszłość. Wybierz konkretny cel, który zostanie osiągnięty, wydarzenie, które nastąpi, lub czynność, która zostanie wykonana w ciągu 1 tygodnia. Otrzymujesz zagadkową wskazówkę lub radę, która może ci się przydać w tej sprawie. Często ma ona formę rymowanki lub omenu.</p>"
                 },
                 "Detect Alignment (At will, Lawful only)": {
-                    "name": "Wykrycie Charakteru (Do woli, tylko praworządne)",
+                    "name": "Wykrycie Charakteru (do woli, tylko praworządność)",
                     "description": "<p>Twoje oczy rozbłyskują, gdy wyczuwasz aury charakteru. Wybierz chaos, zło, dobro lub praworządność. Wykrywasz aury odpowiadające wybranemu aspektowi charakteru. Dowiadujesz się jedynie, czy są obecne. Możesz pominąć stworzenia i efekty, o których wiesz, że mają taki charakter.</p>\n<p>Aurę charakteru mają tylko stworzenia na poziomie 6. lub wyższym. To ograniczenie nie dotyczy postaci rzucających zaklęcia boskie, nieumarłych ani istot ze Sfery Zewnętrznej.</p>\n<hr />\n<p><strong>Wzmocnienie (2. ranga)</strong> Poznajesz położenie i siłę każdej aury.</p>"
                 },
                 "Daze": {
@@ -799,18 +799,18 @@
                 },
                 "Rust Creep": {
                     "name": "Rdzawa Entropia",
-                    "description": "<p>Stworzenie ugryzione przez vloriańskiego cythnigota zostaje dotknięte rdzawą entropią, ale może wykonać rzut obronny na Wytrwałość o ST 20.</p>\n<hr />\n<p>U osób dotkniętych rdzawą entropią rozwijają się dokuczliwe, rdzawe siniaki na skórze. Cierpią one na bóle całego ciała, podobne do tych, które można odczuwać po wyczerpującym treningu. W miarę postępu dolegliwości, ich ciała, a także odzież i przedmioty, które noszą lub ze sobą mają, ulegają coraz większemu rozpadowi. Choroba kończy się bolesną śmiercią. Jeśli postać skutecznie oprze się zarażeniu rdzawą entropią lub wyzdrowieje z jej przypadku, staje się tymczasowo niewrażliwa na przyszłe infekcje tej choroby na 24 godziny.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:20|traits:divine,transmutation]</p>\n<p><strong>Etap 1</strong> –1 kara statusu do testów Atletyki (1 dzień)</p>\n<p><strong>Etap 2</strong> jak etap 1 (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 dzień)</p>\n<p><strong>Etap 4</strong> Osłabiony 1 i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}, a także każda zbroja, odzież i przedmioty, które nosisz, a które mają poziom równy lub niższy od poziomu choroby, stają się Popsute, gdy rozkład się na nie przenosi (1 dzień; zniszczone przedmioty pozostają zniszczone)</p>\n<p><strong>Etap 5</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (1 dzień)</p>\n<p><strong>Etap 6</strong> Nieprzytomny (1 dzień)</p>\n<p><strong>Etap 7</strong> Śmierć</p>"
+                    "description": "<p>Stworzenie ugryzione przez vloriańskiego cythnigota zapada na rdzawą entropię, chyba że wykona udany rzut obronny na Wytrwałość o ST 20.</p>\n<hr />\n<p>Na skórze chorych na rdzawą entropię pojawiają się bolesne siniaki w kolorze rdzy. Całe ciało boli ich jak po długim treningu. W miarę postępu choroby ich ciała, a także noszone przez nich ubrania i przedmioty, stopniowo się rozpadają, aż chorzy umierają w męczarniach. Postać, która oprze się zakażeniu rdzawą entropią lub z niej wyzdrowieje, zyskuje tymczasową niewrażliwość na ponowne zakażenie na 24 godziny.</p>\n<p><strong>Rzut Obronny</strong> @Check[fortitude|dc:20|traits:divine,transmutation]</p>\n<p><strong>Etap 1</strong> kara statusowa –1 do testów Atletyki (1 dzień)</p>\n<p><strong>Etap 2</strong> jak etap 1 (1 dzień)</p>\n<p><strong>Etap 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} (1 dzień)</p>\n<p><strong>Etap 4</strong> Osłabiony 1 i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}. Rozkład obejmuje też noszony przez ciebie pancerz, odzież i przedmioty. Wszystkie elementy tego wyposażenia o poziomie równym poziomowi choroby lub niższym otrzymują stan Popsuty (1 dzień, popsute przedmioty pozostają popsute)</p>\n<p><strong>Etap 5</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny} (1 dzień)</p>\n<p><strong>Etap 6</strong> Nieprzytomny (1 dzień)</p>\n<p><strong>Etap 7</strong> śmierć</p>"
                 },
                 "Sickening Display": {
                     "name": "Odrażający Wygląd",
-                    "description": "<p>Cythnigot w pełni prezentuje swój okropny wygląd, a istoty w @Template[emanation|distance:10] muszą wykonać rzut obronny @Check[will|dc:20]. Gdy istota wykona rzut obronny, staje się tymczasowo niewrażliwa na kolejny Odrażający Wygląd przez 1 minutę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięte} do swojej następnej tury.</p>\n<p><strong>Porażka</strong> Stworzenie ma @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} i jest Odsłonięte tak długo, jak długo ma Mdłości.</p>\n<p><strong>Krytyczna Porażka</strong> Jak porażka, ale ma @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}.</p>"
+                    "description": "<p>Cythnigot ukazuje się w całej swojej ohydzie. Stworzenia na obszarze @Template[emanation|distance:10] muszą wykonać rzut obronny @Check[will|dc:20]. Po wykonaniu rzutu stworzenie zyskuje tymczasową niewrażliwość na Odrażający Wygląd na 1 minutę.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Efekt nie wpływa na stworzenie.</p>\n<p><strong>Sukces</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do swojej następnej tury.</p>\n<p><strong>Porażka</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Dopóki ma mdłości, ma też stan Odsłonięty.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}. Dopóki ma mdłości, ma też stan Odsłonięty.</p>"
                 }
             }
         },
         "Zaiox": {
             "name": "Zaiox",
-            "publicNotes": "<p>Magistrowie dero są przywódcami społeczeństwa dero. Wykonują większość okrutnych operacji i procedur zmieniających pamięć, którym poddawane są ich ofiary.</p>\n<hr />\n<p>Derowie to niskie, żylaste humanoidy o mlecznobiałych oczach, szaro-niebieskiej skórze i dzikich kosmykach włosów w kolorze złamanej bieli lub szarości. Jako potomkowie tajemniczej rasy wróżek porzuconych w najgłębszych, najciemniejszych jaskiniach Golarionu, derowie są przedmiotem przerażających legend i ludowych opowieści dla większości ras zamieszkujących powierzchnię świata. Skradają się pod wielkimi aglomeracjami miejskimi, przeprowadzając okrutne i pokręcone eksperymenty na niechętnych obiektach. Dero ma 3 stopy (90 cm) wzrostu i waży około 70 funtów (32 kg).</p>",
-            "blurb": "Wariant męskiego dero magistra",
+            "publicNotes": "<p>Magistrowie stoją na czele społeczności dero. To oni przeprowadzają większość okrutnych operacji i zabiegów, którym poddaje się ofiary, by zmienić ich wspomnienia.</p>\n<hr />\n<p>Dero to niskie, żylaste humanoidy o mlecznobiałych oczach, szaroniebieskiej skórze i rozwichrzonych czuprynach brudnobiałych lub siwych włosów. Wywodzą się od tajemniczych fey porzuconych w najgłębszych i najmroczniejszych jaskiniach Golarionu. Wśród większości ludów żyjących na powierzchni krążą o dero budzące grozę legendy i podania. Dero kryją się pod wielkimi miastami, gdzie wbrew woli ofiar poddają je okrutnym i wynaturzonym eksperymentom. Dero mierzy 3 stopy i waży około 70 funtów.</p>",
+            "blurb": "Dero magister, mężczyzna (wariant)",
             "items": {
                 "Occult Spontaneous Spells": {
                     "name": "Okultystyczne Zaklęcia Spontaniczne"
@@ -866,7 +866,7 @@
                 },
                 "Cytillesh Oil": {
                     "name": "Olej z Cytilleshu",
-                    "description": "<p>This thick substance is distilled from the mind-robbing cytillesh fungus, though it lacks memory-altering capabilities.</p>\n<hr />\n<p><strong>Activate</strong> <span class=\"action-glyph\">2</span> Interact (Injury)</p>\n<p><strong>Saving Throw</strong> @Check[fortitude|dc:19]</p>\n<p><strong>Maximum Duration</strong> 4 rounds</p>\n<p><strong>Stage 1</strong> @Damage[1d10[poison]] damage (1 round)</p>\n<p><strong>Stage 2</strong> @Damage[1d12[poison]] damage (1 round)</p>\n<p><strong>Stage 3</strong> @Damage[2d10[poison]] damage (1 round)</p>"
+                    "description": "<p>Tę gęstą substancję destyluje się z odbierającego zmysły grzyba cytillesh, lecz sama nie wpływa na pamięć.</p>\n<hr />\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> Interakcja (zranienie)</p>\n<p><strong>Rzut obronny</strong> @Check[fortitude|dc:19]</p>\n<p><strong>Maksymalny czas trwania</strong> 4 rundy</p>\n<p><strong>Etap 1</strong> @Damage[1d10[poison]] obrażeń (1 runda)</p>\n<p><strong>Etap 2</strong> @Damage[1d12[poison]] obrażeń (1 runda)</p>\n<p><strong>Etap 3</strong> @Damage[2d10[poison]] obrażeń (1 runda)</p>"
                 },
                 "6N6oDDqKb0CaILEx": {
                     "name": "Aklys"
@@ -880,7 +880,7 @@
                 },
                 "Cytillesh Stare": {
                     "name": "Spojrzenie Cytilleshu",
-                    "description": "<p><strong>Częstotliwość</strong> raz na rundę</p>\n<hr />\n<p><strong>Efekt</strong> Zaiox spogląda groźnie na stworzenie, które widzi w promieniu 30 stóp. Cel jest @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} przez 1 rundę i musi wykonać rzut obronny @Check[will|dc:21], aby uniknąć stanu @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} przez 1 rundę.</p>"
+                    "description": "<p><strong>Częstotliwość</strong> raz na rundę</p>\n<hr />\n<p><strong>Efekt</strong> Zaiox mierzy groźnym wzrokiem stworzenie, które widzi w promieniu 30 stóp. Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} na 1 rundę i musi wykonać udany rzut obronny @Check[will|dc:21], inaczej zyskuje też stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} na 1 rundę.</p>"
                 }
             }
         }

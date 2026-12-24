@@ -464,6 +464,36 @@ W opisie Związanych Kończyn określenie „kwartet” zastąpiono nazwą Rozda
 
 Próba Ostateczności wyłącza się, gdy w pomieszczeniu nie ma żywych stworzeń. Próba Tolerancji i Próba Bogów wymagają, by pomieszczenie opuściły wszystkie stworzenia. W każdym przypadku ponowne przygotowanie próby trwa minutę.
 
+### W poszukiwaniu Zamarzniętego Płomienia
+
+[W poszukiwaniu Zamarzniętego Płomienia](lang/pl/compendium/pf2e.quest-for-the-frozen-flame-bestiary.json) obejmuje 66 kart BN, 19 zagrożeń i 593 wpisy na kartach. Na kartach łowcy i łupieżcy Płonącego Mamuta opisy zdolności zgadzają się z tekstem wyświetlanym przez reguły. Na trzech kartach źródło zawiera wyłącznie znacznik `[reaction]`. Pozostał bez zmian.
+
+W PF2e 8.7.2 Paraliż Wiecznie Płonącego Mamuta działa według opisu na stworzenia nieżywe. Zachowano tę nietypową zasadę. W notatce o nekropowłokach zastosowano dla Turkek rodzaj żeński zgodnie z jej kartą.
+
+### Gniew Żywiołów
+
+[Gniew Żywiołów](lang/pl/compendium/pf2e.rage-of-elements-bestiary.json) obejmuje 81 kart BN i 762 wpisy na kartach. Cztery wiatry mają pełne imiona z przydomkami na kartach i krótkie imiona na żetonach. W opisach zdolności wspólnych dla Budowniczego i Strażnika Sklepień używamy nazwy „xiomorn”, ponieważ oryginał na obu kartach nazywa wykonawcę strażnikiem. Wybuch Kryształów zachowuje osobne wartości obrażeń i ST dla każdego z nich.
+
+W wersji 8.7.2 Słony Uścisk tropicieli zrodzonych z soli pozwala uniknąć pochwycenia po udanym rzucie na Refleks, ale angielski opis przypisuje stan Obezwładniony krytycznemu sukcesowi. W polskiej wersji cel zyskuje stan Pochwycony przy porażce, a Obezwładniony **przy krytycznej porażce**. ST 33 i oba odsyłacze do stanów pozostają zgodne ze źródłem.
+
+### Zemsta Władców Run
+
+[Zemsta Władców Run](lang/pl/compendium/pf2e.revenge-of-the-runelords-bestiary.json) obejmuje 68 kart BN, 32 zagrożenia i 865 wpisów na kartach. Wersje podstawowe i eskalacje katastrof mają własne progi, obrażenia i skutki. Opis lotu Gwiazdy Trójcy pozostaje w polu `reset` zgodnie z układem źródła.
+
+W wydaniu 8.7.2 przy Zionięciu Roztapiającym Dusze Lythazossy polecenie sprawdza Wolę, a dalsze zdanie wspomina Refleks. W przekładzie „ten rzut obronny” oznacza rzut na Wolę o ST 42. Potem następuje rzut na Wytrwałość o ST 42. W Połechtanym Ego Xanderghula podwójne „Stride or Stride” skrócono do jednego Biegu. U Belimarius pole `allSavesBonus` urywa się na „R”. Zachowano obie premie, 350 PW i obie niewrażliwości, bez zgadywania brakującej treści. W nagłówku Milczącego Wyznawcy przyjęto imię Xin-Undoros z opisu, a w Dziedzictwie Zuthy zapisano „A1 a” łącznie jako „A1a”.
+
+### Rusthenge
+
+[Rusthenge](lang/pl/compendium/pf2e.rusthenge-bestiary.json) obejmuje 18 kart BN, 7 zagrożeń i 172 wpisy na kartach. Rdzawa Entropia ma siedem etapów. Na pięciu kartach jej ST wynosi 15, a u vloriańskiego cythnigota wynosi 20. W Rwących Wodach i Dole z Kolcami zachowano powiązanie między pułapkami i odrębne skutki krytycznej porażki.
+
+W karcie Mechanicznej Belimarius występują dwa wpisy o nazwie „Mechaniczna Różdżka”. W wydaniu 8.7.2 przedmiot przechowuje zaklęcie 2. rangi, a zdolność opisuje zaklęcie 1. rangi. Zachowano obie wersje i ich odrębne identyfikatory.
+
+### Pora Duchów
+
+[Pora Duchów](lang/pl/compendium/pf2e.season-of-ghosts-bestiary.json) obejmuje 76 kart BN, 20 zagrożeń i 594 wpisy na kartach. Sześć odmian naśladowcy noppera-bo ma wspólną nazwę żetonu. Obie wersje gubernatora używają nazwy „Wiedza o Willowshore”, także przy kluczu `Willowshire Lore`. W wersji Usunięcia Dolegliwości na karcie Imprecasii i w kompendium zaklęć wzmocnienie do 3. rangi pozwala przeciwdziałać chorobie lub truciźnie. Wzmocnienie do 4. rangi obejmuje też klątwę.
+
+W tekście źródłowym zdolności babci Hu sukces odsyła do samego siebie. W przekładzie stosuje się skutek krytycznego sukcesu ze stanem Przestraszony 1. Podobnie w Przerażającej Wizji wrogiej fasady porażka odsyła do siebie. Opis powtarza wizję i podaje skutki porażki wprost. Przy Papierowym Zdrewnieniu odwołanie do korzenia zastąpiono nazwą Ataku z karty waldgeista, Dłonią Zdrewnienia. W Wyniszczającym Lamencie zapisano „C3 a” łącznie jako „C3a”.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

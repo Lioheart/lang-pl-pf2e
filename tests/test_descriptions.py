@@ -209,7 +209,7 @@ class DescriptionTests(unittest.TestCase):
                     if path[-1] == "title" and (
                         text.startswith("@Localize[") or text == "TYPES.Item.effect" or
                         text == '<span class="action-glyph">F</span> {item|name}' or
-                        re.fullmatch(r"""{item\|name} <span class=(["'])(?:action-glyph|pf2-icon)\1>[1-3FR]</span>""", text)
+                        re.fullmatch(r"""{item\|name} <span class=(["'])(?:action-glyph|pf2-icon)\1>[1-3FfR]</span>""", text)
                     ):
                         self.assertEqual(text, value)
                     elif path[-1] == "text" and re.fullmatch(
@@ -220,9 +220,9 @@ class DescriptionTests(unittest.TestCase):
                         # Tekst akcji i jej opis pochodzą w całości z odsyłaczy do interfejsu.
                         self.assertEqual(value, text, path)
                     elif path[-1] == "description" and re.fullmatch(
-                        r'<p><span class="action-glyph">[1-3FR]</span></p>', text
+                        r'<p>(?:<span class="action-glyph">[1-3FR]</span>|\[reaction\])</p>', text
                     ):
-                        # Np. Rzut Duchem ma w źródle wyłącznie koszt akcji.
+                        # Opis składa się wyłącznie z glifu akcji lub znacznika reakcji.
                         self.assertEqual(value, text, path)
                     elif path[-1] not in {"name", "tokenName"}:
                         self.assertNotEqual(text, value, path)
@@ -1075,6 +1075,92 @@ class DescriptionTests(unittest.TestCase):
         self.assertIn("żywych stworzeń", entries["The Trial of Finality"]["reset"])
         for name in ("Trial of Tolerance", "Trial of the Gods"):
             self.assertIn("żadnych stworzeń", entries[name]["reset"])
+
+    def test_quest_for_the_frozen_flame(self):
+        pack = read(ROOT / "lang/pl/compendium/pf2e.quest-for-the-frozen-flame-bestiary.json")
+        entries = pack["entries"]
+        for role, action in (("Hunter", "Muscle Slicer"), ("Reaver", "Reaver's Howl")):
+            item = entries["Burning Mammoth " + role]["items"][action]
+            self.assertEqual(item["description"], "<p>" + item["rules"]["0"]["text"] + "</p>")
+        for role, dice in (("Mammoth", 7), ("Predator", 6), ("Snatcher", 5)):
+            tar = entries["Tar Zombie " + role]["items"]["Vomit Tar"]
+            self.assertIn(f"@Damage[{dice}d6[bludgeoning]", tar["description"])
+            self.assertIn("#Odnowienie Wymiotowania Smołą]]", tar["description"])
+        self.assertEqual(entries["Elk"]["name"], "Jeleń Wapiti")
+        self.assertEqual(entries["Pakano (Level 12)"]["tokenName"], entries["Pakano"]["name"])
+
+    def test_rage_of_elements(self):
+        pack = read(ROOT / "lang/pl/compendium/pf2e.rage-of-elements-bestiary.json")
+        entries = pack["entries"]
+        for role, dice, dc in (("Builder", 24, 46), ("Keeper", 15, 35)):
+            items = entries["Vault " + role]["items"]
+            burst = items["Crystal Burst"]["description"]
+            self.assertIn(f"@Damage[{dice}d6[piercing]", burst)
+            self.assertIn(f"@Check[reflex|dc:{dc}|basic", burst)
+            self.assertIn("#Odnowienie Wybuchu Kryształów]]", burst)
+            self.assertIn("xiomorn", items["Item Caster"]["description"].lower())
+        wind = entries["Zephyr, The West Wind"]
+        self.assertEqual(wind["tokenName"], "Zefir")
+        self.assertEqual(wind["name"], "Zefir, Zachodni Wiatr")
+        clutch = entries["Saltborn Stalkers"]["items"]["Salty Clutch"]["description"]
+        self.assertIn("@Check[reflex|dc:33]", clutch)
+        self.assertIn("{Obezwładniony} przy krytycznej porażce", clutch)
+        self.assertNotIn("przy krytycznym sukcesie", clutch)
+
+    def test_revenge_of_the_runelords(self):
+        pack = read(ROOT / "lang/pl/compendium/pf2e.revenge-of-the-runelords-bestiary.json")
+        entries = pack["entries"]
+        for suffix, anticipate, prepare in (("", 40, 42), (" (Escalation)", 43, 45)):
+            rift = entries["Cataclysmic Planar Rift" + suffix]["descriptionHazard"]
+            self.assertIn(f"ST {anticipate} (ekspert)", rift)
+            self.assertIn(f"ST {prepare} (ekspert)", rift)
+        breath = entries["Lythazossa"]["items"]["Soul-Melting Breath"]["description"]
+        self.assertIn("@Check[will|dc:42|basic]", breath)
+        self.assertIn("@Check[fortitude|dc:42]", breath)
+        self.assertNotIn("Refleks", breath)
+        envy = entries["Belimarius"]["items"]["Never Enough"]
+        self.assertEqual(envy["selfEffect"], "Efekt: " + envy["name"])
+        for variant in ("Disaster", "Disorder", "Famine", "Plague"):
+            npc = entries[f"Animate Nightmare ({variant})"]
+            self.assertEqual(npc["tokenName"], "Ożywiony Koszmar")
+
+    def test_rusthenge(self):
+        pack = read(ROOT / "lang/pl/compendium/pf2e.rusthenge-bestiary.json")
+        entries = pack["entries"]
+        affected = {key: d["items"]["Rust Creep"] for key, d in entries.items() if "Rust Creep" in d.get("items", {})}
+        self.assertEqual(len(affected), 6)
+        for key, item in affected.items():
+            dc = 20 if key == "Vlorian Cythnigot" else 15
+            self.assertEqual(item["name"], "Rdzawa Entropia")
+            self.assertIn(f"@Check[fortitude|dc:{dc}", item["description"])
+            self.assertIn("<strong>Etap 7</strong>", item["description"])
+        pit = entries["Spiky Pit Trap"]
+        self.assertIn("skóry", pit["descriptionHazard"])
+        self.assertIn("skórę", pit["reset"])
+        self.assertEqual(pit["items"]["Pitfall"]["name"], "Zapadnia")
+        wands = entries["Clockwork Belimarius"]["items"]
+        for key, rank in (("LNRtNrzHIseTefIq", 2), ("fH4zN6EufktPqbW4", 1)):
+            self.assertEqual(wands[key]["name"], "Mechaniczna Różdżka")
+            self.assertIn(f"{rank}. rangi", wands[key]["description"])
+
+    def test_season_of_ghosts(self):
+        path = ROOT / "lang/pl/compendium"
+        entries = read(path / "pf2e.season-of-ghosts-bestiary.json")["entries"]
+        copies = [d for key, d in entries.items() if key.startswith("Noppera-Bo Impersonator (")]
+        self.assertEqual(len({d["name"] for d in copies}), 6)
+        self.assertEqual({d["tokenName"] for d in copies}, {"Noppera-bo Naśladowca"})
+        for actor, key in (("Heh Shan-Bao", "Willowshore Lore"), ("Heh Shan-Bao (Level 13)", "Willowshire Lore")):
+            self.assertEqual(entries[actor]["items"][key]["name"], "Wiedza o Willowshore")
+        spell = read(path / "pf2e.spells-srd.json")["entries"]["Cleanse Affliction"]["description"]
+        version = entries["Imprecasia"]["items"]["Cleanse Affliction (Curse Only)"]["description"]
+        self.assertTrue(version.endswith(spell))
+        third = spell.split("Wzmocnienie (3.)")[1].split("Wzmocnienie (4.)")[0]
+        self.assertIn("chorobą lub trucizną", third)
+        self.assertNotIn("klątwą", third)
+        for key, dc in (("Fan Hongrui", 18), ("Red-Hooded Thatchling", 18), ("Thatchling", 16)):
+            curse = entries[key]["items"]["Thatchling's Curse"]
+            self.assertEqual(curse["name"], "Klątwa Strzechy")
+            self.assertIn(f"@Check[will|dc:{dc}]", curse["description"])
 
     def test_repeated_bestiary_descriptions(self):
         # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.

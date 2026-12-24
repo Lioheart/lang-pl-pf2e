@@ -57,6 +57,11 @@ REVIEWED_BESTIARIES = (
     "pfs-season-6-bestiary",
     "pfs-season-7-bestiary",
     "prey-for-death-bestiary",
+    "quest-for-the-frozen-flame-bestiary",
+    "rage-of-elements-bestiary",
+    "revenge-of-the-runelords-bestiary",
+    "rusthenge-bestiary",
+    "season-of-ghosts-bestiary",
 )
 
 # Osobne działy zachowują różne znaczenia tego samego angielskiego hasła.

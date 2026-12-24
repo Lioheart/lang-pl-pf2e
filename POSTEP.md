@@ -1,6 +1,6 @@
 # Postęp tłumaczenia PF2e 8.7.2
 
-Zaznaczone pliki (**84 z 105**) przeszły pełną redakcję z oryginałem. Pozostałe zawierają już polskie teksty i czekają na zakończenie redakcji. [Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.
+Zaznaczone pliki (**89 z 105**) przeszły pełną redakcję z oryginałem. Pozostałe zawierają już polskie teksty i czekają na zakończenie redakcji. [Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.
 
 ## Interfejs (4 z 4)
 
@@ -13,7 +13,7 @@ Zaznaczone pliki (**84 z 105**) przeszły pełną redakcję z oryginałem. Pozos
 
 - [x] [`pf2e._packs-folders.json`](lang/pl/compendium/pf2e._packs-folders.json)
 
-## Kompendia systemu (79 z 100)
+## Kompendia systemu (84 z 100)
 
 - [x] [`pf2e.action-macros.json`](lang/pl/compendium/pf2e.action-macros.json)
 - [x] [`pf2e.actionspf2e.json`](lang/pl/compendium/pf2e.actionspf2e.json)
@@ -50,7 +50,7 @@ Zaznaczone pliki (**84 z 105**) przeszły pełną redakcję z oryginałem. Pozos
 - [x] [`pf2e.bestiary-effects.json`](lang/pl/compendium/pf2e.bestiary-effects.json)
 - [x] [`pf2e.bestiary-family-ability-glossary.json`](lang/pl/compendium/pf2e.bestiary-family-ability-glossary.json)
 
-### Bestiariusze i zbiory BN (45 z 66)
+### Bestiariusze i zbiory BN (50 z 66)
 
 W plikach czekających na redakcję ujednolicono już część powtarzających się nazw i opisów.
 
@@ -99,11 +99,11 @@ W plikach czekających na redakcję ujednolicono już część powtarzających s
 - [x] [`pf2e.pfs-season-6-bestiary.json`](lang/pl/compendium/pf2e.pfs-season-6-bestiary.json)
 - [x] [`pf2e.pfs-season-7-bestiary.json`](lang/pl/compendium/pf2e.pfs-season-7-bestiary.json)
 - [x] [`pf2e.prey-for-death-bestiary.json`](lang/pl/compendium/pf2e.prey-for-death-bestiary.json)
-- [ ] [`pf2e.quest-for-the-frozen-flame-bestiary.json`](lang/pl/compendium/pf2e.quest-for-the-frozen-flame-bestiary.json)
-- [ ] [`pf2e.rage-of-elements-bestiary.json`](lang/pl/compendium/pf2e.rage-of-elements-bestiary.json)
-- [ ] [`pf2e.revenge-of-the-runelords-bestiary.json`](lang/pl/compendium/pf2e.revenge-of-the-runelords-bestiary.json)
-- [ ] [`pf2e.rusthenge-bestiary.json`](lang/pl/compendium/pf2e.rusthenge-bestiary.json)
-- [ ] [`pf2e.season-of-ghosts-bestiary.json`](lang/pl/compendium/pf2e.season-of-ghosts-bestiary.json)
+- [x] [`pf2e.quest-for-the-frozen-flame-bestiary.json`](lang/pl/compendium/pf2e.quest-for-the-frozen-flame-bestiary.json)
+- [x] [`pf2e.rage-of-elements-bestiary.json`](lang/pl/compendium/pf2e.rage-of-elements-bestiary.json)
+- [x] [`pf2e.revenge-of-the-runelords-bestiary.json`](lang/pl/compendium/pf2e.revenge-of-the-runelords-bestiary.json)
+- [x] [`pf2e.rusthenge-bestiary.json`](lang/pl/compendium/pf2e.rusthenge-bestiary.json)
+- [x] [`pf2e.season-of-ghosts-bestiary.json`](lang/pl/compendium/pf2e.season-of-ghosts-bestiary.json)
 - [ ] [`pf2e.seven-dooms-for-sandpoint-bestiary.json`](lang/pl/compendium/pf2e.seven-dooms-for-sandpoint-bestiary.json)
 - [ ] [`pf2e.shades-of-blood-bestiary.json`](lang/pl/compendium/pf2e.shades-of-blood-bestiary.json)
 - [ ] [`pf2e.shadows-at-sundown-bestiary.json`](lang/pl/compendium/pf2e.shadows-at-sundown-bestiary.json)

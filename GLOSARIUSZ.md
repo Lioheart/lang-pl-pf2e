@@ -1062,6 +1062,62 @@ W [bestiariuszu przygody](lang/pl/compendium/pf2e.gatewalkers-bestiary.json) naz
 | Blood Siphon | Wyssanie Krwi | U krwawej mgły nazwa odpowiada zdolności wampirycznej mgły i efektowi krytycznej porażki. |
 | Mantis Keeper / Verdant Scythe | Opiekun Modliszek / Kosa Zieleni | Nazwa kosy jest wspólna dla broni, Ataku i zdolności. |
 
+## W poszukiwaniu Zamarzniętego Płomienia
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Broken Tusk / Burning Mammoth | Złamany Kieł / Płonący Mamut | Nazwy plemion. Przy określaniu członków obu grup używa się też liczby mnogiej. |
+| Elk / Megaloceros / Moose | Jeleń Wapiti / Jeleń Olbrzymi / Łoś | Wapiti i jeleń olbrzymi mają osobne karty. Łoś występuje w Monster Core 2. |
+| Syarstik Painted-Tiger / Primordial Flame | Syarstik Malowany Tygrys / Pierwotny Płomień | Nazwy zgodne z opisem artefaktu w ekwipunku. |
+| Tar Ooze / Rime Sludge | Smolny Szlam / Lodowaty Muł | Smolny szlam przemienia ofiary w smolne zombie. |
+| Dig In | Podwójne Uderzenie Kilofem | Zdolność wojowników nosorożca. Ta sama angielska nazwa występuje też przy zdolnościach obronnych innych stworzeń. |
+
+## Gniew Żywiołów
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| shuyookh | shuyookh | Tytuł dżina zgodny z opisami w *Monster Core*. |
+| Gennayn | Dżinnik | Pomniejszy dżin, posłaniec i miłośnik sztuki. |
+| Lithic Locus | Kamienne Ognisko Pamięci | Żywiołak uosabiający pamięć zaginionego ludu. |
+| Vault Builder / Vault Keeper | Budowniczy Sklepień / Strażnik Sklepień | Dwa rodzaje xiomornów. |
+| Dig In | Zakorzenienie | Rzeźbiona Bestia zapuszcza korzenie. Górnicza zdolność walki dwoma kilofami ma odrębną nazwę. |
+| Saltborn Stalkers / Salty Clutch | Tropiciele Zrodzeni z Soli / Słony Uścisk | Nazwa oddziału i jego zdolności. |
+
+## Zemsta Władców Run
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Risen Runelord | Wskrzeszony Władca Run / Wskrzeszona Władczyni Run | Rytuał Wskrzeszenie Władcy Run. |
+| Trinity Star | Gwiazda Trójcy | Kometa o trzech warkoczach. |
+| Warshard of Gorum / Sacrifice Warshard | Wojenny Odłamek Goruma / Poświęcenie Wojennego Odłamka | Przedmiot Belimarius i powiązana z nim reakcja. |
+| Apocalypse Seed / Apocalypse Archive | Ziarno Apokalipsy / Archiwum Apokalipsy | Relikt oraz archiwum w Jandelay. |
+| Earthfall / Runewell of Lust | Upadek Ziemi / Studnia Run Żądzy | Terminy z przeszłości postaci i ekwipunku. |
+| Anticipate / Prepare | Przewidywanie / Przygotowanie | Dwa odrębne testy przy katastrofach. |
+| Ancient One / Watcher | Przedwieczny / Obserwator | Mieszkaniec Wymiaru Czasu i kronikarz zagłady światów. |
+
+## Rusthenge
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Rust Creep / Inflict Rust Creep | Rdzawa Entropia / Wywołanie Rdzawej Entropii | Choroba i zdolność zardzewiałych drzwi. |
+| Rustsworn Initiate | Nowicjusz Zaprzysiężonych Rdzy | Kultysta Xar-Azmaka. |
+| Spiky Pit Trap / Pitfall | Dół z Kolcami / Zapadnia | Nazwa pułapki i jej reakcja. |
+| hide | skóra | W opisie tej pułapki nad dołem rozpięto skórę przysypaną żwirem. |
+| Spring Up | Wysunięcie Kolców | Reakcja pułapki. U stworzenia nazwa może oznaczać Zerwanie się na Nogi. |
+| Primordial Envy / sinsludge | Pierwotna Zazdrość / szlam grzechu | Szlam powstały z energii dusz w ruinach Thassilonu. |
+
+## Pora Duchów
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Season of Ghosts / Willowshore | Pora Duchów / Willowshore | Nazwy zgodne z kompendium przeszłości postaci. |
+| Eternal Lantern / mindscape | Wieczna Latarnia / krajobraz umysłu | Jak w opisie rytuału Transmigracja. |
+| Gurglegut | Burczybrzuch | Obie wersje buso mają to samo imię. |
+| Noppera-Bo Impersonator | Noppera-bo Naśladowca | Specjalizacja widnieje na karcie. Żeton ma krótką nazwę. |
+| Thatchling / Red-Hooded Thatchling | Strzecha / Strzecha w Czerwonym Kapturze | Nieumarli powiązani z efektami Klątwy Strzechy. |
+| Path Maiden / Shimmerthief | Panna Ścieżek / Złodziej Blasku | Panna Ścieżek występuje też w słowniku zdolności rodowych. |
+| Silkwasp Bandit / Warding Bell | Bandyta Jedwabnych Os / Dzwon Ochronny | Drugi termin oznacza zagrożenie w kapliczce. |
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |
