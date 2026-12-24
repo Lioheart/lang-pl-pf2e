@@ -52,6 +52,11 @@ REVIEWED_BESTIARIES = (
     "pfs-season-1-bestiary",
     "pfs-season-2-bestiary",
     "pfs-season-3-bestiary",
+    "pfs-season-4-bestiary",
+    "pfs-season-5-bestiary",
+    "pfs-season-6-bestiary",
+    "pfs-season-7-bestiary",
+    "prey-for-death-bestiary",
 )
 
 # Osobne działy zachowują różne znaczenia tego samego angielskiego hasła.

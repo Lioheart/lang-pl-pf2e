@@ -1644,7 +1644,7 @@
                 },
                 "Thunderous Strike": {
                     "name": "Grzmiące Uderzenie",
-                    "description": "<p>You swing your massive weapon, creating a wave of sonic vibrations that topples creatures. Make a melee Strike with your two-handed weapon. Each creature in a 15-foot cone from you must attempt a basic Fortitude save against your spell DC or take 2 sonic damage. On a critical failure, the creature is knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. The target of your Strike must be within the cone or the effect fails.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The damage increases by 1.</p>\n<p data-visibility=\"owner\"><em>Note: Conflux spells refresh Spellstrike.</em></p>",
+                    "description": "<p>Zamachem potężnej broni wywołujesz falę drgań dźwiękowych, która powala stworzenia. Wykonaj Atak wręcz bronią dwuręczną. Każde stworzenie w wychodzącym od ciebie 15-stopowym stożku otrzymuje 2 obrażenia dźwiękowe (podstawowy rzut obronny na Wytrwałość przeciwko twojemu ST zaklęć). Przy krytycznej porażce stworzenie zostaje powalone i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Jeśli cel twojego Ataku nie znajduje się w stożku, efekt nie działa.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Obrażenia wzrastają o 1.</p>\n<p data-visibility=\"owner\"><em>Pamiętaj, że zaklęcia konfluencji odnawiają Cios Zaklęciem.</em></p>",
                     "requirements": "Dzierżysz oburącz broń do walki wręcz"
                 },
                 "True Strike": {
@@ -2141,7 +2141,7 @@
                     "description": "<p><strong>Trigger</strong> A creature misses the necrohusk with a melee Strike</p><hr /><p><strong>Effect</strong> The necrohusk Steps.</p>"
                 },
                 "Frenzied Assault": {
-                    "name": "Frenzied Assault",
+                    "name": "Szaleńcze Natarcie",
                     "description": "<p>The necrohusk makes three leg Strikes. If more than one Strike hits the same target, combine the damage of the Strikes that hit the creature and apply the creature's resistances and weaknesses only once.</p>"
                 },
                 "Impaling Lunge": {
@@ -2325,7 +2325,7 @@
         },
         "Roru": {
             "name": "Roru",
-            "publicNotes": "<p>Rorus, sometimes called hunter demons, are brutal fiends that arise from the souls of mortals who mutilated animal corpses. As demons, these individuals don animal pelts, then infiltrate packs or herds to corrupt entire swaths of animals, turning their victims bloodthirsty and feral.</p>",
+            "publicNotes": "<p>Roru, zwane czasem demonami łowów, to brutalne czarty powstające z dusz śmiertelników, którzy okaleczali zwierzęce zwłoki. Jako demony przywdziewają zwierzęce skóry i wkradają się do sfor lub stad, by wypaczać całe gromady zwierząt. Ich ofiary dziczeją i stają się żądne krwi.</p>",
             "languagesDetails": "rozmowa ze zwierzętami, telepatia 100 stóp",
             "skills": {
                 "nature": {
@@ -2366,19 +2366,19 @@
                     "name": "Pazur"
                 },
                 "Disobedience Vulnerability": {
-                    "name": "Disobedience Vulnerability",
+                    "name": "Podatność na Nieposłuszeństwo",
                     "description": "<p>The first time each round an attempt to Command an Animal fails within 60 feet of a roru, the roru takes @Damage[4d6[mental]] damage (@Damage[10d6[mental]] if the roru failed the attempt).</p>"
                 },
                 "Predatory Aura": {
-                    "name": "Predatory Aura",
+                    "name": "Drapieżna Aura",
                     "description": "<p>30 feet. An animal or beast entering or starting its turn in the emanation must succeed at a @Check[will|dc:25] save or become @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1} (frightened 2 on a critical failure). Frightened animals within the emanation can't attack the roru. A creature that succeeds at a saving throw against predatory aura is immune for 24 hours.</p>"
                 },
                 "Incite Ferocity": {
-                    "name": "Incite Ferocity",
+                    "name": "Wzbudzanie Zaciekłości",
                     "description": "<p>The roru focuses its corruption on an animal or beast it can see within 30 feet. The creature must succeed at a @Check[will|dc:25] save or become @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} for [[/r 1d4 #rounds]]{1d4 rounds}. The confused creature can't attack the roru. A creature that succeeds at its saving throw is temporarily immune to Incite Ferocity for 24 hours.</p>"
                 },
                 "Wear Pelt": {
-                    "name": "Wear Pelt",
+                    "name": "Przywdzianie Skóry",
                     "description": "<p>The roru dons the pelt of an adjacent dead animal, transforming into its lookalike. The roru becomes the same size and gains the same Speeds as the target animal. The roru loses its claw and jaws unarmed Strikes and gains the types of melee Strikes of the animal whose pelt it wears. The Strike deals damage equal to the roru's jaws Strike or, if the Strike has the agile trait, the roru's claw Strike. Either way, the damage type changes to match the new unarmed attack. While a roru wears a pelt, half of physical damage dealt to the roru is instead dealt to the pelt. A pelt has Hardness 5 and 25 HP. When a pelt reaches 0 HP, the roru is immediately expelled from the pelt and it is destroyed.</p>"
                 }
             }
@@ -2418,7 +2418,7 @@
         "Soul Draining Cage": {
             "name": "Soul Draining Cage",
             "disable": "<p>@Check[thievery|dc:25|name:Drain the rune's power|traits:hazard,magical,necromancy,void,trap] (expert) to drain the runes' power harmlessly or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} (3rd rank; counteract DC 22) to counteract the rune</p>",
-            "stealth": "<p>(expert) or @UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]{Wykrycie Magii}</p>",
+            "stealth": "<p>(ekspert) lub @UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]{Wykrycie Magii}</p>",
             "descriptionHazard": "Necromantic runes inscribed on the cage bars and lock drain the vitality of living creatures who interact with the cage.",
             "items": {
                 "Soul Drain": {

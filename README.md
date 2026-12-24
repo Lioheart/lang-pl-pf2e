@@ -436,6 +436,34 @@ W wydaniu 8.7.2 pole `publicNotes` karty `Frog Swarm` opisuje rój skolopendr. P
 
 W PF2e 8.7.2 w opisie unieszkodliwiania Większej Runy Przywołania Muesella pominięto otwarcie znacznika `span`. W przekładzie usunięto samotne zamknięcie. W opisie Uciążliwej Mutacji wihsaaka oryginał omyłkowo wspomina poroże perytona. Przekład odwołuje się do karabinu wihsaaka. W tekście reguły Wzmocnionej Lojalności ujednolicono pisownię nazwiska „Blakros” z nazwą karty.
 
+### PFS — sezon 4
+
+[Czwarty sezon PFS](lang/pl/compendium/pf2e.pfs-season-4-bestiary.json) obejmuje 175 kart BN, 45 zagrożeń i 1628 wpisów na kartach. Trzy warianty Runy Kuli Ognia różnią się obrażeniami oraz ST rozbrojenia, przeciwdziałania i rzutu obronnego. Przy sprawdzaniu nazw mechanizmów odróżniaj nawiedzenie od opętania.
+
+W eksporcie 8.7.2 atak `Cannon Blast` na karcie `Darkened Shadow Cannon` podaje obszar i rzut na Refleks, ale brakuje wartości obrażeń. Opis `Forager` na karcie `Elven Tracker` urywa się po wzmiance o 16 dodatkowych stworzeniach. Przekład zachowuje dostępne dane.
+
+### PFS — sezon 5
+
+[Piąty sezon PFS](lang/pl/compendium/pf2e.pfs-season-5-bestiary.json) obejmuje 184 karty BN, 47 zagrożeń i 1420 wpisów na kartach. W czterech wersjach azlanckiego węzła osobne wartości Twardości, PW i PU dotyczą pojedynczego kolca. W opisie Zionięcia trójgłowej kozy poprawiono wzmiankę o dwóch głowach na podstawie nazwy karty i trzech wariantów ataku.
+
+### PFS — sezon 6
+
+[Szósty sezon PFS](lang/pl/compendium/pf2e.pfs-season-6-bestiary.json) obejmuje 252 karty BN, 87 zagrożeń i 1814 wpisów na kartach. Na kartach kapitana Fraeza sprawdzana jest także premia +1 zapisana w źródle bez spacji. W zdolności „Połknięte Plugastwo” krytyczna porażka przedłuża ogłupienie z porażki do końca następnej tury. Odwołanie w oryginale do sukcesu było sprzeczne z brakiem efektu przy sukcesie.
+
+W PF2e 8.7.2 „Krzyk Fenka” ma dwa różne skutki oznaczone jako porażka. Zachowano obie wersje bez przypisywania im innych stopni sukcesu. W `History's Repetition (7-8)` polski opis uzupełnia brakujący nawias w poleceniu `@Check[thievery|dc:28]`. Oba testy zachowują oryginalne ST 28 i 24.
+
+### PFS — sezon 7
+
+[Siódmy sezon PFS](lang/pl/compendium/pf2e.pfs-season-7-bestiary.json) obejmuje 58 kart BN, 32 zagrożenia i 486 wpisów na kartach. Unieszkodliwienie Jesieni Talhindira uruchamia nawiedzenie „Ścigani przez Łańcuchy”, a następnie „Wspinaczkę po Łańcuchu”. Po zakończeniu tej sekwencji bohaterowie wracają do obszaru B3.
+
+W opisie Związanych Kończyn określenie „kwartet” zastąpiono nazwą Rozdartego Tria. Karta nadal wskazuje, że stworzenie jest wariantem osłabionego kwartetu. W Rozszarpaniu zachowano zarówno wzór obrażeń za kończynę, jak i podany w źródle limit 15k6. W opisie wierzchowca Kizrech przyjęto, że słowo `fend` oznacza `fiend` (czarta).
+
+### Zdobycz Śmierci
+
+[Zdobycz Śmierci](lang/pl/compendium/pf2e.prey-for-death-bestiary.json) obejmuje 36 kart BN, 4 zagrożenia i 418 wpisów na kartach. Tytuł przygody jest zgodny z folderem w efektach kampanii. W pięciu wersjach Ataku Modlitewnego sprawdzono odwołanie do Finty i czas działania stanu Odsłonięty. Saviya i Talaro korzystają z Karmazynowego Całunu z kompendium efektów atutów.
+
+Próba Ostateczności wyłącza się, gdy w pomieszczeniu nie ma żywych stworzeń. Próba Tolerancji i Próba Bogów wymagają, by pomieszczenie opuściły wszystkie stworzenia. W każdym przypadku ponowne przygotowanie próby trwa minutę.
+
 ### Efekty zaklęć
 
 W [kompendium efektów zaklęć](lang/pl/compendium/pf2e.spell-effects.json) sprawdzono 553 wpisy, 43 etykiety w polu `badges` i 16 pól tekstowych reguł. [Glosariusz](GLOSARIUSZ.md#efekty-zaklęć) wyjaśnia m.in. różnicę między Doładowaniem Eidolona a Wzmocnieniem Eidolona.

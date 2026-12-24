@@ -1010,6 +1010,58 @@ W [bestiariuszu przygody](lang/pl/compendium/pf2e.gatewalkers-bestiary.json) naz
 | Purple Worm / Purple Worm Venom | Fioletowy Czerw / Jad Fioletowego Czerwia | Nazwa zgodna z zaklęciem Żądło Fioletowego Czerwia i Odstraszaczem Fioletowych Czerwi. |
 | Pelagastr Tail / Lesser Warpwave | Ogon Pelagastra / Mniejsza Fala Wypaczenia | Nazwa fali pojawia się w opisie zdolności, tabeli i podpisie rzutu. |
 
+## PFS — sezon 4
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Smoke Vision | Widzenie przez Dym | Zmory ignorują przysłonięcie spowodowane dymem. |
+| Smokesight Deadeye Wight | Zmora Strzelczyni Wyborowa z Widzeniem przez Dym | Wariant elitarny otrzymuje przedrostek „Elitarna”. |
+| Infested Clockwork Heap / Possessed Clockwork Heap | Nawiedzona Sterta Mechanizmów Zegarowych / Opętana Sterta Mechanizmów Zegarowych | Zachowaj to samo rozróżnienie przy mechanicznym nosicielu. |
+| Fireball Rune / Greater Fireball Rune / Major Fireball Rune | Runa Kuli Ognia / Większa Runa Kuli Ognia / Potężniejsza Runa Kuli Ognia | W każdym wariancie zaklęcie nazywa się „Kula Ognia”. |
+
+## PFS — sezon 5
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Azlanti Elemental Nexus / Augmented Azlanti Elemental Nexus | Azlancki Węzeł Żywiołów / Wzmocniony Azlancki Węzeł Żywiołów | Wyłączenie pojedynczego kolca i wyłączenie całego węzła mają odrębne warunki. |
+| Wood Wisp / Wood Scamp | Duszek Drewna / Chochlik Drewna | Duszki pomagają zbierać kartki, chochlik zionie pyłkiem. |
+| Greater Forest Passage / Woodland Stride | Większe Leśne Przejście / Leśny Krok | Pierwsza zdolność jest rozwinięciem Leśnego Przejścia. |
+| Snapdrake / Pine Pangolin | Kłapiące Smoczydło / Łuskowiec Sosnowy | Warianty zmutowane są kryptydami. |
+| Titanic Flytrap | Tytaniczna Muchołówka | Rozmiar rośliny uzasadnia przymiotnik „tytaniczna”. |
+
+## PFS — sezon 6
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Abendego’s Squall / Snapdragon | Szkwał Abendego / Lwia Paszcza | Orka atakuje statek. W opisie odmieniaj obie nazwy. |
+| Oozeshard / Oozeshardling Node | Odłamek Szlamu / Skupisko Odprysków Szlamu | Rozróżnij stworzenie i wytwarzane przez nie zagrożenie. |
+| Nahyndrian Focus / Warshard | Nahyndriańskie Ognisko Mocy / Wojenny Odłamek | Kratownicę ogniska wykuto z Wojennych Odłamków. |
+| The Husk of Deskari / Riftcarver | Wylinka Deskariego / Rozcinacz Szczelin | Pierwsza nazwa dotyczy pozostałości demona, druga jego broni. |
+| The Heartwood Rots / Rowan the Whispering | Próchniejąca Twardziel / Rowan Szepcząca | W opisach obu postaci stosuj formy żeńskie. |
+
+## PFS — sezon 7
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Fan Bolt / Fan Bolts | Bełt Wachlarzowy / Bełty Wachlarzowe | Zdolność i amunicja piratów athamaru. Powiązany efekt ma nazwę „Efekt: Bełt z Wachlarzem”. |
+| Bubble | Bąblowanie | Reakcja sterty ortów, w wyniku której pojawia się kolejny ort. |
+| Living Shield | Żywa Tarcza | Bartolo używa pochwyconego stworzenia jak tarczy i może skorzystać z Bloku Tarczą. Żywa Osłona archonta działa inaczej. |
+| Hunted by Chains / Scaling the Chain | Ścigani przez Łańcuchy / Wspinaczka po Łańcuchu | Kolejne nawiedzenia po Jesieni Talhindira. |
+| Torn Trio / Bound Limbs | Rozdarte Trio / Związane Kończyny | Liczba sprawnych kończyn ogranicza liczbę ataków i reakcji. |
+
+## Zdobycz Śmierci
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Prey for Death | Zdobycz Śmierci | Ta sama nazwa przygody występuje w efektach kampanii. |
+| Bloody Hands / Saint Fang / Temperbrand | Krwawe Dłonie / Święty Kieł / Żarogniew | Troje sług Goruma. Żarogniew to także ciężki młot w kompendium ekwipunku. |
+| The First Blade | Pierwsze Ostrze | Herold Goruma. |
+| Einherji Host / Gorumite Infantry | Zastęp Einherjar / Piechota Goruma | Oddziały. Pojedynczy wojownik walkirii to einherji, a grupa to einherjar. |
+| Prayer Attack / Feint | Atak Modlitewny / Finta | Zabójcy Czerwonej Modliszki używają tej akcji z dwiema zębatymi szablami. |
+| Catch and Release | Chwyt i Odrzut | Jeździec Szału odrzuca przechwyconą broń. U gargulca w Battlecry! chodzi o Pochwycenie i Upuszczenie przeciwnika. |
+| Blood Siphon | Wyssanie Krwi | U krwawej mgły nazwa odpowiada zdolności wampirycznej mgły i efektowi krytycznej porażki. |
+| Mantis Keeper / Verdant Scythe | Opiekun Modliszek / Kosa Zieleni | Nazwa kosy jest wspólna dla broni, Ataku i zdolności. |
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |

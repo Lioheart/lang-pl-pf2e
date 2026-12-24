@@ -6,10 +6,12 @@ from zipfile import ZipFile
 
 if __package__:
     from .check_descriptions import GLYPH, dice, modifiers, numbers, plain
-    from .localize import LINK_LABEL, ROOT, TOKEN, UI_FILES, balanced, command_key, compare, leaves, read, square_brackets
+    from .localize import (LINK_LABEL, ROOT, TOKEN, UI_FILES, balanced, command_key, compare, leaves,
+                           read, source_for_comparison, square_brackets)
 else:
     from check_descriptions import GLYPH, dice, modifiers, numbers, plain
-    from localize import LINK_LABEL, ROOT, TOKEN, UI_FILES, balanced, command_key, compare, leaves, read, square_brackets
+    from localize import (LINK_LABEL, ROOT, TOKEN, UI_FILES, balanced, command_key, compare, leaves,
+                          read, source_for_comparison, square_brackets)
 
 from pf2e import language_sources
 
@@ -24,6 +26,7 @@ def check_text(path, source, translation):
                 yield command_key(token[0]), numbers(label[0]) if label else None
 
     key = ".".join(path)
+    source = source_for_comparison(source)
     if not balanced(translation):
         raise ValueError(f"{key} – niedomknięty HTML")
     if square_brackets(source) != square_brackets(translation):

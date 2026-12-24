@@ -7,9 +7,9 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 if __package__:
-    from .localize import LINK_LABEL, ROOT, TAG, TOKEN, command_key, problem, read, unchanged_prose
+    from .localize import LINK_LABEL, ROOT, TAG, TOKEN, command_key, problem, read, source_for_comparison, unchanged_prose
 else:
-    from localize import LINK_LABEL, ROOT, TAG, TOKEN, command_key, problem, read, unchanged_prose
+    from localize import LINK_LABEL, ROOT, TAG, TOKEN, command_key, problem, read, source_for_comparison, unchanged_prose
 
 
 def plain(value):
@@ -34,10 +34,13 @@ def modifiers(text):
     # w wyrazach złożonych oraz zakresy liczbowe w rodzaju 1–3.
     text = text.replace("−", "–").replace("-", "–")
     text = re.sub(r"\b(DC|AC|ST|KP)(?=[+–]\d)", r"\1 ", text)
+    # W „No Quarter!” kapitana Fraeza przed premią brakuje spacji („gain a+1 status bonus”).
+    text = re.sub(r"\ba(?=\+\d+ status bonus\b)", "a ", text)
     return Counter(re.findall(r"(?<!\w)([+–]\d+)", text))
 
 
 def issues(source, translation):
+    source = source_for_comparison(source)
     reason = problem(source, translation)
     if reason:
         yield reason

@@ -113,7 +113,7 @@
             "disable": "<p>@Check[occultism|dc:28] (expert) to funnel the magic powering the mist back into itself, or @Check[religion|dc:30] (expert) to exorcise some of the trapped souls and weaken the storm; three total successes in any combination are required to disable the haunt</p>",
             "reset": "<p>The haunt deactivates 1 minute after all creatures leave the area of Fort Whiteskull but resets immediately. The army of mist resets 1 day after being disabled if the ancestor storm isn't put to rest.</p>",
             "routine": "<p>(3 actions) The army of mist uses 3 actions to make frozen fists Strikes against three random creatures, favoring non-orcs or anyone who attempted to Disable it within the past round.</p>",
-            "stealth": "<p>(expert) or @UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]{Wykrycie Magii}</p>",
+            "stealth": "<p>(ekspert) lub @UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]{Wykrycie Magii}</p>",
             "descriptionHazard": "<p>The wind intensifies and the seeping fog rushes forward in a stampede of ghostly orcs screaming wordless battle cries, weapons raised to slaughter their foes.</p>",
             "items": {
                 "Battle Roar": {
@@ -561,7 +561,7 @@
                     "description": "<p>Wysyłasz impuls, dzięki któremu wyczuwasz obecność magii. Dowiadujesz się jedynie, czy magia jest obecna. Możesz pominąć magię, o której już dobrze wiesz, na przykład magiczne przedmioty i działające zaklęcia twoje oraz twoich sojuszników. Magię iluzji wykrywasz tylko wtedy, gdy ranga jej efektu jest niższa od rangi twojego zaklęcia <em>Wykrycie Magii</em>. Zwykle jednak bez przeszkód wykrywasz przedmioty otoczone aurą iluzji, których wygląd nie wprowadza w błąd, takie jak @UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{Mikstura Niewidzialności}.</p>\n<hr />\n<p><strong>Wzmocnienie (3. ranga)</strong> Poznajesz rangę lub poziom najpotężniejszego z wykrytych efektów magicznych. MG ustala, który to efekt.</p>\n<p><strong>Wzmocnienie (4. ranga)</strong> Jak na 3. randze, a ponadto ustalasz, skąd pochodzi magia o najwyższej randze. Podobnie jak w przypadku zmysłu nieprecyzyjnego nie poznajesz dokładnego położenia źródła, ale możesz wskazać sześcian o boku 5 stóp, w którym się ono znajduje. Jeśli źródło jest większe, wskazujesz najbliższy taki sześcian.</p>"
                 },
                 "Charm of Cold Resistance": {
-                    "name": "Charm of Cold Resistance"
+                    "name": "Talizman Odporności na Zimno"
                 },
                 "Spellbook": {
                     "name": "Księga Zaklęć"
@@ -728,7 +728,7 @@
                 },
                 "Stench": {
                     "name": "Smród",
-                    "description": "<p>10 feet. @Check[fortitude|dc:15|options:area-effect,inflicts:sickened,inflicts:slowed]</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.Stench]</p>"
+                    "description": "<p>10 stóp. @Check[fortitude|dc:15|options:area-effect,inflicts:sickened,inflicts:slowed]</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.Stench]</p>"
                 },
                 "Aquatic Ambush": {
                     "name": "Wodna Zasadzka",
@@ -743,7 +743,7 @@
                     "description": "<p><strong>Requirements</strong> The flood ghoul has damaged a creature with a melee attack</p><hr /><p><strong>Effect</strong> The flood ghoul unleashes a wave of memories of its death by drowning. The targeted creature must succeed at a @Check[will|dc:15] save or become @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany} for 1 round as they relive the flood ghoul's dying moments. A creature who successfully saves becomes temporarily immune for 1 hour.</p>"
                 },
                 "Forbidden Cravings": {
-                    "name": "Forbidden Cravings",
+                    "name": "Zakazane Łaknienie",
                     "description": "<p>A creature can still eat and drink while sickened by this curse</p>\n<p><strong>Saving Throw</strong> @Check[will|dc:18]</p>\n<p><strong>Stage 1</strong> carrier with no ill effects (1 day)</p>\n<p><strong>Stage 2</strong> @Damage[2d6[void]] damage and the target is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} until it consumes raw meat (1 day)</p>\n<p><strong>Stage 3</strong> as stage 2</p>\n<p><strong>Stage 4</strong> as stage 2 unless the target has consumed raw meat in the past 24 hours; then it takes @Damage[4d6[void]] damage and is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} until it consumes raw meat</p>\n<p><strong>Stage 5</strong> If the creature has eaten raw meat in the past 24 hours, it dies and rises as a ghoul; if not, it returns to stage 4.</p>"
                 },
                 "Ghoul Whispers": {
@@ -2198,7 +2198,7 @@
         "Tooth Fairy Leader": {
             "name": "Tooth Fairy Leader",
             "publicNotes": "<p>Samotna wróżka zwykle potrzebuje kilku minut wytężonej pracy, żeby wyrwać ząb, a jej ofiara musi spać lub być unieruchomiona.</p>\n<hr />\n<p>Wróżki zębuszki rodzą się tam, gdzie w ziemi przesyconej mocą fey zakopano dziecięcy ząb lub, rzadziej, całe dziecko. Wykluwają się z zakopanych zębów niczym larwy z jaj. Ze wszystkiego, co wpadnie im w ręce, sporządzają prymitywne obcęgi, po czym ruszają na łowy po kolejne zęby, nie pytając ich właścicieli o zgodę.</p>",
-            "blurb": "Variant tooth fairy",
+            "blurb": "Wariant wróżki zębuszki",
             "items": {
                 "Primal Innate Spells": {
                     "name": "Pierwotne Zaklęcia Wrodzone"
@@ -2349,7 +2349,7 @@
             "name": "Tyrant's Orders",
             "disable": "<p>@Check[deception|dc:28] (expert) or @Check[performance|dc:28] (expert) to feign joining the fray, or @Check[religion|dc:30] (master) to ward Yagrekash away; three total successes in any combination are required to disable the haunt</p>",
             "reset": "<p>The haunt deactivates 1 minute after all creatures leave the area of Fort Whiteskull but resets immediately. Tyrant's orders resets 1 day after being disabled if the ancestor storm isn't put to rest.</p>",
-            "stealth": "<p>(expert) or @UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]{Wykrycie Magii}</p>",
+            "stealth": "<p>(ekspert) lub @UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]{Wykrycie Magii}</p>",
             "descriptionHazard": "<p>Yagrekash appears to berate weak soldiers for not doing their part.</p>",
             "items": {
                 "Command of the Legion": {
@@ -2361,7 +2361,7 @@
         "Umbra's Rage": {
             "name": "Umbra's Rage",
             "disable": "<p>@Check[religion|dc:26] (expert) to exorcise the closest spirits or @Check[diplomacy|dc:30] (expert) to calm them down</p>",
-            "stealth": "<p>(expert) or @UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]{Wykrycie Magii}</p>",
+            "stealth": "<p>(ekspert) lub @UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]{Wykrycie Magii}</p>",
             "descriptionHazard": "<p>The anger of the fallen Umbra Legion seeps into any creature entering combat.</p>",
             "items": {
                 "Curse of Eternal Battle": {

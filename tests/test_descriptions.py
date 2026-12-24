@@ -2,7 +2,7 @@ import re
 import unittest
 from tools.check_descriptions import decode, issues, plain, spreadsheet_cell
 from tools.interface import check_text
-from tools.localize import ROLL_LABEL, ROOT, TOKEN, UI_FILES, leaves, read, square_brackets
+from tools.localize import ROLL_LABEL, ROOT, TOKEN, UI_FILES, leaves, read, source_for_comparison, square_brackets
 from tools.report import REVIEWED, REVIEWED_BESTIARIES, stats
 
 
@@ -179,13 +179,16 @@ class DescriptionTests(unittest.TestCase):
                         text = text.replace("</span></p>", "</p>")
                     if path[-1] == "selfEffect":
                         # BN korzystają też z efektów atutów i ekwipunku.
-                        if text in {"Effect: Rage", "Effect: Whispers of Weakness", "Effect: Hunt Prey"}:
+                        if text in {"Effect: Rage", "Effect: Whispers of Weakness", "Effect: Hunt Prey",
+                                    "Effect: Unleash Psyche", "Effect: Crimson Shroud"}:
                             effects = "Efekty Atutów"
                         elif text == "Effect: Raise a Shield":
                             effects = "Efekty Ekwipunku"
                         else:
                             effects = "Efekty Bestiariusza"
-                        self.assertEqual(value, glossary[effects][text])
+                        # W PFS 5 identyfikator 68oispwYGLUUxjzt wskazuje na efekt po zmianie nazwy.
+                        effect_name = "Effect: Breach the Outer Rifts" if text == "Effect: Breach the Abyss" else text
+                        self.assertEqual(value, glossary[effects][effect_name])
                     for code in re.findall(r"@Localize\[([^\]]+)\]", text):
                         self.assertTrue(ui[tuple(code.split("."))].strip(), code)
                     # Statek w bestiariuszu ma takie samo liczbowe pole jak w kompendium pojazdów.
@@ -968,6 +971,110 @@ class DescriptionTests(unittest.TestCase):
         self.assertEqual(entries["Aspis Agent"]["name"], "Agent Żmijowego Konsorcjum")
         second = read(packs / "pf2e.pfs-season-2-bestiary.json")["entries"]
         self.assertEqual(second["Aspis Guard"]["name"], "Strażnik Żmijowego Konsorcjum")
+
+    def test_pfs_season_four(self):
+        entries = read(ROOT / "lang/pl/compendium/pf2e.pfs-season-4-bestiary.json")["entries"]
+        for prefix, dice, reflex, counteract in (("", 6, 22, 20), ("Greater ", 8, 25, 23), ("Major ", 10, 28, 26)):
+            rune = entries[prefix + "Fireball Rune"]
+            attack = rune["items"]["Fireball"]["description"]
+            self.assertIn(f"@Damage[{dice}d6[fire]]", attack)
+            self.assertIn(f"@Check[reflex|dc:{reflex}|basic]", attack)
+            self.assertIn(f"ST przeciwdziałania {counteract}", rune["disable"])
+        for prefix in ("", "Elite "):
+            wight = entries[prefix + "Smokesight Deadeye Wight"]
+            self.assertEqual(wight["items"]["Smoke Vision"]["name"], "Widzenie przez Dym")
+            self.assertIn("Strzelczyni Wyborowa", wight["name"])
+        self.assertIn("Nawiedzona", entries["Infested Clockwork Heap"]["name"])
+        self.assertIn("Opętana", entries["Possessed Clockwork Heap"]["name"])
+
+    def test_pfs_season_five(self):
+        entries = read(ROOT / "lang/pl/compendium/pf2e.pfs-season-5-bestiary.json")["entries"]
+        for prefix, suffix, hardness, hp, threshold in (
+            ("", "", 7, 10, 5), ("", " (5-6)", 11, 16, 8),
+            ("Augmented ", "", 10, 14, 7), ("Augmented ", " (5-6)", 12, 18, 9),
+        ):
+            nexus = entries[prefix + "Azlanti Elemental Nexus" + suffix]
+            self.assertIn(f"Twardość {hardness} i {hp} PW (PU {threshold})", nexus["hpDetails"])
+            self.assertIn("6 żywiołów", nexus["disable"])
+        for prefix in ("", "Tough "):
+            self.assertIn("Tytaniczna Muchołówka", entries[prefix + "Titanic Flytrap"]["name"])
+        for heads, adjective in (("Three", "trójgłowa"), ("Two", "dwugłowa")):
+            breath = entries[heads + "-Headed Goat Eidolon"]["items"]["Breath Weapon"]["description"]
+            self.assertIn(adjective + " koza", breath.lower())
+            self.assertEqual(breath.count("@Damage["), 3 if heads == "Three" else 2)
+
+    def test_pfs_season_six(self):
+        pack = "compendium/pf2e.pfs-season-6-bestiary.json"
+        source = read(ROOT / "lang/en" / pack)["entries"]
+        entries = read(ROOT / "lang/pl" / pack)["entries"]
+        name = "History's Repetition (7-8)"
+        original, disable = source[name]["disable"], entries[name]["disable"]
+        self.assertEqual(re.findall(r"@Check\[[^][]+\]", disable),
+                         ["@Check[thievery|dc:28]", "@Check[warfare-lore|dc:24]"])
+        check_text((name, "disable"), original, disable)
+        for wrong in ("dc:28 ", "dc:27] "):
+            with self.assertRaises(ValueError):
+                check_text((name, "disable"), original, disable.replace("dc:28] ", wrong))
+        for name in ("Captain Fraez", "Incensed Captain Fraez"):
+            original = source[name]["items"]["No Quarter!"]["description"]
+            orders = entries[name]["items"]["No Quarter!"]["description"]
+            self.assertIn("premię statusową +1", orders)
+            check_text((name,), original, orders)
+            for wrong in ("–1", "1"):
+                with self.assertRaisesRegex(ValueError, "modyfikatory"):
+                    check_text((name,), original, orders.replace("+1", wrong))
+        for animal in ("Lion", "Tiger"):
+            base = "Azlanti-Altered " + animal
+            variants = [entries[base + " (" + part + ")"] for part in
+                        ("Additional Head", "Additional Legs", "Armor Plating", "Chameleon Fur")]
+            self.assertEqual(len({entry["name"] for entry in variants}), 4)
+            self.assertEqual(len({entry["tokenName"] for entry in variants}), 1)
+        for levels in ("1-2", "3-4", "5-6", "7-8"):
+            orca = entries[f"Abendego's Squall ({levels})"]
+            self.assertIn("Lwiej Paszczy", orca["routine"])
+            self.assertEqual("reset" in orca, levels in ("1-2", "7-8"))
+            if "reset" in orca:
+                self.assertIn("Lwią Paszczę", orca["reset"])
+        for key in ("Yollen Frivetti", "Empowered Yollen Frivetti"):
+            spell = entries[key]["items"]["Thunderous Strike"]
+            self.assertIn("podstawowy rzut obronny na Wytrwałość", spell["description"])
+
+    def test_pfs_season_seven(self):
+        entries = read(ROOT / "lang/pl/compendium/pf2e.pfs-season-7-bestiary.json")["entries"]
+        chains = entries["Hunted by Chains"]
+        climb = entries["Scaling the Chain"]
+        self.assertIn(chains["name"], entries["Talhindir's Autumn"]["disable"])
+        self.assertIn(climb["name"], chains["disable"])
+        self.assertIn("<strong>B3</strong>", climb["disable"])
+        for name in ("Athamaru Pirate", "Athamaru Swab"):
+            self.assertEqual(entries[name]["items"]["Fan Bolt"]["name"], "Bełt Wachlarzowy")
+        self.assertEqual(entries["Infested Attendant"]["tokenName"], "Siarkowy Zombie")
+        self.assertEqual(entries["Pile of Orts"]["items"]["Bubble"]["name"], "Bąblowanie")
+        trio = entries["Torn Trio"]["items"]
+        self.assertNotIn("kwartet", trio["Bound Limbs"]["description"].lower())
+        self.assertIn("15k6", trio["Tear Asunder"]["description"])
+
+    def test_prey_for_death(self):
+        packs = ROOT / "lang/pl/compendium"
+        book = read(packs / "pf2e.prey-for-death-bestiary.json")
+        entries = book["entries"]
+        campaign = read(packs / "pf2e.campaign-effects.json")["folders"]["Prey for Death"]
+        self.assertEqual(book["label"], "Bestiariusz – " + campaign)
+        hammer = read(packs / "pf2e.equipment-srd.json")["entries"]["Temperbrand"]["name"]
+        self.assertEqual(entries["Temperbrand"]["name"], hammer)
+        self.assertIn("Item.596xrLHt1Sx0p7Pm]{" + hammer + "}", entries["Temperbrand"]["publicNotes"])
+        scythes = [item["name"] for item in entries["Mantis Keeper"]["items"].values()
+                   if item["name"] == "Kosa Zieleni"]
+        self.assertEqual(len(scythes), 3)
+        for key in ("Dronuk", "Red Mantis Assassin", "Red Mantis Conspirator", "Saviya", "Talaro"):
+            prayer = entries[key]["items"]["Prayer Attack"]
+            self.assertEqual(prayer["name"], "Atak Modlitewny")
+            self.assertIn("[[/act feint]]", prayer["description"])
+            self.assertIn("Finta", prayer["description"])
+            self.assertIn("do końca jej tury" if key == "Saviya" else "do końca tej tury", prayer["description"])
+        self.assertIn("żywych stworzeń", entries["The Trial of Finality"]["reset"])
+        for name in ("Trial of Tolerance", "Trial of the Gods"):
+            self.assertIn("żadnych stworzeń", entries[name]["reset"])
 
     def test_repeated_bestiary_descriptions(self):
         # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.
@@ -1956,7 +2063,7 @@ class DescriptionTests(unittest.TestCase):
                 if "[" not in text and "[" not in label and "]" not in text and "]" not in label:
                     continue
                 with self.subTest(file=name, field=path):
-                    self.assertEqual(square_brackets(text), square_brackets(label))
+                    self.assertEqual(square_brackets(source_for_comparison(text)), square_brackets(label))
                     if "#" in text and "[[" in text:
                         check_text(path, text, label)
                         for en, pl in zip(labels(text), labels(label), strict=True):

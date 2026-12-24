@@ -113,9 +113,18 @@ def balanced(value):
     return not stack
 
 
+def source_for_comparison(text):
+    """W History's Repetition (7-8) eksport 8.7.2 nie domyka pierwszego testu."""
+    if text == ("<p>@Check[thievery|dc:28 (expert) to pick apart the pebbles, or "
+                "@Check[warfare-lore|dc:24] (trained) to recognize and recreate the battle</p>"):
+        return text.replace("dc:28 ", "dc:28] ")
+    return text
+
+
 def problem(en, pl):
     if not isinstance(pl, str) or (en.strip() and not pl.strip()):
         return "pusta wartość lub inny typ"
+    en = source_for_comparison(en)
     if pl == en:
         return None
     if tokens(en) != tokens(pl):
