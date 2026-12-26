@@ -35,6 +35,13 @@
     "path": "system.variants",
     "converter": "pf2eText"
   },
+  "grantedItems": {
+    "path": "system.items",
+    "converter": "structured",
+    "cardinality": "many",
+    "container": "keyed",
+    "valuePath": "name"
+  },
   "heightening": {
     "path": "system.heightening.levels",
     "converter": "structured",

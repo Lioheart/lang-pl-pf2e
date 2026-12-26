@@ -292,6 +292,78 @@ test("Glify w indeksie 8.7.2, filtr czasu i widok przygotowania zaklęć", async
     assert.equal(rangeLabel("1,000 feet"), "1000 stóp (300 m)");
 });
 
+test("Starsze kopie kart korzystają z indeksu po UUID i zachowują własne podpisy", async () => {
+    game.packs.set("pf2e.ancestryfeatures", { index: new Map([
+        ["a", { originalName: "Fangs", name: "Kły" }]
+    ]) });
+    const uuid = "Compendium.pf2e.ancestryfeatures.Item.a";
+    const item = { type: "ancestry", system: { items: { x: { uuid, name: "Fangs" } } } };
+    const row = (itemUuid, data) => {
+        const firstChild = { data };
+        return { dataset: { itemUuid }, firstChild, querySelector: () => ({ firstChild }) };
+    };
+    const rows = [row(uuid, " Fangs "), row(uuid, "Własna nazwa"), row("Item.a", "Fangs")];
+    const root = { querySelector: () => null, querySelectorAll: () => rows };
+    await run("renderItemSheetPF2e", { document: item }, root);
+    assert.deepEqual(rows.map(r => r.firstChild.data), ["Kły", "Własna nazwa", "Fangs"]);
+    assert.equal(item.system.items.x.name, "Fangs");
+    item.flags = { [MODULE_ID]: { lang: "en" } };
+    rows[0].firstChild.data = "Fangs";
+    await run("renderItemSheetPF2e", { document: item }, root);
+    assert.equal(rows[0].firstChild.data, "Fangs");
+});
+
+test("Czas i zasięg są po polsku w polach, a formularz zwraca kody PF2e", async () => {
+    const form = new EventTarget();
+    const field = (name, value, disabled = false) => Object.assign(new EventTarget(), {
+        form, name, value, disabled, matches: () => false
+    });
+    const cast = field("system.time.value", "1 or 2");
+    const variant = field("system.overlays.alt.system.time.value", "1 to 3", true);
+    const range = field("system.range.value", "30 feet");
+    form.elements = [cast, variant, range];
+    const root = { querySelector: () => null, querySelectorAll: key => key.startsWith("input") ? form.elements : [] };
+    const sheet = { document: { type: "spell" } };
+    function submit() {
+        const formData = new FormData();
+        for (const input of form.elements) formData.set(input.name, input.value);
+        form.dispatchEvent(Object.assign(new Event("formdata"), { formData }));
+        return [...formData.values()];
+    }
+    await run("renderItemSheetPF2e", sheet, root);
+    await run("renderItemSheetPF2e", sheet, root);
+    assert.deepEqual(form.elements.map(input => input.value), ["1 lub 2", "1 do 3", "30 stóp (9 m)"]);
+    assert.deepEqual(submit(), ["1 or 2", "1 to 3", "30 feet"]);
+    cast.dispatchEvent(new Event("focus"));
+    assert.equal(cast.value, "1 or 2");
+    cast.value = "2 or 3";
+    assert.deepEqual(submit(), ["2 or 3", "1 to 3", "30 feet"]);
+    cast.dispatchEvent(new Event("blur"));
+    assert.equal(cast.value, "2 lub 3");
+    range.value = "Touch";
+    assert.deepEqual(submit(), ["2 or 3", "1 to 3", "Touch"]);
+    sheet.document.flags = { [MODULE_ID]: { lang: "en" } };
+    form.elements = [field("system.time.value", "1 to 3")];
+    await run("renderItemSheetPF2e", sheet, root);
+    assert.equal(form.elements[0].value, "1 to 3");
+});
+
+test("Zastępuje pokazuje nazwy stanów i zachowuje identyfikatory mechaniki", async () => {
+    const ui = JSON.parse(await readFile(new URL("../lang/pl/pl.json", import.meta.url), "utf8"));
+    game.i18n.localize = key => getProperty(ui, key) ?? key;
+    const overrides = Object.freeze(["helpful", "friendly", "indifferent", "hostile", "unknown"]);
+    const item = { type: "condition", system: { overrides } };
+    const tags = [...overrides, "slowed"].map(textContent => ({ textContent }));
+    const root = { querySelector: () => null, querySelectorAll: () => tags };
+    await run("renderItemSheetPF2e", { document: item }, [root]);
+    assert.deepEqual(tags.map(t => t.textContent), ["Pomocny", "Przyjazny", "Obojętny", "Wrogi", "unknown", "slowed"]);
+    assert.equal(item.system.overrides, overrides);
+    item.flags = { [MODULE_ID]: { lang: "en" } };
+    tags[0].textContent = "helpful";
+    await run("renderItemSheetPF2e", { document: item }, root);
+    assert.equal(tags[0].textContent, "helpful");
+});
+
 test("Powrót do PL działa też po usunięciu źródła z kompendium", async () => {
     const backup = [{ path: "system.description.value", value: "Własny opis" }];
     const item = documentStub({ system: { description: { value: "English" } },
@@ -564,6 +636,10 @@ test("Foundry ładuje cztery polskie słowniki bez włączonych dodatków", {
     assert.equal(game.i18n.localize("PF2E.AmmunitionNotes.AntlerArrow.Title"), "Strzała z Porożem");
     assert.equal(game.i18n.localize("PF2E.Kingmaker.Abilities.culture"), "Kultura");
     assert.equal(game.i18n.localize("PF2E.Background"), "Przeszłość");
+    assert.equal(game.i18n.localize("PF2E.MAPAbbreviationLabel"), "KARA {penalty}");
+    assert.equal(game.i18n.localize("PF2E.MAPAbbreviationValueLabel"), "{value} (KARA {penalty})");
+    assert.equal(game.i18n.localize("PF2E.UI.RuleElements.MultipleAttackPenalty.Breakdown"), "KARA ({label})");
+    assert.equal(game.i18n.localize("PF2E.Publication.Remaster"), "Remaster?");
     assert.ok(game.i18n.has("PF2E.Background", false));
     assert.ok(game.i18n.has("PF2E.Background.Favored", false));
     for (const path of fetched) {

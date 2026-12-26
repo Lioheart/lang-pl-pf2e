@@ -32,6 +32,13 @@
                     "path": "system.prerequisites.value",
                     "converter": "pf2eText"
                 },
+                "grantedItems": {
+                    "path": "system.items",
+                    "converter": "structured",
+                    "cardinality": "many",
+                    "container": "keyed",
+                    "valuePath": "name"
+                },
                 "heightening": {
                     "path": "system.heightening.levels",
                     "converter": "structured",
@@ -141,6 +148,28 @@
                 "Healing Potion (Minor)": {
                     "name": "Mikstura Leczenia (Pomniejsza)",
                     "description": "<p>Mikstura leczenia to rubinowoczerwony płyn zamknięty w fiolce. Podczas picia czujesz mrowienie, a twoje rany szybko się goją. Po wypiciu mikstury leczenia odzyskujesz @Damage[1d8[healing]] PW.</p>"
+                },
+                "Gunslinger": {
+                    "name": "Rewolwerowiec",
+                    "grantedItems": {
+                        "0f5gd": "Uniki",
+                        "182it": "Przewaga Strzelca",
+                        "1qqd9": "Biegłość Rewolwerowca",
+                        "5m24f": "Większy Czyn",
+                        "5vutv": "Zaawansowany Czyn",
+                        "6sihc": "Biegłość w Średnim Pancerzu",
+                        "8ndxn": "Droga Rewolwerowca",
+                        "bskyv": "Mistrzostwo w Średnim Pancerzu",
+                        "emlsp": "Legendarny Rewolwerowiec",
+                        "g7b2s": "Specjalizacja w Broni",
+                        "gfou8": "Upór",
+                        "gpkfl": "Precyzja Rewolwerowca",
+                        "kh0qp": "Mistrzostwo Rewolwerowca w Broni",
+                        "pi0ik": "Legendarna Percepcja",
+                        "rqnn0": "Mistrzostwo w Percepcji",
+                        "uq3mi": "Niszczyciel",
+                        "zmmy3": "Większa Specjalizacja w Broni (15. poziom)"
+                    }
                 },
                 "Gunslinger's Way": {
                     "name": "Droga Rewolwerowca",
@@ -252,7 +281,26 @@
                 },
                 "Druid": {
                     "name": "Druid",
-                    "description": "<p><em>Potędze natury nie sposób się oprzeć. W ciągu kilku minut potrafi zniszczyć najwarowniejszą twierdzę. Najwspanialsze dzieła obraca w gruzy, spala na popiół, grzebie pod lawiną śniegu lub pochłania w morskich falach. Tych, którzy ją szanują, obdarza niewyczerpanym bogactwem i zapierającym dech w piersiach pięknem. Tym, którzy ją lekceważą, może zgotować śmierć w męczarniach. Należysz do tych, którzy słyszą zew natury. Jej majestatyczna potęga budzi w tobie podziw i skłania cię do oddania się jej na służbę.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.8ElntNAGahQka70r]{Druid}</em></p>"
+                    "description": "<p><em>Potędze natury nie sposób się oprzeć. W ciągu kilku minut potrafi zniszczyć najwarowniejszą twierdzę. Najwspanialsze dzieła obraca w gruzy, spala na popiół, grzebie pod lawiną śniegu lub pochłania w morskich falach. Tych, którzy ją szanują, obdarza niewyczerpanym bogactwem i zapierającym dech w piersiach pięknem. Tym, którzy ją lekceważą, może zgotować śmierć w męczarniach. Należysz do tych, którzy słyszą zew natury. Jej majestatyczna potęga budzi w tobie podziw i skłania cię do oddania się jej na służbę.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.8ElntNAGahQka70r]{Druid}</em></p>",
+                    "grantedItems": {
+                        "3nzxp": "Biegłość w Refleksie",
+                        "426dn": "Biegłość Druida w Broni",
+                        "5borr": "Dwojaka Wola",
+                        "5zf6s": "Anatema (Druid)",
+                        "6cq7c": "Biegłość w Średnim Pancerzu",
+                        "80cqf": "Głos Natury",
+                        "ai1ej": "Dzika Pieśń",
+                        "bic0m": "Mistrz Rzucania Zaklęć",
+                        "cfonk": "Biegłość w Wytrwałości",
+                        "g63pa": "Zakon Druidów",
+                        "ibknd": "Czujność",
+                        "ifwyc": "Legenda Rzucania Zaklęć",
+                        "ixkp9": "Blok Tarczą",
+                        "jfaqa": "Specjalizacja w Broni",
+                        "qvz7x": "Rzucanie Zaklęć Druida",
+                        "ycbpi": "Ekspert w Rzucaniu Zaklęć",
+                        "zird8": "Pierwotny Hierofant"
+                    }
                 },
                 "Druidic Order": {
                     "name": "Zakon Druidów",
@@ -394,7 +442,26 @@
                 },
                 "Druid": {
                     "name": "Druid",
-                    "description": "<p><em>Potędze natury nie sposób się oprzeć. W ciągu kilku minut potrafi zniszczyć najwarowniejszą twierdzę. Najwspanialsze dzieła obraca w gruzy, spala na popiół, grzebie pod lawiną śniegu lub pochłania w morskich falach. Tych, którzy ją szanują, obdarza niewyczerpanym bogactwem i zapierającym dech w piersiach pięknem. Tym, którzy ją lekceważą, może zgotować śmierć w męczarniach. Należysz do tych, którzy słyszą zew natury. Jej majestatyczna potęga budzi w tobie podziw i skłania cię do oddania się jej na służbę.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.8ElntNAGahQka70r]{Druid}</em></p>"
+                    "description": "<p><em>Potędze natury nie sposób się oprzeć. W ciągu kilku minut potrafi zniszczyć najwarowniejszą twierdzę. Najwspanialsze dzieła obraca w gruzy, spala na popiół, grzebie pod lawiną śniegu lub pochłania w morskich falach. Tych, którzy ją szanują, obdarza niewyczerpanym bogactwem i zapierającym dech w piersiach pięknem. Tym, którzy ją lekceważą, może zgotować śmierć w męczarniach. Należysz do tych, którzy słyszą zew natury. Jej majestatyczna potęga budzi w tobie podziw i skłania cię do oddania się jej na służbę.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.8ElntNAGahQka70r]{Druid}</em></p>",
+                    "grantedItems": {
+                        "3nzxp": "Biegłość w Refleksie",
+                        "426dn": "Biegłość Druida w Broni",
+                        "5borr": "Dwojaka Wola",
+                        "5zf6s": "Anatema (Druid)",
+                        "6cq7c": "Biegłość w Średnim Pancerzu",
+                        "80cqf": "Głos Natury",
+                        "ai1ej": "Dzika Pieśń",
+                        "bic0m": "Mistrz Rzucania Zaklęć",
+                        "cfonk": "Biegłość w Wytrwałości",
+                        "g63pa": "Zakon Druidów",
+                        "ibknd": "Czujność",
+                        "ifwyc": "Legenda Rzucania Zaklęć",
+                        "ixkp9": "Blok Tarczą",
+                        "jfaqa": "Specjalizacja w Broni",
+                        "qvz7x": "Rzucanie Zaklęć Druida",
+                        "ycbpi": "Ekspert w Rzucaniu Zaklęć",
+                        "zird8": "Pierwotny Hierofant"
+                    }
                 },
                 "Druidic Order": {
                     "name": "Zakon Druidów",
@@ -502,6 +569,13 @@
             "name": "Słodziak Zabijaka",
             "gender": "niebinarna",
             "items": {
+                "Poppet": {
+                    "name": "Kukiełka",
+                    "grantedItems": {
+                        "3fzmc": "Skonstruowany (Kukiełka)",
+                        "giqow": "Łatwopalny"
+                    }
+                },
                 "Raging Intimidation": {
                     "name": "Szaleńcze Zastraszanie",
                     "description": "<p>Twoja furia napawa wrogów strachem. Gdy ogarnia cię Szał, twoje akcje @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralizacja} i @UUID[Compendium.pf2e.feats-srd.Item.mZttsiWl1ql5NvrH]{Śmiertelne Przerażenie} (pierwsza z umiejętności Zastraszanie, druga z atutu tej umiejętności) zyskują cechę szał, dzięki czemu możesz ich używać podczas Szału. Zyskujesz atuty umiejętności Zastraszające Spojrzenie i Śmiertelne Przerażenie, gdy tylko spełnisz ich wymagania wstępne.</p>"
@@ -573,6 +647,28 @@
                 "Healing Potion (Minor)": {
                     "name": "Mikstura Leczenia (Pomniejsza)",
                     "description": "<p>Mikstura leczenia to rubinowoczerwony płyn zamknięty w fiolce. Podczas picia czujesz mrowienie, a twoje rany szybko się goją. Po wypiciu mikstury leczenia odzyskujesz @Damage[1d8[healing]] PW.</p>"
+                },
+                "Gunslinger": {
+                    "name": "Rewolwerowiec",
+                    "grantedItems": {
+                        "0f5gd": "Uniki",
+                        "182it": "Przewaga Strzelca",
+                        "1qqd9": "Biegłość Rewolwerowca",
+                        "5m24f": "Większy Czyn",
+                        "5vutv": "Zaawansowany Czyn",
+                        "6sihc": "Biegłość w Średnim Pancerzu",
+                        "8ndxn": "Droga Rewolwerowca",
+                        "bskyv": "Mistrzostwo w Średnim Pancerzu",
+                        "emlsp": "Legendarny Rewolwerowiec",
+                        "g7b2s": "Specjalizacja w Broni",
+                        "gfou8": "Upór",
+                        "gpkfl": "Precyzja Rewolwerowca",
+                        "kh0qp": "Mistrzostwo Rewolwerowca w Broni",
+                        "pi0ik": "Legendarna Percepcja",
+                        "rqnn0": "Mistrzostwo w Percepcji",
+                        "uq3mi": "Niszczyciel",
+                        "zmmy3": "Większa Specjalizacja w Broni (15. poziom)"
+                    }
                 },
                 "Gunslinger's Way": {
                     "name": "Droga Rewolwerowca",
@@ -649,6 +745,29 @@
                 "Elixir of Life (Minor)": {
                     "name": "Eliksir Życia (Pomniejszy)",
                     "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p>Eliksir życia przyspiesza naturalne procesy gojenia i wzmacnia układ odpornościowy żywego stworzenia. Po wypiciu eliksiru odzyskujesz @Damage[1d6[healing]] PW i zyskujesz premię z przedmiotu +1 do rzutów obronnych przeciwko chorobom i truciznom na 10 minut.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lPRuIRbu0rHBkoKY]{Efekt: Eliksir Życia}</p>"
+                },
+                "Monk": {
+                    "name": "Mnich",
+                    "grantedItems": {
+                        "1fw9s": "Mistyczne Uderzenia",
+                        "2yqet": "Specjalizacja w Broni",
+                        "3ohvk": "Druga Droga do Perfekcji",
+                        "4ru9g": "Większa Specjalizacja w Broni (15. poziom)",
+                        "8tl8t": "Niesamowity Ruch",
+                        "ai4sq": "Eksperckie Ataki",
+                        "bgd0f": "Czujność",
+                        "c8q3r": "Grad Ciosów",
+                        "dzcvw": "Legendarny Wdzięk",
+                        "iqbky": "Potężna Pięść",
+                        "k3mxz": "Mistrzowski Wdzięk",
+                        "t4zic": "Biegłość Mnicha",
+                        "udbeu": "Metalowe Uderzenia",
+                        "xcxpa": "Adamantynowe Ataki",
+                        "z0s0v": "Droga do Perfekcji",
+                        "zeyz5": "Doskonała Technika",
+                        "zgtbz": "Trzecia Droga do Perfekcji",
+                        "zl9gg": "Mistrzowskie Uderzenia"
+                    }
                 },
                 "Flurry of Blows": {
                     "name": "Grad Ciosów",
@@ -841,6 +960,27 @@
                 "Arcane Focus Spells": {
                     "name": "Tajemne Zaklęcia Skupienia"
                 },
+                "Sorcerer": {
+                    "name": "Czarownik",
+                    "grantedItems": {
+                        "2dihl": "Repertuar Zaklęć",
+                        "4r1hh": "Dwojaka Wola",
+                        "5wsjn": "Czujność",
+                        "7nvmf": "Wzorzec Linii Krwi",
+                        "b6ose": "Biegłość w Refleksie",
+                        "ds47l": "Biegłość w Broni",
+                        "erm0v": "Ekspert w Rzucaniu Zaklęć",
+                        "i55qe": "Specjalizacja w Broni",
+                        "jx0fg": "Rzucanie Zaklęć Czarownika",
+                        "pryw9": "Zaklęcia Popisowe",
+                        "q2jao": "Ochronne Szaty",
+                        "q8nk5": "Legenda Rzucania Zaklęć",
+                        "qimsg": "Linia Krwi",
+                        "r346v": "Zaklęcia Linii Krwi",
+                        "tr1s2": "Magiczna Wytrwałość",
+                        "zmu64": "Mistrz Rzucania Zaklęć"
+                    }
+                },
                 "Spell Repertoire (Sorcerer)": {
                     "name": "Repertuar Zaklęć (Czarownik)",
                     "description": "<p>Wszystkie zaklęcia, które potrafisz rzucać, tworzą twój repertuar. Na 1. poziomie uczysz się dwóch wybranych zaklęć 1. rangi i czterech wybranych sztuczek. Dodatkowe zaklęcie i sztuczkę zapewnia ci twoja linia krwi. Możesz wybierać spośród powszechnych zaklęć tradycji powiązanej z twoją linią krwi oraz innych zaklęć tej tradycji, do których masz dostęp. Aby rzucić dowolne zaklęcie z repertuaru, wykorzystujesz komórkę zaklęcia odpowiedniej rangi.</p>\n<p>W miarę zdobywania poziomów poszerzasz swój repertuar zaklęć. Za każdym razem, gdy zyskujesz komórkę zaklęcia, dodajesz do repertuaru zaklęcie tej samej rangi. Na 2. poziomie wybierasz kolejne zaklęcie 1. rangi, na 3. poziomie dwa zaklęcia 2. rangi i tak dalej. Możesz wybrać wersję znanego ci zaklęcia o wyższej randze, aby móc rzucać je w tej wzmocnionej postaci.</p>\n<p>Choć zyskujesz je w tym samym tempie, komórki zaklęć i pozycje w twoim repertuarze są od siebie niezależne. Jeśli atut lub inna zdolność dodaje zaklęcie do repertuaru, nie zapewnia dodatkowej komórki zaklęcia i odwrotnie.</p>\n<h3 class=\"title\"><strong>Wymiana zaklęć w repertuarze</strong></h3>\n<p>W miarę poszerzania repertuaru możesz zechcieć zastąpić niektóre z poznanych wcześniej zaklęć. Za każdym razem, gdy zdobywasz poziom i uczysz się nowych zaklęć, możesz zamienić jedno ze starych zaklęć na inne tej samej rangi. Może to być sztuczka. Zaklęcia możesz też wymieniać w ramach przeszkolenia podczas Przestoju.</p>"
@@ -973,6 +1113,28 @@
                     "name": "Święta Księga Achaekeka",
                     "description": "<p>Ten rękopis zawiera święte pisma danej religii. Niektóre osoby rzucające zaklęcia boskie, na przykład kapłani, mogą używać tekstu religijnego jako boskiego lokusu przy korzystaniu z wybranych zdolności i rzucaniu niektórych zaklęć. Aby posłużyć się tym tekstem, musisz trzymać go w jednej ręce.</p>"
                 },
+                "Cleric": {
+                    "name": "Kapłan",
+                    "grantedItems": {
+                        "5ydlu": "Dwojaka Wola",
+                        "765ut": "Druga Doktryna",
+                        "7gkd0": "Boski Aspekt",
+                        "ckmdj": "Czwarta Doktryna",
+                        "cwo2e": "Bóstwo (Kapłan)",
+                        "dic6f": "Rzucanie Zaklęć Kapłana",
+                        "ilsvf": "Doktryna",
+                        "m28zo": "Anatema (Kapłan)",
+                        "oj8f7": "Pierwsza Doktryna",
+                        "ozqxv": "Czujność",
+                        "r47we": "Piąta Doktryna",
+                        "uzcka": "Trzecia Doktryna",
+                        "vmpzh": "Cudowne Zaklęcie",
+                        "vpn62": "Biegłość w Refleksie",
+                        "xe44z": "Boska Obrona",
+                        "z2puy": "Ostateczna Doktryna",
+                        "zrd25": "Specjalizacja w Broni"
+                    }
+                },
                 "Deity (Cleric) (Achaekek)": {
                     "name": "Bóstwo (Kapłan) (Achaekek)"
                 },
@@ -1006,6 +1168,26 @@
                 "Material Component Pouch": {
                     "name": "Sakiewka na Składniki Materialne",
                     "description": "<p>W tej torbie znajdziesz komponenty materialne potrzebne do rzucania niektórych zaklęć. Z czasem się zużywają, ale możesz uzupełnić ich zapas podczas codziennych przygotowań.</p>"
+                },
+                "Wizard": {
+                    "name": "Czarodziej",
+                    "grantedItems": {
+                        "13v1o": "Rzucanie Zaklęć Czarodzieja",
+                        "2bsn6": "Tajemna Teza",
+                        "3XT0E": "Szkoła Magii",
+                        "45yt7": "Tajemna Więź",
+                        "5x1uf": "Specjalizacja w Broni",
+                        "6jpgb": "Biegłość w Percepcji",
+                        "7bbgv": "Ekspert w Rzucaniu Zaklęć",
+                        "EmM9t": "Biegłość w Broni",
+                        "c3blc": "Legenda Rzucania Zaklęć",
+                        "djzu5": "Kunszt Magiczny Arcymaga",
+                        "eZd7C": "Niezwykła Wola",
+                        "fqsfu": "Mistrz Rzucania Zaklęć",
+                        "oNOEz": "Biegłość w Refleksie",
+                        "p9c01": "Magiczna Wytrwałość",
+                        "ytft4": "Ochronne Szaty"
+                    }
                 },
                 "Scholar (Arcana)": {
                     "name": "Uczony (Arkana)"
@@ -1158,7 +1340,26 @@
                 "Bard": {
                     "name": "Bard",
                     "description": "<p><em>Sztukę masz w małym palcu, zgłębiasz pilnie strzeżone tajemnice, a twojej perswazji trudno się oprzeć. Swoimi występami wpływasz na umysły i zagrzewasz innych do coraz bardziej heroicznych czynów. Dzięki tym talentom możesz stać się charyzmatycznym przywódcą. Równie dobrze odnajdziesz się w roli doradcy, intryganta, uczonego, łajdaka czy wirtuoza. Znasz się na tylu rzeczach, że niektórzy widzą w tobie tylko czarującego nicponia, który wszystkiego po trochu spróbował. Kto jednak sądzi, że w niczym nie dorównasz mistrzom, może za tę pomyłkę drogo zapłacić.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.Tz0NWVqhZyt8EyUV]{Bard}</em></p>",
-                    "otherAttack": "długi miecz, rapier, głuszak, krótki łuk, krótki miecz i bicz"
+                    "otherAttack": "długi miecz, rapier, głuszak, krótki łuk, krótki miecz i bicz",
+                    "grantedItems": {
+                        "06b94": "Ekspert w Rzucaniu Zaklęć",
+                        "1da3z": "Mistrz Rzucania Zaklęć",
+                        "1qqwt": "Specjalizacja w Broni",
+                        "73fw3": "Mistrzostwo w Percepcji",
+                        "81u6r": "Magnum Opus",
+                        "9uoge": "Dwojaka Wola",
+                        "ed5t5": "Repertuar Zaklęć",
+                        "en1lf": "Zaklęcia Kompozycji",
+                        "iipml": "Biegłość w Wytrwałości",
+                        "oitnf": "Zaklęcia Popisowe (3. poziom)",
+                        "oyw8v": "Muzy",
+                        "q84eq": "Biegłość w Lekkim Pancerzu",
+                        "qev30": "Rzucanie Zaklęć Barda",
+                        "qphik": "Większa Determinacja",
+                        "tjlz3": "Biegłość w Refleksie",
+                        "usp0h": "Legenda Rzucania Zaklęć (19. poziom)",
+                        "yjn5p": "Biegłość Barda w Broni"
+                    }
                 },
                 "Muses": {
                     "name": "Muzy",
@@ -1329,7 +1530,26 @@
                 "Bard": {
                     "name": "Bard",
                     "description": "<p><em>Sztukę masz w małym palcu, zgłębiasz pilnie strzeżone tajemnice, a twojej perswazji trudno się oprzeć. Swoimi występami wpływasz na umysły i zagrzewasz innych do coraz bardziej heroicznych czynów. Dzięki tym talentom możesz stać się charyzmatycznym przywódcą. Równie dobrze odnajdziesz się w roli doradcy, intryganta, uczonego, łajdaka czy wirtuoza. Znasz się na tylu rzeczach, że niektórzy widzą w tobie tylko czarującego nicponia, który wszystkiego po trochu spróbował. Kto jednak sądzi, że w niczym nie dorównasz mistrzom, może za tę pomyłkę drogo zapłacić.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.Tz0NWVqhZyt8EyUV]{Bard}</em></p>",
-                    "otherAttack": "długi miecz, rapier, głuszak, krótki łuk, krótki miecz i bicz"
+                    "otherAttack": "długi miecz, rapier, głuszak, krótki łuk, krótki miecz i bicz",
+                    "grantedItems": {
+                        "06b94": "Ekspert w Rzucaniu Zaklęć",
+                        "1da3z": "Mistrz Rzucania Zaklęć",
+                        "1qqwt": "Specjalizacja w Broni",
+                        "73fw3": "Mistrzostwo w Percepcji",
+                        "81u6r": "Magnum Opus",
+                        "9uoge": "Dwojaka Wola",
+                        "ed5t5": "Repertuar Zaklęć",
+                        "en1lf": "Zaklęcia Kompozycji",
+                        "iipml": "Biegłość w Wytrwałości",
+                        "oitnf": "Zaklęcia Popisowe (3. poziom)",
+                        "oyw8v": "Muzy",
+                        "q84eq": "Biegłość w Lekkim Pancerzu",
+                        "qev30": "Rzucanie Zaklęć Barda",
+                        "qphik": "Większa Determinacja",
+                        "tjlz3": "Biegłość w Refleksie",
+                        "usp0h": "Legenda Rzucania Zaklęć (19. poziom)",
+                        "yjn5p": "Biegłość Barda w Broni"
+                    }
                 },
                 "Muses": {
                     "name": "Muzy",
@@ -1445,9 +1665,33 @@
                 "Silver Ouroboros Tail Circlet": {
                     "name": "Srebrna Obręcz na Ogon w Kształcie Uroborosa"
                 },
+                "Sorcerer": {
+                    "name": "Czarownik",
+                    "grantedItems": {
+                        "2dihl": "Repertuar Zaklęć",
+                        "4r1hh": "Dwojaka Wola",
+                        "5wsjn": "Czujność",
+                        "7nvmf": "Wzorzec Linii Krwi",
+                        "b6ose": "Biegłość w Refleksie",
+                        "ds47l": "Biegłość w Broni",
+                        "erm0v": "Ekspert w Rzucaniu Zaklęć",
+                        "i55qe": "Specjalizacja w Broni",
+                        "jx0fg": "Rzucanie Zaklęć Czarownika",
+                        "pryw9": "Zaklęcia Popisowe",
+                        "q2jao": "Ochronne Szaty",
+                        "q8nk5": "Legenda Rzucania Zaklęć",
+                        "qimsg": "Linia Krwi",
+                        "r346v": "Zaklęcia Linii Krwi",
+                        "tr1s2": "Magiczna Wytrwałość",
+                        "zmu64": "Mistrz Rzucania Zaklęć"
+                    }
+                },
                 "Kobold": {
                     "name": "Kobold",
-                    "description": "<p><em>Każdy kobold wie, że w jego drobnym ciele drzemie prawdziwa smocza potęga. W swoich norach koboldy dają się poznać jako pomysłowi rzemieślnicy i oddani sprzymierzeńcy. Kto jednak wtargnie na ich terytorium, przekona się, jak znakomicie radzą sobie w potyczkach, zwłaszcza gdy wspiera je smoczy czarownik lub władający nimi prawdziwy smok. Te gadzie stworzenia chętnie współpracują z innymi humanoidami, gdy tylko zwietrzą w tym własny interes. W szerokim świecie torują sobie drogę do fortuny ostrożnością i sprytem.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.naQrTTE7CXu5lnNt]{Kobold}</em></p>"
+                    "description": "<p><em>Każdy kobold wie, że w jego drobnym ciele drzemie prawdziwa smocza potęga. W swoich norach koboldy dają się poznać jako pomysłowi rzemieślnicy i oddani sprzymierzeńcy. Kto jednak wtargnie na ich terytorium, przekona się, jak znakomicie radzą sobie w potyczkach, zwłaszcza gdy wspiera je smoczy czarownik lub władający nimi prawdziwy smok. Te gadzie stworzenia chętnie współpracują z innymi humanoidami, gdy tylko zwietrzą w tym własny interes. W szerokim świecie torują sobie drogę do fortuny ostrożnością i sprytem.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.naQrTTE7CXu5lnNt]{Kobold}</em></p>",
+                    "grantedItems": {
+                        "xhq7h": "Smoczy Ideał"
+                    }
                 },
                 "Draconic Exemplar (Black Dragon)": {
                     "name": "Smoczy Ideał (Czarny Smok)",
@@ -1475,6 +1719,13 @@
             "name": "Piekielny Szczeniak",
             "gender": "niebinarna",
             "items": {
+                "Poppet": {
+                    "name": "Kukiełka",
+                    "grantedItems": {
+                        "3fzmc": "Skonstruowany (Kukiełka)",
+                        "giqow": "Łatwopalny"
+                    }
+                },
                 "Pet": {
                     "name": "Zwierzę Domowe",
                     "description": "<p>Masz zwierzątko domowe – Malutkie zwierzę wybranego rodzaju, na przykład kota, ptaka albo gryzonia. Ma ono cechę „sługus”, co oznacza, że zyskuje 2 akcje w twojej turze, jeśli wydasz mu rozkaz za pomocą akcji Rozkazywanie Zwierzęciu. Zastępuje to zwykłe efekty @UUID[Compendium.pf2e.actionspf2e.Item.q9nbyIF0PEBqMtYe]{Rozkazywania Zwierzęciu} i nie wymaga testu Natury. Zwierzątko nie może wykonywać Ataków.</p>\n<p><strong>Poziom</strong> Poziom zwierzątka jest równy twojemu.</p>\n<p><strong>Modyfikatory i KP</strong> Modyfikatory rzutów obronnych i KP zwierzątka są równe twoim przed uwzględnieniem premii i kar okolicznościowych lub statusowych. Jego modyfikator Percepcji, Akrobatyki i Ukrycia wynosi 3 + twój poziom, a modyfikatorem pozostałych testów umiejętności jest twój poziom. Nie ma własnych modyfikatorów atrybutów ani ich nie używa. Nigdy nie korzysta z premii z przedmiotu.</p>\n<p><strong>PW</strong> Zwierzątko ma 5 PW na poziom.</p>\n<p><strong>Zmysły</strong> Zwierzątko widzi w słabym świetle i może zyskać dodatkowe zmysły dzięki zdolnościom zwierzątka.</p>\n<p><strong>Szybkość</strong> Zwierzątko ma Szybkość 25 stóp. Możesz zamiast tego wybrać zwierzątko wodne, które oddycha wodą zamiast powietrzem, ma cechę wodną, nie ma Szybkości na lądzie i ma Szybkość pływania 25 stóp.</p>\n<p><strong>Zdolności zwierzątka</strong> Gdy zyskujesz zwierzątko, wybierz dwie z poniższych zdolności. Jeśli zwierzątko z natury ma którąś z tych zdolności (na przykład sowa ma Szybkość latania), musisz ją wybrać. Nie możesz wybrać zwierzęcia, które z natury ma więcej zdolności zwierzątka, niż wynosi limit. W niektórych przypadkach MG może rozszerzyć wybór o wybrane zdolności chowańca.</p>\n<ul>\n<li><strong>Ziemnowodny</strong> Zyskuje cechę „ziemnowodny”, dzięki której może oddychać zarówno na powietrzu, jak i pod wodą. Ma Szybkość na lądzie i Szybkość pływania równe wyższej z tych dwóch Szybkości.</li>\n<li><strong>Kopacz</strong> Zyskuje Szybkość przekopywania 5 stóp i może kopać Malutkie otwory.</li>\n<li><strong>Wspinacz</strong> Zyskuje Szybkość wspinania 25 stóp.</li>\n<li><strong>Widzenie w Ciemności</strong> Zyskuje Widzenie w Ciemności.</li>\n<li><strong>Echolokacja</strong> Zwierzątko może używać słuchu jako zmysłu precyzyjnego w promieniu 20 stóp.</li>\n<li><strong>Szybki Ruch</strong> Zwiększ jedną z Szybkości zwierzątka z 25 do 40 stóp.</li>\n<li><strong>Lotnik</strong> Zyskuje Szybkość latania 25 stóp.</li>\n<li><strong>Zdolności Manualne</strong> Może używać do dwóch kończyn jak dłoni przy wykonywaniu akcji z cechą „manipulacja”.</li>\n<li><strong>Zmysł Węchu</strong> Zwierzątko może używać węchu jako zmysłu nieprecyzyjnego w promieniu 30 stóp.</li>\n<li><strong>Twardy</strong> Maksymalna liczba PW zwierzątka wzrasta o 2 na poziom.</li>\n</ul>\n<hr />\n<p><strong>Specjalne</strong> Możesz zyskać nowe zwierzątko, przekwalifikowując ten atut i wypuszczając na wolność poprzednie zwierzątko. Jeśli później zyskasz chowańca lub innego towarzysza korzystającego z atutu Zwierzę Domowe, możesz natychmiast przekwalifikować ten atut.</p>"
@@ -1518,7 +1769,11 @@
             "items": {
                 "Automaton": {
                     "name": "Automat",
-                    "description": "<p><em>W każdym z tych rozumnych konstruktów mieszka prawdziwa dusza. Automaty to pozostałość po ostatniej próbie odzyskania dawnej świetności przez upadające imperium. Kunszt wynalazców splótł się w nich z potęgą magii, dając początek istotom, jakie można spotkać tylko na Golarionie.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.rsx8cRI20oEDgfQh]{Automat}</p>"
+                    "description": "<p><em>W każdym z tych rozumnych konstruktów mieszka prawdziwa dusza. Automaty to pozostałość po ostatniej próbie odzyskania dawnej świetności przez upadające imperium. Kunszt wynalazców splótł się w nich z potęgą magii, dając początek istotom, jakie można spotkać tylko na Golarionie.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.rsx8cRI20oEDgfQh]{Automat}</p>",
+                    "grantedItems": {
+                        "Djbf5": "Rdzeń Automatu",
+                        "JeU1N": "Skonstruowane Ciało"
+                    }
                 },
                 "Automaton Core": {
                     "name": "Rdzeń Automatu",
@@ -1538,7 +1793,10 @@
                     "description": "<p>Do twoich obowiązków należało prowadzenie ksiąg dużego gospodarstwa, przedsiębiorstwa kupieckiego lub jednej z ważniejszych miejskich gildii. Wydatki, płace, zyski i wszystko, co wiązało się z pieniędzmi, przechodziło przez twoje ręce. Z lepszym lub gorszym skutkiem. Jeśli z lepszym, być może podróżujesz, by się dowiedzieć, jak inni uprawiają ten fach. Jeśli z gorszym, być może uciekasz przed nieuchronnymi konsekwencjami w nadziei, że nikt cię nie znajdzie.</p>\n<p>Zyskujesz dwa zwiększenia atrybutów. Jedno musi dotyczyć <strong>Inteligencji</strong> lub <strong>Mądrości</strong>. Drugie jest dowolne.</p>\n<p>Zyskujesz trening we Społeczeństwie i w Wiedzy o Księgowości. Otrzymujesz atut umiejętności @UUID[Compendium.pf2e.feats-srd.Item.0N8TtGSk5enoLBZ8]{Oko do Liczb}.</p>",
                     "trainedLore": [
                         "Wiedza o Księgowości"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "re6l6": "Oko do Liczb"
+                    }
                 },
                 "Eye for Numbers": {
                     "name": "Oko do Liczb",
@@ -1557,7 +1815,25 @@
                 "Cleric": {
                     "name": "Kapłan",
                     "description": "<p><em>Bóstwa na niezliczone sposoby kształtują świat wedle swojej woli, a ty należysz do ich najwierniejszych śmiertelnych sług. Masz dar boskiej magii. Żyjesz zgodnie z ideałami wiary, nosisz symbole swojego kościoła i pilnie ćwiczysz się we władaniu ulubioną bronią bóstwa. Zgodnie z jego wolą twoje zaklęcia mogą chronić i leczyć sojuszników lub karać twoich wrogów i przeciwników twojej wiary. Całe życie poświęcasz służbie, szerząc nauki swojego kościoła słowem i czynem.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.N4ABcd6CcCbqmw3x]{Kapłan}</em></p>",
-                    "otherAttack": "Ulubiona broń bóstwa"
+                    "otherAttack": "Ulubiona broń bóstwa",
+                    "grantedItems": {
+                        "365ut": "Bóstwo (Kapłan)",
+                        "4eQbl": "Rzucanie Zaklęć Kapłana",
+                        "5lsvf": "Doktryna",
+                        "6j8f7": "Pierwsza Doktryna",
+                        "7gkd0": "Boski Aspekt",
+                        "Awo2e": "Druga Doktryna",
+                        "BhM5T": "Biegłość w Percepcji",
+                        "Czcka": "Trzecia Doktryna",
+                        "GUa4t": "Silna Wiara",
+                        "abLjR": "Biegłość w Refleksie",
+                        "ckmdj": "Czwarta Doktryna",
+                        "de44z": "Boska Obrona",
+                        "r47we": "Piąta Doktryna",
+                        "vrd25": "Specjalizacja w Broni",
+                        "x2puy": "Ostateczna Doktryna",
+                        "zmpzh": "Cudowne Zaklęcie"
+                    }
                 },
                 "Deity (Cleric) (Abadar)": {
                     "name": "Bóstwo (Kapłan) (Abadar)",
@@ -1737,7 +2013,10 @@
                 },
                 "Farmhand": {
                     "name": "Parobek",
-                    "description": "<p>Dzięki krzepie i znajomości rytmu pór roku dobrze szła ci uprawa ziemi i doglądanie zasiewów. Może najeźdźcy zrównali gospodarstwo z ziemią, może zabrakło rodziny, która wiązała cię z tym miejscem, a może po prostu znużyła cię harówka. Tak czy inaczej, pewnego dnia nadszedł czas, by ruszyć na poszukiwanie przygód.</p>\n<p>Wybierz dwa zwiększenia atrybutów. Jedno musi dotyczyć <strong>Kondycji</strong> lub <strong>Mądrości</strong>. Drugie jest dowolne.</p>\n<p>Zyskujesz trening w Atletyce i w Wiedzy o Rolnictwie. Otrzymujesz atut umiejętności @UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]{Pewność} (Atletyka).</p>"
+                    "description": "<p>Dzięki krzepie i znajomości rytmu pór roku dobrze szła ci uprawa ziemi i doglądanie zasiewów. Może najeźdźcy zrównali gospodarstwo z ziemią, może zabrakło rodziny, która wiązała cię z tym miejscem, a może po prostu znużyła cię harówka. Tak czy inaczej, pewnego dnia nadszedł czas, by ruszyć na poszukiwanie przygód.</p>\n<p>Wybierz dwa zwiększenia atrybutów. Jedno musi dotyczyć <strong>Kondycji</strong> lub <strong>Mądrości</strong>. Drugie jest dowolne.</p>\n<p>Zyskujesz trening w Atletyce i w Wiedzy o Rolnictwie. Otrzymujesz atut umiejętności @UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]{Pewność} (Atletyka).</p>",
+                    "grantedItems": {
+                        "00b8b": "Pewność"
+                    }
                 },
                 "Assurance (Athletics)": {
                     "name": "Pewność (Atletyka)"
@@ -1804,7 +2083,26 @@
                 },
                 "Druid": {
                     "name": "Druid",
-                    "description": "<p><em>Potędze natury nie sposób się oprzeć. W ciągu kilku minut potrafi zniszczyć najwarowniejszą twierdzę. Najwspanialsze dzieła obraca w gruzy, spala na popiół, grzebie pod lawiną śniegu lub pochłania w morskich falach. Tych, którzy ją szanują, obdarza niewyczerpanym bogactwem i zapierającym dech w piersiach pięknem. Tym, którzy ją lekceważą, może zgotować śmierć w męczarniach. Należysz do tych, którzy słyszą zew natury. Jej majestatyczna potęga budzi w tobie podziw i skłania cię do oddania się jej na służbę.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.8ElntNAGahQka70r]{Druid}</em></p>"
+                    "description": "<p><em>Potędze natury nie sposób się oprzeć. W ciągu kilku minut potrafi zniszczyć najwarowniejszą twierdzę. Najwspanialsze dzieła obraca w gruzy, spala na popiół, grzebie pod lawiną śniegu lub pochłania w morskich falach. Tych, którzy ją szanują, obdarza niewyczerpanym bogactwem i zapierającym dech w piersiach pięknem. Tym, którzy ją lekceważą, może zgotować śmierć w męczarniach. Należysz do tych, którzy słyszą zew natury. Jej majestatyczna potęga budzi w tobie podziw i skłania cię do oddania się jej na służbę.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.8ElntNAGahQka70r]{Druid}</em></p>",
+                    "grantedItems": {
+                        "3nzxp": "Biegłość w Refleksie",
+                        "426dn": "Biegłość Druida w Broni",
+                        "5borr": "Dwojaka Wola",
+                        "5zf6s": "Anatema (Druid)",
+                        "6cq7c": "Biegłość w Średnim Pancerzu",
+                        "80cqf": "Głos Natury",
+                        "ai1ej": "Dzika Pieśń",
+                        "bic0m": "Mistrz Rzucania Zaklęć",
+                        "cfonk": "Biegłość w Wytrwałości",
+                        "g63pa": "Zakon Druidów",
+                        "ibknd": "Czujność",
+                        "ifwyc": "Legenda Rzucania Zaklęć",
+                        "ixkp9": "Blok Tarczą",
+                        "jfaqa": "Specjalizacja w Broni",
+                        "qvz7x": "Rzucanie Zaklęć Druida",
+                        "ycbpi": "Ekspert w Rzucaniu Zaklęć",
+                        "zird8": "Pierwotny Hierofant"
+                    }
                 },
                 "Druidic Order": {
                     "name": "Zakon Druidów",
@@ -1847,7 +2145,10 @@
                 },
                 "Kobold": {
                     "name": "Kobold",
-                    "description": "<p><em>Każdy kobold wie, że w jego drobnym ciele drzemie prawdziwa smocza potęga. W swoich norach koboldy dają się poznać jako pomysłowi rzemieślnicy i oddani sprzymierzeńcy. Kto jednak wtargnie na ich terytorium, przekona się, jak znakomicie radzą sobie w potyczkach, zwłaszcza gdy wspiera je smoczy czarownik lub władający nimi prawdziwy smok. Te gadzie stworzenia chętnie współpracują z innymi humanoidami, gdy tylko zwietrzą w tym własny interes. W szerokim świecie torują sobie drogę do fortuny ostrożnością i sprytem.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.naQrTTE7CXu5lnNt]{Kobold}</em></p>"
+                    "description": "<p><em>Każdy kobold wie, że w jego drobnym ciele drzemie prawdziwa smocza potęga. W swoich norach koboldy dają się poznać jako pomysłowi rzemieślnicy i oddani sprzymierzeńcy. Kto jednak wtargnie na ich terytorium, przekona się, jak znakomicie radzą sobie w potyczkach, zwłaszcza gdy wspiera je smoczy czarownik lub władający nimi prawdziwy smok. Te gadzie stworzenia chętnie współpracują z innymi humanoidami, gdy tylko zwietrzą w tym własny interes. W szerokim świecie torują sobie drogę do fortuny ostrożnością i sprytem.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.naQrTTE7CXu5lnNt]{Kobold}</em></p>",
+                    "grantedItems": {
+                        "xhq7h": "Smoczy Ideał"
+                    }
                 },
                 "Draconic Exemplar (White Dragon)": {
                     "name": "Smoczy Ideał (Biały Smok)",
@@ -1936,6 +2237,27 @@
                 },
                 "Tankard (from the good old days)": {
                     "name": "Kufel (z dawnych dobrych lat)"
+                },
+                "Fighter": {
+                    "name": "Wojownik",
+                    "grantedItems": {
+                        "0c3e5": "Legenda Broni",
+                        "2jey6": "Biegłość Wojownika",
+                        "9c5ay": "Biegłość w Pancerzu",
+                        "e1e4m": "Blok Tarczą",
+                        "enizk": "Ulepszona Elastyczność",
+                        "ij943": "Bitewny Zwiadowca",
+                        "lakjk": "Odwaga",
+                        "lphi1": "Niszczyciel",
+                        "q0xyz": "Mistrzostwo w Pancerzu",
+                        "r6269": "Reaktywne Uderzenie",
+                        "r6jbx": "Uniki",
+                        "txlgu": "Elastyczność w Walce",
+                        "u1d1r": "Specjalizacja w Broni",
+                        "u8k07": "Mistrzostwo Wojownika w Broni",
+                        "vis8d": "Większa Specjalizacja w Broni (15. poziom)",
+                        "x98c2": "Wszechstronna Legenda"
+                    }
                 },
                 "m5Ce8vUmhWAoBxY0": {
                     "name": "Atak Okazyjny"
@@ -2066,6 +2388,27 @@
                     "name": "Mackowate Kończyny",
                     "description": "<p>Twoje ramiona zmieniają się w długie, giętkie macki. Zasięg twoich zaklęć dotykowych oraz Ataków bez broni wykonywanych ramionami (np. pięściami lub pazurami) wzrasta do 10 stóp. Zasięg ataków bronią do walki wręcz pozostaje bez zmian. W czasie działania Mackowatych Kończyn za każdym razem, gdy rzucasz zaklęcie, możesz poświęcić na jego rzucenie dodatkową akcję, by na potrzeby tego zaklęcia zwiększyć swój zasięg do 20 stóp.</p>\n<hr />\n<p><strong>Wzmocnienie (+2)</strong> Gdy poświęcisz dodatkową akcję, by tymczasowo zwiększyć swój zasięg na potrzeby rzucanego zaklęcia, wzrasta on o kolejne 10 stóp.</p>"
                 },
+                "Sorcerer": {
+                    "name": "Czarownik",
+                    "grantedItems": {
+                        "2dihl": "Repertuar Zaklęć",
+                        "4r1hh": "Dwojaka Wola",
+                        "5wsjn": "Czujność",
+                        "7nvmf": "Wzorzec Linii Krwi",
+                        "b6ose": "Biegłość w Refleksie",
+                        "ds47l": "Biegłość w Broni",
+                        "erm0v": "Ekspert w Rzucaniu Zaklęć",
+                        "i55qe": "Specjalizacja w Broni",
+                        "jx0fg": "Rzucanie Zaklęć Czarownika",
+                        "pryw9": "Zaklęcia Popisowe",
+                        "q2jao": "Ochronne Szaty",
+                        "q8nk5": "Legenda Rzucania Zaklęć",
+                        "qimsg": "Linia Krwi",
+                        "r346v": "Zaklęcia Linii Krwi",
+                        "tr1s2": "Magiczna Wytrwałość",
+                        "zmu64": "Mistrz Rzucania Zaklęć"
+                    }
+                },
                 "Spell Repertoire (Sorcerer)": {
                     "name": "Repertuar Zaklęć (Czarownik)",
                     "description": "<p>Wszystkie zaklęcia, które potrafisz rzucać, tworzą twój repertuar. Na 1. poziomie uczysz się dwóch wybranych zaklęć 1. rangi i czterech wybranych sztuczek. Dodatkowe zaklęcie i sztuczkę zapewnia ci twoja linia krwi. Możesz wybierać spośród powszechnych zaklęć tradycji powiązanej z twoją linią krwi oraz innych zaklęć tej tradycji, do których masz dostęp. Aby rzucić dowolne zaklęcie z repertuaru, wykorzystujesz komórkę zaklęcia odpowiedniej rangi.</p>\n<p>W miarę zdobywania poziomów poszerzasz swój repertuar zaklęć. Za każdym razem, gdy zyskujesz komórkę zaklęcia, dodajesz do repertuaru zaklęcie tej samej rangi. Na 2. poziomie wybierasz kolejne zaklęcie 1. rangi, na 3. poziomie dwa zaklęcia 2. rangi i tak dalej. Możesz wybrać wersję znanego ci zaklęcia o wyższej randze, aby móc rzucać je w tej wzmocnionej postaci.</p>\n<p>Choć zyskujesz je w tym samym tempie, komórki zaklęć i pozycje w twoim repertuarze są od siebie niezależne. Jeśli atut lub inna zdolność dodaje zaklęcie do repertuaru, nie zapewnia dodatkowej komórki zaklęcia i odwrotnie.</p>\n<h3 class=\"title\"><strong>Wymiana zaklęć w repertuarze</strong></h3>\n<p>W miarę poszerzania repertuaru możesz zechcieć zastąpić niektóre z poznanych wcześniej zaklęć. Za każdym razem, gdy zdobywasz poziom i uczysz się nowych zaklęć, możesz zamienić jedno ze starych zaklęć na inne tej samej rangi. Może to być sztuczka. Zaklęcia możesz też wymieniać w ramach przeszkolenia podczas Przestoju.</p>"
@@ -2181,7 +2524,29 @@
                 },
                 "Rogue": {
                     "name": "Łotr",
-                    "otherAttack": "Rapier, głuszak, krótki łuk i krótki miecz"
+                    "otherAttack": "Rapier, głuszak, krótki łuk i krótki miecz",
+                    "grantedItems": {
+                        "0kdn2": "Specjalizacja w Broni",
+                        "1nwhg": "Sztuczki z Bronią",
+                        "1zn3l": "Mistrzostwo w Lekkim Pancerzu",
+                        "2xl4q": "Mistrzowskie Sztuczki",
+                        "4al2i": "Większa Specjalizacja w Broni",
+                        "517c6": "Biegłość w Wytrwałości",
+                        "6ddtr": "Biegłość w Lekkim Pancerzu",
+                        "8tar0": "Legendarna Percepcja",
+                        "cifjd": "Biegłość Łotra",
+                        "e9ikq": "Podstępny Atak",
+                        "g1dmk": "Ulepszone Uniki",
+                        "hg9s4": "Sprawny Umysł",
+                        "i70zj": "Mistrzostwo w Percepcji",
+                        "nilrb": "Osłabiający Cios",
+                        "odz8x": "Fach Łotra",
+                        "pfjze": "Podwójne Osłabienie",
+                        "qx6de": "Atak z Zaskoczenia",
+                        "sjjee": "Pozbawienie Przewagi",
+                        "thypm": "Mistrzowskie Uderzenie",
+                        "xn3fx": "Uniki"
+                    }
                 },
                 "Rogue's Racket": {
                     "name": "Fach Łotra",
@@ -2266,6 +2631,27 @@
                     "name": "Kotwiczka",
                     "description": "<p>Możesz zarzucić kotwiczkę z przywiązaną liną, by ułatwić sobie wspinaczkę. Żeby ją zaczepić, wykonaj rzut na atak z cechą ukryty. ST zależy od celu i zwykle wynosi co najmniej 20. Przy sukcesie kotwiczka trzyma się mocno. Przy krytycznej porażce sprawia takie wrażenie, ale odpada w trakcie wspinaczki.</p>"
                 },
+                "Fighter": {
+                    "name": "Wojownik",
+                    "grantedItems": {
+                        "0c3e5": "Legenda Broni",
+                        "2jey6": "Biegłość Wojownika",
+                        "9c5ay": "Biegłość w Pancerzu",
+                        "e1e4m": "Blok Tarczą",
+                        "enizk": "Ulepszona Elastyczność",
+                        "ij943": "Bitewny Zwiadowca",
+                        "lakjk": "Odwaga",
+                        "lphi1": "Niszczyciel",
+                        "q0xyz": "Mistrzostwo w Pancerzu",
+                        "r6269": "Reaktywne Uderzenie",
+                        "r6jbx": "Uniki",
+                        "txlgu": "Elastyczność w Walce",
+                        "u1d1r": "Specjalizacja w Broni",
+                        "u8k07": "Mistrzostwo Wojownika w Broni",
+                        "vis8d": "Większa Specjalizacja w Broni (15. poziom)",
+                        "x98c2": "Wszechstronna Legenda"
+                    }
+                },
                 "Mva8DuJKWJ42ZQ2y": {
                     "name": "Atak Okazyjny"
                 },
@@ -2339,6 +2725,27 @@
                 "Religious Symbol (Wooden)": {
                     "name": "Symbol Religijny (Drewniany)",
                     "description": "<p>Ten kawałek drewna lub srebra zdobi wizerunek symbolizujący bóstwo. Niektóre osoby rzucające zaklęcia boskie, na przykład kapłani, mogą używać symbolu religijnego swojego bóstwa jako boskiego lokusu przy korzystaniu z wybranych zdolności i rzucaniu niektórych zaklęć. Aby użyć symbolu religijnego, musisz trzymać go w jednej ręce.</p>"
+                },
+                "Fighter": {
+                    "name": "Wojownik",
+                    "grantedItems": {
+                        "0c3e5": "Legenda Broni",
+                        "2jey6": "Biegłość Wojownika",
+                        "9c5ay": "Biegłość w Pancerzu",
+                        "e1e4m": "Blok Tarczą",
+                        "enizk": "Ulepszona Elastyczność",
+                        "ij943": "Bitewny Zwiadowca",
+                        "lakjk": "Odwaga",
+                        "lphi1": "Niszczyciel",
+                        "q0xyz": "Mistrzostwo w Pancerzu",
+                        "r6269": "Reaktywne Uderzenie",
+                        "r6jbx": "Uniki",
+                        "txlgu": "Elastyczność w Walce",
+                        "u1d1r": "Specjalizacja w Broni",
+                        "u8k07": "Mistrzostwo Wojownika w Broni",
+                        "vis8d": "Większa Specjalizacja w Broni (15. poziom)",
+                        "x98c2": "Wszechstronna Legenda"
+                    }
                 },
                 "Fighter Weapon Mastery (Spear)": {
                     "name": "Mistrzostwo Wojownika w Broni (Włócznia)"
@@ -2469,6 +2876,28 @@
                     "name": "Różdżka z zaklęciem „Leczenie” (1. ranga)",
                     "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Leczenie}</p><hr /><p>Ta pałeczka ma około stopy długości i zawiera jedno zaklęcie. Jej wygląd zwykle nawiązuje do zaklęcia, które w niej zamknięto.</p>\n<p><strong>Aktywacja</strong> Rzuć Zaklęcie</p>\n<p><strong>Częstotliwość</strong> raz dziennie oraz po przeciążeniu</p>\n<hr />\n<p><strong>Efekt</strong> Rzucasz zaklęcie na wskazanym poziomie.</p>\n<p><strong>Wymagania Wytwarzania</strong> Zapewnij rzucenie zaklęcia na podanym poziomie.</p>\n<hr />\n<p><em>Aby utworzyć zwój lub różdżkę z wybranym zaklęciem, przeciągnij to zaklęcie z kompendium lub przeglądarki kompendiów do ekwipunku postaci gracza, BN lub aktora typu Łup.</em></p>"
                 },
+                "Cleric": {
+                    "name": "Kapłan",
+                    "grantedItems": {
+                        "5ydlu": "Dwojaka Wola",
+                        "765ut": "Druga Doktryna",
+                        "7gkd0": "Boski Aspekt",
+                        "ckmdj": "Czwarta Doktryna",
+                        "cwo2e": "Bóstwo (Kapłan)",
+                        "dic6f": "Rzucanie Zaklęć Kapłana",
+                        "ilsvf": "Doktryna",
+                        "m28zo": "Anatema (Kapłan)",
+                        "oj8f7": "Pierwsza Doktryna",
+                        "ozqxv": "Czujność",
+                        "r47we": "Piąta Doktryna",
+                        "uzcka": "Trzecia Doktryna",
+                        "vmpzh": "Cudowne Zaklęcie",
+                        "vpn62": "Biegłość w Refleksie",
+                        "xe44z": "Boska Obrona",
+                        "z2puy": "Ostateczna Doktryna",
+                        "zrd25": "Specjalizacja w Broni"
+                    }
+                },
                 "Deity (Nocticula)": {
                     "name": "Bóstwo (Nocticula)",
                     "description": "<p>Jako kapłan jesteś śmiertelnym sługą bóstwa, które czcisz ponad wszystkie inne. W kompendium bóstw znajdziesz informacje o ich charakterach, obszarach zainteresowania i korzyściach płynących ze służby kapłańskiej. Twój charakter musi należeć do dozwolonych przez twoje bóstwo, zgodnie z listą w jego opisie. Bóstwo zapewnia ci trening w jednej umiejętności i w posługiwaniu się jego ulubioną bronią. Jeśli broń ta jest niepospolita, zyskujesz też do niej dostęp.</p>\n<p>Bóstwo dodaje również zaklęcia do twojej listy zaklęć. Gdy jako kapłan zyskasz możliwość przygotowywania zaklęć danej rangi, możesz przygotowywać te zaklęcia tak samo jak każde inne zaklęcie z listy zaklęć boskich. Przygotowane w ten sposób zaklęcia są zaklęciami boskimi, nawet jeśli normalnie nie ma ich na tej liście.</p>"
@@ -2499,7 +2928,10 @@
                 },
                 "Kobold": {
                     "name": "Kobold",
-                    "description": "<p><em>Każdy kobold wie, że w jego drobnym ciele drzemie prawdziwa smocza potęga. W swoich norach koboldy dają się poznać jako pomysłowi rzemieślnicy i oddani sprzymierzeńcy. Kto jednak wtargnie na ich terytorium, przekona się, jak znakomicie radzą sobie w potyczkach, zwłaszcza gdy wspiera je smoczy czarownik lub władający nimi prawdziwy smok. Te gadzie stworzenia chętnie współpracują z innymi humanoidami, gdy tylko zwietrzą w tym własny interes. W szerokim świecie torują sobie drogę do fortuny ostrożnością i sprytem.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.naQrTTE7CXu5lnNt]{Kobold}</em></p>"
+                    "description": "<p><em>Każdy kobold wie, że w jego drobnym ciele drzemie prawdziwa smocza potęga. W swoich norach koboldy dają się poznać jako pomysłowi rzemieślnicy i oddani sprzymierzeńcy. Kto jednak wtargnie na ich terytorium, przekona się, jak znakomicie radzą sobie w potyczkach, zwłaszcza gdy wspiera je smoczy czarownik lub władający nimi prawdziwy smok. Te gadzie stworzenia chętnie współpracują z innymi humanoidami, gdy tylko zwietrzą w tym własny interes. W szerokim świecie torują sobie drogę do fortuny ostrożnością i sprytem.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.naQrTTE7CXu5lnNt]{Kobold}</em></p>",
+                    "grantedItems": {
+                        "xhq7h": "Smoczy Ideał"
+                    }
                 },
                 "Draconic Exemplar (Bronze Dragon)": {
                     "name": "Smoczy Ideał (Brązowy Smok)",
@@ -2546,7 +2978,10 @@
             "items": {
                 "Halfling": {
                     "name": "Niziołek",
-                    "description": "<p><em>Niziołki nie roszczą sobie praw do żadnej krainy i rzadko władają osadami większymi od wiosek. Często mieszkają wśród ludzi, tworząc w murach wielkich miast niewielkie społeczności u boku wyższych ludów. Wielu niziołkom do szczęścia w zupełności wystarcza życie w cieniu rosłych sąsiadów. Inne wolą wędrować po świecie, chwytać każdą nadarzającą się okazję i przeżywać przygody, które przynosi los.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.voI7uPS9vsG74JIn]{Niziołek}</em></p>"
+                    "description": "<p><em>Niziołki nie roszczą sobie praw do żadnej krainy i rzadko władają osadami większymi od wiosek. Często mieszkają wśród ludzi, tworząc w murach wielkich miast niewielkie społeczności u boku wyższych ludów. Wielu niziołkom do szczęścia w zupełności wystarcza życie w cieniu rosłych sąsiadów. Inne wolą wędrować po świecie, chwytać każdą nadarzającą się okazję i przeżywać przygody, które przynosi los.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.voI7uPS9vsG74JIn]{Niziołek}</em></p>",
+                    "grantedItems": {
+                        "3084v": "Bystry Wzrok"
+                    }
                 },
                 "Keen Eyes": {
                     "name": "Bystry Wzrok",
@@ -2562,7 +2997,10 @@
                     "description": "<p>Czy robisz to dla własnej przyjemności, czy na zlecenie kompanii najemników lub organizacji wojskowej, masz talent do niszczenia. Instynktownie wyczuwasz słabe punkty przedmiotu lub budowli i wiesz, gdzie uderzyć młotem albo cisnąć bombą alchemiczną. Szukasz przygód, by doskonalić swoje umiejętności lub wypełnić konkretną misję.</p>\n<p>Zyskujesz dwa zwiększenia atrybutów. Jedno musi dotyczyć <strong>Siły</strong> lub <strong>Zręczności</strong>. Drugie jest dowolne.</p>\n<p>Zyskujesz trening w Złodziejstwie i w Wiedzy o Inżynierii. Otrzymujesz atut umiejętności @UUID[Compendium.pf2e.feats-srd.Item.B9cQLRHtXoLlF0iR]{Ukryte Kuglarstwo}.</p>",
                     "trainedLore": [
                         "Wiedza o Inżynierii"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "hb9mc": "Ukryte Kuglarstwo"
+                    }
                 },
                 "Concealing Legerdemain": {
                     "name": "Ukryte Kuglarstwo",
@@ -2575,7 +3013,29 @@
                 },
                 "Rogue": {
                     "name": "Łotr",
-                    "description": "<p><em>Wiele potrafisz i wiesz, jak wykorzystać nadarzającą się okazję. Dzięki bystrości umysłu i refleksowi natychmiast dostrzegasz każdy błąd przeciwnika i uderzasz tam, gdzie boli najbardziej. Prowadzisz niebezpieczną grę. Szukasz mocnych wrażeń, wystawiasz na próbę swoje umiejętności i zapewne niewiele sobie robisz z praw, które stają ci na drodze. Każdy łotr kroczy własną, pełną niebezpieczeństw ścieżką. Wszystkich was łączy wszechstronność i biegłość w wielu dziedzinach.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.u4qPrDRBagxG9wj8]{Łotr}</em></p>"
+                    "description": "<p><em>Wiele potrafisz i wiesz, jak wykorzystać nadarzającą się okazję. Dzięki bystrości umysłu i refleksowi natychmiast dostrzegasz każdy błąd przeciwnika i uderzasz tam, gdzie boli najbardziej. Prowadzisz niebezpieczną grę. Szukasz mocnych wrażeń, wystawiasz na próbę swoje umiejętności i zapewne niewiele sobie robisz z praw, które stają ci na drodze. Każdy łotr kroczy własną, pełną niebezpieczeństw ścieżką. Wszystkich was łączy wszechstronność i biegłość w wielu dziedzinach.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.u4qPrDRBagxG9wj8]{Łotr}</em></p>",
+                    "grantedItems": {
+                        "0kdn2": "Specjalizacja w Broni",
+                        "1nwhg": "Sztuczki z Bronią",
+                        "1zn3l": "Mistrzostwo w Lekkim Pancerzu",
+                        "2xl4q": "Mistrzowskie Sztuczki",
+                        "3YEZD": "Mistrzostwo w Percepcji",
+                        "4al2i": "Większa Specjalizacja w Broni",
+                        "6ddtr": "Biegłość w Lekkim Pancerzu",
+                        "BH4zJ": "Instynktowne Odruchy",
+                        "HOjyM": "Fach Łotra",
+                        "KvE3P": "Odporność Łotra",
+                        "bhpWk": "Sprawny Umysł",
+                        "cifjd": "Biegłość Łotra",
+                        "e9ikq": "Podstępny Atak",
+                        "i7ZpY": "Większe Odruchy Łotra",
+                        "nilrb": "Osłabiający Cios",
+                        "pfjze": "Podwójne Osłabienie",
+                        "pvlD2": "Legendarna Percepcja",
+                        "qx6de": "Atak z Zaskoczenia",
+                        "sjjee": "Pozbawienie Przewagi",
+                        "thypm": "Mistrzowskie Uderzenie"
+                    }
                 },
                 "Rogue's Racket": {
                     "name": "Fach Łotra",
@@ -2945,6 +3405,28 @@
                     "name": "Wieczna Pochodnia",
                     "description": "<p><em>Wieczna pochodnia</em> to jedno z najczęstszych zastosowań trwałej magii. Nieustannie świeci, nie zużywa tlenu i nie wydziela ciepła. Płomień można zasłonić lub ukryć, ale nie da się go zdusić ani zgasić.</p>"
                 },
+                "Cleric": {
+                    "name": "Kapłan",
+                    "grantedItems": {
+                        "5ydlu": "Dwojaka Wola",
+                        "765ut": "Druga Doktryna",
+                        "7gkd0": "Boski Aspekt",
+                        "ckmdj": "Czwarta Doktryna",
+                        "cwo2e": "Bóstwo (Kapłan)",
+                        "dic6f": "Rzucanie Zaklęć Kapłana",
+                        "ilsvf": "Doktryna",
+                        "m28zo": "Anatema (Kapłan)",
+                        "oj8f7": "Pierwsza Doktryna",
+                        "ozqxv": "Czujność",
+                        "r47we": "Piąta Doktryna",
+                        "uzcka": "Trzecia Doktryna",
+                        "vmpzh": "Cudowne Zaklęcie",
+                        "vpn62": "Biegłość w Refleksie",
+                        "xe44z": "Boska Obrona",
+                        "z2puy": "Ostateczna Doktryna",
+                        "zrd25": "Specjalizacja w Broni"
+                    }
+                },
                 "Deity (Gozreh)": {
                     "name": "Bóstwo (Gozreh)",
                     "description": "<p>Jako kapłan jesteś śmiertelnym sługą bóstwa, które czcisz ponad wszystkie inne. W kompendium bóstw znajdziesz informacje o ich charakterach, obszarach zainteresowania i korzyściach płynących ze służby kapłańskiej. Twój charakter musi należeć do dozwolonych przez twoje bóstwo, zgodnie z listą w jego opisie. Bóstwo zapewnia ci trening w jednej umiejętności i w posługiwaniu się jego ulubioną bronią. Jeśli broń ta jest niepospolita, zyskujesz też do niej dostęp.</p>\n<p>Bóstwo dodaje również zaklęcia do twojej listy zaklęć. Gdy jako kapłan zyskasz możliwość przygotowywania zaklęć danej rangi, możesz przygotowywać te zaklęcia tak samo jak każde inne zaklęcie z listy zaklęć boskich. Przygotowane w ten sposób zaklęcia są zaklęciami boskimi, nawet jeśli normalnie nie ma ich na tej liście.</p>"
@@ -3015,6 +3497,13 @@
             "name": "Marionetka Marcella",
             "gender": "żeńska",
             "items": {
+                "Poppet": {
+                    "name": "Kukiełka",
+                    "grantedItems": {
+                        "3fzmc": "Skonstruowany (Kukiełka)",
+                        "giqow": "Łatwopalny"
+                    }
+                },
                 "Experienced Smuggler": {
                     "name": "Doświadczony Przemytnik",
                     "description": "<p>Masz wprawę w przemycaniu towarów pod nosem straży. Gdy MG wykonuje za ciebie test Ukrycia, aby ustalić, czy bierny obserwator zauważy drobny przedmiot, który udało ci się @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ukryć}, za wynik rzutu kością przyjmuje wyższą z dwóch wartości – wyrzuconą liczbę lub 10. Aby ustalić wynik testu, dodaje do niej twój modyfikator Ukrycia. Jeśli jesteś mistrzem w Ukryciu, MG wybiera wyższą wartość spośród wyniku rzutu i 15. Jeśli masz legendarną biegłość w Ukryciu, automatycznie odnosisz sukces przy ukrywaniu drobnych przedmiotów przed biernymi obserwatorami. Atut nie zapewnia ci żadnych korzyści, gdy istota aktywnie cię przeszukuje i wykonuje test Percepcji, by znaleźć @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{ukryte} przedmioty.</p>\n<hr />\n<p><strong>Uwaga PFS</strong> Dzięki temu atutowi możesz Zarabiać za pomocą Wiedzy o Półświatku, wykonując zadania o poziomie równym twojemu poziomowi –1 (zamiast zwykłego –2).</p>"
@@ -3205,11 +3694,31 @@
                 },
                 "Witch": {
                     "name": "Wiedźma",
-                    "description": "<p><em>Władasz potężną magią. Jej źródłem nie są studia ani oddanie jakiejś idei. Jesteś narzędziem lub wysłannikiem tajemniczego patrona spoza tego świata, którego nawet ty nie do końca rozumiesz. Może to być skrywające się bóstwo, potężna istota fey, uosobienie sił natury, pradawny duch lub inna nadprzyrodzona potęga. Prawdziwa natura patrona jest zapewne dla ciebie taką samą zagadką jak dla innych. Za pośrednictwem wyjątkowego chowańca patron obdarza cię rozmaitymi zaklęciami i potężnymi urokami. Możesz z nich korzystać wedle uznania, choć nigdy nie masz pewności, czy nie realizujesz w ten sposób jakiegoś większego planu swojego patrona.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.fYJruhQfzs4dj0mp]{Wiedźma}</em></p>"
+                    "description": "<p><em>Władasz potężną magią. Jej źródłem nie są studia ani oddanie jakiejś idei. Jesteś narzędziem lub wysłannikiem tajemniczego patrona spoza tego świata, którego nawet ty nie do końca rozumiesz. Może to być skrywające się bóstwo, potężna istota fey, uosobienie sił natury, pradawny duch lub inna nadprzyrodzona potęga. Prawdziwa natura patrona jest zapewne dla ciebie taką samą zagadką jak dla innych. Za pośrednictwem wyjątkowego chowańca patron obdarza cię rozmaitymi zaklęciami i potężnymi urokami. Możesz z nich korzystać wedle uznania, choć nigdy nie masz pewności, czy nie realizujesz w ten sposób jakiegoś większego planu swojego patrona.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.fYJruhQfzs4dj0mp]{Wiedźma}</em></p>",
+                    "grantedItems": {
+                        "1ddf6": "Biegłość w Refleksie",
+                        "568ec": "Biegłość w Broni",
+                        "58uhg": "Mistrz Rzucania Zaklęć",
+                        "5a5an": "Legenda Rzucania Zaklęć",
+                        "ac5cq": "Ochronne Szaty",
+                        "dmo5u": "Specjalizacja w Broni",
+                        "jj4q5": "Dwojaka Wola",
+                        "q4i1v": "Rzucanie Zaklęć Wiedźmy",
+                        "qo3f2": "Czujność",
+                        "rmucq": "Chowaniec (Wiedźma)",
+                        "sbys9": "Uroki",
+                        "tasue": "Patron",
+                        "vkt9a": "Magiczna Wytrwałość",
+                        "vq6ja": "Ekspert w Rzucaniu Zaklęć",
+                        "x762n": "Dar Patrona"
+                    }
                 },
                 "Kobold": {
                     "name": "Kobold",
-                    "description": "<p><em>Każdy kobold wie, że w jego drobnym ciele drzemie prawdziwa smocza potęga. W swoich norach koboldy dają się poznać jako pomysłowi rzemieślnicy i oddani sprzymierzeńcy. Kto jednak wtargnie na ich terytorium, przekona się, jak znakomicie radzą sobie w potyczkach, zwłaszcza gdy wspiera je smoczy czarownik lub władający nimi prawdziwy smok. Te gadzie stworzenia chętnie współpracują z innymi humanoidami, gdy tylko zwietrzą w tym własny interes. W szerokim świecie torują sobie drogę do fortuny ostrożnością i sprytem.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.naQrTTE7CXu5lnNt]{Kobold}</em></p>"
+                    "description": "<p><em>Każdy kobold wie, że w jego drobnym ciele drzemie prawdziwa smocza potęga. W swoich norach koboldy dają się poznać jako pomysłowi rzemieślnicy i oddani sprzymierzeńcy. Kto jednak wtargnie na ich terytorium, przekona się, jak znakomicie radzą sobie w potyczkach, zwłaszcza gdy wspiera je smoczy czarownik lub władający nimi prawdziwy smok. Te gadzie stworzenia chętnie współpracują z innymi humanoidami, gdy tylko zwietrzą w tym własny interes. W szerokim świecie torują sobie drogę do fortuny ostrożnością i sprytem.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.naQrTTE7CXu5lnNt]{Kobold}</em></p>",
+                    "grantedItems": {
+                        "xhq7h": "Smoczy Ideał"
+                    }
                 },
                 "Draconic Exemplar (Red Dragon)": {
                     "name": "Smoczy Ideał (Czerwony Smok)",
@@ -3333,7 +3842,29 @@
                 },
                 "Rogue": {
                     "name": "Łotr",
-                    "otherAttack": "Rapier, głuszak, krótki łuk i krótki miecz"
+                    "otherAttack": "Rapier, głuszak, krótki łuk i krótki miecz",
+                    "grantedItems": {
+                        "0kdn2": "Specjalizacja w Broni",
+                        "1nwhg": "Sztuczki z Bronią",
+                        "1zn3l": "Mistrzostwo w Lekkim Pancerzu",
+                        "2xl4q": "Mistrzowskie Sztuczki",
+                        "4al2i": "Większa Specjalizacja w Broni",
+                        "517c6": "Biegłość w Wytrwałości",
+                        "6ddtr": "Biegłość w Lekkim Pancerzu",
+                        "8tar0": "Legendarna Percepcja",
+                        "cifjd": "Biegłość Łotra",
+                        "e9ikq": "Podstępny Atak",
+                        "g1dmk": "Ulepszone Uniki",
+                        "hg9s4": "Sprawny Umysł",
+                        "i70zj": "Mistrzostwo w Percepcji",
+                        "nilrb": "Osłabiający Cios",
+                        "odz8x": "Fach Łotra",
+                        "pfjze": "Podwójne Osłabienie",
+                        "qx6de": "Atak z Zaskoczenia",
+                        "sjjee": "Pozbawienie Przewagi",
+                        "thypm": "Mistrzowskie Uderzenie",
+                        "xn3fx": "Uniki"
+                    }
                 },
                 "Rogue's Racket": {
                     "name": "Fach Łotra",
@@ -3437,6 +3968,32 @@
                 "Comprehension Elixir (Lesser)": {
                     "name": "Eliksir Zrozumienia (Mniejszy)",
                     "description": "<p>Ten gorzki napój otwiera twój umysł na moc słowa pisanego. Przez 1 minutę po wypiciu eliksiru rozumiesz każde przeczytane słowo, o ile napisano je w jednym z powszechnie używanych języków. Zrozumienie szyfrów i wyjątkowo zawiłych fragmentów nadal wymaga testu umiejętności w ramach aktywności Rozszyfrowanie pisma.</p>"
+                },
+                "Investigator": {
+                    "name": "Badacz",
+                    "grantedItems": {
+                        "0abc3": "Dedukcyjna Improwizacja",
+                        "3ss71": "Uniki",
+                        "71q10": "Legendarna Percepcja",
+                        "fofuw": "Na Tropie",
+                        "gvvwp": "Mistrzostwo w Broni Żołnierskiej",
+                        "j15np": "Biegłość w Broni",
+                        "lqbki": "Doskonała Pamięć",
+                        "ly271": "Mistrzostwo w Percepcji",
+                        "mb94u": "Mistrzostwo w Lekkim Pancerzu (19. poziom)",
+                        "o89io": "Metodologia",
+                        "oktpj": "Biegłość Badacza",
+                        "qfhwe": "Biegłość w Wytrwałości",
+                        "qwerc": "Mistrzowski Detektyw",
+                        "rz4r2": "Większa Specjalizacja w Broni (15. poziom)",
+                        "sesh2": "Większa Determinacja",
+                        "skjy3": "Opracowanie Strategii",
+                        "u3nsr": "Strategiczne Uderzenie",
+                        "vv9fi": "Praktyczne Lekcje",
+                        "vxchn": "Biegłość w Lekkim Pancerzu",
+                        "xvwjc": "Specjalizacja w Broni",
+                        "y1tah": "Dwojaka Wola"
+                    }
                 },
                 "Methodology": {
                     "name": "Metodologia",
@@ -3542,6 +4099,29 @@
                 "Cooking Lore": {
                     "name": "Wiedza o Kucharstwie"
                 },
+                "Barbarian": {
+                    "name": "Barbarzyńca",
+                    "grantedItems": {
+                        "23vme": "Większy Niszczyciel",
+                        "3gwvw": "Brutalność",
+                        "7jt77": "Biegłość w Średnim Pancerzu",
+                        "8ibv2": "Biegłość w Refleksie",
+                        "blnv0": "Wyostrzone Zmysły",
+                        "e0sur": "Niezłomna Wola",
+                        "g3k30": "Ożywczy Szał",
+                        "gfxqm": "Niszczyciel",
+                        "ihbgk": "Siewca Zniszczenia",
+                        "njgcl": "Większa Specjalizacja w Broni (Barbarzyńca)",
+                        "o4ypa": "Mistrzostwo w Broni",
+                        "p941e": "Pozbawienie Przewagi",
+                        "qh9xw": "Potężny Szał",
+                        "s5lxl": "Pancerz Furii",
+                        "spb04": "Specjalizacja w Broni",
+                        "tp5pg": "Szaleńcza Odporność",
+                        "uhbeo": "Instynkt",
+                        "xvavy": "Szał"
+                    }
+                },
                 "Instinct": {
                     "name": "Instynkt",
                     "description": "<p>Instynkt nadaje kierunek twojej furii. Ty decydujesz, co dla ciebie oznacza. Może to być istota lub symbol bliski twojemu klanowi albo coś, co w głębi duszy budzi lub kształtuje twój gniew, na przykład przekonanie, klątwa, dziedzictwo czy stan umysłu. Każdy instynkt zapewnia ci własną zdolność i otwiera dostęp do kolejnych dzięki atutom, które go wymagają. Określa też rodzaje obrażeń, przed którymi chroni cię Szaleńcza Odporność, a na wyższych poziomach zwiększa dodatkowe obrażenia zadawane w @UUID[Compendium.pf2e.classfeatures.Item.WZUCvxqbigXos1L9]{Szale}.</p>\n<p>W opisie każdego instynktu wymieniono czyny stanowiące dla niego anatemę. Jeśli dopuścisz się takiego czynu, tracisz zdolności instynktu i wszystkie atuty, które go wymagają, dopóki nie poświęcisz 1 dnia przestoju na odzyskanie wewnętrznej równowagi. Zachowujesz pozostałe zdolności barbarzyńcy.</p>"
@@ -3637,6 +4217,29 @@
                 "Cooking Lore": {
                     "name": "Wiedza o Kucharstwie"
                 },
+                "Barbarian": {
+                    "name": "Barbarzyńca",
+                    "grantedItems": {
+                        "23vme": "Większy Niszczyciel",
+                        "3gwvw": "Brutalność",
+                        "7jt77": "Biegłość w Średnim Pancerzu",
+                        "8ibv2": "Biegłość w Refleksie",
+                        "blnv0": "Wyostrzone Zmysły",
+                        "e0sur": "Niezłomna Wola",
+                        "g3k30": "Ożywczy Szał",
+                        "gfxqm": "Niszczyciel",
+                        "ihbgk": "Siewca Zniszczenia",
+                        "njgcl": "Większa Specjalizacja w Broni (Barbarzyńca)",
+                        "o4ypa": "Mistrzostwo w Broni",
+                        "p941e": "Pozbawienie Przewagi",
+                        "qh9xw": "Potężny Szał",
+                        "s5lxl": "Pancerz Furii",
+                        "spb04": "Specjalizacja w Broni",
+                        "tp5pg": "Szaleńcza Odporność",
+                        "uhbeo": "Instynkt",
+                        "xvavy": "Szał"
+                    }
+                },
                 "Instinct": {
                     "name": "Instynkt",
                     "description": "<p>Instynkt nadaje kierunek twojej furii. Ty decydujesz, co dla ciebie oznacza. Może to być istota lub symbol bliski twojemu klanowi albo coś, co w głębi duszy budzi lub kształtuje twój gniew, na przykład przekonanie, klątwa, dziedzictwo czy stan umysłu. Każdy instynkt zapewnia ci własną zdolność i otwiera dostęp do kolejnych dzięki atutom, które go wymagają. Określa też rodzaje obrażeń, przed którymi chroni cię Szaleńcza Odporność, a na wyższych poziomach zwiększa dodatkowe obrażenia zadawane w @UUID[Compendium.pf2e.classfeatures.Item.WZUCvxqbigXos1L9]{Szale}.</p>\n<p>W opisie każdego instynktu wymieniono czyny stanowiące dla niego anatemę. Jeśli dopuścisz się takiego czynu, tracisz zdolności instynktu i wszystkie atuty, które go wymagają, dopóki nie poświęcisz 1 dnia przestoju na odzyskanie wewnętrznej równowagi. Zachowujesz pozostałe zdolności barbarzyńcy.</p>"
@@ -3689,7 +4292,10 @@
                 },
                 "Kobold": {
                     "name": "Kobold",
-                    "description": "<p><em>Każdy kobold wie, że w jego drobnym ciele drzemie prawdziwa smocza potęga. W swoich norach koboldy dają się poznać jako pomysłowi rzemieślnicy i oddani sprzymierzeńcy. Kto jednak wtargnie na ich terytorium, przekona się, jak znakomicie radzą sobie w potyczkach, zwłaszcza gdy wspiera je smoczy czarownik lub władający nimi prawdziwy smok. Te gadzie stworzenia chętnie współpracują z innymi humanoidami, gdy tylko zwietrzą w tym własny interes. W szerokim świecie torują sobie drogę do fortuny ostrożnością i sprytem.</em></p>\n<hr />\n<p>Koboldy są zaradne i potrafią przetrwać w trudnych warunkach. Ich nory, których strzegą liczne sidła, i skłonność do przywłaszczania sobie znalezisk przy każdej okazji sprawiły, że większość humanoidów uważa je za złoczyńców. Przez cześć, jaką otaczają smoki, uchodzą za uciążliwych sługusów. Niektóre koboldy opuszczają jednak zacisze nor w poszukiwaniu względnego bezpieczeństwa osad na powierzchni, zysków z życia pełnego przygód albo podziwu własnych stronników, który utwierdziłby je w przekonaniu o swojej wartości.</p>\n<p>Jeśli chcesz grać postacią o nieposkromionej pewności siebie i zabójczym sprycie, w której żyłach płynie pradawna moc smoków, wybierz kobolda.</p>\n<h2>Możliwe, że…</h2>\n<ul>\n<li>Szczycisz się swoimi związkami ze smokami, niezależnie od tego, czy uważasz je za przodków, czy tylko za patronów.</li>\n<li>Bacznie przyglądasz się otoczeniu, wypatrując zasadzek, dogodnych pozycji i dróg ucieczki.</li>\n<li>Z łatwością dostrzegasz zależności w grupie, odnajdujesz w niej swoje miejsce i szanujesz panujące w niej zasady, czy to jako przywódca, podwładny, czy równorzędny partner.</li>\n</ul>\n<h2>Inni zapewne…</h2>\n<ul>\n<li>Biorą cię za tchórza i zakładają, że uciekniesz w obliczu zagrożenia.</li>\n<li>Cenią twoją pomysłowość i zaradność, zwłaszcza gdy przychodzi do budowania umocnień.</li>\n<li>Uważają twoje opowieści o smoczej potędze za przesadzone, urojone lub rozczulające.</li>\n</ul>\n<h2>Wygląd</h2>\n<p>Koboldy to niewielkie gadzie humanoidy o smukłych ciałach i długich ogonach. Mierzą około 3 stóp wzrostu. Często szczycą się odległymi smoczymi przodkami. Każdy kobold ma przynajmniej jedną smoczą cechę, taką jak masywne rogi, ostre jak brzytwy zęby albo, znacznie rzadziej, szczątkowe skrzydła lub smocze zionięcie. Koboldy dojrzewają szybko. Dorosłość osiągają w wieku około 12 lat i żyją mniej więcej 60 lat.</p>\n<p>Łuski koboldów przybierają najrozmaitsze barwy. Najczęściej przypominają ubarwienie smoków chromatycznych lub metalicznych, a nieco ciemniejsze lub jaśniejsze łuski tworzą na ich tle cętkowany wzór. Ubarwienie świeżo wyklutych koboldów często odzwierciedla smoczy ideał społeczności. Może nim być zarówno smok, któremu obecnie służą, jak i rodzaj smoka, od którego się wywodzą.</p>\n<h2>Społeczeństwo</h2>\n<p>Wrodzona ostrożność pomaga koboldom utrzymać się przy życiu. W obecności potężnych stworzeń zachowują się skrycie lub służalczo, żeby nie paść ich ofiarą. Ta potulność znika, gdy tylko koboldy zyskają potężnego patrona, na przykład smoka, lub źródło wielkiej nadprzyrodzonej mocy, takie jak artefakt czy przywódca obdarzony zdolnościami czarownika. Często z niezachwianym zapałem i oddaniem służą nowej sprawie lub przywódcy. Słyną jednak z tego, że w porę wyczuwają, kiedy okręt zaczyna tonąć. Gdy źródło ich potęgi zawodzi lub wydaje się skazane na zagładę, szybko tracą ducha.</p>\n<p>Niemal wszystkie koboldy, niezależnie od tego, czy przewodzi im smok, utożsamiają się z określonym rodzajem smoka, który stanowi dla nich duchowy wzór. Ich społeczności często przyjmują prawa i obyczaje inspirowane usposobieniem smoczego ideału.</p>\n<h2>Charakter i religia</h2>\n<p>Z wyjątkiem największych buntowników koboldy z natury szanują hierarchię i zasady, więc rzadko mają chaotyczny charakter. Koboldzi poszukiwacze przygód zwykle mają charakter praworządny neutralny lub neutralny. W walce o przetrwanie polegają na sposobach współżycia z innymi, które przejęli od przodków.</p>\n<p>Zorganizowana religia przychodzi większości koboldów naturalnie, zwłaszcza gdy bóstwo ma władcze lub tyrańskie usposobienie. Wiele z nich pociąga ład Abadara lub artystyczny talent Shelyn. W mroczniejszych społecznościach powszechnie obiera się za patronów Asmodeusza i inne arcydiabły. Koboldy często oddają też cześć smoczym bóstwom Apsu i Dahakowi. Chętnie przyłączają się do kultów, zwłaszcza tych, na których czele stoją smoki lub diabły.</p>\n<h2>Poszukiwacze przygód</h2>\n<p>Koboldy często wyruszają na poszukiwanie potęgi, wiedzy i skarbów, które w ich mniemaniu przystoją istotom o tak wybujałym ego. Gdy poszukiwacze przygód, oddziały milicji lub lekkomyślni tyrani rozbiją społeczność koboldów, ocalałe koboldy często lgną do nowych rodzin, szukając pocieszenia, a niekiedy także zemsty. Typowa przeszłość kobolda to rzemieślnik, artysta, przestępca, myśliwy, górnik, zwiadowca lub majsterkowicz, a także bandyta, kultysta, szperacz lub służący. Koboldy świetnie sprawdzają się jako bardowie, łowcy, łotrzy i czarownicy, ale często też wykorzystują swoją pomysłowość jako alchemicy lub czarodzieje.</p>\n<h2>Imiona</h2>\n<p>Imię młodego kobolda rzadko ma więcej niż jedną lub dwie sylaby. Z wiekiem, w miarę zdobywania pozycji i dokonywania wielkich czynów, koboldy dodają do swoich imion kolejne sylaby, naśladując popularny smoczy zwyczaj. Rzadko noszą nazwiska, chyba że chcą lepiej wtopić się w jakąś społeczność. Wówczas zwykle przyjmują nazwisko osoby z tej grupy, która jest dla nich wzorem.</p>\n<h3>Przykładowe imiona</h3>\n<p>Azrnak, Draahzin, Enga, Fazgyn, Fazij, Jekkajak, Kib, Kirrok, Mirkol, Tarka, Urkak, Varshez, Vroklan, Zekstikah, Zgaz</p>\n<hr />\n<p><strong>Uwaga dla graczy PFS</strong> Dzięki wieloletnim sukcesom Stowarzyszenia Odkrywców wszystkie postacie mają dostęp do pochodzenia kobold.</p>\n<h2 style=\"border-bottom:1px solid var(--color-underline-header)\">Zasady gry koboldem</h2>\n<p><strong>Punkty Wytrzymałości</strong> 6</p>\n<p><strong>Rozmiar</strong> Mały</p>\n<p><strong>Szybkość</strong> 25 stóp</p>\n<p><strong>Zwiększenia Atrybutów</strong> Zręczność, Charyzma, dowolny atrybut</p>\n<p><strong>Wada Atrybutu</strong> Kondycja</p>\n<p><strong>Języki</strong> wspólny, smoczy</p>\n<p><strong>Dodatkowe języki</strong> w liczbie równej twojemu modyfikatorowi Inteligencji (jeśli jest dodatni). Do wyboru masz aklo, krasnoludzki, gnomi, piekielny, terran, sakvroth oraz wszelkie inne języki, do których masz dostęp (np. języki powszechnie używane w twoim regionie).</p>\n<p><strong>Zmysły</strong> Widzenie w Ciemności</p>\n<p><strong>Smoczy Ideał</strong> Twój smoczy ideał obdarza cię pomniejszymi mocami. Wybierz na swój ideał jeden rodzaj smoka chromatycznego lub metalicznego. Wybór ten określa kolor twoich łusek i wygląd. MG może uznać, że niektóre smoki przychylniej patrzą na przypominające je koboldy. Twój ideał może też wpływać na szczegóły innych twoich zdolności zgodnie z @UUID[Compendium.pf2e.ancestryfeatures.Item.egpiSWBrNBb1Fmig]{tabelą smoczych ideałów}.</p>"
+                    "description": "<p><em>Każdy kobold wie, że w jego drobnym ciele drzemie prawdziwa smocza potęga. W swoich norach koboldy dają się poznać jako pomysłowi rzemieślnicy i oddani sprzymierzeńcy. Kto jednak wtargnie na ich terytorium, przekona się, jak znakomicie radzą sobie w potyczkach, zwłaszcza gdy wspiera je smoczy czarownik lub władający nimi prawdziwy smok. Te gadzie stworzenia chętnie współpracują z innymi humanoidami, gdy tylko zwietrzą w tym własny interes. W szerokim świecie torują sobie drogę do fortuny ostrożnością i sprytem.</em></p>\n<hr />\n<p>Koboldy są zaradne i potrafią przetrwać w trudnych warunkach. Ich nory, których strzegą liczne sidła, i skłonność do przywłaszczania sobie znalezisk przy każdej okazji sprawiły, że większość humanoidów uważa je za złoczyńców. Przez cześć, jaką otaczają smoki, uchodzą za uciążliwych sługusów. Niektóre koboldy opuszczają jednak zacisze nor w poszukiwaniu względnego bezpieczeństwa osad na powierzchni, zysków z życia pełnego przygód albo podziwu własnych stronników, który utwierdziłby je w przekonaniu o swojej wartości.</p>\n<p>Jeśli chcesz grać postacią o nieposkromionej pewności siebie i zabójczym sprycie, w której żyłach płynie pradawna moc smoków, wybierz kobolda.</p>\n<h2>Możliwe, że…</h2>\n<ul>\n<li>Szczycisz się swoimi związkami ze smokami, niezależnie od tego, czy uważasz je za przodków, czy tylko za patronów.</li>\n<li>Bacznie przyglądasz się otoczeniu, wypatrując zasadzek, dogodnych pozycji i dróg ucieczki.</li>\n<li>Z łatwością dostrzegasz zależności w grupie, odnajdujesz w niej swoje miejsce i szanujesz panujące w niej zasady, czy to jako przywódca, podwładny, czy równorzędny partner.</li>\n</ul>\n<h2>Inni zapewne…</h2>\n<ul>\n<li>Biorą cię za tchórza i zakładają, że uciekniesz w obliczu zagrożenia.</li>\n<li>Cenią twoją pomysłowość i zaradność, zwłaszcza gdy przychodzi do budowania umocnień.</li>\n<li>Uważają twoje opowieści o smoczej potędze za przesadzone, urojone lub rozczulające.</li>\n</ul>\n<h2>Wygląd</h2>\n<p>Koboldy to niewielkie gadzie humanoidy o smukłych ciałach i długich ogonach. Mierzą około 3 stóp wzrostu. Często szczycą się odległymi smoczymi przodkami. Każdy kobold ma przynajmniej jedną smoczą cechę, taką jak masywne rogi, ostre jak brzytwy zęby albo, znacznie rzadziej, szczątkowe skrzydła lub smocze zionięcie. Koboldy dojrzewają szybko. Dorosłość osiągają w wieku około 12 lat i żyją mniej więcej 60 lat.</p>\n<p>Łuski koboldów przybierają najrozmaitsze barwy. Najczęściej przypominają ubarwienie smoków chromatycznych lub metalicznych, a nieco ciemniejsze lub jaśniejsze łuski tworzą na ich tle cętkowany wzór. Ubarwienie świeżo wyklutych koboldów często odzwierciedla smoczy ideał społeczności. Może nim być zarówno smok, któremu obecnie służą, jak i rodzaj smoka, od którego się wywodzą.</p>\n<h2>Społeczeństwo</h2>\n<p>Wrodzona ostrożność pomaga koboldom utrzymać się przy życiu. W obecności potężnych stworzeń zachowują się skrycie lub służalczo, żeby nie paść ich ofiarą. Ta potulność znika, gdy tylko koboldy zyskają potężnego patrona, na przykład smoka, lub źródło wielkiej nadprzyrodzonej mocy, takie jak artefakt czy przywódca obdarzony zdolnościami czarownika. Często z niezachwianym zapałem i oddaniem służą nowej sprawie lub przywódcy. Słyną jednak z tego, że w porę wyczuwają, kiedy okręt zaczyna tonąć. Gdy źródło ich potęgi zawodzi lub wydaje się skazane na zagładę, szybko tracą ducha.</p>\n<p>Niemal wszystkie koboldy, niezależnie od tego, czy przewodzi im smok, utożsamiają się z określonym rodzajem smoka, który stanowi dla nich duchowy wzór. Ich społeczności często przyjmują prawa i obyczaje inspirowane usposobieniem smoczego ideału.</p>\n<h2>Charakter i religia</h2>\n<p>Z wyjątkiem największych buntowników koboldy z natury szanują hierarchię i zasady, więc rzadko mają chaotyczny charakter. Koboldzi poszukiwacze przygód zwykle mają charakter praworządny neutralny lub neutralny. W walce o przetrwanie polegają na sposobach współżycia z innymi, które przejęli od przodków.</p>\n<p>Zorganizowana religia przychodzi większości koboldów naturalnie, zwłaszcza gdy bóstwo ma władcze lub tyrańskie usposobienie. Wiele z nich pociąga ład Abadara lub artystyczny talent Shelyn. W mroczniejszych społecznościach powszechnie obiera się za patronów Asmodeusza i inne arcydiabły. Koboldy często oddają też cześć smoczym bóstwom Apsu i Dahakowi. Chętnie przyłączają się do kultów, zwłaszcza tych, na których czele stoją smoki lub diabły.</p>\n<h2>Poszukiwacze przygód</h2>\n<p>Koboldy często wyruszają na poszukiwanie potęgi, wiedzy i skarbów, które w ich mniemaniu przystoją istotom o tak wybujałym ego. Gdy poszukiwacze przygód, oddziały milicji lub lekkomyślni tyrani rozbiją społeczność koboldów, ocalałe koboldy często lgną do nowych rodzin, szukając pocieszenia, a niekiedy także zemsty. Typowa przeszłość kobolda to rzemieślnik, artysta, przestępca, myśliwy, górnik, zwiadowca lub majsterkowicz, a także bandyta, kultysta, szperacz lub służący. Koboldy świetnie sprawdzają się jako bardowie, łowcy, łotrzy i czarownicy, ale często też wykorzystują swoją pomysłowość jako alchemicy lub czarodzieje.</p>\n<h2>Imiona</h2>\n<p>Imię młodego kobolda rzadko ma więcej niż jedną lub dwie sylaby. Z wiekiem, w miarę zdobywania pozycji i dokonywania wielkich czynów, koboldy dodają do swoich imion kolejne sylaby, naśladując popularny smoczy zwyczaj. Rzadko noszą nazwiska, chyba że chcą lepiej wtopić się w jakąś społeczność. Wówczas zwykle przyjmują nazwisko osoby z tej grupy, która jest dla nich wzorem.</p>\n<h3>Przykładowe imiona</h3>\n<p>Azrnak, Draahzin, Enga, Fazgyn, Fazij, Jekkajak, Kib, Kirrok, Mirkol, Tarka, Urkak, Varshez, Vroklan, Zekstikah, Zgaz</p>\n<hr />\n<p><strong>Uwaga dla graczy PFS</strong> Dzięki wieloletnim sukcesom Stowarzyszenia Odkrywców wszystkie postacie mają dostęp do pochodzenia kobold.</p>\n<h2 style=\"border-bottom:1px solid var(--color-underline-header)\">Zasady gry koboldem</h2>\n<p><strong>Punkty Wytrzymałości</strong> 6</p>\n<p><strong>Rozmiar</strong> Mały</p>\n<p><strong>Szybkość</strong> 25 stóp</p>\n<p><strong>Zwiększenia Atrybutów</strong> Zręczność, Charyzma, dowolny atrybut</p>\n<p><strong>Wada Atrybutu</strong> Kondycja</p>\n<p><strong>Języki</strong> wspólny, smoczy</p>\n<p><strong>Dodatkowe języki</strong> w liczbie równej twojemu modyfikatorowi Inteligencji (jeśli jest dodatni). Do wyboru masz aklo, krasnoludzki, gnomi, piekielny, terran, sakvroth oraz wszelkie inne języki, do których masz dostęp (np. języki powszechnie używane w twoim regionie).</p>\n<p><strong>Zmysły</strong> Widzenie w Ciemności</p>\n<p><strong>Smoczy Ideał</strong> Twój smoczy ideał obdarza cię pomniejszymi mocami. Wybierz na swój ideał jeden rodzaj smoka chromatycznego lub metalicznego. Wybór ten określa kolor twoich łusek i wygląd. MG może uznać, że niektóre smoki przychylniej patrzą na przypominające je koboldy. Twój ideał może też wpływać na szczegóły innych twoich zdolności zgodnie z @UUID[Compendium.pf2e.ancestryfeatures.Item.egpiSWBrNBb1Fmig]{tabelą smoczych ideałów}.</p>",
+                    "grantedItems": {
+                        "xhq7h": "Smoczy Ideał"
+                    }
                 },
                 "Draconic Exemplar (Red Dragon)": {
                     "name": "Smoczy Ideał (Czerwony Smok)",
@@ -3756,7 +4362,29 @@
                 },
                 "Rogue": {
                     "name": "Łotr",
-                    "otherAttack": "Rapier, głuszak, krótki łuk i krótki miecz"
+                    "otherAttack": "Rapier, głuszak, krótki łuk i krótki miecz",
+                    "grantedItems": {
+                        "0kdn2": "Specjalizacja w Broni",
+                        "1nwhg": "Sztuczki z Bronią",
+                        "1zn3l": "Mistrzostwo w Lekkim Pancerzu",
+                        "2xl4q": "Mistrzowskie Sztuczki",
+                        "4al2i": "Większa Specjalizacja w Broni",
+                        "517c6": "Biegłość w Wytrwałości",
+                        "6ddtr": "Biegłość w Lekkim Pancerzu",
+                        "8tar0": "Legendarna Percepcja",
+                        "cifjd": "Biegłość Łotra",
+                        "e9ikq": "Podstępny Atak",
+                        "g1dmk": "Ulepszone Uniki",
+                        "hg9s4": "Sprawny Umysł",
+                        "i70zj": "Mistrzostwo w Percepcji",
+                        "nilrb": "Osłabiający Cios",
+                        "odz8x": "Fach Łotra",
+                        "pfjze": "Podwójne Osłabienie",
+                        "qx6de": "Atak z Zaskoczenia",
+                        "sjjee": "Pozbawienie Przewagi",
+                        "thypm": "Mistrzowskie Uderzenie",
+                        "xn3fx": "Uniki"
+                    }
                 },
                 "Rogue's Racket": {
                     "name": "Fach Łotra",
@@ -3879,7 +4507,29 @@
                 },
                 "Rogue": {
                     "name": "Łotr",
-                    "otherAttack": "Rapier, głuszak, krótki łuk i krótki miecz"
+                    "otherAttack": "Rapier, głuszak, krótki łuk i krótki miecz",
+                    "grantedItems": {
+                        "0kdn2": "Specjalizacja w Broni",
+                        "1nwhg": "Sztuczki z Bronią",
+                        "1zn3l": "Mistrzostwo w Lekkim Pancerzu",
+                        "2xl4q": "Mistrzowskie Sztuczki",
+                        "4al2i": "Większa Specjalizacja w Broni",
+                        "517c6": "Biegłość w Wytrwałości",
+                        "6ddtr": "Biegłość w Lekkim Pancerzu",
+                        "8tar0": "Legendarna Percepcja",
+                        "cifjd": "Biegłość Łotra",
+                        "e9ikq": "Podstępny Atak",
+                        "g1dmk": "Ulepszone Uniki",
+                        "hg9s4": "Sprawny Umysł",
+                        "i70zj": "Mistrzostwo w Percepcji",
+                        "nilrb": "Osłabiający Cios",
+                        "odz8x": "Fach Łotra",
+                        "pfjze": "Podwójne Osłabienie",
+                        "qx6de": "Atak z Zaskoczenia",
+                        "sjjee": "Pozbawienie Przewagi",
+                        "thypm": "Mistrzowskie Uderzenie",
+                        "xn3fx": "Uniki"
+                    }
                 },
                 "Rogue's Racket": {
                     "name": "Fach Łotra",
@@ -4001,7 +4651,29 @@
                 },
                 "Rogue": {
                     "name": "Łotr",
-                    "otherAttack": "Rapier, głuszak, krótki łuk i krótki miecz"
+                    "otherAttack": "Rapier, głuszak, krótki łuk i krótki miecz",
+                    "grantedItems": {
+                        "0kdn2": "Specjalizacja w Broni",
+                        "1nwhg": "Sztuczki z Bronią",
+                        "1zn3l": "Mistrzostwo w Lekkim Pancerzu",
+                        "2xl4q": "Mistrzowskie Sztuczki",
+                        "4al2i": "Większa Specjalizacja w Broni",
+                        "517c6": "Biegłość w Wytrwałości",
+                        "6ddtr": "Biegłość w Lekkim Pancerzu",
+                        "8tar0": "Legendarna Percepcja",
+                        "cifjd": "Biegłość Łotra",
+                        "e9ikq": "Podstępny Atak",
+                        "g1dmk": "Ulepszone Uniki",
+                        "hg9s4": "Sprawny Umysł",
+                        "i70zj": "Mistrzostwo w Percepcji",
+                        "nilrb": "Osłabiający Cios",
+                        "odz8x": "Fach Łotra",
+                        "pfjze": "Podwójne Osłabienie",
+                        "qx6de": "Atak z Zaskoczenia",
+                        "sjjee": "Pozbawienie Przewagi",
+                        "thypm": "Mistrzowskie Uderzenie",
+                        "xn3fx": "Uniki"
+                    }
                 },
                 "Rogue's Racket": {
                     "name": "Fach Łotra",
@@ -4126,7 +4798,26 @@
                 "Bard": {
                     "name": "Bard",
                     "description": "<p><em>Sztukę masz w małym palcu, zgłębiasz pilnie strzeżone tajemnice, a twojej perswazji trudno się oprzeć. Swoimi występami wpływasz na umysły i zagrzewasz innych do coraz bardziej heroicznych czynów. Dzięki tym talentom możesz stać się charyzmatycznym przywódcą. Równie dobrze odnajdziesz się w roli doradcy, intryganta, uczonego, łajdaka czy wirtuoza. Znasz się na tylu rzeczach, że niektórzy widzą w tobie tylko czarującego nicponia, który wszystkiego po trochu spróbował. Kto jednak sądzi, że w niczym nie dorównasz mistrzom, może za tę pomyłkę drogo zapłacić.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.Tz0NWVqhZyt8EyUV]{Bard}</em></p>",
-                    "otherAttack": "długi miecz, rapier, głuszak, krótki łuk, krótki miecz i bicz"
+                    "otherAttack": "długi miecz, rapier, głuszak, krótki łuk, krótki miecz i bicz",
+                    "grantedItems": {
+                        "06b94": "Ekspert w Rzucaniu Zaklęć",
+                        "1da3z": "Mistrz Rzucania Zaklęć",
+                        "1qqwt": "Specjalizacja w Broni",
+                        "73fw3": "Mistrzostwo w Percepcji",
+                        "81u6r": "Magnum Opus",
+                        "9uoge": "Dwojaka Wola",
+                        "ed5t5": "Repertuar Zaklęć",
+                        "en1lf": "Zaklęcia Kompozycji",
+                        "iipml": "Biegłość w Wytrwałości",
+                        "oitnf": "Zaklęcia Popisowe (3. poziom)",
+                        "oyw8v": "Muzy",
+                        "q84eq": "Biegłość w Lekkim Pancerzu",
+                        "qev30": "Rzucanie Zaklęć Barda",
+                        "qphik": "Większa Determinacja",
+                        "tjlz3": "Biegłość w Refleksie",
+                        "usp0h": "Legenda Rzucania Zaklęć (19. poziom)",
+                        "yjn5p": "Biegłość Barda w Broni"
+                    }
                 },
                 "Muses": {
                     "name": "Muzy",
@@ -4161,7 +4852,10 @@
                 },
                 "Kobold": {
                     "name": "Kobold",
-                    "description": "<p><em>Każdy kobold wie, że w jego drobnym ciele drzemie prawdziwa smocza potęga. W swoich norach koboldy dają się poznać jako pomysłowi rzemieślnicy i oddani sprzymierzeńcy. Kto jednak wtargnie na ich terytorium, przekona się, jak znakomicie radzą sobie w potyczkach, zwłaszcza gdy wspiera je smoczy czarownik lub władający nimi prawdziwy smok. Te gadzie stworzenia chętnie współpracują z innymi humanoidami, gdy tylko zwietrzą w tym własny interes. W szerokim świecie torują sobie drogę do fortuny ostrożnością i sprytem.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.naQrTTE7CXu5lnNt]{Kobold}</em></p>"
+                    "description": "<p><em>Każdy kobold wie, że w jego drobnym ciele drzemie prawdziwa smocza potęga. W swoich norach koboldy dają się poznać jako pomysłowi rzemieślnicy i oddani sprzymierzeńcy. Kto jednak wtargnie na ich terytorium, przekona się, jak znakomicie radzą sobie w potyczkach, zwłaszcza gdy wspiera je smoczy czarownik lub władający nimi prawdziwy smok. Te gadzie stworzenia chętnie współpracują z innymi humanoidami, gdy tylko zwietrzą w tym własny interes. W szerokim świecie torują sobie drogę do fortuny ostrożnością i sprytem.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.naQrTTE7CXu5lnNt]{Kobold}</em></p>",
+                    "grantedItems": {
+                        "xhq7h": "Smoczy Ideał"
+                    }
                 },
                 "Draconic Exemplar (Green Dragon)": {
                     "name": "Smoczy Ideał (Zielony Smok)",
@@ -4375,7 +5069,29 @@
                 },
                 "Oracle": {
                     "name": "Wyrocznia",
-                    "description": "<p><em>Do źródła boskiej mocy wiedzie cię inna droga niż tradycyjna modlitwa i służba. Odkrywasz boskie prawdy, które wykraczają poza domenę pojedynczego bóstwa. Być może dostrzegasz to, co łączy wiele bóstw, a może całkiem omijasz ich moc. Tak czy inaczej rozumiesz wielkie tajemnice wszechświata ucieleśnione w nadrzędnych pojęciach sięgających poza dobro i zło, chaos i prawo.</em></p>\n<p><em>Zgłębiasz jedną z tych tajemnic i czerpiesz z jej mocy, by rzucać cudowne zaklęcia. Ma to jednak straszliwą cenę. Ciąży na tobie klątwa, która wzmaga się za każdym razem, gdy sięgasz po tę moc. Twoje zdolności to obosieczny miecz. Możesz nim władać jako narzędziem boskiej woli albo widzieć w nim przekleństwo zesłane przez bogów.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.bqaqOx3naiwTozBX]{Wyrocznia}</em></p>"
+                    "description": "<p><em>Do źródła boskiej mocy wiedzie cię inna droga niż tradycyjna modlitwa i służba. Odkrywasz boskie prawdy, które wykraczają poza domenę pojedynczego bóstwa. Być może dostrzegasz to, co łączy wiele bóstw, a może całkiem omijasz ich moc. Tak czy inaczej rozumiesz wielkie tajemnice wszechświata ucieleśnione w nadrzędnych pojęciach sięgających poza dobro i zło, chaos i prawo.</em></p>\n<p><em>Zgłębiasz jedną z tych tajemnic i czerpiesz z jej mocy, by rzucać cudowne zaklęcia. Ma to jednak straszliwą cenę. Ciąży na tobie klątwa, która wzmaga się za każdym razem, gdy sięgasz po tę moc. Twoje zdolności to obosieczny miecz. Możesz nim władać jako narzędziem boskiej woli albo widzieć w nim przekleństwo zesłane przez bogów.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.bqaqOx3naiwTozBX]{Wyrocznia}</em></p>",
+                    "grantedItems": {
+                        "2lr3d": "Dwojaka Wola",
+                        "4qdk7": "Tajemnica",
+                        "5449e": "Repertuar Zaklęć",
+                        "66mj3": "Zaklęcia Popisowe",
+                        "68tsw": "Legenda Rzucania Zaklęć",
+                        "6ygi2": "Jasność Umysłu Wyroczni",
+                        "7gbv8": "Klątwa Wyroczni",
+                        "7lbdz": "Specjalizacja w Broni",
+                        "9dhwz": "Biegłość w Broni",
+                        "am0mt": "Zaklęcia Ujawnienia",
+                        "d7d3y": "Biegłość w Lekkim Pancerzu",
+                        "dmnaw": "Potężna Klątwa",
+                        "dvsdr": "Czujność",
+                        "hi0gi": "Biegłość w Refleksie",
+                        "jtk8p": "Ekstremalna Klątwa",
+                        "k3rbd": "Magiczna Wytrwałość",
+                        "n1uo5": "Ekspert w Rzucaniu Zaklęć",
+                        "oiyzz": "Rzucanie Zaklęć Wyroczni",
+                        "rlujn": "Większa Determinacja",
+                        "wpam7": "Mistrz Rzucania Zaklęć"
+                    }
                 },
                 "Mystery": {
                     "name": "Tajemnica",
@@ -4502,6 +5218,27 @@
                 "Wooden Toys of a Knight and Dragon": {
                     "name": "Drewniane Zabawki – Rycerz i Smok"
                 },
+                "Fighter": {
+                    "name": "Wojownik",
+                    "grantedItems": {
+                        "0c3e5": "Legenda Broni",
+                        "2jey6": "Biegłość Wojownika",
+                        "9c5ay": "Biegłość w Pancerzu",
+                        "e1e4m": "Blok Tarczą",
+                        "enizk": "Ulepszona Elastyczność",
+                        "ij943": "Bitewny Zwiadowca",
+                        "lakjk": "Odwaga",
+                        "lphi1": "Niszczyciel",
+                        "q0xyz": "Mistrzostwo w Pancerzu",
+                        "r6269": "Reaktywne Uderzenie",
+                        "r6jbx": "Uniki",
+                        "txlgu": "Elastyczność w Walce",
+                        "u1d1r": "Specjalizacja w Broni",
+                        "u8k07": "Mistrzostwo Wojownika w Broni",
+                        "vis8d": "Większa Specjalizacja w Broni (15. poziom)",
+                        "x98c2": "Wszechstronna Legenda"
+                    }
+                },
                 "XiRyOQndM6GkflTM": {
                     "name": "Atak Okazyjny"
                 },
@@ -4514,7 +5251,10 @@
                 },
                 "Kobold": {
                     "name": "Kobold",
-                    "description": "<p><em>Każdy kobold wie, że w jego drobnym ciele drzemie prawdziwa smocza potęga. W swoich norach koboldy dają się poznać jako pomysłowi rzemieślnicy i oddani sprzymierzeńcy. Kto jednak wtargnie na ich terytorium, przekona się, jak znakomicie radzą sobie w potyczkach, zwłaszcza gdy wspiera je smoczy czarownik lub władający nimi prawdziwy smok. Te gadzie stworzenia chętnie współpracują z innymi humanoidami, gdy tylko zwietrzą w tym własny interes. W szerokim świecie torują sobie drogę do fortuny ostrożnością i sprytem.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.naQrTTE7CXu5lnNt]{Kobold}</em></p>"
+                    "description": "<p><em>Każdy kobold wie, że w jego drobnym ciele drzemie prawdziwa smocza potęga. W swoich norach koboldy dają się poznać jako pomysłowi rzemieślnicy i oddani sprzymierzeńcy. Kto jednak wtargnie na ich terytorium, przekona się, jak znakomicie radzą sobie w potyczkach, zwłaszcza gdy wspiera je smoczy czarownik lub władający nimi prawdziwy smok. Te gadzie stworzenia chętnie współpracują z innymi humanoidami, gdy tylko zwietrzą w tym własny interes. W szerokim świecie torują sobie drogę do fortuny ostrożnością i sprytem.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.naQrTTE7CXu5lnNt]{Kobold}</em></p>",
+                    "grantedItems": {
+                        "xhq7h": "Smoczy Ideał"
+                    }
                 },
                 "Draconic Exemplar (Red Dragon)": {
                     "name": "Smoczy Ideał (Czerwony Smok)",
@@ -4689,6 +5429,31 @@
                     "name": "Sidła Przewracające",
                     "description": "<p>Przemyślnie rozciągasz drut, by potknęło się o niego stworzenie. Średnie lub mniejsze stworzenie, które wejdzie na pole z sidłami, musi wykonać rzut obronny @Check[reflex|dc:20].</p>\n<p>Aby przewrócić większe stworzenie, musisz ustawić sąsiadujące ze sobą sidła w linii o długości równej długości boku obszaru zajmowanego przez to stworzenie. Musi ono wejść jednocześnie we wszystkie sidła. Na przykład trzy sidła rozstawione w linii o długości 15 stóp mogą przewrócić Wielkie stworzenie idące korytarzem prosto na tę linię.</p>\n<hr />\n<p><strong>Krytyczny Sukces</strong> Brak efektu.</p>\n<p><strong>Sukces</strong> Stworzenie jest Odsłonięte do początku swojej następnej tury.</p>\n<p><strong>Porażka</strong> Stworzenie upada i zyskuje stan Przewrócony.</p>\n<p><strong>Krytyczna Porażka</strong> Stworzenie upada, zyskuje stan Przewrócony i otrzymuje 1k6 obrażeń obuchowych.</p>"
                 },
+                "Ranger": {
+                    "name": "Łowca",
+                    "grantedItems": {
+                        "07lzm": "Mistrzowski Łowca",
+                        "3k9vv": "Specjalizacja w Broni",
+                        "7gij8": "Przewaga Natury",
+                        "86ooy": "Podróż bez Śladu",
+                        "8er6c": "Legendarna Percepcja",
+                        "9412w": "Biegłość w Średnim Pancerzu",
+                        "bhe5z": "Przewaga Myśliwego",
+                        "bucqx": "Ulepszone Uniki",
+                        "bv3vc": "Szybkie Naznaczenie Ofiary",
+                        "djh8f": "Druga Skóra",
+                        "e3ees": "Niszczyciel",
+                        "eekwl": "Uniki",
+                        "eha1f": "Większa Specjalizacja w Broni (15. poziom)",
+                        "iyqmb": "Niezakłócona Podróż",
+                        "jhhhl": "Biegłość Łowcy w Broni",
+                        "lzbwg": "Mistrzostwo w Percepcji",
+                        "nvyh4": "Mistrzostwo w Broni Żołnierskiej",
+                        "q4kx8": "Żelazna Wola",
+                        "s7kqn": "Naznaczona Ofiara",
+                        "upgl9": "Biegłość Łowcy"
+                    }
+                },
                 "Hunter's Edge": {
                     "name": "Przewaga Myśliwego",
                     "description": "<p>Niezliczone godziny ćwiczeń uczyniły z ciebie wprawnego myśliwego i tropiciela. Gdy korzystasz z akcji Naznaczona Ofiara, zyskujesz dodatkową korzyść zależną od tego, na czym skupiał się twój trening. Wybierz jedną z poniższych przewag myśliwego.</p>\n<ul>\n<li>@UUID[Compendium.pf2e.classfeatures.Item.6v4Rj7wWfOH1882r]{Nawałnica Ataków}</li>\n<li>@UUID[Compendium.pf2e.classfeatures.Item.NBHyoTrI8q62uDsU]{Przechytrzenie}</li>\n<li>@UUID[Compendium.pf2e.classfeatures.Item.u6cBjqz2fiRBadBt]{Precyzja}</li>\n</ul>",
@@ -4714,6 +5479,33 @@
             "name": "Cynowy Czarodziej",
             "gender": "męska",
             "items": {
+                "Poppet": {
+                    "name": "Kukiełka",
+                    "grantedItems": {
+                        "3fzmc": "Skonstruowany (Kukiełka)",
+                        "giqow": "Łatwopalny"
+                    }
+                },
+                "Wizard": {
+                    "name": "Czarodziej",
+                    "grantedItems": {
+                        "13v1o": "Rzucanie Zaklęć Czarodzieja",
+                        "2bsn6": "Tajemna Teza",
+                        "3XT0E": "Szkoła Magii",
+                        "45yt7": "Tajemna Więź",
+                        "5x1uf": "Specjalizacja w Broni",
+                        "6jpgb": "Biegłość w Percepcji",
+                        "7bbgv": "Ekspert w Rzucaniu Zaklęć",
+                        "EmM9t": "Biegłość w Broni",
+                        "c3blc": "Legenda Rzucania Zaklęć",
+                        "djzu5": "Kunszt Magiczny Arcymaga",
+                        "eZd7C": "Niezwykła Wola",
+                        "fqsfu": "Mistrz Rzucania Zaklęć",
+                        "oNOEz": "Biegłość w Refleksie",
+                        "p9c01": "Magiczna Wytrwałość",
+                        "ytft4": "Ochronne Szaty"
+                    }
+                },
                 "Wizard Spellcasting": {
                     "name": "Rzucanie Zaklęć Czarodzieja",
                     "description": "<p>Dzięki pilnej nauce i ćwiczeniom kształtujesz magię tajemną, tworząc zaklęcia z naukową precyzją. Korzystając z aktywności Rzuć Zaklęcie, możesz rzucać zaklęcia z tradycji tajemnej. Twoje inkantacje zapewne dokładnie określają, jakie siły przyzywasz i jak chcesz je ukształtować. Gdy rozbłyskują kręgi tajemnych run, precyzyjnymi gestami nadajesz magii pożądaną formę i kierunek.</p>\n<p>Na 1. poziomie każdego ranka możesz przygotować do dwóch zaklęć 1. rangi i pięciu sztuczek ze swojej księgi zaklęć (patrz niżej). Ponadto z programu nauczania swojej szkoły magii możesz przygotować dodatkową sztuczkę oraz po jednym dodatkowym zaklęciu każdej dostępnej ci rangi. Przygotowane zaklęcie pozostaje do twojej dyspozycji, dopóki go nie rzucisz lub nie przygotujesz zaklęć na nowo. Liczba komórek zaklęć określa, ile zaklęć możesz przygotować każdego dnia.</p>\n<p>Wraz ze wzrostem twojego poziomu Czarodzieja rośnie liczba zaklęć, które możesz przygotować każdego dnia, oraz najwyższa dostępna ci ranga zaklęć. Wartości te znajdziesz w tabeli „Dzienne zaklęcia Czarodzieja”.</p>\n<p>Skuteczność niektórych zaklęć zależy od twojego rzutu na atak zaklęciem lub od rzutu przeciwnika przeciwko twojemu ST zaklęć (zazwyczaj rzutu obronnego). Twoim kluczowym atrybutem jest Inteligencja, dlatego do obliczenia modyfikatora ataku zaklęciem oraz ST zaklęć używasz modyfikatora Inteligencji. Szczegóły obliczania tych wartości znajdziesz na stronie 403.</p>\n<h2>Wzmacnianie zaklęć</h2>\n<p>Gdy zyskujesz komórki zaklęć 2. rangi i wyższych, możesz wypełniać je silniejszymi wersjami zaklęć niższych rang. Wzmacniasz w ten sposób zaklęcie, podnosząc jego rangę do rangi wykorzystanej komórki. Wiele zaklęć zyskuje określone ulepszenia po wzmocnieniu do odpowiednich rang.</p>\n<h2>Sztuczki</h2>\n<p>Niektóre z twoich zaklęć to sztuczki. Sztuczka to szczególny rodzaj zaklęcia, który nie zużywa komórek zaklęć. Możesz rzucać ją dowolną liczbę razy dziennie. Sztuczka zawsze automatycznie wzmacnia się do rangi równej połowie twojego poziomu, zaokrąglonej w górę. Zazwyczaj odpowiada to najwyższej randze twoich komórek zaklęć Czarodzieja. Na przykład na 1. poziomie Czarodzieja twoje sztuczki są zaklęciami 1. rangi, a na 5. poziomie – 3. rangi.</p>\n<h2>Księga zaklęć</h2>\n<p>Każde zaklęcie tajemne ma postać pisemną. Zapisujesz je we własnej księdze zaklęć. Na początku gry otrzymujesz bezpłatnie księgę zaklęć wartą najwyżej 10 ss. Musisz ją codziennie studiować, by przygotować zaklęcia. Ty decydujesz o jej formie i nazwie. Może to być zatęchły tom oprawiony w skórę lub zestaw cienkich metalowych dysków nawleczonych na mosiężny pierścień. Możesz nadać jej tajemniczy tytuł, na przykład <em>Księga Milczących Cieni</em>, albo wybrać coś bardziej naukowego, jak <em>Zaawansowane zastosowania jalmerajskiej teorii żywiołów w piromancji</em>.</p>\n<p>Księga zawiera 10 wybranych przez ciebie sztuczek tajemnych i pięć zaklęć tajemnych 1. rangi. Wybierz je spośród powszechnych zaklęć z listy zaklęć tajemnych lub innych zaklęć tajemnych, do których masz dostęp. Dodaj także dwa zaklęcia 1. rangi z programu nauczania swojej szkoły magii (z wyjątkiem Szkoły Jednolitej Teorii Magii, zgodnie z jej opisem).</p>\n<p>Za każdym razem, gdy zdobywasz poziom, dodajesz do swojej księgi dwa zaklęcia tajemne dowolnej rangi, dla której masz komórki zaklęć. Wybierz je spośród powszechnych zaklęć swojej tradycji lub innych zaklęć, do których uzyskasz dostęp i których nauczysz się dzięki akcji Nauka Zaklęcia. Gdy zyskujesz komórki zaklęć nowej rangi, dodajesz też jedno zaklęcie z programu swojej szkoły, chyba że jest to Szkoła Jednolitej Teorii Magii.</p>"
@@ -4785,7 +5577,10 @@
             "items": {
                 "Skeleton": {
                     "name": "Szkielet",
-                    "description": "<p><em>Szkielety zalicza się do najniższych form nieumarłych. Zwykle są bezmyślne i brak im wielu zdolności, które czynią innych nieumarłych tak groźnymi. Ożywione szkielety smoków, olbrzymów i innych wielkich bestii bywają jednak niebezpiecznymi przeciwnikami. Istoty, które za życia odznaczały się wielką mocą, po powrocie w postaci szkieletu mogą zachować część dawnej potęgi i inteligencji. Niektórzy nekromanci czynią ze szkieletów swoich najpotężniejszych wrogów nieumarłe sługi, o ile zdołają utrzymać nad nimi kontrolę.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.EcNSrvwIj22Jxkjz]{Szkielet}</em></p>"
+                    "description": "<p><em>Szkielety zalicza się do najniższych form nieumarłych. Zwykle są bezmyślne i brak im wielu zdolności, które czynią innych nieumarłych tak groźnymi. Ożywione szkielety smoków, olbrzymów i innych wielkich bestii bywają jednak niebezpiecznymi przeciwnikami. Istoty, które za życia odznaczały się wielką mocą, po powrocie w postaci szkieletu mogą zachować część dawnej potęgi i inteligencji. Niektórzy nekromanci czynią ze szkieletów swoich najpotężniejszych wrogów nieumarłe sługi, o ile zdołają utrzymać nad nimi kontrolę.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.EcNSrvwIj22Jxkjz]{Szkielet}</em></p>",
+                    "grantedItems": {
+                        "pADW6": "Podstawowe Korzyści Nieumarłych"
+                    }
                 },
                 "Basic Undead Benefits": {
                     "name": "Podstawowe Korzyści Nieumarłych",
@@ -4802,7 +5597,10 @@
                 },
                 "Guard": {
                     "name": "Strażnik",
-                    "description": "<p>Do służby w straży skłoniła cię miłość do ojczyzny albo potrzeba zarobku. Tak czy inaczej, wiesz, jak rozwiązać język opornemu podejrzanemu. Bez względu na okoliczności odejścia ze straży możesz teraz wykorzystać te umiejętności na większą skalę, wyruszając na poszukiwanie przygód.</p>\n<p>Zyskujesz dwa zwiększenia atrybutów. Jedno musi dotyczyć <strong>Siły</strong> lub <strong>Charyzmy</strong>. Drugie jest dowolne.</p>\n<p>Zyskujesz trening w Zastraszaniu i w Wiedzy o Prawie lub Wiedzy o Wojskowości. Otrzymujesz atut umiejętności @UUID[Compendium.pf2e.feats-srd.Item.ar2DUlvDK4LDcH9J]{Szybkie Przymuszenie}.</p>"
+                    "description": "<p>Do służby w straży skłoniła cię miłość do ojczyzny albo potrzeba zarobku. Tak czy inaczej, wiesz, jak rozwiązać język opornemu podejrzanemu. Bez względu na okoliczności odejścia ze straży możesz teraz wykorzystać te umiejętności na większą skalę, wyruszając na poszukiwanie przygód.</p>\n<p>Zyskujesz dwa zwiększenia atrybutów. Jedno musi dotyczyć <strong>Siły</strong> lub <strong>Charyzmy</strong>. Drugie jest dowolne.</p>\n<p>Zyskujesz trening w Zastraszaniu i w Wiedzy o Prawie lub Wiedzy o Wojskowości. Otrzymujesz atut umiejętności @UUID[Compendium.pf2e.feats-srd.Item.ar2DUlvDK4LDcH9J]{Szybkie Przymuszenie}.</p>",
+                    "grantedItems": {
+                        "zudho": "Szybkie Przymuszenie"
+                    }
                 },
                 "Quick Coercion": {
                     "name": "Szybkie Przymuszenie",
@@ -4818,7 +5616,25 @@
                 },
                 "Fighter": {
                     "name": "Wojownik",
-                    "description": "<p><em>Do walki może cię skłaniać honor, chciwość, lojalność albo sam dreszcz emocji. Niezależnie od pobudek po mistrzowsku władasz bronią i bezbłędnie stosujesz techniki walki. Zręcznie łączysz manewry otwierające z ciosami kończącymi i wyprowadzasz kontratak, gdy tylko wróg nieopatrznie opuści gardę. Rycerz, najemnik, strzelec wyborowy czy mistrz ostrza – kimkolwiek jesteś, w twoich rękach walka staje się sztuką, a twoje trafienia krytyczne sieją spustoszenie wśród wrogów.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.HZbrRRVzW7w17L2W]{Wojownik}</em></p>"
+                    "description": "<p><em>Do walki może cię skłaniać honor, chciwość, lojalność albo sam dreszcz emocji. Niezależnie od pobudek po mistrzowsku władasz bronią i bezbłędnie stosujesz techniki walki. Zręcznie łączysz manewry otwierające z ciosami kończącymi i wyprowadzasz kontratak, gdy tylko wróg nieopatrznie opuści gardę. Rycerz, najemnik, strzelec wyborowy czy mistrz ostrza – kimkolwiek jesteś, w twoich rękach walka staje się sztuką, a twoje trafienia krytyczne sieją spustoszenie wśród wrogów.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.HZbrRRVzW7w17L2W]{Wojownik}</em></p>",
+                    "grantedItems": {
+                        "0c3e5": "Legenda Broni",
+                        "2jey6": "Biegłość Wojownika",
+                        "9c5ay": "Biegłość w Pancerzu",
+                        "EYY9w": "Reaktywne Uderzenie",
+                        "Yo8rt": "Zahartowany Refleks",
+                        "e1e4m": "Blok Tarczą",
+                        "eDncW": "Zahartowany w Boju",
+                        "enizk": "Ulepszona Elastyczność",
+                        "ij943": "Bitewny Zwiadowca",
+                        "lakjk": "Odwaga",
+                        "q0xyz": "Mistrzostwo w Pancerzu",
+                        "txlgu": "Elastyczność w Walce",
+                        "u1d1r": "Specjalizacja w Broni",
+                        "u8k07": "Mistrzostwo Wojownika w Broni",
+                        "uKeq1": "Większa Specjalizacja w Broni",
+                        "x98c2": "Wszechstronna Legenda"
+                    }
                 },
                 "d8YeTryPDnp4Mg0t": {
                     "name": "Reaktywne Uderzenie",
@@ -4963,7 +5779,10 @@
                 },
                 "Farmhand": {
                     "name": "Parobek",
-                    "description": "<p>Dzięki krzepie i znajomości rytmu pór roku dobrze szła ci uprawa ziemi i doglądanie zasiewów. Może najeźdźcy zrównali gospodarstwo z ziemią, może zabrakło rodziny, która wiązała cię z tym miejscem, a może po prostu znużyła cię harówka. Tak czy inaczej, pewnego dnia nadszedł czas, by ruszyć na poszukiwanie przygód.</p>\n<p>Wybierz dwa zwiększenia atrybutów. Jedno musi dotyczyć <strong>Kondycji</strong> lub <strong>Mądrości</strong>. Drugie jest dowolne.</p>\n<p>Zyskujesz trening w Atletyce i w Wiedzy o Rolnictwie. Otrzymujesz atut umiejętności @UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]{Pewność} (Atletyka).</p>"
+                    "description": "<p>Dzięki krzepie i znajomości rytmu pór roku dobrze szła ci uprawa ziemi i doglądanie zasiewów. Może najeźdźcy zrównali gospodarstwo z ziemią, może zabrakło rodziny, która wiązała cię z tym miejscem, a może po prostu znużyła cię harówka. Tak czy inaczej, pewnego dnia nadszedł czas, by ruszyć na poszukiwanie przygód.</p>\n<p>Wybierz dwa zwiększenia atrybutów. Jedno musi dotyczyć <strong>Kondycji</strong> lub <strong>Mądrości</strong>. Drugie jest dowolne.</p>\n<p>Zyskujesz trening w Atletyce i w Wiedzy o Rolnictwie. Otrzymujesz atut umiejętności @UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]{Pewność} (Atletyka).</p>",
+                    "grantedItems": {
+                        "00b8b": "Pewność"
+                    }
                 },
                 "Assurance (Athletics)": {
                     "name": "Pewność (Atletyka)"
@@ -5029,6 +5848,28 @@
                     "name": "Symbol Religijny (Drewniany)",
                     "description": "<p>Ten kawałek drewna lub srebra zdobi wizerunek symbolizujący bóstwo. Niektóre osoby rzucające zaklęcia boskie, na przykład kapłani, mogą używać symbolu religijnego swojego bóstwa jako boskiego lokusu przy korzystaniu z wybranych zdolności i rzucaniu niektórych zaklęć. Aby użyć symbolu religijnego, musisz trzymać go w jednej ręce.</p>"
                 },
+                "Cleric": {
+                    "name": "Kapłan",
+                    "grantedItems": {
+                        "5ydlu": "Dwojaka Wola",
+                        "765ut": "Druga Doktryna",
+                        "7gkd0": "Boski Aspekt",
+                        "ckmdj": "Czwarta Doktryna",
+                        "cwo2e": "Bóstwo (Kapłan)",
+                        "dic6f": "Rzucanie Zaklęć Kapłana",
+                        "ilsvf": "Doktryna",
+                        "m28zo": "Anatema (Kapłan)",
+                        "oj8f7": "Pierwsza Doktryna",
+                        "ozqxv": "Czujność",
+                        "r47we": "Piąta Doktryna",
+                        "uzcka": "Trzecia Doktryna",
+                        "vmpzh": "Cudowne Zaklęcie",
+                        "vpn62": "Biegłość w Refleksie",
+                        "xe44z": "Boska Obrona",
+                        "z2puy": "Ostateczna Doktryna",
+                        "zrd25": "Specjalizacja w Broni"
+                    }
+                },
                 "Deity (Tlehar)": {
                     "name": "Bóstwo (Tlehar)",
                     "description": "<p>Jako kapłan jesteś śmiertelnym sługą bóstwa, które czcisz ponad wszystkie inne. W kompendium bóstw znajdziesz informacje o ich charakterach, obszarach zainteresowania i korzyściach płynących ze służby kapłańskiej. Twój charakter musi należeć do dozwolonych przez twoje bóstwo, zgodnie z listą w jego opisie. Bóstwo zapewnia ci trening w jednej umiejętności i w posługiwaniu się jego ulubioną bronią. Jeśli broń ta jest niepospolita, zyskujesz też do niej dostęp.</p>\n<p>Bóstwo dodaje również zaklęcia do twojej listy zaklęć. Gdy jako kapłan zyskasz możliwość przygotowywania zaklęć danej rangi, możesz przygotowywać te zaklęcia tak samo jak każde inne zaklęcie z listy zaklęć boskich. Przygotowane w ten sposób zaklęcia są zaklęciami boskimi, nawet jeśli normalnie nie ma ich na tej liście.</p>"
@@ -5076,6 +5917,12 @@
                     "name": "Strażnik",
                     "description": "<p>Ty i twoi bliscy umiecie przetrwać w trudnych warunkach. Wiesz, jak o siebie zadbać. Wybierz jedną z poniższych korzyści i zapisz ją na karcie postaci.</p>\n<ul>\n<li>Zwiększ swoją maksymalną liczbę PW o 4.</li>\n<li>Zyskujesz stopień eksperta w rzutach obronnych na Wytrwałość.</li>\n<li>Zyskujesz trening w noszeniu średnich pancerzy.</li>\n</ul>",
                     "ancestryName": "Człowiek"
+                },
+                "Farmhand": {
+                    "name": "Parobek",
+                    "grantedItems": {
+                        "00b8b": "Pewność"
+                    }
                 },
                 "Assurance (Athletics)": {
                     "name": "Pewność (Atletyka)"
@@ -5211,6 +6058,29 @@
                 "Sunrod": {
                     "name": "Słoneczny Pręt",
                     "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p>Ten pręt o długości 1 stopy i złotym zakończeniu zaczyna świecić po uderzeniu nim o twardą powierzchnię. Przez następne 6 godzin daje jasne światło w promieniu 20 stóp i słabe na kolejnych 40 stopach.</p>"
+                },
+                "Monk": {
+                    "name": "Mnich",
+                    "grantedItems": {
+                        "1fw9s": "Mistyczne Uderzenia",
+                        "2yqet": "Specjalizacja w Broni",
+                        "3ohvk": "Druga Droga do Perfekcji",
+                        "4ru9g": "Większa Specjalizacja w Broni (15. poziom)",
+                        "8tl8t": "Niesamowity Ruch",
+                        "ai4sq": "Eksperckie Ataki",
+                        "bgd0f": "Czujność",
+                        "c8q3r": "Grad Ciosów",
+                        "dzcvw": "Legendarny Wdzięk",
+                        "iqbky": "Potężna Pięść",
+                        "k3mxz": "Mistrzowski Wdzięk",
+                        "t4zic": "Biegłość Mnicha",
+                        "udbeu": "Metalowe Uderzenia",
+                        "xcxpa": "Adamantynowe Ataki",
+                        "z0s0v": "Droga do Perfekcji",
+                        "zeyz5": "Doskonała Technika",
+                        "zgtbz": "Trzecia Droga do Perfekcji",
+                        "zl9gg": "Mistrzowskie Uderzenia"
+                    }
                 }
             }
         },
@@ -5248,7 +6118,24 @@
                 },
                 "Wizard": {
                     "name": "Czarodziej",
-                    "description": "<p><em>Przez całe życie zgłębiasz tajemnice wszechświata. Po mistrzowsku władasz magią i rzucasz potężne zaklęcia. Magia jest dla ciebie nauką. Porównujesz najnowsze rozprawy o praktyce rzucania zaklęć z pradawnymi księgami, by odkryć i zrozumieć prawidła magii tajemnej. Sama teoria magii jest jednak tak rozległa, że nikt nie zdoła poznać jej w całości. Większość czarodziejów kształci się w szkołach magii. Program nauczania danej szkoły określa, według jakich zasad jej uczniowie zgłębiają magię, choć szczególnie dociekliwi badacze czasem tworzą własne teorie.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.wDukeO3euLEGn6FA]{Czarodziej}</em></p>"
+                    "description": "<p><em>Przez całe życie zgłębiasz tajemnice wszechświata. Po mistrzowsku władasz magią i rzucasz potężne zaklęcia. Magia jest dla ciebie nauką. Porównujesz najnowsze rozprawy o praktyce rzucania zaklęć z pradawnymi księgami, by odkryć i zrozumieć prawidła magii tajemnej. Sama teoria magii jest jednak tak rozległa, że nikt nie zdoła poznać jej w całości. Większość czarodziejów kształci się w szkołach magii. Program nauczania danej szkoły określa, według jakich zasad jej uczniowie zgłębiają magię, choć szczególnie dociekliwi badacze czasem tworzą własne teorie.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.wDukeO3euLEGn6FA]{Czarodziej}</em></p>",
+                    "grantedItems": {
+                        "13v1o": "Rzucanie Zaklęć Czarodzieja",
+                        "3XT0E": "Szkoła Magii",
+                        "45yt7": "Tajemna Więź",
+                        "5x1uf": "Specjalizacja w Broni",
+                        "6jpgb": "Biegłość w Percepcji",
+                        "7bbgv": "Ekspert w Rzucaniu Zaklęć",
+                        "EmM9t": "Biegłość w Broni",
+                        "QLL2z": "Tajemna Teza",
+                        "c3blc": "Legenda Rzucania Zaklęć",
+                        "djzu5": "Kunszt Magiczny Arcymaga",
+                        "eZd7C": "Niezwykła Wola",
+                        "fqsfu": "Mistrz Rzucania Zaklęć",
+                        "oNOEz": "Biegłość w Refleksie",
+                        "p9c01": "Magiczna Wytrwałość",
+                        "ytft4": "Ochronne Szaty"
+                    }
                 },
                 "Wizard Spellcasting": {
                     "name": "Rzucanie Zaklęć Czarodzieja",
@@ -5443,6 +6330,28 @@
                     "name": "Mikstura Leczenia (Pomniejsza)",
                     "description": "<p>Mikstura leczenia to rubinowoczerwony płyn zamknięty w fiolce. Podczas picia czujesz mrowienie, a twoje rany szybko się goją. Po wypiciu mikstury leczenia odzyskujesz @Damage[1d8[healing]] PW.</p>"
                 },
+                "Gunslinger": {
+                    "name": "Rewolwerowiec",
+                    "grantedItems": {
+                        "0f5gd": "Uniki",
+                        "182it": "Przewaga Strzelca",
+                        "1qqd9": "Biegłość Rewolwerowca",
+                        "5m24f": "Większy Czyn",
+                        "5vutv": "Zaawansowany Czyn",
+                        "6sihc": "Biegłość w Średnim Pancerzu",
+                        "8ndxn": "Droga Rewolwerowca",
+                        "bskyv": "Mistrzostwo w Średnim Pancerzu",
+                        "emlsp": "Legendarny Rewolwerowiec",
+                        "g7b2s": "Specjalizacja w Broni",
+                        "gfou8": "Upór",
+                        "gpkfl": "Precyzja Rewolwerowca",
+                        "kh0qp": "Mistrzostwo Rewolwerowca w Broni",
+                        "pi0ik": "Legendarna Percepcja",
+                        "rqnn0": "Mistrzostwo w Percepcji",
+                        "uq3mi": "Niszczyciel",
+                        "zmmy3": "Większa Specjalizacja w Broni (15. poziom)"
+                    }
+                },
                 "Gunslinger's Way": {
                     "name": "Droga Rewolwerowca",
                     "rules": {
@@ -5521,6 +6430,27 @@
                     "name": "Eliksir Życia (Pomniejszy)",
                     "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p>Eliksiry życia przyspieszają naturalne procesy gojenia i wzmacniają układ odpornościowy żywych stworzeń. Po wypiciu tego eliksiru odzyskujesz @Damage[1d6[healing]]{1k6 PW} i na 10 minut zyskujesz premię z przedmiotu +1 do rzutów obronnych przeciwko chorobom i truciznom.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lPRuIRbu0rHBkoKY]{Efekt: Eliksir Życia}</p>"
                 },
+                "Sorcerer": {
+                    "name": "Czarownik",
+                    "grantedItems": {
+                        "2dihl": "Repertuar Zaklęć",
+                        "4r1hh": "Dwojaka Wola",
+                        "5wsjn": "Czujność",
+                        "7nvmf": "Wzorzec Linii Krwi",
+                        "b6ose": "Biegłość w Refleksie",
+                        "ds47l": "Biegłość w Broni",
+                        "erm0v": "Ekspert w Rzucaniu Zaklęć",
+                        "i55qe": "Specjalizacja w Broni",
+                        "jx0fg": "Rzucanie Zaklęć Czarownika",
+                        "pryw9": "Zaklęcia Popisowe",
+                        "q2jao": "Ochronne Szaty",
+                        "q8nk5": "Legenda Rzucania Zaklęć",
+                        "qimsg": "Linia Krwi",
+                        "r346v": "Zaklęcia Linii Krwi",
+                        "tr1s2": "Magiczna Wytrwałość",
+                        "zmu64": "Mistrz Rzucania Zaklęć"
+                    }
+                },
                 "Spell Repertoire (Sorcerer)": {
                     "name": "Repertuar Zaklęć (Czarownik)",
                     "description": "<p>Wszystkie zaklęcia, które potrafisz rzucać, tworzą twój repertuar. Na 1. poziomie uczysz się dwóch wybranych zaklęć 1. rangi i czterech wybranych sztuczek. Dodatkowe zaklęcie i sztuczkę zapewnia ci twoja linia krwi. Możesz wybierać spośród powszechnych zaklęć tradycji powiązanej z twoją linią krwi oraz innych zaklęć tej tradycji, do których masz dostęp. Aby rzucić dowolne zaklęcie z repertuaru, wykorzystujesz komórkę zaklęcia odpowiedniej rangi.</p>\n<p>W miarę zdobywania poziomów poszerzasz swój repertuar zaklęć. Za każdym razem, gdy zyskujesz komórkę zaklęcia, dodajesz do repertuaru zaklęcie tej samej rangi. Na 2. poziomie wybierasz kolejne zaklęcie 1. rangi, na 3. poziomie dwa zaklęcia 2. rangi i tak dalej. Możesz wybrać wersję znanego ci zaklęcia o wyższej randze, aby móc rzucać je w tej wzmocnionej postaci.</p>\n<p>Choć zyskujesz je w tym samym tempie, komórki zaklęć i pozycje w twoim repertuarze są od siebie niezależne. Jeśli atut lub inna zdolność dodaje zaklęcie do repertuaru, nie zapewnia dodatkowej komórki zaklęcia i odwrotnie.</p>\n<h3 class=\"title\"><strong>Wymiana zaklęć w repertuarze</strong></h3>\n<p>W miarę poszerzania repertuaru możesz zechcieć zastąpić niektóre z poznanych wcześniej zaklęć. Za każdym razem, gdy zdobywasz poziom i uczysz się nowych zaklęć, możesz zamienić jedno ze starych zaklęć na inne tej samej rangi. Może to być sztuczka. Zaklęcia możesz też wymieniać w ramach przeszkolenia podczas Przestoju.</p>"
@@ -5593,6 +6523,34 @@
                 "Elixir of Life (Lesser)": {
                     "name": "Eliksir Życia (Mniejszy)",
                     "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja</p>\n<p>Eliksir życia przyspiesza naturalne procesy gojenia i wzmacnia układ odpornościowy żywego stworzenia. Po wypiciu eliksiru odzyskujesz @Damage[(3d6+6)[healing]] PW i zyskujesz premię z przedmiotu +1 do rzutów obronnych przeciwko chorobom i truciznom na 10 minut.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lPRuIRbu0rHBkoKY]{Efekt: Eliksir Życia}</p>"
+                },
+                "Swashbuckler": {
+                    "name": "Zawadiaka",
+                    "grantedItems": {
+                        "12j4u": "Uniki",
+                        "2v2xl": "Polot",
+                        "2z1nf": "Precyzyjne Uderzenie",
+                        "41jmp": "Pewny Cios Kończący",
+                        "4sxx4": "Specjalizacja w Broni",
+                        "7g9e4": "Żywiołowa Szybkość",
+                        "9bzuj": "Niezachwiana Pewność Siebie",
+                        "begqu": "Dwojaka Wola",
+                        "biz5f": "Ulepszone Uniki",
+                        "i3ldz": "Większa Specjalizacja w Broni",
+                        "jlyi1": "Styl Zawadiaki",
+                        "k2fub": "Biegłość w Wytrwałości",
+                        "m4r06": "Stylowe Sztuczki",
+                        "mh4q8": "Mistrzostwo w Percepcji",
+                        "mysbh": "Mistrzostwo w Lekkim Pancerzu",
+                        "o4f3f": "Okazja do Riposty",
+                        "qo5ao": "Biegłość w Broni (Zawadiaka)",
+                        "sltbp": "Wybitny Cios Kończący",
+                        "t02dj": "Biegłość w Lekkim Pancerzu",
+                        "xi59r": "Zabójcze Wyczucie",
+                        "yeomf": "Biegłość Zawadiaki",
+                        "z4u6l": "Niezmienny Szyk",
+                        "zwcsy": "Mistrzostwo w Broni Żołnierskiej"
+                    }
                 },
                 "Swashbuckler's Style": {
                     "name": "Styl Zawadiaki",
@@ -5767,7 +6725,29 @@
                 },
                 "Rogue": {
                     "name": "Łotr",
-                    "otherAttack": "Rapier, głuszak, krótki łuk i krótki miecz"
+                    "otherAttack": "Rapier, głuszak, krótki łuk i krótki miecz",
+                    "grantedItems": {
+                        "0kdn2": "Specjalizacja w Broni",
+                        "1nwhg": "Sztuczki z Bronią",
+                        "1zn3l": "Mistrzostwo w Lekkim Pancerzu",
+                        "2xl4q": "Mistrzowskie Sztuczki",
+                        "4al2i": "Większa Specjalizacja w Broni",
+                        "517c6": "Biegłość w Wytrwałości",
+                        "6ddtr": "Biegłość w Lekkim Pancerzu",
+                        "8tar0": "Legendarna Percepcja",
+                        "cifjd": "Biegłość Łotra",
+                        "e9ikq": "Podstępny Atak",
+                        "g1dmk": "Ulepszone Uniki",
+                        "hg9s4": "Sprawny Umysł",
+                        "i70zj": "Mistrzostwo w Percepcji",
+                        "nilrb": "Osłabiający Cios",
+                        "odz8x": "Fach Łotra",
+                        "pfjze": "Podwójne Osłabienie",
+                        "qx6de": "Atak z Zaskoczenia",
+                        "sjjee": "Pozbawienie Przewagi",
+                        "thypm": "Mistrzowskie Uderzenie",
+                        "xn3fx": "Uniki"
+                    }
                 },
                 "Thief": {
                     "name": "Złodziej",
@@ -5864,7 +6844,29 @@
                 },
                 "Rogue": {
                     "name": "Łotr",
-                    "otherAttack": "Rapier, głuszak, krótki łuk i krótki miecz"
+                    "otherAttack": "Rapier, głuszak, krótki łuk i krótki miecz",
+                    "grantedItems": {
+                        "0kdn2": "Specjalizacja w Broni",
+                        "1nwhg": "Sztuczki z Bronią",
+                        "1zn3l": "Mistrzostwo w Lekkim Pancerzu",
+                        "2xl4q": "Mistrzowskie Sztuczki",
+                        "4al2i": "Większa Specjalizacja w Broni",
+                        "517c6": "Biegłość w Wytrwałości",
+                        "6ddtr": "Biegłość w Lekkim Pancerzu",
+                        "8tar0": "Legendarna Percepcja",
+                        "cifjd": "Biegłość Łotra",
+                        "e9ikq": "Podstępny Atak",
+                        "g1dmk": "Ulepszone Uniki",
+                        "hg9s4": "Sprawny Umysł",
+                        "i70zj": "Mistrzostwo w Percepcji",
+                        "nilrb": "Osłabiający Cios",
+                        "odz8x": "Fach Łotra",
+                        "pfjze": "Podwójne Osłabienie",
+                        "qx6de": "Atak z Zaskoczenia",
+                        "sjjee": "Pozbawienie Przewagi",
+                        "thypm": "Mistrzowskie Uderzenie",
+                        "xn3fx": "Uniki"
+                    }
                 },
                 "Rogue's Racket": {
                     "name": "Fach Łotra",
@@ -5895,7 +6897,10 @@
                 },
                 "Strix": {
                     "name": "Strix",
-                    "description": "<p><em>Strixy, we własnym języku zwane itarii, to żyjące w odosobnieniu ptasie humanoidy oddane swoim rodzinnym stronom i plemionom. Swoich ukochanych społeczności bronią rozłożystymi skrzydłami i ostrymi jak brzytwy szponami.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.N8aShsDuf3ur0vZ2]{Strix}</em></p>"
+                    "description": "<p><em>Strixy, we własnym języku zwane itarii, to żyjące w odosobnieniu ptasie humanoidy oddane swoim rodzinnym stronom i plemionom. Swoich ukochanych społeczności bronią rozłożystymi skrzydłami i ostrymi jak brzytwy szponami.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.N8aShsDuf3ur0vZ2]{Strix}</em></p>",
+                    "grantedItems": {
+                        "64eou": "Skrzydła"
+                    }
                 },
                 "Wings": {
                     "name": "Skrzydła",
@@ -5970,6 +6975,28 @@
                 },
                 "Rounds (Mithral Tree)": {
                     "name": "Pociski (Mithralowe Drzewo)"
+                },
+                "Gunslinger": {
+                    "name": "Rewolwerowiec",
+                    "grantedItems": {
+                        "0f5gd": "Uniki",
+                        "182it": "Przewaga Strzelca",
+                        "1qqd9": "Biegłość Rewolwerowca",
+                        "5m24f": "Większy Czyn",
+                        "5vutv": "Zaawansowany Czyn",
+                        "6sihc": "Biegłość w Średnim Pancerzu",
+                        "8ndxn": "Droga Rewolwerowca",
+                        "bskyv": "Mistrzostwo w Średnim Pancerzu",
+                        "emlsp": "Legendarny Rewolwerowiec",
+                        "g7b2s": "Specjalizacja w Broni",
+                        "gfou8": "Upór",
+                        "gpkfl": "Precyzja Rewolwerowca",
+                        "kh0qp": "Mistrzostwo Rewolwerowca w Broni",
+                        "pi0ik": "Legendarna Percepcja",
+                        "rqnn0": "Mistrzostwo w Percepcji",
+                        "uq3mi": "Niszczyciel",
+                        "zmmy3": "Większa Specjalizacja w Broni (15. poziom)"
+                    }
                 },
                 "Gunslinger's Way": {
                     "name": "Droga Rewolwerowca",

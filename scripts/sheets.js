@@ -29,6 +29,33 @@ function originalName(doc, root, actor = false) {
     }
 }
 
+// Starsze kopie kart w świecie nie mają tłumaczenia system.items w Babele.
+// Wymieniamy tylko oryginalny podpis w widoku, zachowując własne nazwy gracza.
+function renderLegacyGrants(root) {
+    for (const row of root.querySelectorAll(".item-refs li[data-item-uuid]")) {
+        const source = compendiumSource({ sourceId: row.dataset.itemUuid }, "Item");
+        const entry = source && game.packs.get(source.pack)?.index?.get(source.id);
+        const original = entry?.originalName ?? entry?.flags?.babele?.originalName;
+        if (!original || !entry.name || original === entry.name) continue;
+        const label = row.querySelector("a.name")?.firstChild;
+        if (label?.data?.trim() === original) label.data = entry.name;
+    }
+}
+
+// PF2e porównuje system.overrides z kluczami aktywnych stanów aktora.
+// Listę w panelu bocznym lokalizujemy bez zmiany tych kluczy.
+function renderOverrides(item, root) {
+    const overrides = item.system.overrides;
+    if (!overrides?.length) return;
+    for (const tag of root.querySelectorAll(".item-summary + ol.item-tags > li.tag")) {
+        const slug = tag.textContent.trim();
+        if (!overrides.includes(slug)) continue;
+        const key = `PF2E.condition.${slug}.name`;
+        const name = game.i18n.localize(key);
+        if (name && name !== key) tag.textContent = name;
+    }
+}
+
 // Karty PF2e 8 nadal używają ApplicationV1. W zależności od okna dostajemy
 // element DOM lub obiekt jQuery.
 Hooks.on("renderItemSheetPF2e", (sheet, html) => {
@@ -37,6 +64,11 @@ Hooks.on("renderItemSheetPF2e", (sheet, html) => {
     if (!isPolish() || !root || !item || item.limited || isUnidentified(item)) return;
     originalName(item, root);
     if (item.type === "spell") renderSpell(item, root);
+    if (itemLanguage(item) === "en") return;
+    if (item.type === "condition") renderOverrides(item, root);
+    if (["ancestry", "background", "class"].includes(item.type) && !item.flags?.babele?.originalPayload?.grantedItems) {
+        renderLegacyGrants(root);
+    }
 });
 
 Hooks.on("renderActorSheetPF2e", (sheet, html) => {

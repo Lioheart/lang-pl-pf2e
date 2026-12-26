@@ -29,6 +29,13 @@
                 "prerequisites": {
                     "path": "system.prerequisites.value",
                     "converter": "pf2eText"
+                },
+                "grantedItems": {
+                    "path": "system.items",
+                    "converter": "structured",
+                    "cardinality": "many",
+                    "container": "keyed",
+                    "valuePath": "name"
                 }
             }
         }
@@ -86,6 +93,29 @@
                     "name": "Szaleńcze Zastraszanie",
                     "description": "<p>Twoja furia napawa wrogów lękiem. Podczas Szału akcje Demoralizacja (z umiejętności Zastraszanie) i Śmiertelne Przerażenie (z atutu tej umiejętności) zyskują cechę „szał”, dzięki czemu możesz z nich wtedy korzystać. Otrzymujesz też dwa atuty umiejętności, Zastraszające Spojrzenie i Śmiertelne Przerażenie. Każdy z nich zyskujesz od razu po spełnieniu jego wymagań.</p>"
                 },
+                "Barbarian": {
+                    "name": "Barbarzyńca",
+                    "grantedItems": {
+                        "23vme": "Większy Niszczyciel",
+                        "3gwvw": "Brutalność",
+                        "7jt77": "Biegłość w Średnim Pancerzu",
+                        "8ibv2": "Biegłość w Refleksie",
+                        "blnv0": "Wyostrzone Zmysły",
+                        "e0sur": "Niezłomna Wola",
+                        "g3k30": "Ożywczy Szał",
+                        "gfxqm": "Niszczyciel",
+                        "ihbgk": "Siewca Zniszczenia",
+                        "njgcl": "Większa Specjalizacja w Broni (Barbarzyńca)",
+                        "o4ypa": "Mistrzostwo w Broni",
+                        "p941e": "Pozbawienie Przewagi",
+                        "qh9xw": "Potężny Szał",
+                        "s5lxl": "Pancerz Furii",
+                        "spb04": "Specjalizacja w Broni",
+                        "tp5pg": "Szaleńcza Odporność",
+                        "uhbeo": "Instynkt",
+                        "xvavy": "Szał"
+                    }
+                },
                 "Instinct": {
                     "name": "Instynkt",
                     "description": "<p>Instynkt nadaje kierunek twojej furii. Ty decydujesz, co dla ciebie oznacza. Może to być istota lub symbol bliski twojemu klanowi albo coś, co w głębi duszy budzi lub kształtuje twój gniew, na przykład przekonanie, klątwa, dziedzictwo czy stan umysłu. Każdy instynkt zapewnia ci własną zdolność i otwiera dostęp do kolejnych dzięki atutom, które go wymagają. Określa też rodzaje obrażeń, przed którymi chroni cię Szaleńcza Odporność, a na wyższych poziomach zwiększa dodatkowe obrażenia zadawane w @UUID[Compendium.pf2e.classfeatures.Item.WZUCvxqbigXos1L9]{Szale}.</p>\n<p>W opisie każdego instynktu wymieniono czyny stanowiące dla niego anatemę. Jeśli dopuścisz się takiego czynu, tracisz zdolności instynktu i wszystkie atuty, które go wymagają, dopóki nie poświęcisz 1 dnia przestoju na odzyskanie wewnętrznej równowagi. Zachowujesz pozostałe zdolności barbarzyńcy.</p>"
@@ -139,6 +169,29 @@
                 },
                 "Assurance (Athletics)": {
                     "name": "Pewność (Atletyka)"
+                },
+                "Barbarian": {
+                    "name": "Barbarzyńca",
+                    "grantedItems": {
+                        "23vme": "Większy Niszczyciel",
+                        "3gwvw": "Brutalność",
+                        "7jt77": "Biegłość w Średnim Pancerzu",
+                        "8ibv2": "Biegłość w Refleksie",
+                        "blnv0": "Wyostrzone Zmysły",
+                        "e0sur": "Niezłomna Wola",
+                        "g3k30": "Ożywczy Szał",
+                        "gfxqm": "Niszczyciel",
+                        "ihbgk": "Siewca Zniszczenia",
+                        "njgcl": "Większa Specjalizacja w Broni (Barbarzyńca)",
+                        "o4ypa": "Mistrzostwo w Broni",
+                        "p941e": "Pozbawienie Przewagi",
+                        "qh9xw": "Potężny Szał",
+                        "s5lxl": "Pancerz Furii",
+                        "spb04": "Specjalizacja w Broni",
+                        "tp5pg": "Szaleńcza Odporność",
+                        "uhbeo": "Instynkt",
+                        "xvavy": "Szał"
+                    }
                 },
                 "Instinct": {
                     "name": "Instynkt",
@@ -272,7 +325,10 @@
                     "description": "<p>Tropiłeś i zabijałeś zwierzęta oraz inne dzikie stworzenia. Uczyłeś się także skórować upolowaną zwierzynę, oprawiać ją i przyrządzać jej mięso. Dzięki tym umiejętnościom na wyprawie możesz zdobyć wiele przydatnych zapasów i surowców.</p>\n<p>Wybierz dwa zwiększenia atrybutów. Jedno musi dotyczyć <strong>Zręczności</strong> lub <strong>Mądrości</strong>. Drugie jest dowolne.</p>\n<p>Zyskujesz trening w Przetrwaniu i w Wiedzy o Garbarstwie. Otrzymujesz atut umiejętności @UUID[Compendium.pf2e.feats-srd.Item.tGIXuk0XeWmG04CX]{Obserwacja Dzikich Zwierząt}.</p>",
                     "trainedLore": [
                         "Wiedza o Garbarstwie"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "hy4x9": "Obserwacja Dzikich Zwierząt"
+                    }
                 },
                 "Survey Wildlife": {
                     "name": "Obserwacja Dzikich Zwierząt",
@@ -344,7 +400,28 @@
                 },
                 "Barbarian": {
                     "name": "Barbarzyńca",
-                    "description": "<p><em>W ogniu walki ogarnia cię szał. Z upodobaniem siejesz spustoszenie, potężną bronią torując sobie drogę przez szeregi wrogów. Dzięki niezwykłej wytrzymałości możesz się obyć bez skomplikowanych technik i rygorystycznych ćwiczeń. Źródłem twojego szału jest dziki instynkt, który możesz wiązać ze zwierzęciem, duchem lub jakąś cząstką własnej natury. Dla wielu barbarzyńców brutalna siła jest młotem, a każdy problem wygląda jak gwóźdź. Inni próbują okiełznać szalejącą w nich burzę emocji i dają upust wściekłości dopiero w decydującej chwili.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.lvuutBI9BSCU6cWe]{Barbarzyńca}</p>"
+                    "description": "<p><em>W ogniu walki ogarnia cię szał. Z upodobaniem siejesz spustoszenie, potężną bronią torując sobie drogę przez szeregi wrogów. Dzięki niezwykłej wytrzymałości możesz się obyć bez skomplikowanych technik i rygorystycznych ćwiczeń. Źródłem twojego szału jest dziki instynkt, który możesz wiązać ze zwierzęciem, duchem lub jakąś cząstką własnej natury. Dla wielu barbarzyńców brutalna siła jest młotem, a każdy problem wygląda jak gwóźdź. Inni próbują okiełznać szalejącą w nich burzę emocji i dają upust wściekłości dopiero w decydującej chwili.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.lvuutBI9BSCU6cWe]{Barbarzyńca}</p>",
+                    "grantedItems": {
+                        "23vme": "Większy Niszczyciel",
+                        "3gwvw": "Brutalność",
+                        "7jt77": "Biegłość w Średnim Pancerzu",
+                        "FEGkn": "Biegłość w Refleksie",
+                        "GFrqD": "Mistrzostwo w Percepcji",
+                        "XxkXS": "Ożywczy Szał",
+                        "cJTLg": "Mistrzostwo w Broni",
+                        "e0sur": "Niezłomna Wola",
+                        "gfxqm": "Niszczyciel",
+                        "iIH8y": "Kroki Furii",
+                        "ihbgk": "Siewca Zniszczenia",
+                        "njgcl": "Większa Specjalizacja w Broni (Barbarzyńca)",
+                        "qh9xw": "Potężny Szał",
+                        "rGBjw": "Mistrzostwo w Pancerzu",
+                        "spb04": "Specjalizacja w Broni",
+                        "tp5pg": "Szaleńcza Odporność",
+                        "uhbeo": "Instynkt",
+                        "xvavy": "Szał",
+                        "yyms9": "Porywczy"
+                    }
                 },
                 "Instinct": {
                     "name": "Instynkt",
@@ -652,7 +729,24 @@
                 },
                 "Wizard": {
                     "name": "Czarodziej",
-                    "description": "<p><em>Przez całe życie zgłębiasz tajemnice wszechświata. Po mistrzowsku władasz magią i rzucasz potężne, niszczycielskie zaklęcia. Magia jest dla ciebie nauką. Porównujesz najnowsze rozprawy o praktyce rzucania zaklęć z pradawnymi księgami, by odkryć i zrozumieć prawidła magii tajemnej. Sama teoria magii jest jednak tak rozległa, że nikt nie zdoła poznać jej w całości. Możesz się wyspecjalizować w jednej z ośmiu szkół magii i lepiej niż ktokolwiek inny poznać niuanse jej zaklęć. Możesz też wybrać szersze podejście i kosztem szczegółowej wiedzy zgłębiać związki między wszystkimi dziedzinami magii.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.wDukeO3euLEGn6FA]{Czarodziej}</em></p>"
+                    "description": "<p><em>Przez całe życie zgłębiasz tajemnice wszechświata. Po mistrzowsku władasz magią i rzucasz potężne, niszczycielskie zaklęcia. Magia jest dla ciebie nauką. Porównujesz najnowsze rozprawy o praktyce rzucania zaklęć z pradawnymi księgami, by odkryć i zrozumieć prawidła magii tajemnej. Sama teoria magii jest jednak tak rozległa, że nikt nie zdoła poznać jej w całości. Możesz się wyspecjalizować w jednej z ośmiu szkół magii i lepiej niż ktokolwiek inny poznać niuanse jej zaklęć. Możesz też wybrać szersze podejście i kosztem szczegółowej wiedzy zgłębiać związki między wszystkimi dziedzinami magii.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.wDukeO3euLEGn6FA]{Czarodziej}</em></p>",
+                    "grantedItems": {
+                        "4x1uf": "Specjalizacja w Broni",
+                        "6jpgb": "Biegłość w Percepcji",
+                        "7bbgv": "Ekspert w Rzucaniu Zaklęć",
+                        "93v1o": "Szkoła Magii",
+                        "EmM9t": "Biegłość w Broni",
+                        "c3blc": "Legenda Rzucania Zaklęć",
+                        "djzu5": "Kunszt Magiczny Arcymaga",
+                        "eZd7C": "Niezwykła Wola",
+                        "fqsfu": "Mistrz Rzucania Zaklęć",
+                        "hbsn6": "Tajemna Teza",
+                        "oNOEz": "Biegłość w Refleksie",
+                        "oXT0E": "Rzucanie Zaklęć Czarodzieja",
+                        "p9c01": "Magiczna Wytrwałość",
+                        "v5yt7": "Tajemna Więź",
+                        "ytft4": "Ochronne Szaty"
+                    }
                 },
                 "Arcane School": {
                     "name": "Szkoła Magii",
@@ -709,6 +803,26 @@
                 },
                 "Skilled Human (Society)": {
                     "name": "Uzdolniony Człowiek (Społeczeństwo)"
+                },
+                "Wizard": {
+                    "name": "Czarodziej",
+                    "grantedItems": {
+                        "13v1o": "Rzucanie Zaklęć Czarodzieja",
+                        "2bsn6": "Tajemna Teza",
+                        "3XT0E": "Szkoła Magii",
+                        "45yt7": "Tajemna Więź",
+                        "5x1uf": "Specjalizacja w Broni",
+                        "6jpgb": "Biegłość w Percepcji",
+                        "7bbgv": "Ekspert w Rzucaniu Zaklęć",
+                        "EmM9t": "Biegłość w Broni",
+                        "c3blc": "Legenda Rzucania Zaklęć",
+                        "djzu5": "Kunszt Magiczny Arcymaga",
+                        "eZd7C": "Niezwykła Wola",
+                        "fqsfu": "Mistrz Rzucania Zaklęć",
+                        "oNOEz": "Biegłość w Refleksie",
+                        "p9c01": "Magiczna Wytrwałość",
+                        "ytft4": "Ochronne Szaty"
+                    }
                 },
                 "Wizard Spellcasting": {
                     "name": "Rzucanie Zaklęć Czarodzieja",
@@ -787,6 +901,26 @@
                 },
                 "Skilled Human (Society)": {
                     "name": "Uzdolniony Człowiek (Społeczeństwo)"
+                },
+                "Wizard": {
+                    "name": "Czarodziej",
+                    "grantedItems": {
+                        "13v1o": "Rzucanie Zaklęć Czarodzieja",
+                        "2bsn6": "Tajemna Teza",
+                        "3XT0E": "Szkoła Magii",
+                        "45yt7": "Tajemna Więź",
+                        "5x1uf": "Specjalizacja w Broni",
+                        "6jpgb": "Biegłość w Percepcji",
+                        "7bbgv": "Ekspert w Rzucaniu Zaklęć",
+                        "EmM9t": "Biegłość w Broni",
+                        "c3blc": "Legenda Rzucania Zaklęć",
+                        "djzu5": "Kunszt Magiczny Arcymaga",
+                        "eZd7C": "Niezwykła Wola",
+                        "fqsfu": "Mistrz Rzucania Zaklęć",
+                        "oNOEz": "Biegłość w Refleksie",
+                        "p9c01": "Magiczna Wytrwałość",
+                        "ytft4": "Ochronne Szaty"
+                    }
                 },
                 "Natural Skill (Athletics) (Stealth)": {
                     "name": "Wrodzone Umiejętności (Atletyka) (Ukrycie)"
@@ -1393,7 +1527,10 @@
                 },
                 "Dwarf": {
                     "name": "Krasnolud",
-                    "description": "<p><em>Krasnoludy żyją w cytadelach i miastach wykutych w litej skale. Nie bez powodu słyną z surowości i stoickiego spokoju. Niektórzy widzą w nich ponurych kamieniarzy i kowali bez krzty poczucia humoru. Kto jednak spędził wśród nich choć trochę czasu, ten wie, z jakim zapałem oddają się pracy i o ile wyżej cenią jakość od ilości. Obcym mogą się wydawać nieufne i zamknięte we własnym gronie. Rodzinę i przyjaciół otaczają ciepłem i troską, a w ich salach śmiech miesza się ze szczękiem młotów bijących w kowadła.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.XzRv30zY3UXRbBho]{Krasnolud}</em></p>"
+                    "description": "<p><em>Krasnoludy żyją w cytadelach i miastach wykutych w litej skale. Nie bez powodu słyną z surowości i stoickiego spokoju. Niektórzy widzą w nich ponurych kamieniarzy i kowali bez krzty poczucia humoru. Kto jednak spędził wśród nich choć trochę czasu, ten wie, z jakim zapałem oddają się pracy i o ile wyżej cenią jakość od ilości. Obcym mogą się wydawać nieufne i zamknięte we własnym gronie. Rodzinę i przyjaciół otaczają ciepłem i troską, a w ich salach śmiech miesza się ze szczękiem młotów bijących w kowadła.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.XzRv30zY3UXRbBho]{Krasnolud}</em></p>",
+                    "grantedItems": {
+                        "5vjeq": "Sztylet Klanowy"
+                    }
                 },
                 "mAoYGttA7XkiM3o2": {
                     "name": "Sztylet Klanowy",
@@ -1411,11 +1548,36 @@
                     "description": "<p>Dzicz była twoim domem. Odszukiwałeś w niej szlaki i prowadziłeś nimi podróżnych. Może to zamiłowanie do wędrówek pchnęło cię na drogę poszukiwacza przygód, a może służyłeś w wojsku jako zwiadowca i odkryłeś, że lubisz walczyć.</p>\n<p>Zyskujesz dwa zwiększenia atrybutów. Jedno musi dotyczyć <strong>Zręczności</strong> lub <strong>Mądrości</strong>. Drugie jest dowolne.</p>\n<p>Zyskujesz trening w Przetrwaniu i w dziedzinie Wiedzy o jednym z terenów, na których prowadziłeś zwiad (np. w Wiedzy o Lasach lub Wiedzy o Jaskiniach). Otrzymujesz atut umiejętności @UUID[Compendium.pf2e.feats-srd.Item.8qebBeOJsyRIchcu]{Zbieracz Żywności}.</p>",
                     "trainedLore": [
                         "Wiedza o wybranym terenie"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "hkkx3": "Zbieracz Żywności"
+                    }
                 },
                 "Ranger": {
                     "name": "Łowca",
-                    "description": "<p><em>Zdaniem niektórych łowców cywilizacja wyniszcza duszę, a mimo to trzeba jej bronić przed dzikimi stworzeniami. Inni uważają, że to przyroda wymaga ochrony przed chciwcami, którzy chcą ujarzmić jej dzikie piękno i zagrabić jej skarby. Możesz poświęcić się jednej z tych spraw lub obu naraz. Być może służysz jako zwiadowca lub tropiciel, a może polujesz na zbiegów albo bestie. Możesz przemierzać pogranicze albo zapuszczać się w głąb dziczy. Umiesz wyżyć z tego, co daje ziemia. Potrafisz wypatrzyć i powalić zarówno zwierzynę, która przypadkiem wejdzie ci w drogę, jak i znienawidzonego wroga.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.gdEmPPRYhRai7I1N]{Łowca}</em></p>"
+                    "description": "<p><em>Zdaniem niektórych łowców cywilizacja wyniszcza duszę, a mimo to trzeba jej bronić przed dzikimi stworzeniami. Inni uważają, że to przyroda wymaga ochrony przed chciwcami, którzy chcą ujarzmić jej dzikie piękno i zagrabić jej skarby. Możesz poświęcić się jednej z tych spraw lub obu naraz. Być może służysz jako zwiadowca lub tropiciel, a może polujesz na zbiegów albo bestie. Możesz przemierzać pogranicze albo zapuszczać się w głąb dziczy. Umiesz wyżyć z tego, co daje ziemia. Potrafisz wypatrzyć i powalić zarówno zwierzynę, która przypadkiem wejdzie ci w drogę, jak i znienawidzonego wroga.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.gdEmPPRYhRai7I1N]{Łowca}</em></p>",
+                    "grantedItems": {
+                        "07lzm": "Mistrzowski Łowca",
+                        "3k9vv": "Specjalizacja w Broni",
+                        "4i75Y": "Podróż bez Śladu",
+                        "7gij8": "Przewaga Natury",
+                        "9412w": "Biegłość w Średnim Pancerzu",
+                        "A0Iss": "Większe Naturalne Odruchy",
+                        "B4Cbq": "Wytrzymałość Strażnika",
+                        "NyBkK": "Naturalny Refleks",
+                        "PlY2u": "Mistrzostwo w Średnim Pancerzu",
+                        "bYC03": "Większa Specjalizacja w Broni",
+                        "bhe5z": "Przewaga Myśliwego",
+                        "bv3vc": "Szybkie Naznaczenie Ofiary",
+                        "epJL1": "Legendarna Percepcja",
+                        "jhhhl": "Biegłość Łowcy w Broni",
+                        "nvyh4": "Mistrzostwo w Broni Żołnierskiej",
+                        "osijO": "Niezakłócona Podróż",
+                        "s7kqn": "Naznaczona Ofiara",
+                        "uo4PG": "Biegłość w Woli",
+                        "upgl9": "Biegłość Łowcy",
+                        "yjxab": "Mistrzostwo w Percepcji"
+                    }
                 },
                 "Hunter's Edge": {
                     "name": "Przewaga Myśliwego",
@@ -1556,6 +1718,35 @@
                     "name": "Puklerz",
                     "description": "<p>Ta niewielka tarcza cieszy się szczególnym uznaniem pojedynkowiczów oraz szybkich wojowników w lekkich zbrojach. Zwykle wykonuje się ją ze stali i przypina paskami do przedramienia. Możesz wykonać akcję @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Podniesienie Tarczy} z użyciem puklerza, o ile masz wolną dłoń tej ręki lub trzymasz w niej lekki przedmiot, który nie jest bronią.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Twardość</th>\n<th>PW</th>\n<th>PU</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3</td>\n<td>6</td>\n<td>3</td>\n</tr>\n</tbody>\n</table>"
                 },
+                "Swashbuckler": {
+                    "name": "Zawadiaka",
+                    "grantedItems": {
+                        "12j4u": "Uniki",
+                        "2v2xl": "Polot",
+                        "2z1nf": "Precyzyjne Uderzenie",
+                        "41jmp": "Pewny Cios Kończący",
+                        "4sxx4": "Specjalizacja w Broni",
+                        "7g9e4": "Żywiołowa Szybkość",
+                        "9bzuj": "Niezachwiana Pewność Siebie",
+                        "begqu": "Dwojaka Wola",
+                        "biz5f": "Ulepszone Uniki",
+                        "i3ldz": "Większa Specjalizacja w Broni",
+                        "jlyi1": "Styl Zawadiaki",
+                        "m4r06": "Stylowe Sztuczki",
+                        "mh4q8": "Mistrzostwo w Percepcji",
+                        "mysbh": "Mistrzostwo w Lekkim Pancerzu",
+                        "o2Jz5": "Stylowy Bojownik",
+                        "o4f3f": "Okazja do Riposty",
+                        "qo5ao": "Biegłość w Broni (Zawadiaka)",
+                        "sltbp": "Wybitny Cios Kończący",
+                        "t02dj": "Biegłość w Lekkim Pancerzu",
+                        "t8VSZ": "Biegłość w Wytrwałości",
+                        "xi59r": "Zabójcze Wyczucie",
+                        "yeomf": "Biegłość Zawadiaki",
+                        "z4u6l": "Niezmienny Szyk",
+                        "zwcsy": "Mistrzostwo w Broni Żołnierskiej"
+                    }
+                },
                 "Tumble Through": {
                     "name": "Przedzieranie się",
                     "description": "<p>Wykonaj Bieg na odległość nie większą niż twoja Szybkość. Podczas tego ruchu możesz spróbować przejść przez przestrzeń zajmowaną przez jednego wroga. Gdy tylko spróbujesz w nią wejść, wykonaj test <span data-pf2-action=\"tumbleThrough\" data-pf2-glyph=\"A\">Akrobatyki</span> przeciwko ST Refleksu wroga. Jeśli warunki na to pozwalają, podczas @UUID[Compendium.pf2e.actionspf2e.Item.21WIfSu7Xd7uKqV8]{Przedzierania się} możesz zamiast Biegu użyć Wspinania, Latania, Pływania lub innej akcji.</p>\n<p><strong>Sukces</strong> Przemieszczasz się przez przestrzeń wroga, traktując zajmowane przez niego pola jako trudny teren (każde 5 stóp kosztuje 10 stóp ruchu). Jeśli twoja Szybkość nie wystarcza do pokonania całej tej przestrzeni, zastosuj efekt porażki.</p>\n<p><strong>Porażka</strong> Twój ruch się kończy. Wyzwalasz reakcje tak samo jak przy opuszczeniu pola, na którym rozpoczynasz ruch.</p>"
@@ -1579,6 +1770,35 @@
                 "Buckler": {
                     "name": "Puklerz",
                     "description": "<p>Ta niewielka tarcza cieszy się szczególnym uznaniem pojedynkowiczów oraz szybkich wojowników w lekkich zbrojach. Zwykle wykonuje się ją ze stali i przypina paskami do przedramienia. Możesz wykonać akcję @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Podniesienie Tarczy} z użyciem puklerza, o ile masz wolną dłoń tej ręki lub trzymasz w niej lekki przedmiot, który nie jest bronią.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Twardość</th>\n<th>PW</th>\n<th>PU</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3</td>\n<td>6</td>\n<td>3</td>\n</tr>\n</tbody>\n</table>"
+                },
+                "Swashbuckler": {
+                    "name": "Zawadiaka",
+                    "grantedItems": {
+                        "12j4u": "Uniki",
+                        "2v2xl": "Polot",
+                        "2z1nf": "Precyzyjne Uderzenie",
+                        "41jmp": "Pewny Cios Kończący",
+                        "4sxx4": "Specjalizacja w Broni",
+                        "7g9e4": "Żywiołowa Szybkość",
+                        "9bzuj": "Niezachwiana Pewność Siebie",
+                        "begqu": "Dwojaka Wola",
+                        "biz5f": "Ulepszone Uniki",
+                        "i3ldz": "Większa Specjalizacja w Broni",
+                        "jlyi1": "Styl Zawadiaki",
+                        "m4r06": "Stylowe Sztuczki",
+                        "mh4q8": "Mistrzostwo w Percepcji",
+                        "mysbh": "Mistrzostwo w Lekkim Pancerzu",
+                        "o2Jz5": "Stylowy Bojownik",
+                        "o4f3f": "Okazja do Riposty",
+                        "qo5ao": "Biegłość w Broni (Zawadiaka)",
+                        "sltbp": "Wybitny Cios Kończący",
+                        "t02dj": "Biegłość w Lekkim Pancerzu",
+                        "t8VSZ": "Biegłość w Wytrwałości",
+                        "xi59r": "Zabójcze Wyczucie",
+                        "yeomf": "Biegłość Zawadiaki",
+                        "z4u6l": "Niezmienny Szyk",
+                        "zwcsy": "Mistrzostwo w Broni Żołnierskiej"
+                    }
                 },
                 "Bon Mot": {
                     "name": "Drwina",
@@ -1607,6 +1827,35 @@
                 "Buckler": {
                     "name": "Puklerz",
                     "description": "<p>Ta niewielka tarcza cieszy się szczególnym uznaniem pojedynkowiczów oraz szybkich wojowników w lekkich zbrojach. Zwykle wykonuje się ją ze stali i przypina paskami do przedramienia. Możesz wykonać akcję @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Podniesienie Tarczy} z użyciem puklerza, o ile masz wolną dłoń tej ręki lub trzymasz w niej lekki przedmiot, który nie jest bronią.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Twardość</th>\n<th>PW</th>\n<th>PU</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3</td>\n<td>6</td>\n<td>3</td>\n</tr>\n</tbody>\n</table>"
+                },
+                "Swashbuckler": {
+                    "name": "Zawadiaka",
+                    "grantedItems": {
+                        "12j4u": "Uniki",
+                        "2v2xl": "Polot",
+                        "2z1nf": "Precyzyjne Uderzenie",
+                        "41jmp": "Pewny Cios Kończący",
+                        "4sxx4": "Specjalizacja w Broni",
+                        "7g9e4": "Żywiołowa Szybkość",
+                        "9bzuj": "Niezachwiana Pewność Siebie",
+                        "begqu": "Dwojaka Wola",
+                        "biz5f": "Ulepszone Uniki",
+                        "i3ldz": "Większa Specjalizacja w Broni",
+                        "jlyi1": "Styl Zawadiaki",
+                        "m4r06": "Stylowe Sztuczki",
+                        "mh4q8": "Mistrzostwo w Percepcji",
+                        "mysbh": "Mistrzostwo w Lekkim Pancerzu",
+                        "o2Jz5": "Stylowy Bojownik",
+                        "o4f3f": "Okazja do Riposty",
+                        "qo5ao": "Biegłość w Broni (Zawadiaka)",
+                        "sltbp": "Wybitny Cios Kończący",
+                        "t02dj": "Biegłość w Lekkim Pancerzu",
+                        "t8VSZ": "Biegłość w Wytrwałości",
+                        "xi59r": "Zabójcze Wyczucie",
+                        "yeomf": "Biegłość Zawadiaki",
+                        "z4u6l": "Niezmienny Szyk",
+                        "zwcsy": "Mistrzostwo w Broni Żołnierskiej"
+                    }
                 },
                 "Bon Mot": {
                     "name": "Drwina",
@@ -1910,6 +2159,27 @@
                         }
                     }
                 },
+                "Cleric": {
+                    "name": "Kapłan",
+                    "grantedItems": {
+                        "765ut": "Druga Doktryna",
+                        "7gkd0": "Boski Aspekt",
+                        "AbLjR": "Biegłość w Refleksie",
+                        "DeQbl": "Rzucanie Zaklęć Kapłana",
+                        "GUa4t": "Silna Wiara",
+                        "QhM5T": "Biegłość w Percepcji",
+                        "ckmdj": "Czwarta Doktryna",
+                        "cwo2e": "Bóstwo (Kapłan)",
+                        "ilsvf": "Doktryna",
+                        "oj8f7": "Pierwsza Doktryna",
+                        "r47we": "Piąta Doktryna",
+                        "uzcka": "Trzecia Doktryna",
+                        "vmpzh": "Cudowne Zaklęcie",
+                        "xe44z": "Boska Obrona",
+                        "z2puy": "Ostateczna Doktryna",
+                        "zrd25": "Specjalizacja w Broni"
+                    }
+                },
                 "Deity (Sarenrae)": {
                     "name": "Bóstwo (Sarenrae)"
                 },
@@ -2119,7 +2389,10 @@
                     "description": "<p>Młode lata spędziłeś w klasztorze lub za murami klauzury. Być może wyruszyłeś w świat, by szerzyć swoją wiarę, a może właśnie dlatego, że odrzuciłeś jej nauki. W głębi serca zawsze będziesz nosił to, czego cię tam nauczono.</p>\n<p>Zyskujesz dwa zwiększenia atrybutów. Jedno musi dotyczyć <strong>Inteligencji</strong> lub <strong>Mądrości</strong>. Drugie jest dowolne.</p>\n<p>Zyskujesz trening w Religii i w Wiedzy o Skrybach. Otrzymujesz atut umiejętności @UUID[Compendium.pf2e.feats-srd.Item.x7EMZNMavris2aHY]{Badacz Kanonu}.</p>",
                     "trainedLore": [
                         "Wiedza o Skrybach"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "1v9gz": "Badacz Kanonu"
+                    }
                 },
                 "Student of the Canon": {
                     "name": "Badacz Kanonu",
@@ -2170,7 +2443,25 @@
                 "Cleric": {
                     "name": "Kapłan",
                     "description": "<p><em>Bóstwa na niezliczone sposoby kształtują świat wedle swojej woli, a ty należysz do ich najwierniejszych śmiertelnych sług. Masz dar boskiej magii. Żyjesz zgodnie z ideałami wiary, nosisz symbole swojego kościoła i pilnie ćwiczysz się we władaniu ulubioną bronią bóstwa. Zgodnie z jego wolą twoje zaklęcia mogą chronić i leczyć sojuszników lub karać twoich wrogów i przeciwników twojej wiary. Całe życie poświęcasz służbie, szerząc nauki swojego kościoła słowem i czynem.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.N4ABcd6CcCbqmw3x]{Kapłan}</em></p>",
-                    "otherAttack": "Ulubiona broń bóstwa"
+                    "otherAttack": "Ulubiona broń bóstwa",
+                    "grantedItems": {
+                        "365ut": "Bóstwo (Kapłan)",
+                        "4eQbl": "Rzucanie Zaklęć Kapłana",
+                        "5lsvf": "Doktryna",
+                        "6j8f7": "Pierwsza Doktryna",
+                        "7gkd0": "Boski Aspekt",
+                        "Awo2e": "Druga Doktryna",
+                        "BhM5T": "Biegłość w Percepcji",
+                        "Czcka": "Trzecia Doktryna",
+                        "GUa4t": "Silna Wiara",
+                        "abLjR": "Biegłość w Refleksie",
+                        "ckmdj": "Czwarta Doktryna",
+                        "de44z": "Boska Obrona",
+                        "r47we": "Piąta Doktryna",
+                        "vrd25": "Specjalizacja w Broni",
+                        "x2puy": "Ostateczna Doktryna",
+                        "zmpzh": "Cudowne Zaklęcie"
+                    }
                 },
                 "Deity (Sarenrae)": {
                     "name": "Bóstwo (Sarenrae)",
@@ -2504,7 +2795,10 @@
                     "description": "<p>Dzięki wykształceniu artystycznemu lub po prostu wytrwałym ćwiczeniom nauczyłeś się bawić tłumy. Mogłeś występować jako aktor, tancerz, muzyk, uliczny iluzjonista lub inny artysta.</p>\n<p>Zyskujesz dwa zwiększenia atrybutów. Jedno musi dotyczyć <strong>Zręczności</strong> lub <strong>Charyzmy</strong>. Drugie jest dowolne.</p>\n<p>Zyskujesz trening we Występach i w Wiedzy o Teatrze. Otrzymujesz atut umiejętności @UUID[Compendium.pf2e.feats-srd.Item.7LB00jkh6JaJr3vS]{Fascynujący Występ}.</p>",
                     "trainedLore": [
                         "Wiedza o Teatrze"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "q8t33": "Fascynujący Występ"
+                    }
                 },
                 "Fascinating Performance": {
                     "name": "Fascynujący Występ",
@@ -2555,11 +2849,33 @@
                 },
                 "Bard": {
                     "name": "Bard",
-                    "description": "<p><em>Sztukę masz w małym palcu, zgłębiasz pilnie strzeżone tajemnice, a twojej perswazji trudno się oprzeć. Swoimi występami wpływasz na umysły i zagrzewasz innych do coraz bardziej heroicznych czynów. Dzięki tym talentom możesz stać się charyzmatycznym przywódcą. Równie dobrze odnajdziesz się w roli doradcy, intryganta, uczonego, łajdaka czy wirtuoza. Znasz się na tylu rzeczach, że niektórzy widzą w tobie tylko czarującego nicponia, który wszystkiego po trochu spróbował. Kto jednak sądzi, że w niczym nie dorównasz mistrzom, może za tę pomyłkę drogo zapłacić.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.Tz0NWVqhZyt8EyUV]{Bard}</em></p>"
+                    "description": "<p><em>Sztukę masz w małym palcu, zgłębiasz pilnie strzeżone tajemnice, a twojej perswazji trudno się oprzeć. Swoimi występami wpływasz na umysły i zagrzewasz innych do coraz bardziej heroicznych czynów. Dzięki tym talentom możesz stać się charyzmatycznym przywódcą. Równie dobrze odnajdziesz się w roli doradcy, intryganta, uczonego, łajdaka czy wirtuoza. Znasz się na tylu rzeczach, że niektórzy widzą w tobie tylko czarującego nicponia, który wszystkiego po trochu spróbował. Kto jednak sądzi, że w niczym nie dorównasz mistrzom, może za tę pomyłkę drogo zapłacić.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.Tz0NWVqhZyt8EyUV]{Bard}</em></p>",
+                    "grantedItems": {
+                        "06b94": "Ekspert w Rzucaniu Zaklęć",
+                        "1da3z": "Mistrz Rzucania Zaklęć",
+                        "1qqwt": "Specjalizacja w Broni",
+                        "81u6r": "Magnum Opus",
+                        "BNZ4O": "Repertuar Zaklęć",
+                        "JXCPj": "Legenda Rzucania Zaklęć",
+                        "U3WYY": "Serce Artysty",
+                        "UKinY": "Biegłość w Refleksie",
+                        "aqv5W": "Mistrzostwo w Percepcji",
+                        "en1lf": "Zaklęcia Kompozycji",
+                        "f4w3H": "Zaklęcia Popisowe",
+                        "iUrjR": "Biegłość w Wytrwałości",
+                        "oyw8v": "Muzy",
+                        "q84eq": "Biegłość w Lekkim Pancerzu",
+                        "qev30": "Rzucanie Zaklęć Barda",
+                        "rQJDP": "Większe Serce Artysty",
+                        "yjn5p": "Biegłość Barda w Broni"
+                    }
                 },
                 "Halfling": {
                     "name": "Niziołek",
-                    "description": "<p><em>Niziołki nie roszczą sobie praw do żadnej krainy i rzadko władają osadami większymi od wiosek. Często mieszkają wśród ludzi, tworząc w murach wielkich miast niewielkie społeczności u boku wyższych ludów. Wielu niziołkom do szczęścia w zupełności wystarcza życie w cieniu rosłych sąsiadów. Inne wolą wędrować po świecie, chwytać każdą nadarzającą się okazję i przeżywać przygody, które przynosi los.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.voI7uPS9vsG74JIn]{Niziołek}</em></p>"
+                    "description": "<p><em>Niziołki nie roszczą sobie praw do żadnej krainy i rzadko władają osadami większymi od wiosek. Często mieszkają wśród ludzi, tworząc w murach wielkich miast niewielkie społeczności u boku wyższych ludów. Wielu niziołkom do szczęścia w zupełności wystarcza życie w cieniu rosłych sąsiadów. Inne wolą wędrować po świecie, chwytać każdą nadarzającą się okazję i przeżywać przygody, które przynosi los.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.voI7uPS9vsG74JIn]{Niziołek}</em></p>",
+                    "grantedItems": {
+                        "3084v": "Bystry Wzrok"
+                    }
                 },
                 "Keen Eyes": {
                     "name": "Bystry Wzrok",
@@ -3260,6 +3576,32 @@
                 "Legal Lore": {
                     "name": "Wiedza o Prawie"
                 },
+                "Investigator": {
+                    "name": "Badacz",
+                    "grantedItems": {
+                        "0abc3": "Dedukcyjna Improwizacja",
+                        "3ss71": "Uniki",
+                        "71q10": "Legendarna Percepcja",
+                        "Kk3kL": "Biegłość w Wytrwałości",
+                        "fofuw": "Na Tropie",
+                        "gvvwp": "Mistrzostwo w Broni Żołnierskiej",
+                        "j15np": "Biegłość w Broni",
+                        "lqbki": "Doskonała Pamięć",
+                        "ly271": "Mistrzostwo w Percepcji",
+                        "mb94u": "Mistrzostwo w Lekkim Pancerzu (19. poziom)",
+                        "o89io": "Metodologia",
+                        "oktpj": "Biegłość Badacza",
+                        "qwerc": "Mistrzowski Detektyw",
+                        "rz4r2": "Większa Specjalizacja w Broni (15. poziom)",
+                        "sesh2": "Większa Determinacja",
+                        "skjy3": "Opracowanie Strategii",
+                        "u3nsr": "Strategiczne Uderzenie",
+                        "vv9fi": "Praktyczne Lekcje",
+                        "vxchn": "Biegłość w Lekkim Pancerzu",
+                        "xvwjc": "Specjalizacja w Broni",
+                        "y1tah": "Dwojaka Wola"
+                    }
+                },
                 "Pursue a Lead": {
                     "name": "Podążaj za Tropem",
                     "description": "<p><strong>Częstotliwość</strong> raz na 10 minut</p><hr /><p>Wskaż zauważony szczegół, który twoim zdaniem może być częścią większej zagadki, i poświęć 1 minutę na jego zbadanie. Zwykle jest to coś oczywistego lub odkrytego wcześniej za pomocą Przywołania Wiedzy, @UUID[Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw]{Wyczucia Motywu}, Zbierania informacji albo podobnej akcji. Po upływie minuty MG potwierdza, że w grę wchodzi większa zagadka, albo informuje cię, że niczego więcej się nie dowiesz, bo szczegół jest nieistotny lub wiesz już wszystko na ten temat. Jeśli rzeczywiście kryje się za tym większa zagadka, przez 10 minut nie możesz ponownie użyć akcji Podążaj za Tropem, ale możesz rozpocząć śledztwo. W tym celu sformułuj pytanie, które stanowi sedno zagadki, na przykład „Dokąd zabrano bezcenne dzieło sztuki, które miało tu wisieć?” albo „Kto lub co zabiło tego kapłana?”. W razie potrzeby doprecyzuj pytanie wspólnie z MG. Dla ułatwienia możesz też nadać śledztwu nazwę, na przykład „Sprawa oszukanego goblina” lub „Morderstwa Skinsawa”.</p>\n<p><strong>Premia za Śledztwo</strong> Za każdym razem, gdy wykonujesz test Percepcji lub umiejętności, by zbliżyć się do odpowiedzi na główne pytanie trwającego śledztwa, zyskujesz do tego testu premię okolicznościową +1. MG decyduje, które testy się kwalifikują, zależnie od podejmowanych w śledztwie działań. Zwykle są to testy Percepcji lub umiejętności opartych na Inteligencji, Mądrości albo Charyzmie.</p>\n<p><strong>Aktywne Śledztwa</strong> Możesz prowadzić dwa śledztwa jednocześnie. Jeśli wówczas podejmiesz kolejny trop, musi on według twojej wiedzy dotyczyć innej sprawy niż obie obecnie badane. Musisz też zrezygnować z jednego z prowadzonych śledztw, wedle własnego wyboru. Po rezygnacji ze śledztwa możesz ponownie użyć akcji Podążaj za Tropem w tej sprawie dopiero po kolejnych codziennych przygotowaniach.</p>\n<p><strong>Rozwiązanie Sprawy</strong> Gdy znajdziesz odpowiedź na główne pytanie śledztwa, MG cię o tym poinformuje. Zachowujesz premię i pozostałe korzyści, dopóki nie postanowisz zamknąć śledztwa przez ponowne użycie akcji Podążaj za Tropem lub dobrowolne Odwołanie śledztwa. Jeśli twoje odkrycie wskazuje na jeszcze większą zagadkę, możesz wspólnie z MG dostosować pytanie i nazwę śledztwa do nowych informacji.</p>"
@@ -3289,6 +3631,32 @@
                 "Healer's Toolkit": {
                     "name": "Torba Uzdrowiciela",
                     "description": "<p>Ten zestaw bandaży, ziół i przyborów do zszywania ran jest niezbędny do testów Medycyny przy wykonywaniu następujących czynności — @UUID[Compendium.pf2e.actionspf2e.Item.MHLuKy4nQO2Z4Am1]{Pierwsza Pomoc}, @UUID[Compendium.pf2e.actionspf2e.Item.TC7OcDa7JlWbqMaN]{Leczenie choroby}, @UUID[Compendium.pf2e.actionspf2e.Item.KjoCEEmPGTeFE4hh]{Leczenie trucizny} lub @UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{Leczenie Ran}. Jeśli nosisz na sobie torbę uzdrowiciela, możesz wyjąć ją i odłożyć w ramach tej samej akcji, w której jej używasz.</p>"
+                },
+                "Investigator": {
+                    "name": "Badacz",
+                    "grantedItems": {
+                        "0abc3": "Dedukcyjna Improwizacja",
+                        "3ss71": "Uniki",
+                        "71q10": "Legendarna Percepcja",
+                        "Kk3kL": "Biegłość w Wytrwałości",
+                        "fofuw": "Na Tropie",
+                        "gvvwp": "Mistrzostwo w Broni Żołnierskiej",
+                        "j15np": "Biegłość w Broni",
+                        "lqbki": "Doskonała Pamięć",
+                        "ly271": "Mistrzostwo w Percepcji",
+                        "mb94u": "Mistrzostwo w Lekkim Pancerzu (19. poziom)",
+                        "o89io": "Metodologia",
+                        "oktpj": "Biegłość Badacza",
+                        "qwerc": "Mistrzowski Detektyw",
+                        "rz4r2": "Większa Specjalizacja w Broni (15. poziom)",
+                        "sesh2": "Większa Determinacja",
+                        "skjy3": "Opracowanie Strategii",
+                        "u3nsr": "Strategiczne Uderzenie",
+                        "vv9fi": "Praktyczne Lekcje",
+                        "vxchn": "Biegłość w Lekkim Pancerzu",
+                        "xvwjc": "Specjalizacja w Broni",
+                        "y1tah": "Dwojaka Wola"
+                    }
                 },
                 "Pursue a Lead": {
                     "name": "Podążaj za Tropem",
@@ -3330,6 +3698,32 @@
                 "Healer's Toolkit": {
                     "name": "Torba Uzdrowiciela",
                     "description": "<p>Ten zestaw bandaży, ziół i przyborów do zszywania ran jest niezbędny do testów Medycyny przy wykonywaniu następujących czynności — @UUID[Compendium.pf2e.actionspf2e.Item.MHLuKy4nQO2Z4Am1]{Pierwsza Pomoc}, @UUID[Compendium.pf2e.actionspf2e.Item.TC7OcDa7JlWbqMaN]{Leczenie choroby}, @UUID[Compendium.pf2e.actionspf2e.Item.KjoCEEmPGTeFE4hh]{Leczenie trucizny} lub @UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{Leczenie Ran}. Jeśli nosisz na sobie torbę uzdrowiciela, możesz wyjąć ją i odłożyć w ramach tej samej akcji, w której jej używasz.</p>"
+                },
+                "Investigator": {
+                    "name": "Badacz",
+                    "grantedItems": {
+                        "0abc3": "Dedukcyjna Improwizacja",
+                        "3ss71": "Uniki",
+                        "71q10": "Legendarna Percepcja",
+                        "Kk3kL": "Biegłość w Wytrwałości",
+                        "fofuw": "Na Tropie",
+                        "gvvwp": "Mistrzostwo w Broni Żołnierskiej",
+                        "j15np": "Biegłość w Broni",
+                        "lqbki": "Doskonała Pamięć",
+                        "ly271": "Mistrzostwo w Percepcji",
+                        "mb94u": "Mistrzostwo w Lekkim Pancerzu (19. poziom)",
+                        "o89io": "Metodologia",
+                        "oktpj": "Biegłość Badacza",
+                        "qwerc": "Mistrzowski Detektyw",
+                        "rz4r2": "Większa Specjalizacja w Broni (15. poziom)",
+                        "sesh2": "Większa Determinacja",
+                        "skjy3": "Opracowanie Strategii",
+                        "u3nsr": "Strategiczne Uderzenie",
+                        "vv9fi": "Praktyczne Lekcje",
+                        "vxchn": "Biegłość w Lekkim Pancerzu",
+                        "xvwjc": "Specjalizacja w Broni",
+                        "y1tah": "Dwojaka Wola"
+                    }
                 },
                 "Pursue a Lead": {
                     "name": "Podążaj za Tropem",
@@ -3555,7 +3949,27 @@
                 },
                 "Monk": {
                     "name": "Mnich",
-                    "description": "<p><em>Siła twojej pięści płynie z umysłu i ducha. W dążeniu do doskonałości czynisz z ciała niezawodne narzędzie, a z umysłu ostoję ładu i mądrości. Słyniesz z zaciekłości w boju, biegłości w sztukach walki i znajomości postaw bojowych, z których każda pozwala ci wykonywać wyjątkowe manewry. Dążąc do mistrzostwa w kolejnych stylach walki, wciąż podnosisz sobie poprzeczkę. Z równą przyjemnością oddajesz się filozoficznym rozważaniom i odkrywasz nowe drogi do wewnętrznego spokoju i oświecenia.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.hGKd722Kn4ZxIOJs]{Mnich}</em></p>"
+                    "description": "<p><em>Siła twojej pięści płynie z umysłu i ducha. W dążeniu do doskonałości czynisz z ciała niezawodne narzędzie, a z umysłu ostoję ładu i mądrości. Słyniesz z zaciekłości w boju, biegłości w sztukach walki i znajomości postaw bojowych, z których każda pozwala ci wykonywać wyjątkowe manewry. Dążąc do mistrzostwa w kolejnych stylach walki, wciąż podnosisz sobie poprzeczkę. Z równą przyjemnością oddajesz się filozoficznym rozważaniom i odkrywasz nowe drogi do wewnętrznego spokoju i oświecenia.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.hGKd722Kn4ZxIOJs]{Mnich}</em></p>",
+                    "grantedItems": {
+                        "1fw9s": "Mistyczne Uderzenia",
+                        "2yqet": "Specjalizacja w Broni",
+                        "3ohvk": "Druga Droga do Perfekcji",
+                        "4ru9g": "Większa Specjalizacja w Broni (15. poziom)",
+                        "8tl8t": "Niesamowity Ruch",
+                        "ai4sq": "Eksperckie Ataki",
+                        "c8q3r": "Grad Ciosów",
+                        "dZCTM": "Biegłość w Percepcji",
+                        "dzcvw": "Legendarny Wdzięk",
+                        "iqbky": "Potężna Pięść",
+                        "k3mxz": "Mistrzowski Wdzięk",
+                        "t4zic": "Biegłość Mnicha",
+                        "udbeu": "Metalowe Uderzenia",
+                        "xcxpa": "Adamantynowe Ataki",
+                        "z0s0v": "Droga do Perfekcji",
+                        "zeyz5": "Doskonała Technika",
+                        "zgtbz": "Trzecia Droga do Perfekcji",
+                        "zl9gg": "Mistrzowskie Uderzenia"
+                    }
                 },
                 "Flurry of Blows": {
                     "name": "Grad Ciosów",
@@ -3941,7 +4355,10 @@
                     "description": "<p>W dalekich wędrówkach poznałeś podstawowe sposoby przetrwania na szlaku i w nieznanych krainach. Nauczyłeś się radzić sobie ze skromnym zapasem prowiantu i jeszcze skromniejszymi wygodami. Jako poszukiwacz przygód nadal wędrujesz, często w jeszcze niebezpieczniejsze strony.</p>\n<p>Wybierz dwa zwiększenia atrybutów. Jedno musi dotyczyć <strong>Kondycji</strong> lub <strong>Mądrości</strong>. Drugie jest dowolne.</p>\n<p>Zyskujesz trening w Przetrwaniu i w dziedzinie Wiedzy o jednym z terenów, po których podróżowałeś (np. w Wiedzy o Pustyniach lub Wiedzy o Bagnach). Otrzymujesz atut umiejętności @UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]{Pewność} (Przetrwanie).</p>",
                     "trainedLore": [
                         "Wiedza o wybranym terenie"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "dbply": "Pewność"
+                    }
                 },
                 "Arcane Spontaneous Spells": {
                     "name": "Tajemne Zaklęcia Spontaniczne"
@@ -3962,6 +4379,28 @@
                 },
                 "Assurance (Survival)": {
                     "name": "Pewność (Przetrwanie)"
+                },
+                "Sorcerer": {
+                    "name": "Czarownik",
+                    "grantedItems": {
+                        "2dihl": "Repertuar Zaklęć",
+                        "7Odcm": "Biegłość w Refleksie",
+                        "7nvmf": "Wzorzec Linii Krwi",
+                        "LS8SS": "Majestatyczna Wola",
+                        "bd6fU": "Biegłość w Percepcji",
+                        "ds47l": "Biegłość w Broni",
+                        "erm0v": "Ekspert w Rzucaniu Zaklęć",
+                        "i4R73": "Potęga Czarownika",
+                        "i55qe": "Specjalizacja w Broni",
+                        "jx0fg": "Rzucanie Zaklęć Czarownika",
+                        "pryw9": "Zaklęcia Popisowe",
+                        "q2jao": "Ochronne Szaty",
+                        "q8nk5": "Legenda Rzucania Zaklęć",
+                        "qimsg": "Linia Krwi",
+                        "r346v": "Zaklęcia Linii Krwi",
+                        "tr1s2": "Magiczna Wytrwałość",
+                        "zmu64": "Mistrz Rzucania Zaklęć"
+                    }
                 },
                 "Spell Repertoire": {
                     "name": "Repertuar Zaklęć",
@@ -3987,7 +4426,10 @@
                     "description": "<p>W dalekich wędrówkach poznałeś podstawowe sposoby przetrwania na szlaku i w nieznanych krainach. Nauczyłeś się radzić sobie ze skromnym zapasem prowiantu i jeszcze skromniejszymi wygodami. Jako poszukiwacz przygód nadal wędrujesz, często w jeszcze niebezpieczniejsze strony.</p>\n<p>Wybierz dwa zwiększenia atrybutów. Jedno musi dotyczyć <strong>Kondycji</strong> lub <strong>Mądrości</strong>. Drugie jest dowolne.</p>\n<p>Zyskujesz trening w Przetrwaniu i w dziedzinie Wiedzy o jednym z terenów, po których podróżowałeś (np. w Wiedzy o Pustyniach lub Wiedzy o Bagnach). Otrzymujesz atut umiejętności @UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]{Pewność} (Przetrwanie).</p>",
                     "trainedLore": [
                         "Wiedza o wybranym terenie"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "dbply": "Pewność"
+                    }
                 },
                 "Arcane Spontaneous Spells": {
                     "name": "Tajemne Zaklęcia Spontaniczne"
@@ -4012,6 +4454,28 @@
                 "Sure Strike": {
                     "name": "Pewne Uderzenie",
                     "description": "<p>Na moment zaglądasz w przyszłość, by twój następny cios trafił w cel. Gdy następnym razem przed końcem swojej tury wykonasz rzut na atak, rzuć dwukrotnie i wybierz lepszy wynik. Przy tym ataku pomijasz kary okolicznościowe do rzutu na atak i wszelkie płaskie testy wymagane z tego powodu, że cel jest @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} lub @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty}.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.fpGDAz2v5PG0zUSl]{Efekt Zaklęcia: Pewne Uderzenie}</p>"
+                },
+                "Sorcerer": {
+                    "name": "Czarownik",
+                    "grantedItems": {
+                        "2dihl": "Repertuar Zaklęć",
+                        "7Odcm": "Biegłość w Refleksie",
+                        "7nvmf": "Wzorzec Linii Krwi",
+                        "LS8SS": "Majestatyczna Wola",
+                        "bd6fU": "Biegłość w Percepcji",
+                        "ds47l": "Biegłość w Broni",
+                        "erm0v": "Ekspert w Rzucaniu Zaklęć",
+                        "i4R73": "Potęga Czarownika",
+                        "i55qe": "Specjalizacja w Broni",
+                        "jx0fg": "Rzucanie Zaklęć Czarownika",
+                        "pryw9": "Zaklęcia Popisowe",
+                        "q2jao": "Ochronne Szaty",
+                        "q8nk5": "Legenda Rzucania Zaklęć",
+                        "qimsg": "Linia Krwi",
+                        "r346v": "Zaklęcia Linii Krwi",
+                        "tr1s2": "Magiczna Wytrwałość",
+                        "zmu64": "Mistrz Rzucania Zaklęć"
+                    }
                 },
                 "Spell Repertoire": {
                     "name": "Repertuar Zaklęć",
@@ -4045,7 +4509,10 @@
                     "description": "<p>W dalekich wędrówkach poznałeś podstawowe sposoby przetrwania na szlaku i w nieznanych krainach. Nauczyłeś się radzić sobie ze skromnym zapasem prowiantu i jeszcze skromniejszymi wygodami. Jako poszukiwacz przygód nadal wędrujesz, często w jeszcze niebezpieczniejsze strony.</p>\n<p>Wybierz dwa zwiększenia atrybutów. Jedno musi dotyczyć <strong>Kondycji</strong> lub <strong>Mądrości</strong>. Drugie jest dowolne.</p>\n<p>Zyskujesz trening w Przetrwaniu i w dziedzinie Wiedzy o jednym z terenów, po których podróżowałeś (np. w Wiedzy o Pustyniach lub Wiedzy o Bagnach). Otrzymujesz atut umiejętności @UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]{Pewność} (Przetrwanie).</p>",
                     "trainedLore": [
                         "Wiedza o wybranym terenie"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "dbply": "Pewność"
+                    }
                 },
                 "UD5ZQji3i6eC98xO": {
                     "name": "Tajemne Zaklęcia Spontaniczne"
@@ -4074,6 +4541,28 @@
                 "Sure Strike": {
                     "name": "Pewne Uderzenie",
                     "description": "<p>Na moment zaglądasz w przyszłość, by twój następny cios trafił w cel. Gdy następnym razem przed końcem swojej tury wykonasz rzut na atak, rzuć dwukrotnie i wybierz lepszy wynik. Przy tym ataku pomijasz kary okolicznościowe do rzutu na atak i wszelkie płaskie testy wymagane z tego powodu, że cel jest @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} lub @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty}.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.fpGDAz2v5PG0zUSl]{Efekt Zaklęcia: Pewne Uderzenie}</p>"
+                },
+                "Sorcerer": {
+                    "name": "Czarownik",
+                    "grantedItems": {
+                        "2dihl": "Repertuar Zaklęć",
+                        "7Odcm": "Biegłość w Refleksie",
+                        "7nvmf": "Wzorzec Linii Krwi",
+                        "LS8SS": "Majestatyczna Wola",
+                        "bd6fU": "Biegłość w Percepcji",
+                        "ds47l": "Biegłość w Broni",
+                        "erm0v": "Ekspert w Rzucaniu Zaklęć",
+                        "i4R73": "Potęga Czarownika",
+                        "i55qe": "Specjalizacja w Broni",
+                        "jx0fg": "Rzucanie Zaklęć Czarownika",
+                        "pryw9": "Zaklęcia Popisowe",
+                        "q2jao": "Ochronne Szaty",
+                        "q8nk5": "Legenda Rzucania Zaklęć",
+                        "qimsg": "Linia Krwi",
+                        "r346v": "Zaklęcia Linii Krwi",
+                        "tr1s2": "Magiczna Wytrwałość",
+                        "zmu64": "Mistrz Rzucania Zaklęć"
+                    }
                 },
                 "Spell Repertoire": {
                     "name": "Repertuar Zaklęć",
@@ -4328,6 +4817,12 @@
                 "Warfare Lore": {
                     "name": "Wiedza o Wojskowości"
                 },
+                "Farmhand": {
+                    "name": "Parobek",
+                    "grantedItems": {
+                        "00b8b": "Pewność"
+                    }
+                },
                 "Assurance (Athletics)": {
                     "name": "Pewność (Atletyka)"
                 },
@@ -4371,6 +4866,12 @@
                 "Skilled Human (Intimidation)": {
                     "name": "Uzdolniony Człowiek (Zastraszanie)"
                 },
+                "Farmhand": {
+                    "name": "Parobek",
+                    "grantedItems": {
+                        "00b8b": "Pewność"
+                    }
+                },
                 "Assurance (Athletics)": {
                     "name": "Pewność (Atletyka)"
                 },
@@ -4406,6 +4907,12 @@
                 },
                 "Skilled Human (Intimidation)": {
                     "name": "Uzdolniony Człowiek (Zastraszanie)"
+                },
+                "Farmhand": {
+                    "name": "Parobek",
+                    "grantedItems": {
+                        "00b8b": "Pewność"
+                    }
                 },
                 "Assurance (Athletics)": {
                     "name": "Pewność (Atletyka)"
@@ -4457,7 +4964,10 @@
                     "description": "<p>Miałeś krzepę i znałeś rytm pór roku, więc uprawiałeś ziemię i doglądałeś zasiewów. Może najeźdźcy zrównali gospodarstwo z ziemią, może straciłeś rodzinę, która wiązała cię z tym miejscem, a może po prostu znużyła cię harówka. Tak czy inaczej, pewnego dnia zostałeś poszukiwaczem przygód.</p>\n<p>Zyskujesz dwa zwiększenia atrybutów. Jedno musi dotyczyć <strong>Kondycji</strong> lub <strong>Mądrości</strong>. Drugie jest dowolne.</p>\n<p>Zyskujesz trening w Atletyce i w Wiedzy o Rolnictwie. Otrzymujesz atut umiejętności @UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]{Pewność} (Atletyka).</p>",
                     "trainedLore": [
                         "Wiedza o Rolnictwie"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "00b8b": "Pewność"
+                    }
                 },
                 "Assurance (Athletics)": {
                     "name": "Pewność (Atletyka)",
@@ -4470,7 +4980,25 @@
                 },
                 "Fighter": {
                     "name": "Wojownik",
-                    "description": "<p><em>Do walki może cię skłaniać honor, chciwość, lojalność albo sam dreszcz emocji. Niezależnie od pobudek po mistrzowsku władasz bronią i bezbłędnie stosujesz techniki walki. Zręcznie łączysz manewry otwierające z ciosami kończącymi i wyprowadzasz kontratak, gdy tylko wróg nieopatrznie opuści gardę. Rycerz, najemnik, strzelec wyborowy czy mistrz ostrza – kimkolwiek jesteś, w twoich rękach walka staje się sztuką, a twoje trafienia krytyczne sieją spustoszenie wśród wrogów.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.HZbrRRVzW7w17L2W]{Wojownik}</em></p>"
+                    "description": "<p><em>Do walki może cię skłaniać honor, chciwość, lojalność albo sam dreszcz emocji. Niezależnie od pobudek po mistrzowsku władasz bronią i bezbłędnie stosujesz techniki walki. Zręcznie łączysz manewry otwierające z ciosami kończącymi i wyprowadzasz kontratak, gdy tylko wróg nieopatrznie opuści gardę. Rycerz, najemnik, strzelec wyborowy czy mistrz ostrza – kimkolwiek jesteś, w twoich rękach walka staje się sztuką, a twoje trafienia krytyczne sieją spustoszenie wśród wrogów.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.HZbrRRVzW7w17L2W]{Wojownik}</em></p>",
+                    "grantedItems": {
+                        "0c3e5": "Legenda Broni",
+                        "2jey6": "Biegłość Wojownika",
+                        "9c5ay": "Biegłość w Pancerzu",
+                        "EYY9w": "Reaktywne Uderzenie",
+                        "Yo8rt": "Zahartowany Refleks",
+                        "e1e4m": "Blok Tarczą",
+                        "eDncW": "Zahartowany w Boju",
+                        "enizk": "Ulepszona Elastyczność",
+                        "ij943": "Bitewny Zwiadowca",
+                        "lakjk": "Odwaga",
+                        "q0xyz": "Mistrzostwo w Pancerzu",
+                        "txlgu": "Elastyczność w Walce",
+                        "u1d1r": "Specjalizacja w Broni",
+                        "u8k07": "Mistrzostwo Wojownika w Broni",
+                        "uKeq1": "Większa Specjalizacja w Broni",
+                        "x98c2": "Wszechstronna Legenda"
+                    }
                 },
                 "9PnjiGVZxHtLSBA2": {
                     "name": "Reaktywne Uderzenie",
@@ -4605,7 +5133,11 @@
             "tokenName": "Whirp",
             "items": {
                 "Prototype Construct": {
-                    "name": "Prototyp Konstrukta"
+                    "name": "Prototyp Konstrukta",
+                    "grantedItems": {
+                        "qmtw9": "Atak bez Broni 1",
+                        "v1ive": "Atak bez Broni 2"
+                    }
                 },
                 "Construct Companion": {
                     "name": "Towarzysz Konstrukt"
@@ -4629,7 +5161,11 @@
             "tokenName": "Whirp",
             "items": {
                 "Prototype Construct": {
-                    "name": "Prototyp Konstrukta"
+                    "name": "Prototyp Konstrukta",
+                    "grantedItems": {
+                        "qmtw9": "Atak bez Broni 1",
+                        "v1ive": "Atak bez Broni 2"
+                    }
                 },
                 "Construct Companion": {
                     "name": "Towarzysz Konstrukt"
@@ -4653,7 +5189,11 @@
             "tokenName": "Whirp",
             "items": {
                 "Prototype Construct": {
-                    "name": "Prototyp Konstrukta"
+                    "name": "Prototyp Konstrukta",
+                    "grantedItems": {
+                        "qmtw9": "Atak bez Broni 1",
+                        "v1ive": "Atak bez Broni 2"
+                    }
                 },
                 "Construct Companion": {
                     "name": "Towarzysz Konstrukt"

@@ -24,6 +24,11 @@ async function checkLanguages(id, doc, actual) {
         }
     };
     const description = doc.system.description?.value;
+    if (id.startsWith("pf2e.") && ["ancestry", "background", "class"].includes(doc.type) &&
+        Object.keys(doc.system.items ?? {}).length) {
+        const original = Object.fromEntries(Object.entries(doc.system.items).map(([k, ref]) => [k, ref.name]));
+        assert.deepEqual(actual.flags.babele.originalPayload.grantedItems, original, doc.name);
+    }
     const status = doc.system.identification?.status;
     if (doc.system.unidentified === true || (status && status !== "identified")) {
         assert.equal(canToggle(item), false, doc.name);
@@ -36,6 +41,9 @@ async function checkLanguages(id, doc, actual) {
     await changeTranslation(item);
     assert.equal(data.flags[MODULE_ID]?.lang, "en", doc.name);
     assert.equal(data.name, actual.name, doc.name);
+    if (actual.flags.babele.originalPayload.grantedItems) {
+        assert.deepEqual(data.system.items, doc.system.items, doc.name);
+    }
     if (description?.trim()) assert.equal(data.system.description.value, description, doc.name);
     await changeTranslation(item);
     assert.equal(data.flags[MODULE_ID].lang, "pl", doc.name);
@@ -82,6 +90,18 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
     });
     const groups = new Map();
     const failures = [];
+    const names = new Map();
+    const granted = [];
+    function checkGrants(source, result, entry) {
+        if (!entry.grantedItems) return;
+        const refs = source.system.items;
+        assert.deepEqual(Object.keys(entry.grantedItems).sort(), Object.keys(refs).sort(), source.name);
+        for (const [key, ref] of Object.entries(refs)) {
+            const name = entry.grantedItems[key];
+            assert.deepEqual(result.system.items[key], { ...ref, name }, source.name + "." + key);
+            granted.push({ ref, name });
+        }
+    }
     let count = 0;
     let cycles = 0;
     for (const { id, meta, root, docs: embedded } of inputs) {
@@ -106,6 +126,10 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
             assert.ok(entry, `${id}.${doc.name}`);
             const actual = pack.translate(doc);
             count++;
+            if (meta.type === "Item") {
+                names.set(`Compendium.${id}.Item.${doc._id}`, actual.name);
+                checkGrants(doc, actual, entry);
+            }
             if (meta.type === "Item" && doc.system && actual.flags?.babele?.originalPayload) {
                 if (await checkLanguages(id, doc, actual)) cycles++;
             }
@@ -235,6 +259,7 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
                     const expected = entry[field]?.[sub._id] ?? entry[field]?.[key];
                     if (!expected) continue;
                     const target = actual[field].find(v => v._id === sub._id);
+                    if (field === "items") checkGrants(sub, target, expected);
                     if (id === "pf2e.quest-for-the-frozen-flame-bestiary" && field === "items" &&
                         sub.system.description?.value === "<p>[reaction]</p>") {
                         assert.equal(sub.system.actionType.value, "passive");
@@ -269,7 +294,16 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
             }
         }
     }
-    console.log("Dokumenty", count, "kompendia", inputs.length, "przełączenia PL → EN → PL", cycles);
+    // Starsze podpisy PF2e bywają inne niż tytuł atutu. Rozstrzyga jego UUID.
+    for (const { ref, name } of granted) {
+        if (!names.has(ref.uuid) && !ref.uuid.startsWith("Compendium.pf2e.")) continue;
+        const title = names.get(ref.uuid);
+        assert.ok(title, ref.uuid);
+        assert.equal(name.replace(/^\(Wybór\) /, "").replace(/ \((?:\d+\. poziom|Przetrwanie)\)$/, ""),
+            title.replace(/ \(\d+\. poziom\)$/, ""), ref.uuid);
+    }
+    console.log("Dokumenty", count, "kompendia", inputs.length, "przełączenia PL → EN → PL", cycles,
+        "nazwy przyznanych atutów i zdolności", granted.length);
     if (failures.length) console.log(failures, [...groups]);
     assert.equal(failures.length, 0);
 });

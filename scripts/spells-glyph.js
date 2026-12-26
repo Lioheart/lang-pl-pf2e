@@ -82,19 +82,47 @@ function localizeSpellDetails(root) {
     }
 }
 
+// Foundry zbiera cały formularz także przy zmianie pojedynczego, innego pola.
+// FormDataExtended emituje formdata przed zapisem. Oddajemy wówczas kod PF2e
+// tylko dla niezmienionych wartości, które sami wyświetliliśmy po polsku.
+const spellFields = new WeakMap();
+function preserveSpellCodes(event) {
+    for (const input of event.currentTarget.elements) {
+        const shown = spellFields.get(input);
+        if (shown && event.formData.get(input.name) === shown.label) {
+            event.formData.set(input.name, shown.code);
+        }
+    }
+}
+
+function showSpellField(input) {
+    const code = input.value;
+    const label = input.name.endsWith(".range.value") ? rangeLabel(code) : action(code)?.label;
+    if (!label || label === code) return;
+    spellFields.set(input, { code, label });
+    input.value = label;
+}
+
+function editSpellField({ currentTarget: input }) {
+    const shown = spellFields.get(input);
+    if (shown && input.value === shown.label) input.value = shown.code;
+    spellFields.delete(input);
+}
+
+function finishSpellEdit({ currentTarget: input }) {
+    showSpellField(input);
+}
+
 export function renderSpell(spell, root) {
     addGlyph(root.querySelector(".sheet-header .details"), spell);
     if (itemLanguage(spell) === "en") return;
     localizeSpellDetails(root);
-
     for (const input of root.querySelectorAll('input[name$=".range.value"], input[name$=".time.value"]')) {
-        const label = input.closest(".form-group")?.querySelector("label");
-        const text = input.name.endsWith(".range.value") ? rangeLabel(input.value) : action(input.value)?.label;
-        if (!text || text === input.value || !label || label.querySelector(".pf2e-pl-spell-hint")) continue;
-        const hint = document.createElement("small");
-        hint.className = "pf2e-pl-spell-hint";
-        hint.textContent = text;
-        label.append(hint);
+        if (!spellFields.has(input) && !input.matches(":focus")) showSpellField(input);
+        input.form?.addEventListener("formdata", preserveSpellCodes);
+        if (input.disabled || input.readOnly) continue;
+        input.addEventListener("focus", editSpellField);
+        input.addEventListener("blur", finishSpellEdit);
     }
 }
 

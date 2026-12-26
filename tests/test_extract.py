@@ -60,6 +60,22 @@ class Releases(unittest.TestCase):
 
 
 class Catalogs(unittest.TestCase):
+    def test_granted_items_export_only_display_names(self):
+        grants = {"dzt52": {"name": "Fangs", "uuid": "Compendium.pf2e.ancestryfeatures.Item.x",
+                            "level": 1, "img": "icon.webp"}}
+        for kind in ("ancestry", "background", "class", "kit"):
+            with self.subTest(kind=kind):
+                doc = {"type": kind, "name": "Test", "system": {"items": grants}}
+                catalog = pf2e.build_pack([doc], "Items")
+                if kind == "kit":
+                    self.assertNotIn("grantedItems", catalog["entries"]["Test"])
+                    continue
+                self.assertEqual(catalog["entries"]["Test"]["grantedItems"], {"dzt52": "Fangs"})
+                self.assertEqual(catalog["mapping"]["grantedItems"], {
+                    "path": "system.items", "converter": "structured", "cardinality": "many",
+                    "container": "keyed", "valuePath": "name",
+                })
+
     def test_spells_preserve_automation(self):
         for cost in ("1", "free", "1 or 2", "2 or 3", "1 to 3", "Reaction", "2 rounds", "2 to 2 rounds"):
             with self.subTest(cost=cost):

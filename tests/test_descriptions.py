@@ -237,6 +237,8 @@ class DescriptionTests(unittest.TestCase):
                     ):
                         # Sam glif akcji, odsyłacz do opisu reakcji lub rzut obrażeń bez etykiety.
                         self.assertEqual(value, text, path)
+                    elif path[-2:-1] == ("grantedItems",) and text == value:
+                        self.assertEqual(value, glossary["Zdolności Klasowe"][text], path)
                     elif path[-1] not in {"name", "tokenName"}:
                         self.assertNotEqual(text, value, path)
                         self.assertEqual(list(issues(text, value)), [], path)

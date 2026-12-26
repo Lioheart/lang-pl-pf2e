@@ -234,7 +234,7 @@ Przy zmianie nazwy dziedzictwa sprawdź podpisy odsyłaczy, etykiety reguł i wy
 | Untrained / Trained / Expert / Master / Legendary | Bez treningu / Trening / Ekspert / Mistrz / Legenda |
 | Critical Success / Success / Failure / Critical Failure | Krytyczny Sukces / Sukces / Porażka / Krytyczna Porażka |
 | Bonus / Penalty | Premia / Kara |
-| Multiple Attack Penalty (MAP) | Kara za Wielokrotny Atak (KWA) |
+| Multiple Attack Penalty (MAP) | Kara za Wielokrotny Atak (KARA) |
 | Circumstance / Status / Item bonus | Premia okolicznościowa / statusowa / z przedmiotu |
 | Resistance / Weakness / Immunity | Odporność / Podatność / Niewrażliwość |
 | Persistent Damage | Trwałe Obrażenia |

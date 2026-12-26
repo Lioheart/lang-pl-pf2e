@@ -77,10 +77,16 @@ export function* mappedTexts(data, mapping, payload, prefix = "") {
                 const texts = visit(value, fields[field], payload?.[field], true);
                 yield* textLeaves(texts, fullPath, payload?.[field]);
             }
-        } else if (spec.converter === "structured" && spec.mapping) {
+        } else if (spec.converter === "structured" && (spec.mapping || spec.valuePath === "name")) {
             for (const [key, row] of Object.entries(value ?? {})) {
                 if (!row || key.includes(".") || (payload && !payload[field][key])) continue;
-                yield* mappedTexts(row, spec.mapping, payload?.[field]?.[key], fullPath + "." + key + ".");
+                const rowPath = fullPath + "." + key + ".";
+                const reference = payload?.[field]?.[key];
+                if (spec.valuePath === "name") {
+                    if (typeof row.name === "string") yield { path: rowPath + "name", value: row.name, reference };
+                } else {
+                    yield* mappedTexts(row, spec.mapping, reference, rowPath);
+                }
             }
         }
     }
@@ -110,7 +116,7 @@ export function textUpdate(data, changes, { includeName = false, backup, restori
         if (current === value) continue;
         // Nie twórz wariantu zaklęcia, reguły lub umiejętności, której nie ma na karcie.
         if (typeof current !== "string" && (backup || current !== undefined || arrayPath ||
-            /^system\.(?:skills|overlays|heightening|rules)\./.test(path) || /\.\d+\./.test(path))) continue;
+            /^system\.(?:items|skills|overlays|heightening|rules)\./.test(path) || /\.\d+\./.test(path))) continue;
         backup?.push({ path, value: current });
         if (arrayPath) {
             update[arrayPath] ??= foundry.utils.deepClone(foundry.utils.getProperty(data, arrayPath));

@@ -145,6 +145,23 @@ class LocalizationTest(unittest.TestCase):
         self.migrate()
         self.assertEqual(read(self.pl / self.pack), local)
 
+    def test_granted_items_use_name_memory_and_keep_reviewed_spelling(self):
+        write(self.old / "en/item-mapping.json", {"name": "name"})
+        write(self.old / "en" / self.pack, {"entries": {
+            "Anadi": {"grantedItems": {"dzt52": "Fangs", "unchanged": "Patron"}},
+            "Other": {"name": "Patron"},
+        }})
+        write(self.old / "pl" / self.pack, {"entries": {
+            "Anadi": {"grantedItems": {"dzt52": "Kły", "unchanged": "Patron"}},
+            "Other": {"name": "Opiekun"},
+        }})
+        write(self.en / self.pack, {"entries": {
+            "Anadi": {"grantedItems": {"newId": "Fangs", "unchanged": "Patron"}},
+        }})
+        self.migrate()
+        names = read(self.pl / self.pack)["entries"]["Anadi"]["grantedItems"]
+        self.assertEqual(names, {"newId": "Kły", "unchanged": "Patron"})
+
     def test_reviewed_bestiary_names(self):
         def items(pack, actor):
             return read(ROOT / f"lang/pl/compendium/pf2e.{pack}.json")["entries"][actor]["items"]

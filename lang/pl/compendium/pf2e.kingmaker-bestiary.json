@@ -56,6 +56,13 @@
                     "path": "system.prerequisites.value",
                     "converter": "pf2eText"
                 },
+                "grantedItems": {
+                    "path": "system.items",
+                    "converter": "structured",
+                    "cardinality": "many",
+                    "container": "keyed",
+                    "valuePath": "name"
+                },
                 "heightening": {
                     "path": "system.heightening.levels",
                     "converter": "structured",
@@ -481,6 +488,29 @@
                 "Belt Pouch": {
                     "name": "Mieszek"
                 },
+                "Barbarian": {
+                    "name": "Barbarzyńca",
+                    "grantedItems": {
+                        "23vme": "Większy Niszczyciel",
+                        "3gwvw": "Brutalność",
+                        "7jt77": "Biegłość w Średnim Pancerzu",
+                        "8ibv2": "Biegłość w Refleksie",
+                        "blnv0": "Wyostrzone Zmysły",
+                        "e0sur": "Niezłomna Wola",
+                        "g3k30": "Ożywczy Szał",
+                        "gfxqm": "Niszczyciel",
+                        "ihbgk": "Siewca Zniszczenia",
+                        "njgcl": "Większa Specjalizacja w Broni (Barbarzyńca)",
+                        "o4ypa": "Mistrzostwo w Broni",
+                        "p941e": "Pozbawienie Przewagi",
+                        "qh9xw": "Potężny Szał",
+                        "s5lxl": "Pancerz Furii",
+                        "spb04": "Specjalizacja w Broni",
+                        "tp5pg": "Szaleńcza Odporność",
+                        "uhbeo": "Instynkt",
+                        "xvavy": "Szał"
+                    }
+                },
                 "Instinct": {
                     "name": "Instynkt",
                     "description": "<p>Instynkt nadaje kierunek twojej furii. Ty decydujesz, co dla ciebie oznacza. Może to być istota lub symbol bliski twojemu klanowi albo coś, co w głębi duszy budzi lub kształtuje twój gniew, na przykład przekonanie, klątwa, dziedzictwo czy stan umysłu. Każdy instynkt zapewnia ci własną zdolność i otwiera dostęp do kolejnych dzięki atutom, które go wymagają. Określa też rodzaje obrażeń, przed którymi chroni cię Szaleńcza Odporność, a na wyższych poziomach zwiększa dodatkowe obrażenia zadawane w @UUID[Compendium.pf2e.classfeatures.Item.WZUCvxqbigXos1L9]{Szale}.</p>\n<p>W opisie każdego instynktu wymieniono czyny stanowiące dla niego anatemę. Jeśli dopuścisz się takiego czynu, tracisz zdolności instynktu i wszystkie atuty, które go wymagają, dopóki nie poświęcisz 1 dnia przestoju na odzyskanie wewnętrznej równowagi. Zachowujesz pozostałe zdolności barbarzyńcy.</p>"
@@ -608,6 +638,29 @@
                 "Titan Wrestler": {
                     "name": "Tytaniczny Zapaśnik",
                     "description": "<p>Możesz próbować @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Rozbroić}, @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwycić}, @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Pchnąć} lub @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Przewrócić} stworzenia większe od ciebie nawet o dwie kategorie rozmiaru. Jeśli masz rangę legendy w Atletyce, różnica może wynosić nawet trzy kategorie.</p>"
+                },
+                "Barbarian": {
+                    "name": "Barbarzyńca",
+                    "grantedItems": {
+                        "23vme": "Większy Niszczyciel",
+                        "3gwvw": "Brutalność",
+                        "7jt77": "Biegłość w Średnim Pancerzu",
+                        "8ibv2": "Biegłość w Refleksie",
+                        "blnv0": "Wyostrzone Zmysły",
+                        "e0sur": "Niezłomna Wola",
+                        "g3k30": "Ożywczy Szał",
+                        "gfxqm": "Niszczyciel",
+                        "ihbgk": "Siewca Zniszczenia",
+                        "njgcl": "Większa Specjalizacja w Broni (Barbarzyńca)",
+                        "o4ypa": "Mistrzostwo w Broni",
+                        "p941e": "Pozbawienie Przewagi",
+                        "qh9xw": "Potężny Szał",
+                        "s5lxl": "Pancerz Furii",
+                        "spb04": "Specjalizacja w Broni",
+                        "tp5pg": "Szaleńcza Odporność",
+                        "uhbeo": "Instynkt",
+                        "xvavy": "Szał"
+                    }
                 },
                 "Instinct": {
                     "name": "Instynkt",
@@ -2528,6 +2581,31 @@
                     "name": "Długi Miecz",
                     "description": "<p>Długi miecz ma ciężką, jednosieczną lub obosieczną głownię. Mierzy od 3 do 4 stóp długości.</p>"
                 },
+                "Ranger": {
+                    "name": "Łowca",
+                    "grantedItems": {
+                        "07lzm": "Mistrzowski Łowca",
+                        "3k9vv": "Specjalizacja w Broni",
+                        "7gij8": "Przewaga Natury",
+                        "86ooy": "Podróż bez Śladu",
+                        "8er6c": "Legendarna Percepcja",
+                        "9412w": "Biegłość w Średnim Pancerzu",
+                        "bhe5z": "Przewaga Myśliwego",
+                        "bucqx": "Ulepszone Uniki",
+                        "bv3vc": "Szybkie Naznaczenie Ofiary",
+                        "djh8f": "Druga Skóra",
+                        "e3ees": "Niszczyciel",
+                        "eekwl": "Uniki",
+                        "eha1f": "Większa Specjalizacja w Broni (15. poziom)",
+                        "iyqmb": "Niezakłócona Podróż",
+                        "jhhhl": "Biegłość Łowcy w Broni",
+                        "lzbwg": "Mistrzostwo w Percepcji",
+                        "nvyh4": "Mistrzostwo w Broni Żołnierskiej",
+                        "q4kx8": "Żelazna Wola",
+                        "s7kqn": "Naznaczona Ofiara",
+                        "upgl9": "Biegłość Łowcy"
+                    }
+                },
                 "Hunter's Edge": {
                     "name": "Przewaga Myśliwego",
                     "description": "<p>Niezliczone godziny ćwiczeń uczyniły z ciebie wprawnego myśliwego i tropiciela. Gdy korzystasz z akcji Naznaczona Ofiara, zyskujesz dodatkową korzyść zależną od tego, na czym skupiał się twój trening. Wybierz jedną z poniższych przewag myśliwego.</p>\n<ul>\n<li>@UUID[Compendium.pf2e.classfeatures.Item.6v4Rj7wWfOH1882r]{Nawałnica Ataków}</li>\n<li>@UUID[Compendium.pf2e.classfeatures.Item.NBHyoTrI8q62uDsU]{Przechytrzenie}</li>\n<li>@UUID[Compendium.pf2e.classfeatures.Item.u6cBjqz2fiRBadBt]{Precyzja}</li>\n</ul>",
@@ -2632,6 +2710,31 @@
                 "Train Animal": {
                     "name": "Szkolenie Zwierząt",
                     "description": "<p>Uczysz zwierzę wykonywania określonej akcji. Możesz wybrać akcję podstawową, którą zwierzę już zna (zwykle jedną z wymienionych w opisie akcji Rozkazywanie Zwierzęciu), lub spróbować nauczyć je nowej akcji podstawowej. MG określa ST wymaganych testów oraz czas szkolenia (zwykle co najmniej tydzień). Na ogół nie da się nauczyć zwierzęcia sztuczki wymagającej krytycznego myślenia. Jeśli jesteś ekspertem, mistrzem lub legendą w Naturze, za zgodą MG możesz szkolić bardziej niezwykłe stworzenia.</p>\n<p><strong>Sukces</strong> Zwierzę uczy się akcji. Jeśli już ją znało, możesz rozkazać mu ją wykonać bez testu Natury. Jeśli to nowa akcja podstawowa, dodaj ją do akcji, które zwierzę może wykonać na rozkaz. Test nadal jest wymagany.</p>\n<p><strong>Porażka</strong> Zwierzę nie opanowuje sztuczki.</p>"
+                },
+                "Ranger": {
+                    "name": "Łowca",
+                    "grantedItems": {
+                        "07lzm": "Mistrzowski Łowca",
+                        "3k9vv": "Specjalizacja w Broni",
+                        "7gij8": "Przewaga Natury",
+                        "86ooy": "Podróż bez Śladu",
+                        "8er6c": "Legendarna Percepcja",
+                        "9412w": "Biegłość w Średnim Pancerzu",
+                        "bhe5z": "Przewaga Myśliwego",
+                        "bucqx": "Ulepszone Uniki",
+                        "bv3vc": "Szybkie Naznaczenie Ofiary",
+                        "djh8f": "Druga Skóra",
+                        "e3ees": "Niszczyciel",
+                        "eekwl": "Uniki",
+                        "eha1f": "Większa Specjalizacja w Broni (15. poziom)",
+                        "iyqmb": "Niezakłócona Podróż",
+                        "jhhhl": "Biegłość Łowcy w Broni",
+                        "lzbwg": "Mistrzostwo w Percepcji",
+                        "nvyh4": "Mistrzostwo w Broni Żołnierskiej",
+                        "q4kx8": "Żelazna Wola",
+                        "s7kqn": "Naznaczona Ofiara",
+                        "upgl9": "Biegłość Łowcy"
+                    }
                 },
                 "Hunter's Edge": {
                     "name": "Przewaga Myśliwego",
@@ -5161,6 +5264,32 @@
                     "name": "Towarzystwo Fey",
                     "description": "<p>Silniejsza więź z fey sprawia, że stworzenia z Pierwszego Świata przyjmują cię cieplej, a ty wiesz, jak przejrzeć ich sztuczki. Zyskujesz premię okolicznościową +2 do testów Percepcji i rzutów obronnych przeciwko fey. Gdy spotykasz fey w sytuacji towarzyskiej, możesz od razu wykonać test Dyplomacji na Wywarcie wrażenia bez konieczności prowadzenia rozmowy przez 1 minutę. Otrzymujesz karę -5 do tego testu. Przy porażce lub krytycznej porażce możesz zamiast przyjęcia tego wyniku poświęcić 1 minutę na rozmowę i ponowić test.</p>\n<p><strong>Specjalne</strong> Jeśli masz atut umiejętności Dyplomata, nie otrzymujesz kary do natychmiastowego testu Dyplomacji, gdy celem jest fey.</p>"
                 },
+                "Alchemist": {
+                    "name": "Alchemik",
+                    "grantedItems": {
+                        "0btpz": "(Wybór) Stałe Nasączenie",
+                        "0q0he": "Biegłość Alchemika w Pancerzu (13. poziom)",
+                        "17vbv": "Alchemiczna Żwawość",
+                        "4bdrn": "Alchemia",
+                        "7rg3w": "Mistrzostwo Alchemika w Pancerzu",
+                        "b3ohx": "Pole Badań",
+                        "bdpgv": "Stała Moc",
+                        "bm730": "Czujność",
+                        "enfdl": "Specjalizacja w Broni",
+                        "f4a0p": "Podwójne Warzenie",
+                        "j5xnl": "Biegłość w Broni Alchemicznej",
+                        "k4a5r": "Niszczyciel",
+                        "l170j": "(Wybór) Większe Odkrycie Badawcze",
+                        "nmzo2": "Uniki",
+                        "plldb": "Biegłość w Alchemii",
+                        "t9bmz": "Księga Receptur",
+                        "u9it3": "Żelazna Wola",
+                        "xtjxi": "Stała Perfekcja",
+                        "xzcdr": "Odkrycie Badawcze",
+                        "yc9ak": "Potężna Alchemia",
+                        "yy1uz": "Mistrzostwo w Alchemii"
+                    }
+                },
                 "Research Field": {
                     "name": "Pole Badań",
                     "description": "<p>Zgłębiając alchemiczną naturę wszechświata, skupiasz się na określonym polu badań. Być może masz dyplom instytutu naukowego, korespondujesz z innymi badaczami z tej dziedziny lub pracujesz samotnie jako genialny samouk. Wybierz pole badań.</p>\n<p>Pole badań dodaje do twojej księgi receptur szereg nowych przepisów na twoje popisowe przedmioty. Gdy w ramach Zaawansowanej Alchemii zużywasz porcję nasyconych odczynników na wykonanie popisowych przedmiotów, tworzysz trzy sztuki zamiast dwóch. Przy każdym awansie możesz zastąpić jeden ze swoich popisowych przedmiotów innym, którego recepturę masz w księdze. Nowy przedmiot musi się znajdować na liście możliwych popisowych przedmiotów twojego pola badań.</p>",
@@ -5350,6 +5479,32 @@
                 "Effect: Paizo Adjustment": {
                     "name": "Efekt: Korekta Paizo",
                     "description": "<p>Efekt zmniejsza o 1 wszystkie rzuty na atak, aby odpowiadały wartościom z podręcznika Kingmaker Companion Guide.</p>"
+                },
+                "Alchemist": {
+                    "name": "Alchemik",
+                    "grantedItems": {
+                        "0btpz": "(Wybór) Stałe Nasączenie",
+                        "0q0he": "Biegłość Alchemika w Pancerzu (13. poziom)",
+                        "17vbv": "Alchemiczna Żwawość",
+                        "4bdrn": "Alchemia",
+                        "7rg3w": "Mistrzostwo Alchemika w Pancerzu",
+                        "b3ohx": "Pole Badań",
+                        "bdpgv": "Stała Moc",
+                        "bm730": "Czujność",
+                        "enfdl": "Specjalizacja w Broni",
+                        "f4a0p": "Podwójne Warzenie",
+                        "j5xnl": "Biegłość w Broni Alchemicznej",
+                        "k4a5r": "Niszczyciel",
+                        "l170j": "(Wybór) Większe Odkrycie Badawcze",
+                        "nmzo2": "Uniki",
+                        "plldb": "Biegłość w Alchemii",
+                        "t9bmz": "Księga Receptur",
+                        "u9it3": "Żelazna Wola",
+                        "xtjxi": "Stała Perfekcja",
+                        "xzcdr": "Odkrycie Badawcze",
+                        "yc9ak": "Potężna Alchemia",
+                        "yy1uz": "Mistrzostwo w Alchemii"
+                    }
                 },
                 "Research Field": {
                     "name": "Pole Badań",
@@ -6185,7 +6340,26 @@
                 "Bard": {
                     "name": "Bard",
                     "description": "<p><em>Sztukę masz w małym palcu, zgłębiasz pilnie strzeżone tajemnice, a twojej perswazji trudno się oprzeć. Swoimi występami wpływasz na umysły i zagrzewasz innych do coraz bardziej heroicznych czynów. Dzięki tym talentom możesz stać się charyzmatycznym przywódcą. Równie dobrze odnajdziesz się w roli doradcy, intryganta, uczonego, łajdaka czy wirtuoza. Znasz się na tylu rzeczach, że niektórzy widzą w tobie tylko czarującego nicponia, który wszystkiego po trochu spróbował. Kto jednak sądzi, że w niczym nie dorównasz mistrzom, może za tę pomyłkę drogo zapłacić.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.Tz0NWVqhZyt8EyUV]{Bard}</em></p>",
-                    "otherAttack": "długi miecz, rapier, głuszak, krótki łuk, krótki miecz i bicz"
+                    "otherAttack": "długi miecz, rapier, głuszak, krótki łuk, krótki miecz i bicz",
+                    "grantedItems": {
+                        "06b94": "Ekspert w Rzucaniu Zaklęć",
+                        "1da3z": "Mistrz Rzucania Zaklęć",
+                        "1qqwt": "Specjalizacja w Broni",
+                        "73fw3": "Mistrzostwo w Percepcji",
+                        "81u6r": "Magnum Opus",
+                        "9uoge": "Dwojaka Wola",
+                        "ed5t5": "Repertuar Zaklęć",
+                        "en1lf": "Zaklęcia Kompozycji",
+                        "iipml": "Biegłość w Wytrwałości",
+                        "oitnf": "Zaklęcia Popisowe (3. poziom)",
+                        "oyw8v": "Muzy",
+                        "q84eq": "Biegłość w Lekkim Pancerzu",
+                        "qev30": "Rzucanie Zaklęć Barda",
+                        "qphik": "Większa Determinacja",
+                        "tjlz3": "Biegłość w Refleksie",
+                        "usp0h": "Legenda Rzucania Zaklęć (19. poziom)",
+                        "yjn5p": "Biegłość Barda w Broni"
+                    }
                 },
                 "Muses": {
                     "name": "Muzy",
@@ -6390,7 +6564,26 @@
                 "Bard": {
                     "name": "Bard",
                     "description": "<p><em>Sztukę masz w małym palcu, zgłębiasz pilnie strzeżone tajemnice, a twojej perswazji trudno się oprzeć. Swoimi występami wpływasz na umysły i zagrzewasz innych do coraz bardziej heroicznych czynów. Dzięki tym talentom możesz stać się charyzmatycznym przywódcą. Równie dobrze odnajdziesz się w roli doradcy, intryganta, uczonego, łajdaka czy wirtuoza. Znasz się na tylu rzeczach, że niektórzy widzą w tobie tylko czarującego nicponia, który wszystkiego po trochu spróbował. Kto jednak sądzi, że w niczym nie dorównasz mistrzom, może za tę pomyłkę drogo zapłacić.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.Tz0NWVqhZyt8EyUV]{Bard}</em></p>",
-                    "otherAttack": "długi miecz, rapier, głuszak, krótki łuk, krótki miecz i bicz"
+                    "otherAttack": "długi miecz, rapier, głuszak, krótki łuk, krótki miecz i bicz",
+                    "grantedItems": {
+                        "06b94": "Ekspert w Rzucaniu Zaklęć",
+                        "1da3z": "Mistrz Rzucania Zaklęć",
+                        "1qqwt": "Specjalizacja w Broni",
+                        "73fw3": "Mistrzostwo w Percepcji",
+                        "81u6r": "Magnum Opus",
+                        "9uoge": "Dwojaka Wola",
+                        "ed5t5": "Repertuar Zaklęć",
+                        "en1lf": "Zaklęcia Kompozycji",
+                        "iipml": "Biegłość w Wytrwałości",
+                        "oitnf": "Zaklęcia Popisowe (3. poziom)",
+                        "oyw8v": "Muzy",
+                        "q84eq": "Biegłość w Lekkim Pancerzu",
+                        "qev30": "Rzucanie Zaklęć Barda",
+                        "qphik": "Większa Determinacja",
+                        "tjlz3": "Biegłość w Refleksie",
+                        "usp0h": "Legenda Rzucania Zaklęć (19. poziom)",
+                        "yjn5p": "Biegłość Barda w Broni"
+                    }
                 },
                 "Muses": {
                     "name": "Muzy",
@@ -7293,7 +7486,29 @@
                 },
                 "Rogue": {
                     "name": "Łotr",
-                    "otherAttack": "Rapier, głuszak, krótki łuk i krótki miecz"
+                    "otherAttack": "Rapier, głuszak, krótki łuk i krótki miecz",
+                    "grantedItems": {
+                        "0kdn2": "Specjalizacja w Broni",
+                        "1nwhg": "Sztuczki z Bronią",
+                        "1zn3l": "Mistrzostwo w Lekkim Pancerzu",
+                        "2xl4q": "Mistrzowskie Sztuczki",
+                        "4al2i": "Większa Specjalizacja w Broni",
+                        "517c6": "Biegłość w Wytrwałości",
+                        "6ddtr": "Biegłość w Lekkim Pancerzu",
+                        "8tar0": "Legendarna Percepcja",
+                        "cifjd": "Biegłość Łotra",
+                        "e9ikq": "Podstępny Atak",
+                        "g1dmk": "Ulepszone Uniki",
+                        "hg9s4": "Sprawny Umysł",
+                        "i70zj": "Mistrzostwo w Percepcji",
+                        "nilrb": "Osłabiający Cios",
+                        "odz8x": "Fach Łotra",
+                        "pfjze": "Podwójne Osłabienie",
+                        "qx6de": "Atak z Zaskoczenia",
+                        "sjjee": "Pozbawienie Przewagi",
+                        "thypm": "Mistrzowskie Uderzenie",
+                        "xn3fx": "Uniki"
+                    }
                 },
                 "Rogue's Racket": {
                     "name": "Fach Łotra",
@@ -7433,7 +7648,29 @@
                 },
                 "Rogue": {
                     "name": "Łotr",
-                    "otherAttack": "Rapier, głuszak, krótki łuk i krótki miecz"
+                    "otherAttack": "Rapier, głuszak, krótki łuk i krótki miecz",
+                    "grantedItems": {
+                        "0kdn2": "Specjalizacja w Broni",
+                        "1nwhg": "Sztuczki z Bronią",
+                        "1zn3l": "Mistrzostwo w Lekkim Pancerzu",
+                        "2xl4q": "Mistrzowskie Sztuczki",
+                        "4al2i": "Większa Specjalizacja w Broni",
+                        "517c6": "Biegłość w Wytrwałości",
+                        "6ddtr": "Biegłość w Lekkim Pancerzu",
+                        "8tar0": "Legendarna Percepcja",
+                        "cifjd": "Biegłość Łotra",
+                        "e9ikq": "Podstępny Atak",
+                        "g1dmk": "Ulepszone Uniki",
+                        "hg9s4": "Sprawny Umysł",
+                        "i70zj": "Mistrzostwo w Percepcji",
+                        "nilrb": "Osłabiający Cios",
+                        "odz8x": "Fach Łotra",
+                        "pfjze": "Podwójne Osłabienie",
+                        "qx6de": "Atak z Zaskoczenia",
+                        "sjjee": "Pozbawienie Przewagi",
+                        "thypm": "Mistrzowskie Uderzenie",
+                        "xn3fx": "Uniki"
+                    }
                 },
                 "Rogue's Racket": {
                     "name": "Fach Łotra",
@@ -11123,7 +11360,10 @@
                     "description": "<p>W dalekich wędrówkach poznałeś podstawowe sposoby przetrwania na szlaku i w nieznanych krainach. Nauczyłeś się radzić sobie ze skromnym zapasem prowiantu i jeszcze skromniejszymi wygodami. Jako poszukiwacz przygód nadal wędrujesz, często w jeszcze niebezpieczniejsze strony.</p>\n<p>Wybierz dwa zwiększenia atrybutów. Jedno musi dotyczyć <strong>Kondycji</strong> lub <strong>Mądrości</strong>. Drugie jest dowolne.</p>\n<p>Zyskujesz trening w Przetrwaniu i w dziedzinie Wiedzy o jednym z terenów, po których podróżowałeś (np. w Wiedzy o Pustyniach lub Wiedzy o Bagnach). Otrzymujesz atut umiejętności @UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]{Pewność} (Przetrwanie).</p>",
                     "trainedLore": [
                         "Wiedza o wybranym terenie"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "dbply": "Pewność (Przetrwanie)"
+                    }
                 },
                 "Assurance (Survival)": {
                     "name": "Pewność (Przetrwanie)",
@@ -11201,6 +11441,28 @@
                     "name": "Błogosławieństwo Uzdrowiciela",
                     "description": "<p>Twoje słowa błogosławią stworzenie, wzmacniając jego więź z energią witalności. Gdy cel odzyskuje Punkty Wytrzymałości dzięki zaklęciu leczniczemu, odzyskuje 2 dodatkowe PW. Błogosławieństwo Uzdrowiciela przywraca dodatkowe PW tylko wtedy, gdy dane zaklęcie lecznicze po raz pierwszy przywraca celowi PW. Zaklęcie leczące wielokrotnie w czasie swojego działania przywróci więc dodatkowe PW tylko raz.</p>\n<hr />\n<p><strong>Wzmocnienie (+1)</strong> Dodatkowe leczenie wzrasta o 2 PW.</p>"
                 },
+                "Cleric": {
+                    "name": "Kapłan",
+                    "grantedItems": {
+                        "5ydlu": "Dwojaka Wola",
+                        "765ut": "Druga Doktryna",
+                        "7gkd0": "Boski Aspekt",
+                        "ckmdj": "Czwarta Doktryna",
+                        "cwo2e": "Bóstwo (Kapłan)",
+                        "dic6f": "Rzucanie Zaklęć Kapłana",
+                        "ilsvf": "Doktryna",
+                        "m28zo": "Anatema (Kapłan)",
+                        "oj8f7": "Pierwsza Doktryna",
+                        "ozqxv": "Czujność",
+                        "r47we": "Piąta Doktryna",
+                        "uzcka": "Trzecia Doktryna",
+                        "vmpzh": "Cudowne Zaklęcie",
+                        "vpn62": "Biegłość w Refleksie",
+                        "xe44z": "Boska Obrona",
+                        "z2puy": "Ostateczna Doktryna",
+                        "zrd25": "Specjalizacja w Broni"
+                    }
+                },
                 "Deity (Sarenrae)": {
                     "name": "Bóstwo (Sarenrae)",
                     "description": "<p>Jako kapłan jesteś śmiertelnym sługą bóstwa, które czcisz ponad wszystkie inne. W kompendium bóstw znajdziesz informacje o ich charakterach, obszarach zainteresowania i korzyściach płynących ze służby kapłańskiej. Twój charakter musi należeć do dozwolonych przez twoje bóstwo, zgodnie z listą w jego opisie. Bóstwo zapewnia ci trening w jednej umiejętności i w posługiwaniu się jego ulubioną bronią. Jeśli broń ta jest niepospolita, zyskujesz też do niej dostęp.</p>\n<p>Bóstwo dodaje również zaklęcia do twojej listy zaklęć. Gdy jako kapłan zyskasz możliwość przygotowywania zaklęć danej rangi, możesz przygotowywać te zaklęcia tak samo jak każde inne zaklęcie z listy zaklęć boskich. Przygotowane w ten sposób zaklęcia są zaklęciami boskimi, nawet jeśli normalnie nie ma ich na tej liście.</p>"
@@ -11245,7 +11507,10 @@
                     "description": "<p>W dalekich wędrówkach poznałeś podstawowe sposoby przetrwania na szlaku i w nieznanych krainach. Nauczyłeś się radzić sobie ze skromnym zapasem prowiantu i jeszcze skromniejszymi wygodami. Jako poszukiwacz przygód nadal wędrujesz, często w jeszcze niebezpieczniejsze strony.</p>\n<p>Wybierz dwa zwiększenia atrybutów. Jedno musi dotyczyć <strong>Kondycji</strong> lub <strong>Mądrości</strong>. Drugie jest dowolne.</p>\n<p>Zyskujesz trening w Przetrwaniu i w dziedzinie Wiedzy o jednym z terenów, po których podróżowałeś (np. w Wiedzy o Pustyniach lub Wiedzy o Bagnach). Otrzymujesz atut umiejętności @UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]{Pewność} (Przetrwanie).</p>",
                     "trainedLore": [
                         "Wiedza o wybranym terenie"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "dbply": "Pewność (Przetrwanie)"
+                    }
                 },
                 "Assurance (Survival)": {
                     "name": "Pewność (Przetrwanie)",
@@ -11427,6 +11692,28 @@
                 "Celestial Wings": {
                     "name": "Niebiańskie Skrzydła",
                     "description": "<p><strong>Częstotliwość</strong> raz dziennie</p>\n<hr />\n<p>Z pewnym wysiłkiem możesz sprawić, że z pleców wyrosną ci magiczne skrzydła podobne do skrzydeł twoich niebiańskich przodków. Utrzymują się przez 10 minut. Dopóki masz skrzydła, zyskujesz Szybkość lotu równą swojej Szybkości.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.HfXGhXc9D120gvl5]{Efekt: Boskie Skrzydła}</p>"
+                },
+                "Cleric": {
+                    "name": "Kapłan",
+                    "grantedItems": {
+                        "5ydlu": "Dwojaka Wola",
+                        "765ut": "Druga Doktryna",
+                        "7gkd0": "Boski Aspekt",
+                        "ckmdj": "Czwarta Doktryna",
+                        "cwo2e": "Bóstwo (Kapłan)",
+                        "dic6f": "Rzucanie Zaklęć Kapłana",
+                        "ilsvf": "Doktryna",
+                        "m28zo": "Anatema (Kapłan)",
+                        "oj8f7": "Pierwsza Doktryna",
+                        "ozqxv": "Czujność",
+                        "r47we": "Piąta Doktryna",
+                        "uzcka": "Trzecia Doktryna",
+                        "vmpzh": "Cudowne Zaklęcie",
+                        "vpn62": "Biegłość w Refleksie",
+                        "xe44z": "Boska Obrona",
+                        "z2puy": "Ostateczna Doktryna",
+                        "zrd25": "Specjalizacja w Broni"
+                    }
                 },
                 "Deity (Sarenrae)": {
                     "name": "Bóstwo (Sarenrae)",
@@ -11723,6 +12010,27 @@
                     "name": "Szybki Skok",
                     "description": "<p>Na wykonanie Skoku wzwyż lub Skoku w dal możesz poświęcić jedną akcję zamiast 2 akcji. Pomijasz wtedy początkowy Bieg i nie ponosisz porażki za to, że nie przebiegniesz 10 stóp.</p>"
                 },
+                "Fighter": {
+                    "name": "Wojownik",
+                    "grantedItems": {
+                        "0c3e5": "Legenda Broni",
+                        "2jey6": "Biegłość Wojownika",
+                        "9c5ay": "Biegłość w Pancerzu",
+                        "e1e4m": "Blok Tarczą",
+                        "enizk": "Ulepszona Elastyczność",
+                        "ij943": "Bitewny Zwiadowca",
+                        "lakjk": "Odwaga",
+                        "lphi1": "Niszczyciel",
+                        "q0xyz": "Mistrzostwo w Pancerzu",
+                        "r6269": "Reaktywne Uderzenie",
+                        "r6jbx": "Uniki",
+                        "txlgu": "Elastyczność w Walce",
+                        "u1d1r": "Specjalizacja w Broni",
+                        "u8k07": "Mistrzostwo Wojownika w Broni",
+                        "vis8d": "Większa Specjalizacja w Broni (15. poziom)",
+                        "x98c2": "Wszechstronna Legenda"
+                    }
+                },
                 "rVkFqfRdZmHY3Hz9": {
                     "name": "Atak Okazyjny"
                 },
@@ -11831,6 +12139,27 @@
                 "Effect: Paizo Adjustment": {
                     "name": "Efekt: Korekta Paizo",
                     "description": "<p>Efekt zmienia podstawową kość obrażeń krótkiego łuku refleksyjnego na 1k8 zamiast 1k6 i zmniejsza obrażenia o 2, aby odpowiadały wartościom z podręcznika Kingmaker Companion Guide.</p>"
+                },
+                "Fighter": {
+                    "name": "Wojownik",
+                    "grantedItems": {
+                        "0c3e5": "Legenda Broni",
+                        "2jey6": "Biegłość Wojownika",
+                        "9c5ay": "Biegłość w Pancerzu",
+                        "e1e4m": "Blok Tarczą",
+                        "enizk": "Ulepszona Elastyczność",
+                        "ij943": "Bitewny Zwiadowca",
+                        "lakjk": "Odwaga",
+                        "lphi1": "Niszczyciel",
+                        "q0xyz": "Mistrzostwo w Pancerzu",
+                        "r6269": "Reaktywne Uderzenie",
+                        "r6jbx": "Uniki",
+                        "txlgu": "Elastyczność w Walce",
+                        "u1d1r": "Specjalizacja w Broni",
+                        "u8k07": "Mistrzostwo Wojownika w Broni",
+                        "vis8d": "Większa Specjalizacja w Broni (15. poziom)",
+                        "x98c2": "Wszechstronna Legenda"
+                    }
                 },
                 "mcSAEVmXgEtHXy5Z": {
                     "name": "Atak Okazyjny"

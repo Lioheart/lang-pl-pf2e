@@ -17,7 +17,9 @@ Polskie tłumaczenie systemu działa samodzielnie z Babele. Do tłumaczenia inte
 - **Nazwa oryginalna** pokazuje nazwę angielską na kartach przedmiotów, BN-ów, zagrożeń i pojazdów, jeśli Babele ją zapisało.
 - **PL / EN** na edytowalnym przedmiocie przełącza treść według [wzorca z tłumaczenia D&D 5e](https://github.com/Lioheart/lang-pl-dnd5/blob/main/scripts/item-payload-language-toggle.js). Zachowuje główną nazwę, a przed przełączeniem na EN zapisuje zmieniane teksty w polskiej wersji. Powrót do PL odtwarza tę kopię. Przycisk omija kompendia i niezidentyfikowane przedmioty. Jeśli teksty zapisane przez Babele są identyczne z treścią karty, przycisk się nie pojawia.
 - **Odśwież tłumaczenie** pobiera teksty aktora i rozpoznanych przedmiotów z kompendium, w tym opisy umiejętności, etykiety reguł i warianty zaklęć. Może zastąpić lokalne opisy. Pomija przedmioty niezidentyfikowane i przełączone na EN. Zmiana nazw aktora i jego żetonów na oglądanej scenie jest domyślnie wyłączona i wymaga uprawnień MG. Jeśli kompendium podaje osobną nazwę żetonu, moduł ją zachowuje.
-- **Zaklęcia** zachowują kody czasu i zasięgu używane przez PF2e. Skrypt uzupełnia glify akcji i polskie etykiety na kartach, w oknie przygotowania zaklęć, na czacie i w filtrach przeglądarki kompendiów.
+- **Atuty i zdolności** w zakładce „Szczegóły” pochodzenia, przeszłości i klasy mają polskie nazwy. PF2e przechowuje ich kopie w `system.items`. Babele tłumaczy pole `name` każdego wpisu przez `grantedItems`, zachowując poziom, ikonę i UUID. Na starszych kartach moduł może wyświetlić nazwę z indeksu kompendium, jeśli podpis nadal odpowiada angielskiemu oryginałowi.
+- **Zaklęcia** pokazują czas i zasięg po polsku bezpośrednio w polach karty. Po kliknięciu edytowalnego pola widać wartość używaną przez PF2e. Przykładowo „1 do 3” odpowiada kodowi `1 to 3`, po którym system rozpoznaje koszt w akcjach. Skrypt uzupełnia też glify i polskie etykiety w oknie przygotowania zaklęć, na czacie i w filtrach przeglądarki kompendiów.
+- **Stany** na liście „Zastępuje” mają polskie nazwy. W inspektorze danych pole `system.overrides` zachowuje identyfikatory, których PF2e używa do porównywania aktywnych stanów.
 - **Drużyna i pauza** korzystają z grafiki oryginalnego tłumaczenia. Podmiana ikony obejmuje tylko domyślny obraz PF2e. Przy uruchomieniu świata zapisuje ją aktywny MG. W ustawieniach można pozostawić obsługę grafiki pauzy modułowi Workbench lub Sundry.
 - **Czcionka** nagłówków korzystających ze zmiennej `--serif-condensed` to oryginalny Girassol Regular. Modesto Condensed pozostaje czcionką zapasową.
 
@@ -76,13 +78,13 @@ U **Owocowego Leszego** rzut na leczenie uwzględnia już dodatkowe 1k8 PW za ka
 
 ### Postacie ikoniczne
 
-[Kompendium postaci ikonicznych](lang/pl/compendium/pf2e.iconics.json) zawiera 90 kart i 1000 osadzonych wpisów. Historie postaci znajdują się w 60 polach `backstory`, a 603 opisy na kartach w polach `items`. Pozostałe przedmioty na kartach korzystają z przekładów kompendiów źródłowych.
+[Kompendium postaci ikonicznych](lang/pl/compendium/pf2e.iconics.json) zawiera 90 kart i 1017 osadzonych wpisów. Historie postaci znajdują się w 60 polach `backstory`, a 603 opisy na kartach w polach `items`. Pozostałe przedmioty na kartach korzystają z przekładów kompendiów źródłowych.
 
 Opisy **Szału Amiri** na 1. i 3. poziomie ujednolicono z kartami na 5. i 7. poziomie. Szał nie nakłada kary do KP. Przez minutę po jego zakończeniu ponowne użycie tej akcji nie daje tymczasowych PW.
 
 ### Gotowe postacie do przygód
 
-W [kompendium Paizo](lang/pl/compendium/pf2e.paizo-pregens.json) jest 59 kart postaci i 2 karty chowańców w 13 folderach. Przekład obejmuje 1253 wpisy osadzone na kartach, w tym 989 opisów. Historie i notatki zachowano w oryginalnych polach `backstory`, `appearance` i `campaignNotes`. W tekstach Grimmnir, Izni, Quizrel i Rhina angielski eksport zawiera łącznie 12 znaczników `</span>` bez znacznika otwierającego. W polskich akapitach je pominięto.
+W [kompendium Paizo](lang/pl/compendium/pf2e.paizo-pregens.json) jest 59 kart postaci i 2 karty chowańców w 13 folderach. Przekład obejmuje 1283 wpisy osadzone na kartach, w tym 989 opisów. Historie i notatki zachowano w oryginalnych polach `backstory`, `appearance` i `campaignNotes`. W tekstach Grimmnir, Izni, Quizrel i Rhina angielski eksport zawiera łącznie 12 znaczników `</span>` bez znacznika otwierającego. W polskich akapitach je pominięto.
 
 Na karcie Bookera Kaara **Tytaniczny Zapaśnik** pozwala również Przemieścić przeciwnika. Listę pięciu manewrów i odsyłacze uzgodniono z [opisem atutu](lang/pl/compendium/pf2e.feats-srd.json). [Glosariusz](GLOSARIUSZ.md#gotowe-postacie-do-przygód) wyjaśnia też różnice w nazwach pochodzeń i zaklęć.
 

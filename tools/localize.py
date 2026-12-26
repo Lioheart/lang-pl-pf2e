@@ -253,7 +253,7 @@ def legacy_index(source, target, *, reviewed=False):
             continue
         # Sprawdzone nazwy (np. Crescendo) i teksty interfejsu mogą brzmieć
         # identycznie w obu językach. Zachowuj je tylko przy zgodności klucza.
-        keep = path[0] == "folders" or (reviewed and (path[0] != "entries" or path[-1] == "name"))
+        keep = path[0] == "folders" or (reviewed and (path[0] != "entries" or field_group(path) == "name"))
         if pl.strip() and (keep or pl != en):
             pairs[canonical(path)].append((en, pl))
     return pairs
@@ -263,6 +263,8 @@ def field_group(path):
     if path[0] == "folders" or (path[0] == "entries" and len(path) == 2):
         return "folder"
     if path[0] == "entries":
+        if path[-2] == "grantedItems":
+            return "name"
         # Nie łącz indeksów list o różnym przeznaczeniu, np. etykiet
         # licznika i specjalizacji Wiedzy.
         return path[-2] if path[-1].isdigit() else path[-1]

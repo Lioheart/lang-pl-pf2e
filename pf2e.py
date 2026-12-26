@@ -265,6 +265,10 @@ ITEM_MAPPING = {
     **ITEM_FIELDS,
     **{key: "system." + path for key, path in SPELL_FIELDS.items()},
     **{key: {"path": path, "converter": "pf2eText"} for key, path in TEXT_COLLECTIONS.items()},
+    "grantedItems": {
+        "path": "system.items", "converter": "structured", "cardinality": "many",
+        "container": "keyed", "valuePath": "name",
+    },
     "heightening": _structured("system.heightening.levels", LEVEL_FIELDS),
     "spellVariants": _structured("system.overlays", VARIANT_FIELDS),
 }
@@ -304,6 +308,13 @@ def _item(doc: dict) -> dict:
             value = raw if _text(raw) else None
         if value:
             entry[key] = value
+    # Karty pochodzenia, przeszłości i klasy wyświetlają zapisaną kopię nazwy.
+    # Klucze są lokalne dla karty. Poziom, UUID i ikona należą do PF2e.
+    if doc.get("type") in {"ancestry", "background", "class"}:
+        names = {key: item["name"] for key, item in (system.get("items") or {}).items()
+                 if _text(item.get("name"))}
+        if names:
+            entry["grantedItems"] = names
     return entry
 
 

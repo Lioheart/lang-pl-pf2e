@@ -29,6 +29,13 @@
                 "prerequisites": {
                     "path": "system.prerequisites.value",
                     "converter": "pf2eText"
+                },
+                "grantedItems": {
+                    "path": "system.items",
+                    "converter": "structured",
+                    "cardinality": "many",
+                    "container": "keyed",
+                    "valuePath": "name"
                 }
             }
         }
@@ -86,6 +93,29 @@
                     "name": "Raging Intimidation",
                     "description": "<p>Your fury fills your foes with fear. While you are raging, your Demoralize and Scare to Death actions (from the Intimidation skill and an Intimidation skill feat, respectively) gain the rage trait, allowing you to use them while raging. As soon as you meet the prerequisites for the skill feats Intimidating Glare and Scare to Death, you gain these feats.</p>"
                 },
+                "Barbarian": {
+                    "name": "Barbarian",
+                    "grantedItems": {
+                        "23vme": "Greater Juggernaut",
+                        "3gwvw": "Brutality",
+                        "7jt77": "Medium Armor Expertise",
+                        "8ibv2": "Lightning Reflexes",
+                        "blnv0": "Heightened Senses",
+                        "e0sur": "Indomitable Will",
+                        "g3k30": "Quick Rage",
+                        "gfxqm": "Juggernaut",
+                        "ihbgk": "Devastator",
+                        "njgcl": "Greater Weapon Specialization (Barbarian)",
+                        "o4ypa": "Weapon Fury",
+                        "p941e": "Deny Advantage",
+                        "qh9xw": "Mighty Rage",
+                        "s5lxl": "Armor of Fury",
+                        "spb04": "Weapon Specialization",
+                        "tp5pg": "Raging Resistance",
+                        "uhbeo": "Instinct",
+                        "xvavy": "Rage"
+                    }
+                },
                 "Instinct": {
                     "name": "Instinct",
                     "description": "<p>You channel your rage through an instinct. You decide what your instinct means to you. It could be a creature or symbol beloved by your clan, or a purely internal source or filter of your rage, such as a belief, curse, heritage, or state of mind. Each instinct grants an instinct ability, plus more abilities you can gain via feats that list that instinct as a prerequisite. It also determines what damage you resist with raging resistance and, at higher levels, increases the additional damage you deal when you @UUID[Compendium.pf2e.classfeatures.Item.WZUCvxqbigXos1L9]{Rage}.</p>\n<p>Each instinct lists acts that are anathema to it. Whenever you perform such acts, you lose the instinct's abilities and any feats that list your instinct as a prerequisite until you spend 1 day of downtime re-centering yourself, though you keep all of your other barbarian abilities.</p>"
@@ -139,6 +169,29 @@
                 },
                 "Assurance (Athletics)": {
                     "name": "Assurance (Athletics)"
+                },
+                "Barbarian": {
+                    "name": "Barbarian",
+                    "grantedItems": {
+                        "23vme": "Greater Juggernaut",
+                        "3gwvw": "Brutality",
+                        "7jt77": "Medium Armor Expertise",
+                        "8ibv2": "Lightning Reflexes",
+                        "blnv0": "Heightened Senses",
+                        "e0sur": "Indomitable Will",
+                        "g3k30": "Quick Rage",
+                        "gfxqm": "Juggernaut",
+                        "ihbgk": "Devastator",
+                        "njgcl": "Greater Weapon Specialization (Barbarian)",
+                        "o4ypa": "Weapon Fury",
+                        "p941e": "Deny Advantage",
+                        "qh9xw": "Mighty Rage",
+                        "s5lxl": "Armor of Fury",
+                        "spb04": "Weapon Specialization",
+                        "tp5pg": "Raging Resistance",
+                        "uhbeo": "Instinct",
+                        "xvavy": "Rage"
+                    }
                 },
                 "Instinct": {
                     "name": "Instinct",
@@ -272,7 +325,10 @@
                     "description": "<p>You stalked and took down animals and other creatures of the wild. Skinning animals, harvesting their flesh, and cooking them were also part of your training, all of which can give you useful resources while you adventure.</p>\n<p>Choose two ability boosts. One must be to <strong>Dexterity</strong> or <strong>Wisdom</strong>, and one is a free ability boost.</p>\n<p>You're trained in the Survival skill and the Tanning Lore skill. You gain the @UUID[Compendium.pf2e.feats-srd.Item.tGIXuk0XeWmG04CX]{Survey Wildlife} skill feat.</p>",
                     "trainedLore": [
                         "Tanning Lore"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "hy4x9": "Survey Wildlife"
+                    }
                 },
                 "Survey Wildlife": {
                     "name": "Survey Wildlife",
@@ -344,7 +400,28 @@
                 },
                 "Barbarian": {
                     "name": "Barbarian",
-                    "description": "<p><em>Rage consumes you in battle. You delight in wreaking havoc and using powerful weapons to carve through your enemies, relying on astonishing durability without needing complicated techniques or rigid training. Your rages draw upon a vicious instinct, which you might associate with an animal, a spirit, or some part of yourself. To many barbarians, brute force is a hammer and every problem looks like a nail, whereas others try to hold back the storm of emotions inside them and release their rage only when it matters most.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.lvuutBI9BSCU6cWe]{Barbarian}</p>"
+                    "description": "<p><em>Rage consumes you in battle. You delight in wreaking havoc and using powerful weapons to carve through your enemies, relying on astonishing durability without needing complicated techniques or rigid training. Your rages draw upon a vicious instinct, which you might associate with an animal, a spirit, or some part of yourself. To many barbarians, brute force is a hammer and every problem looks like a nail, whereas others try to hold back the storm of emotions inside them and release their rage only when it matters most.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.lvuutBI9BSCU6cWe]{Barbarian}</p>",
+                    "grantedItems": {
+                        "23vme": "Greater Juggernaut",
+                        "3gwvw": "Brutality",
+                        "7jt77": "Medium Armor Expertise",
+                        "FEGkn": "Reflex Expertise",
+                        "GFrqD": "Perception Mastery",
+                        "XxkXS": "Revitalizing Rage",
+                        "cJTLg": "Weapon Mastery",
+                        "e0sur": "Indomitable Will",
+                        "gfxqm": "Juggernaut",
+                        "iIH8y": "Furious Footfalls",
+                        "ihbgk": "Devastator",
+                        "njgcl": "Greater Weapon Specialization (Barbarian)",
+                        "qh9xw": "Mighty Rage",
+                        "rGBjw": "Armor Mastery",
+                        "spb04": "Weapon Specialization",
+                        "tp5pg": "Raging Resistance",
+                        "uhbeo": "Instinct",
+                        "xvavy": "Rage",
+                        "yyms9": "Quick-Tempered"
+                    }
                 },
                 "Instinct": {
                     "name": "Instinct",
@@ -652,7 +729,24 @@
                 },
                 "Wizard": {
                     "name": "Wizard",
-                    "description": "<p><em>You are an eternal student of the arcane secrets of the universe, using your mastery of magic to cast powerful and devastating spells. You treat magic like a science, cross-referencing the latest texts on practical spellcraft with ancient esoteric tomes to discover and understand how magic works. Yet magical theory is vast, and there's no way you can study it all. You either specialize in one of the eight schools of magic, gaining deeper understanding of the nuances of those spells above all others, or favor a broader approach that emphasizes the way all magic comes together at the expense of depth.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.wDukeO3euLEGn6FA]{Wizard}</em></p>"
+                    "description": "<p><em>You are an eternal student of the arcane secrets of the universe, using your mastery of magic to cast powerful and devastating spells. You treat magic like a science, cross-referencing the latest texts on practical spellcraft with ancient esoteric tomes to discover and understand how magic works. Yet magical theory is vast, and there's no way you can study it all. You either specialize in one of the eight schools of magic, gaining deeper understanding of the nuances of those spells above all others, or favor a broader approach that emphasizes the way all magic comes together at the expense of depth.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.wDukeO3euLEGn6FA]{Wizard}</em></p>",
+                    "grantedItems": {
+                        "4x1uf": "Weapon Specialization",
+                        "6jpgb": "Perception Expertise",
+                        "7bbgv": "Expert Spellcaster",
+                        "93v1o": "Arcane School",
+                        "EmM9t": "Weapon Expertise",
+                        "c3blc": "Legendary Spellcaster",
+                        "djzu5": "Archwizard's Spellcraft",
+                        "eZd7C": "Prodigious Will",
+                        "fqsfu": "Master Spellcaster",
+                        "hbsn6": "Arcane Thesis",
+                        "oNOEz": "Reflex Expertise",
+                        "oXT0E": "Wizard Spellcasting",
+                        "p9c01": "Magical Fortitude",
+                        "v5yt7": "Arcane Bond",
+                        "ytft4": "Defensive Robes"
+                    }
                 },
                 "Arcane School": {
                     "name": "Arcane School",
@@ -709,6 +803,26 @@
                 },
                 "Skilled Human (Society)": {
                     "name": "Skilled Human (Society)"
+                },
+                "Wizard": {
+                    "name": "Wizard",
+                    "grantedItems": {
+                        "13v1o": "Wizard Spellcasting",
+                        "2bsn6": "Arcane Thesis",
+                        "3XT0E": "Arcane School",
+                        "45yt7": "Arcane Bond",
+                        "5x1uf": "Weapon Specialization",
+                        "6jpgb": "Perception Expertise",
+                        "7bbgv": "Expert Spellcaster",
+                        "EmM9t": "Weapon Expertise",
+                        "c3blc": "Legendary Spellcaster",
+                        "djzu5": "Archwizard's Spellcraft",
+                        "eZd7C": "Prodigious Will",
+                        "fqsfu": "Master Spellcaster",
+                        "oNOEz": "Reflex Expertise",
+                        "p9c01": "Magical Fortitude",
+                        "ytft4": "Defensive Robes"
+                    }
                 },
                 "Wizard Spellcasting": {
                     "name": "Wizard Spellcasting",
@@ -787,6 +901,26 @@
                 },
                 "Skilled Human (Society)": {
                     "name": "Skilled Human (Society)"
+                },
+                "Wizard": {
+                    "name": "Wizard",
+                    "grantedItems": {
+                        "13v1o": "Wizard Spellcasting",
+                        "2bsn6": "Arcane Thesis",
+                        "3XT0E": "Arcane School",
+                        "45yt7": "Arcane Bond",
+                        "5x1uf": "Weapon Specialization",
+                        "6jpgb": "Perception Expertise",
+                        "7bbgv": "Expert Spellcaster",
+                        "EmM9t": "Weapon Expertise",
+                        "c3blc": "Legendary Spellcaster",
+                        "djzu5": "Archwizard's Spellcraft",
+                        "eZd7C": "Prodigious Will",
+                        "fqsfu": "Master Spellcaster",
+                        "oNOEz": "Reflex Expertise",
+                        "p9c01": "Magical Fortitude",
+                        "ytft4": "Defensive Robes"
+                    }
                 },
                 "Natural Skill (Athletics) (Stealth)": {
                     "name": "Natural Skill (Athletics) (Stealth)"
@@ -1393,7 +1527,10 @@
                 },
                 "Dwarf": {
                     "name": "Dwarf",
-                    "description": "<p><em>Dwarves have a well-earned reputation as a stoic and stern people, ensconced within citadels and cities carved from solid rock. While some see them as dour and humorless crafters of stone and metal, dwarves and those who have spent time among them understand their unbridled zeal for their work, caring far more about quality than quantity. To a stranger, they can seem untrusting and clannish, but to their friends and family, they are warm and caring, their halls filled with the sounds of laughter and hammers hitting anvils.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.XzRv30zY3UXRbBho]{Dwarf}</em></p>"
+                    "description": "<p><em>Dwarves have a well-earned reputation as a stoic and stern people, ensconced within citadels and cities carved from solid rock. While some see them as dour and humorless crafters of stone and metal, dwarves and those who have spent time among them understand their unbridled zeal for their work, caring far more about quality than quantity. To a stranger, they can seem untrusting and clannish, but to their friends and family, they are warm and caring, their halls filled with the sounds of laughter and hammers hitting anvils.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.XzRv30zY3UXRbBho]{Dwarf}</em></p>",
+                    "grantedItems": {
+                        "5vjeq": "Clan Dagger"
+                    }
                 },
                 "mAoYGttA7XkiM3o2": {
                     "name": "Clan Dagger",
@@ -1411,11 +1548,36 @@
                     "description": "<p>You called the wilderness home as you found trails and guided travelers. Your wanderlust could have called you to the adventuring life, or perhaps you served as a scout for soldiers and found you liked battle.</p>\n<p>Choose two attribute boosts. One must be to <strong>Dexterity</strong> or <strong>Wisdom</strong>, and one is a free attribute boost.</p>\n<p>You're trained in the Survival skill and a Lore skill related to one terrain you scouted in (such as Forest Lore or Cavern Lore). You gain the @UUID[Compendium.pf2e.feats-srd.Item.8qebBeOJsyRIchcu]{Forager} skill feat.</p>",
                     "trainedLore": [
                         "<Terrain> Lore"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "hkkx3": "Forager"
+                    }
                 },
                 "Ranger": {
                     "name": "Ranger",
-                    "description": "<p><em>Some rangers believe civilization wears down the soul, but still needs to be protected from wild creatures. Others say nature needs to be protected from the greedy, who wish to tame its beauty and plunder its treasures. You could champion either goal, or both. You might be a scout, tracker, or hunter of fugitives or beasts, haunting the edge of civilization or exploring the wilds. You know how to live off the land and are skilled at spotting and taking down both opportune prey and hated enemies.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.gdEmPPRYhRai7I1N]{Ranger}</em></p>"
+                    "description": "<p><em>Some rangers believe civilization wears down the soul, but still needs to be protected from wild creatures. Others say nature needs to be protected from the greedy, who wish to tame its beauty and plunder its treasures. You could champion either goal, or both. You might be a scout, tracker, or hunter of fugitives or beasts, haunting the edge of civilization or exploring the wilds. You know how to live off the land and are skilled at spotting and taking down both opportune prey and hated enemies.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.gdEmPPRYhRai7I1N]{Ranger}</em></p>",
+                    "grantedItems": {
+                        "07lzm": "Masterful Hunter",
+                        "3k9vv": "Weapon Specialization",
+                        "4i75Y": "Trackless Journey",
+                        "7gij8": "Nature's Edge",
+                        "9412w": "Medium Armor Expertise",
+                        "A0Iss": "Greater Natural Reflexes",
+                        "B4Cbq": "Warden's Endurance",
+                        "NyBkK": "Natural Reflexes",
+                        "PlY2u": "Medium Armor Mastery",
+                        "bYC03": "Greater Weapon Specialization",
+                        "bhe5z": "Hunter's Edge",
+                        "bv3vc": "Swift Prey",
+                        "epJL1": "Perception Legend",
+                        "jhhhl": "Ranger Weapon Expertise",
+                        "nvyh4": "Weapon Mastery",
+                        "osijO": "Unimpeded Journey",
+                        "s7kqn": "Hunt Prey",
+                        "uo4PG": "Will Expertise",
+                        "upgl9": "Ranger Expertise",
+                        "yjxab": "Perception Mastery"
+                    }
                 },
                 "Hunter's Edge": {
                     "name": "Hunter's Edge",
@@ -1556,6 +1718,35 @@
                     "name": "Buckler",
                     "description": "<p>This very small shield is a favorite of duelists and quick, lightly armored warriors. It's typically made of steel and strapped to your forearm. You can @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Raise a Shield} with your buckler as long as you have that hand free or are holding a light object that's not a weapon in that hand.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Hardness</th>\n<th>HP</th>\n<th>BT</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3</td>\n<td>6</td>\n<td>3</td>\n</tr>\n</tbody>\n</table>"
                 },
+                "Swashbuckler": {
+                    "name": "Swashbuckler",
+                    "grantedItems": {
+                        "12j4u": "Evasion",
+                        "2v2xl": "Panache",
+                        "2z1nf": "Precise Strike",
+                        "41jmp": "Confident Finisher",
+                        "4sxx4": "Weapon Specialization",
+                        "7g9e4": "Vivacious Speed",
+                        "9bzuj": "Eternal Confidence",
+                        "begqu": "Resolve",
+                        "biz5f": "Improved Evasion",
+                        "i3ldz": "Greater Weapon Specialization",
+                        "jlyi1": "Swashbuckler's Style",
+                        "m4r06": "Stylish Tricks",
+                        "mh4q8": "Vigilant Senses",
+                        "mysbh": "Light Armor Mastery",
+                        "o2Jz5": "Stylish Combatant",
+                        "o4f3f": "Opportune Riposte",
+                        "qo5ao": "Weapon Expertise",
+                        "sltbp": "Exemplary Finisher",
+                        "t02dj": "Light Armor Expertise",
+                        "t8VSZ": "Fortitude Expertise",
+                        "xi59r": "Keen Flair",
+                        "yeomf": "Swashbuckler Expertise",
+                        "z4u6l": "Continuous Flair",
+                        "zwcsy": "Weapon Mastery"
+                    }
+                },
                 "Tumble Through": {
                     "name": "Tumble Through",
                     "description": "<p>You Stride up to your Speed. During this movement, you can try to move through the space of one enemy. Attempt an <span data-pf2-action=\"tumbleThrough\" data-pf2-glyph=\"A\">Acrobatics</span> check against the enemy's Reflex DC as soon as you try to enter its space. You can @UUID[Compendium.pf2e.actionspf2e.Item.21WIfSu7Xd7uKqV8]{Tumble Through} using Climb, Fly, Swim, or another action instead of Stride in the appropriate environment.</p>\n<p><strong>Success</strong> You move through the enemy's space, treating the squares in its space as difficult terrain (every 5 feet costs 10 feet of movement). If you don't have enough Speed to move all the way through its space, you get the same effect as a failure.</p>\n<p><strong>Failure</strong> Your movement ends, and you trigger reactions as if you had moved out of the square you started in.</p>"
@@ -1579,6 +1770,35 @@
                 "Buckler": {
                     "name": "Buckler",
                     "description": "<p>This very small shield is a favorite of duelists and quick, lightly armored warriors. It's typically made of steel and strapped to your forearm. You can @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Raise a Shield} with your buckler as long as you have that hand free or are holding a light object that's not a weapon in that hand.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Hardness</th>\n<th>HP</th>\n<th>BT</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3</td>\n<td>6</td>\n<td>3</td>\n</tr>\n</tbody>\n</table>"
+                },
+                "Swashbuckler": {
+                    "name": "Swashbuckler",
+                    "grantedItems": {
+                        "12j4u": "Evasion",
+                        "2v2xl": "Panache",
+                        "2z1nf": "Precise Strike",
+                        "41jmp": "Confident Finisher",
+                        "4sxx4": "Weapon Specialization",
+                        "7g9e4": "Vivacious Speed",
+                        "9bzuj": "Eternal Confidence",
+                        "begqu": "Resolve",
+                        "biz5f": "Improved Evasion",
+                        "i3ldz": "Greater Weapon Specialization",
+                        "jlyi1": "Swashbuckler's Style",
+                        "m4r06": "Stylish Tricks",
+                        "mh4q8": "Vigilant Senses",
+                        "mysbh": "Light Armor Mastery",
+                        "o2Jz5": "Stylish Combatant",
+                        "o4f3f": "Opportune Riposte",
+                        "qo5ao": "Weapon Expertise",
+                        "sltbp": "Exemplary Finisher",
+                        "t02dj": "Light Armor Expertise",
+                        "t8VSZ": "Fortitude Expertise",
+                        "xi59r": "Keen Flair",
+                        "yeomf": "Swashbuckler Expertise",
+                        "z4u6l": "Continuous Flair",
+                        "zwcsy": "Weapon Mastery"
+                    }
                 },
                 "Bon Mot": {
                     "name": "Bon Mot",
@@ -1607,6 +1827,35 @@
                 "Buckler": {
                     "name": "Buckler",
                     "description": "<p>This very small shield is a favorite of duelists and quick, lightly armored warriors. It's typically made of steel and strapped to your forearm. You can @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Raise a Shield} with your buckler as long as you have that hand free or are holding a light object that's not a weapon in that hand.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Hardness</th>\n<th>HP</th>\n<th>BT</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3</td>\n<td>6</td>\n<td>3</td>\n</tr>\n</tbody>\n</table>"
+                },
+                "Swashbuckler": {
+                    "name": "Swashbuckler",
+                    "grantedItems": {
+                        "12j4u": "Evasion",
+                        "2v2xl": "Panache",
+                        "2z1nf": "Precise Strike",
+                        "41jmp": "Confident Finisher",
+                        "4sxx4": "Weapon Specialization",
+                        "7g9e4": "Vivacious Speed",
+                        "9bzuj": "Eternal Confidence",
+                        "begqu": "Resolve",
+                        "biz5f": "Improved Evasion",
+                        "i3ldz": "Greater Weapon Specialization",
+                        "jlyi1": "Swashbuckler's Style",
+                        "m4r06": "Stylish Tricks",
+                        "mh4q8": "Vigilant Senses",
+                        "mysbh": "Light Armor Mastery",
+                        "o2Jz5": "Stylish Combatant",
+                        "o4f3f": "Opportune Riposte",
+                        "qo5ao": "Weapon Expertise",
+                        "sltbp": "Exemplary Finisher",
+                        "t02dj": "Light Armor Expertise",
+                        "t8VSZ": "Fortitude Expertise",
+                        "xi59r": "Keen Flair",
+                        "yeomf": "Swashbuckler Expertise",
+                        "z4u6l": "Continuous Flair",
+                        "zwcsy": "Weapon Mastery"
+                    }
                 },
                 "Bon Mot": {
                     "name": "Bon Mot",
@@ -1910,6 +2159,27 @@
                         }
                     }
                 },
+                "Cleric": {
+                    "name": "Cleric",
+                    "grantedItems": {
+                        "765ut": "Second Doctrine",
+                        "7gkd0": "Divine Font",
+                        "AbLjR": "Reflex Expertise",
+                        "DeQbl": "Cleric Spellcasting",
+                        "GUa4t": "Resolute Faith",
+                        "QhM5T": "Perception Expertise",
+                        "ckmdj": "Fourth Doctrine",
+                        "cwo2e": "Deity",
+                        "ilsvf": "Doctrine",
+                        "oj8f7": "First Doctrine",
+                        "r47we": "Fifth Doctrine",
+                        "uzcka": "Third Doctrine",
+                        "vmpzh": "Miraculous Spell",
+                        "xe44z": "Divine Defense",
+                        "z2puy": "Final Doctrine",
+                        "zrd25": "Weapon Specialization"
+                    }
+                },
                 "Deity (Sarenrae)": {
                     "name": "Deity (Sarenrae)"
                 },
@@ -2119,7 +2389,10 @@
                     "description": "<p>You spent your early days in a religious monastery or cloister. You may have traveled out into the world to spread the message of your religion or because you cast away the teachings of your faith, but deep down, you'll always carry within you the lessons you learned.</p>\n<p>Choose two attribute boosts. One must be to <strong>Intelligence</strong> or <strong>Wisdom</strong>, and one is a free attribute boost.</p>\n<p>You're trained in the Religion skill and the Scribing Lore skill. You gain the @UUID[Compendium.pf2e.feats-srd.Item.x7EMZNMavris2aHY]{Student of the Canon} skill feat.</p>",
                     "trainedLore": [
                         "Scribing"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "1v9gz": "Student of the Canon"
+                    }
                 },
                 "Student of the Canon": {
                     "name": "Student of the Canon",
@@ -2170,7 +2443,25 @@
                 "Cleric": {
                     "name": "Cleric",
                     "description": "<p><em>Deities work their will upon the world in infinite ways, and you serve as one of their most stalwart mortal servants. Blessed with divine magic, you live the ideals of your faith, adorn yourself with the symbols of your church, and train diligently to wield your deity's favored weapon. Your spells might protect and heal your allies, or they might punish foes and enemies of your faith, as your deity wills. Yours is a life of devotion, spreading the teachings of your faith through both word and deed.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.N4ABcd6CcCbqmw3x]{Cleric}</em></p>",
-                    "otherAttack": "Deity's favored weapon"
+                    "otherAttack": "Deity's favored weapon",
+                    "grantedItems": {
+                        "365ut": "Deity",
+                        "4eQbl": "Cleric Spellcasting",
+                        "5lsvf": "Doctrine",
+                        "6j8f7": "First Doctrine",
+                        "7gkd0": "Divine Font",
+                        "Awo2e": "Second Doctrine",
+                        "BhM5T": "Perception Expertise",
+                        "Czcka": "Third Doctrine",
+                        "GUa4t": "Resolute Faith",
+                        "abLjR": "Reflex Expertise",
+                        "ckmdj": "Fourth Doctrine",
+                        "de44z": "Divine Defense",
+                        "r47we": "Fifth Doctrine",
+                        "vrd25": "Weapon Specialization",
+                        "x2puy": "Final Doctrine",
+                        "zmpzh": "Miraculous Spell"
+                    }
                 },
                 "Deity (Sarenrae)": {
                     "name": "Deity (Sarenrae)",
@@ -2504,7 +2795,10 @@
                     "description": "<p>Through an education in the arts or sheer dogged practice, you learned to entertain crowds. You might have been an actor, a dancer, a musician, a street magician, or any other sort of performer.</p>\n<p>Choose two attribute boosts. One must be to <strong>Dexterity</strong> or <strong>Charisma</strong>, and one is a free attribute boost.</p>\n<p>You're trained in the Performance skill and the Theater Lore skill. You gain the @UUID[Compendium.pf2e.feats-srd.Item.7LB00jkh6JaJr3vS]{Fascinating Performance} skill feat.</p>",
                     "trainedLore": [
                         "Theater Lore"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "q8t33": "Fascinating Performance"
+                    }
                 },
                 "Fascinating Performance": {
                     "name": "Fascinating Performance",
@@ -2555,11 +2849,33 @@
                 },
                 "Bard": {
                     "name": "Bard",
-                    "description": "<p><em>You are a master of artistry, a scholar of hidden secrets, and a captivating persuader. Using powerful performances, you influence minds and elevate souls to new levels of heroics. You might use your powers to become a charismatic leader, or perhaps you might instead be a counselor, manipulator, scholar, scoundrel, or virtuoso. While your versatility leads some to consider you a beguiling ne'er-do-well and a jack-of-all-trades, it's dangerous to dismiss you as a master of none.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.Tz0NWVqhZyt8EyUV]{Bard}</em></p>"
+                    "description": "<p><em>You are a master of artistry, a scholar of hidden secrets, and a captivating persuader. Using powerful performances, you influence minds and elevate souls to new levels of heroics. You might use your powers to become a charismatic leader, or perhaps you might instead be a counselor, manipulator, scholar, scoundrel, or virtuoso. While your versatility leads some to consider you a beguiling ne'er-do-well and a jack-of-all-trades, it's dangerous to dismiss you as a master of none.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.Tz0NWVqhZyt8EyUV]{Bard}</em></p>",
+                    "grantedItems": {
+                        "06b94": "Expert Spellcaster",
+                        "1da3z": "Master Spellcaster",
+                        "1qqwt": "Weapon Specialization",
+                        "81u6r": "Magnum Opus",
+                        "BNZ4O": "Spell Repertoire",
+                        "JXCPj": "Legendary Spellcaster",
+                        "U3WYY": "Performer's Heart",
+                        "UKinY": "Reflex Expertise",
+                        "aqv5W": "Perception Mastery",
+                        "en1lf": "Composition Spells",
+                        "f4w3H": "Signature Spells",
+                        "iUrjR": "Fortitude Expertise",
+                        "oyw8v": "Muses",
+                        "q84eq": "Light Armor Expertise",
+                        "qev30": "Bard Spellcasting",
+                        "rQJDP": "Greater Performer's Heart",
+                        "yjn5p": "Bard Weapon Expertise"
+                    }
                 },
                 "Halfling": {
                     "name": "Halfling",
-                    "description": "<p><em>Claiming no place as their own, halflings control few settlements larger than villages. Instead, they frequently live among humans within the walls of larger cities, carving out small communities alongside taller folk. Many halflings lead perfectly fulfilling lives in the shadows of their larger neighbors, while others prefer a nomadic existence, traveling the world and taking advantage of opportunities and adventures as they come.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.voI7uPS9vsG74JIn]{Halfling}</em></p>"
+                    "description": "<p><em>Claiming no place as their own, halflings control few settlements larger than villages. Instead, they frequently live among humans within the walls of larger cities, carving out small communities alongside taller folk. Many halflings lead perfectly fulfilling lives in the shadows of their larger neighbors, while others prefer a nomadic existence, traveling the world and taking advantage of opportunities and adventures as they come.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.voI7uPS9vsG74JIn]{Halfling}</em></p>",
+                    "grantedItems": {
+                        "3084v": "Keen Eyes"
+                    }
                 },
                 "Keen Eyes": {
                     "name": "Keen Eyes",
@@ -3260,6 +3576,32 @@
                 "Legal Lore": {
                     "name": "Legal Lore"
                 },
+                "Investigator": {
+                    "name": "Investigator",
+                    "grantedItems": {
+                        "0abc3": "Deductive Improvisation",
+                        "3ss71": "Evasion",
+                        "71q10": "Incredible Senses",
+                        "Kk3kL": "Fortitude Expertise",
+                        "fofuw": "On the Case",
+                        "gvvwp": "Weapon Mastery",
+                        "j15np": "Weapon Expertise",
+                        "lqbki": "Keen Recollection",
+                        "ly271": "Vigilant Senses",
+                        "mb94u": "Light Armor Mastery (Level 19)",
+                        "o89io": "Methodology",
+                        "oktpj": "Investigator Expertise",
+                        "qwerc": "Master Detective",
+                        "rz4r2": "Greater Weapon Specialization (Level 15)",
+                        "sesh2": "Greater Resolve",
+                        "skjy3": "Devise a Stratagem",
+                        "u3nsr": "Strategic Strike",
+                        "vv9fi": "Skillful Lessons",
+                        "vxchn": "Light Armor Expertise",
+                        "xvwjc": "Weapon Specialization",
+                        "y1tah": "Resolve"
+                    }
+                },
                 "Pursue a Lead": {
                     "name": "Pursue a Lead",
                     "description": "<p><strong>Frequency</strong> once per 10 minutes</p><hr /><p>You name one detail you've identified that you think is part of a larger mystery, then spend 1 minute examining it. The detail is typically either obvious or something you've already discovered using Recall Knowledge, @UUID[Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw]{Sense Motive}, Gather Information, or a similar action. After the minute passes, the GM either confirms there's a larger mystery or tells you there's nothing more to learn (the detail is inconsequential or you know all the information already). If there is in fact a larger mystery at play, you can't Pursue a Lead again for 10 minutes, but you can choose to open an investigation. To do so, define the question at the heart of the mystery, such as \"Where has the priceless work of art that was supposed to hang here been taken?\" or \"Who or what killed this priest?\" Work with your GM to refine the question if need be. You can also give your investigation a name to better keep track of it (such as \"The Case of the Cheated Goblin\" or \"The Skinsaw Murders\").</p>\n<p><strong>Investigation Bonus</strong> Whenever you attempt a Perception check or skill check to attempt to get closer to answering the question at the heart of an active investigation, you gain a +1 circumstance bonus to the check. The exact checks this applies to depend on the actions you use to investigate and are determined by the GM, but checks to investigate are typically Perception checks or skill checks that use Intelligence, Wisdom, or Charisma.</p>\n<p><strong>Active Investigations</strong> You can maintain two active investigations at a time. If you Pursue another Lead after that, the case must be different from any of your current investigations (as far as you are aware), and you give up on a current investigation of your choice. Once you've given up pursuit of an investigation, you can't Pursue a Lead into it again until after the next time you make your daily preparations.</p>\n<p><strong>Solving an Investigation</strong> If you answer the question at the heart of your investigation, the GM tells you that you've done so. You don't lose the bonus or other benefits until you choose to close the investigation by Pursuing a Lead again or voluntarily Dismissing it. If what you discover points to an even larger mystery, you can work with the GM to adapt the question and name of the investigation to the new information.</p>"
@@ -3289,6 +3631,32 @@
                 "Healer's Toolkit": {
                     "name": "Healer's Toolkit",
                     "description": "<p>This kit of bandages, herbs, and suturing tools is necessary for Medicine checks to @UUID[Compendium.pf2e.actionspf2e.Item.MHLuKy4nQO2Z4Am1]{Administer First Aid}, @UUID[Compendium.pf2e.actionspf2e.Item.TC7OcDa7JlWbqMaN]{Treat Disease}, @UUID[Compendium.pf2e.actionspf2e.Item.KjoCEEmPGTeFE4hh]{Treat Poison}, or @UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{Treat Wounds}. If you wear your healer's toolkit, you can draw and replace it as part of the action that uses it.</p>"
+                },
+                "Investigator": {
+                    "name": "Investigator",
+                    "grantedItems": {
+                        "0abc3": "Deductive Improvisation",
+                        "3ss71": "Evasion",
+                        "71q10": "Incredible Senses",
+                        "Kk3kL": "Fortitude Expertise",
+                        "fofuw": "On the Case",
+                        "gvvwp": "Weapon Mastery",
+                        "j15np": "Weapon Expertise",
+                        "lqbki": "Keen Recollection",
+                        "ly271": "Vigilant Senses",
+                        "mb94u": "Light Armor Mastery (Level 19)",
+                        "o89io": "Methodology",
+                        "oktpj": "Investigator Expertise",
+                        "qwerc": "Master Detective",
+                        "rz4r2": "Greater Weapon Specialization (Level 15)",
+                        "sesh2": "Greater Resolve",
+                        "skjy3": "Devise a Stratagem",
+                        "u3nsr": "Strategic Strike",
+                        "vv9fi": "Skillful Lessons",
+                        "vxchn": "Light Armor Expertise",
+                        "xvwjc": "Weapon Specialization",
+                        "y1tah": "Resolve"
+                    }
                 },
                 "Pursue a Lead": {
                     "name": "Pursue a Lead",
@@ -3330,6 +3698,32 @@
                 "Healer's Toolkit": {
                     "name": "Healer's Toolkit",
                     "description": "<p>This kit of bandages, herbs, and suturing tools is necessary for Medicine checks to @UUID[Compendium.pf2e.actionspf2e.Item.MHLuKy4nQO2Z4Am1]{Administer First Aid}, @UUID[Compendium.pf2e.actionspf2e.Item.TC7OcDa7JlWbqMaN]{Treat Disease}, @UUID[Compendium.pf2e.actionspf2e.Item.KjoCEEmPGTeFE4hh]{Treat Poison}, or @UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{Treat Wounds}. If you wear your healer's toolkit, you can draw and replace it as part of the action that uses it.</p>"
+                },
+                "Investigator": {
+                    "name": "Investigator",
+                    "grantedItems": {
+                        "0abc3": "Deductive Improvisation",
+                        "3ss71": "Evasion",
+                        "71q10": "Incredible Senses",
+                        "Kk3kL": "Fortitude Expertise",
+                        "fofuw": "On the Case",
+                        "gvvwp": "Weapon Mastery",
+                        "j15np": "Weapon Expertise",
+                        "lqbki": "Keen Recollection",
+                        "ly271": "Vigilant Senses",
+                        "mb94u": "Light Armor Mastery (Level 19)",
+                        "o89io": "Methodology",
+                        "oktpj": "Investigator Expertise",
+                        "qwerc": "Master Detective",
+                        "rz4r2": "Greater Weapon Specialization (Level 15)",
+                        "sesh2": "Greater Resolve",
+                        "skjy3": "Devise a Stratagem",
+                        "u3nsr": "Strategic Strike",
+                        "vv9fi": "Skillful Lessons",
+                        "vxchn": "Light Armor Expertise",
+                        "xvwjc": "Weapon Specialization",
+                        "y1tah": "Resolve"
+                    }
                 },
                 "Pursue a Lead": {
                     "name": "Pursue a Lead",
@@ -3555,7 +3949,27 @@
                 },
                 "Monk": {
                     "name": "Monk",
-                    "description": "<p><em>The strength of your fist flows from your mind and spirit. You seek perfection-honing your body into a flawless instrument and your mind into an orderly bastion of wisdom. You're a fierce combatant renowned for martial arts skills and combat stances that grant you unique fighting moves. While the challenge of mastering many fighting styles drives you to great heights, you also enjoy meditating on philosophical questions and discovering new ways to obtain peace and enlightenment.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.hGKd722Kn4ZxIOJs]{Monk}</em></p>"
+                    "description": "<p><em>The strength of your fist flows from your mind and spirit. You seek perfection-honing your body into a flawless instrument and your mind into an orderly bastion of wisdom. You're a fierce combatant renowned for martial arts skills and combat stances that grant you unique fighting moves. While the challenge of mastering many fighting styles drives you to great heights, you also enjoy meditating on philosophical questions and discovering new ways to obtain peace and enlightenment.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.hGKd722Kn4ZxIOJs]{Monk}</em></p>",
+                    "grantedItems": {
+                        "1fw9s": "Mystic Strikes",
+                        "2yqet": "Weapon Specialization",
+                        "3ohvk": "Second Path to Perfection",
+                        "4ru9g": "Greater Weapon Specialization (Level 15)",
+                        "8tl8t": "Incredible Movement",
+                        "ai4sq": "Expert Strikes",
+                        "c8q3r": "Flurry of Blows",
+                        "dZCTM": "Perception Expertise",
+                        "dzcvw": "Graceful Legend",
+                        "iqbky": "Powerful Fist",
+                        "k3mxz": "Graceful Mastery",
+                        "t4zic": "Monk Expertise",
+                        "udbeu": "Metal Strikes",
+                        "xcxpa": "Adamantine Strikes",
+                        "z0s0v": "Path to Perfection",
+                        "zeyz5": "Perfected Form",
+                        "zgtbz": "Third Path to Perfection",
+                        "zl9gg": "Master Strikes"
+                    }
                 },
                 "Flurry of Blows": {
                     "name": "Flurry of Blows",
@@ -3941,7 +4355,10 @@
                     "description": "<p>Traveling far and wide, you picked up basic tactics for surviving on the road and in unknown lands, getting by with few supplies and even fewer comforts. As an adventurer, you travel still, often into even more dangerous places.</p>\n<p>Choose two ability boosts. One must be to <strong>Constitution</strong> or <strong>Wisdom</strong>, and one is a free ability boost.</p>\n<p>You're trained in the Survival skill and a Lore skill related to one terrain you traveled in (such as Desert Lore or Swamp Lore). You gain the @UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]{Assurance} skill feat with Survival.</p>",
                     "trainedLore": [
                         "<Terrain> Lore"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "dbply": "Assurance"
+                    }
                 },
                 "Arcane Spontaneous Spells": {
                     "name": "Arcane Spontaneous Spells"
@@ -3962,6 +4379,28 @@
                 },
                 "Assurance (Survival)": {
                     "name": "Assurance (Survival)"
+                },
+                "Sorcerer": {
+                    "name": "Sorcerer",
+                    "grantedItems": {
+                        "2dihl": "Spell Repertoire",
+                        "7Odcm": "Reflex Expertise",
+                        "7nvmf": "Bloodline Paragon",
+                        "LS8SS": "Majestic Will",
+                        "bd6fU": "Perception Expertise",
+                        "ds47l": "Weapon Expertise",
+                        "erm0v": "Expert Spellcaster",
+                        "i4R73": "Sorcerous Potency",
+                        "i55qe": "Weapon Specialization",
+                        "jx0fg": "Sorcerer Spellcasting",
+                        "pryw9": "Signature Spells",
+                        "q2jao": "Defensive Robes",
+                        "q8nk5": "Legendary Spellcaster",
+                        "qimsg": "Bloodline",
+                        "r346v": "Bloodline Spells",
+                        "tr1s2": "Magical Fortitude",
+                        "zmu64": "Master Spellcaster"
+                    }
                 },
                 "Spell Repertoire": {
                     "name": "Spell Repertoire",
@@ -3987,7 +4426,10 @@
                     "description": "<p>Traveling far and wide, you picked up basic tactics for surviving on the road and in unknown lands, getting by with few supplies and even fewer comforts. As an adventurer, you travel still, often into even more dangerous places.</p>\n<p>Choose two ability boosts. One must be to <strong>Constitution</strong> or <strong>Wisdom</strong>, and one is a free ability boost.</p>\n<p>You're trained in the Survival skill and a Lore skill related to one terrain you traveled in (such as Desert Lore or Swamp Lore). You gain the @UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]{Assurance} skill feat with Survival.</p>",
                     "trainedLore": [
                         "<Terrain> Lore"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "dbply": "Assurance"
+                    }
                 },
                 "Arcane Spontaneous Spells": {
                     "name": "Arcane Spontaneous Spells"
@@ -4012,6 +4454,28 @@
                 "Sure Strike": {
                     "name": "Sure Strike",
                     "description": "<p>A glimpse into the future ensures your next blow strikes true. The next time you make an attack roll before the end of your turn, roll the attack twice and use the better result. The attack ignores circumstance penalties to the attack roll and any flat check required due to the target being @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Concealed} or @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Hidden}.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.fpGDAz2v5PG0zUSl]{Spell Effect: Sure Strike}</p>"
+                },
+                "Sorcerer": {
+                    "name": "Sorcerer",
+                    "grantedItems": {
+                        "2dihl": "Spell Repertoire",
+                        "7Odcm": "Reflex Expertise",
+                        "7nvmf": "Bloodline Paragon",
+                        "LS8SS": "Majestic Will",
+                        "bd6fU": "Perception Expertise",
+                        "ds47l": "Weapon Expertise",
+                        "erm0v": "Expert Spellcaster",
+                        "i4R73": "Sorcerous Potency",
+                        "i55qe": "Weapon Specialization",
+                        "jx0fg": "Sorcerer Spellcasting",
+                        "pryw9": "Signature Spells",
+                        "q2jao": "Defensive Robes",
+                        "q8nk5": "Legendary Spellcaster",
+                        "qimsg": "Bloodline",
+                        "r346v": "Bloodline Spells",
+                        "tr1s2": "Magical Fortitude",
+                        "zmu64": "Master Spellcaster"
+                    }
                 },
                 "Spell Repertoire": {
                     "name": "Spell Repertoire",
@@ -4045,7 +4509,10 @@
                     "description": "<p>Traveling far and wide, you picked up basic tactics for surviving on the road and in unknown lands, getting by with few supplies and even fewer comforts. As an adventurer, you travel still, often into even more dangerous places.</p>\n<p>Choose two ability boosts. One must be to <strong>Constitution</strong> or <strong>Wisdom</strong>, and one is a free ability boost.</p>\n<p>You're trained in the Survival skill and a Lore skill related to one terrain you traveled in (such as Desert Lore or Swamp Lore). You gain the @UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]{Assurance} skill feat with Survival.</p>",
                     "trainedLore": [
                         "<Terrain> Lore"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "dbply": "Assurance"
+                    }
                 },
                 "UD5ZQji3i6eC98xO": {
                     "name": "Arcane Spontaneous Spells"
@@ -4074,6 +4541,28 @@
                 "Sure Strike": {
                     "name": "Sure Strike",
                     "description": "<p>A glimpse into the future ensures your next blow strikes true. The next time you make an attack roll before the end of your turn, roll the attack twice and use the better result. The attack ignores circumstance penalties to the attack roll and any flat check required due to the target being @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Concealed} or @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Hidden}.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.fpGDAz2v5PG0zUSl]{Spell Effect: Sure Strike}</p>"
+                },
+                "Sorcerer": {
+                    "name": "Sorcerer",
+                    "grantedItems": {
+                        "2dihl": "Spell Repertoire",
+                        "7Odcm": "Reflex Expertise",
+                        "7nvmf": "Bloodline Paragon",
+                        "LS8SS": "Majestic Will",
+                        "bd6fU": "Perception Expertise",
+                        "ds47l": "Weapon Expertise",
+                        "erm0v": "Expert Spellcaster",
+                        "i4R73": "Sorcerous Potency",
+                        "i55qe": "Weapon Specialization",
+                        "jx0fg": "Sorcerer Spellcasting",
+                        "pryw9": "Signature Spells",
+                        "q2jao": "Defensive Robes",
+                        "q8nk5": "Legendary Spellcaster",
+                        "qimsg": "Bloodline",
+                        "r346v": "Bloodline Spells",
+                        "tr1s2": "Magical Fortitude",
+                        "zmu64": "Master Spellcaster"
+                    }
                 },
                 "Spell Repertoire": {
                     "name": "Spell Repertoire",
@@ -4328,6 +4817,12 @@
                 "Warfare Lore": {
                     "name": "Warfare Lore"
                 },
+                "Farmhand": {
+                    "name": "Farmhand",
+                    "grantedItems": {
+                        "00b8b": "Assurance"
+                    }
+                },
                 "Assurance (Athletics)": {
                     "name": "Assurance (Athletics)"
                 },
@@ -4371,6 +4866,12 @@
                 "Skilled Human (Intimidation)": {
                     "name": "Skilled Human (Intimidation)"
                 },
+                "Farmhand": {
+                    "name": "Farmhand",
+                    "grantedItems": {
+                        "00b8b": "Assurance"
+                    }
+                },
                 "Assurance (Athletics)": {
                     "name": "Assurance (Athletics)"
                 },
@@ -4406,6 +4907,12 @@
                 },
                 "Skilled Human (Intimidation)": {
                     "name": "Skilled Human (Intimidation)"
+                },
+                "Farmhand": {
+                    "name": "Farmhand",
+                    "grantedItems": {
+                        "00b8b": "Assurance"
+                    }
                 },
                 "Assurance (Athletics)": {
                     "name": "Assurance (Athletics)"
@@ -4457,7 +4964,10 @@
                     "description": "<p>With a strong back and an understanding of seasonal cycles, you tilled the land and tended crops. Your farm could have been razed by invaders, you could have lost the family tying you to the land, or you might have simply tired of the drudgery, but at some point, you became an adventurer.</p>\n<p>Choose two attribute boosts. One must be to <strong>Constitution</strong> or <strong>Wisdom</strong>, and one is a free attribute boost.</p>\n<p>You're trained in the Athletics skill and the Farming Lore skill. You gain the @UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]{Assurance} skill feat with Athletics.</p>",
                     "trainedLore": [
                         "Farming Lore"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "00b8b": "Assurance"
+                    }
                 },
                 "Assurance (Athletics)": {
                     "name": "Assurance (Athletics)",
@@ -4470,7 +4980,25 @@
                 },
                 "Fighter": {
                     "name": "Fighter",
-                    "description": "<p><em>Fighting for honor, greed, loyalty, or simply the thrill of battle, you are an undisputed master of weaponry and combat techniques. You combine your actions through clever combinations of opening moves, finishing strikes, and counterattacks whenever your foes are unwise enough to drop their guard. Whether you are a knight, mercenary, sharpshooter, or blade master, you have honed your martial skills into an art form and perform devastating critical attacks on your enemies.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.HZbrRRVzW7w17L2W]{Fighter}</em></p>"
+                    "description": "<p><em>Fighting for honor, greed, loyalty, or simply the thrill of battle, you are an undisputed master of weaponry and combat techniques. You combine your actions through clever combinations of opening moves, finishing strikes, and counterattacks whenever your foes are unwise enough to drop their guard. Whether you are a knight, mercenary, sharpshooter, or blade master, you have honed your martial skills into an art form and perform devastating critical attacks on your enemies.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.HZbrRRVzW7w17L2W]{Fighter}</em></p>",
+                    "grantedItems": {
+                        "0c3e5": "Weapon Legend",
+                        "2jey6": "Fighter Expertise",
+                        "9c5ay": "Armor Expertise",
+                        "EYY9w": "Reactive Strike",
+                        "Yo8rt": "Tempered Reflexes",
+                        "e1e4m": "Shield Block",
+                        "eDncW": "Battle Hardened",
+                        "enizk": "Improved Flexibility",
+                        "ij943": "Battlefield Surveyor",
+                        "lakjk": "Bravery",
+                        "q0xyz": "Armor Mastery",
+                        "txlgu": "Combat Flexibility",
+                        "u1d1r": "Weapon Specialization",
+                        "u8k07": "Fighter Weapon Mastery",
+                        "uKeq1": "Greater Weapon Specialization",
+                        "x98c2": "Versatile Legend"
+                    }
                 },
                 "9PnjiGVZxHtLSBA2": {
                     "name": "Reactive Strike",
@@ -4605,7 +5133,11 @@
             "tokenName": "Whirp",
             "items": {
                 "Prototype Construct": {
-                    "name": "Prototype Construct"
+                    "name": "Prototype Construct",
+                    "grantedItems": {
+                        "qmtw9": "Unarmed Strike 1",
+                        "v1ive": "Unarmed Strike 2"
+                    }
                 },
                 "Construct Companion": {
                     "name": "Construct Companion"
@@ -4629,7 +5161,11 @@
             "tokenName": "Whirp",
             "items": {
                 "Prototype Construct": {
-                    "name": "Prototype Construct"
+                    "name": "Prototype Construct",
+                    "grantedItems": {
+                        "qmtw9": "Unarmed Strike 1",
+                        "v1ive": "Unarmed Strike 2"
+                    }
                 },
                 "Construct Companion": {
                     "name": "Construct Companion"
@@ -4653,7 +5189,11 @@
             "tokenName": "Whirp",
             "items": {
                 "Prototype Construct": {
-                    "name": "Prototype Construct"
+                    "name": "Prototype Construct",
+                    "grantedItems": {
+                        "qmtw9": "Unarmed Strike 1",
+                        "v1ive": "Unarmed Strike 2"
+                    }
                 },
                 "Construct Companion": {
                     "name": "Construct Companion"

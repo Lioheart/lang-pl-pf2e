@@ -56,6 +56,13 @@
                     "path": "system.prerequisites.value",
                     "converter": "pf2eText"
                 },
+                "grantedItems": {
+                    "path": "system.items",
+                    "converter": "structured",
+                    "cardinality": "many",
+                    "container": "keyed",
+                    "valuePath": "name"
+                },
                 "heightening": {
                     "path": "system.heightening.levels",
                     "converter": "structured",
@@ -481,6 +488,29 @@
                 "Belt Pouch": {
                     "name": "Belt Pouch"
                 },
+                "Barbarian": {
+                    "name": "Barbarian",
+                    "grantedItems": {
+                        "23vme": "Greater Juggernaut",
+                        "3gwvw": "Brutality",
+                        "7jt77": "Medium Armor Expertise",
+                        "8ibv2": "Lightning Reflexes",
+                        "blnv0": "Heightened Senses",
+                        "e0sur": "Indomitable Will",
+                        "g3k30": "Quick Rage",
+                        "gfxqm": "Juggernaut",
+                        "ihbgk": "Devastator",
+                        "njgcl": "Greater Weapon Specialization (Barbarian)",
+                        "o4ypa": "Weapon Fury",
+                        "p941e": "Deny Advantage",
+                        "qh9xw": "Mighty Rage",
+                        "s5lxl": "Armor of Fury",
+                        "spb04": "Weapon Specialization",
+                        "tp5pg": "Raging Resistance",
+                        "uhbeo": "Instinct",
+                        "xvavy": "Rage"
+                    }
+                },
                 "Instinct": {
                     "name": "Instinct",
                     "description": "<p>You channel your rage through an instinct. You decide what your instinct means to you. It could be a creature or symbol beloved by your clan, or a purely internal source or filter of your rage, such as a belief, curse, heritage, or state of mind. Each instinct grants an instinct ability, plus more abilities you can gain via feats that list that instinct as a prerequisite. It also determines what damage you resist with raging resistance and, at higher levels, increases the additional damage you deal when you @UUID[Compendium.pf2e.classfeatures.Item.WZUCvxqbigXos1L9]{Rage}.</p>\n<p>Each instinct lists acts that are anathema to it. Whenever you perform such acts, you lose the instinct's abilities and any feats that list your instinct as a prerequisite until you spend 1 day of downtime re-centering yourself, though you keep all of your other barbarian abilities.</p>"
@@ -608,6 +638,29 @@
                 "Titan Wrestler": {
                     "name": "Titan Wrestler",
                     "description": "<p>You can attempt to @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Disarm}, @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Grapple}, @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Shove}, or @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Trip} creatures up to two sizes larger than you, or up to three sizes larger than you if you're legendary in Athletics.</p>"
+                },
+                "Barbarian": {
+                    "name": "Barbarian",
+                    "grantedItems": {
+                        "23vme": "Greater Juggernaut",
+                        "3gwvw": "Brutality",
+                        "7jt77": "Medium Armor Expertise",
+                        "8ibv2": "Lightning Reflexes",
+                        "blnv0": "Heightened Senses",
+                        "e0sur": "Indomitable Will",
+                        "g3k30": "Quick Rage",
+                        "gfxqm": "Juggernaut",
+                        "ihbgk": "Devastator",
+                        "njgcl": "Greater Weapon Specialization (Barbarian)",
+                        "o4ypa": "Weapon Fury",
+                        "p941e": "Deny Advantage",
+                        "qh9xw": "Mighty Rage",
+                        "s5lxl": "Armor of Fury",
+                        "spb04": "Weapon Specialization",
+                        "tp5pg": "Raging Resistance",
+                        "uhbeo": "Instinct",
+                        "xvavy": "Rage"
+                    }
                 },
                 "Instinct": {
                     "name": "Instinct",
@@ -2528,6 +2581,31 @@
                     "name": "Longsword",
                     "description": "<p>Longswords can be one-edged or two-edged swords. Their blades are heavy and they're between 3 and 4 feet in length.</p>"
                 },
+                "Ranger": {
+                    "name": "Ranger",
+                    "grantedItems": {
+                        "07lzm": "Masterful Hunter",
+                        "3k9vv": "Weapon Specialization",
+                        "7gij8": "Nature's Edge",
+                        "86ooy": "Trackless Step",
+                        "8er6c": "Incredible Senses",
+                        "9412w": "Medium Armor Expertise",
+                        "bhe5z": "Hunter's Edge",
+                        "bucqx": "Improved Evasion",
+                        "bv3vc": "Swift Prey",
+                        "djh8f": "Second Skin",
+                        "e3ees": "Juggernaut",
+                        "eekwl": "Evasion",
+                        "eha1f": "Greater Weapon Specialization (Level 15)",
+                        "iyqmb": "Wild Stride",
+                        "jhhhl": "Ranger Weapon Expertise",
+                        "lzbwg": "Vigilant Senses",
+                        "nvyh4": "Weapon Mastery",
+                        "q4kx8": "Iron Will",
+                        "s7kqn": "Hunt Prey",
+                        "upgl9": "Ranger Expertise"
+                    }
+                },
                 "Hunter's Edge": {
                     "name": "Hunter's Edge",
                     "description": "<p>You have trained for countless hours to become a skilled hunter and tracker, gaining an additional benefit when you Hunt Prey depending on the focus of your training. Choose one of the following hunter's edges:</p>\n<ul>\n<li>@UUID[Compendium.pf2e.classfeatures.Item.6v4Rj7wWfOH1882r]{Flurry}</li>\n<li>@UUID[Compendium.pf2e.classfeatures.Item.NBHyoTrI8q62uDsU]{Outwit}</li>\n<li>@UUID[Compendium.pf2e.classfeatures.Item.u6cBjqz2fiRBadBt]{Precision}</li>\n</ul>",
@@ -2632,6 +2710,31 @@
                 "Train Animal": {
                     "name": "Train Animal",
                     "description": "<p>You spend time teaching an animal to do a certain action. You can either select a basic action the animal already knows how to do (typically those listed in the Command an Animal action) or attempt to teach the animal a new basic action. The GM determines the DC of any check required and the amount of time the training takes (usually at least a week). It's usually impossible to teach an animal a trick that uses critical thinking. If you're expert, master, or legendary in Nature, you might be able to train more unusual creatures, at the GM's discretion.</p>\n<p><strong>Success</strong> The animal learns the action. If it was an action the animal already knew, you can Command the Animal to take that action without attempting a Nature check. If it was a new basic action, add that action to the actions the animal can take when Commanded, but you must still roll.</p>\n<p><strong>Failure</strong> The animal doesn't learn the trick.</p>"
+                },
+                "Ranger": {
+                    "name": "Ranger",
+                    "grantedItems": {
+                        "07lzm": "Masterful Hunter",
+                        "3k9vv": "Weapon Specialization",
+                        "7gij8": "Nature's Edge",
+                        "86ooy": "Trackless Step",
+                        "8er6c": "Incredible Senses",
+                        "9412w": "Medium Armor Expertise",
+                        "bhe5z": "Hunter's Edge",
+                        "bucqx": "Improved Evasion",
+                        "bv3vc": "Swift Prey",
+                        "djh8f": "Second Skin",
+                        "e3ees": "Juggernaut",
+                        "eekwl": "Evasion",
+                        "eha1f": "Greater Weapon Specialization (Level 15)",
+                        "iyqmb": "Wild Stride",
+                        "jhhhl": "Ranger Weapon Expertise",
+                        "lzbwg": "Vigilant Senses",
+                        "nvyh4": "Weapon Mastery",
+                        "q4kx8": "Iron Will",
+                        "s7kqn": "Hunt Prey",
+                        "upgl9": "Ranger Expertise"
+                    }
                 },
                 "Hunter's Edge": {
                     "name": "Hunter's Edge",
@@ -5161,6 +5264,32 @@
                     "name": "Fey Fellowship",
                     "description": "<p>Your enhanced fey connection affords you a warmer reception from creatures of the First World as well as tools to foil their tricks. You gain a +2 circumstance bonus to both Perception checks and saving throws against fey. In addition, whenever you meet a fey creature in a social situation, you can immediately attempt a Diplomacy check to Make an Impression on that creature rather than needing to converse for 1 minute. You take a -5 penalty to the check. If you fail, you can engage in 1 minute of conversation and attempt a new check at the end of that time rather than accepting the failure or critical failure result.</p>\n<p><strong>Special</strong> If you have the Glad-Hand skill feat, you don't take the penalty on your immediate Diplomacy check if the target is a fey.</p>"
                 },
+                "Alchemist": {
+                    "name": "Alchemist",
+                    "grantedItems": {
+                        "0btpz": "(Choice) Perpetual Infusions",
+                        "0q0he": "Alchemist Armor Expertise (Level 13)",
+                        "17vbv": "Alchemical Alacrity",
+                        "4bdrn": "Alchemy",
+                        "7rg3w": "Alchemist Armor Mastery",
+                        "b3ohx": "Research Field",
+                        "bdpgv": "Perpetual Potency",
+                        "bm730": "Alertness",
+                        "enfdl": "Weapon Specialization",
+                        "f4a0p": "Double Brew",
+                        "j5xnl": "Alchemical Weapon Expertise",
+                        "k4a5r": "Juggernaut",
+                        "l170j": "(Choice) Greater Field Discovery",
+                        "nmzo2": "Evasion",
+                        "plldb": "Alchemical Expertise",
+                        "t9bmz": "Formula Book",
+                        "u9it3": "Iron Will",
+                        "xtjxi": "Perpetual Perfection",
+                        "xzcdr": "Field Discovery",
+                        "yc9ak": "Powerful Alchemy",
+                        "yy1uz": "Alchemical Mastery"
+                    }
+                },
                 "Research Field": {
                     "name": "Research Field",
                     "description": "<p>Your inquiries into the alchemical nature of the universe have led you to focus on a particular field of research. You might have a degree from a scientific institute, correspond with other researchers in your field, or work as a genius loner. Choose a field of research.</p>\n<p>Your research field adds a number of formulas to your formula book; these are your signature items. When using a batch of infused reagents to create your signature items using advanced alchemy, you create three items instead of two. Each time you gain a level, you can swap one of your signature items with another formula in your formula book. This new signature item must be on your research field's list of possible signature items.</p>",
@@ -5350,6 +5479,32 @@
                 "Effect: Paizo Adjustment": {
                     "name": "Effect: Paizo Adjustment",
                     "description": "<p>This subtracts 1 to all attacks to match the values printed in the Kingmaker Companion Guide</p>"
+                },
+                "Alchemist": {
+                    "name": "Alchemist",
+                    "grantedItems": {
+                        "0btpz": "(Choice) Perpetual Infusions",
+                        "0q0he": "Alchemist Armor Expertise (Level 13)",
+                        "17vbv": "Alchemical Alacrity",
+                        "4bdrn": "Alchemy",
+                        "7rg3w": "Alchemist Armor Mastery",
+                        "b3ohx": "Research Field",
+                        "bdpgv": "Perpetual Potency",
+                        "bm730": "Alertness",
+                        "enfdl": "Weapon Specialization",
+                        "f4a0p": "Double Brew",
+                        "j5xnl": "Alchemical Weapon Expertise",
+                        "k4a5r": "Juggernaut",
+                        "l170j": "(Choice) Greater Field Discovery",
+                        "nmzo2": "Evasion",
+                        "plldb": "Alchemical Expertise",
+                        "t9bmz": "Formula Book",
+                        "u9it3": "Iron Will",
+                        "xtjxi": "Perpetual Perfection",
+                        "xzcdr": "Field Discovery",
+                        "yc9ak": "Powerful Alchemy",
+                        "yy1uz": "Alchemical Mastery"
+                    }
                 },
                 "Research Field": {
                     "name": "Research Field",
@@ -6185,7 +6340,26 @@
                 "Bard": {
                     "name": "Bard",
                     "description": "<p><em>You are a master of artistry, a scholar of hidden secrets, and a captivating persuader. Using powerful performances, you influence minds and elevate souls to new levels of heroics. You might use your powers to become a charismatic leader, or perhaps you might instead be a counselor, manipulator, scholar, scoundrel, or virtuoso. While your versatility leads some to consider you a beguiling ne'erdo- well and a jack-of-all-trades, it's dangerous to dismiss you as a master of none.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.Tz0NWVqhZyt8EyUV]{Bard}</em></p>",
-                    "otherAttack": "longsword, rapier, sap, shortbow, shortsword, and whip"
+                    "otherAttack": "longsword, rapier, sap, shortbow, shortsword, and whip",
+                    "grantedItems": {
+                        "06b94": "Expert Spellcaster",
+                        "1da3z": "Master Spellcaster",
+                        "1qqwt": "Weapon Specialization",
+                        "73fw3": "Vigilant Senses",
+                        "81u6r": "Magnum Opus",
+                        "9uoge": "Resolve",
+                        "ed5t5": "Spell Repertoire",
+                        "en1lf": "Composition Spells",
+                        "iipml": "Great Fortitude",
+                        "oitnf": "Signature Spells (Level 3)",
+                        "oyw8v": "Muses",
+                        "q84eq": "Light Armor Expertise",
+                        "qev30": "Bard Spellcasting",
+                        "qphik": "Greater Resolve",
+                        "tjlz3": "Lightning Reflexes",
+                        "usp0h": "Legendary Spellcaster (Level 19)",
+                        "yjn5p": "Bard Weapon Expertise"
+                    }
                 },
                 "Muses": {
                     "name": "Muses",
@@ -6390,7 +6564,26 @@
                 "Bard": {
                     "name": "Bard",
                     "description": "<p><em>You are a master of artistry, a scholar of hidden secrets, and a captivating persuader. Using powerful performances, you influence minds and elevate souls to new levels of heroics. You might use your powers to become a charismatic leader, or perhaps you might instead be a counselor, manipulator, scholar, scoundrel, or virtuoso. While your versatility leads some to consider you a beguiling ne'erdo- well and a jack-of-all-trades, it's dangerous to dismiss you as a master of none.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.Tz0NWVqhZyt8EyUV]{Bard}</em></p>",
-                    "otherAttack": "longsword, rapier, sap, shortbow, shortsword, and whip"
+                    "otherAttack": "longsword, rapier, sap, shortbow, shortsword, and whip",
+                    "grantedItems": {
+                        "06b94": "Expert Spellcaster",
+                        "1da3z": "Master Spellcaster",
+                        "1qqwt": "Weapon Specialization",
+                        "73fw3": "Vigilant Senses",
+                        "81u6r": "Magnum Opus",
+                        "9uoge": "Resolve",
+                        "ed5t5": "Spell Repertoire",
+                        "en1lf": "Composition Spells",
+                        "iipml": "Great Fortitude",
+                        "oitnf": "Signature Spells (Level 3)",
+                        "oyw8v": "Muses",
+                        "q84eq": "Light Armor Expertise",
+                        "qev30": "Bard Spellcasting",
+                        "qphik": "Greater Resolve",
+                        "tjlz3": "Lightning Reflexes",
+                        "usp0h": "Legendary Spellcaster (Level 19)",
+                        "yjn5p": "Bard Weapon Expertise"
+                    }
                 },
                 "Muses": {
                     "name": "Muses",
@@ -7293,7 +7486,29 @@
                 },
                 "Rogue": {
                     "name": "Rogue",
-                    "otherAttack": "Rapier, Sap, Shortbow, and Shortsword"
+                    "otherAttack": "Rapier, Sap, Shortbow, and Shortsword",
+                    "grantedItems": {
+                        "0kdn2": "Weapon Specialization",
+                        "1nwhg": "Weapon Tricks",
+                        "1zn3l": "Light Armor Mastery",
+                        "2xl4q": "Master Tricks",
+                        "4al2i": "Greater Weapon Specialization",
+                        "517c6": "Great Fortitude",
+                        "6ddtr": "Light Armor Expertise",
+                        "8tar0": "Incredible Senses",
+                        "cifjd": "Rogue Expertise",
+                        "e9ikq": "Sneak Attack",
+                        "g1dmk": "Improved Evasion",
+                        "hg9s4": "Slippery Mind",
+                        "i70zj": "Vigilant Senses",
+                        "nilrb": "Debilitating Strikes",
+                        "odz8x": "Rogue's Racket",
+                        "pfjze": "Double Debilitation",
+                        "qx6de": "Surprise Attack",
+                        "sjjee": "Deny Advantage",
+                        "thypm": "Master Strike",
+                        "xn3fx": "Evasion"
+                    }
                 },
                 "Rogue's Racket": {
                     "name": "Rogue's Racket",
@@ -7433,7 +7648,29 @@
                 },
                 "Rogue": {
                     "name": "Rogue",
-                    "otherAttack": "Rapier, Sap, Shortbow, and Shortsword"
+                    "otherAttack": "Rapier, Sap, Shortbow, and Shortsword",
+                    "grantedItems": {
+                        "0kdn2": "Weapon Specialization",
+                        "1nwhg": "Weapon Tricks",
+                        "1zn3l": "Light Armor Mastery",
+                        "2xl4q": "Master Tricks",
+                        "4al2i": "Greater Weapon Specialization",
+                        "517c6": "Great Fortitude",
+                        "6ddtr": "Light Armor Expertise",
+                        "8tar0": "Incredible Senses",
+                        "cifjd": "Rogue Expertise",
+                        "e9ikq": "Sneak Attack",
+                        "g1dmk": "Improved Evasion",
+                        "hg9s4": "Slippery Mind",
+                        "i70zj": "Vigilant Senses",
+                        "nilrb": "Debilitating Strikes",
+                        "odz8x": "Rogue's Racket",
+                        "pfjze": "Double Debilitation",
+                        "qx6de": "Surprise Attack",
+                        "sjjee": "Deny Advantage",
+                        "thypm": "Master Strike",
+                        "xn3fx": "Evasion"
+                    }
                 },
                 "Rogue's Racket": {
                     "name": "Rogue's Racket",
@@ -11123,7 +11360,10 @@
                     "description": "<p>Traveling far and wide, you picked up basic tactics for surviving on the road and in unknown lands, getting by with few supplies and even fewer comforts. As an adventurer, you travel still, often into even more dangerous places.</p>\n<p>Choose two ability boosts. One must be to <strong>Constitution</strong> or <strong>Wisdom</strong>, and one is a free ability boost.</p>\n<p>You're trained in the Survival skill and a Lore skill related to one terrain you traveled in (such as Desert Lore or Swamp Lore). You gain the @UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]{Assurance} skill feat with Survival.</p>",
                     "trainedLore": [
                         "<Terrain> Lore"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "dbply": "Assurance (Survival)"
+                    }
                 },
                 "Assurance (Survival)": {
                     "name": "Assurance (Survival)",
@@ -11201,6 +11441,28 @@
                     "name": "Healer's Blessing",
                     "description": "<p>Your words bless a creature with an enhanced connection to vitality energy. When the target regains Hit Points from a healing spell, it regains 2 additional Hit Points. The target regains additional Hit Points from healer's blessing only the first time it regains HP from a given healing spell, so a spell that heals the creature repeatedly over a duration would restore additional Hit Points only once.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> The additional healing increases by 2 HP.</p>"
                 },
+                "Cleric": {
+                    "name": "Cleric",
+                    "grantedItems": {
+                        "5ydlu": "Resolve",
+                        "765ut": "Second Doctrine",
+                        "7gkd0": "Divine Font",
+                        "ckmdj": "Fourth Doctrine",
+                        "cwo2e": "Deity",
+                        "dic6f": "Divine Spellcasting (Cleric)",
+                        "ilsvf": "Doctrine",
+                        "m28zo": "Anathema (Cleric)",
+                        "oj8f7": "First Doctrine",
+                        "ozqxv": "Alertness",
+                        "r47we": "Fifth Doctrine",
+                        "uzcka": "Third Doctrine",
+                        "vmpzh": "Miraculous Spell",
+                        "vpn62": "Lightning Reflexes",
+                        "xe44z": "Divine Defense",
+                        "z2puy": "Final Doctrine",
+                        "zrd25": "Weapon Specialization"
+                    }
+                },
                 "Deity (Sarenrae)": {
                     "name": "Deity (Sarenrae)",
                     "description": "<p>As a cleric, you are a mortal servitor of a deity you revere above all others. Information on deities can be found in the deities compendium, along with their alignments, areas of concern, and the benefits you get for being a cleric of that deity. Your alignment must be one allowed by your deity, as listed in their entry. Your deity grants you the trained proficiency rank in one skill and with the deity's favored weapon. If the favored weapon is uncommon, you also get access to that weapon.</p>\n<p>Your deity also adds spells to your spell list. You can prepare these just like you can any spell on the divine spell list, once you can prepare spells of their level as a cleric. Some of these spells aren't normally on the divine list, but they're divine spells if you prepare them this way.</p>"
@@ -11245,7 +11507,10 @@
                     "description": "<p>Traveling far and wide, you picked up basic tactics for surviving on the road and in unknown lands, getting by with few supplies and even fewer comforts. As an adventurer, you travel still, often into even more dangerous places.</p>\n<p>Choose two ability boosts. One must be to <strong>Constitution</strong> or <strong>Wisdom</strong>, and one is a free ability boost.</p>\n<p>You're trained in the Survival skill and a Lore skill related to one terrain you traveled in (such as Desert Lore or Swamp Lore). You gain the @UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]{Assurance} skill feat with Survival.</p>",
                     "trainedLore": [
                         "<Terrain> Lore"
-                    ]
+                    ],
+                    "grantedItems": {
+                        "dbply": "Assurance (Survival)"
+                    }
                 },
                 "Assurance (Survival)": {
                     "name": "Assurance (Survival)",
@@ -11427,6 +11692,28 @@
                 "Celestial Wings": {
                     "name": "Celestial Wings",
                     "description": "<p><strong>Frequency</strong> once per day</p>\n<hr />\n<p>With effort, you can call forth magical wings from your back, similar in appearance to those of your celestial forebears. These wings remain for 10 minutes. You gain a fly Speed equal to your Speed while you've manifested your wings.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.HfXGhXc9D120gvl5]{Effect: Divine Wings}</p>"
+                },
+                "Cleric": {
+                    "name": "Cleric",
+                    "grantedItems": {
+                        "5ydlu": "Resolve",
+                        "765ut": "Second Doctrine",
+                        "7gkd0": "Divine Font",
+                        "ckmdj": "Fourth Doctrine",
+                        "cwo2e": "Deity",
+                        "dic6f": "Divine Spellcasting (Cleric)",
+                        "ilsvf": "Doctrine",
+                        "m28zo": "Anathema (Cleric)",
+                        "oj8f7": "First Doctrine",
+                        "ozqxv": "Alertness",
+                        "r47we": "Fifth Doctrine",
+                        "uzcka": "Third Doctrine",
+                        "vmpzh": "Miraculous Spell",
+                        "vpn62": "Lightning Reflexes",
+                        "xe44z": "Divine Defense",
+                        "z2puy": "Final Doctrine",
+                        "zrd25": "Weapon Specialization"
+                    }
                 },
                 "Deity (Sarenrae)": {
                     "name": "Deity (Sarenrae)",
@@ -11723,6 +12010,27 @@
                     "name": "Quick Jump",
                     "description": "<p>You can use High Jump and Long Jump as a single action instead of 2 actions. If you do, you don't perform the initial Stride (nor do you fail if you don't Stride 10 feet).</p>"
                 },
+                "Fighter": {
+                    "name": "Fighter",
+                    "grantedItems": {
+                        "0c3e5": "Weapon Legend",
+                        "2jey6": "Fighter Expertise",
+                        "9c5ay": "Armor Expertise",
+                        "e1e4m": "Shield Block",
+                        "enizk": "Improved Flexibility",
+                        "ij943": "Battlefield Surveyor",
+                        "lakjk": "Bravery",
+                        "lphi1": "Juggernaut",
+                        "q0xyz": "Armor Mastery",
+                        "r6269": "Attack of Opportunity",
+                        "r6jbx": "Evasion",
+                        "txlgu": "Combat Flexibility",
+                        "u1d1r": "Weapon Specialization",
+                        "u8k07": "Fighter Weapon Mastery",
+                        "vis8d": "Greater Weapon Specialization (Level 15)",
+                        "x98c2": "Versatile Legend"
+                    }
+                },
                 "rVkFqfRdZmHY3Hz9": {
                     "name": "Attack of Opportunity"
                 },
@@ -11831,6 +12139,27 @@
                 "Effect: Paizo Adjustment": {
                     "name": "Effect: Paizo Adjustment",
                     "description": "<p>Changes composite shortbow to 1d8 base die instead of 1d6 and subtracts 2 damage to match the values printed in the Kingmaker Companion Guide</p>"
+                },
+                "Fighter": {
+                    "name": "Fighter",
+                    "grantedItems": {
+                        "0c3e5": "Weapon Legend",
+                        "2jey6": "Fighter Expertise",
+                        "9c5ay": "Armor Expertise",
+                        "e1e4m": "Shield Block",
+                        "enizk": "Improved Flexibility",
+                        "ij943": "Battlefield Surveyor",
+                        "lakjk": "Bravery",
+                        "lphi1": "Juggernaut",
+                        "q0xyz": "Armor Mastery",
+                        "r6269": "Attack of Opportunity",
+                        "r6jbx": "Evasion",
+                        "txlgu": "Combat Flexibility",
+                        "u1d1r": "Weapon Specialization",
+                        "u8k07": "Fighter Weapon Mastery",
+                        "vis8d": "Greater Weapon Specialization (Level 15)",
+                        "x98c2": "Versatile Legend"
+                    }
                 },
                 "mcSAEVmXgEtHXy5Z": {
                     "name": "Attack of Opportunity"
