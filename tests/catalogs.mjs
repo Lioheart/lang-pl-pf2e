@@ -4,10 +4,45 @@ import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { test } from "node:test";
+import { MODULE_ID } from "../scripts/common.js";
+import { canToggle, changeTranslation } from "../scripts/item-payload-language-toggle.js";
 
 const { BABELE_MODULE, FOUNDRY_APP, PF2E_JSON, ADDON_DOCUMENTS } = process.env;
 const file = (base, relative) => pathToFileURL(resolve(base, relative)).href;
 const read = async path => JSON.parse(await readFile(path, "utf8"));
+
+// Kopia przedmiotu po przeniesieniu z kompendium do świata.
+async function checkLanguages(id, doc, actual) {
+    const data = structuredClone(actual);
+    data._stats ??= {};
+    data._stats.compendiumSource = `Compendium.${id}.Item.${doc._id}`;
+    const item = {
+        ...data, _source: data, isOwner: true,
+        toObject: () => structuredClone(data),
+        async update(changes) {
+            for (const [path, value] of Object.entries(changes)) foundry.utils.setProperty(data, path, value);
+        }
+    };
+    const description = doc.system.description?.value;
+    const status = doc.system.identification?.status;
+    if (doc.system.unidentified === true || (status && status !== "identified")) {
+        assert.equal(canToggle(item), false, doc.name);
+        return false;
+    }
+    if (!canToggle(item)) {
+        if (description?.trim()) assert.equal(actual.system.description.value, description, doc.name);
+        return false;
+    }
+    await changeTranslation(item);
+    assert.equal(data.flags[MODULE_ID]?.lang, "en", doc.name);
+    assert.equal(data.name, actual.name, doc.name);
+    if (description?.trim()) assert.equal(data.system.description.value, description, doc.name);
+    await changeTranslation(item);
+    assert.equal(data.flags[MODULE_ID].lang, "pl", doc.name);
+    assert.deepEqual(data.system, actual.system, doc.name);
+    assert.deepEqual(data.effects, actual.effects, doc.name);
+    return true;
+}
 
 test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
     skip: !BABELE_MODULE || !FOUNDRY_APP || !PF2E_JSON
@@ -39,14 +74,28 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
         for (const line of raw.trim().split("\n")) inputs.push({ ...JSON.parse(line), root: "../lang-pl-addons-pf2e/translation_addons" });
     }
     game.packs = new Map(inputs.map(({ id, meta }) => [id, { documentName: meta.type }]));
+    game.settings = { get: module => module === MODULE_ID };
+    globalThis.ui = { notifications: { info() {}, warn: assert.fail, error: assert.fail } };
+    foundry.utils.getRoute = path => path;
+    globalThis.fetch = async path => ({
+        ok: true, json: () => read(new URL(path.replace(`modules/${MODULE_ID}/`, "../"), import.meta.url))
+    });
     const groups = new Map();
     const failures = [];
     let count = 0;
+    let cycles = 0;
     for (const { id, meta, root, docs: embedded } of inputs) {
         const catalog = await read(new URL(`../${root}/pl/compendium/${id}.json`, import.meta.url));
         const bestiary = root === "lang" && catalog.mapping?.publicNotes;
         const docs = embedded ?? await read(resolve(PF2E_JSON, meta.path + ".json"));
         const pack = new MappedCompendium({ ...meta, id }, catalog, { documentMappings, language: "pl" });
+        game.babele = {
+            documentMappings,
+            mappedCompendiumFor: key => key === id ? pack : null,
+            rollbackDocument: (type, data, options) => engine.rollbackDocument(type, data, {
+                documentMappings, runtime: { currentCompendium: pack }, ...options
+            })
+        };
         const glossaryUI = id === "pf2e.bestiary-ability-glossary-srd"
             ? await read(new URL("../lang/pl/pl.json", import.meta.url)) : null;
         const familyUI = id === "pf2e.bestiary-family-ability-glossary"
@@ -57,6 +106,9 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
             assert.ok(entry, `${id}.${doc.name}`);
             const actual = pack.translate(doc);
             count++;
+            if (meta.type === "Item" && doc.system && actual.flags?.babele?.originalPayload) {
+                if (await checkLanguages(id, doc, actual)) cycles++;
+            }
             const check = (key, value, expected) => {
                 if (expected !== undefined && value !== expected) {
                     const error = id + "." + key;
@@ -217,7 +269,7 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
             }
         }
     }
-    console.log("Dokumenty", count, "kompendia", inputs.length);
+    console.log("Dokumenty", count, "kompendia", inputs.length, "przełączenia PL → EN → PL", cycles);
     if (failures.length) console.log(failures, [...groups]);
     assert.equal(failures.length, 0);
 });

@@ -15,13 +15,15 @@ Polskie tłumaczenie systemu działa samodzielnie z Babele. Do tłumaczenia inte
 ## Działanie w grze
 
 - **Nazwa oryginalna** pokazuje nazwę angielską na kartach przedmiotów, BN-ów, zagrożeń i pojazdów, jeśli Babele ją zapisało.
-- **PL / EN** na edytowalnym przedmiocie przełącza treść według [wzorca z tłumaczenia D&D 5e](https://github.com/Lioheart/lang-pl-dnd5/blob/main/scripts/item-payload-language-toggle.js). Zachowuje główną nazwę, a przed przełączeniem na EN zapisuje zmieniane teksty w polskiej wersji. Powrót do PL odtwarza tę kopię. Przycisk omija kompendia oraz niezidentyfikowane przedmioty.
-- **Odśwież tłumaczenie** pobiera teksty aktora i rozpoznanych przedmiotów z kompendium. Może zastąpić lokalne opisy. Opcja zmiany nazw aktora i żetonów na oglądanej scenie jest domyślnie wyłączona i wymaga uprawnień MG.
-- **Zaklęcia** zachowują kody czasu i zasięgu używane przez PF2e. Skrypt uzupełnia glify akcji, podpowiedzi i polskie etykiety, także w przeglądarce kompendiów.
+- **PL / EN** na edytowalnym przedmiocie przełącza treść według [wzorca z tłumaczenia D&D 5e](https://github.com/Lioheart/lang-pl-dnd5/blob/main/scripts/item-payload-language-toggle.js). Zachowuje główną nazwę, a przed przełączeniem na EN zapisuje zmieniane teksty w polskiej wersji. Powrót do PL odtwarza tę kopię. Przycisk omija kompendia i niezidentyfikowane przedmioty. Jeśli teksty zapisane przez Babele są identyczne z treścią karty, przycisk się nie pojawia.
+- **Odśwież tłumaczenie** pobiera teksty aktora i rozpoznanych przedmiotów z kompendium, w tym opisy umiejętności, etykiety reguł i warianty zaklęć. Może zastąpić lokalne opisy. Pomija przedmioty niezidentyfikowane i przełączone na EN. Zmiana nazw aktora i jego żetonów na oglądanej scenie jest domyślnie wyłączona i wymaga uprawnień MG. Jeśli kompendium podaje osobną nazwę żetonu, moduł ją zachowuje.
+- **Zaklęcia** zachowują kody czasu i zasięgu używane przez PF2e. Skrypt uzupełnia glify akcji i polskie etykiety na kartach, w oknie przygotowania zaklęć, na czacie i w filtrach przeglądarki kompendiów.
 - **Drużyna i pauza** korzystają z grafiki oryginalnego tłumaczenia. Podmiana ikony obejmuje tylko domyślny obraz PF2e. Przy uruchomieniu świata zapisuje ją aktywny MG. W ustawieniach można pozostawić obsługę grafiki pauzy modułowi Workbench lub Sundry.
 - **Czcionka** nagłówków korzystających ze zmiennej `--serif-condensed` to oryginalny Girassol Regular. Modesto Condensed pozostaje czcionką zapasową.
 
 Wpisy `languages` w [module.json](module.json) wczytują cztery słowniki systemowe. Warunkowe słowniki dodatkowych modułów obsługuje manifest `lang-pl-addons-pf2e`.
+
+Po zmianie ustawień przycisków zamknij i ponownie otwórz kartę. Foundry tworzy jej pasek przy pierwszym otwarciu okna.
 
 ## Skąd pochodzi przekład
 
@@ -738,7 +740,7 @@ export ADDON_DOCUMENTS=.cache/dokumenty.jsonl
 node tests/catalogs.mjs
 ```
 
-Test katalogów przepuszcza dokumenty systemu i opcjonalnie dodatków przez rzeczywisty mechanizm mapowania Babele. Dla PF2e 8.7.2 i zestawu z repozytorium `../lang-pl-addons-pf2e` sprawdzono 33 858 dokumentów ze 178 kompendiów. Testy nie otwierają świata. Przed publikacją warto jeszcze sprawdzić w testowym świecie karty aktora, przełącznik języka, czat, przeglądarkę zaklęć, pauzę i ikonę drużyny.
+Test katalogów korzysta z mechanizmu mapowania Babele. Dla PF2e 8.7.2 i zestawu z repozytorium `../lang-pl-addons-pf2e` sprawdzono 33 858 dokumentów ze 178 kompendiów. Na kopiach 24 534 przedmiotów test przełączył język z PL na EN i z powrotem, a następnie porównał dane i efekty ze stanem początkowym. Testy nie otwierają świata. Przed publikacją warto jeszcze sprawdzić w testowym świecie karty aktora, przełącznik języka, czat, przeglądarkę zaklęć, pauzę i ikonę drużyny.
 
 ### Publikacja wydania
 

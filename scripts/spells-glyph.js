@@ -1,4 +1,4 @@
-import { MODULE_ID, isPolish, sheetRoot } from "./common.js";
+import { MODULE_ID, isPolish, itemLanguage } from "./common.js";
 
 // PF2e rozpoznaje zasięg, ataki wręcz i akcje po angielskich kodach.
 // Tłumaczymy ich prezentację, bez zapisywania wartości w dokumencie.
@@ -12,28 +12,39 @@ for (const [glyph, label, ...aliases] of [
     ["3,3", "2 rundy", "2 rounds", "2 to 2 rounds", "2 do 2 rund", "2 do 2 rundy"],
     ["R", "reakcja", "reaction"]
 ]) {
-    for (const key of [label, ...aliases]) actions.set(key, { glyph, label });
+    const info = { glyph, label };
+    for (const key of [label, ...aliases]) actions.set(key, info);
 }
 
 function action(time) {
+    if (time == null) return;
     return actions.get(String(time).trim().toLowerCase().replace(/[-\s]+/g, " "));
 }
 
+const distance = new Intl.NumberFormat("pl-PL", { maximumFractionDigits: 1 });
+
+function unitForm(n) {
+    if (n === 1) return 0;
+    return n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2;
+}
+
+const feetForms = ["stopa", "stopy", "stóp"];
+const extra = {
+    " (see text)": " (patrz opis)",
+    " (burst only)": " (tylko wybuch)",
+    "; 10-foot radius, 60-foot tall cylinder": "; walec o promieniu 10 stóp i wysokości 60 stóp",
+    "; 1 cube 20 feet on each side": "; sześcian o krawędzi 20 stóp"
+};
+
 export function rangeLabel(value) {
+    if (!value) return value;
     if (/^touch$/i.test(value)) return "dotyk";
-    const match = /^([\d,]+)[ -]+(?:feet|ft)\b\.?(.*)$/i.exec(value);
+    const match = /^([\d,]+)[ -]+(?:feet|foot|ft)\b\.?(.*)$/i.exec(value);
     if (!match) return value;
     const feet = Number(match[1].replaceAll(",", ""));
     if (!Number.isFinite(feet)) return value;
-    const extra = {
-        " (see text)": " (patrz opis)",
-        " (burst only)": " (tylko wybuch)",
-        "; 10-foot radius, 60-foot tall cylinder": "; walec o promieniu 10 stóp i wysokości 60 stóp",
-        "; 1 cube 20 feet on each side": "; sześcian o krawędzi 20 stóp"
-    };
-    const meters = (feet * 0.3).toLocaleString("pl-PL", { maximumFractionDigits: 1 });
-    const unit = feet === 1 ? "stopa" : feet % 10 >= 2 && feet % 10 <= 4 && (feet % 100 < 12 || feet % 100 > 14)
-        ? "stopy" : "stóp";
+    const meters = distance.format(feet * 0.3);
+    const unit = feetForms[unitForm(feet)];
     return `${feet} ${unit}${feet ? ` (${meters} m)` : ""}${extra[match[2]] ?? match[2]}`;
 }
 
@@ -51,29 +62,29 @@ function addGlyph(parent, spell) {
 }
 
 function localizeSpellDetails(root) {
+    const labels = root.querySelectorAll(".item-block-line > span > strong");
+    if (!labels.length) return;
     const range = game.i18n.localize("PF2E.TraitRange");
     const cast = game.i18n.localize("PF2E.Item.Spell.Cast.Noun");
-    for (const label of root.querySelectorAll(".item-block-line > span > strong")) {
+    for (const label of labels) {
         const key = label.textContent.trim();
         if (key === range || key === "Range") {
             const text = label.nextSibling;
             if (text?.nodeType !== Node.TEXT_NODE) continue;
             const value = text.data.trim().replace(/;$/, "");
-            text.data = text.data.replace(value, () => rangeLabel(value));
+            const localized = rangeLabel(value);
+            if (value !== localized) text.data = text.data.replace(value, () => localized);
         } else if (key === cast || key === "Cast") {
             const time = label.nextElementSibling;
             const info = action(time?.textContent);
-            if (time && info) time.textContent = info.label;
+            if (info && time.textContent !== info.label) time.textContent = info.label;
         }
     }
 }
 
-Hooks.on("renderItemSheetPF2e", (sheet, html) => {
-    const spell = sheet.document ?? sheet.item;
-    const root = sheetRoot(html);
-    if (!isPolish() || spell?.type !== "spell" || !root) return;
+export function renderSpell(spell, root) {
     addGlyph(root.querySelector(".sheet-header .details"), spell);
-    if (spell.flags?.[MODULE_ID]?.lang === "en") return;
+    if (itemLanguage(spell) === "en") return;
     localizeSpellDetails(root);
 
     for (const input of root.querySelectorAll('input[name$=".range.value"], input[name$=".time.value"]')) {
@@ -85,41 +96,50 @@ Hooks.on("renderItemSheetPF2e", (sheet, html) => {
         hint.textContent = text;
         label.append(hint);
     }
-});
+}
 
 // PF2e wypełnia rozwijane opisy dopiero po kliknięciu nazwy zaklęcia.
 const summaryObservers = new WeakMap();
-Hooks.on("closeActorSheetPF2e", sheet => summaryObservers.get(sheet)?.disconnect());
-Hooks.on("renderActorSheetPF2e", (sheet, html) => {
+function disconnectSummaries(sheet) {
     summaryObservers.get(sheet)?.disconnect();
-    const root = sheetRoot(html);
-    if (!isPolish() || !root) return;
-    const observer = new MutationObserver(records => {
-        for (const { target } of records) localizeSpellDetails(target);
-    });
-    summaryObservers.set(sheet, observer);
+    summaryObservers.delete(sheet);
+}
+Hooks.on("closeActorSheetPF2e", disconnectSummaries);
+
+export function renderActorSpells(sheet, actor, root) {
+    disconnectSummaries(sheet);
+    let observer;
     for (const row of root.querySelectorAll(".spell[data-item-id]")) {
-        const spell = sheet.actor.items.get(row.dataset.itemId);
+        const spell = actor.items.get(row.dataset.itemId);
         addGlyph(row.querySelector(".item-name .name"), spell);
-        if (spell?.flags?.[MODULE_ID]?.lang === "en") continue;
+        if (itemLanguage(spell) === "en") continue;
         const range = row.querySelector(".range");
-        if (range) range.textContent = rangeLabel(range.textContent.trim());
-        const summary = row.querySelector(".item-summary");
-        if (summary) {
-            localizeSpellDetails(summary);
-            observer.observe(summary, { childList: true });
+        if (range) {
+            const value = range.textContent.trim();
+            const localized = rangeLabel(value);
+            if (value !== localized) range.textContent = localized;
         }
+        const summary = row.querySelector(".item-summary");
+        if (!summary) continue;
+        if (summary.childElementCount) localizeSpellDetails(summary);
+        observer ??= new MutationObserver(records => {
+            for (const record of records) {
+                if (record.addedNodes.length) localizeSpellDetails(record.target);
+            }
+        });
+        observer.observe(summary, { childList: true });
     }
-});
+    if (observer) summaryObservers.set(sheet, observer);
+}
 
 // Okno przygotowania to w PF2e 8 aplikacja Svelte, z własnymi danymi widoku.
 Hooks.on("preRenderSpellPreparationApp", (app, context) => {
     if (!isPolish()) return;
     for (const group of context.state?.groups ?? []) {
-        for (const row of group.spells) {
+        for (const row of group.spells ?? []) {
             const spell = app.actor.items.get(row.id);
             if (!row.glyph && !spell?.isRitual) row.glyph = action(spell?.system?.time?.value)?.glyph ?? "";
-            if (row.range && spell?.flags?.[MODULE_ID]?.lang !== "en") row.range = rangeLabel(row.range);
+            if (row.range && itemLanguage(spell) !== "en") row.range = rangeLabel(row.range);
         }
     }
 });
@@ -132,7 +152,7 @@ Hooks.on("renderChatMessageHTML", async (message, root) => {
     if (!title) return;
     try {
         const spell = message.item ?? (origin.uuid ? await fromUuid(origin.uuid) : null);
-        if (spell?.flags?.[MODULE_ID]?.lang !== "en") localizeSpellDetails(root);
+        if (itemLanguage(spell) !== "en") localizeSpellDetails(root);
         addGlyph(title, spell);
     } catch (error) {
         // Stara wiadomość może odnosić się do usuniętego zaklęcia.
@@ -141,28 +161,58 @@ Hooks.on("renderChatMessageHTML", async (message, root) => {
     }
 });
 
+// Klucze filtrów służą też do wyszukiwania. Poprawiamy tylko podpisy.
+const units = {
+    minute: ["minuta", "minuty", "minut"], hour: ["godzina", "godziny", "godzin"],
+    day: ["dzień", "dni", "dni"], week: ["tydzień", "tygodnie", "tygodni"]
+};
+
+function timeLabel(key, fallback) {
+    const info = action(key);
+    if (info) return info.label;
+    const match = /^(\d+)[ -](minute|hour|day|week)s?$/.exec(key);
+    if (!match) return String(fallback).replace(/^(\d+)-(?=\p{L})/u, "$1 ");
+    const n = Number(match[1]);
+    return n + " " + units[match[2]][unitForm(n)];
+}
+
 export function completeSpellIndex(tab) {
     for (const row of tab.indexData ?? []) {
-        if (row.actionGlyph) continue;
-        // Od wersji 8.7.2 czas w indeksie jest dostępny jako opcja time:<slug>.
-        const time = row.time?.value ?? Array.from(row.options ?? []).find(option => option.startsWith("time:"))?.slice(5);
+        if (row.actionGlyph || row.options?.has?.("category:ritual")) continue;
+        let time = row.time?.value;
+        if (time == null) {
+            for (const option of row.options ?? []) {
+                if (option.startsWith("time:")) {
+                    time = option.slice(5);
+                    break;
+                }
+            }
+        }
         const info = action(time);
         if (info) row.actionGlyph = info.glyph;
     }
-    const options = tab.filterData?.selects?.timefilter?.options ?? {};
-    for (const key of Object.keys(options)) options[key] = action(key)?.label ?? options[key];
+    for (const filter of [tab.filterData, tab.defaultFilterData]) {
+        const options = filter?.selects?.timefilter?.options;
+        if (!options) continue;
+        for (const key of Object.keys(options)) options[key] = timeLabel(key, options[key]);
+    }
 }
 
-Hooks.once("ready", () => {
+const installed = new WeakSet();
+function prepareBrowser() {
     if (!isPolish()) return;
     const tab = game.pf2e?.compendiumBrowser?.tabs?.spell;
-    if (typeof tab?.loadData !== "function") return;
+    if (typeof tab?.loadData !== "function" || installed.has(tab)) return;
+    installed.add(tab);
     completeSpellIndex(tab);
-    // PF2e tworzy indeks wyszukiwania bezpośrednio po loadData, przed renderowaniem.
+    // PF2e buduje indeks wyszukiwania zaraz po loadData, przed renderowaniem.
     const loadData = tab.loadData;
     tab.loadData = async function (...args) {
         const result = await loadData.apply(this, args);
-        completeSpellIndex(this);
+        if (isPolish()) completeSpellIndex(this);
         return result;
     };
-});
+}
+
+Hooks.once("ready", prepareBrowser);
+Hooks.once("babele.ready", prepareBrowser);

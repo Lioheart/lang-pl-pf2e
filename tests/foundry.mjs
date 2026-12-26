@@ -15,9 +15,8 @@ async function run(name, ...args) {
     for (const fn of hooks.get(name) ?? []) await fn(...args);
 }
 globalThis.Hooks = { on: register, once: register, callAll: run };
-await import("../scripts/main.js");
+const { updatePauseStyle } = await import("../scripts/main.js");
 const { completeSpellIndex, rangeLabel } = await import("../scripts/spells-glyph.js");
-const { updatePauseStyle } = await import("../scripts/scripts-in-game.js");
 const { pf2eText, pf2eRules, pf2eValue } = await import("../babele-register.js");
 
 function getProperty(target, path) {
@@ -64,6 +63,165 @@ beforeEach(async () => {
     await run("init");
 });
 
+test("Ustawienia zachowują klucze, zakres i wartości domyślne", async () => {
+    const registered = {};
+    game.settings.register = (id, key, spec) => {
+        assert.equal(id, MODULE_ID);
+        assert.equal(spec.type, Boolean);
+        registered[key] = [spec.scope, spec.default, spec.restricted];
+        if (key === "custom-pause-workbench") assert.equal(spec.onChange, updatePauseStyle);
+    };
+    await run("init");
+    assert.deepEqual(registered, {
+        "dual-language-names": ["world", true, true],
+        changeTranslation: ["world", true, true],
+        refreshActor: ["world", true, true],
+        refreshActorName: ["client", false, true],
+        "custom-pause-workbench": ["world", false, true]
+    });
+});
+
+test("Przyciski respektują ustawienia, język, identyfikację i uprawnienia", async () => {
+    const item = documentStub({ flags: { babele: { originalPayload: { description: "Text" } } } });
+    const actor = documentStub({ type: "npc", sourceId: "Compendium.pf2e.npcs.Actor.x" });
+    async function visible() {
+        const buttons = [];
+        await run("getItemSheetPF2eHeaderButtons", { document: item, isEditable: true }, buttons);
+        await run("getActorSheetPF2eHeaderButtons", { actor, isEditable: true }, buttons);
+        return buttons.map(entry => entry.class).sort();
+    }
+    assert.deepEqual(await visible(), ["pf2e-pl-refresh", "pf2e-pl-toggle"]);
+    const settings = game.settings.get;
+    game.settings.get = (_, key) => key === "refreshActor";
+    assert.deepEqual(await visible(), ["pf2e-pl-refresh"]);
+    game.settings.get = (_, key) => key === "changeTranslation";
+    assert.deepEqual(await visible(), ["pf2e-pl-toggle"]);
+    game.settings.get = settings;
+    game.i18n.lang = "en";
+    assert.deepEqual(await visible(), []);
+    game.i18n.lang = "pl";
+    item.system = { unidentified: true };
+    actor.isOwner = false;
+    assert.deepEqual(await visible(), []);
+    item.system = {};
+    item.parent = { pack: "pf2e.npcs" };
+    actor.isOwner = true;
+    actor.type = "character";
+    assert.deepEqual(await visible(), []);
+});
+
+test("Przeglądarka zachowuje filtry, obsługuje ponowne ładowanie i pomija glify rytuałów", async () => {
+    const options = { "1-to-3": "1-to-3", "2-hours": "2-hours", "10-minut": "10-minut" };
+    const tab = {
+        filterData: { selects: { timefilter: { options, selected: "1-to-3" } } },
+        async loadData(id) {
+            this.indexData = [{ options: new Set(["time:1-to-3"]) },
+                { options: new Set(["time:1-to-3", "category:ritual"]) }, { actionGlyph: "R" }];
+            return id;
+        }
+    };
+    game.pf2e = { compendiumBrowser: { tabs: { spell: tab } } };
+    game.user.isActiveGM = false;
+    await run("ready");
+    const wrapped = tab.loadData;
+    await run("babele.ready");
+    assert.equal(tab.loadData, wrapped);
+    assert.deepEqual(options, { "1-to-3": "1 do 3", "2-hours": "2 godziny", "10-minut": "10 minut" });
+    assert.equal(tab.filterData.selects.timefilter.selected, "1-to-3");
+    for (const id of ["pierwsze", "kolejne"]) {
+        assert.equal(await tab.loadData(id), id);
+        assert.deepEqual(tab.indexData.map(row => row.actionGlyph), ["1 – 3", undefined, "R"]);
+    }
+});
+
+test("Odświeżanie zmienia tylko wskazane teksty i pobiera powtórzone zaklęcie raz", async () => {
+    const rule = { key: "Strike", label: "Attack", value: "my-formula" };
+    const spell = { type: "spell", name: "Light", sourceId: "Compendium.pf2e.spells-srd.Item.light",
+        system: { description: { value: "Text" }, time: { value: "my-time" } } };
+    const action = { id: "action", name: "Attack", type: "action",
+        system: { rules: [rule], actionType: { value: "passive" } } };
+    const actor = documentStub({ type: "npc", id: "A", name: "Lis", sourceId: "Compendium.pf2e.npcs.Actor.x",
+        items: [action, ...["one", "two", "english", "hidden"].map(id => ({ id, ...spell }))],
+        system: { skills: { arcana: { special: [{ label: "Old", mod: 5 }] } } } });
+    actor.items[3].flags = { [MODULE_ID]: { lang: "en" } };
+    actor.items[4].isIdentified = false;
+    const writes = [];
+    actor.updateEmbeddedDocuments = (type, changes) => writes.push([type, changes]);
+    const flags = { babele: { translated: true, hasTranslation: true } };
+    const entry = { type: "npc", name: "Lis polarny", flags,
+        system: { skills: { arcana: { special: [{ label: "Nowy", mod: 99 }] } } },
+        items: new Map([["action", { id: "action", name: "Atak", flags, type: "action", system: {
+            rules: [{ label: "Atak", value: "other-formula" }], actionType: { value: "reaction" }
+        } }]]) };
+    const actorMapping = { skills: { path: "system.skills", converter: "pf2eText" },
+        items: { path: "items", mapping: { name: "name", actionType: { path: "system.actionType.value", converter: "pf2eValue" },
+            rules: { path: "system.rules", converter: "pf2eText" } } } };
+    const catalogs = {
+        "pf2e.npcs": { customMapping: actorMapping },
+        "pf2e.spells-srd": { customMapping: { name: "name", description: "system.description.value", time: "system.time.value" },
+            translation: { entries: { light: { name: "Światło", description: "Opis" } } } }
+    };
+    game.babele = { mappedCompendiumFor: key => catalogs[key] };
+    let reads = 0;
+    game.packs.set("pf2e.npcs", { getDocument: async () => entry });
+    game.packs.set("pf2e.spells-srd", { getDocument: async () => {
+        reads++;
+        return { ...spell, name: "Światło", flags, system: { description: { value: "Opis" }, time: { value: "2" } } };
+    } });
+    const buttons = [];
+    await run("getActorSheetPF2eHeaderButtons", { actor, isEditable: true }, buttons);
+    await Promise.all([buttons[0].onclick(), buttons[0].onclick()]);
+    assert.equal(reads, 1);
+    assert.deepEqual(actor.updates, [{ "system.skills.arcana.special": [{ label: "Nowy", mod: 5 }] }]);
+    assert.deepEqual(writes, [["Item", [
+        { _id: "action", name: "Atak", "system.rules": [{ ...rule, label: "Atak" }] },
+        ...["one", "two"].map(_id => ({ _id, name: "Światło", "system.description.value": "Opis" }))
+    ]]]);
+});
+
+test("Nazwa żetonu z kompendium jest niezależna od nazwy aktora i wymaga MG", async () => {
+    game.settings.get = () => true;
+    const actor = documentStub({ type: "npc", id: "A", name: "Lis", items: [], sourceId: "Compendium.pf2e.npcs.Actor.x" });
+    const entry = { type: "npc", name: "Lis polarny", flags: { babele: { hasTranslation: true } } };
+    game.packs.set("pf2e.npcs", { getDocument: async () => entry });
+    game.babele = { mappedCompendiumFor: () => ({ customMapping: { name: "name" },
+        translation: { entries: { x: { tokenName: "Lisek" } } } }) };
+    const writes = [];
+    game.scenes.viewed = { tokens: [{ id: "one", actorId: "A" }, { id: "two", actorId: "A" }, { id: "other", actorId: "B" }],
+        updateEmbeddedDocuments: (type, changes) => writes.push([type, changes]) };
+    const buttons = [];
+    await run("getActorSheetPF2eHeaderButtons", { actor, isEditable: true }, buttons);
+    game.user.isGM = false;
+    await buttons[0].onclick();
+    assert.deepEqual(actor.updates, []);
+    assert.deepEqual(writes, []);
+    game.user.isGM = true;
+    actor.isToken = true;
+    actor.token = { id: "two" };
+    await buttons[0].onclick();
+    assert.deepEqual(actor.updates, [{ name: "Lis polarny", "prototypeToken.name": "Lisek" }]);
+    assert.deepEqual(writes, [["Token", [{ _id: "two", name: "Lisek" }]]]);
+});
+
+test("Przełączenie ponawia brakujący katalog i rozpoznaje przedmiot po oryginalnej nazwie z indeksu", async () => {
+    const item = documentStub({ name: "Mój łuk", sourceId: "Compendium.pf2e.test.Item.x", system: { description: { value: "Opis" } } });
+    game.packs.set("pf2e.test", { index: new Map([["x", { originalName: "Bow" }]]) });
+    let requests = 0;
+    globalThis.fetch = async () => ({ ok: ++requests > 1, json: () => ({
+        entries: { Bow: { description: "Original" } }, mapping: { description: "system.description.value" }
+    }) });
+    game.babele = { mappedCompendiumFor: () => null, rollbackDocument: (_type, data) =>
+        ({ system: { description: { value: data.flags.babele.originalPayload.description } } }) };
+    await changeTranslation(item);
+    assert.deepEqual(item.updates, []);
+    await changeTranslation(item);
+    assert.equal(item.system.description.value, "Original");
+    assert.equal(item.name, "Mój łuk");
+    await changeTranslation(item);
+    assert.equal(item.system.description.value, "Opis");
+    assert.equal(requests, 2);
+});
+
 test("Źródło przedmiotu wymaga właściwego typu kompendium", () => {
     const source = uuid => compendiumSource({ _stats: { compendiumSource: uuid } }, "Item");
     const expected = { pack: "pf2e.spells-srd", id: "abc" };
@@ -94,11 +252,23 @@ test("Tylko aktywny MG zmienia istniejące domyślne ikony drużyn", async () =>
     assert.equal(dataset.pf2ePlPause, "pathfinder");
     updatePauseStyle(true);
     assert.equal(dataset.pf2ePlPause, "core");
-    game.modules.set("pf2e-sundry-items", { active: true });
+});
+
+test("Pauza działa z Workbench i Sundry osobno i razem, także po zmianie ustawień", async () => {
+    const { dataset } = document.documentElement;
+    for (const workbench of [false, true]) {
+        for (const sundry of [false, true]) {
+            game.modules.set("xdy-pf2e-workbench", { active: workbench });
+            game.modules.set("sundry", { active: sundry });
+            updatePauseStyle(true);
+            assert.equal(dataset.pf2ePlPause, workbench || sundry ? "external" : "core");
+            updatePauseStyle(false);
+            assert.equal(dataset.pf2ePlPause, "pathfinder");
+        }
+    }
+    game.i18n.lang = "en";
     updatePauseStyle(true);
-    assert.equal(dataset.pf2ePlPause, "workbench");
-    updatePauseStyle(false);
-    assert.equal(dataset.pf2ePlPause, "pathfinder");
+    assert.equal(dataset.pf2ePlPause, undefined);
 });
 
 test("Glify w indeksie 8.7.2, filtr czasu i widok przygotowania zaklęć", async () => {
@@ -144,6 +314,22 @@ test("Przycisk nie ujawnia przedmiotów niezidentyfikowanych ani nie zmienia źr
         await changeTranslation(item);
         assert.deepEqual(item.updates, []);
     }
+});
+
+test("PL / EN pomija puste lub jednakowe opisy i zachowuje możliwość odtworzenia pustego tekstu", async () => {
+    for (const description of ["", "<p>@Localize[PF2E.test]</p>"]) {
+        const document = documentStub({ system: { description: { value: description } },
+            flags: { babele: { originalPayload: { name: "Other", description } } } });
+        const buttons = [];
+        await run("getItemSheetPF2eHeaderButtons", { document, isEditable: true }, buttons);
+        assert.deepEqual(buttons, []);
+    }
+    const item = documentStub({ system: { description: { value: "English" } }, flags: {
+        [MODULE_ID]: { lang: "en", plPayload: [{ path: "system.description.value", value: "" }] }
+    } });
+    await changeTranslation(item);
+    assert.equal(item.system.description.value, "");
+    assert.equal(item.flags[MODULE_ID].lang, "pl");
 });
 
 test("Odświeżanie aktora zachowuje lokalną nazwę, grafikę i PW", async () => {

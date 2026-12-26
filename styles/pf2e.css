@@ -41,14 +41,10 @@ html[data-pf2e-pl-pause] #pause figcaption {
     font-size: var(--font-size-12);
 }
 
-html[data-pf2e-pl-pause="pathfinder"] #pause img.fa-spin {
+/* Oba dodatki mogą usunąć fa-spin. Sundry może też zastąpić obraz filmem. */
+html[data-pf2e-pl-pause="pathfinder"] #pause > :is(img, video) {
     animation: none;
     opacity: 0.9;
     content: url("../static/pathfinder_icon.svg");
     filter: drop-shadow(4px 4px 4px var(--color-shadow-dark));
-}
-
-html[data-pf2e-pl-pause="workbench"] #pause img.fa-spin {
-    content: var(--xdy-pf2e-workbench-pause, normal);
-    opacity: 0.5;
 }
