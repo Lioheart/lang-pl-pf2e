@@ -1171,7 +1171,7 @@ W [bestiariuszu przygody](lang/pl/compendium/pf2e.gatewalkers-bestiary.json) naz
 | Fabled Harrowkin / Storied Harrowkin / Simple Harrowkin | Legendarny Wróżebny / Wróżebny z Opowieści / Prosty Wróżebny | Wszystkie trzy odmiany wiążą się z talią Harrow. |
 | Shuffle the Deck / Snip Thread | Potasowanie Talii / Cięcie Nici | Pierwsza nazwa pochodzi ze słownika zdolności rodowych. Drugą stosujemy także w etykiecie odnowienia. |
 | The Teamster / The Trader / The Eclipse | Woźnica / Kupiec / Zaćmienie (karta) | Nazwy kart w ekwipunku. W tekście wystarczy „Zaćmienie”. |
-| Rush of Shadows | Napór Cieni | Zdolność Markisha odpycha i osłabia cel. Interpretację stopni porażki opisano w README. |
+| Rush of Shadows | Napór Cieni | Zdolność Markisha odpycha i osłabia cel. Zobacz [skutki porażki i krytycznej porażki](REDAKCJA.md#skradzione-przeznaczenie). |
 
 ### Siła Tysięcy
 
