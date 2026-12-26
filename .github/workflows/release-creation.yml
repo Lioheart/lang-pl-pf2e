@@ -25,7 +25,7 @@ jobs:
         run: |
           VERSION="${RELEASE_TAG#v}"
 
-          jq \
+          jq -e \
             --arg version "$VERSION" \
             --arg url "https://github.com/$REPOSITORY" \
             --arg manifest "https://github.com/$REPOSITORY/releases/download/$RELEASE_TAG/module.json" \
@@ -38,9 +38,10 @@ jobs:
 
           mv module.tmp.json module.json
 
-      - name: Create Module Archive
+      - name: Validate Manifest and Create Module Archive
         run: |
-          zip --recurse-paths ./module.zip \
+          python3 -m unittest discover -s tests -p test_manifest.py
+          zip --must-match --test --recurse-paths ./module.zip \
             LICENSE licenses/ module.json babele-register.js Girassol-Regular.ttf \
             scripts/ lang/en/ lang/pl/ styles/ static/
 
