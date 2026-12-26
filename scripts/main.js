@@ -1,8 +1,18 @@
-import { MODULE_ID } from "./common.js";
+import { MODULE_ID, isPolish } from "./common.js";
 import { updatePauseStyle } from "./scripts-in-game.js";
 import "./original-name.js";
 import "./buttons.js";
 import "./spells-glyph.js";
+
+Hooks.on("i18nInit", () => {
+    if (!isPolish()) return;
+    const { translations } = game.i18n;
+    // Foundry najpierw sprawdza klucz dosłowny, potem ścieżkę w słowniku.
+    // Dzięki temu PF2E.Background.Favored pozostaje dostępne.
+    if (typeof translations.PF2E?.Background === "object" && typeof translations.TYPES?.Item?.background === "string") {
+        translations["PF2E.Background"] ??= translations.TYPES.Item.background;
+    }
+});
 
 Hooks.once("init", () => {
     if (game.system.id !== "pf2e") return;

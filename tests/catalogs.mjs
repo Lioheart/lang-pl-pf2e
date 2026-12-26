@@ -19,12 +19,20 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
     const { Babele } = await import(file(BABELE_MODULE, "script/core/babele.js"));
     const { MappedCompendium } = await import(file(BABELE_MODULE, "script/compendium/mapped-compendium.js"));
     const engine = Babele.create({ registerConfiguredDirectory: false });
-    globalThis.Hooks = { once(name, fn) { if (name === "babele.init") fn(engine); }, callAll() {} };
+    globalThis.Hooks = {
+        once(name, fn) { if (name === "babele.init") fn(engine); },
+        callAll() {}
+    };
     await import("../babele-register.js");
     const documentMappings = engine.documentMappings();
     const manifest = await read(resolve(PF2E_JSON, "system.json"));
     globalThis.CONST = await import(file(FOUNDRY_APP, "common/constants.mjs"));
     globalThis.CONFIG = {};  // Brak kolekcji świata w teście samych kompendiów.
+    await import(file(FOUNDRY_APP, "common/primitives/number.mjs"));
+    const { default: Roll } = await import(file(FOUNDRY_APP, "client/dice/roll.mjs"));
+    // Operatory dodawane przez PF2e podczas uruchamiania systemu.
+    Math.gte = (value, threshold) => value >= threshold;
+    Math.ternary = (condition, yes, no) => condition ? yes : no;
     const inputs = manifest.packs.map(meta => ({ id: "pf2e." + meta.name, meta, root: "lang" }));
     if (ADDON_DOCUMENTS) {
         const raw = await readFile(ADDON_DOCUMENTS, "utf8");
@@ -83,19 +91,78 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
                     }
                 }
             }
-            if (id === "pf2e.bestiary-effects" || familyUI) {
-                // Po zastosowaniu tłumaczenia mogą się zmienić tylko pola tekstowe.
+            if (id === "pf2e.kingmaker-features" && doc._id === "O58VXVbilHphAKDp") {
+                assert.equal(doc.system.rules[0].selector, "kingdom-check");
+                assert.deepEqual(actual.system.rules, [{
+                    key: "FlatModifier", selector: "loyalty-based", type: "circumstance", value: 2,
+                    predicate: [{ or: ["action:new-leadership", "action:pledge-of-fealty", "action:pledge-of-fealty-trained"] }]
+                }]);
+            }
+            if (id === "pf2e.rollable-tables") {
+                const sides = { "4th-Level Consumables Items": 141, "4th-Level Permanent Items": 99 }[doc.name];
+                assert.equal(actual.formula, sides ? `1d${sides}` : doc.formula, doc.name);
+                if (sides) {
+                    for (let roll = 1; roll <= sides; roll++) {
+                        assert.equal(actual.results.filter(({ range: [lo, hi] }) => lo <= roll && roll <= hi).length, 1);
+                    }
+                }
+            }
+            if (["pf2e.bestiary-effects", "pf2e.spell-effects", "pf2e.feat-effects"].includes(id) || familyUI) {
+                // Poza udokumentowanymi poprawkami zmieniają się tylko teksty.
                 const expected = structuredClone(doc.system);
                 if (entry.description !== undefined) expected.description.value = entry.description;
                 if (entry.gmNote !== undefined) expected.description.gm = entry.gmNote;
                 if (entry.selfEffect) expected.selfEffect.name = entry.selfEffect;
                 if (entry.badges) expected.badge.labels = entry.badges;
-                for (const [path, value] of Object.entries(helpers.flattenObject(entry.rules ?? {}))) {
+                const { changes, ...labels } = entry.rules ?? {};
+                for (const [path, value] of Object.entries(helpers.flattenObject(labels))) {
                     helpers.setProperty(expected.rules, path, value);
+                }
+                if (changes) assert.equal(actual.flags.babele.originalPayload.rules?.changes, undefined);
+                if (id === "pf2e.spell-effects" && doc._id === "UVrEe0nukiSmiwfF") {
+                    assert.equal(doc.system.rules[1].value, "floor(@item.level/2)");
+                    expected.rules[1].value = "max(1,floor(@item.level/2))";
+                    const resistance = Array.from({ length: 10 }, (_, rank) => Roll.safeEval(
+                        Roll.replaceFormulaData(actual.system.rules[1].value, { item: { level: rank + 1 } })
+                    ));
+                    assert.deepEqual(resistance, [1, 1, 1, 2, 2, 3, 3, 4, 4, 5]);
+                }
+                if (id === "pf2e.bestiary-effects" && ["37wbBpPBi5eBtNqM", "hdsl0XexqEL2emE3"].includes(doc._id)) {
+                    assert.deepEqual(doc.system.rules[1].predicate, ["crushing-despair"]);
+                    expected.rules[1].predicate = [{ or: [
+                        "crushing-despair", "wave-of-despair", "item:slug:crushing-despair", "item:slug:wave-of-despair"
+                    ] }];
+                }
+                if (id === "pf2e.spell-effects" && doc.name === "Spell Effect: Snake Fangs") {
+                    assert.equal(doc.system.rules[0].damage.base.damageType, "slashing");
+                    expected.rules[0].damage.base.damageType = "piercing";
+                }
+                if (id === "pf2e.spell-effects" && doc.name === "Spell Effect: Uplifting Overture") {
+                    expected.rules[1].adjustment = { failure: "one-degree-better" };
+                    assert.deepEqual(actual.system.rules[2].adjustment, { all: "to-critical-success" });
+                }
+                if (id === "pf2e.feat-effects") {
+                    if (doc.name === "Effect: Rampaging Form") {
+                        const forms = expected.rules.filter(rule => rule.key === "BattleForm");
+                        assert.equal(forms.length, 2);
+                        for (const { overrides } of forms) {
+                            overrides.speeds.land = 30;
+                            overrides.strikes.jaws.damage.dice = 2;
+                            overrides.strikes.jaws.damage.modifier = 0;
+                        }
+                    }
+                    if (doc.name === "Effect: Energize Wings") expected.rules[0].value = 25;
+                    if (doc.name === "Effect: Juvenile Flight") expected.rules = [{ ...expected.rules[0], value: 25 }];
                 }
                 assert.deepEqual(actual.system, expected, doc.name);
             }
             if (id === "pf2e.spells-srd") {
+                if (doc.name === "Scouring Pulse") {
+                    const formula = actual.system.description.value.match(/@Damage\[\((.+?)\)d8\[persistent,vitality\]\]/)[1];
+                    const dice = [5, 6, 7, 8, 9, 10].map(level =>
+                        Roll.safeEval(Roll.replaceFormulaData(formula, { item: { level } })));
+                    assert.deepEqual(dice, [1, 1, 1, 2, 2, 2]);
+                }
                 for (const field of ["heightening", "spellVariants"]) {
                     if (!entry[field]) continue;
                     const { path, mapping } = catalog.mapping[field];
@@ -116,6 +183,19 @@ test("Przetwarzanie dokumentów z wydania PF2e przez Babele", {
                     const expected = entry[field]?.[sub._id] ?? entry[field]?.[key];
                     if (!expected) continue;
                     const target = actual[field].find(v => v._id === sub._id);
+                    if (id === "pf2e.quest-for-the-frozen-flame-bestiary" && field === "items" &&
+                        sub.system.description?.value === "<p>[reaction]</p>") {
+                        assert.equal(sub.system.actionType.value, "passive");
+                        assert.equal(target.system.actionType.value, "reaction", doc.name);
+                        const key = sub.name === "Shield Block" ? "ShieldBlock" : "AttackOfOpportunity";
+                        assert.equal(target.system.description.value, `<p>@Localize[PF2E.NPC.Abilities.Glossary.${key}]</p>`);
+                    }
+                    if (id === "pf2e.curtain-call-bestiary" && doc.name === "The Final Herald" && sub.name === "Malicious Shadow") {
+                        assert.equal(sub.system.damage[0].formula, "1d10");
+                        assert.equal(sub.system.damage[0].applyMod, true);
+                        assert.deepEqual(target.system.damage[0], { ...sub.system.damage[0], formula: "2d10", applyMod: false });
+                        assert.deepEqual(target.system.heightening, sub.system.heightening);
+                    }
                     check(field + ".name", target?.name, expected.name);
                     check(field + ".text", target?.text?.content, expected.text);
                     check(field + ".description", field === "items" ? target?.system?.description?.value : target?.description, expected.description);

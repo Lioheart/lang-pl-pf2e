@@ -679,7 +679,7 @@ Nazwy 42 kart z [Korony Króla Koboldów](lang/pl/compendium/pf2e.crown-of-the-k
 | Id Ooze / Pseudopod | Szlam Id / Nibynóżka | Świadomy szlam id potrafi wydawać rozkazy bezmyślnym szlamom. |
 | The Disciples / Unrisen | Uczniowie / Niewskrzeszony | Uczniowie to jedno stworzenie. Ponowne Powstanie, Wycie Męki i Odrażające Podejście występują też na karcie Pomyłki w Bastionie Bluźnierstw. |
 | Obscured Pitfalls / Pitfall / Trip | Zamaskowane Doły / Wpadnięcie do Dołu / Potknięcie | Duży dół grozi upadkiem z wysokości, mały grozi skręceniem kostki. Akcja Atletyki o nazwie `Trip` to „Przewracanie”. |
-| Magic Missile / Force Barrage | Magiczny Pocisk / Salwa Mocy | Pierwsza nazwa widnieje na liście zaklęć Merlokrepa. Druga odpowiada celowi odsyłacza w Zaklęciach Popisowych. |
+| Magic Missile / Force Barrage | Magiczny Pocisk / Salwa Mocy | Na liście zaklęć Merlokrepa oraz w odsyłaczach w Zaklęciach Popisowych i Tarczy używamy nazwy „Salwa Mocy”. Klucz Babele to nadal `Magic Missile`. |
 | Wand of Spider Climb / Gecko Grip | Różdżka Pajęczej Wspinaczki / Chwyt Gekona | Różdżka Narlynarka zachowuje dawną nazwę. W opisie odsyła do obecnego zaklęcia. |
 
 ## Wezwanie zza Kurtyny
@@ -827,6 +827,7 @@ W [bestiariuszu przygody](lang/pl/compendium/pf2e.gatewalkers-bestiary.json) naz
 | EN | PL | Kontekst |
 | --- | --- | --- |
 | Archdragon / Spellcaster | Arcysmok / czarujący | Wariant czarujący zachowuje na żetonie nazwę podstawowego wariantu smoka. |
+| Crescendo | Crescendo | U Ożywionej Arii zachowaj termin muzyczny w nazwie zdolności, opisie i podpisie rzutu na odnowienie. |
 | Failed Prophet / Kallas Devil | Upadły Prorok / Diablica z Kallas | Nazwy zgodne ze słownikiem zdolności rodowych. |
 | Rune Dragon / Runic Breath | Smok Runiczny / Zionięcie Runami | Typ obrażeń zależy od Zmiennych Run. |
 | Eldritch Interference | Tajemnicze Zakłócenia | Nazwa zgodna z trzema efektami zależnymi od wyniku rzutu obronnego. |
@@ -968,6 +969,7 @@ W [bestiariuszu przygody](lang/pl/compendium/pf2e.gatewalkers-bestiary.json) naz
 | Arrester Squadron / Seize Them! | Oddział Pościgowy / Złapcie ich! | Oddział strażników zatrzymuje podejrzanych. |
 | Primalist / Devoted Druid | Adept Magii Pierwotnej / Oddany Druid | W folderze adeptów są też postacie spoza zakonów druidów. |
 | Griffon Cane / Entrenching Tool | Gryfia Laska / Saperka | W ekwipunku dopisek w nawiasie wskazuje zasady kostura lub kilofa. W ataku używaj krótkiej nazwy. |
+| Punchout Bolts | Odpychające Bełty | U Wytwórcy Zabawek tak samo nazywają się amunicja i zdolność. Trafienie może odepchnąć cel. |
 | Soapbox / Political Upstart | Skrzynka do Wygłaszania Przemówień / Polityczny Debiutant | Skrzynka służy mówcy za podest. |
 | Energy Projector / Healing Echo / Depth Charge | Projektor Energii / Echo Uzdrowienia / Bomba Głębinowa | W etykiecie rzutu po `#` odmieniaj nazwę, np. „Odnowienie Echa Uzdrowienia”. |
 
@@ -1088,6 +1090,7 @@ W [bestiariuszu przygody](lang/pl/compendium/pf2e.gatewalkers-bestiary.json) naz
 | Angielski | Polski | Zastosowanie |
 | --- | --- | --- |
 | Risen Runelord | Wskrzeszony Władca Run / Wskrzeszona Władczyni Run | Rytuał Wskrzeszenie Władcy Run. |
+| Vogorond Lore | Wiedza Vogoronda | Wspólna nazwa zdolności i umiejętności, dzięki której vogorond przeszukuje wspomnienia mieszkańców swojego świata. |
 | Trinity Star | Gwiazda Trójcy | Kometa o trzech warkoczach. |
 | Warshard of Gorum / Sacrifice Warshard | Wojenny Odłamek Goruma / Poświęcenie Wojennego Odłamka | Przedmiot Belimarius i powiązana z nim reakcja. |
 | Apocalypse Seed / Apocalypse Archive | Ziarno Apokalipsy / Archiwum Apokalipsy | Relikt oraz archiwum w Jandelay. |

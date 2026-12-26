@@ -6,7 +6,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from tools.localize import check, compare, migrate, problem, read, restore, write
+from tools.errata import EDITS, RULE_CHANGES, VALUE_CHANGES, corrections, restore_automation, take_automation
+from tools.localize import ROOT, check, compare, migrate, problem, read, read_reference, restore, write
 
 
 class LocalizationTest(unittest.TestCase):
@@ -128,6 +129,59 @@ class LocalizationTest(unittest.TestCase):
         self.assertEqual(fish["items"]["Jaws"]["name"], "Szczęki")
         self.assertEqual(fish["skills"]["athletics"]["special"][0]["label"], "W wodzie")
 
+    def test_embedded_names_keep_ids_and_reviewed_spelling(self):
+        write(self.old / "en/item-mapping.json", {"name": "name"})
+
+        def actor(ammo, ability, aria, other):
+            return {"entries": {"Actor": {"items": {
+                "id1": {"name": ammo}, "id2": {"name": ability}, "Crescendo": {"name": aria}
+            }}, "Other": {"name": other}}}
+        source = actor("Punchout Bolts", "Punchout Bolts", "Crescendo", "Crescendo")
+        # Różne przekłady tej samej nazwy muszą pozostać przypisane do swoich ID.
+        local = actor("Amunicja", "Zdolność", "Crescendo", "Narastanie Dźwięku")
+        write(self.old / "en" / self.pack, source)
+        write(self.old / "pl" / self.pack, local)
+        write(self.en / self.pack, source)
+        self.migrate()
+        self.assertEqual(read(self.pl / self.pack), local)
+
+    def test_reviewed_bestiary_names(self):
+        def items(pack, actor):
+            return read(ROOT / f"lang/pl/compendium/pf2e.{pack}.json")["entries"][actor]["items"]
+
+        aria = items("lost-omens-bestiary", "Animate Aria")["Crescendo"]
+        self.assertEqual(aria["name"], "Crescendo")
+        self.assertIn("Po użyciu Crescendo", aria["description"])
+        toy = items("pathfinder-npc-core", "Toymaker")
+        for key in ("dJXy2jjHfC0Osz58", "eaPWck0YMQv41NGj"):
+            self.assertEqual(toy[key]["name"], "Odpychające Bełty")
+        lore = items("revenge-of-the-runelords-bestiary", "Vogorond")
+        for key in ("cwFzqYPKJx7z6LDG", "ER3tku6eQlkKjldp"):
+            self.assertEqual(lore[key]["name"], "Wiedza Vogoronda")
+        self.assertIn("umiejętnością Wiedza Vogoronda", lore["cwFzqYPKJx7z6LDG"]["description"])
+
+    def test_automation_round_trip_only_for_approved_fields(self):
+        for pack in (*RULE_CHANGES, *VALUE_CHANGES):
+            with self.subTest(pack=pack):
+                path = ROOT / f"lang/pl/compendium/{pack}.json"
+                texts = read(path)
+                changes = take_automation(pack, texts)
+                reference = read_reference(ROOT / f"lang/en/compendium/{pack}.json")
+                self.assertFalse(list(compare(reference, texts)))
+                self.assertEqual(restore_automation(pack, texts, changes), read(path))
+        tables = read(ROOT / "lang/pl/compendium/pf2e.rollable-tables.json")
+        tables["entries"]["Hero Point Deck"]["formula"] = {"from": "1d1", "to": "1d2"}
+        take_automation("pf2e.rollable-tables", tables)
+        self.assertIn("formula", tables["entries"]["Hero Point Deck"])
+
+    def test_invalid_automation_does_not_bypass_catalog_check(self):
+        pack = "pf2e.spell-effects"
+        for change in ({"from": {}, "to": None}, {"from": {"key": "Strike"}, "to": {"value": 1}}):
+            catalog = read(ROOT / f"lang/pl/compendium/{pack}.json")
+            catalog["entries"]["Spell Effect: Snake Fangs"]["rules"]["changes"] = [change]
+            with self.assertRaisesRegex(ValueError, "Snake Fangs"):
+                take_automation(pack, catalog)
+
     def test_foundry_parameters_and_markup(self):
         self.assertIsNone(problem("{actor} and {target}", "{target} oraz {actor}"))
         self.assertTrue(problem("{actor} and {target}", "{actor} oraz {actor}"))
@@ -146,6 +200,74 @@ class LocalizationTest(unittest.TestCase):
         self.assertEqual(restore(b, b.replace("2u", "2 u")), b)
         self.assertEqual(restore(a + b, b + a), b + a)
         self.assertIsNone(restore(a, b))
+
+    def test_blindpepper_tube(self):
+        source, translated = [
+            read(ROOT / "lang" / locale / "compendium/pf2e.equipment-srd.json")["entries"]
+            for locale in ("en", "pl")
+        ]
+        raw, pl = [items["Blindpepper Tube"]["description"] for items in (source, translated)]
+        reference = read_reference(ROOT / "lang/en/compendium/pf2e.equipment-srd.json")
+        en = reference["entries"]["Blindpepper Tube"]["description"]
+        self.assertIn("inflicts:ddazzled]", raw)
+        self.assertTrue(problem(raw, pl))
+        self.assertIn("inflicts:dazzled]", pl)
+        self.assertEqual(restore(en, pl), pl)
+        old = pl.replace("inflicts:dazzled]", "inflicts:ddazzled]")
+        self.assertTrue(problem(en, old))
+        self.assertEqual(restore(en, old), pl)
+        self.assertTrue(problem(en, pl.replace("dc:15", "dc:16")))
+        self.assertTrue(problem("@Check[reflex|options:inflicts:blinded,inflicts:ddazzled]",
+                                "@Check[reflex|options:inflicts:blinded,inflicts:dazzled]"))
+
+    def test_errata_are_scoped_and_current(self):
+        for pack, changes in EDITS.items():
+            path = ROOT / "lang/en/compendium" / f"{pack}.json"
+            with self.subTest(pack=pack):
+                source = read(path)
+                self.assertEqual(set(corrections(pack, source)), {("entries", *key) for key in changes})
+                self.assertFalse(corrections(pack, read_reference(path)))
+                self.assertFalse(corrections("other.pack", source))
+
+    def test_mongoose_link_survives_migration_only_in_its_own_effect(self):
+        pack = Path("compendium/pf2e-animal-companions.AC-effects.json")
+        key = "Effect: Mongoose Support Benefit"
+        mole = "@UUID[Compendium.pf2e-animal-companions.AC-Support.Item.vvuB2kEzRYSs4IpH]"
+        mongoose = "@UUID[Compendium.pf2e-animal-companions.AC-Support.Item.D8uiA6qJN2NfxDjx]"
+        original = {"entries": {
+            key: {"description": mole, "other": mole},
+            "Effect: Mole Support Benefit": {"description": mole},
+        }}
+        translated = {"entries": {
+            key: {"description": mongoose, "other": mole},
+            "Effect: Mole Support Benefit": {"description": mole},
+        }}
+        write(self.old / "en" / pack, original)
+        write(self.old / "pl" / pack, translated)
+        write(self.en / pack, original)
+        self.migrate()
+        self.assertEqual(read(self.pl / pack), translated)
+        self.assertEqual(read_reference(self.en / pack), translated)
+        self.assertEqual(read(self.en / pack), original)
+        self.assertFalse(corrections("other.pack", original))
+        self.assertFalse(corrections(pack.stem, translated))
+        self.assertTrue(problem(mole, mongoose))
+
+    def test_piloting_check_survives_migration_without_changing_the_export(self):
+        pack = Path("compendium/pf2e.vehicles.json")
+        entries = read(ROOT / "lang/en" / pack)["entries"]
+        local = read(ROOT / "lang/pl" / pack)["entries"]
+        original = {"entries": {"Medical Wagon": entries["Medical Wagon"]}}
+        translated = {"entries": {"Medical Wagon": local["Medical Wagon"]}}
+        write(self.old / "en" / pack, original)
+        write(self.old / "pl" / pack, translated)
+        write(self.en / pack, original)
+        self.migrate()
+        self.assertNotIn("pilotingCheck", read(self.en / pack)["entries"]["Medical Wagon"])
+        self.assertEqual(read(self.pl / pack), translated)
+        original["entries"]["Medical Wagon"]["pilotingCheck"] = "Driving Lore (DC 25)"
+        write(self.en / pack, original)
+        self.assertEqual(read_reference(self.en / pack), original)
 
     def test_roll_label_during_link_restoration(self):
         link = "@UUID[Compendium.pf2e.actionspf2e.Item.wt6jdjjje16Nx34f]"

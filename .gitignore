@@ -1,7 +1,23 @@
+# Lokalne ustawienia i środowiska
 .env
 .env.*
 .venv/
+venv/
+/.aws/
+/.codex/
+/.agents/
+/.idea/
+/.vscode/
+
+# Python i narzędzia do testowania
 __pycache__/
-*.pyc
+*.py[co]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Zależności, pobrane źródła i wyniki budowania modułu
+node_modules/
 .cache/
+build/
 dist/

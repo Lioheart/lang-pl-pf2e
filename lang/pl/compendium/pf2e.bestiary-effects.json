@@ -6,7 +6,7 @@
         "gmNote": "system.description.gm",
         "rules": {
             "path": "system.rules",
-            "converter": "pf2eText"
+            "converter": "pf2eRules"
         },
         "badges": {
             "path": "system.badge.labels",
@@ -1686,7 +1686,30 @@
             "rules": {
                 "1": {
                     "label": "Latarnia Nadziei (przeciwko Fali Rozpaczy)"
-                }
+                },
+                "changes": [
+                    {
+                        "from": {
+                            "key": "FlatModifier",
+                            "selector": "saving-throw",
+                            "predicate": [
+                                "crushing-despair"
+                            ]
+                        },
+                        "to": {
+                            "predicate": [
+                                {
+                                    "or": [
+                                        "crushing-despair",
+                                        "wave-of-despair",
+                                        "item:slug:crushing-despair",
+                                        "item:slug:wave-of-despair"
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                ]
             }
         },
         "Effect: Lantern of Hope (Gestalt)": {
@@ -1695,7 +1718,30 @@
             "rules": {
                 "1": {
                     "label": "Latarnia Nadziei (przeciwko Fali Rozpaczy)"
-                }
+                },
+                "changes": [
+                    {
+                        "from": {
+                            "key": "FlatModifier",
+                            "selector": "saving-throw",
+                            "predicate": [
+                                "crushing-despair"
+                            ]
+                        },
+                        "to": {
+                            "predicate": [
+                                {
+                                    "or": [
+                                        "crushing-despair",
+                                        "wave-of-despair",
+                                        "item:slug:crushing-despair",
+                                        "item:slug:wave-of-despair"
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                ]
             }
         },
         "Effect: Lasting Debilitating Strike": {

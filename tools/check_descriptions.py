@@ -8,8 +8,10 @@ from pathlib import Path
 
 if __package__:
     from .localize import LINK_LABEL, ROOT, TAG, TOKEN, command_key, problem, read, source_for_comparison, unchanged_prose
+    from .errata import corrections
 else:
     from localize import LINK_LABEL, ROOT, TAG, TOKEN, command_key, problem, read, source_for_comparison, unchanged_prose
+    from errata import corrections
 
 
 def plain(value):
@@ -92,6 +94,7 @@ def review(path, root=ROOT, comparison=None):
         # Starsze kolejki TSV obejmują również osobny moduł dodatków.
         base = root / "lang" if folder == "lang" else root.parent / "lang-pl-addons-pf2e/translation_addons"
         en, pl = [read(base / code / "compendium" / f"{pack}.json")["entries"] for code in ("en", "pl")]
+        expected = corrections(pack, {"entries": en})
         for key, size in entries.items():
             counts[folder] += 1
             entry = en.get(key, {})
@@ -103,7 +106,8 @@ def review(path, root=ROOT, comparison=None):
                 continue
             if len(original) != size:
                 errors.append((folder, pack, key, "inna długość źródła EN"))
-            errors.extend((folder, pack, key, message) for message in issues(original, localized))
+            reference = expected.get(("entries", key, field), original)
+            errors.extend((folder, pack, key, message) for message in issues(reference, localized))
             if comparison is not None:
                 comparison.append((folder, pack, key, en[key]["name"], pl[key]["name"], original, localized))
     return counts, errors

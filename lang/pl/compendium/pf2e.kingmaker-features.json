@@ -5,7 +5,7 @@
         "description": "system.description.value",
         "rules": {
             "path": "system.rules",
-            "converter": "pf2eText"
+            "converter": "pf2eRules"
         },
         "prerequisites": {
             "path": "system.prerequisites.value",
@@ -329,7 +329,39 @@
         },
         "Free and Fair": {
             "name": "Wolność i Sprawiedliwość",
-            "description": "<p>Przejrzyste zasady i uczciwość przy organizacji wyborów, obsadzaniu stanowisk i innych zmianach we władzach budzą ogromne zaufanie mieszkańców. Zyskujesz premię okolicznościową +2 do testów opartych na Lojalności w ramach aktywności „Zmiana Przywództwa” i „Przysięga Wierności”. W razie porażki lub krytycznej porażki możesz wydać 2 PZ, by powtórzyć test bez premii okolicznościowej +2. Test zyskuje wtedy cechę Szczęście. Musisz przyjąć wynik drugiego rzutu, nawet jeśli jest gorszy od pierwszego.</p>"
+            "description": "<p>Przejrzyste zasady i uczciwość przy organizacji wyborów, obsadzaniu stanowisk i innych zmianach we władzach budzą ogromne zaufanie mieszkańców. Zyskujesz premię okolicznościową +2 do testów opartych na Lojalności w ramach aktywności „Zmiana Przywództwa” i „Przysięga Wierności”. W razie porażki lub krytycznej porażki możesz wydać 2 PZ, by powtórzyć test bez premii okolicznościowej +2. Test zyskuje wtedy cechę Szczęście. Musisz przyjąć wynik drugiego rzutu, nawet jeśli jest gorszy od pierwszego.</p>",
+            "rules": {
+                "changes": [
+                    {
+                        "from": {
+                            "key": "FlatModifier",
+                            "selector": "kingdom-check",
+                            "type": "circumstance",
+                            "value": 2,
+                            "predicate": [
+                                {
+                                    "or": [
+                                        "action:new-leadership",
+                                        "action:pledge-of-fealty"
+                                    ]
+                                }
+                            ]
+                        },
+                        "to": {
+                            "selector": "loyalty-based",
+                            "predicate": [
+                                {
+                                    "or": [
+                                        "action:new-leadership",
+                                        "action:pledge-of-fealty",
+                                        "action:pledge-of-fealty-trained"
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
         },
         "Garrison Army": {
             "name": "Obsadzanie Umocnień",

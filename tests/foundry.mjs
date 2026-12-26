@@ -18,7 +18,7 @@ globalThis.Hooks = { on: register, once: register, callAll: run };
 await import("../scripts/main.js");
 const { completeSpellIndex, rangeLabel } = await import("../scripts/spells-glyph.js");
 const { updatePauseStyle } = await import("../scripts/scripts-in-game.js");
-const { pf2eText } = await import("../babele-register.js");
+const { pf2eText, pf2eRules, pf2eValue } = await import("../babele-register.js");
 
 function getProperty(target, path) {
     return path.split(".").reduce((object, key) => object?.[key], target);
@@ -199,7 +199,7 @@ if (FOUNDRY_APP && BABELE_MODULE) test("Babele 2.9.1 i Foundry 14, odwrócenie r
     const { Babele } = await import(file(BABELE_MODULE, "script/core/babele.js"));
     const { MappedCompendium } = await import(file(BABELE_MODULE, "script/compendium/mapped-compendium.js"));
     const engine = Babele.create({ registerConfiguredDirectory: false });
-    engine.registerConverters({ pf2eText });
+    engine.registerConverters({ pf2eText, pf2eRules, pf2eValue });
     const documentMappings = engine.documentMappings();
     const mapping = JSON.parse(await readFile(new URL("../lang/en/item-mapping.json", import.meta.url)));
     const entry = { name: "Kruk", gmNote: "Tajemnica", rules: { 0: { choices: { 0: { label: "Opcja" } } } },
@@ -223,6 +223,25 @@ if (FOUNDRY_APP && BABELE_MODULE) test("Babele 2.9.1 i Foundry 14, odwrócenie r
     assert.deepEqual(item.system, original.system);
     await changeTranslation(item);
     assert.deepEqual(item.system, translated);
+
+    // Po zmianie języka znikają tylko polskie etykiety, warunek premii zostaje.
+    const catalog = await polishCatalog("bestiary-effects");
+    const effects = new MappedCompendium({ id: "pf2e.bestiary-effects", type: "Item" },
+        catalog, { documentMappings, language: "pl" });
+    const lamp = documentStub(effects.translate({
+        _id: "lamp", type: "effect", name: "Effect: Lantern of Hope", effects: [],
+        system: { description: { value: "Light" }, rules: [{ key: "Test" }, {
+            key: "FlatModifier", selector: "saving-throw", label: "Lantern", predicate: ["crushing-despair"]
+        }] }
+    }));
+    assert.deepEqual(lamp.flags.babele.originalPayload.rules, { 1: { label: "Lantern" } });
+    const localized = structuredClone(lamp.system.rules);
+    assert.ok(localized[1].predicate[0].or.includes("wave-of-despair"));
+    await changeTranslation(lamp);
+    assert.equal(lamp.system.rules[1].label, "Lantern");
+    assert.deepEqual(lamp.system.rules[1].predicate, localized[1].predicate);
+    await changeTranslation(lamp);
+    assert.deepEqual(lamp.system.rules, localized);
 });
 
 test("Główny moduł rejestruje wyłącznie kompendia systemu PF2e", async () => {
@@ -272,6 +291,47 @@ test("Przełącznik szuka katalogów dodatków wyłącznie w aktywnym module z w
     assert.equal(item.system.description.value, "Własny opis");
 });
 
+async function polishCatalog(name) {
+    return JSON.parse(await readFile(new URL(`../lang/pl/compendium/pf2e.${name}.json`, import.meta.url), "utf8"));
+}
+
+test("Wzmocnienie Eidolona zachowuje zmienione reguły i angielski oryginał", async () => {
+    const { entries } = await polishCatalog("spell-effects");
+    const { rules } = entries["Spell Effect: Reinforce Eidolon"];
+    const original = [{ key: "Resistance", type: "all-damage", value: "floor(@item.level/2)" }];
+    const convert = (value, language = "pl") => pf2eRules(value, rules, null, { language }) ?? value;
+    assert.equal(convert(original, "en"), original);
+    const custom = [{ ...original[0], value: 3 }];
+    assert.equal(convert(custom), custom);
+    const translated = convert(original);
+    assert.equal(translated[0].value, "max(1,floor(@item.level/2))");
+    assert.equal(original[0].value, "floor(@item.level/2)");
+    assert.equal(convert(translated), translated);
+    assert.equal(pf2eRules.extract(original, null, null, { field: "rules" }), undefined);
+});
+
+test("Młodzieńczy Lot wymaga zgodności obu reguł i zachowuje pozostałe", async () => {
+    const { entries } = await polishCatalog("feat-effects");
+    const { rules } = entries["Effect: Juvenile Flight"];
+    const extra = { key: "Test", value: 3 };
+    const original = [extra, ...rules.changes.map(change => structuredClone(change.from))];
+    const convert = () => pf2eRules(original, rules, null, { language: "pl" });
+    assert.deepEqual(convert(), [extra, { ...original[1], value: 25 }]);
+    assert.equal(original.length, 3);
+    original[2].value = 7;
+    assert.equal(convert(), undefined);
+});
+
+test("Polskie rzuty tabel zachowują własne formuły", async () => {
+    const { entries } = await polishCatalog("rollable-tables");
+    const { formula } = entries["4th-Level Consumables Items"];
+    const convert = value => pf2eValue(value, formula, null, { language: "pl" }) ?? value;
+    assert.equal(convert("1d111"), "1d141");
+    assert.equal(convert("2d50"), "2d50");
+    game.i18n.lang = "en";
+    assert.equal(convert("1d111"), "1d111");
+});
+
 test("Konwerter Babele zachowuje mechanikę, indeksy reguł i oryginalny dokument", () => {
     const rules = [{ key: "Test", value: 5 }, {
         key: "ChoiceSet", label: "Combat", choices: [{ value: "fortitude", label: "Fortitude" }]
@@ -309,6 +369,7 @@ test("Foundry ładuje cztery polskie słowniki bez włączonych dodatków", {
         return new Response(await readFile(new URL("../" + path, import.meta.url)));
     };
     await game.i18n.setLanguage("pl");
+    await run("i18nInit");
     assert.deepEqual(fetched, [
         "lang/pl/pl.json", "lang/pl/action-pl.json", "lang/pl/re-pl.json", "lang/pl/kingmaker-pl.json"
     ]);
@@ -316,12 +377,12 @@ test("Foundry ładuje cztery polskie słowniki bez włączonych dodatków", {
     assert.equal(game.i18n.localize("PF2E.Actions.AdministerFirstAid.Title"), "Pierwsza Pomoc");
     assert.equal(game.i18n.localize("PF2E.AmmunitionNotes.AntlerArrow.Title"), "Strzała z Porożem");
     assert.equal(game.i18n.localize("PF2E.Kingmaker.Abilities.culture"), "Kultura");
+    assert.equal(game.i18n.localize("PF2E.Background"), "Przeszłość");
+    assert.ok(game.i18n.has("PF2E.Background", false));
     assert.ok(game.i18n.has("PF2E.Background.Favored", false));
     for (const path of fetched) {
         const source = JSON.parse(await readFile(new URL("../" + path, import.meta.url), "utf8"));
         for (const [key, value] of Object.entries(foundry.utils.flattenObject(source))) {
-            // W tej samej kolejności co w systemie re-pl.json zastępuje napis obiektem.
-            if (path === "lang/pl/pl.json" && key === "PF2E.Background") continue;
             assert.equal(game.i18n.localize(key), value, `${path} – ${key}`);
         }
     }

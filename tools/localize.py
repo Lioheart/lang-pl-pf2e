@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if __package__ in (None, ""):
     sys.path.insert(0, str(ROOT))
 from pf2e import UI_FILES
+from tools.errata import corrections, restore_automation, supplement, take_automation
 
 # Argumenty wzbogaconego tekstu zawierają zagnieżdżone nawiasy (np. @Damage).
 # Etykieta po zamknięciu nawiasu jest tłumaczalna, parametr {name} nie jest.
@@ -49,6 +50,27 @@ def read(path, *, strict=True):
         raise ValueError(f"{path}: {exc}") from exc
 
 
+def read_reference(path):
+    """Wczytaj oryginał do porównania z PL, uwzględniając tylko wskazane pola."""
+    data = read(path)
+    if path.parent.name == "compendium":
+        supplement(path.stem, data)
+        for field, text in corrections(path.stem, data).items():
+            target = data
+            for key in field[:-1]:
+                target = target[key]
+            target[field[-1]] = text
+    return data
+
+
+def read_translation(path):
+    """Wczytaj polskie teksty i sprawdź odrębne pola mechaniki."""
+    data = read(path)
+    if path.parent.name == "compendium":
+        take_automation(path.stem, data)
+    return data
+
+
 def write(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, ensure_ascii=False, indent=4) + "\n", encoding="utf-8")
@@ -78,7 +100,12 @@ def load_old(root, lang, rel):
     if str(rel) in UI_FILES and not (root / "en" / rel).is_file():
         # Zgodność z wydaniem, które trzymało wszystkie napisy razem.
         path = root / lang / f"{lang}.json"
-    return read(path, strict=False) if path.is_file() else {}
+    if not path.is_file():
+        return {}
+    data = read(path, strict=False)
+    if lang == "en" and rel.parent.name == "compendium":
+        supplement(rel.stem, data)
+    return data
 
 
 def command_key(token):
@@ -181,6 +208,7 @@ def restore(en, pl):
     """Przywróć kod Foundry przy jednoznacznym dopasowaniu do oryginału."""
     if not isinstance(pl, str):
         return None
+    en = source_for_comparison(en)
     pl = pl.replace("<p></em>", "<p><em>")
     if not problem(en, pl):
         return pl
@@ -209,13 +237,13 @@ def canonical(path):
     # Dawny ekstraktor nazywał elementy aktora np. „strike-melee->Jaws”.
     if len(path) >= 4 and path[0] == "entries":
         if path[2] == "items":
-            return (*path[:3], path[3].partition("->")[-1], *path[4:])
+            return (*path[:3], path[3].rpartition("->")[-1], *path[4:])
         if path[2] == "skills" and len(path) == 5 and path[-1] == "label":
             return (*path[:4], "special", "0", "label")
     return path
 
 
-def legacy_index(source, target, *, keep_identical=False):
+def legacy_index(source, target, *, reviewed=False):
     """Każdy przekład musi być sparowany z ówczesnym angielskim źródłem."""
     targets = dict(leaves(target))
     pairs = defaultdict(list)
@@ -223,9 +251,10 @@ def legacy_index(source, target, *, keep_identical=False):
         pl = targets.get(path)
         if path[0] == "mapping" or not isinstance(en, str) or not isinstance(pl, str):
             continue
-        # Nazwa folderu może celowo brzmieć identycznie w obydwu językach.
-        # Wtedy kolejne źródło nie może zastąpić wersji z pierwszego katalogu.
-        if pl.strip() and (keep_identical or pl != en or path[0] == "folders"):
+        # Sprawdzone nazwy (np. Crescendo) i teksty interfejsu mogą brzmieć
+        # identycznie w obu językach. Zachowuj je tylko przy zgodności klucza.
+        keep = path[0] == "folders" or (reviewed and (path[0] != "entries" or path[-1] == "name"))
+        if pl.strip() and (keep or pl != en):
             pairs[canonical(path)].append((en, pl))
     return pairs
 
@@ -263,6 +292,9 @@ def migrate(source, target, old, log=None):
     if target.exists() and any((target / target_name(p)).exists() for p in files):
         raise ValueError("Wynik już istnieje. Użyj nowego katalogu, aby zachować poprawki redakcyjne.")
     stats = Counter()
+    # Kopia pełnego eksportu może znajdować się poza katalogiem projektu.
+    reviewed = {root for root in old if root.resolve() == ROOT / "lang" or
+                (root / "en/item-mapping.json").is_file()}
     # Pamięć ograniczona do jednoznacznych odpowiedników w tym samym rodzaju pola.
     memory = defaultdict(set)
     for root in old:
@@ -274,10 +306,17 @@ def migrate(source, target, old, log=None):
                         memory[field_group(path), normalize(en)].add(pl)
     for rel in files:
         current = read(source / rel)
-        # Zachowaj sprawdzone nazwy własne i kody z bieżącego interfejsu,
-        # nawet jeżeli w innym kontekście istnieje polska wersja danego słowa.
-        indices = [legacy_index(load_old(o, "en", rel), load_old(o, "pl", rel),
-                                keep_identical=str(rel) in UI_FILES and o.resolve() == ROOT / "lang") for o in old]
+        expected = {}
+        if rel.parent.name == "compendium":
+            supplement(rel.stem, current)
+            expected = corrections(rel.stem, current)
+        indices = []
+        automation = {}
+        for root in old:
+            previous = load_old(root, "pl", rel)
+            if not automation and previous and rel.parent.name == "compendium":
+                automation = take_automation(rel.stem, previous, required=False)
+            indices.append(legacy_index(load_old(root, "en", rel), previous, reviewed=root in reviewed))
 
         def translate(path, en):
             if path[0] == "mapping" or not en.strip():
@@ -287,7 +326,7 @@ def migrate(source, target, old, log=None):
                 pairs = index.get(canonical(path), ())
                 accepted = {p for e, p in pairs if normalize(e) == normalize(en) or path == ("label",)}
                 if len(accepted) == 1:
-                    candidate = restore(en, next(iter(accepted)))
+                    candidate = restore(expected.get(path, en), next(iter(accepted)))
                     if candidate is not None:
                         stats["klucz"] += 1
                         return candidate
@@ -296,7 +335,7 @@ def migrate(source, target, old, log=None):
                     reason = "zmiana"
             options = memory.get((field_group(path), normalize(en)), ())
             if len(options) == 1:
-                candidate = restore(en, next(iter(options)))
+                candidate = restore(expected.get(path, en), next(iter(options)))
                 if candidate is not None:
                     stats["pamięć"] += 1
                     return candidate
@@ -305,7 +344,8 @@ def migrate(source, target, old, log=None):
                 log.writerow([rel.stem, reason, "/".join(path), en])
             return en
 
-        write(target / target_name(rel), transform(current, translate))
+        translated = transform(current, translate)
+        write(target / target_name(rel), restore_automation(rel.stem, translated, automation))
     print(f"Pliki {len(files)}, pola {dict(stats)}")
 
 
@@ -348,8 +388,8 @@ def check(source, target, log=None):
     if extra:
         raise ValueError(f"Nieaktualne pliki PL: {sorted(map(str, extra))}")
     for rel in files:
-        en = read(source / rel)
-        pl = read(target / target_name(rel))
+        en = read_reference(source / rel)
+        pl = read_translation(target / target_name(rel))
         for path, issue in compare(en, pl):
             print(rel, "/".join(path), issue)
             errors += 1

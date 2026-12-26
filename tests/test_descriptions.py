@@ -2,8 +2,13 @@ import re
 import unittest
 from tools.check_descriptions import decode, issues, plain, spreadsheet_cell
 from tools.interface import check_text
-from tools.localize import ROLL_LABEL, ROOT, TOKEN, UI_FILES, leaves, read, source_for_comparison, square_brackets
+from tools.localize import ROLL_LABEL, ROOT, TOKEN, UI_FILES, leaves, read, read_reference, read_translation, source_for_comparison, square_brackets
 from tools.report import REVIEWED, REVIEWED_BESTIARIES, stats
+
+
+def catalog_pair(pack):
+    name = f"compendium/pf2e.{pack}.json"
+    return read_reference(ROOT / "lang/en" / name), read_translation(ROOT / "lang/pl" / name)
 
 
 class DescriptionTests(unittest.TestCase):
@@ -48,10 +53,7 @@ class DescriptionTests(unittest.TestCase):
             self.assertIn("Rozerwanie [0]", translated["entries"][key]["description"])
 
     def test_bestiary_effects(self):
-        source, translated = [
-            read(ROOT / "lang" / locale / "compendium/pf2e.bestiary-effects.json")
-            for locale in ("en", "pl")
-        ]
+        source, translated = catalog_pair("bestiary-effects")
         glossary = read(ROOT / "glossary.json")
         names = glossary[translated["label"]]
         effects = translated["entries"]
@@ -130,10 +132,7 @@ class DescriptionTests(unittest.TestCase):
                 self.check_bestiary(pack)
 
     def check_bestiary(self, pack):
-        source, translated = [
-            read(ROOT / "lang" / locale / f"compendium/pf2e.{pack}.json")
-            for locale in ("en", "pl")
-        ]
+        source, translated = catalog_pair(pack)
         glossary = read(ROOT / "glossary.json")
         names = glossary[translated["label"]]
         ui = {path: value for file in UI_FILES.values() for path, value in leaves(read(ROOT / "lang/pl" / file))}
@@ -232,9 +231,11 @@ class DescriptionTests(unittest.TestCase):
                         # Tekst akcji i jej opis pochodzą w całości z odsyłaczy do interfejsu.
                         self.assertEqual(value, text, path)
                     elif path[-1] == "description" and re.fullmatch(
-                        r'<p>(?:<span class="action-glyph">[1-3FR]</span>|\[reaction\]|@Damage\[\d+d\d+\[[a-z-]+\]\])</p>', text
+                        r'<p>(?:<span class="action-glyph">[1-3FR]</span>|'
+                        r'@Localize\[PF2E\.NPC\.Abilities\.Glossary\.(?:ShieldBlock|AttackOfOpportunity)\]|'
+                        r'@Damage\[\d+d\d+\[[a-z-]+\]\])</p>', text
                     ):
-                        # Sam glif akcji, znacznik reakcji lub rzut obrażeń bez etykiety.
+                        # Sam glif akcji, odsyłacz do opisu reakcji lub rzut obrażeń bez etykiety.
                         self.assertEqual(value, text, path)
                     elif path[-1] not in {"name", "tokenName"}:
                         self.assertNotEqual(text, value, path)
@@ -330,6 +331,10 @@ class DescriptionTests(unittest.TestCase):
         self.assertTrue(note.endswith(rifles["items"]["Bullet Smog"]["description"].removeprefix("<p>")))
 
     def test_blog_bestiary_abilities(self):
+        items = read(ROOT / "lang/pl/compendium/pf2e.blog-bestiary.json")["entries"]["Morlibint"]["items"]
+        for key in ("Mage Hand", "Magic Missile", "Color Spray", "Dancing Lights",
+                    "Comprehend Language", "Unseen Servant"):
+            self.assertIn("{" + items[key]["name"] + "}", items["Spellbook"]["description"])
         entries = read(ROOT / "lang/pl/compendium/pf2e.blog-bestiary.json")["entries"]
         families = read(ROOT / "glossary.json")["Bestiariusz – Słownik Zdolności Rodowych"]
         warden = entries["Divine Warden of Brigh"]["items"]
@@ -465,10 +470,11 @@ class DescriptionTests(unittest.TestCase):
         self.assertIn("{" + spawn["name"] + "}", spawn["description"])
         self.assertIn("#Przemiana w " + spawn["name"] + "]]", spawn["description"])
 
-        # Karta króla zachowuje starszą nazwę. Odsyłacz prowadzi do zaklęcia po remasterze.
+        # Klucz Babele zachowuje dawną nazwę, a karta i odsyłacze mają tę samą etykietę.
         king = entries["King Merlokrep"]["items"]
-        self.assertEqual(king["Magic Missile"]["name"], "Magiczny Pocisk")
-        self.assertIn("{" + glossary["Zaklęcia"]["Force Barrage"] + "}", king["Signature Spells"]["description"])
+        self.assertEqual(king["Magic Missile"]["name"], glossary["Zaklęcia"]["Force Barrage"])
+        for key in ("Signature Spells", "Shield"):
+            self.assertIn("{" + king["Magic Missile"]["name"] + "}", king[key]["description"])
 
     def test_curtain_call_abilities(self):
         root = ROOT / "lang/pl/compendium"
@@ -504,6 +510,10 @@ class DescriptionTests(unittest.TestCase):
 
         undo = entries["Risen Nemesis"]["items"]["Undo Destruction"]
         self.assertIn("#Odnowienie Cofnięcia Zniszczeń]]", undo["description"])
+        self.assertIn("@Damage[4d10[bludgeoning],2d10[piercing],2d10[slashing]", undo["description"])
+        shadow = entries["The Final Herald"]["items"]["Malicious Shadow"]["description"]
+        self.assertIn("2k10 obrażeń", shadow)
+        self.assertNotIn("modyfikator atrybutu", shadow)
         puppets = entries["Mocking Puppets"]
         self.assertIn(puppets["items"]["Puppet Attack"]["name"], puppets["routine"])
 
@@ -643,7 +653,10 @@ class DescriptionTests(unittest.TestCase):
         spells = read(root / "pf2e.spells-srd.json")["entries"]
         spring = entries["Warden of Peaks and Skies"]["items"]["Soothing Spring"]
         self.assertEqual(spring["name"], spells["Soothing Spring"]["name"])
-        self.assertIn("jak osiem Średnich", spring["description"])
+        self.assertIn("jak cztery Średnie", spring["description"])
+        shape = entries["Warden of Forests and Meadows"]["items"]["Change Shape"]["description"]
+        self.assertIn("na Malutki, Mały, Średni, Duży lub Wielki", shape)
+        self.assertIn("5 stóp przy Małym, Średnim lub Dużym", shape)
         self.assertIn("jak cztery Średnie", spells["Soothing Spring"]["description"])
         self.assertEqual(entries["Decapod Dinghy"]["items"]["Claw"]["name"], "Szczypce")
         self.assertEqual(entries["Barded Manticore"]["items"]["Claw"]["name"], "Pazur")
@@ -666,7 +679,7 @@ class DescriptionTests(unittest.TestCase):
         self.assertIn("20 stóp", entries["Avatar of the Lantern King"]["items"]["Create Demiplane"]["description"])
         label = entries["Cursed Guardian"]["items"]["Mauler"]["rules"]["1"]["label"]
         self.assertIn(read(ROOT / "glossary.json")["Stany"]["Grabbed"], label)
-        for actor, formula, label in (("Rezatha", "2d10+8", "2k10+10"), ("Niodrhast", "3d12[acid]", "2k12 obrażeń od kwasu")):
+        for actor, formula, label in (("Rezatha", "2d10+8", "2k10+8"), ("Niodrhast", "3d12[acid]", "3k12 obrażeń od kwasu")):
             swallow = entries[actor]["items"]["Swallow Whole"]["description"]
             self.assertIn(formula, swallow)
             self.assertIn(label, swallow)
@@ -816,7 +829,7 @@ class DescriptionTests(unittest.TestCase):
             self.assertIn("#Odnowienie Przerażającego Wrzasku]]", scream["description"])
         gold = entries["Duende"]["items"]["Fool's Gold"]["description"]
         self.assertIn("ST 20", gold)
-        self.assertIn("@Check[crafting|dc:18]", gold)
+        self.assertIn("@Check[crafting|dc:20]", gold)
 
     def test_original_bestiary(self):
         entries = read(ROOT / "lang/pl/compendium/pf2e.pathfinder-bestiary.json")["entries"]
@@ -895,7 +908,7 @@ class DescriptionTests(unittest.TestCase):
         brimorak = entries["Brimorak"]["items"]
         self.assertIn("#Odnowienie Spienionej Plwociny]]", brimorak["Frothing Spew"]["description"])
         pact = read(packs / "pf2e.spells-srd.json")["entries"]["Demonic Pact"]
-        self.assertIn("wzrasta o 1 w każdym wariancie", brimorak["Demonic Pact"]["description"])
+        self.assertIn("wzrasta o 2 w każdym wariancie", brimorak["Demonic Pact"]["description"])
         self.assertIn("wzrasta o 2 w każdym wariancie", pact["description"])
 
     def test_npc_core(self):
@@ -933,6 +946,9 @@ class DescriptionTests(unittest.TestCase):
     def test_pfs_season_one(self):
         packs = ROOT / "lang/pl/compendium"
         entries = read(packs / "pf2e.pfs-season-1-bestiary.json")["entries"]
+        frogs = entries["Frog Swarm"]["publicNotes"].lower()
+        self.assertIn("żaby", frogs)
+        self.assertNotIn("skolopendr", frogs)
         self.assertEqual(entries["Pine Brute"]["items"]["Sap"]["name"], "Żywica")
         guard = entries["Palace Guard (PFS 1-17)"]["items"]
         self.assertIn("Głuszak", [item["name"] for item in guard.values()])
@@ -986,6 +1002,10 @@ class DescriptionTests(unittest.TestCase):
 
     def test_pfs_season_four(self):
         entries = read(ROOT / "lang/pl/compendium/pf2e.pfs-season-4-bestiary.json")["entries"]
+        for cannon in ("Darkened Shadow Cannon", "Darkened Shadow Cannon (4-17)"):
+            shot = entries[cannon]["items"]["Cannon Blast"]["description"]
+            self.assertIn("@Damage[(2d8+5)[bludgeoning]]", shot)
+            self.assertIn("@Check[reflex|dc:21|basic]", shot)
         for prefix, dice, reflex, counteract in (("", 6, 22, 20), ("Greater ", 8, 25, 23), ("Major ", 10, 28, 26)):
             rune = entries[prefix + "Fireball Rune"]
             attack = rune["items"]["Fireball"]["description"]
@@ -1020,6 +1040,11 @@ class DescriptionTests(unittest.TestCase):
         source = read(ROOT / "lang/en" / pack)["entries"]
         entries = read(ROOT / "lang/pl" / pack)["entries"]
         name = "History's Repetition (7-8)"
+        for actor in ("Najid Ouidda", "Burning Silver Najid"):
+            scream = entries[actor]["items"]["Fennic Scream"]["description"]
+            self.assertEqual(re.findall(r"<strong>([^<]*)</strong>", scream)[-4:],
+                             ["Krytyczny Sukces", "Sukces", "Porażka", "Krytyczna Porażka"])
+            self.assertIn("<strong>Sukces</strong> Cel zyskuje stan Ogłuszony 2.", scream)
         original, disable = source[name]["disable"], entries[name]["disable"]
         self.assertEqual(re.findall(r"@Check\[[^][]+\]", disable),
                          ["@Check[thievery|dc:28]", "@Check[warfare-lore|dc:24]"])
@@ -1091,6 +1116,7 @@ class DescriptionTests(unittest.TestCase):
     def test_quest_for_the_frozen_flame(self):
         pack = read(ROOT / "lang/pl/compendium/pf2e.quest-for-the-frozen-flame-bestiary.json")
         entries = pack["entries"]
+        self.assertIn("Każde żywe stworzenie", entries["Everburning Mammoth"]["items"]["Paralysis"]["description"])
         for role, action in (("Hunter", "Muscle Slicer"), ("Reaver", "Reaver's Howl")):
             item = entries["Burning Mammoth " + role]["items"][action]
             self.assertEqual(item["description"], "<p>" + item["rules"]["0"]["text"] + "</p>")
@@ -1151,9 +1177,10 @@ class DescriptionTests(unittest.TestCase):
         self.assertIn("skórę", pit["reset"])
         self.assertEqual(pit["items"]["Pitfall"]["name"], "Zapadnia")
         wands = entries["Clockwork Belimarius"]["items"]
-        for key, rank in (("LNRtNrzHIseTefIq", 2), ("fH4zN6EufktPqbW4", 1)):
+        for key in ("LNRtNrzHIseTefIq", "fH4zN6EufktPqbW4"):
             self.assertEqual(wands[key]["name"], "Mechaniczna Różdżka")
-            self.assertIn(f"{rank}. rangi", wands[key]["description"])
+            self.assertIn("2. rangi", wands[key]["description"])
+            self.assertNotIn("1. rangi", wands[key]["description"])
 
     def test_season_of_ghosts(self):
         path = ROOT / "lang/pl/compendium"
@@ -1204,8 +1231,7 @@ class DescriptionTests(unittest.TestCase):
         self.assertIn("dwóch sukcesów", entries["Corrupted Draft"]["disable"])
         self.assertIn("trzech sukcesów", entries["The Enmity Cycle"]["disable"])
         entries = read(root / "pf2e.troubles-in-grayce-bestiary.json")["entries"]
-        # W PF2e 8.7.2 podpis i rzut mają różne modyfikatory.
-        self.assertIn("[[/r 1d20+4#Atletyka]]{modyfikator +14}", entries["Grasping Gems"]["routine"])
+        self.assertIn("[[/r 1d20+14#Atletyka]]{modyfikator +14}", entries["Grasping Gems"]["routine"])
         entries = read(root / "pf2e.war-of-immortals-bestiary.json")["entries"]
         wind = entries["Wind Surge"]["items"]["Hurricane Flyby"]["description"]
         self.assertRegex(wind, r"<strong>Sukces</strong> [^<]+o 15 stóp wzdłuż linii")
@@ -1224,7 +1250,7 @@ class DescriptionTests(unittest.TestCase):
         self.assertIn("Iskrzące nietoperze", entries["Tumbo"]["publicNotes"])
         guard = entries["Shadebound Pixie Guard"]["items"]["Sprinkle Pixie Dust"]["description"]
         self.assertIn("@Check[will|dc:24|basic|traits:cold,shadow]", guard)
-        self.assertIn("podstawowy rzut na Wytrwałość", guard)
+        self.assertIn("podstawowy rzut na Wolę", guard)
         sentry = entries["Verdant Swordkeeper"]["items"]["Colossal Echo"]
         self.assertEqual(sentry["name"], "Potężne Echo")
         self.assertIn("#Odnowienie Potężnego Echa]]", sentry["description"])
@@ -1235,7 +1261,7 @@ class DescriptionTests(unittest.TestCase):
         packs = [f"pf2e.{pack}.json" for pack in REVIEWED_BESTIARIES]
 
         def descriptions(name):
-            source = read(root / "en/compendium" / name)
+            source = read_reference(root / "en/compendium" / name)
             if "publicNotes" not in source.get("mapping", {}):
                 return
             translated = read(root / "pl/compendium" / name)["entries"]
@@ -1266,10 +1292,7 @@ class DescriptionTests(unittest.TestCase):
                 self.assertEqual(value, memory[field, text], (path.name, key, field))
 
     def test_vehicles(self):
-        source, translated = [
-            read(ROOT / "lang" / locale / "compendium/pf2e.vehicles.json")
-            for locale in ("en", "pl")
-        ]
+        source, translated = catalog_pair("vehicles")
         glossary = read(ROOT / "glossary.json")
         vehicles = translated["entries"]
         self.assertEqual(source["mapping"], translated["mapping"])
@@ -1306,10 +1329,7 @@ class DescriptionTests(unittest.TestCase):
         self.assertIn("[as rowed]", vehicles["Velocipede"]["speed"])
 
     def test_spells(self):
-        source, translated = [
-            read(ROOT / "lang" / locale / "compendium/pf2e.spells-srd.json")
-            for locale in ("en", "pl")
-        ]
+        source, translated = catalog_pair("spells-srd")
         glossary = read(ROOT / "glossary.json")
         spells = translated["entries"]
         self.assertEqual(source["mapping"], translated["mapping"])
@@ -1369,10 +1389,7 @@ class DescriptionTests(unittest.TestCase):
             self.assertIn({"target": "wszystkie żywe i nieumarłe stworzenia"}, variants)
 
     def test_spell_effects(self):
-        source, translated = [
-            read(ROOT / "lang" / locale / "compendium/pf2e.spell-effects.json")
-            for locale in ("en", "pl")
-        ]
+        source, translated = catalog_pair("spell-effects")
         glossary = read(ROOT / "glossary.json")
         self.assertEqual(source["mapping"], translated["mapping"])
         self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
@@ -1429,10 +1446,7 @@ class DescriptionTests(unittest.TestCase):
                         self.assertEqual(label, expected)
 
     def test_rollable_tables(self):
-        source, translated = [
-            read(ROOT / "lang" / locale / "compendium/pf2e.rollable-tables.json")
-            for locale in ("en", "pl")
-        ]
+        source, translated = catalog_pair("rollable-tables")
         glossary = read(ROOT / "glossary.json")
         ui = read(ROOT / "lang/pl/pl.json")["PF2E"]
         self.assertEqual(translated["label"], ui["RollTable"]["Plural"])
@@ -1586,10 +1600,7 @@ class DescriptionTests(unittest.TestCase):
                         self.assertEqual(target, "Efekt: " + local["name"].split(" - ")[-1])
 
     def test_paizo_pregens(self):
-        source, translated = [
-            read(ROOT / "lang" / locale / "compendium/pf2e.paizo-pregens.json")
-            for locale in ("en", "pl")
-        ]
+        source, translated = catalog_pair("paizo-pregens")
         self.assertEqual(source["mapping"], translated["mapping"])
         self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
         glossary = read(ROOT / "glossary.json")
@@ -1680,10 +1691,7 @@ class DescriptionTests(unittest.TestCase):
                         self.assertIn(f"„{ranged}”", local["rules"]["1"]["label"])
 
     def test_kingmaker_features(self):
-        source, translated = [
-            read(ROOT / "lang" / locale / "compendium/pf2e.kingmaker-features.json")
-            for locale in ("en", "pl")
-        ]
+        source, translated = catalog_pair("kingmaker-features")
         self.assertEqual(source["mapping"], translated["mapping"])
         self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
         glossary = read(ROOT / "glossary.json")[translated["label"]]
@@ -1717,10 +1725,7 @@ class DescriptionTests(unittest.TestCase):
                     self.assertEqual(b, glossary[target] + a[len(name):])
 
     def test_journals(self):
-        source, translated = [
-            read(ROOT / "lang" / locale / "compendium/pf2e.journals.json")
-            for locale in ("en", "pl")
-        ]
+        source, translated = catalog_pair("journals")
         glossary = read(ROOT / "glossary.json")
         titles = {"Ancestries": glossary["Pochodzenia"], "Classes": glossary["Klasy"]}
         fields = dict(leaves(translated))
@@ -1740,12 +1745,48 @@ class DescriptionTests(unittest.TestCase):
         self.assertIn("[[/r 1d6 #rundy]]{1k6 rund}", archetypes["Vampire"]["text"])
         self.assertIn("{" + glossary["Zaklęcia"]["Shining Starlight Attack"] + "}",
                       archetypes["Starlit Sentinel"]["text"])
+        jalmeri = archetypes["Jalmeri Heavenseeker"]["text"]
+        self.assertEqual(jalmeri.count("feats-srd.Item.yA9tsWT9uzL2REnw]"), 1)
+        self.assertIn("atut mnicha 1. poziomu", jalmeri)
+        gm = translated["entries"]["GM Screen"]["pages"]
+        self.assertIn("jedną z dwóch umiejętności z premią mocy +1", gm["Automatic Bonus Progression"]["text"])
+
+    def test_weather_celsius(self):
+        gm = read(ROOT / "lang/pl/compendium/pf2e.journals.json")["entries"]["GM Screen"]["pages"]
+        weather = gm["Weather Effects"]["text"]
+        self.assertNotRegex(weather, r"[°º]F")
+        self.assertIn("o około 8°C", weather)
+        ranges = re.findall(r"<td>([^<]*°C[^<]*)</td>", weather)
+        endpoints = [[int(n) for n in re.findall(r"-?\d+(?=°C)", cell.replace("–", "-"))] for cell in ranges]
+        self.assertEqual(len(endpoints), 9)
+        self.assertEqual(endpoints[1:3], [[-61, -29], [-28, -11]])
+        for previous, current in zip(endpoints, endpoints[1:]):
+            self.assertEqual(previous[-1] + 1, current[0])
+
+    def test_journal_class_features(self):
+        root = ROOT / "lang/pl/compendium"
+        classes = read(root / "pf2e.journals.json")["entries"]["Classes"]["pages"]
+        features = read(root / "pf2e.classfeatures.json")["entries"]
+        for character, level, feature, identifier in [
+            ("Summoner", 9, "Shared Reflexes", "dZNAXTQovlWVvAyX"),
+            ("Summoner", 11, "Twin Juggernauts", "q1Y12Pg2gQg2FJPR"),
+            ("Witch", 13, "Weapon Specialization", "9EqIasqfI8YIM3Pt"),
+            ("Witch", 17, "Will of the Pupil", "FuVO8ksHI1B5ozVI"),
+            ("Inventor", 11, "Churning Mind", "VSbNezLoWtWRDok7"),
+            ("Thaumaturge", 7, "Disciplined Mind", "cF7GqQQvQbnUVf5o"),
+        ]:
+            title = features[feature]["name"]
+            self.assertIn(f'{title} <span style="float:right">Poziom {level}</span></h2>'
+                          f'<p>@Embed[Compendium.pf2e.classfeatures.Item.{identifier} inline',
+                          classes[character]["text"], character)
 
     def test_iconics(self):
-        source, translated = [
-            read(ROOT / "lang" / locale / "compendium/pf2e.iconics.json")
-            for locale in ("en", "pl")
-        ]
+        source, translated = catalog_pair("iconics")
+        for catalog in (source, translated):
+            rage = [catalog["entries"][f"Amiri (Level {level})"]["items"][key]["description"]
+                    for level, key in [(1, "rFqHBHBWCJ7SSzKu"), (3, "6B6UvFxKwDuxrK8Q"),
+                                       (5, "1wm3dtTWJobaNm53"), (7, "1wm3dtTWJobaNm53")]]
+            self.assertEqual(len(set(rage)), 1)
         self.assertEqual(source["mapping"], translated["mapping"])
         self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
         glossary = read(ROOT / "glossary.json")
@@ -1854,10 +1895,7 @@ class DescriptionTests(unittest.TestCase):
         self.assertEqual(pending, ["Trap"])
 
     def test_feats(self):
-        source, translated = [
-            read(ROOT / "lang" / locale / "compendium/pf2e.feats-srd.json")
-            for locale in ("en", "pl")
-        ]
+        source, translated = catalog_pair("feats-srd")
         self.assertEqual(source["mapping"], translated["mapping"])
         self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
         glossary = read(ROOT / "glossary.json")
@@ -1885,10 +1923,7 @@ class DescriptionTests(unittest.TestCase):
                         self.assertTrue(text.startswith(technical), text)
 
     def test_feat_effects(self):
-        source, translated = [
-            read(ROOT / "lang" / locale / "compendium/pf2e.feat-effects.json")
-            for locale in ("en", "pl")
-        ]
+        source, translated = catalog_pair("feat-effects")
         self.assertEqual(source["mapping"], translated["mapping"])
         self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
         glossary = read(ROOT / "glossary.json")
@@ -1952,10 +1987,7 @@ class DescriptionTests(unittest.TestCase):
                     self.assertIn(f"<strong>{abilities[name]}</strong>", translated[key]["description"])
 
     def test_equipment(self):
-        source, translated = [
-            read(ROOT / "lang" / locale / "compendium/pf2e.equipment-srd.json")
-            for locale in ("en", "pl")
-        ]
+        source, translated = catalog_pair("equipment-srd")
         self.assertEqual(source["mapping"], translated["mapping"])
         self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
         items = read(ROOT / "glossary.json")["Ekwipunek"]
@@ -1976,6 +2008,27 @@ class DescriptionTests(unittest.TestCase):
                         self.assertEqual(list(issues(text, label)), [])
                     elif path[0] == "rules" and text == label:
                         self.assertRegex(text, r"^<b>@Localize\[[\w.]+\]</b> @Localize\[[\w.]+\]$")
+
+    def test_mindrender_baton(self):
+        items = read(ROOT / "lang/pl/compendium/pf2e.equipment-srd.json")["entries"]
+        baton = items["Mindrender Baton"]["description"]
+        self.assertIn("@Check[diplomacy|dc:32|", baton)
+        self.assertIn("@Check[intimidation|dc:31|", baton)
+        self.assertIn("ST efektu wynoszącemu 31", baton)
+
+    def test_equipment_errata(self):
+        items = read(ROOT / "lang/pl/compendium/pf2e.equipment-srd.json")["entries"]
+        rod = items["Rod of Transdimensional Disruption"]["description"]
+        rolls = re.findall(r"\[\[/r 1d20\+(\d+) #Przeciwdziałanie\]\]\{\+(\d+)\}", rod)
+        self.assertEqual(rolls, [("34", "34"), ("32", "32"), ("30", "30")] * 2)
+        pact = items["Pact of the Agonized Destroyer"]["description"]
+        self.assertIn("<strong>Krytyczna Porażka</strong> Efekt nie działa na cel.", pact)
+        self.assertNotIn("smolista maź", items["Slime Ducts (Cave Blight)"]["description"])
+        self.assertNotIn("ostrogi", items["Sun Herald's Stylus"]["description"])
+        whip = items["Vine Whip"]["description"]
+        self.assertNotIn("kłute", whip)
+        self.assertIn("mandragory zadaje obrażenia cięte", whip)
+        self.assertIn("do +2 łączny modyfikator wynosi +24", whip)
 
     def test_hide_context(self):
         packs = ROOT / "lang/pl/compendium"
@@ -2033,10 +2086,7 @@ class DescriptionTests(unittest.TestCase):
                          [interface["WeaponGroup" + group] for group in groups])
 
     def test_equipment_effects(self):
-        source, translated = [
-            read(ROOT / "lang" / locale / "compendium/pf2e.equipment-effects.json")
-            for locale in ("en", "pl")
-        ]
+        source, translated = catalog_pair("equipment-effects")
         self.assertEqual(source["mapping"], translated["mapping"])
         self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
         glossary = read(ROOT / "glossary.json")
@@ -2055,14 +2105,11 @@ class DescriptionTests(unittest.TestCase):
                         # W 8.7.2 opis efektu powtarza premię do ataku. Przedmiot i reguła
                         # fury-cocktail-moderate-skeptic dają +2 do obrony przed magią.
                         if key == "Effect: Fury Cocktail (Moderate)":
-                            text = text.replace("<strong>Skeptical</strong> +3 item bonus to saves against magic",
-                                                "<strong>Skeptical</strong> +2 item bonus to saves against magic")
                             self.assertIn("+3 do rzutów na atak wręcz", label)
                             self.assertIn("<strong>Sceptyczny</strong> Zyskujesz premię z przedmiotu +2", label)
                         # W 8.7.2 opis efektu podaje 10, ale przedmiot i reguła
                         # ActiveEffectLike dodają do system.attributes.reach.base 15 stóp.
                         if key == "Effect: Bendy-Arm Mutagen (Major)":
-                            text = text.replace("increase your reach by 10 feet", "increase your reach by 15 feet")
                             self.assertIn("zasięg wręcz zwiększa się o 15 stóp", label)
                         self.assertEqual(list(issues(text, label)), [])
                         header = text.partition("</p>")[0]
@@ -2113,8 +2160,18 @@ class DescriptionTests(unittest.TestCase):
                 for (title, text), (label, body) in zip(paragraph.findall(en), paragraph.findall(pl), strict=True):
                     if title.lower() in headings:
                         self.assertEqual(label, headings[title.lower()])
+                    if key == "Shoanti Animism" and title in {"Edicts", "Anathema"}:
+                        self.assertEqual(text.strip(), "")
+                        self.assertEqual(body.strip(), "nie określono")
+                        continue
                     self.assertEqual(bool(text.strip()), bool(body.strip()), title)
                     check_text((key, title), text, body)
+
+        deities = translated["entries"]
+        self.assertIn("naturalnym biegiem rzeczy.</p>", deities["Zibik"]["description"])
+        self.assertIn("<strong>Obszary zainteresowania</strong> pokuta, skrucha, cierpienie</p>",
+                      deities["Neshen"]["description"])
+        self.assertIn("<strong>Tytuł</strong> Ojciec Węży</p>", deities["Yig"]["description"])
 
     def test_critical_deck(self):
         source, translated = [
@@ -2152,10 +2209,11 @@ class DescriptionTests(unittest.TestCase):
                     self.assertEqual(list(issues(text, body)), [], label)
 
     def test_adventure_actions(self):
-        source, translated = [
-            read(ROOT / "lang" / locale / "compendium/pf2e.adventure-specific-actions.json")
-            for locale in ("en", "pl")
-        ]
+        source, translated = catalog_pair("adventure-specific-actions")
+        snipers = translated["entries"]["Post Snipers"]["description"]
+        self.assertEqual(snipers.count("Łowcy z Narlmarch"), 2)
+        tiers = translated["entries"]["Shortcut Through the Wastes"]["description"]
+        self.assertEqual(re.findall(r"<th>Poziomy ([^<]+)</th>", tiers), ["5–6", "7–8"])
         self.assertEqual(source["mapping"], translated["mapping"])
         self.assertEqual(list(dict(leaves(source))), list(dict(leaves(translated))))
         for key, entry in source["entries"].items():
@@ -2209,7 +2267,7 @@ class DescriptionTests(unittest.TestCase):
 
         for name in sorted(REVIEWED):
             folder = "" if name in ui_sources else "compendium"
-            source = read(ROOT / "lang/en" / folder / ui_sources.get(name, name))
+            source = read_reference(ROOT / "lang/en" / folder / ui_sources.get(name, name))
             translated = dict(leaves(read(ROOT / "lang/pl" / folder / name)))
             for path, text in leaves(source):
                 label = translated[path]

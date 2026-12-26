@@ -5,7 +5,7 @@
         "description": "system.description.value",
         "rules": {
             "path": "system.rules",
-            "converter": "pf2eText"
+            "converter": "pf2eRules"
         },
         "badges": {
             "path": "system.badge.labels",
@@ -1684,7 +1684,21 @@
         },
         "Spell Effect: Reinforce Eidolon": {
             "name": "Efekt Zaklęcia: Wzmocnienie Eidolona",
-            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.spells-srd.Item.TYbCj4dgXDOZou9k]{Wzmocnienie Eidolona}</p>\n<p>Zyskujesz premię statusową +1 do KP i rzutów obronnych oraz odporność na wszystkie obrażenia równą połowie rangi zaklęcia.</p>"
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.spells-srd.Item.TYbCj4dgXDOZou9k]{Wzmocnienie Eidolona}</p>\n<p>Zyskujesz premię statusową +1 do KP i rzutów obronnych oraz odporność na wszystkie obrażenia równą połowie rangi zaklęcia (minimum 1).</p>",
+            "rules": {
+                "changes": [
+                    {
+                        "from": {
+                            "key": "Resistance",
+                            "type": "all-damage",
+                            "value": "floor(@item.level/2)"
+                        },
+                        "to": {
+                            "value": "max(1,floor(@item.level/2))"
+                        }
+                    }
+                ]
+            }
         },
         "Spell Effect: Rejuvenating Flames": {
             "name": "Efekt Zaklęcia: Odradzające Płomienie",
@@ -1886,7 +1900,21 @@
         },
         "Spell Effect: Snake Fangs": {
             "name": "Efekt Zaklęcia: Kły Węża",
-            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.spells-srd.Item.wLWMswY7aBHEFTRb]{Kły Węża}</p>\n<p>Zyskujesz atak kłami bez broni. Ma on cechy finezyjny i chwytanie. Zadaje obrażenia kłute oraz dodatkowe obrażenia od trucizny.</p>"
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.spells-srd.Item.wLWMswY7aBHEFTRb]{Kły Węża}</p>\n<p>Zyskujesz atak kłami bez broni. Ma on cechy finezyjny i chwytanie. Zadaje obrażenia kłute oraz dodatkowe obrażenia od trucizny.</p>",
+            "rules": {
+                "changes": [
+                    {
+                        "from": {
+                            "key": "Strike",
+                            "slug": "snake-fangs",
+                            "damage.base.damageType": "slashing"
+                        },
+                        "to": {
+                            "damage.base.damageType": "piercing"
+                        }
+                    }
+                ]
+            }
         },
         "Spell Effect: Song of Silver": {
             "name": "Efekt Zaklęcia: Pieśń Srebra",
@@ -2220,7 +2248,33 @@
         },
         "Spell Effect: Uplifting Overture": {
             "name": "Efekt Zaklęcia: Krzepiąca Uwertura",
-            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.spells-srd.Item.f0Z5mqGA6Yu79B8x]{Krzepiąca Uwertura}</p>\n<p>Gdy następnie użyjesz reakcji Wsparcie, możesz wykonać test Występów zamiast zwykłego testu umiejętności. Porażkę w tym teście traktujesz jak sukces. Jeśli jesteś legendą we Występach, automatycznie odnosisz krytyczny sukces.</p>"
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.spells-srd.Item.f0Z5mqGA6Yu79B8x]{Krzepiąca Uwertura}</p>\n<p>Gdy następnie użyjesz reakcji Wsparcie, możesz wykonać test Występów zamiast zwykłego testu umiejętności. Porażkę w tym teście traktujesz jak sukces. Jeśli jesteś legendą we Występach, automatycznie odnosisz krytyczny sukces.</p>",
+            "rules": {
+                "changes": [
+                    {
+                        "from": {
+                            "key": "AdjustDegreeOfSuccess",
+                            "selector": "performance",
+                            "predicate": [
+                                {
+                                    "lte": [
+                                        "skill:performance:rank",
+                                        3
+                                    ]
+                                }
+                            ],
+                            "adjustment": {
+                                "success": "one-degree-better"
+                            }
+                        },
+                        "to": {
+                            "adjustment": {
+                                "failure": "one-degree-better"
+                            }
+                        }
+                    }
+                ]
+            }
         },
         "Spell Effect: Valiant Anthem": {
             "name": "Efekt Zaklęcia: Hymn Walecznych",

@@ -1,4 +1,4 @@
-"""Aktualizacja glosariusza i liczb w raporcie językowym. Nie zmienia katalogów EN ani PL."""
+"""Aktualizacja indeksu EN → PL i opcjonalnej kolejki opisów do przeglądu."""
 
 import argparse
 import csv
@@ -10,7 +10,7 @@ if __package__:
 else:
     from localize import ROOT, UI_FILES, leaves, read, unchanged_prose
 
-# Jedna lista dla indeksu nazw, wykazu postępu i kontroli powtórzeń.
+# Wspólna lista dla indeksu nazw i kontroli powtórzeń.
 REVIEWED_BESTIARIES = (
     "abomination-vaults-bestiary",
     "age-of-ashes-bestiary",
@@ -112,27 +112,28 @@ def stats(en, pl, queue=None):
     return counts
 
 
-def documents(root, glossary, review):
-    for path in sorted((root / "en/compendium").glob("*.json")):
+def collect_packs(root, review):
+    paths = sorted((root / "en/compendium").glob("*.json"))
+    unknown = REVIEWED.difference((path.name for path in paths), UI_FILES.values())
+    if unknown:
+        raise ValueError(f"Brak plików po redakcji w aktualnym wydaniu: {sorted(unknown)}")
+    groups = {}
+    for path in paths:
         en = read(path)
         pl = read(root / "pl/compendium" / path.name)
         if path.name.endswith("._packs-folders.json"):
             continue
-        pending = []
-        count = stats(en, pl, pending)
         if review is not None:
+            pending = []
+            stats(en, pl, pending)
             for key in pending:
                 entry = en["entries"][key]
                 localized = pl["entries"][key]
                 field = "descriptionHazard" if "descriptionHazard" in entry else "description"
                 review.append((root.name, path.stem, key, entry["name"], localized["name"],
                                len(entry[field]), "tak" if entry[field] == localized[field] else "nie"))
-        count["docs"] = len(en["entries"])
-        # W eksporcie PF2e publicNotes jest polem BN. Obejmuje także zbiory
-        # takie jak Monster Core, które nie mają „bestiary” w nazwie.
-        count["npc_pack"] = "publicNotes" in en.get("mapping", {})
-        label = pl.get("label", path.stem)
-        if root.name == "lang" and path.stem.removeprefix("pf2e.") in GLOSSARY_PACKS:
+        pack = path.stem.removeprefix("pf2e.")
+        if pack in GLOSSARY_PACKS:
             pairs = {}
             for key, entry in en["entries"].items():
                 name = entry["name"]
@@ -140,13 +141,8 @@ def documents(root, glossary, review):
                 if name in pairs and pairs[name] != localized:
                     raise ValueError(f"{path.name} – różne przekłady hasła {name!r}")
                 pairs[name] = localized
-            glossary[path.stem.removeprefix("pf2e.")] = (label, pairs)
-        yield path.stem, label, count
-
-
-def summary(c):
-    return (f'{c["docs"]} | {c["name_same"]} / {c["name"]} | '
-            f'{c["description_same"]} / {c["description"]} | {c["prose"]} | {c["same"]} / {c["all"]}')
+            groups[pack] = (pl.get("label", path.stem), pairs)
+    return groups
 
 
 # Wpisy potwierdzone po porównaniu całego pliku z EN. Sama różnica tekstów
@@ -169,62 +165,11 @@ REVIEWED = {
     *(f"pf2e.{pack}.json" for pack in REVIEWED_BESTIARIES),
 }
 
-# Porównano wszystkie pola z EN, ale korekta językowa objęła część opisów.
-# Po zakończeniu redakcji przenieś plik do REVIEWED.
-PARTIAL_REVIEW: set[str] = set()
-
-
-def progress(entries, version):
-    bestiaries = [stem + ".json" for stem, _, counts in entries if counts["npc_pack"]]
-    packs = [stem + ".json" for stem, _, counts in entries if not counts["npc_pack"]]
-    # Słowniki i efekty bestiariuszy zostaw tuż przed samymi bestiariuszami.
-    packs.sort(key=lambda name: name.startswith("pf2e.bestiary-"))
-    packs.extend(bestiaries)
-    folders = ["pf2e._packs-folders.json"]
-    unknown = (REVIEWED | PARTIAL_REVIEW).difference(packs, folders, UI_FILES.values())
-    if unknown:
-        raise ValueError(f"Brak plików po redakcji w aktualnym wydaniu: {sorted(unknown)}")
-    total = len(UI_FILES) + len(folders) + len(packs)
-    if len(REVIEWED) == total:
-        summary_text = f"Wszystkie pliki (**{total} z {total}**) przeszły redakcję z oryginałem."
-    else:
-        summary_text = (
-            f"Zaznaczone pliki (**{len(REVIEWED)} z {total}**) przeszły pełną redakcję z oryginałem. "
-            "Pozostałe zawierają już polskie teksty i czekają na zakończenie redakcji."
-        )
-    lines = [f"# Postęp tłumaczenia PF2e {version}", "",
-             f"{summary_text} [Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.", ""]
-    for title, files, directory in [
-        ("Interfejs", list(UI_FILES.values()), "lang/pl"),
-        ("Foldery kompendiów", folders, "lang/pl/compendium"),
-        ("Kompendia systemu", packs, "lang/pl/compendium"),
-    ]:
-        partial = len(PARTIAL_REVIEW.intersection(files))
-        note = f", {partial} po częściowej korekcie" if partial else ""
-        lines.extend([f"## {title} ({len(REVIEWED.intersection(files))} z {len(files)}{note})", ""])
-        for name in files:
-            if bestiaries and name == bestiaries[0]:
-                done = len(REVIEWED.intersection(bestiaries))
-                lines.extend(["", f"### Bestiariusze i zbiory BN ({done} z {len(bestiaries)})", ""])
-                if done < len(bestiaries):
-                    lines.extend(["W plikach czekających na redakcję ujednolicono już część "
-                                  "powtarzających się nazw i opisów.", ""])
-            mark = "x" if name in REVIEWED else " "
-            status = " — przetłumaczono, sprawdzono technicznie cały plik i zredagowano część opisów" if name in PARTIAL_REVIEW else ""
-            lines.append(f"- [{mark}] [`{name}`]({directory}/{name}){status}")
-        lines.append("")
-    return "\n".join(lines)
-
 
 def render(review=None):
-    manifest = read(ROOT / "module.json")
-    version = next(s["compatibility"]["verified"] for s in manifest["relationships"]["systems"] if s["id"] == "pf2e")
-    groups = {}
     glossary = {}
-    interface = {}
     for source, target in UI_FILES.items():
         en, pl = read(ROOT / "lang/en" / source), read(ROOT / "lang/pl" / target)
-        interface[source] = stats(en, pl)
         for key, title in [("Skill", "Umiejętności"), ("SpecificLore", "Dziedziny wiedzy")]:
             if key in en.get("PF2E", {}):
                 glossary[title] = {value: pl["PF2E"][key][k] for k, value in en["PF2E"][key].items()}
@@ -237,58 +182,18 @@ def render(review=None):
         for name, translated in zip(entry.get("trainedLore", []), pl[key].get("trainedLore", []), strict=True):
             if lore.setdefault(name, translated) != translated:
                 raise ValueError(f"{backgrounds} – różne przekłady dziedziny Wiedzy {name!r} we wpisie {key!r}")
-    ui = sum(interface.values(), Counter())
-    report = [
-        "# Stan polskiego tłumaczenia", "",
-        f'Foundry {manifest["compatibility"]["verified"]} · PF2e {version} · [Postęp tłumaczenia](POSTEP.md)', "",
-        f'Interfejs systemu zawiera **{ui["all"]}** pól tekstowych. '
-        f'W **{ui["all"] - ui["same"]}** polska wartość różni się od angielskiej. '
-        f'W **{ui["same"]}** jest identyczna.', "",
-        "| Źródło | Tłumaczenie | Wpisy | EN = PL |",
-        "|---|---|---:|---:|",
-        *(f"| [`{name}`](lang/en/{name}) | [`{UI_FILES[name]}`](lang/pl/{UI_FILES[name]}) "
-          f"| {counts['all']} | {counts['same']} |" for name, counts in interface.items()), "",
-        "Licznik przed ukośnikiem oznacza teksty identyczne z EN. Mianownik obejmuje wszystkie niepuste teksty danego typu. "
-        "Równość może oznaczać brak przekładu, nazwę własną, wspólny termin, liczbę lub kod. "
-        "Różnica nie przesądza o jakości ani kompletności przekładu.", "",
-        "Kolumna **Opisy do przeglądu** obejmuje opisy, których tekst poza znacznikami, makrami i podpisami łączy "
-        "jest taki sam w obu językach. Uwzględnia m.in. angielskie zdania z polskimi nazwami w odsyłaczach. "
-        "Ta liczba częściowo pokrywa się z kolumną „Opisy EN = PL”.", "",
-        "Pusta kolejka oznacza, że nie znaleziono opisów z niezmienioną prozą. "
-        "Test nie wykrywa wszystkich pojedynczych zwrotów angielskich, błędów znaczeniowych ani usterek stylistycznych. "
-        "Szczegóły metody przekładu i ograniczenia opisuje [README](README.md).", "",
-        "Nazwy i opisy obejmują tylko dokumenty główne. Raport zlicza opisy z pól `description` i `descriptionHazard`, "
-        "również dla zagrożeń w bestiariuszach. Ostatnia kolumna uwzględnia również elementy osadzone, "
-        "notatki, reguły, strony dzienników, wyniki tabel i nazwy folderów. "
-        "Pomija mapowania Babele oraz osobny plik folderów systemu. "
-        "Wartość 0 / 0 oznacza brak takiego pola, np. bohaterowie niezależni mają notatki zamiast głównego opisu.", "",
-        "W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. "
-        "Tłumaczenia dodatków znajdują się w [osobnym repozytorium](https://github.com/Lioheart/lang-pl-addons-pf2e).", "",
-    ]
-    entries = list(documents(ROOT / "lang", groups, review))
-    total = sum((counts for _, _, counts in entries), Counter())
-    report.extend([
-        f"## System ({len(entries)} kompendiów)", "",
-        "| Plik | Dokumenty | Nazwy EN = PL | Opisy EN = PL | Opisy do przeglądu | Wszystkie pola EN = PL |",
-        "|---|---:|---:|---:|---:|---:|",
-        f"| **Razem** | {summary(total)} |"
-    ])
-    for stem, label, count in entries:
-        report.append(f"| [`{stem}`](lang/pl/compendium/{stem}.json) | {summary(count)} |")
-    report.append("")
+    groups = collect_packs(ROOT / "lang", review)
     for group in GLOSSARY_PACKS:
         label, pairs = groups[group]
         glossary[label] = dict(sorted(pairs.items(), key=lambda pair: pair[0].casefold()))
     print(f"Glosariusz zawiera {sum(map(len, glossary.values()))} haseł w {len(glossary)} działach.")
-    return {"glossary.json": json.dumps(glossary, indent=2, ensure_ascii=False) + "\n",
-            "RAPORT.md": "\n".join(report),
-            "POSTEP.md": progress(entries, version)}
+    return {"glossary.json": json.dumps(glossary, indent=2, ensure_ascii=False) + "\n"}
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
-    mode.add_argument("--check", action="store_true", help="Sprawdź bez zapisywania")
+    mode.add_argument("--check", action="store_true", help="Sprawdź aktualność glossary.json bez zapisywania")
     mode.add_argument("--queue", action="store_true", help="Zapisz również listę opisów z niezmienioną prozą w dist/")
     args = parser.parse_args()
     review = [] if args.queue else None

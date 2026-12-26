@@ -5,7 +5,7 @@
         "description": "system.description.value",
         "rules": {
             "path": "system.rules",
-            "converter": "pf2eText"
+            "converter": "pf2eRules"
         },
         "badges": {
             "path": "system.badge.labels",
@@ -1168,7 +1168,21 @@
         },
         "Effect: Energize Wings": {
             "name": "Efekt: Wzmocnienie Skrzydeł",
-            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feats-srd.Item.cmhfYMEM4uzrNIiV]{Wzmocnienie Skrzydeł}</p>\n<p>Zyskujesz Szybkość latania 30 stóp.</p>"
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feats-srd.Item.cmhfYMEM4uzrNIiV]{Wzmocnienie Skrzydeł}</p>\n<p>Zyskujesz Szybkość latania 25 stóp.</p>",
+            "rules": {
+                "changes": [
+                    {
+                        "from": {
+                            "key": "BaseSpeed",
+                            "selector": "fly-speed",
+                            "value": 30
+                        },
+                        "to": {
+                            "value": 25
+                        }
+                    }
+                ]
+            }
         },
         "Effect: Energy Ablation": {
             "name": "Efekt: Ablacja Energii",
@@ -1844,7 +1858,41 @@
         },
         "Effect: Juvenile Flight": {
             "name": "Efekt: Młodzieńczy Lot",
-            "description": "<p>Gdy masz rozpostarte skrzydła, zyskujesz Szybkość latania równą twojej Szybkości lądowej.</p>\n<p>Jeśli masz atut @UUID[Compendium.pf2e.feats-srd.Item.UuVz1QY7QXD5cnLu]{Lot Żółtodzioba}, podczas Młodzieńczego Lotu zyskujesz premię statusową +10 stóp do Szybkości latania. Ponieważ Szybkość latania wynika z twojej Szybkości lądowej, zgodnie ze zwykłymi zasadami ta premia statusowa nie sumuje się z ewentualną premią statusową do Szybkości lądowej.</p>"
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feats-srd.Item.pe6cHJzzMm5Tr25G]{Młodzieńczy Lot}</p>\n<p>Szybkość latania, którą zyskujesz dzięki atutowi @UUID[Compendium.pf2e.feats-srd.Item.UuVz1QY7QXD5cnLu]{Lot Żółtodzioba}, wzrasta do 25 stóp.</p>",
+            "rules": {
+                "changes": [
+                    {
+                        "from": {
+                            "key": "BaseSpeed",
+                            "selector": "fly",
+                            "predicate": [
+                                {
+                                    "not": "feat:fully-flighted"
+                                }
+                            ],
+                            "value": "@actor.system.movement.speeds.land.value"
+                        },
+                        "to": {
+                            "value": 25
+                        }
+                    },
+                    {
+                        "from": {
+                            "key": "FlatModifier",
+                            "selector": "fly-speed",
+                            "type": "status",
+                            "predicate": [
+                                "feat:fledgling-flight",
+                                {
+                                    "not": "feat:fully-flighted"
+                                }
+                            ],
+                            "value": 10
+                        },
+                        "to": null
+                    }
+                ]
+            }
         },
         "Effect: Keep Up the Good Fight": {
             "name": "Efekt: Nie Ustawaj w Słusznej Walce",
@@ -1974,7 +2022,7 @@
         },
         "Effect: Living Fortification": {
             "name": "Efekt: Żywa Fortyfikacja",
-            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.9MJcQEMVVrmMyGyq]{Żywa Fortyfikacja}</p>\n<p>Do początku swojej następnej tury zyskujesz premię okolicznościową +1 do KP.</p>"
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.actionspf2e.Item.9MJcQEMVVrmMyGyq]{Żywa Fortyfikacja}</p>\n<p>Do końca swojej pierwszej tury zyskujesz premię okolicznościową +1 do KP. Jeśli wybrana broń ma już cechę „parowanie”, premia wynosi +2.</p>"
         },
         "Effect: Living for the Applause": {
             "name": "Efekt: Życie dla Aplauzu",
@@ -2047,7 +2095,8 @@
             "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feats-srd.Item.CkK7WwaWnrLXK9sW]{Metodyczne Osłabienie}</p>\n<p>Nie możesz flankować przeciwników ani pomagać sojusznikom we flankowaniu.</p>"
         },
         "Effect: Mineral Deposits": {
-            "name": "Efekt: Złoża Minerałów"
+            "name": "Efekt: Złoża Minerałów",
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feats-srd.Item.BSrYYphRONIkM19m]{Złoża Minerałów}</p>\n<p>Wybierz jeden ze swoich ataków bez broni (pazurem, szczękami lub ogonem) oraz metal (zimne żelazo lub srebro). Od 17. poziomu możesz też wybrać adamantynę. Do końca swojej tury traktuj Ataki wykonywane wybraną częścią ciała tak, jakby była wykonana z tego metalu.</p>"
         },
         "Effect: Mirrored Aegis": {
             "name": "Efekt: Lustrzana Egida",
@@ -2477,7 +2526,26 @@
         },
         "Effect: Rampaging Form": {
             "name": "Efekt: Szaleńcza Postać",
-            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feats-srd.Item.Zl6vDXJEM7Lbp8JQ]{Szaleńcza Postać}</p>\n<p>Używasz Zmiany Kształtu, by przybrać postać z żywego ognia lub, jeśli masz dziedzictwo Kitsune Zamarzniętego Wiatru, z żywego lodu. Przemiana trwa 1 minutę lub do chwili, gdy powrócisz do poprzedniego kształtu. Twoja postać bojowa ma rozmiar Wielki i poniższe statystyki.</p>\n<ul><li><p>KP = 18 + twój poziom. Zignoruj karę do testów i zmniejszenie Szybkości wynikające z pancerza.</p></li><li><p>20 tymczasowych PW.</p></li><li><p>Widzenie w słabym świetle i węch jako zmysł nieprecyzyjny o zasięgu 30 stóp.</p></li><li><p>Szybkość 30 stóp i Szybkość latania 40 stóp. Nie musisz oddychać.</p></li><li><p><strong>Wręcz</strong> <span class=\"action-glyph\">a</span> szczęki, <strong>Obrażenia</strong> 2k8 kłutych + 1k4 od ognia.</p></li><li><p>Twoje ataki bez broni zadają dodatkowo 1k4 obrażeń od ognia. Rzucając zaklęcie ognia, do obrażeń od ognia dodajesz jedną kość tego samego rodzaju co kość obrażeń zaklęcia.</p></li><li><p>Możesz rzucać @UUID[Compendium.pf2e.spells-srd.Item.6DfLZBl8wKIV03Iq]{Zapłon} jako zaklęcie wrodzone. Czas rzucania skraca się z 2 akcji do 1.</p></li><li><p>Każde stworzenie, które cię dotknie lub zada ci obrażenia atakiem bez broni albo bronią do walki wręcz bez cechy „zasięg wręcz”, otrzymuje @Damage[3d6[fire]] obrażeń.</p></li><li><p>Modyfikator Atletyki +20, chyba że twój jest wyższy.</p></li></ul>\n<p>Jeśli masz dziedzictwo Kitsune Zamarzniętego Wiatru, poniższe statystyki zastępują odpowiednie statystyki ognistej postaci.</p>\n<ul><li><p><strong>Wręcz</strong> <span class=\"action-glyph\">a</span> szczęki, <strong>Obrażenia</strong> 2k8 kłutych + 1k4 od zimna.</p></li><li><p>Twoje ataki bez broni zadają dodatkowo 1k4 obrażeń od zimna. Rzucając zaklęcie zimna, do obrażeń od zimna dodajesz jedną kość tego samego rodzaju co kość obrażeń zaklęcia.</p></li><li><p>Możesz rzucać @UUID[Compendium.pf2e.spells-srd.Item.gYjPm7YwGtEa1oxh]{Promień Mrozu} jako zaklęcie wrodzone. Czas rzucania skraca się z 2 akcji do 1.</p></li><li><p>Każde stworzenie, które cię dotknie lub zada ci obrażenia atakiem bez broni albo bronią do walki wręcz bez cechy „zasięg wręcz”, otrzymuje @Damage[3d6[cold]] obrażeń.</p></li></ul>"
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feats-srd.Item.Zl6vDXJEM7Lbp8JQ]{Szaleńcza Postać}</p>\n<p>Używasz Zmiany Kształtu, by przybrać postać z żywego ognia lub, jeśli masz dziedzictwo Kitsune Zamarzniętego Wiatru, z żywego lodu. Przemiana trwa 1 minutę lub do chwili, gdy powrócisz do poprzedniego kształtu. Twoja postać bojowa ma rozmiar Wielki i poniższe statystyki.</p>\n<ul><li><p>KP = 18 + twój poziom. Zignoruj karę do testów i zmniejszenie Szybkości wynikające z pancerza.</p></li><li><p>20 tymczasowych PW.</p></li><li><p>Widzenie w słabym świetle i węch jako zmysł nieprecyzyjny o zasięgu 30 stóp.</p></li><li><p>Szybkość 30 stóp i Szybkość latania 40 stóp. Nie musisz oddychać.</p></li><li><p><strong>Wręcz</strong> <span class=\"action-glyph\">a</span> szczęki, <strong>Obrażenia</strong> 2k8 kłutych + 1k4 od ognia.</p></li><li><p>Twoje ataki bez broni zadają dodatkowo 1k4 obrażeń od ognia. Rzucając zaklęcie ognia, do obrażeń od ognia dodajesz jedną kość tego samego rodzaju co kość obrażeń zaklęcia.</p></li><li><p>Możesz rzucać @UUID[Compendium.pf2e.spells-srd.Item.6DfLZBl8wKIV03Iq]{Zapłon} jako zaklęcie wrodzone. Czas rzucania skraca się z 2 akcji do 1.</p></li><li><p>Każde stworzenie, które cię dotknie lub zada ci obrażenia atakiem bez broni albo bronią do walki wręcz bez cechy „zasięg wręcz”, otrzymuje @Damage[3d6[fire]] obrażeń.</p></li><li><p>Modyfikator Atletyki +20, chyba że twój jest wyższy.</p></li></ul>\n<p>Jeśli masz dziedzictwo Kitsune Zamarzniętego Wiatru, poniższe statystyki zastępują odpowiednie statystyki ognistej postaci.</p>\n<ul><li><p><strong>Wręcz</strong> <span class=\"action-glyph\">a</span> szczęki, <strong>Obrażenia</strong> 2k8 kłutych + 1k4 od zimna.</p></li><li><p>Twoje ataki bez broni zadają dodatkowo 1k4 obrażeń od zimna. Rzucając zaklęcie zimna, do obrażeń od zimna dodajesz jedną kość tego samego rodzaju co kość obrażeń zaklęcia.</p></li><li><p>Możesz rzucać @UUID[Compendium.pf2e.spells-srd.Item.gYjPm7YwGtEa1oxh]{Promień Mrozu} jako zaklęcie wrodzone. Czas rzucania skraca się z 2 akcji do 1.</p></li><li><p>Każde stworzenie, które cię dotknie lub zada ci obrażenia atakiem bez broni albo bronią do walki wręcz bez cechy „zasięg wręcz”, otrzymuje @Damage[3d6[cold]] obrażeń.</p></li></ul>",
+            "rules": {
+                "changes": [
+                    {
+                        "from": {
+                            "key": "BattleForm",
+                            "overrides.speeds.land": 40,
+                            "overrides.strikes.jaws.damage.damageType": "piercing",
+                            "overrides.strikes.jaws.damage.die": "d8",
+                            "overrides.strikes.jaws.damage.dice": 4,
+                            "overrides.strikes.jaws.damage.modifier": 7
+                        },
+                        "to": {
+                            "overrides.speeds.land": 30,
+                            "overrides.strikes.jaws.damage.dice": 2,
+                            "overrides.strikes.jaws.damage.modifier": 0
+                        }
+                    }
+                ]
+            }
         },
         "Effect: Read Shibboleths": {
             "name": "Efekt: Rozpoznawanie Oznak Pochodzenia",
@@ -3010,7 +3078,7 @@
         },
         "Effect: Swift Support": {
             "name": "Efekt: Szybkie Wsparcie",
-            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feat-effects.Item.nplVDMxYDqdMC32k]{Efekt: Szybkie Wsparcie}</p>\n<p>Zyskujesz premię okolicznościową +5 stóp do wszystkich swoich Szybkości.</p>"
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feats-srd.Item.3MVDp4uEQpY3LEfF]{Szybkie Wsparcie}</p>\n<p>Zyskujesz premię okolicznościową +5 stóp do wszystkich swoich Szybkości.</p>"
         },
         "Effect: Sword Practice": {
             "name": "Efekt: Trening z Mieczem",
@@ -3110,6 +3178,7 @@
         },
         "Effect: Titan's Stature": {
             "name": "Efekt: Postura Tytana",
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feats-srd.Item.nI67dTzKYg5kKMsd]{Postura Tytana}</p>\n<p>Gdy używasz Postury Olbrzyma, możesz przybrać rozmiar Wielki. Jeśli przed przemianą twój rozmiar był Średni lub mniejszy, twój zasięg zwiększa się o 10 stóp.</p>",
             "rules": {
                 "1": {
                     "label": "Postura Olbrzyma"
@@ -3735,7 +3804,7 @@
         },
         "Stance: Stoked Flame Stance": {
             "name": "Postawa Podsycanego Płomienia",
-            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feat-effects.Item.rp1YauUSULuqW8rs]{Postawa Podsycanego Płomienia}</p>\n<p>Możesz wykonywać ataki Błyskającą Iskrą. Zadają one 1k8 obrażeń ciętych, należą do grupy Bijatyka i mają cechy mocarny, nieśmiercionośny, zamach oraz bez broni. Jeśli możesz korzystać z efektu specjalizacji krytycznej Błyskającej Iskry, możesz zamiast niego wybrać inny efekt. Gdy twój krytyczny Atak zada obrażenia, cel otrzymuje wówczas 1k6 trwałych obrażeń od ognia.</p>\n<p>Zyskujesz premię statusową +5 stóp do Szybkości. Jeśli masz Niesamowity Ruch, zwiększ zapewnianą przez niego premię statusową do +15 stóp, a następnie o kolejne 5 stóp za każde 4 poziomy powyżej 3.</p>\n<hr />\n<p><strong>Specjalne</strong> Wybierz dla tego atutu cechę boski lub okultystyczny. Jeśli to możliwe, wybrana cecha musi odpowiadać tradycji twoich zaklęć ki.</p>"
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feats-srd.Item.GuEdTz1VMEptQnOd]{Postawa Podsycanego Płomienia}</p>\n<p>Możesz wykonywać ataki Błyskającą Iskrą. Zadają one 1k8 obrażeń ciętych, należą do grupy Bijatyka i mają cechy mocarny, nieśmiercionośny, zamach oraz bez broni. Jeśli możesz korzystać z efektu specjalizacji krytycznej Błyskającej Iskry, możesz zamiast niego wybrać inny efekt. Gdy twój krytyczny Atak zada obrażenia, cel otrzymuje wówczas 1k6 trwałych obrażeń od ognia.</p>\n<p>Zyskujesz premię statusową +5 stóp do Szybkości. Jeśli masz Niesamowity Ruch, zwiększ zapewnianą przez niego premię statusową do +15 stóp, a następnie o kolejne 5 stóp za każde 4 poziomy powyżej 3.</p>\n<hr />\n<p><strong>Specjalne</strong> Wybierz dla tego atutu cechę boski lub okultystyczny. Jeśli to możliwe, wybrana cecha musi odpowiadać tradycji twoich zaklęć ki.</p>"
         },
         "Stance: Stonestrike Stance": {
             "name": "Postawa Kamiennego Uderzenia",

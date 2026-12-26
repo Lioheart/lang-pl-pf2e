@@ -1,5 +1,11 @@
 {
     "label": "Tabele Losowe",
+    "mapping": {
+        "formula": {
+            "path": "formula",
+            "converter": "pf2eValue"
+        }
+    },
     "entries": {
         "10th-Level Consumables Items": {
             "name": "Przedmioty zużywalne 10. poziomu",
@@ -1990,6 +1996,10 @@
         "4th-Level Consumables Items": {
             "name": "Przedmioty zużywalne 4. poziomu",
             "description": "Tabela przedmiotów zużywalnych 4. poziomu.",
+            "formula": {
+                "from": "1d111",
+                "to": "1d141"
+            },
             "results": {
                 "1-6": {
                     "name": "Bełt Wspinaczkowy"
@@ -2071,6 +2081,10 @@
         "4th-Level Permanent Items": {
             "name": "Przedmioty trwałe 4. poziomu",
             "description": "Tabela przedmiotów trwałych 4. poziomu.",
+            "formula": {
+                "from": "1d84",
+                "to": "1d99"
+            },
             "results": {
                 "1-6": {
                     "name": "Obszerna Sakwa (Typ I)"

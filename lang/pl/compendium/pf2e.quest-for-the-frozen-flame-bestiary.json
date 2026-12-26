@@ -37,6 +37,10 @@
                 "rules": {
                     "path": "system.rules",
                     "converter": "pf2eText"
+                },
+                "actionType": {
+                    "path": "system.actionType.value",
+                    "converter": "pf2eValue"
                 }
             }
         }
@@ -1011,7 +1015,7 @@
                 },
                 "Paralysis": {
                     "name": "Paraliż",
-                    "description": "<p>Każde nieżywe stworzenie trafione Atakiem szczękami wiecznie płonącego mamuta musi odnieść sukces w rzucie obronnym @Check[fortitude|dc:23|options:inflicts:paralyzed], inaczej zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}. Może ponowić rzut obronny na koniec każdej swojej tury. Przy każdym takim rzucie ST zmniejsza się o kolejne 1.</p>"
+                    "description": "<p>Każde żywe stworzenie trafione Atakiem szczękami wiecznie płonącego mamuta musi odnieść sukces w rzucie obronnym @Check[fortitude|dc:23|options:inflicts:paralyzed], inaczej zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}. Może ponowić rzut obronny na koniec każdej swojej tury. Przy każdym takim rzucie ST zmniejsza się o kolejne 1.</p>"
                 }
             }
         },
@@ -1336,7 +1340,11 @@
                 },
                 "Shield Block": {
                     "name": "Blok Tarczą",
-                    "description": "<p>[reaction]</p>"
+                    "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.ShieldBlock]</p>",
+                    "actionType": {
+                        "from": "passive",
+                        "to": "reaction"
+                    }
                 },
                 "Freeze Blade": {
                     "name": "Zamrożenie Ostrza",
@@ -1660,7 +1668,11 @@
                 },
                 "Attack of Opportunity": {
                     "name": "Atak Okazyjny",
-                    "description": "<p>[reaction]</p>"
+                    "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.AttackOfOpportunity]</p>",
+                    "actionType": {
+                        "from": "passive",
+                        "to": "reaction"
+                    }
                 },
                 "Capture Magic": {
                     "name": "Przechwytywanie Magii",
@@ -2090,7 +2102,11 @@
                 },
                 "Attack of Opportunity": {
                     "name": "Atak Okazyjny",
-                    "description": "<p>[reaction]</p>"
+                    "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.AttackOfOpportunity]</p>",
+                    "actionType": {
+                        "from": "passive",
+                        "to": "reaction"
+                    }
                 },
                 "Dual Deny Advantage": {
                     "name": "Podwójne Pozbawienie Przewagi",
