@@ -186,14 +186,23 @@ class DescriptionTests(unittest.TestCase):
                             effects = "Efekty Ekwipunku"
                         else:
                             effects = "Efekty Bestiariusza"
-                        # W PFS 5 identyfikator 68oispwYGLUUxjzt wskazuje na efekt po zmianie nazwy.
-                        effect_name = "Effect: Breach the Outer Rifts" if text == "Effect: Breach the Abyss" else text
+                        # W tych kartach PF2e 8.7.2 zachowało starszy podpis odsyłacza.
+                        # Docelową nazwę ustalono na podstawie UUID efektu.
+                        effect_name = {
+                            "Effect: Breach the Abyss": "Effect: Breach the Outer Rifts",  # 68oispwYGLUUxjzt
+                            "Effect: Toxic Cloud": "Effect: Toxic Sporecloud",  # JWCcndHToYH8luab
+                            "Effect: Asp Stance": "Effect: Asp Stance (Irabel)",  # 7SFfnWTAUIjnbMfR
+                            "Effect: Asp Coil": "Effect: Asp Stance (Irabel)",  # 7SFfnWTAUIjnbMfR
+                        }.get(text, text)
                         self.assertEqual(value, glossary[effects][effect_name])
                     for code in re.findall(r"@Localize\[([^\]]+)\]", text):
                         self.assertTrue(ui[tuple(code.split("."))].strip(), code)
-                    # Statek w bestiariuszu ma takie samo liczbowe pole jak w kompendium pojazdów.
-                    if path == ("passengers",) and text.isdecimal():
+                    # Obsadę i liczbę pasażerów sprawdzamy jak w kompendium pojazdów.
+                    if (path == ("passengers",) and text.isdecimal()) or (path == ("crew",) and text == "1 pilot"):
                         self.assertEqual(value, text)
+                        continue
+                    if path == ("blurb",) and text == "Pixie":
+                        self.assertEqual(value, glossary["Bestiariusz – Monster Core"][text])
                         continue
                     # W przeszłości Nomada <Terrain> oznacza wybór terenu, jak u gotowych postaci Paizo.
                     if path[-2:] == ("trainedLore", "0") and text == "<Terrain> Lore":
@@ -212,6 +221,9 @@ class DescriptionTests(unittest.TestCase):
                         re.fullmatch(r"""{item\|name} <span class=(["'])(?:action-glyph|pf2-icon)\1>[1-3FfR]</span>""", text)
                     ):
                         self.assertEqual(text, value)
+                    elif path[-1] == "text" and text == "<p><strong>{item|name}</strong></p><p>{item|system.description.value}</p>":
+                        # W Otari tytuł i treść są wstawiane z tłumaczenia przedmiotu.
+                        self.assertEqual(value, text, path)
                     elif path[-1] == "text" and re.fullmatch(
                         r'<p><strong><span class="action-glyph">1</span> @Localize\[PF2E\.AttackEffect(Grab|Push)\]'
                         r'</strong> \((?:\{item\|name\}|@Localize\[PF2E\.BattleForm\.Attack\.Wave\])\)</p>'
@@ -220,9 +232,9 @@ class DescriptionTests(unittest.TestCase):
                         # Tekst akcji i jej opis pochodzą w całości z odsyłaczy do interfejsu.
                         self.assertEqual(value, text, path)
                     elif path[-1] == "description" and re.fullmatch(
-                        r'<p>(?:<span class="action-glyph">[1-3FR]</span>|\[reaction\])</p>', text
+                        r'<p>(?:<span class="action-glyph">[1-3FR]</span>|\[reaction\]|@Damage\[\d+d\d+\[[a-z-]+\]\])</p>', text
                     ):
-                        # Opis składa się wyłącznie z glifu akcji lub znacznika reakcji.
+                        # Sam glif akcji, znacznik reakcji lub rzut obrażeń bez etykiety.
                         self.assertEqual(value, text, path)
                     elif path[-1] not in {"name", "tokenName"}:
                         self.assertNotEqual(text, value, path)
@@ -1161,6 +1173,61 @@ class DescriptionTests(unittest.TestCase):
             curse = entries[key]["items"]["Thatchling's Curse"]
             self.assertEqual(curse["name"], "Klątwa Strzechy")
             self.assertIn(f"@Check[will|dc:{dc}]", curse["description"])
+
+    def test_bestiary_save_outcomes(self):
+        root = ROOT / "lang/pl/compendium"
+        entries = read(root / "pf2e.shadows-at-sundown-bestiary.json")["entries"]
+        escape = entries["Ileosa's Shell"]["items"]["Escape From Hell"]["description"]
+        self.assertRegex(escape, r"<strong>Sukces</strong> Jak przy krytycznym sukcesie, [^<]+wyłącznie na Bieg\.")
+
+        entries = read(root / "pf2e.stolen-fate-bestiary.json")["entries"]
+        rush = entries["Markish Aghayarea"]["items"]["Rush of Shadows"]["description"]
+        self.assertIn("@Check[reflex|dc:36|basic", rush)
+        self.assertRegex(rush, r"Przy porażce [^.]+o 10 stóp \(przy krytycznej porażce o 20 stóp\)")
+        self.assertEqual(re.findall(r"\{Osłabiony (\d+)\}", rush), ["1", "2"])
+
+        entries = read(root / "pf2e.triumph-of-the-tusk-bestiary.json")["entries"]
+        dust = entries["Bristle Boar"]["items"]["Dustup"]["description"]
+        self.assertIn("@Check[fortitude|dc:17]", dust)
+        self.assertRegex(dust, r"<strong>Krytyczny Sukces</strong> [^<]+24 godziny\.")
+        self.assertEqual(dust.count("<strong>Sukces</strong>"), 1)
+
+        entries = read(root / "pf2e.vaultlines-bestiary.json")["entries"]
+        bites = entries["Devouring Serpents"]["items"]["Spectral Snakebites"]["description"]
+        self.assertIn("<strong>Porażka</strong> Jak przy sukcesie", bites)
+        self.assertIn("@Damage[2d6[persistent,bleed]]", bites)
+        self.assertRegex(bites, r"<strong>Krytyczna Porażka</strong> Jak przy porażce, [^<]+4k6\.")
+
+    def test_bestiary_hazards_and_rolls(self):
+        root = ROOT / "lang/pl/compendium"
+        entries = read(root / "pf2e.the-enmity-cycle-bestiary.json")["entries"]
+        self.assertIn("dwóch sukcesów", entries["Corrupted Draft"]["disable"])
+        self.assertIn("trzech sukcesów", entries["The Enmity Cycle"]["disable"])
+        entries = read(root / "pf2e.troubles-in-grayce-bestiary.json")["entries"]
+        # W PF2e 8.7.2 podpis i rzut mają różne modyfikatory.
+        self.assertIn("[[/r 1d20+4#Atletyka]]{modyfikator +14}", entries["Grasping Gems"]["routine"])
+        entries = read(root / "pf2e.war-of-immortals-bestiary.json")["entries"]
+        wind = entries["Wind Surge"]["items"]["Hurricane Flyby"]["description"]
+        self.assertRegex(wind, r"<strong>Sukces</strong> [^<]+o 15 stóp wzdłuż linii")
+
+    def test_bestiary_context_and_shared_text(self):
+        root = ROOT / "lang/pl/compendium"
+        entries = read(root / "pf2e.shades-of-blood-bestiary.json")["entries"]
+        for key in ("Strigoi Servant", "Strigoi Progenitor"):
+            self.assertIn("progu domu bez zaproszenia", entries[key]["publicNotes"])
+        entries = read(root / "pf2e.the-dead-gods-hand-bestiary.json")["entries"]
+        irabel = entries["Irabel of Eiseth"]["items"]
+        for key in ("Asp Stance", "Flurry of Blows"):
+            self.assertEqual(irabel[key]["selfEffect"], "Efekt: Postawa Żmii (Irabel)")
+        entries = read(root / "pf2e.wardens-of-wildwood-bestiary.json")["entries"]
+        self.assertIn("pixie", entries["Thrailorn"]["publicNotes"])
+        self.assertIn("Iskrzące nietoperze", entries["Tumbo"]["publicNotes"])
+        guard = entries["Shadebound Pixie Guard"]["items"]["Sprinkle Pixie Dust"]["description"]
+        self.assertIn("@Check[will|dc:24|basic|traits:cold,shadow]", guard)
+        self.assertIn("podstawowy rzut na Wytrwałość", guard)
+        sentry = entries["Verdant Swordkeeper"]["items"]["Colossal Echo"]
+        self.assertEqual(sentry["name"], "Potężne Echo")
+        self.assertIn("#Odnowienie Potężnego Echa]]", sentry["description"])
 
     def test_repeated_bestiary_descriptions(self):
         # Tylko pełne opisy. Ta sama nazwa zdolności może oznaczać inny wariant.

@@ -1,6 +1,6 @@
 # Postęp tłumaczenia PF2e 8.7.2
 
-Zaznaczone pliki (**89 z 105**) przeszły pełną redakcję z oryginałem. Pozostałe zawierają już polskie teksty i czekają na zakończenie redakcji. [Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.
+Wszystkie pliki (**105 z 105**) przeszły redakcję z oryginałem. [Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.
 
 ## Interfejs (4 z 4)
 
@@ -13,7 +13,7 @@ Zaznaczone pliki (**89 z 105**) przeszły pełną redakcję z oryginałem. Pozos
 
 - [x] [`pf2e._packs-folders.json`](lang/pl/compendium/pf2e._packs-folders.json)
 
-## Kompendia systemu (84 z 100)
+## Kompendia systemu (100 z 100)
 
 - [x] [`pf2e.action-macros.json`](lang/pl/compendium/pf2e.action-macros.json)
 - [x] [`pf2e.actionspf2e.json`](lang/pl/compendium/pf2e.actionspf2e.json)
@@ -50,9 +50,7 @@ Zaznaczone pliki (**89 z 105**) przeszły pełną redakcję z oryginałem. Pozos
 - [x] [`pf2e.bestiary-effects.json`](lang/pl/compendium/pf2e.bestiary-effects.json)
 - [x] [`pf2e.bestiary-family-ability-glossary.json`](lang/pl/compendium/pf2e.bestiary-family-ability-glossary.json)
 
-### Bestiariusze i zbiory BN (50 z 66)
-
-W plikach czekających na redakcję ujednolicono już część powtarzających się nazw i opisów.
+### Bestiariusze i zbiory BN (66 z 66)
 
 - [x] [`pf2e.abomination-vaults-bestiary.json`](lang/pl/compendium/pf2e.abomination-vaults-bestiary.json)
 - [x] [`pf2e.age-of-ashes-bestiary.json`](lang/pl/compendium/pf2e.age-of-ashes-bestiary.json)
@@ -104,19 +102,19 @@ W plikach czekających na redakcję ujednolicono już część powtarzających s
 - [x] [`pf2e.revenge-of-the-runelords-bestiary.json`](lang/pl/compendium/pf2e.revenge-of-the-runelords-bestiary.json)
 - [x] [`pf2e.rusthenge-bestiary.json`](lang/pl/compendium/pf2e.rusthenge-bestiary.json)
 - [x] [`pf2e.season-of-ghosts-bestiary.json`](lang/pl/compendium/pf2e.season-of-ghosts-bestiary.json)
-- [ ] [`pf2e.seven-dooms-for-sandpoint-bestiary.json`](lang/pl/compendium/pf2e.seven-dooms-for-sandpoint-bestiary.json)
-- [ ] [`pf2e.shades-of-blood-bestiary.json`](lang/pl/compendium/pf2e.shades-of-blood-bestiary.json)
-- [ ] [`pf2e.shadows-at-sundown-bestiary.json`](lang/pl/compendium/pf2e.shadows-at-sundown-bestiary.json)
-- [ ] [`pf2e.sky-kings-tomb-bestiary.json`](lang/pl/compendium/pf2e.sky-kings-tomb-bestiary.json)
-- [ ] [`pf2e.spore-war-bestiary.json`](lang/pl/compendium/pf2e.spore-war-bestiary.json)
-- [ ] [`pf2e.stolen-fate-bestiary.json`](lang/pl/compendium/pf2e.stolen-fate-bestiary.json)
-- [ ] [`pf2e.strength-of-thousands-bestiary.json`](lang/pl/compendium/pf2e.strength-of-thousands-bestiary.json)
-- [ ] [`pf2e.the-dead-gods-hand-bestiary.json`](lang/pl/compendium/pf2e.the-dead-gods-hand-bestiary.json)
-- [ ] [`pf2e.the-enmity-cycle-bestiary.json`](lang/pl/compendium/pf2e.the-enmity-cycle-bestiary.json)
-- [ ] [`pf2e.the-slithering-bestiary.json`](lang/pl/compendium/pf2e.the-slithering-bestiary.json)
-- [ ] [`pf2e.triumph-of-the-tusk-bestiary.json`](lang/pl/compendium/pf2e.triumph-of-the-tusk-bestiary.json)
-- [ ] [`pf2e.troubles-in-grayce-bestiary.json`](lang/pl/compendium/pf2e.troubles-in-grayce-bestiary.json)
-- [ ] [`pf2e.troubles-in-otari-bestiary.json`](lang/pl/compendium/pf2e.troubles-in-otari-bestiary.json)
-- [ ] [`pf2e.vaultlines-bestiary.json`](lang/pl/compendium/pf2e.vaultlines-bestiary.json)
-- [ ] [`pf2e.war-of-immortals-bestiary.json`](lang/pl/compendium/pf2e.war-of-immortals-bestiary.json)
-- [ ] [`pf2e.wardens-of-wildwood-bestiary.json`](lang/pl/compendium/pf2e.wardens-of-wildwood-bestiary.json)
+- [x] [`pf2e.seven-dooms-for-sandpoint-bestiary.json`](lang/pl/compendium/pf2e.seven-dooms-for-sandpoint-bestiary.json)
+- [x] [`pf2e.shades-of-blood-bestiary.json`](lang/pl/compendium/pf2e.shades-of-blood-bestiary.json)
+- [x] [`pf2e.shadows-at-sundown-bestiary.json`](lang/pl/compendium/pf2e.shadows-at-sundown-bestiary.json)
+- [x] [`pf2e.sky-kings-tomb-bestiary.json`](lang/pl/compendium/pf2e.sky-kings-tomb-bestiary.json)
+- [x] [`pf2e.spore-war-bestiary.json`](lang/pl/compendium/pf2e.spore-war-bestiary.json)
+- [x] [`pf2e.stolen-fate-bestiary.json`](lang/pl/compendium/pf2e.stolen-fate-bestiary.json)
+- [x] [`pf2e.strength-of-thousands-bestiary.json`](lang/pl/compendium/pf2e.strength-of-thousands-bestiary.json)
+- [x] [`pf2e.the-dead-gods-hand-bestiary.json`](lang/pl/compendium/pf2e.the-dead-gods-hand-bestiary.json)
+- [x] [`pf2e.the-enmity-cycle-bestiary.json`](lang/pl/compendium/pf2e.the-enmity-cycle-bestiary.json)
+- [x] [`pf2e.the-slithering-bestiary.json`](lang/pl/compendium/pf2e.the-slithering-bestiary.json)
+- [x] [`pf2e.triumph-of-the-tusk-bestiary.json`](lang/pl/compendium/pf2e.triumph-of-the-tusk-bestiary.json)
+- [x] [`pf2e.troubles-in-grayce-bestiary.json`](lang/pl/compendium/pf2e.troubles-in-grayce-bestiary.json)
+- [x] [`pf2e.troubles-in-otari-bestiary.json`](lang/pl/compendium/pf2e.troubles-in-otari-bestiary.json)
+- [x] [`pf2e.vaultlines-bestiary.json`](lang/pl/compendium/pf2e.vaultlines-bestiary.json)
+- [x] [`pf2e.war-of-immortals-bestiary.json`](lang/pl/compendium/pf2e.war-of-immortals-bestiary.json)
+- [x] [`pf2e.wardens-of-wildwood-bestiary.json`](lang/pl/compendium/pf2e.wardens-of-wildwood-bestiary.json)

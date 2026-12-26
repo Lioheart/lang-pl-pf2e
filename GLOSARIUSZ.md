@@ -1118,6 +1118,151 @@ W [bestiariuszu przygody](lang/pl/compendium/pf2e.gatewalkers-bestiary.json) naz
 | Path Maiden / Shimmerthief | Panna Ścieżek / Złodziej Blasku | Panna Ścieżek występuje też w słowniku zdolności rodowych. |
 | Silkwasp Bandit / Warding Bell | Bandyta Jedwabnych Os / Dzwon Ochronny | Drugi termin oznacza zagrożenie w kapliczce. |
 
+### Siedem Klęsk dla Sandpoint
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Seven Dooms for Sandpoint / Sandpoint Devil | Siedem Klęsk dla Sandpoint / Diabeł z Sandpoint | Tytuł pochodzi z folderu przeszłości postaci. Nazwa diabła występuje też w zaklęciu przemiany. |
+| Ghostly Murder | Widmowe Stado Wron | Jervis Stoot przywołuje widmowe wrony. Nazwę stada odmieniamy też w etykiecie odnowienia zdolności. |
+| Giant Longlegs / Sicklefang Longlegs | Olbrzymi Kosarz / Kosarz Sierpokły | Oba pajęczaki korzystają z Kołysania. |
+| Serpentfolk Cultist | Kultysta z Wężowego Ludu | Jak w nazwach Aapopha i Zyssa. |
+
+### Odcienie Krwi
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Shades of Blood / Shadow Beacon | Odcienie Krwi / Latarnia Cienia | Wyładowanie Cienia i Porażająca Awaria to dwa odrębne zagrożenia związane z działaniem latarni. |
+| Strigoi / Strigoi Progenitor / Strigoi Servant | Strzyga / Pramatka Strzyg / Sługa Strzygi | Nazwy zgodne z nagłówkami zdolności rodowych wampirów. W opisach zdolności stosuj też „Domena Zmierzchu” i „Picie Esencji”. |
+| Security Badge | Identyfikator Bezpieczeństwa | Jak w ekwipunku. Pułapka Pryzmatycznych Promieni rozpoznaje posiadacza i jego więźniów. |
+| Shadow Expulsion | Wyrzut Cieni | Atak polega na wypluciu gęstych cieni. |
+
+### Cienie o Zachodzie Słońca
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Shadows at Sundown / Ileosa’s Shell | Cienie o Zachodzie Słońca / Powłoka Ileosy | Po zniszczeniu powłoki dusza królowej opuszcza Piekło. |
+| Loreavor / Paradox Engine | Wiedzożerca / Machina Paradoksu | Wiedzożerca żywi się tajemnicami. Machina tworzy proroka owb. |
+
+### Grobowiec Króla Niebios
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Sky King’s Tomb / Highhelm | Grobowiec Króla Niebios / Wysoki Hełm | Tytuł i nazwę miasta przyjęto z kompendium przeszłości postaci. |
+| Juvenile Cave Worm / Larval Cave Worm Brood | Młody Czerw Jaskiniowy / Wylęg Larw Czerwia Jaskiniowego | W obu grupach występują odmiany lazurowa, karmazynowa, lodowcowa, szara i skalna. |
+| Court of Ether / Bloodseeker | Eteryczny Dwór / Krwiopijca | W historii krwiopijców chodzi o dwór fey z Mrocznych Ziem. |
+| Dart Launcher / Dart Volley | Wyrzutnia Rzutek / Salwa Rzutek | Pierwsza nazwa oznacza pułapkę, druga jej akcję. |
+
+### Wojna Zarodników
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Spore War / Tanglebriar | Wojna Zarodników / Splątany Wrzos | Nazwa obszaru występuje w rytuale Oczyszczenie Splątanego Wrzosu. |
+| Spore Thrall / Fungus Tyrant | Niewolnik Zarodników / Grzybowy Tyran | Pierwsza nazwa pochodzi z opisu drugiego stworzenia w Siedmiu Klęskach dla Sandpoint. |
+| Toxic Sporecloud / Grow Sporepod | Chmura Toksycznych Zarodników / Hodowla Zarodni | Pierwsza nazwa odpowiada powiązanemu efektowi. Druga występuje też na karcie Grzybowego Tyrana. |
+| Forger of Tanglebriar | Kowal ze Splątanego Wrzosu | Chodzi o pracę w grzybowej kuźni. |
+
+### Skradzione Przeznaczenie
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Fabled Harrowkin / Storied Harrowkin / Simple Harrowkin | Legendarny Wróżebny / Wróżebny z Opowieści / Prosty Wróżebny | Wszystkie trzy odmiany wiążą się z talią Harrow. |
+| Shuffle the Deck / Snip Thread | Potasowanie Talii / Cięcie Nici | Pierwsza nazwa pochodzi ze słownika zdolności rodowych. Drugą stosujemy także w etykiecie odnowienia. |
+| The Teamster / The Trader / The Eclipse | Woźnica / Kupiec / Zaćmienie (karta) | Nazwy kart w ekwipunku. W tekście wystarczy „Zaćmienie”. |
+| Rush of Shadows | Napór Cieni | Zdolność Markisha odpycha i osłabia cel. Interpretację stopni porażki opisano w README. |
+
+### Siła Tysięcy
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Spellskein / Vesicant Egg | Kłębek Zaklęć / Parzące Jajo | Warianty kłębka mają w nazwie rytuał. Parzące Jajo występuje w opisach pięciu postaci bez cienia. |
+| Formian Mageslayer / Formian Worker | Formian Zabójca Magów / Formian Robotnik | Formianie żyją w rojach pod władzą królowej. |
+| King of Biting Ants / Pheromone Spray | Król Gryzących Mrówek / Rozpylenie Feromonów | W etykietach rzutów występuje również pisownia Pheremone Spray. |
+| Radiate Glory / Battle Cry | Promienista Chwała / Okrzyk Bitewny | Nazwy zgodne z atutem i efektem bestiariusza. |
+
+### Dłoń Martwego Boga
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Ether Ship / Ether Sails / Cubic Helm / Phase Spike | Statek eteryczny / eteryczne żagle / sześcienny ster / kolec fazowy | Wyposażenie i manewry Provarionu. |
+| Asp Stance / Flurry of Blows | Postawa Żmii / Grad Ciosów | Na karcie Irabel obie zdolności wskazują ten sam efekt Postawy Żmii. |
+| Twinslayer / Ebon Regalia | Bliźniakobójca / Hebanowe Insygnia | Nazwa broni w ekwipunku i nazwa Ataku są takie same. |
+
+### Cykl Wrogości
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| The Enmity Cycle / Corrupted Draft | Cykl Wrogości / Skażona Wersja Robocza | Dwie wersje tego samego występu wymagają różnej liczby sukcesów przy unieszkodliwianiu. |
+| Inspired Recitation / Compelled Performance | Natchniona Recytacja / Przymusowe Wystąpienie | Pierwsza to zdolność Mechanicznego Pomocnika, druga ma powiązany efekt. |
+| Horn of Fog | Róg Zamglenia | Przedmiot aktywowany zadęciem w róg. |
+
+### Pełzająca Zaraza
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Aspis Guard / Aspis Technician | Strażnik Żmijowego Konsorcjum / Technik Żmijowego Konsorcjum | Obie nazwy odnoszą się do tej samej organizacji co odznaka rozpoznawana przez pułapki. |
+| Glare of Obedience / Cursebreaker | Spojrzenie Wymuszające Posłuszeństwo / Łamacz Klątw | Zdolność i nazwa własna golema. |
+| Scroll Shock Trap / Stalker Summoning Rune | Pułapka z Porażającymi Zwojami / Runa Przywołania Prześladowcy | Przy drzwiach zachowano oryginalny próg uszkodzenia w nawiasach kwadratowych. |
+
+### Triumf Kła
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Floodslain / Floodslain Spawn | Topielec / Pomiot Topielca | Nazwa rodziny zgodna ze słownikiem zdolności rodowych. Topielcem może być też wilk. |
+| Drowning Touch / Sodden Ground / Vomit Flotsam | Dotyk Utopienia / Podmokły Grunt / Wyplucie Szczątków | Wspólne zdolności topielców. |
+| Deluge / Flood Road / Flood Truce | Potop / Powodziowy Trakt / Rozejm Powodzi | Coroczny przybór wody w Belkzenie, szlak i związany z powodzią rozejm. |
+| Bristle Boar / Dustup | Szczeciniasty Dzik / Tuman Kurzu | Niewrażliwość na 24 godziny jest skutkiem krytycznego sukcesu. |
+| Hold Sergeant / Bark Orders | Sierżant Twierdzy / Wykrzykiwanie Rozkazów | Obie nazwy są zgodne z powiązanym efektem. |
+
+### Kłopoty w Grayce
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Path River Peeler / Pealer | Obdzieracz znad Rzeki Path / Wydzieracz | Dwa wyjaśnienia przydomka nawiązują do skóry ofiar i do krzyku bestii. |
+| Barrow Claw / Gauntling | Kurhanowy szpon / Wygłodnik | Pierwsze określenie oznacza grzyb, drugie zwierzę odmienione wskutek pożerania nieumarłych. |
+| Automatic Butler / Sticky Toffee Hound | Automatyczny Kamerdyner / Lepki Ogar z Toffi | Kamerdyner jest konstruktem, a ogar szlamem. |
+| Grasping Gems / The Count of Petals | Chwytające Klejnoty / Hrabia Płatków | Przy klejnotach należy zwrócić uwagę na rozbieżność modyfikatorów w źródle. |
+
+### Kłopoty w Otari
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Kurnugian Jackal / Scalliwing / Stinkweed Shambler | Szakal Kurnugian / Łuskoskrzydeł / Cuchnący Szwendacz | Nazwy w nagłówkach i notatkach trzech stworzeń. |
+| Magic Starknives Trap / Magical Starknife | Magiczna Pułapka z Gwiezdnymi Nożami / Magiczny Gwiezdny Nóż | Każdy z sześciu filarów może wystrzelić nóż. Wyłączenie lub zniszczenie czterech wyłącza całą pułapkę. |
+| Powerful Shove | Potężne Pchnięcie | Nazwa i opis pochodzą z karty zdolności Kotgara. |
+
+### Vaultlines
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Vault Lifter | Dźwig Sklepień | Rozumny konstrukt stworzony przez xiomornów. Budowniczy Sklepień i Strażnik Sklepień to dwa rodzaje xiomornów. |
+| Ley line / Warpline / Vaultline | linia mocy / linia wypaczenia / linia sklepienia | W opisach zagrożeń i sposobów ich unieszkodliwiania zachowuj rozróżnienie między tymi liniami. |
+| Facetal Branch / Facetal Node | Gałąź Fasetala / Węzeł Fasetala | Każda z tych istot tworzy projekcję z zestalonego światła (hard light). |
+| Radlight Cap / Sicklight Wisp | Promienisty Kapelusz / Ognik Chorobliwej Poświaty | Barwa świecącego grzyba ostrzega przed niebezpieczeństwem. Ognik przenosi choroby. |
+| Tracking Crystal | Kryształ Tropiący | Zdolność żołnierzy xiomornów i nazwa powiązanego efektu bestiariusza. |
+
+### Wojna Nieśmiertelnych
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Agyra / The Forever Storm | Agyra / Wieczna Burza | Kaiju strzegąca wyspy Spinescar. Jej Zionięcie Błyskawicami może wywołać Taniec Błyskawic. |
+| Oliphaunt of Jandelay / Trump of the Oliphaunt | Olifant z Jandelay / Trąbienie Olifanta | Trąbienie Olifanta jest zagrożeniem, a Ogłuszające Trąbienie to zdolność samego olifanta. |
+| Sublime Breath / Artistic Creation | Wzniosłe Tchnienie / Twórczość Artystyczna | Wzniosłe Tchnienie to istota, która inspiruje artystów. Artystyczne Zniszczenie uruchamia odnowienie Twórczości Artystycznej. |
+| Deadly Striker / Unimpeded / Titanic Might | Zabójczy Napastnik / Niepowstrzymany / Tytaniczna Moc | W słowniku zdolności rodzin bestiariusza te zdolności mają przedrostek „(Mityczny)”. |
+| Sloughstone weapon | broń ze sloughstone’u | Trafienie taką bronią wyłącza regenerację Verexa. |
+
+### Strażnicy Dzikiej Kniei
+
+| Angielski | Polski | Zastosowanie |
+| --- | --- | --- |
+| Verduran Forest / Wildwood Lodge / Rootweft Lodge | Las Verduran / Loża Dzikiej Kniei / Loża Korzennego Splotu | Loża Korzennego Splotu nadaje przydomki drzewnym wypaczeńcom. |
+| Woodwarp / Durnolith / Thrailorn | Drzewny Wypaczeniec / Durnolit / Thrailorn | Z Małego stworzenia powstaje thrailorn, a ze Średniego durnolit. Ich przydomki to „cierniogrzbiet” i „taranokryz”. |
+| Ruzadoya Swiftmane / Twisted King | Ruzadoya Szybkogrzywa / Wypaczony Król | Używaj form „Wybraniec Ruzadoi” i „Dwór Wypaczonego Króla”. |
+| Gloaming Arbor / Eyelet / Scrying Station | Gaj Zmierzchu / Oczko / Stacja Magicznej Obserwacji | Oczka przesyłają do stacji to, co zarejestrowały za pomocą czujników. |
+| Ayrzul’s Blight / Leechlichen | Plaga Ayrzula / krwiopijny porost | Krwiopijny porost pojawia się w opisie Porostowego Monstrum. |
+| Sap / Primal Sink | Żywica / Pochłaniacz Pierwotnej Mocy | U drzewca żywicomiota Sap oznacza żywicę. W ekwipunku ta nazwa oznacza głuszak. |
+| Spark Bat / Spark Moth | Iskrzący Nietoperz / Iskrząca Ćma | Tumbo jest nietoperzem. W Monster Core 2 podobną zdolność ma ćma. |
+| Sprinkle Pixie Dust | Obsypanie Pyłkiem Pixie | Na pięciu kartach występują różne warianty zdolności. Zachowuj ST i zestaw efektów z danej karty. |
+
 ## Zagrożenia i pułapki
 
 | EN | PL | Użycie |

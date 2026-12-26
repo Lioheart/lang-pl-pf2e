@@ -25,7 +25,7 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 
 | Plik | Dokumenty | Nazwy EN = PL | Opisy EN = PL | Opisy do przeglądu | Wszystkie pola EN = PL |
 |---|---:|---:|---:|---:|---:|
-| **Razem** | 30413 | 3004 / 30413 | 236 / 23180 | 219 | 10305 / 199230 |
+| **Razem** | 30413 | 2282 / 30413 | 19 / 23180 | 0 | 3852 / 199230 |
 | [`pf2e.abomination-vaults-bestiary`](lang/pl/compendium/pf2e.abomination-vaults-bestiary.json) | 112 | 41 / 112 | 0 / 15 | 0 | 56 / 2576 |
 | [`pf2e.action-macros`](lang/pl/compendium/pf2e.action-macros.json) | 71 | 0 / 71 | 0 / 0 | 0 | 0 / 72 |
 | [`pf2e.actionspf2e`](lang/pl/compendium/pf2e.actionspf2e.json) | 592 | 0 / 592 | 0 / 592 | 0 | 35 / 1416 |
@@ -107,22 +107,22 @@ W [instrukcji](README.md) podano polecenia generujące szczegółowe listy TSV. 
 | [`pf2e.rollable-tables`](lang/pl/compendium/pf2e.rollable-tables.json) | 69 | 0 / 69 | 0 / 63 | 0 | 33 / 1598 |
 | [`pf2e.rusthenge-bestiary`](lang/pl/compendium/pf2e.rusthenge-bestiary.json) | 25 | 9 / 25 | 0 / 7 | 0 | 12 / 398 |
 | [`pf2e.season-of-ghosts-bestiary`](lang/pl/compendium/pf2e.season-of-ghosts-bestiary.json) | 96 | 28 / 96 | 0 / 20 | 0 | 36 / 1338 |
-| [`pf2e.seven-dooms-for-sandpoint-bestiary`](lang/pl/compendium/pf2e.seven-dooms-for-sandpoint-bestiary.json) | 69 | 68 / 69 | 16 / 16 | 16 | 368 / 1180 |
-| [`pf2e.shades-of-blood-bestiary`](lang/pl/compendium/pf2e.shades-of-blood-bestiary.json) | 97 | 95 / 97 | 23 / 24 | 24 | 598 / 1541 |
-| [`pf2e.shadows-at-sundown-bestiary`](lang/pl/compendium/pf2e.shadows-at-sundown-bestiary.json) | 18 | 18 / 18 | 5 / 5 | 5 | 97 / 434 |
-| [`pf2e.sky-kings-tomb-bestiary`](lang/pl/compendium/pf2e.sky-kings-tomb-bestiary.json) | 106 | 102 / 106 | 20 / 21 | 20 | 575 / 1744 |
+| [`pf2e.seven-dooms-for-sandpoint-bestiary`](lang/pl/compendium/pf2e.seven-dooms-for-sandpoint-bestiary.json) | 69 | 30 / 69 | 0 / 16 | 0 | 33 / 1180 |
+| [`pf2e.shades-of-blood-bestiary`](lang/pl/compendium/pf2e.shades-of-blood-bestiary.json) | 97 | 39 / 97 | 0 / 24 | 0 | 45 / 1541 |
+| [`pf2e.shadows-at-sundown-bestiary`](lang/pl/compendium/pf2e.shadows-at-sundown-bestiary.json) | 18 | 5 / 18 | 0 / 5 | 0 | 5 / 434 |
+| [`pf2e.sky-kings-tomb-bestiary`](lang/pl/compendium/pf2e.sky-kings-tomb-bestiary.json) | 106 | 18 / 106 | 0 / 21 | 0 | 28 / 1744 |
 | [`pf2e.spell-effects`](lang/pl/compendium/pf2e.spell-effects.json) | 553 | 0 / 553 | 0 / 553 | 0 | 2 / 1166 |
 | [`pf2e.spells-srd`](lang/pl/compendium/pf2e.spells-srd.json) | 2036 | 6 / 2036 | 0 / 2033 | 0 | 9 / 7597 |
-| [`pf2e.spore-war-bestiary`](lang/pl/compendium/pf2e.spore-war-bestiary.json) | 78 | 75 / 78 | 15 / 16 | 15 | 588 / 1441 |
-| [`pf2e.stolen-fate-bestiary`](lang/pl/compendium/pf2e.stolen-fate-bestiary.json) | 97 | 78 / 97 | 10 / 10 | 10 | 623 / 2727 |
-| [`pf2e.strength-of-thousands-bestiary`](lang/pl/compendium/pf2e.strength-of-thousands-bestiary.json) | 159 | 158 / 159 | 12 / 13 | 13 | 1137 / 3517 |
-| [`pf2e.the-dead-gods-hand-bestiary`](lang/pl/compendium/pf2e.the-dead-gods-hand-bestiary.json) | 40 | 37 / 40 | 10 / 11 | 10 | 266 / 508 |
-| [`pf2e.the-enmity-cycle-bestiary`](lang/pl/compendium/pf2e.the-enmity-cycle-bestiary.json) | 17 | 16 / 17 | 5 / 5 | 5 | 91 / 265 |
-| [`pf2e.the-slithering-bestiary`](lang/pl/compendium/pf2e.the-slithering-bestiary.json) | 13 | 11 / 13 | 4 / 4 | 4 | 88 / 309 |
-| [`pf2e.triumph-of-the-tusk-bestiary`](lang/pl/compendium/pf2e.triumph-of-the-tusk-bestiary.json) | 89 | 86 / 89 | 18 / 18 | 18 | 559 / 1166 |
-| [`pf2e.troubles-in-grayce-bestiary`](lang/pl/compendium/pf2e.troubles-in-grayce-bestiary.json) | 53 | 51 / 53 | 25 / 26 | 25 | 305 / 538 |
+| [`pf2e.spore-war-bestiary`](lang/pl/compendium/pf2e.spore-war-bestiary.json) | 78 | 22 / 78 | 0 / 16 | 0 | 26 / 1441 |
+| [`pf2e.stolen-fate-bestiary`](lang/pl/compendium/pf2e.stolen-fate-bestiary.json) | 97 | 30 / 97 | 0 / 10 | 0 | 37 / 2727 |
+| [`pf2e.strength-of-thousands-bestiary`](lang/pl/compendium/pf2e.strength-of-thousands-bestiary.json) | 159 | 41 / 159 | 0 / 13 | 0 | 59 / 3517 |
+| [`pf2e.the-dead-gods-hand-bestiary`](lang/pl/compendium/pf2e.the-dead-gods-hand-bestiary.json) | 40 | 19 / 40 | 0 / 11 | 0 | 22 / 508 |
+| [`pf2e.the-enmity-cycle-bestiary`](lang/pl/compendium/pf2e.the-enmity-cycle-bestiary.json) | 17 | 6 / 17 | 0 / 5 | 0 | 7 / 265 |
+| [`pf2e.the-slithering-bestiary`](lang/pl/compendium/pf2e.the-slithering-bestiary.json) | 13 | 3 / 13 | 0 / 4 | 0 | 5 / 309 |
+| [`pf2e.triumph-of-the-tusk-bestiary`](lang/pl/compendium/pf2e.triumph-of-the-tusk-bestiary.json) | 89 | 10 / 89 | 0 / 18 | 0 | 12 / 1166 |
+| [`pf2e.troubles-in-grayce-bestiary`](lang/pl/compendium/pf2e.troubles-in-grayce-bestiary.json) | 53 | 13 / 53 | 0 / 26 | 0 | 14 / 538 |
 | [`pf2e.troubles-in-otari-bestiary`](lang/pl/compendium/pf2e.troubles-in-otari-bestiary.json) | 18 | 4 / 18 | 0 / 6 | 0 | 6 / 229 |
-| [`pf2e.vaultlines-bestiary`](lang/pl/compendium/pf2e.vaultlines-bestiary.json) | 112 | 108 / 112 | 33 / 34 | 33 | 775 / 1629 |
+| [`pf2e.vaultlines-bestiary`](lang/pl/compendium/pf2e.vaultlines-bestiary.json) | 112 | 23 / 112 | 0 / 34 | 0 | 25 / 1629 |
 | [`pf2e.vehicles`](lang/pl/compendium/pf2e.vehicles.json) | 100 | 6 / 100 | 0 / 69 | 0 | 143 / 935 |
-| [`pf2e.war-of-immortals-bestiary`](lang/pl/compendium/pf2e.war-of-immortals-bestiary.json) | 16 | 15 / 16 | 5 / 5 | 5 | 174 / 368 |
-| [`pf2e.wardens-of-wildwood-bestiary`](lang/pl/compendium/pf2e.wardens-of-wildwood-bestiary.json) | 90 | 86 / 90 | 16 / 17 | 16 | 557 / 1377 |
+| [`pf2e.war-of-immortals-bestiary`](lang/pl/compendium/pf2e.war-of-immortals-bestiary.json) | 16 | 2 / 16 | 0 / 5 | 0 | 5 / 368 |
+| [`pf2e.wardens-of-wildwood-bestiary`](lang/pl/compendium/pf2e.wardens-of-wildwood-bestiary.json) | 90 | 21 / 90 | 0 / 17 | 0 | 25 / 1377 |

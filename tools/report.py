@@ -62,6 +62,22 @@ REVIEWED_BESTIARIES = (
     "revenge-of-the-runelords-bestiary",
     "rusthenge-bestiary",
     "season-of-ghosts-bestiary",
+    "seven-dooms-for-sandpoint-bestiary",
+    "shades-of-blood-bestiary",
+    "shadows-at-sundown-bestiary",
+    "sky-kings-tomb-bestiary",
+    "spore-war-bestiary",
+    "stolen-fate-bestiary",
+    "strength-of-thousands-bestiary",
+    "the-dead-gods-hand-bestiary",
+    "the-enmity-cycle-bestiary",
+    "the-slithering-bestiary",
+    "triumph-of-the-tusk-bestiary",
+    "troubles-in-grayce-bestiary",
+    "troubles-in-otari-bestiary",
+    "vaultlines-bestiary",
+    "war-of-immortals-bestiary",
+    "wardens-of-wildwood-bestiary",
 )
 
 # Osobne działy zachowują różne znaczenia tego samego angielskiego hasła.
@@ -169,10 +185,15 @@ def progress(entries, version):
     if unknown:
         raise ValueError(f"Brak plików po redakcji w aktualnym wydaniu: {sorted(unknown)}")
     total = len(UI_FILES) + len(folders) + len(packs)
+    if len(REVIEWED) == total:
+        summary_text = f"Wszystkie pliki (**{total} z {total}**) przeszły redakcję z oryginałem."
+    else:
+        summary_text = (
+            f"Zaznaczone pliki (**{len(REVIEWED)} z {total}**) przeszły pełną redakcję z oryginałem. "
+            "Pozostałe zawierają już polskie teksty i czekają na zakończenie redakcji."
+        )
     lines = [f"# Postęp tłumaczenia PF2e {version}", "",
-             f"Zaznaczone pliki (**{len(REVIEWED)} z {total}**) przeszły pełną redakcję z oryginałem. "
-             "Pozostałe zawierają już polskie teksty i czekają na zakończenie redakcji. "
-             "[Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.", ""]
+             f"{summary_text} [Raport językowy](RAPORT.md) podaje liczbę wpisów w każdym pliku.", ""]
     for title, files, directory in [
         ("Interfejs", list(UI_FILES.values()), "lang/pl"),
         ("Foldery kompendiów", folders, "lang/pl/compendium"),

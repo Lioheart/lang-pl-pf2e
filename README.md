@@ -29,9 +29,13 @@ Porównano [starsze tłumaczenie 0.8.2.0](https://gitlab.com/bartlomiejbielecki/
 
 Źródła i przekłady znajdują się w `lang/en` i `lang/pl`, zgodnie z układem [projektu lang-pl-dnd5](https://github.com/Lioheart/lang-pl-dnd5). Tak jak w [starszym module z GitLaba](https://gitlab.com/bartlomiejbielecki/pf2e-polskie-tlumaczenie/-/blob/main/module.json) każdy z czterech słowników PF2e ma osobny wpis w [module.json](module.json). Kompendia systemu są w `lang/{en,pl}/compendium`.
 
-W wydaniu dla PF2e 8.7.2 uzupełniono 9544 główne opisy systemu z kolejki wygenerowanej przez `tools/report.py`. Zakres obejmuje pole `entries → klucz dokumentu → description`. W innych polach, m.in. notatkach aktorów, stronach dzienników i opisach osadzonych przedmiotów, nadal mogą występować teksty angielskie. [Raport](RAPORT.md) podaje liczby dla poszczególnych kompendiów.
+W wydaniu dla PF2e 8.7.2 najpierw uzupełniono 9544 główne opisy z kolejki wygenerowanej przez `tools/report.py` dla pola `entries → klucz dokumentu → description`. Późniejsza redakcja objęła również notatki na kartach, strony dzienników, opisy osadzonych przedmiotów, zagrożenia i podpisy rzutów. [Raport](RAPORT.md) podaje liczby dla poszczególnych kompendiów.
 
-**Status redakcyjny.** Przy tłumaczeniu wykorzystano glosariusz, powtarzające się fragmenty wcześniejszego przekładu i lokalny model [OPUS-MT EN–PL z projektu Tatoeba Translation Challenge](https://github.com/Helsinki-NLP/Tatoeba-Challenge/tree/master/models/eng-pol) zespołu Helsinki-NLP (opus-2021-02-19, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Wagi modelu nie wchodzą w skład modułu. Całą kolejkę sprawdzono automatycznie. Korekta językowa objęła część tekstów. Przed publikacją wskazana jest dalsza redakcja zwłaszcza opisów ekwipunku, zaklęć i atutów. Do porównania z oryginałem służą katalogi EN oraz przycisk PL / EN na przedmiotach.
+### Status redakcji
+
+Z oryginałem porównano [wszystkie 105 plików](POSTEP.md). To cztery słowniki interfejsu, słownik folderów oraz 100 kompendiów systemu, w tym 66 bestiariuszy i zbiorów BN. Identyczny tekst po obu stronach może być nazwą własną, wspólnym terminem lub poleceniem Foundry. W wyrażeniach w nawiasach kwadratowych zachowano składnię i parametry, a w rzutach przetłumaczono etykiety po `#`. Poniżej opisano wyjątki i rozbieżności w źródłach.
+
+Przy tłumaczeniu wykorzystano glosariusz, powtarzające się fragmenty wcześniejszego przekładu i lokalny model [OPUS-MT EN–PL z projektu Tatoeba Translation Challenge](https://github.com/Helsinki-NLP/Tatoeba-Challenge/tree/master/models/eng-pol) zespołu Helsinki-NLP (opus-2021-02-19, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Wagi modelu nie wchodzą w skład modułu. Do porównania z oryginałem służą katalogi EN oraz przycisk PL / EN na przedmiotach.
 
 Pliki EN porównano z eksportem [wydania systemu](https://github.com/foundryvtt/pf2e/releases/tag/pf2e-8.7.2). Suma SHA-256 pobranego pliku `json-assets.zip` wynosi `cc59653583a7d341061114e204773e25d9f0858566ad0d3d36f5fab17f01a854`. Niektóre błędy są już obecne w wydaniu źródłowym, np. rozbieżność ST 31 w opisie i ST 32 w teście przedmiotu Mindrender Baton oraz `inflicts:ddazzled` w Blindpepper Tube. Parametry mechaniki pozostają zgodne z EN.
 
@@ -39,7 +43,7 @@ Dwa niejasne sformułowania w źródle rozstrzygnięto redakcyjnie. W opisie **W
 
 W [kompendium bóstw](lang/pl/compendium/pf2e.deities.json) wielokropek w opisie Zibika oznacza urwane zdanie w wydaniu angielskim. Wpis *Shoanti Animism* ma puste pola edyktów i anatemy. We wpisach *Neshen* i *Yig* pola tytułu oraz obszarów zainteresowania powtarzają tę samą treść. Zachowano dane z wydania PF2e bez dopisywania brakujących zasad. W opisie Zogmugot ogólniej oddano wzmiankę o ryzyku utonięcia.
 
-[Lista plików](POSTEP.md) rozróżnia wstępne tłumaczenie, częściową korektę i pełną redakcję z oryginałem. Po zakończeniu redakcji pliku dopisz jego nazwę do `REVIEWED` w [tools/report.py](tools/report.py), usuń ją z `PARTIAL_REVIEW`, jeśli tam występuje, i uruchom `python3 tools/report.py`. Przy zmianie wydania ponownie sprawdź wpisy, których źródła się zmieniły.
+Przy zmianie wydania ponownie sprawdź wpisy, których źródła się zmieniły. Po redakcji nowego bestiariusza dopisz jego identyfikator do `REVIEWED_BESTIARIES` w [tools/report.py](tools/report.py). Pozostałe pliki dodaj do `REVIEWED`. Usuń plik z `PARTIAL_REVIEW`, jeśli tam występuje, i odśwież wykaz poleceniem `python3 tools/report.py`.
 
 ### Ekwipunek
 
@@ -493,6 +497,86 @@ W karcie Mechanicznej Belimarius występują dwa wpisy o nazwie „Mechaniczna R
 [Pora Duchów](lang/pl/compendium/pf2e.season-of-ghosts-bestiary.json) obejmuje 76 kart BN, 20 zagrożeń i 594 wpisy na kartach. Sześć odmian naśladowcy noppera-bo ma wspólną nazwę żetonu. Obie wersje gubernatora używają nazwy „Wiedza o Willowshore”, także przy kluczu `Willowshire Lore`. W wersji Usunięcia Dolegliwości na karcie Imprecasii i w kompendium zaklęć wzmocnienie do 3. rangi pozwala przeciwdziałać chorobie lub truciźnie. Wzmocnienie do 4. rangi obejmuje też klątwę.
 
 W tekście źródłowym zdolności babci Hu sukces odsyła do samego siebie. W przekładzie stosuje się skutek krytycznego sukcesu ze stanem Przestraszony 1. Podobnie w Przerażającej Wizji wrogiej fasady porażka odsyła do siebie. Opis powtarza wizję i podaje skutki porażki wprost. Przy Papierowym Zdrewnieniu odwołanie do korzenia zastąpiono nazwą Ataku z karty waldgeista, Dłonią Zdrewnienia. W Wyniszczającym Lamencie zapisano „C3 a” łącznie jako „C3a”.
+
+### Siedem Klęsk dla Sandpoint
+
+Bestiariusz [Siedem Klęsk dla Sandpoint](lang/pl/compendium/pf2e.seven-dooms-for-sandpoint-bestiary.json) zawiera 53 karty BN i 16 zagrożeń. Spośród 555 wpisów na kartach 319 ma własny opis. W przypadku Czaszek Strachu i Płomieni przemknięcie poza zasięgiem ich wzroku pozwala przejść przez salę. Dopiero starcie run z oczodołów oślepia daną czaszkę.
+
+### Odcienie Krwi
+
+W bestiariuszu [Odcienie Krwi](lang/pl/compendium/pf2e.shades-of-blood-bestiary.json) sprawdzono 73 karty BN i 24 zagrożenia. Pułapka Pryzmatycznych Promieni ma cztery pryzmaty. Jednym testem można wyłączyć jeden z nich. Unieszkodliwienie całej pułapki wymaga czterech sukcesów.
+
+Notatka Sługi Strzygi w PF2e 8.7.2 urywa się na „a moro”. Zakończenie o tym, że moroi potrzebuje zaproszenia do domu, pochodzi z pełnej wersji tego samego akapitu na karcie Pramatki Strzyg. W opisie tormonwirda użyto pisowni z nazwy karty.
+
+### Cienie o Zachodzie Słońca
+
+Bestiariusz [Cienie o Zachodzie Słońca](lang/pl/compendium/pf2e.shadows-at-sundown-bestiary.json) zawiera 13 kart BN i 5 zagrożeń. W Ucieczce z Piekła na karcie Powłoki Ileosy opis sukcesu w PF2e 8.7.2 odsyła do samego siebie. W przekładzie sukces odwołuje się do krytycznego sukcesu, z którego pochodzi dodatkowa akcja. Przy zwykłym sukcesie można ją wykorzystać tylko na Bieg.
+
+### Grobowiec Króla Niebios
+
+Bestiariusz [Grobowiec Króla Niebios](lang/pl/compendium/pf2e.sky-kings-tomb-bestiary.json) obejmuje 85 kart BN i 21 zagrożeń. Każda z pięciu odmian czerwia jaskiniowego ma kartę młodego osobnika i oddzielną kartę wylęgu larw. Dziewięć wariantów Rozpruwacza ze Związaną Duszą odróżnia charakter podany w nawiasie.
+
+### Wojna Zarodników
+
+Bestiariusz [Wojna Zarodników](lang/pl/compendium/pf2e.spore-war-bestiary.json) zawiera 61 kart BN, 17 zagrożeń i 698 wpisów na kartach. Na karcie Grzybowej Abominacji starszy podpis `Effect: Toxic Cloud` wskazuje na efekt `JWCcndHToYH8luab`. W polskim opisie i powiązanym efekcie występuje ta sama nazwa „Chmura Toksycznych Zarodników”.
+
+### Skradzione Przeznaczenie
+
+Bestiariusz [Skradzione Przeznaczenie](lang/pl/compendium/pf2e.stolen-fate-bestiary.json) zawiera 87 kart BN i 10 zagrożeń. Nazwy kart Harrow są zgodne z ekwipunkiem, a nazwy wspólnych zdolności wróżebnych ze słownikiem zdolności rodowych.
+
+W opisie Naporu Cieni (Rush of Shadows) na karcie Markisha Aghayarei w PF2e 8.7.2 oba warianty dotyczą krytycznej porażki. W polskiej wersji przyjęto, że przy **porażce** cel zostaje odepchnięty o 10 stóp i zyskuje stan Osłabiony 1, a przy **krytycznej porażce** o 20 stóp i stan Osłabiony 2. Zachowano podstawowy rzut na Refleks o ST 36 i oryginalną formułę obrażeń.
+
+### Siła Tysięcy
+
+Bestiariusz [Siła Tysięcy](lang/pl/compendium/pf2e.strength-of-thousands-bestiary.json) zawiera 146 kart BN i 13 zagrożeń. Nazwy wariantów Kłębka Zaklęć odwołują się do rytuałów Konsekracja, Kontrolowanie Pogody i Uczta Bohaterów. Na pięciu kartach postaci bez cienia występuje ta sama nazwa Parzącego Jaja.
+
+W Okrzyku Bitewnym Worknesh źródłowy podpis „Effect: Battle Cry” wskazuje na efekt „No Quarter!” (`TjRZbd52qWPjTbNT`). Zachowano oryginalny odsyłacz i przetłumaczono podpis jako „Efekt: Okrzyk Bitewny”. Oba efekty przyznają premię statusową +1 do rzutów ataku i obrażeń. Na karcie Haibrama poprawiono literówkę „Haibam” w opisach.
+
+### Dłoń Martwego Boga
+
+Bestiariusz [Dłoń Martwego Boga](lang/pl/compendium/pf2e.the-dead-gods-hand-bestiary.json) zawiera 29 kart BN, 10 zagrożeń i kartę statku Provarion. W Postawie Żmii i Gradzie Ciosów Irabel etykiety `Effect: Asp Stance` i `Effect: Asp Coil` wskazują na jeden efekt (`7SFfnWTAUIjnbMfR`). Oba pola mają więc nazwę „Efekt: Postawa Żmii (Irabel)”.
+
+W sposobie unieszkodliwienia Dołu Pełnego Robactwa słowo `save` występuje w dodatkowych nawiasach kwadratowych wokół testu. Zachowano całe wyrażenie `[@Check[reflex|dc:20|basic] save]` oraz obrażenia od ognia z oryginału.
+
+### Cykl Wrogości
+
+Bestiariusz [Cykl Wrogości](lang/pl/compendium/pf2e.the-enmity-cycle-bestiary.json) zawiera 12 kart BN i 5 zagrożeń. Unieszkodliwienie Skażonej Wersji Roboczej wymaga dwóch sukcesów, a pełnego Cyklu Wrogości trzech. Na karcie Zridi przywrócono opis Rogu Zamglenia i jego aktywacji.
+
+### Pełzająca Zaraza
+
+Bestiariusz [Pełzająca Zaraza](lang/pl/compendium/pf2e.the-slithering-bestiary.json) zawiera 9 kart BN i 4 zagrożenia. Na karcie Globblita do odcięcia języka trzeba trafić w KP 18 i zadać co najmniej 6 obrażeń ciętych. W opisie drzwi przy Pułapce z Porażającymi Zwojami zapis `[BT 36]` oznacza próg uszkodzenia 36. Pozostawiono go w postaci źródłowej.
+
+### Triumf Kła
+
+Bestiariusz [Triumf Kła](lang/pl/compendium/pf2e.triumph-of-the-tusk-bestiary.json) zawiera 70 kart BN i 19 zagrożeń. W opisie zmiany broni na karcie Mologa użyto imienia z nagłówka karty. Źródło podaje w tym miejscu „Moloch”.
+
+W Tumanie Kurzu Szczeciniastego Dzika (`Dustup`) PF2e 8.7.2 dwukrotnie podaje „Success”. Pierwszy wynik, który dodatkowo daje niewrażliwość na 24 godziny, zinterpretowano jako **krytyczny sukces**. Drugi pozostawiono jako zwykły sukces. Nie zmieniono rzutu na Wytrwałość o ST 17.
+
+### Kłopoty w Grayce
+
+Bestiariusz [Kłopoty w Grayce](lang/pl/compendium/pf2e.troubles-in-grayce-bestiary.json) zawiera 27 kart BN i 26 zagrożeń. W opisie Obdzieracza zachowano grę słów „Obdzieracz” i „Wydzieracz” odnoszącą się do wyglądu ofiar oraz krzyku kryptydy.
+
+W rutynie Chwytających Klejnotów (`Grasping Gems`) polecenie `[[/r 1d20+4#Atletyka]]` dodaje **+4**, chociaż widoczny podpis podaje **+14**. Obie wartości pochodzą z PF2e 8.7.2. Kliknięcie rzutu w Foundry używa +4.
+
+### Kłopoty w Otari
+
+Bestiariusz [Kłopoty w Otari](lang/pl/compendium/pf2e.troubles-in-otari-bestiary.json) zawiera 12 kart BN i 6 zagrożeń. W Magicznej Pułapce z Gwiezdnymi Nożami zapis `[BT 24]` oznacza próg uszkodzenia drzwi. W Potężnym Pchnięciu Kotgara zachowano pola `{item|name}` i `{item|system.description.value}`, dzięki którym Foundry pobiera nazwę i opis z karty zdolności.
+
+### Vaultlines
+
+W bestiariuszu [Vaultlines](lang/pl/compendium/pf2e.vaultlines-bestiary.json) karta Pożerających Węży odsyła przy porażce do tej samej porażki. W polskim opisie Widmowych Ukąszeń Węży przyjęto obrażenia jak przy sukcesie i dodatkowo 2k6 trwałych obrażeń od krwawienia. Przy krytycznej porażce krwawienie wzrasta do 4k6. Wartości i formuły pozostały bez zmian.
+
+Opis odnowienia u Zwiastuna Zagłady używa w źródle nazwy „Lightning Blast”, choć zdolność na karcie nazywa się „Storm Blast”. W obu miejscach w przekładzie występuje Uderzenie Burzy. Na karcie Gałęzi Fasetala odwołania do węzła w opisach własnej postaci i projekcji dotyczą gałęzi. Węzeł Fasetala ma osobną kartę. W opisie Wysuszającej Aury pominięto urwany początek przykładu „(such”. Nadal obowiązuje zasada obniżenia wyniku rzutu dla stworzeń roślinnych i zbudowanych z wody.
+
+### Wojna Nieśmiertelnych
+
+W bestiariuszu [Wojna Nieśmiertelnych](lang/pl/compendium/pf2e.war-of-immortals-bestiary.json) w opisie sukcesu przeciwko Porywowi Wiatru po „pushed 15” brakuje jednostki. W polskim opisie wiatr odpycha stworzenie o 15 stóp, zgodnie z jednostką podaną dla pozostałych wyników rzutu. Na karcie Verexa zachowano oryginalną nazwę materiału „sloughstone” przy regeneracji i w etykiecie trafienia bronią.
+
+### Strażnicy Dzikiej Kniei
+
+Bestiariusz [Strażnicy Dzikiej Kniei](lang/pl/compendium/pf2e.wardens-of-wildwood-bestiary.json) zawiera 73 karty postaci i stworzeń oraz 17 zagrożeń. W opisie Zbieracza Żywności użyto wspólnego sformułowania dla Inrika, Koaty i Siostry Aldori z „Kingmakera”. W zdolnościach Starego Cierniokorego i Ruzadoi przyjęto imiona z nagłówków kart. W Pożerającej Szafie niejasne „each or two doors” odczytano jako wymóg osobnego testu przy zdejmowaniu każdego z dwóch skrzydeł drzwi.
+
+W Obsypaniu Pyłkiem Pixie na karcie Strażnika Pixie Związanego z Cieniem przy Nadprzyrodzonym Chłodzie występuje rozbieżność. Przycisk `@Check[will|dc:24|basic|traits:cold,shadow]` wywołuje podstawowy rzut na Wolę o ST 24, a tekst przy obrażeniach 5k6 od zimna mówi o podstawowym rzucie na Wytrwałość. Oba zapisy pochodzą z PF2e 8.7.2.
 
 ### Efekty zaklęć
 
