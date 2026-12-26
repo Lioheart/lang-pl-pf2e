@@ -15,7 +15,7 @@ Możesz też zainstalować **PolishCore** do tłumaczenia interfejsu Foundry i [
 
 1. Na [stronie wydań](https://github.com/Lioheart/lang-pl-pf2e/releases) wybierz wydanie zgodne z Twoją wersją PF2e i skopiuj adres pliku `module.json`.
 2. Na ekranie konfiguracji Foundry wybierz **Moduły dodatkowe → Instaluj moduł**. Wklej adres w polu **URL manifestu** i zainstaluj moduł.
-3. Otwórz świat PF2e i włącz **libWrapper**, **Babele** oraz **Pathfinder 2e – polskie tłumaczenie**. Ustaw język polski i przeładuj świat.
+3. Otwórz świat PF2e i włącz **libWrapper**, **Babele** oraz **Polska wersja Pathfinder 2e**. Ustaw język polski i przeładuj świat.
 
 Przy instalacji ręcznej rozpakuj `module.zip` z wybranego wydania tak, aby powstał plik `Data/modules/lang-pl-pf2e/module.json`. Następnie wykonaj krok 3.
 

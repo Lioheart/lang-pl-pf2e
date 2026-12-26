@@ -1,13 +1,80 @@
 {
   "id": "lang-pl-pf2e",
-  "title": "Pathfinder 2e – polskie tłumaczenie",
-  "description": "Polska wersja interfejsu i kompendiów Pathfinder Second Edition dla Foundry VTT.",
-  "version": "0.8.7.2",
+  "title": "Polska wersja Pathfinder 2e",
+  "description": "Polskie tłumaczenie interfejsu i kompendiów Pathfinder 2e do Foundry VTT.",
+  "version": "vDev",
+  "socket": true,
   "compatibility": {
     "minimum": "14.371",
-    "verified": "14.371",
+    "verified": "14",
     "maximum": "14"
   },
+  "esmodules": [
+    "babele-register.js",
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/pf2e.css"
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "8.7.2",
+          "verified": "8.7.2"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "babele",
+        "type": "module",
+        "compatibility": {
+          "minimum": "2.9.1",
+          "verified": "2.9.1"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "PolishCore",
+        "type": "module",
+        "compatibility": {}
+      }
+    ]
+  },
+  "languages": [
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/pl.json",
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "lang": "pl",
+      "name": "Akcje",
+      "path": "lang/pl/action-pl.json",
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "lang": "pl",
+      "name": "Elementy reguł",
+      "path": "lang/pl/re-pl.json",
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "lang": "pl",
+      "name": "Kingmaker",
+      "path": "lang/pl/kingmaker-pl.json",
+      "system": "pf2e",
+      "flags": {}
+    }
+  ],
   "authors": [
     {
       "name": "Bartek",
@@ -44,73 +111,17 @@
       "flags": {}
     }
   ],
-  "relationships": {
-    "systems": [
-      {
-        "id": "pf2e",
-        "type": "system",
-        "compatibility": {
-          "minimum": "8.7.2",
-          "verified": "8.7.2"
-        }
-      }
-    ],
-    "requires": [
-      {
-        "id": "babele",
-        "type": "module",
-        "compatibility": {
-          "minimum": "2.9.1",
-          "verified": "2.9.1"
-        }
-      }
-    ],
-    "recommends": [
-      {
-        "id": "PolishCore",
-        "type": "module",
-        "compatibility": {}
-      }
-    ]
+  "flags": {
+    "canUpload": true
   },
-  "esmodules": [
-    "babele-register.js",
-    "scripts/main.js"
-  ],
-  "styles": [
-    "styles/pf2e.css"
-  ],
-  "languages": [
-    {
-      "lang": "pl",
-      "name": "Polski",
-      "path": "lang/pl/pl.json",
-      "system": "pf2e"
-    },
-    {
-      "lang": "pl",
-      "name": "Akcje",
-      "path": "lang/pl/action-pl.json",
-      "system": "pf2e"
-    },
-    {
-      "lang": "pl",
-      "name": "Elementy reguł",
-      "path": "lang/pl/re-pl.json",
-      "system": "pf2e"
-    },
-    {
-      "lang": "pl",
-      "name": "Kingmaker",
-      "path": "lang/pl/kingmaker-pl.json",
-      "system": "pf2e"
-    }
-  ],
   "media": [
     {
       "type": "setup",
-      "url": "modules/lang-pl-pf2e/static/cover.webp"
+      "url": "modules/lang-pl-pf2e/static/cover.webp",
+      "thumbnail": "modules/lang-pl-pf2e/static/cover.webp"
     }
   ],
-  "url": "https://github.com/Lioheart/lang-pl-pf2e"
+  "url": "Filled in by the release workflow",
+  "manifest": "Filled in by the release workflow",
+  "download": "Filled in by the release workflow"
 }
