@@ -77,6 +77,25 @@ class LocalizationTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             check(self.en, self.pl)
 
+    def test_module_icu_branches_survive_migration(self):
+        rel = Path("modules/pf2e-kingmaker-tools.json")
+        en = ("{where, select, chat {{mode, select, gain {Gaining} other {Losing}}} other {Gain}} "
+              "{count, plural, =1 {Bridge} other {# Bridges}} {name}")
+        pl = ("{where, select, chat {{mode, select, gain {Zyskano} other {Utracono}}} other {Zyskaj}} "
+              "{count, plural, =1 {most} other {# mostów}} {name}")
+        write(self.old / "en" / rel, {"bridges": en})
+        write(self.old / "pl" / rel, {"bridges": pl})
+        write(self.en / rel, {"bridges": en})
+        self.migrate()
+        self.assertEqual(read(self.pl / rel), {"bridges": pl})
+        self.assertIsNone(problem(en, pl))
+        for before, after in (("chat", "czat"), ("count", "ile"), ("=1", "=2"), ("#", ""),
+                              ("{name}", "{imię}"), ("{most}", "{most"), ("other {Zyskaj}", "")):
+            bad = pl.replace(before, after)
+            with self.subTest(before=before):
+                self.assertIsNotNone(problem(en, bad))
+                self.assertIsNone(restore(en, bad))
+
     def test_from_combined_language_to_original_files(self):
         write(self.old / "en/en.json", {"PF2E": {"Kingmaker": {"Army": "Army"}, "Actions": {"Jump": "Jump"}}})
         write(self.old / "pl/pl.json", {"PF2E": {"Kingmaker": {"Army": "Armia"}, "Actions": {"Jump": "Skok"}}})

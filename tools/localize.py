@@ -32,6 +32,8 @@ ROLL_LABEL = re.compile(
     r"[^#\r\n]+#(?P<label>[^\[\]{}<>@#\r\n]+)\]\]"
 )
 ACTIVE = re.compile(r"<(?:script|iframe|object|embed)\b|\bon\w+\s*=|javascript\s*:", re.I)
+ICU_FORMAT = re.compile(r"\{([\w.-]+),\s*(plural|select),")
+ICU_BRANCH = re.compile(r"\s*(=?[\w.-]+)\s*\{")
 
 
 def unique_pairs(items):
@@ -117,8 +119,45 @@ def command_key(token):
     return token
 
 
+def icu_parts(value):
+    """Rozróżnij treść wariantu ICU (other {Bridges}) i zwykły parametr {name}."""
+    masked = list(value)
+    syntax, stack = [], []
+    start = 0
+    for m in re.finditer(r"[{}#]", value):
+        pos = m.start()
+        if m[0] == "#":
+            syntax.append("#")
+        elif m[0] == "}":
+            if not stack:
+                raise ValueError("Nadmiarowy nawias ICU")
+            syntax.append(stack.pop())
+            start = m.end()
+        elif stack and stack[-1] == "format":
+            branch = ICU_BRANCH.fullmatch(value, start, pos + 1)
+            if not branch:
+                raise ValueError("Brak selektora wariantu ICU")
+            syntax.append(branch[1])
+            masked[pos] = " "
+            stack.append("variant")
+        elif fmt := ICU_FORMAT.match(value, pos):
+            syntax.append(fmt.groups())
+            stack.append("format")
+            start = fmt.end()
+        else:
+            stack.append("parameter")
+    if stack:
+        raise ValueError("Niedomknięty nawias ICU")
+    return "".join(masked), tuple(syntax)
+
+
 def tokens(value):
-    return Counter(map(command_key, TOKEN.findall(value)))
+    result = Counter()
+    if ICU_FORMAT.search(value):
+        value, syntax = icu_parts(value)
+        result[("ICU", syntax)] += 1
+    result.update(map(command_key, TOKEN.findall(value)))
+    return result
 
 
 def square_brackets(value):
@@ -154,8 +193,11 @@ def problem(en, pl):
     en = source_for_comparison(en)
     if pl == en:
         return None
-    if tokens(en) != tokens(pl):
-        return "inne parametry lub odsyłacze"
+    try:
+        if tokens(en) != tokens(pl):
+            return "inne parametry lub odsyłacze"
+    except ValueError as exc:
+        return str(exc)
     if "#" in en and "[[" in en and square_brackets(en) != square_brackets(pl):
         return "inne nawiasy kwadratowe w tekście z rzutem"
     if ACTIVE.search(pl) and not ACTIVE.search(en):
@@ -212,6 +254,9 @@ def restore(en, pl):
     pl = pl.replace("<p></em>", "<p><em>")
     if not problem(en, pl):
         return pl
+    # Podmiana parametrów według pozycji mogłaby nadpisać treść wariantów.
+    if ICU_FORMAT.search(en) or ICU_FORMAT.search(pl):
+        return None
     old = TOKEN.findall(pl)
     new = TOKEN.findall(en)
     if old and len(old) == len(new) and all(matching_code(a, b) for a, b in zip(old, new)):
